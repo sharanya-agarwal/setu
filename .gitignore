@@ -16,3 +16,6 @@ data/
 screenshots/
 .playwright-mcp/
 *.log
+
+# local video clips (too big for the repo)
+docs/video/clips/
