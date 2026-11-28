@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# Local data: the JSON database, demo logins, recorded audio. Never commit.
+data/
+
+# Secrets and local settings
+.env*
+.claude/settings.local.json
+
+# Screenshots and browser-automation output (may show account data)
+screenshots/
+.playwright-mcp/
+*.log

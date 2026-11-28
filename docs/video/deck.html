@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setu: video deck and prototype tour</title>
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --soft:#5d5850; --accent:#c2562b; --card:#fff; --line:#e6e0d6; --sim:#8a5a00; --simbg:#fff3d6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; background:var(--bg); color:var(--ink); font-family: "Segoe UI", system-ui, sans-serif; }
+  .slide { display:none; position:absolute; inset:0; padding:5vh 6vw 9vh; flex-direction:column; gap:2.4vh; }
+  .slide.on { display:flex; }
+  .kicker { font-size:1.6vh; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  h1 { font-family: Georgia, serif; font-weight:400; font-size:7vh; line-height:1.05; }
+  h2 { font-family: Georgia, serif; font-weight:400; font-size:5vh; line-height:1.1; }
+  p, li { font-size:2.5vh; line-height:1.45; color:var(--soft); }
+  b { color:var(--ink); }
+  .row { display:flex; gap:2.5vw; flex:1; min-height:0; }
+  .col { flex:1; display:flex; flex-direction:column; gap:1.6vh; min-width:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:2.4vh 1.6vw; }
+  .big { font-family: Georgia, serif; font-size:7vh; color:var(--accent); line-height:1; }
+  .src { font-size:1.6vh; color:#8b857b; margin-top:1vh; }
+  .shot { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; }
+  .shot img { max-width:100%; max-height:100%; border-radius:12px; border:1px solid var(--line); box-shadow:0 10px 30px rgba(0,0,0,.08); background:#fff; }
+  .tag { display:inline-block; font-size:1.6vh; font-weight:700; padding:.4vh .8vw; border-radius:99px; background:#e9f4ec; color:#256a3b; }
+  .tag.sim { background:var(--simbg); color:var(--sim); }
+  .tag.plan { background:#ebeefa; color:#3b4a9a; }
+  .flow { display:flex; align-items:stretch; gap:1vw; flex-wrap:wrap; }
+  .flow .card { flex:1; min-width:12vw; }
+  .flow .card b { display:block; font-size:2.3vh; margin-bottom:.6vh; }
+  .flow .card p { font-size:2vh; }
+  .arrow { align-self:center; font-size:3vh; color:var(--accent); }
+  table { border-collapse:collapse; width:100%; font-size:2.2vh; }
+  td, th { border-bottom:1px solid var(--line); padding:1.3vh .8vw; text-align:left; vertical-align:top; color:var(--soft); }
+  th { color:var(--ink); }
+  .ok { color:#256a3b; font-weight:700; } .bad { color:#a3321b; font-weight:700; }
+  .foot { position:fixed; bottom:2.5vh; left:6vw; right:6vw; display:flex; justify-content:space-between; font-size:1.6vh; color:#8b857b; }
+  .bar { position:fixed; bottom:0; left:0; height:4px; background:var(--accent); transition:width .3s; }
+  .steps { display:flex; gap:.6vw; }
+  .steps span { width:2.6vh; height:2.6vh; border-radius:50%; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:1.4vh; }
+  .steps span.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+</style>
+</head>
+<body>
+
+<!-- 0 Title -->
+<section class="slide" data-step="0">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:3vh">
+    <div class="kicker">SDG 4 prototype</div>
+    <h1>Setu <span style="color:var(--soft)">(सेतु, "bridge")</span></h1>
+    <p style="font-size:3vh;max-width:70vw">Helps a teacher keep children learning when they don't speak the classroom language, when school stops, and when reading is hard, without labelling any child.</p>
+    <p class="src">Press → or Space to move on. ← goes back. F for full screen.</p>
+  </div>
+</section>
+
+<!-- 1 Problem -->
+<section class="slide" data-step="1">
+  <div class="kicker">1 · The problem, who has it, why it matters</div>
+  <h2>One classroom, three barriers</h2>
+  <div class="row" style="flex:0 0 auto">
+    <div class="col card"><div class="big">up to 40%</div><p>of people don't get an education in a language they speak or understand. A global problem.</p><div class="src">UNESCO GEM Policy Paper 24 (2016)</div></div>
+    <div class="col card"><div class="big">118M+</div><p>students had school disrupted by heatwaves in April 2024 alone (closures, shorter days, early holidays).</p><div class="src">UNICEF (Jan 2025), calls it conservative</div></div>
+    <div class="col card"><div class="big">~8%</div><p>pooled estimate of specific learning disabilities in Indian children, often noticed late.</p><div class="src">Scaria et al. 2023, 6 studies</div></div>
+  </div>
+  <div class="card" style="flex:0 0 auto">
+    <p><b>Specific user (illustrative persona, not yet interviewed):</b> a Hindi-medium government primary teacher in a tribal district of Chhattisgarh, India. Close to <b>95%</b> of children there have a home language that isn't Hindi, and about <b>27%</b> of teachers barely speak the tribal languages. In 2024 the state added <b>10 days</b> to the summer break because of heat.</p>
+    <div class="src">Sources and exact quotes: docs/EVIDENCE.md and docs/research/</div>
+  </div>
+</section>
+
+<!-- 2 Solution vs alternative -->
+<section class="slide" data-step="2">
+  <div class="kicker">2 · Our solution, and why not the obvious one</div>
+  <h2>Small, teacher-checked, works offline</h2>
+  <div class="row">
+    <div class="col card">
+      <span class="tag" style="background:#fbe7de;color:#a3321b">Alternative we rejected</span>
+      <h2 style="font-size:3.4vh">"Just machine-translate the lessons"</h2>
+      <ul style="padding-left:1.4vw">
+        <li>Weakest on technical science words.</li>
+        <li>Halbi and Gondi are mostly spoken, not covered by the main Indian translation model.</li>
+        <li>The teacher can't check a translation in a language she doesn't read.</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <span class="tag">What Setu does instead</span>
+      <ul style="padding-left:1.4vw">
+        <li><b>Word bridge cards:</b> AI drafts the hard words, the teacher checks and approves, an adult records the word in the home language.</li>
+        <li><b>School closed kit:</b> lessons saved for offline, level groups, short SMS for basic phones, a "not reached in 7 days" list.</li>
+        <li><b>Reading comfort for every child:</b> size, spacing, line focus, read-aloud. No screening, no labels.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3 Tour slides -->
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task, start to finish · Tour 1 of 8</div>
+  <h2>Teacher: AI drafts the hard words</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>On a real beginner science lesson about water, the teacher presses <b>Draft with AI</b>. Setu drafts a card for each key word: textbook Hindi word, English word, plain explanation, everyday example.</p><p><span class="tag sim">AI draft, not yet checked</span></p><p>Nothing reaches children until she approves it.</p></div>
+    <div class="shot"><img src="../shots/language-word-bridge-editor-1280.png" alt="Word bridge editor"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 2 of 8</div>
+  <h2>Student: tap a word, get the teacher's card</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>In <b>Both languages</b> view the child taps <b>जलवाष्प</b> (water vapour) and sees the card the teacher approved, with a clip in their own home language recorded by an adult.</p><p>Any home language works: Gondi, Halbi, Bengali, Swahili, Quechua, Tagalog, Arabic, Spanish…</p></div>
+    <div class="shot"><img src="../shots/language-word-card-student-375.png" alt="Student word card"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 3 of 8</div>
+  <h2>No internet? The lesson still opens</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>The child saved the lesson earlier. With the phone offline it still opens, and practice answers wait on the phone.</p><p>When the phone is back online the answers are sent <b>exactly once</b>, even after a reload.</p></div>
+    <div class="shot"><img src="../shots/test-offline-lesson-375.png" alt="Offline lesson"></div>
+    <div class="shot"><img src="../shots/test-offline-practice-375.png" alt="Offline practice queue"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 4 of 8</div>
+  <h2>Reading comfort, for everyone</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>Bigger text, wider spacing, a line ruler and read-aloud that highlights each word.</p><p>Offered to <b>every</b> child, so nobody is singled out. We didn't add a "dyslexia font": the evidence says those fonts don't help, spacing does.</p></div>
+    <div class="shot"><img src="../shots/differences-comfort-1280.png" alt="Reading comfort"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 5 of 8</div>
+  <h2>School closed: one SMS per level group</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>Setu groups the class by <b>level</b>, not age, and writes one short SMS (160 characters or fewer) per group, plus a call script.</p><p><span class="tag sim">Simulated: no SMS gateway connected</span></p></div>
+    <div class="shot"><img src="../shots/closures-teacher-1280.png" alt="School closed kit"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 6 of 8</div>
+  <h2>Basic-phone families can answer by SMS</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>A parent with a basic phone replies <b>1 B</b>. Setu records "question 1, option B" for the right child.</p><p>If the message doesn't make sense, it replies with simple help instead of guessing.</p><p><span class="tag sim">Simulated phone</span></p></div>
+    <div class="shot"><img src="../shots/closures-phone-375.png" alt="Basic phone simulator"></div>
+    <div class="shot"><img src="../shots/test-phone-unknown-command-375.png" alt="Unknown SMS reply"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 7 of 8</div>
+  <h2>Who hasn't been reached this week</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>The teacher's home shows children <b>not reached in 7+ days</b>, so she knows who to call, and she logs each call.</p><p>A private, teacher-only note says things like "gets more right with read-aloud on, it might help to keep it on". It names no condition and the child never sees it.</p><p><span class="tag plan">Prototype, not validated, not a screening</span></p></div>
+    <div class="shot"><img src="../shots/test-teacher-note-1280.png" alt="Teacher home and note"></div>
+  </div>
+</section>
+
+<section class="slide" data-step="3">
+  <div class="kicker">3 · Main task · Tour 8 of 8</div>
+  <h2>Parents get simple tips</h2>
+  <div class="row">
+    <div class="col" style="flex:0 0 30vw"><p>Short, practical things a busy parent can do at home in a few minutes, in plain language.</p><p>Several children can share one parent's phone, with separate profiles that resume where each child stopped.</p></div>
+    <div class="shot"><img src="../shots/differences-parent-1280.png" alt="Parent tips"></div>
+  </div>
+</section>
+
+<!-- 4 Trace -->
+<section class="slide" data-step="4">
+  <div class="kicker">4 · One example traced through the logic</div>
+  <h2>The word जलवाष्प, from lesson to offline phone</h2>
+  <div class="flow">
+    <div class="card"><b>1. Lesson</b><p>Word comes from the lesson's own word list and its Hindi text.</p></div><div class="arrow">→</div>
+    <div class="card"><b>2. AI draft</b><p>Server asks the AI for JSON only. Drops anything not for a requested word, or not in Hindi.</p></div><div class="arrow">→</div>
+    <div class="card"><b>3. Saved as draft</b><p>Status "AI draft". The student API refuses to return it.</p></div><div class="arrow">→</div>
+    <div class="card"><b>4. Teacher approves</b><p>Edits if needed, approves, records a clip. Only now can students see it.</p></div><div class="arrow">→</div>
+    <div class="card"><b>5. Save for offline</b><p>Lesson, cards and clip go into the phone's cache, so it opens with no internet.</p></div>
+  </div>
+  <div class="card"><p><b>The SMS works the same way:</b> "1 B" → the webhook reads question 1, option B → matches the parent's number to the child → records it → the child leaves the "not reached" list.</p></div>
+</section>
+
+<!-- 5 Testing -->
+<section class="slide" data-step="5">
+  <div class="kicker">5 · What we expected, and what happened</div>
+  <h2>Written down before each test</h2>
+  <table>
+    <tr><th>Case</th><th>Expected</th><th>What happened</th></tr>
+    <tr><td><b>Normal:</b> 3 answers offline, then reconnect</td><td>Sent exactly once</td><td class="ok">Passed: sent once, queue empty</td></tr>
+    <tr><td><b>Edge:</b> reload the page while still offline, halfway through</td><td>Answers survive and still send once</td><td class="ok">Passed</td></tr>
+    <tr><td><b>Edge:</b> AI service unreachable</td><td>Teacher can still write cards herself</td><td class="ok">Passed: no-AI path works</td></tr>
+    <tr><td><b>Edge:</b> two children share a phone, parent writes the name in Hindi letters</td><td>SMS goes to the right child</td><td class="bad">Failed: asks for the name again (only matches English letters). Still open.</td></tr>
+  </table>
+  <p class="src">Full table with every case: docs/TESTING.md</p>
+</section>
+
+<!-- 6 AI and decisions -->
+<section class="slide" data-step="6">
+  <div class="kicker">6 · AI and decisions</div>
+  <h2>How I checked my AI's work</h2>
+  <div class="row" style="flex:0 0 auto">
+    <div class="col card"><span class="tag" style="background:#fbe7de;color:#a3321b">Rejected</span><p><b>AI suggested a dyslexia screening checklist.</b> In Indian government schools about 3 in 4 Class 3 children can't yet read a Class 2 text (ASER 2024), so it would mostly flag children who haven't been taught enough, and it would label them.</p></div>
+    <div class="col card"><span class="tag plan">Changed</span><p><b>The brief's own numbers.</b> I checked every source: "40%" became "up to 40%", and "1 in 10" became "about 8% in one India review". "40+ students per class" was dropped: no source.</p></div>
+    <div class="col card"><span class="tag">Accepted</span><p><b>AI drafts cards, but a human approves every one.</b> Kept the speed of AI without trusting it in front of a class.</p></div>
+  </div>
+  <p class="src">Every decision (task / AI suggested / I decided / how I checked): docs/DECISIONS.md</p>
+</section>
+
+<!-- 7 Planned / simulated -->
+<section class="slide" data-step="7">
+  <div class="kicker">7 · What's real, simulated and planned, and next steps</div>
+  <h2>Honest about the edges</h2>
+  <div class="row" style="flex:0 0 auto">
+    <div class="col card"><span class="tag">Works now</span><p>Word cards with teacher approval, offline lessons and answer sync, level groups and SMS drafts, the SMS webhook, the not-reached list, reading comfort, shared-phone profiles.</p></div>
+    <div class="col card"><span class="tag sim">Simulated</span><p>Sending SMS (no gateway). The basic phone. The teacher note runs on fictional demo data.</p></div>
+    <div class="col card"><span class="tag plan">Planned</span><p>Lessons beyond English and Hindi. Hindi-letter name matching. Real teacher validation.</p></div>
+  </div>
+  <div class="card"><p><b>Biggest risk:</b> a wrong AI explanation in front of a class, which is why the teacher approves everything. <b>Biggest open assumption:</b> a busy teacher will spend a few minutes per lesson on this.<br><b>Next week:</b> time one real teacher checking 8 cards · teachers rate 20 AI cards as correct / misleading / wrong · first 3 interviews.</p></div>
+</section>
+
+<section class="slide" data-step="8">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:3vh">
+    <h1>Thank you</h1>
+    <p style="font-size:3vh">Code, evidence, decisions and tests: <b>github.com/sharanya-agarwal/setu</b></p>
+  </div>
+</section>
+
+<div class="foot"><div class="steps" id="steps"></div><div id="count"></div></div>
+<div class="bar" id="bar"></div>
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  let i = 0;
+  const steps = document.getElementById('steps');
+  for (let s = 1; s <= 7; s++) { const e = document.createElement('span'); e.textContent = s; steps.appendChild(e); }
+  function show(n) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, k) => s.classList.toggle('on', k === i));
+    const st = +slides[i].dataset.step;
+    [...steps.children].forEach((e, k) => e.classList.toggle('on', k + 1 === st));
+    document.getElementById('count').textContent = (i + 1) + ' / ' + slides.length;
+    document.getElementById('bar').style.width = ((i + 1) / slides.length * 100) + '%';
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+  document.addEventListener('keydown', e => {
+    if (['ArrowRight', ' ', 'PageDown', 'Enter'].includes(e.key)) { e.preventDefault(); show(i + 1); }
+    if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) show(i - 1);
+    if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.();
+  });
+  document.addEventListener('click', e => show(e.clientX > innerWidth / 3 ? i + 1 : i - 1));
+  show((parseInt(location.hash.slice(1)) || 1) - 1);
+</script>
+</body>
+</html>

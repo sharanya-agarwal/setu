@@ -1,0 +1,1414 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   Setu design system ("River": deep river teal, marigold, stone paper)
+   ----------------------------------------------------------------------------
+   Everything visual is defined once, here, and consumed by ~60 pages through
+   shared classes. Changing the app's look means changing a token, not editing
+   fifty pages.
+
+   Four ideas hold it together:
+     1. TYPE has a scale (.t-display down to .t-micro). Nothing picks its own size.
+     2. SURFACES have levels (sunken / default / raised). Not every panel is the
+        same card, so hierarchy is visible before you read a word.
+     3. SPACE is on a rhythm. Gaps come from the scale, not from eyeballing.
+     4. COLOUR is indirect. Tailwind's own colour names are re-pointed at theme
+        variables below, so the 2,200 text-white / bg-white/5 / text-gray-400
+        utilities already written across the app re-theme themselves. That is why
+        a light and a dark theme can coexist without touching a single page.
+   ============================================================================ */
+
+@theme {
+  /* ---- Tailwind's palette, re-pointed at the live theme -------------------
+     `text-white` does not mean white any more; it means "the strongest text
+     colour in whichever theme is on". Likewise bg-white/5 is a faint tint of the
+     foreground, which is a subtle light surface on a dark theme and a subtle
+     dark surface on a light one. Both were already used that way — this just
+     makes the intent literal. */
+  --color-white: var(--c-fg);
+  --color-black: var(--c-shadow);
+
+  --color-ink-950: var(--c-bg-deep);
+  --color-ink-900: var(--c-bg);
+  --color-ink-800: var(--c-surface);
+  --color-ink-700: var(--c-surface-raised);
+
+  /* Muted text ramp. Higher number = quieter, in BOTH themes — that is how the
+     app already used these, and keeping the meaning stable across themes matters
+     more than matching Tailwind's light-to-dark convention. */
+  --color-gray-100: var(--c-fg);
+  --color-gray-200: var(--c-fg-soft);
+  --color-gray-300: var(--c-text);
+  --color-gray-400: var(--c-muted);
+  --color-gray-500: var(--c-muted-2);
+  --color-gray-600: var(--c-muted-3);
+  --color-gray-700: var(--c-faint);
+  --color-gray-800: var(--c-faint-2);
+  --color-gray-900: var(--c-faint-3);
+
+  /* ---- accents (DESIGN.md > Palette) ------------------------------------------
+     royal = Setu Teal, the only brand colour: primary actions, links, focus,
+     progress. The rest carry MEANING only, never decoration:
+     mint = success/correct, gold = warning/attention, coral = error/wrong,
+     electric = info. */
+  --color-electric-200: var(--c-electric-200);
+  --color-electric-400: var(--c-electric-400);
+  --color-electric-500: var(--c-electric-500);
+
+  --color-royal-200: var(--c-royal-200);
+  --color-royal-300: var(--c-royal-300);
+  --color-royal-400: var(--c-royal-400);
+  --color-royal-500: var(--c-royal-500);
+  --color-royal-600: var(--c-royal-600);
+
+  --color-mint-300: var(--c-mint-300);
+  --color-mint-400: var(--c-mint-400);
+
+  --color-gold-300: var(--c-gold-300);
+  --color-gold-400: var(--c-gold-400);
+
+  --color-coral-300: var(--c-coral-300);
+  --color-coral-400: var(--c-coral-400);
+
+  /* River and Marigold (DESIGN.md v2 > Palette) as Tailwind names, for the few
+     utilities that need them directly (bg-sky, text-star). */
+  --color-sky: var(--c-sky);
+  --color-star: var(--c-star);
+
+  --font-sans: var(--font-inter), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  /* Headings: Anek (Ek Type, Mumbai), Latin and Devanagari cut as one family, so a
+     Hindi heading has the same height and weight as its English twin. Used at
+     semi-condensed width (font-stretch 87.5%) and weight 600. Never for body,
+     buttons, inputs or lesson reading text. */
+  --font-display: var(--font-anek-latin), var(--font-anek-devanagari), var(--font-inter), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+
+  /* ---- radii: three levels, by hierarchy (DESIGN.md > Radii) --------------
+     large  12px  cards, panels, dialogs, sheets
+     medium 10px  buttons, inputs, wells nested inside a card, list rows
+     small   6px  chips, badges, tags, keyboard hints
+     Tailwind's own steps are folded onto those three so the ~350 rounded-*
+     utilities already in the app land on a level instead of five sizes. */
+  --radius-card: 0.75rem;
+  --radius-control: 0.625rem;
+  --radius-inner: 0.625rem;
+  --radius-chip: 0.375rem;
+  --radius-3xl: 0.75rem;
+  --radius-2xl: 0.75rem;
+  --radius-xl: 0.625rem;
+  --radius-lg: 0.625rem;
+  --radius-md: 0.375rem;
+
+  /* ---- weights: 400 / 500 / 600 only (DESIGN.md v2 > Type) -----------------
+     700 is gone everywhere; font-bold, extrabold and black all land on 600. */
+  --font-weight-bold: 600;
+  --font-weight-extrabold: 600;
+  --font-weight-black: 600;
+}
+
+/* ---------------------------------------------------------------------------
+   LIGHT — the default. "Stone": a warm paper white, the colour of a school
+   notebook page, so long reading is calm. Every text token below is >= 4.5:1 on
+   --c-bg, --c-bg-deep and --c-surface (ratios in DESIGN.md > Palette).
+   --------------------------------------------------------------------------- */
+:root {
+  --c-bg: #f7f6f2;          /* Stone: flat, no wash */
+  --c-bg-deep: #efede6;     /* Stone, shaded */
+  --c-surface: #ffffff;     /* Card */
+  --c-surface-raised: #ffffff;
+  --c-sunken: rgba(30, 28, 20, 0.045);
+  --c-shadow: #ffffff;
+
+  /* River: the deep teal structure colour (DESIGN.md v2 > Palette). The rail,
+     the one feature panel per page and the brand tile. */
+  --c-sky: #0f2e2b;
+  --c-sky-rail: #0f2e2b;
+  --c-sky-raised: #18403c;  /* popovers and wells opened from a River surface */
+  --c-sky-border: transparent;
+  --c-sky-fg: #ffffff;
+  --c-sky-text: #c9dfda;
+  --c-sky-muted: #9fc0b9;
+  --c-sky-link: #8eead4;
+  --c-sky-line: #7fa59e;    /* graphics only */
+  /* Marigold: the one warm accent. Only ever on River. */
+  --c-star: #f2a93b;
+
+  --c-fg: #1b1a16;          /* Ink */
+  --c-fg-soft: #2a2924;
+  --c-text: #3b3934;
+  --c-muted: #56534b;
+  --c-muted-2: #64615a;
+  --c-muted-3: #6c6961;
+  /* faint-* are for rules, tracks and disabled fills — never for text. */
+  --c-faint: #cfccc2;
+  --c-faint-2: #e4e1d8;
+  --c-faint-3: #f0eee8;
+
+  --hairline: rgba(30, 28, 20, 0.1);
+  --hairline-strong: rgba(30, 28, 20, 0.17);
+
+  /* Two elevations (DESIGN.md > Elevation): card sits on the page, float hovers
+     over it (dialogs, popovers, the one raised panel). Tinted with River. */
+  --shadow-card: 0 1px 2px rgba(15, 46, 43, 0.06), 0 6px 18px -10px rgba(15, 46, 43, 0.14);
+  --shadow-float: 0 4px 10px rgba(15, 46, 43, 0.06), 0 24px 52px -18px rgba(15, 46, 43, 0.24);
+  --shadow-raised: var(--shadow-float);
+
+  --top-light: rgba(255, 255, 255, 0.85);
+
+  --c-glass: rgba(255, 255, 255, 0.78);
+  --c-glass-raised: rgba(255, 255, 255, 0.9);
+  --glass-blur: 20px;
+  --glass-sat: 1.5;
+
+  /* Setu Teal. 500 is the primary fill (white on it: 5.5:1); 200-400 are
+     text/link shades, deepest first, all >= 4.5:1 on Stone. */
+  --c-royal-200: #084540;
+  --c-royal-300: #0a524c;
+  --c-royal-400: #0c5e57;
+  --c-royal-500: #0f766e;
+  --c-royal-600: #0c6159;
+
+  /* Info */
+  --c-electric-200: #1a4bb8;
+  --c-electric-400: #1f5fd1;
+  --c-electric-500: #2f6fe4;
+
+  /* Success: leaf green, kept apart from the teal brand colour */
+  --c-mint-300: #3a6b12;
+  --c-mint-400: #427a14;
+
+  /* Warning */
+  --c-gold-300: #8a5300;
+  --c-gold-400: #965c00;
+
+  /* Error */
+  --c-coral-300: #b4232b;
+  --c-coral-400: #c62f36;
+
+  --scroll-thumb: rgba(30, 28, 20, 0.18);
+  --scroll-thumb-hover: rgba(30, 28, 20, 0.3);
+
+  color-scheme: light;
+}
+
+/* ---------------------------------------------------------------------------
+   DARK — "Night river": a green-black, so the dark theme and the brand tile
+   are the same water.
+   --------------------------------------------------------------------------- */
+:root[data-theme="dark"] {
+  --c-bg: #0d1716;
+  --c-bg-deep: #091110;
+  --c-surface: #122019;
+  --c-surface-raised: #182a25;
+  --c-sunken: rgba(0, 0, 0, 0.24);
+  --c-shadow: #000000;
+
+  /* River panels sit close to the dark page, so they carry a hairline. The rail
+     is a step deeper than the page. */
+  --c-sky: #10302c;
+  --c-sky-rail: #08100f;
+  --c-sky-raised: #1a403b;
+  --c-sky-border: rgba(170, 240, 220, 0.14);
+
+  --c-fg: #f1f5f3;
+  --c-fg-soft: #e0e8e5;
+  --c-text: #c4d1cd;
+  --c-muted: #a2b2ad;
+  --c-muted-2: #91a29d;
+  --c-muted-3: #879893;
+  --c-faint: #2f4a45;
+  --c-faint-2: #223733;
+  --c-faint-3: #15221f;
+
+  --hairline: rgba(170, 240, 220, 0.09);
+  --hairline-strong: rgba(170, 240, 220, 0.17);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.5), 0 8px 24px -12px rgba(0, 0, 0, 0.7);
+  --shadow-float: 0 6px 14px rgba(0, 0, 0, 0.5), 0 28px 64px -20px rgba(0, 0, 0, 0.9);
+  --shadow-raised: var(--shadow-float);
+  --top-light: rgba(255, 255, 255, 0.08);
+
+  --c-glass: rgba(18, 32, 25, 0.7);
+  --c-glass-raised: rgba(24, 42, 37, 0.82);
+  --glass-blur: 20px;
+  --glass-sat: 1.4;
+
+  /* Setu Teal on Night river. 500 is the fill (white on it: about 5:1); 200-400
+     are the text/link shades, lightest first. */
+  --c-royal-200: #ccfbef;
+  --c-royal-300: #99f0dc;
+  --c-royal-400: #5fd9c0;
+  --c-royal-500: #0f7a70;
+  --c-royal-600: #0c6a61;
+
+  --c-electric-200: #c7dcfe;
+  --c-electric-400: #7aaefc;
+  --c-electric-500: #4f8ef7;
+
+  --c-mint-300: #b5e48c;
+  --c-mint-400: #95d05c;
+
+  --c-gold-300: #fcd34d;
+  --c-gold-400: #fbbf24;
+
+  --c-coral-300: #fca5a5;
+  --c-coral-400: #f87171;
+
+  --scroll-thumb: rgba(255, 255, 255, 0.1);
+  --scroll-thumb-hover: rgba(255, 255, 255, 0.18);
+
+  color-scheme: dark;
+}
+
+:root {
+  /* Vertical rhythm. Sections step through these instead of ad-hoc mb-6. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+}
+
+/* UI body is 14px (DESIGN.md > Type). The root stays 16px on purpose: Tailwind's
+   spacing is rem-based, so shrinking the root would shrink every tap target with
+   it. Lesson reading text sets its own 16px+ (text-base / .t-read). */
+body {
+  background: var(--c-bg);
+  color: var(--c-text);
+  min-height: 100vh;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* v2: the page is flat Paper. The background washes, the drifting aurora and
+   the glass that needed something to blur are gone (DESIGN.md v2 > Surfaces). */
+.aurora {
+  display: none;
+}
+
+/* ---------------------------------------------------------------- typography */
+
+/* Optical correction: Latin headings get a touch of negative tracking. Devanagari
+   conjuncts break when letter-spaced, so Hindi opts out and gets more line. */
+h1, h2, h3, h4 {
+  letter-spacing: -0.012em;
+}
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3,
+html[lang="hi"] h4,
+html[lang="hi"] .t-display,
+html[lang="hi"] .t-h1,
+html[lang="hi"] .t-h2,
+html[lang="hi"] .t-h3,
+html[lang="hi"] .t-stat,
+html[lang="hi"] .font-display,
+html[lang="hi"] .t-eyebrow {
+  letter-spacing: normal;
+}
+html[lang="hi"] .t-display,
+html[lang="hi"] .t-h1,
+html[lang="hi"] .t-h2 {
+  line-height: 1.35;
+}
+
+/* Anek, semi-condensed, 600: compact, confident, never shouting. */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-stretch: 87.5%;
+  letter-spacing: -0.01em;
+}
+
+/* The scale (DESIGN.md v2 > Type). UI text is 14px; headings are Anek.
+
+     .t-display  36-44px  Anek 600   landing hero only
+     .t-h1       26-30px  Anek 600   page title, one per page
+     .t-h2       19px     Anek 600   section title
+     .t-h3       15px     Inter 600  card and row titles
+     .t-body     14px     Inter 400  UI text
+     .t-meta     12.5px   Inter 400  secondary lines, captions
+     .t-label    12.5px   Inter 500  form labels, nav group labels
+     .t-read     17px     Inter 400  lesson reading text (16px under 640px)
+     .t-stat     28px     Anek 600   the few big numbers */
+.t-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-stretch: 87.5%;
+  font-size: clamp(2.25rem, 1.8rem + 1.9vw, 2.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--c-fg);
+}
+
+.t-h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-stretch: 87.5%;
+  font-size: clamp(1.625rem, 1.5rem + 0.55vw, 1.875rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--c-fg);
+}
+
+.t-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-stretch: 87.5%;
+  font-size: 1.1875rem;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  color: var(--c-fg);
+}
+
+.t-h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.006em;
+  color: var(--c-fg);
+}
+
+/* Kept for older call sites. v2 has no eyebrows above titles: this is a plain
+   sentence-case meta label. */
+.t-eyebrow {
+  font-size: 0.78125rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--c-muted-2);
+}
+
+.t-label {
+  font-size: 0.78125rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--c-muted);
+}
+
+.t-body {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--c-muted);
+}
+
+/* Reading text in lessons. Children read this for minutes at a time, so it is
+   the one place the compact scale does not apply. Never below 16px. */
+.t-read {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--c-fg-soft);
+}
+@media (min-width: 640px) {
+  .t-read {
+    font-size: 1.0625rem;
+  }
+}
+
+.t-meta {
+  font-size: 0.78125rem;
+  line-height: 1.45;
+  color: var(--c-muted-2);
+}
+
+.t-stat {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-stretch: 87.5%;
+  font-size: 1.75rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--c-fg);
+}
+
+/* Numerals in stats and tables should line up column to column. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* ------------------------------------------------------------------ surfaces */
+/*
+ * Levels (DESIGN.md v2 > Surfaces). The class names are v1's so the ~600 call
+ * sites re-skin without edits; what they draw is v2:
+ *
+ *   row     no fill, hairline divider            .row-list > *
+ *   card    Card fill, strong hairline, 12px, NO shadow   .glass, .glass-raised
+ *   night   Night fill, the one feature panel    .panel-night (GlassCard tone="night")
+ *   float   Card fill plus the one shadow        .float (dialogs, popovers, menus)
+ *   well    sunken fill, no border               .glass-sunken
+ */
+.glass,
+.glass-raised {
+  background: var(--c-surface);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-card);
+}
+
+/* Dialogs, popovers, menus, toasts: the only things that float. */
+.float {
+  background: var(--c-surface);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-float);
+}
+
+/* A well, for content nested INSIDE a card (fields, worked examples). */
+.glass-sunken {
+  background: var(--c-sunken);
+  border: 1px solid transparent;
+  border-radius: var(--radius-inner);
+}
+
+/* Grouping with an edge and no weight. */
+.glass-flat {
+  background: transparent;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-card);
+}
+
+/* Interactive cards: the border takes the action colour. No lift, no shadow. */
+.glass-hover {
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.glass-hover:hover {
+  border-color: color-mix(in srgb, var(--c-royal-500) 45%, var(--hairline-strong));
+}
+
+/* v1's frosted rail. Kept as a name for any stray caller; it draws the Night rail. */
+.glass-rail {
+  background: var(--c-sky-rail);
+  border: 0;
+  border-radius: 0;
+}
+
+/* The cursor-following highlight retired with the glass. */
+.spotlight {
+  position: relative;
+}
+
+/* Rows (level 0): every collection is rows with a divider, not a card each. */
+.row-list > * + * {
+  border-top: 1px solid var(--hairline);
+}
+
+/*
+ * RIVER: the deep teal as structure (DESIGN.md v2 > Palette, River). The class
+ * is still called .night.
+ *
+ * .night re-points the theme tokens AND the Tailwind colour names (@theme
+ * resolves at :root, so a scope must repeat the mapping), so every text-white,
+ * text-gray-400 and button inside reads correctly on River with no per-element
+ * classes. Same in both themes.
+ */
+.night {
+  --c-bg: var(--c-sky);
+  --c-bg-deep: var(--c-sky-rail);
+  --c-surface: var(--c-sky-raised);
+  --c-surface-raised: var(--c-sky-raised);
+  --c-sunken: rgba(255, 255, 255, 0.06);
+
+  --c-fg: var(--c-sky-fg);
+  --c-fg-soft: var(--c-sky-fg);
+  --c-text: var(--c-sky-text);
+  --c-muted: var(--c-sky-text);
+  --c-muted-2: var(--c-sky-muted);
+  --c-muted-3: var(--c-sky-muted);
+  --c-faint: rgba(255, 255, 255, 0.28);
+  --c-faint-2: rgba(255, 255, 255, 0.14);
+  --c-faint-3: rgba(255, 255, 255, 0.08);
+
+  --hairline: rgba(255, 255, 255, 0.1);
+  --hairline-strong: rgba(255, 255, 255, 0.18);
+
+  /* Teal in its light tones for River: white on the fill is about 4.6:1; the
+     link shades are well above 7:1 on River. */
+  --c-royal-200: #ccfbef;
+  --c-royal-300: var(--c-sky-link);
+  --c-royal-400: #5fd9c0;
+  --c-royal-500: #0f8a7e;
+  --c-royal-600: #0c766c;
+
+  --c-electric-200: #c7dcfe;
+  --c-electric-400: #7aaefc;
+  --c-electric-500: #4f8ef7;
+  --c-mint-300: #b5e48c;
+  --c-mint-400: #95d05c;
+  --c-gold-300: #fcd34d;
+  --c-gold-400: #fbbf24;
+  --c-coral-300: #fca5a5;
+  --c-coral-400: #f87171;
+
+  --color-white: var(--c-fg);
+  --color-black: var(--c-shadow);
+  --color-ink-950: var(--c-bg-deep);
+  --color-ink-900: var(--c-bg);
+  --color-ink-800: var(--c-surface);
+  --color-ink-700: var(--c-surface-raised);
+  --color-gray-100: var(--c-fg);
+  --color-gray-200: var(--c-fg-soft);
+  --color-gray-300: var(--c-text);
+  --color-gray-400: var(--c-muted);
+  --color-gray-500: var(--c-muted-2);
+  --color-gray-600: var(--c-muted-3);
+  --color-gray-700: var(--c-faint);
+  --color-gray-800: var(--c-faint-2);
+  --color-gray-900: var(--c-faint-3);
+  --color-electric-200: var(--c-electric-200);
+  --color-electric-400: var(--c-electric-400);
+  --color-electric-500: var(--c-electric-500);
+  --color-royal-200: var(--c-royal-200);
+  --color-royal-300: var(--c-royal-300);
+  --color-royal-400: var(--c-royal-400);
+  --color-royal-500: var(--c-royal-500);
+  --color-royal-600: var(--c-royal-600);
+  --color-mint-300: var(--c-mint-300);
+  --color-mint-400: var(--c-mint-400);
+  --color-gold-300: var(--c-gold-300);
+  --color-gold-400: var(--c-gold-400);
+  --color-coral-300: var(--c-coral-300);
+  --color-coral-400: var(--c-coral-400);
+
+  color-scheme: dark;
+  color: var(--c-text);
+}
+
+/* Level 2: the one Night feature panel per page. */
+.panel-night {
+  background: var(--c-sky);
+  border: 1px solid var(--c-sky-border);
+  border-radius: var(--radius-card);
+}
+
+/* On Night, secondary actions are an outline, not a Card-filled slab. */
+.night .btn-secondary,
+.night .btn-ghost {
+  background: transparent;
+  border-color: var(--c-sky-line);
+  color: var(--c-sky-fg);
+}
+.night .btn-secondary:hover,
+.night .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+/* The focus ring is white on Night. */
+.night :focus-visible {
+  outline-color: #ffffff !important;
+}
+
+/* ------------------------------------------------- the constellation (sec. 9) */
+/*
+ * The one motion moment: on lesson complete the line draws to the next star
+ * (500ms) and that star turns gold (200ms after). Once, never looped. Under
+ * reduced motion nothing here is declared, so the end state shows instantly.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .cst-draw {
+    stroke-dasharray: var(--cst-len);
+    stroke-dashoffset: var(--cst-len);
+    animation: cstDraw 500ms cubic-bezier(0.22, 0.61, 0.36, 1) 150ms forwards;
+  }
+  .cst-light {
+    opacity: 0;
+    animation: cstLight 200ms ease-out 650ms forwards;
+  }
+}
+@keyframes cstDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes cstLight {
+  to {
+    opacity: 1;
+  }
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+/* ------------------------------------------------------------------ controls */
+
+/*
+ * Buttons (DESIGN.md > Components). Four kinds, two sizes:
+ *   .btn-primary    the one main action on a view — solid Setu Teal
+ *   .btn-secondary  everything else (.btn-ghost is the older name; same button)
+ *   .btn-text       tertiary: no fill, no border, teal text
+ *   .btn-danger     destructive and irreversible
+ *   .btn-sm         compact size for dense rows (still 44px on touch screens)
+ * Height is 40px with a mouse and 44px on touch, so the compact look never
+ * costs a child a missed tap.
+ */
+.btn-primary,
+.btn-secondary,
+.btn-ghost,
+.btn-text,
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  position: relative;
+  border-radius: var(--radius-control);
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.003em;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-sm {
+  padding: 0.3125rem 0.75rem;
+  font-size: 0.8125rem;
+}
+/* Heights live in the components layer so a page's own min-h-* utility (many
+   buttons already carry min-h-11) still wins over them. */
+@layer components {
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost,
+  .btn-text,
+  .btn-danger {
+    min-height: 2.5rem;
+  }
+  .btn-sm {
+    min-height: 2rem;
+  }
+  @media (pointer: coarse) {
+    .btn-primary,
+    .btn-secondary,
+    .btn-ghost,
+    .btn-text,
+    .btn-danger,
+    .btn-sm {
+      min-height: 2.75rem;
+    }
+  }
+}
+
+.btn-primary {
+  color: #fff;
+  /* Solid, not a gradient: the teal is the brand, it does not need lighting. */
+  background: var(--c-royal-500);
+  border: 1px solid transparent;
+}
+.btn-primary:hover {
+  background: var(--c-royal-600);
+}
+/*
+ * A disabled primary is an inert SURFACE, not a faded button.
+ *
+ * This used to be opacity 0.4 on the purple gradient, which over a light page
+ * gives a washed lavender that reads as "this button is broken" rather than
+ * "choose an answer first" — and it still dominated the card, because a big
+ * pale-purple slab is still a big slab. Dropping the fill entirely says "not
+ * yet" without shouting.
+ */
+.btn-primary:disabled {
+  cursor: not-allowed;
+  filter: none;
+  opacity: 1;
+  background: var(--c-sunken);
+  color: var(--c-muted-2);
+  border-color: var(--hairline);
+  box-shadow: none;
+}
+
+.btn-secondary,
+.btn-ghost {
+  font-weight: 500;
+  color: var(--c-fg-soft);
+  background: var(--c-surface);
+  border: 1px solid var(--hairline-strong);
+}
+.btn-secondary:hover,
+.btn-ghost:hover {
+  background: var(--c-faint-3);
+  color: var(--c-fg);
+}
+
+.btn-text {
+  font-weight: 500;
+  color: var(--c-royal-300);
+  background: transparent;
+  border: 1px solid transparent;
+  padding-inline: 0.625rem;
+}
+.btn-text:hover {
+  background: color-mix(in srgb, var(--c-royal-500) 9%, transparent);
+}
+
+.btn-danger {
+  color: #fff;
+  /* coral-300 is the darker error shade in light (white on it: 6.1:1); in dark
+     the fill is fixed so white text still holds 4.5:1. */
+  background: var(--c-coral-300);
+  border: 1px solid transparent;
+}
+:root[data-theme="dark"] .btn-danger {
+  background: #c62f36;
+}
+.btn-danger:hover {
+  filter: brightness(0.94);
+}
+
+.btn-secondary:disabled,
+.btn-ghost:disabled,
+.btn-text:disabled,
+.btn-danger:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* One visible focus style for everything keyboard-reachable. */
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.btn-ghost:focus-visible,
+.btn-text:focus-visible,
+.btn-danger:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--c-royal-500);
+  outline-offset: 2px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-chip);
+  padding: 0.1875rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--c-muted);
+  background: var(--c-surface);
+  border: 1px solid var(--hairline-strong);
+}
+
+/* A chip that does something (a back link, a mode toggle, a language pick) is a
+   tap target: 44px tall on touch screens (DESIGN.md v2 > Touch and pointer), so a
+   child's thumb never misses it. Labels that are only labels stay compact. */
+@layer components {
+  @media (pointer: coarse) {
+    a.chip,
+    button.chip {
+      min-height: 2.75rem;
+    }
+  }
+}
+
+/* Text sitting ON a solid accent fill. `text-white` is theme-relative now — it means
+   "strongest foreground", which is near-black on the light theme and therefore
+   unreadable on a teal chip. This is the literal white those few places need. */
+.on-accent {
+  color: #fff;
+}
+
+/* Wordmark only. Body text never gets a gradient. */
+.text-gradient {
+  background: linear-gradient(180deg, var(--c-royal-500), var(--c-royal-600));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:root[data-theme="dark"] .text-gradient {
+  background: linear-gradient(180deg, var(--c-royal-200), var(--c-royal-400));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Form controls inherit the theme instead of staying browser-default. */
+input,
+select,
+textarea {
+  color: var(--c-fg);
+}
+/* iOS zooms the whole page into any field under 16px. On touch screens fields
+   never go below 16px, whatever utility they carry. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: max(1rem, 1em);
+  }
+}
+::placeholder {
+  color: var(--c-muted-3);
+}
+
+/* ------------------------------------------------------------------ feedback */
+
+.glow-correct {
+  animation: glowCorrect 0.9s ease;
+}
+@keyframes glowCorrect {
+  0% { box-shadow: 0 0 0 rgba(16, 185, 129, 0); }
+  35% { box-shadow: 0 0 42px rgba(16, 185, 129, 0.45); }
+  100% { box-shadow: 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.shake-wrong {
+  animation: shakeWrong 0.45s ease;
+}
+@keyframes shakeWrong {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow-correct,
+  .shake-wrong {
+    animation: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+  background-clip: content-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--c-royal-500) 30%, transparent);
+}
+
+/* ------------------------------------------------------ component stylesheets */
+/*
+ * These used to live in inline <style> tags inside the components that need them.
+ * React 19 hoists <style> into <head>, which changes the DOM shape relative to the
+ * server HTML and threw a hydration error on every page — the loading skeleton in
+ * particular renders on every route. CSS belongs here regardless.
+ */
+
+/* Loading skeleton — one sweep across the whole page rather than per-element
+   pulses, because twenty independently pulsing boxes read as broken. */
+.setu-skeleton {
+  position: relative;
+  overflow: hidden;
+}
+.setu-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 20%,
+    color-mix(in srgb, var(--c-fg) 4%, transparent) 45%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  animation: setuSweep 1.6s ease-in-out infinite;
+}
+@keyframes setuSweep {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* Confetti, for a finished lesson. */
+@keyframes setu-confetti {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(108vh) rotate(720deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .setu-skeleton::after {
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------- printables */
+.setu-print-head {
+  border-color: var(--hairline);
+}
+/* Screen shows the app; only paper needs the footer and the watermark. */
+.setu-print-foot {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body * {
+    visibility: hidden !important;
+  }
+  #setu-print-sheet,
+  #setu-print-sheet * {
+    visibility: visible !important;
+  }
+  #setu-print-sheet {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+  .setu-print-foot {
+    display: flex !important;
+    color: #555 !important;
+  }
+  .setu-print-head,
+  .setu-print-foot {
+    border-color: #111 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  /* Repeating wordmark on the diagonal: light enough to read through, dark enough
+     that a photocopy still carries it. */
+  .setu-watermark {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    opacity: 0.07;
+    background-image: repeating-linear-gradient(
+      -30deg,
+      transparent 0 120px,
+      rgba(0, 0, 0, 0.9) 120px 122px,
+      transparent 122px 240px
+    );
+  }
+  .setu-watermark::after {
+    content: "SETU  SETU  SETU  SETU  SETU  SETU  SETU  SETU  SETU  SETU  SETU  SETU";
+    position: absolute;
+    inset: -30%;
+    transform: rotate(-30deg);
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: 0.32em;
+    line-height: 3.1;
+    color: #000;
+    opacity: 0.55;
+    word-spacing: 1.2em;
+    overflow: hidden;
+  }
+}
+
+
+/* ==========================================================================
+   MOTION — the part that makes Setu feel alive rather than merely rendered
+   ==========================================================================
+   Three rules everything here obeys:
+   1. Animate transform and opacity only. Those are the two properties the
+      compositor can handle without asking the main thread to lay out or paint
+      again, which is the difference between 60fps and 20fps on the mid-range
+      Android phones most students use.
+   2. Nothing loops fast. Ambient motion runs on 40-90 second cycles, slow
+      enough to read as "alive" and never as "look at me" while a child reads.
+   3. Every single effect is switched off by prefers-reduced-motion, at the
+      bottom of this file. Motion is decoration; the product works without it.
+   ========================================================================== */
+
+/* ------------------------------------------------------------------ aurora */
+/*
+ * The washes behind the glass used to be static, which is why panels looked
+ * like they were floating over a photograph rather than over a room. Each wash
+ * now drifts on its own long loop, so the light a panel samples changes as you
+ * sit there — the same trick a lava lamp uses, at a hundredth of the speed.
+ *
+ * Three separate layers rather than three gradients on one layer: a layer can
+ * be promoted and moved by the compositor, whereas re-drawing three gradients
+ * inside one box is a full-viewport repaint every frame.
+ */
+.aurora {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.aurora span {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  will-change: transform;
+  /* Each blob is bigger than its slot so it can drift without showing an edge. */
+  width: 65rem;
+  height: 45rem;
+  filter: blur(0.5px);
+}
+.aurora span:nth-child(1) {
+  top: -18rem;
+  left: -14rem;
+  background: radial-gradient(closest-side, var(--wash-a), transparent 70%);
+  animation: auroraA 64s ease-in-out infinite alternate;
+}
+.aurora span:nth-child(2) {
+  top: -10rem;
+  right: -18rem;
+  background: radial-gradient(closest-side, var(--wash-b), transparent 70%);
+  animation: auroraB 78s ease-in-out infinite alternate;
+}
+.aurora span:nth-child(3) {
+  bottom: -24rem;
+  left: 30%;
+  background: radial-gradient(closest-side, var(--wash-c), transparent 70%);
+  animation: auroraC 88s ease-in-out infinite alternate;
+}
+@keyframes auroraA {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to   { transform: translate3d(14vw, 8vh, 0) scale(1.18); }
+}
+@keyframes auroraB {
+  from { transform: translate3d(0, 0, 0) scale(1.1); }
+  to   { transform: translate3d(-16vw, 12vh, 0) scale(0.92); }
+}
+@keyframes auroraC {
+  from { transform: translate3d(0, 0, 0) scale(0.95); }
+  to   { transform: translate3d(-10vw, -10vh, 0) scale(1.2); }
+}
+
+/* --------------------------------------------------- scroll progress thread */
+/*
+ * A hairline at the very top that fills as you read. Pure CSS scroll-driven
+ * animation: it runs on the compositor with no scroll listener and no React
+ * state, so it costs nothing. Browsers without animation-timeline simply never
+ * start the animation, leaving scaleX(0) — an invisible element, not a broken
+ * one, which is exactly the fallback we want.
+ */
+.scroll-thread {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 60;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: var(--c-royal-500);
+  pointer-events: none;
+}
+@supports (animation-timeline: scroll()) {
+  .scroll-thread {
+    animation: threadGrow linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+@keyframes threadGrow {
+  to { transform: scaleX(1); }
+}
+
+/* --------------------------------------------------------- heading reveal */
+/*
+ * Page titles wipe up from behind their own baseline. The clip is on a wrapper
+ * so the glyph itself is never scaled — scaled text renders blurry mid-flight
+ * on non-retina screens, which is the usual giveaway of an animated heading.
+ */
+.reveal-text {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  /* The clip would otherwise slice the descenders off g, y and p. Pad the box
+     out and pull the same amount back off the layout so nothing shifts. */
+  padding-bottom: 0.16em;
+  margin-bottom: -0.16em;
+}
+.reveal-text > * {
+  display: inline-block;
+  animation: revealUp 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes revealUp {
+  from { transform: translateY(105%); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+/* --------------------------------------------------------- reduced motion */
+/*
+ * Everything above is decoration. A student who asks their OS for less motion
+ * gets a completely static page — not a faster version of the same movement,
+ * which is what actually triggers vestibular symptoms.
+ */
+@media (prefers-reduced-motion: reduce) {
+  .aurora span,
+  .scroll-thread,
+  .reveal-text > * {
+    animation: none !important;
+  }
+  .reveal-text > * {
+    transform: none;
+    opacity: 1;
+  }
+  .scroll-thread {
+    display: none;
+  }
+}
+
+/* ============================================================================
+   Lesson media (src/components/interactive, lesson-player/media.tsx)
+   ========================================================================== */
+
+/*
+ * Setu diagrams are inline SVG drawn with these class names only (the validator
+ * allows no colours of their own), so one diagram reads in both themes.
+ */
+.setu-svg svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.setu-svg text {
+  font-family: var(--font-sans);
+  fill: var(--c-text);
+}
+.setu-svg .ink {
+  fill: var(--c-fg);
+}
+.setu-svg .muted {
+  fill: var(--c-muted);
+}
+.setu-svg .line {
+  fill: none;
+  stroke: var(--c-muted);
+  stroke-width: 2;
+}
+.setu-svg .frame {
+  fill: var(--c-sunken);
+  stroke: var(--hairline-strong);
+  stroke-width: 1.5;
+}
+.setu-svg .a1 {
+  fill: color-mix(in srgb, var(--c-royal-500) 28%, transparent);
+  stroke: var(--c-royal-400);
+  stroke-width: 2;
+}
+.setu-svg .a2 {
+  fill: color-mix(in srgb, var(--c-mint-400) 28%, transparent);
+  stroke: var(--c-mint-400);
+  stroke-width: 2;
+}
+.setu-svg .a3 {
+  fill: color-mix(in srgb, var(--c-gold-400) 30%, transparent);
+  stroke: var(--c-gold-400);
+  stroke-width: 2;
+}
+.setu-svg .a4 {
+  fill: color-mix(in srgb, var(--c-electric-500) 28%, transparent);
+  stroke: var(--c-electric-500);
+  stroke-width: 2;
+}
+
+/*
+ * The number line's marker: a native range input with an invisible track laid
+ * over the drawn line, so its thumb is the dot. 28px thumb; the tick layer is
+ * inset 14px so tick k sits under the thumb's centre.
+ */
+.nl-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.nl-range:disabled {
+  cursor: default;
+}
+.nl-range::-webkit-slider-runnable-track {
+  height: 44px;
+  background: transparent;
+}
+.nl-range::-moz-range-track {
+  height: 44px;
+  background: transparent;
+}
+.nl-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: 8px;
+  border-radius: 9999px;
+  background: var(--c-royal-500);
+  border: 3px solid var(--c-surface);
+  box-shadow: 0 0 0 2px var(--c-royal-400);
+}
+.nl-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--c-royal-500);
+  border: 3px solid var(--c-surface);
+  box-shadow: 0 0 0 2px var(--c-royal-400);
+}
+.nl-range[data-unplaced="true"]::-webkit-slider-thumb {
+  opacity: 0.45;
+}
+.nl-range[data-unplaced="true"]::-moz-range-thumb {
+  opacity: 0.45;
+}
+.nl-range[data-state="right"]::-webkit-slider-thumb {
+  background: var(--c-mint-400);
+  box-shadow: 0 0 0 2px var(--c-mint-400);
+}
+.nl-range[data-state="right"]::-moz-range-thumb {
+  background: var(--c-mint-400);
+  box-shadow: 0 0 0 2px var(--c-mint-400);
+}
+.nl-range:focus-visible {
+  outline: 2px solid var(--c-royal-500);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+/* ==========================================================================
+   FORMS, v2 (DESIGN.md > Inputs). Used by login, signup, forgot and reset,
+   and free for any form in the app.
+     .field   a text input or select: Card fill, strong hairline, 10px, 44px
+     .pick    a selectable chip (aria-pressed drives the look, plus a check icon
+              in the markup, so the state never rests on colour alone)
+     .option  a selectable row (role cards, goals, the "I've used Setu" box)
+   ========================================================================== */
+.field {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.625rem 0.875rem;
+  background: var(--c-surface);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-control);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--c-fg);
+  transition: border-color 0.15s ease;
+}
+.field:hover {
+  border-color: color-mix(in srgb, var(--c-fg) 30%, transparent);
+}
+.field:focus-visible {
+  border-color: var(--c-royal-500);
+}
+.field[aria-invalid="true"] {
+  border-color: var(--c-coral-400);
+}
+
+.pick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--hairline-strong);
+  background: var(--c-surface);
+  color: var(--c-text);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.pick:hover {
+  border-color: color-mix(in srgb, var(--c-royal-500) 45%, var(--hairline-strong));
+}
+.pick[aria-pressed="true"] {
+  border-color: var(--c-royal-500);
+  background: color-mix(in srgb, var(--c-royal-500) 10%, var(--c-surface));
+  color: var(--c-fg);
+  box-shadow: inset 0 0 0 1px var(--c-royal-500);
+}
+
+.option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0.75rem 0.875rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--hairline-strong);
+  background: var(--c-surface);
+  color: var(--c-text);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.option:hover {
+  border-color: color-mix(in srgb, var(--c-royal-500) 45%, var(--hairline-strong));
+}
+.option[aria-pressed="true"],
+.option[aria-checked="true"] {
+  border-color: var(--c-royal-500);
+  background: color-mix(in srgb, var(--c-royal-500) 8%, var(--c-surface));
+  box-shadow: inset 0 0 0 1px var(--c-royal-500);
+}
+
+/* ---------- Reading comfort (src/lib/reading-comfort.ts) ----------
+   Offered to every child; set from Settings or the lesson toolbar. The root font
+   scales so every rem-based size grows together, like the phone's own text size. */
+html {
+  font-size: calc(100% * var(--rc-scale, 1));
+}
+html:not([data-rc-spacing="normal"]) main,
+html:not([data-rc-spacing="normal"]) .rc-text {
+  letter-spacing: var(--rc-letter, 0);
+  word-spacing: var(--rc-word, 0);
+}
+/* Devanagari conjuncts break when letters are spaced apart: words only. */
+html[lang="hi"] main,
+html[lang="hi"] .rc-text {
+  letter-spacing: 0 !important;
+}
+html:not([data-rc-spacing="normal"]) .t-read,
+html:not([data-rc-spacing="normal"]) .rc-text {
+  line-height: var(--rc-line, 1.65);
+}
+/* Shorter chunks: one sentence per line, with room between. */
+.rc-chunk {
+  display: inline;
+}
+html[data-rc-chunks="1"] .rc-chunk {
+  display: block;
+  margin-bottom: 0.7em;
+}
+/* Read-aloud: the word being spoken. */
+mark.rc-word {
+  background: color-mix(in srgb, var(--c-royal-500) 22%, transparent);
+  color: inherit;
+  border-radius: 0.2em;
+  padding: 0 0.1em;
+}
+/* Line-focus ruler: a clear band, everything else dimmed. Never blocks a tap. */
+.rc-ruler {
+  --rc-band: calc(3.2em * var(--rc-scale, 1));
+}
+.rc-ruler-dim {
+  background: color-mix(in srgb, var(--c-bg) 62%, transparent);
+}
+.rc-ruler-band {
+  border-top: 2px solid color-mix(in srgb, var(--c-royal-500) 55%, transparent);
+  border-bottom: 2px solid color-mix(in srgb, var(--c-royal-500) 55%, transparent);
+}
