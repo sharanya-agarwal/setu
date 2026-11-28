@@ -1,0 +1,502 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Make a guess: roughly how many atoms are there in **one glass of water**?",
+      "options": [
+        "About a thousand",
+        "About a billion",
+        "More than the number of stars in the observable universe"
+      ],
+      "answer": 2,
+      "reveal": "A single glass holds more atoms than there are stars in the whole observable universe. Atoms are so small that even a billion of them would be far too few to see.",
+      "explain": "Numbers this huge are impossible to count one by one, so chemists need a smarter way to count. The next card shows it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Atoms are unimaginably small — a single glass of water holds more atoms than there are stars in the observable universe. Chemists cannot count them one by one, so they count in a fixed 'bundle' called the **mole**, exactly as we count eggs in dozens."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "One mole is defined as **6.022 × 10²³ particles** — a value called **Avogadro's number** (Nₐ). Those particles might be atoms, molecules or ions, so you must always say *a mole of what*. Just as a dozen always means 12 whether of eggs or oranges, a mole always means 6.022 × 10²³ whether of carbon atoms or water molecules."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Priya writes: \"I have **1 mole of oxygen molecules, O₂**.\" How many oxygen **atoms** does she have?",
+      "options": [
+        "6.022 × 10²³ atoms",
+        "2 × 6.022 × 10²³ atoms",
+        "2 atoms",
+        "6.022 × 10²³ ÷ 2 atoms"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the number of O₂ **molecules**. Each molecule is made of 2 atoms, so there are twice as many atoms.",
+        null,
+        "One O₂ molecule has 2 atoms, but a mole is 6.022 × 10²³ molecules, not just one.",
+        "Each molecule has 2 atoms, so the atom count goes up, not down."
+      ],
+      "explain": "1 mole of O₂ is 6.022 × 10²³ molecules, and each molecule has 2 atoms, so there are **2 × 6.022 × 10²³** atoms (that is 2 moles of O atoms). This is why you must always say *a mole of what*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The chemist's dozen",
+      "body": "Think of the mole as a **chemist's dozen**. A dozen is always 12; a mole is always **6.022 × 10²³**. Say it as a rhythm: *six-oh-two-two, times ten to the twenty-three*. Then ask: a mole of **what**? Atoms, molecules or ions."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/mole-concept/amedeo-avogadro.jpg",
+        "width": 500,
+        "height": 605,
+        "alt": "A black-and-white drawn portrait of Amedeo Avogadro, a man with wavy dark hair and side whiskers, wearing a high-collared coat.",
+        "caption": "Amedeo Avogadro (1776-1856), the Italian scientist whose name was given to the number of particles in one mole.",
+        "credit": {
+          "title": "File:Avogadro Amedeo.jpg",
+          "author": "From a drawing by C. Sentier, executed in Torino at Litografia Doyen in 1856.",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avogadro_Amedeo.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of Amedeo Avogadro. The number named after him, Nₐ, tells you what?",
+      "options": [
+        "The mass of one atom in grams",
+        "How many particles are in one mole",
+        "How many atoms are in one molecule",
+        "How many moles fit in one gram"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Avogadro's number is a **count**, not a mass. It has no grams in it.",
+        null,
+        "That depends on the molecule (water has 3 atoms, O₂ has 2). Avogadro's number is the same for every substance.",
+        "Moles per gram changes from substance to substance. Avogadro's number never changes."
+      ],
+      "explain": "Avogadro's number, **6.022 × 10²³**, is how many particles make up one mole of anything."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "_Su9Fij7TMQ",
+        "title": "The mole and Avogadro's number | Moles and molar mass | High school chemistry | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 221,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "_Su9Fij7TMQ",
+          "title": "The mole and Avogadro's number | Moles and molar mass | High school chemistry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what one mole counts, the size of Avogadro's number, and how a mole of particles links to grams."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video counts particles in moles. How many atoms are in **3 moles** of carbon?",
+      "options": [
+        "3 atoms",
+        "6.022 × 10²³ atoms",
+        "1.8066 × 10²⁴ atoms",
+        "2.007 × 10²³ atoms"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "3 is the number of moles, not atoms. Each mole holds 6.022 × 10²³ atoms.",
+        "That is just 1 mole. You have 3 of them.",
+        null,
+        "That divides by 3. More moles means more atoms, so multiply."
+      ],
+      "explain": "3 × 6.022 × 10²³ = 18.066 × 10²³ = **1.8066 × 10²⁴** atoms. Moles to particles: multiply by Avogadro's number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The mole is the bridge between the invisible world of atoms and the measurable world of grams on a balance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The genius of the mole is its link to mass. The **molar mass** of a substance is the mass of one mole of it, in grams, and it is numerically equal to the relative atomic or molecular mass. So one mole of carbon (atomic mass 12) weighs **12 g**, and one mole of water, H₂O (2×1 + 16 = 18), weighs **18 g**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Ammonia, NH₃, is used to make fertiliser. Using N = 14 and H = 1, its molar mass is ___ g/mol.",
+      "accepted": [
+        "17"
+      ],
+      "explain": "One N (14) plus three H (3 × 1 = 3) gives 14 + 3 = **17 g/mol**. So one mole of ammonia weighs 17 g."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The central formula is:\n\n`number of moles = mass ÷ molar mass`\n\nSo 36 g of water is 36 ÷ 18 = 2 moles. This one relationship lets you weigh out an exact number of particles without ever seeing them — the practical heart of all quantitative chemistry."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/mole-concept/analytical-balance.jpg",
+        "width": 960,
+        "height": 1280,
+        "alt": "A laboratory analytical balance: a white box with glass sides around a round metal weighing pan, and a green display reading 0.0000 g.",
+        "caption": "An analytical balance in a laboratory. It weighs to a ten-thousandth of a gram, so chemists can weigh out an exact number of moles.",
+        "credit": {
+          "title": "File:Analytical balance mettler ae-260.jpg",
+          "author": "US DEA",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Analytical_balance_mettler_ae-260.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: Ananya puts a beaker of water on a balance like this one, and the water weighs **54 g**. Water's molar mass is 18 g/mol. How many moles of water is that?",
+      "options": [
+        "972 moles",
+        "0.33 moles",
+        "3 moles",
+        "36 moles"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That multiplies 54 by 18. Moles = mass **÷** molar mass.",
+        "That divides 18 by 54, the wrong way round. Put the mass on top: 54 ÷ 18.",
+        null,
+        "That subtracts 18 from 54. Moles come from dividing: 54 ÷ 18."
+      ],
+      "explain": "moles = mass ÷ molar mass = 54 ÷ 18 = **3 moles**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Let the units decide",
+      "body": "Not sure whether to multiply or divide? Write the units: **g ÷ g/mol = mol**. The grams cancel and moles are left. If you multiply instead you get g²/mol, which is nonsense, so you know it is wrong."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Same moles, different masses",
+      "instructions": "Drag the slider to choose how many moles of each substance you weigh out. Watch how many grams each pile needs.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Moles of each",
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Carbon, C (12 g/mol)",
+            "per": 12
+          },
+          {
+            "label": "Water, H₂O (18 g/mol)",
+            "per": 18
+          },
+          {
+            "label": "Carbon dioxide, CO₂ (44 g/mol)",
+            "per": 44
+          }
+        ],
+        "unit": "g",
+        "readout": "{x} mol of each: **{0} g** of carbon, **{1} g** of water and **{2} g** of carbon dioxide."
+      },
+      "challenge": {
+        "scenario": "In the chemistry lab, a beaker holds 63 g of water. Your teacher asks for a pile of carbon with exactly as many atoms as the water has molecules.",
+        "target": {
+          "x": 3.5
+        },
+        "ask": {
+          "prompt": "Use the slider to match 63 g of water. How many grams of carbon do you weigh out?",
+          "answer": 42,
+          "unit": "g",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Moles slider and watch the water bar. Stop when it shows 63 g, then read the carbon bar.",
+          "Same number of particles means the same number of moles. Find the moles of water, then use 12 g per mole of carbon."
+        ],
+        "explain": "63 g ÷ 18 g/mol = 3.5 mol of water. The same 3.5 mol of carbon weighs 3.5 × 12 = **42 g**.",
+        "hi": {
+          "scenario": "रसायन प्रयोगशाला में एक बीकर में 63 g पानी है। आपके शिक्षक कार्बन का ऐसा ढेर माँगते हैं जिसमें उतने ही परमाणु हों जितने पानी में अणु हैं।",
+          "prompt": "स्लाइडर से 63 g पानी तक पहुँचिए। आप कितने ग्राम कार्बन तौलेंगे?",
+          "unit": "g",
+          "hints": [
+            "Moles स्लाइडर को खिसकाइए और पानी वाली पट्टी देखिए। जब वह 63 g दिखाए, तब रुकिए और कार्बन वाली पट्टी पढ़िए।",
+            "कणों की संख्या बराबर यानी मोल बराबर। पानी के मोल निकालिए, फिर कार्बन के 12 g प्रति मोल से गुणा कीजिए।"
+          ],
+          "explain": "63 g ÷ 18 g/mol = 3.5 mol पानी। उतना ही 3.5 mol कार्बन 3.5 × 12 = **42 g** का होता है।"
+        }
+      },
+      "question": {
+        "prompt": "Set the slider to 2 moles. The water pile weighs 36 g and the carbon pile only 24 g. Which pile has more particles in it?",
+        "options": [
+          "The water, because it is heavier",
+          "The carbon, because its particles are smaller",
+          "Both have the same number of particles"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "More grams does not mean more particles. Each water molecule is simply heavier than a carbon atom.",
+          "The size of the particles changes the mass, not the count. Both piles are 2 moles.",
+          null
+        ],
+        "explain": "Both piles are 2 moles, so both hold 2 × 6.022 × 10²³ particles. The masses differ only because a water molecule (18) is heavier than a carbon atom (12). Equal moles means equal numbers of particles."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Three quantities connect through the mole, and you move between them in steps:"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "• **Mass ↔ moles:** divide by molar mass (or multiply to go back). 44 g of CO₂ (molar mass 44) = 1 mole.\n• **Moles ↔ particles:** multiply by Avogadro's number (or divide to go back). 2 moles of atoms = 2 × 6.022 × 10²³ = 1.2044 × 10²⁴ atoms."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Multiply or divide?",
+      "instructions": "Each card is one move between mass, moles and particles. Tap each into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "multiply",
+            "label": "Multiply"
+          },
+          {
+            "id": "divide",
+            "label": "Divide"
+          }
+        ],
+        "items": [
+          {
+            "text": "Grams to moles",
+            "group": "divide"
+          },
+          {
+            "text": "Moles to grams",
+            "group": "multiply"
+          },
+          {
+            "text": "Moles to number of particles",
+            "group": "multiply"
+          },
+          {
+            "text": "Number of particles to moles",
+            "group": "divide"
+          },
+          {
+            "text": "36 g of water into moles",
+            "group": "divide"
+          },
+          {
+            "text": "0.25 mol of atoms into a number of atoms",
+            "group": "multiply"
+          }
+        ]
+      },
+      "explain": "Going **towards moles** you divide (by molar mass from grams, by Avogadro's number from particles). Going **away from moles** you multiply. So 36 g of water is 36 ÷ 18 = 2 mol, and 0.25 mol of atoms is 0.25 × 6.022 × 10²³ atoms."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "How many molecules are in **9 g of water** (molar mass 18 g/mol)? What's the first step?",
+      "options": [
+        "Multiply 9 by 6.022 × 10²³",
+        "Divide 9 by 18 to get moles",
+        "Multiply 9 by 18"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "9 is grams, not moles. Avogadro's number counts particles per **mole**, so turn the grams into moles first.",
+        null,
+        "Multiplying grams by molar mass gives no useful quantity. Grams to moles means dividing by the molar mass."
+      ],
+      "reveal": "So to find how many molecules are in 9 g of water: moles = 9 ÷ 18 = 0.5 mol,",
+      "explain": "Grams first become moles: 9 ÷ 18 = **0.5 mol**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We have 0.5 mol of water. What's the next step to get the number of molecules?",
+      "options": [
+        "Divide 0.5 by 6.022 × 10²³",
+        "Multiply 0.5 by 18",
+        "Multiply 0.5 by 6.022 × 10²³"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Dividing would give a tiny number. Half a mole is still billions of billions of molecules, so multiply.",
+        "That takes you back to the 9 g you started with. You want particles, not grams.",
+        null
+      ],
+      "reveal": "then molecules = 0.5 × 6.022 × 10²³ = 3.011 × 10²³.",
+      "explain": "Moles to particles: multiply by Avogadro's number. 0.5 × 6.022 × 10²³ = **3.011 × 10²³** molecules."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Always route through **moles in the middle** — it is the hub that connects grams to numbers of particles."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the working in order: how many molecules are in **88 g of CO₂** (molar mass 44 g/mol)?",
+      "items": [
+        "Write down the mass: 88 g of CO₂",
+        "Divide by the molar mass: 88 ÷ 44 = 2 mol",
+        "Multiply by Avogadro's number: 2 × 6.022 × 10²³",
+        "Answer: 1.2044 × 10²⁴ molecules"
+      ],
+      "explain": "Grams, then moles, then particles: 88 ÷ 44 = 2 mol, and 2 × 6.022 × 10²³ = **1.2044 × 10²⁴** molecules. Moles sit in the middle every time."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Grams, moles, particles",
+      "body": "Picture three stations in a row: **grams | moles | particles**. Moles is the middle station. Moving towards the middle, divide (by molar mass or by Nₐ). Moving away from the middle, multiply. You never jump straight from grams to particles."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A small piece of sodium contains 3.011 × 10²³ atoms. How many moles of sodium is that? ___ mol",
+      "accepted": [
+        "0.5",
+        "1/2"
+      ],
+      "explain": "Particles to moles: divide by Avogadro's number. 3.011 × 10²³ ÷ 6.022 × 10²³ = **0.5 mol**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A balanced chemical equation is really a recipe *in moles*. In `2H₂ + O₂ → 2H₂O`, the coefficients tell you that **2 moles of hydrogen react with 1 mole of oxygen to give 2 moles of water** — the ratio 2 : 1 : 2."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Fertiliser factories make ammonia by `N₂ + 3H₂ → 2NH₃`. How many moles of H₂ are needed for **2 moles of N₂**?",
+      "options": [
+        "3 moles",
+        "6 moles",
+        "2 moles",
+        "4 moles"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "3 moles of H₂ go with **1** mole of N₂. You have 2 moles of N₂, so double it.",
+        null,
+        "That assumes a 1 : 1 ratio. The coefficients say 1 N₂ : 3 H₂.",
+        "4 moles would make the same amount of NH₃ as moles of H₂. Use the ratio 1 N₂ : 3 H₂ instead."
+      ],
+      "explain": "The ratio is 1 N₂ : 3 H₂, so 2 moles of N₂ need 2 × 3 = **6 moles** of H₂ (and make 4 moles of NH₃)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "These mole ratios let you predict how much product you get, or how much reactant you need. If you have 4 moles of H₂, you need 2 moles of O₂ and make 4 moles of H₂O. This is called **stoichiometry**, and it is why balancing equations matters: the numbers are not decoration, they are the exact proportions the reaction demands."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Moles, not grams",
+      "body": "The big numbers in front (coefficients) are **moles**. The small numbers at the bottom (subscripts, like the 2 in H₂O) count **atoms inside one molecule**. And a mole ratio is never a gram ratio: change moles to grams with the molar mass."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In `2H₂ + O₂ → 2H₂O`, the coefficients mean that 2 grams of hydrogen react with 1 gram of oxygen.",
+      "answer": false,
+      "why": "Coefficients are moles, not grams. 2 moles of H₂ weigh 2 × 2 = 4 g, and 1 mole of O₂ weighs 32 g. So 4 g of hydrogen reacts with 32 g of oxygen.",
+      "explain": "Read the coefficients as a recipe in **moles**. To get grams, multiply each by its molar mass."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The mole turns chemistry from guesswork into engineering. A **pharmaceutical company** making a drug must combine reactants in exact mole ratios so nothing is wasted and no dangerous excess remains. **Fertiliser** and **fuel** production, **baking** (the leavening reaction), and **airbags** (which inflate from a precisely measured reaction producing nitrogen gas) all depend on mole calculations."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A car airbag fills with nitrogen from the reaction `2NaN₃ → 2Na + 3N₂`. If **4 moles** of NaN₃ react, how many moles of N₂ gas are made?",
+      "options": [
+        "3 moles",
+        "4 moles",
+        "6 moles",
+        "12 moles"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "3 moles of N₂ come from **2** moles of NaN₃. You have 4 moles, twice as much.",
+        "That assumes a 1 : 1 ratio. The equation gives 2 NaN₃ : 3 N₂.",
+        null,
+        "That multiplies 4 by 3 but forgets the 2 in front of NaN₃. Every 2 moles of NaN₃ give 3 moles of N₂."
+      ],
+      "explain": "The ratio is 2 NaN₃ : 3 N₂. 4 moles is 2 × 2, so it makes 2 × 3 = **6 moles** of N₂. Too little gas and the bag stays flat; too much and it bursts, which is why the amount is measured in moles."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Even climate science counts CO₂ emissions in moles and tonnes converted through molar mass. Any time a reaction has to be scaled from a test tube to a factory, the mole concept is the mathematics that makes the scale-up reliable."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Ravi's experiment gives off **22 g of CO₂** (molar mass 44 g/mol). How many CO₂ molecules is that?",
+      "options": [
+        "3.011 × 10²³ molecules",
+        "0.5 molecules",
+        "1.2044 × 10²⁴ molecules",
+        "22 × 6.022 × 10²³ molecules"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "0.5 is the number of **moles**. Now multiply by Avogadro's number to count the molecules.",
+        "That is 2 moles' worth. 22 g is only half a mole of CO₂.",
+        "22 is grams, not moles. Turn grams into moles first: 22 ÷ 44."
+      ],
+      "explain": "Grams to moles: 22 ÷ 44 = 0.5 mol. Moles to molecules: 0.5 × 6.022 × 10²³ = **3.011 × 10²³** molecules."
+    }
+  ]
+}

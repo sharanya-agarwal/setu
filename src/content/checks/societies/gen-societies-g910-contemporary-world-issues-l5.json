@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**The global commons** are the resources no single state owns: the atmosphere, the high seas, Antarctica and outer space. They generate a characteristic failure.\n\n**The tragedy of the commons.** Where a resource is shared but its use is individual, each user gains the *full* benefit of using more while bearing only a *fraction* of the cost. Every user therefore has a private incentive to over-use, and the resource collapses even though everyone would prefer that it did not — overgrazed village pastures, collapsed fisheries, and the atmosphere as a free dump for carbon."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Twenty families graze goats on a shared village pasture. Why does each family have a reason to add more goats, even though the grass is running out?",
+      "options": [
+        "Each family gets all the benefit of an extra goat but shares the damage to the pasture with everyone",
+        "The village council pays families for each goat",
+        "Goats help the grass grow back faster"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nobody pays them. The reason lies in who gains and who pays the cost.",
+        "Too many goats overgraze the pasture; that is the problem."
+      ],
+      "explain": "Each user gains the **full** benefit of using more but bears only a **fraction** of the cost. So everyone over-uses, and the pasture collapses even though nobody wanted that: the **tragedy of the commons**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "CxC161GvMPc",
+        "duration": 298,
+        "title": "What is the tragedy of the commons? - Nicholas Amendolare",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "CxC161GvMPc",
+          "title": "What is the tragedy of the commons? - Nicholas Amendolare",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how one pattern of behaviour, first described by Garrett Hardin in 1968, links problems as different as overfishing, super germs and global warming."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video links overfishing and global warming to the same pattern. Which of these is NOT one of the global commons named in the lesson?",
+      "options": [
+        "The atmosphere",
+        "The high seas",
+        "A private farm in Haryana",
+        "Antarctica"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The atmosphere is shared by every country; it is a global commons.",
+        "The high seas belong to no single state; they are a global commons.",
+        null,
+        "No single state owns Antarctica; it is a global commons."
+      ],
+      "explain": "The **global commons** are resources no single state owns: the **atmosphere, the high seas, Antarctica and outer space**. A private farm has an owner."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The free-rider problem.** If other countries cut emissions, a country that does nothing still enjoys the cooler planet while keeping its cheap coal. Since every country can reason this way, cooperation is fragile without monitoring, reciprocity and reputational or financial consequences. (The political economist Elinor Ostrom won the Nobel Prize for showing that communities *can* escape the tragedy, through clear boundaries, local rule-making, monitoring and graduated sanctions — the principle behind India's Joint Forest Management.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Country X keeps burning cheap coal while its neighbours cut emissions, and still enjoys the cooler planet they pay for. What is X doing?",
+      "options": [
+        "Mitigating",
+        "Free-riding",
+        "Ratifying a treaty",
+        "Adapting"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Mitigation means cutting emissions, the opposite of what X is doing.",
+        null,
+        "Ratifying creates an obligation to act. X is avoiding acting.",
+        "Adaptation means coping with harm. X is enjoying others' effort for free."
+      ],
+      "explain": "A **free-rider** enjoys a benefit others pay for. Because every country can reason this way, cooperation needs **monitoring, reciprocity and consequences**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Ostrom's four fixes",
+      "body": "Elinor Ostrom showed communities can escape the tragedy. Remember **B-R-M-S**: clear **B**oundaries, local **R**ules, **M**onitoring, and **S**anctions that grow step by step. India's Joint Forest Management uses the same idea."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**The institutional architecture.**\n- **The United Nations (1945, 193 members).** Six principal organs, including the **General Assembly** (one state, one vote, non-binding resolutions) and the **Security Council** (15 members; the five permanent members — USA, UK, France, Russia, China — hold the **veto**, the single greatest source of paralysis and of demands for reform, which India supports)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l5/un-general-assembly-hall.jpg",
+        "width": 960,
+        "height": 595,
+        "alt": "A huge hall with rows of desks and chairs facing a stage. Behind the stage is a tall golden wall with the round United Nations emblem, a world map surrounded by olive branches. Two large screens hang on either side.",
+        "caption": "The United Nations General Assembly hall in New York, where every member state has a seat.",
+        "credit": {
+          "title": "File:UN General Assembly hall.jpg",
+          "author": "Patrick Gruban, cropped and downsampled by Pine",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:UN_General_Assembly_hall.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of the General Assembly hall. India and the tiny island state of Tuvalu each have a seat there. How do their votes compare?",
+      "options": [
+        "India's vote counts more, because it has more people",
+        "India has a veto, so it can block Tuvalu",
+        "Each has one vote, and the resolutions are not binding"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The General Assembly works on **one state, one vote**, whatever the population.",
+        "Only the five permanent members of the Security Council hold a veto, and India is not one of them.",
+        null
+      ],
+      "explain": "General Assembly: **one state, one vote**, non-binding resolutions. The **veto** belongs only to the five permanent members of the Security Council: USA, UK, France, Russia and China."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Specialised agencies:** **WHO** (health), **UNICEF** (children), **UNESCO** (education, science, heritage), **ILO** (labour), **FAO** (food), **UNEP** (environment), **UNHCR** (refugees), **UNDP** (development, publisher of the HDI)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Economic institutions:** the **IMF** (balance of payments and currency stability), the **World Bank** (development finance), the **WTO** (1995, successor to GATT; trade rules and dispute settlement). All three face criticism that voting power reflects economic weight rather than population.\n- **Regional and plurilateral bodies:** the **EU**, **ASEAN**, **SAARC**, the **African Union**, **BRICS**, the **G20** (India held the presidency in 2023; the New Delhi Declaration admitted the African Union as a permanent member)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "India and another country disagree about a trade rule on steel. Which institution settles trade disputes?",
+      "options": [
+        "The WHO",
+        "The IMF",
+        "UNESCO",
+        "The WTO"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The WHO deals with health.",
+        "The IMF deals with balance of payments and currency stability.",
+        "UNESCO deals with education, science and heritage.",
+        null
+      ],
+      "explain": "The **WTO** (1995, successor to GATT) sets trade rules and runs dispute settlement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "- **Non-state actors:** NGOs (Amnesty International, Greenpeace, Médecins Sans Frontières, the Red Cross), scientific bodies (the **IPCC**), multinational corporations, cities (C40), and citizen movements such as Fridays for Future.\n\n**Three treaties you must be able to compare.**\n- **Montreal Protocol, 1987** — phased out CFCs and other ozone-depleting substances. Universally ratified, legally binding, with a **Multilateral Fund** to help developing countries switch and trade restrictions on non-parties. The ozone layer is now recovering, with the Antarctic hole projected to close around mid-century. Widely called the most successful environmental treaty ever. Its **Kigali Amendment (2016)** extends it to HFCs, which are powerful greenhouse gases."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 6,
+      "body": "- **Kyoto Protocol, 1997** (in force 2005) — set **legally binding** emission cuts, but only for listed **Annex I** developed countries, with flexibility mechanisms such as emissions trading and the Clean Development Mechanism. Weakened when the USA never ratified and Canada withdrew, and it left the fastest-growing emitters unbound.\n- **Paris Agreement, 2015** (in force 2016) — **universal but bottom-up**. Every party submits a self-determined **Nationally Determined Contribution (NDC)**, revises it every five years under a ratchet mechanism, and reports transparently; a **Global Stocktake** every five years assesses collective progress. Binding on *process*, not on *outcome*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which treaty?",
+      "instructions": "Tap each feature into the treaty it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mon",
+            "label": "Montreal Protocol, 1987"
+          },
+          {
+            "id": "kyo",
+            "label": "Kyoto Protocol, 1997"
+          },
+          {
+            "id": "par",
+            "label": "Paris Agreement, 2015"
+          }
+        ],
+        "items": [
+          {
+            "text": "Phased out CFCs that destroy ozone",
+            "group": "mon"
+          },
+          {
+            "text": "A Multilateral Fund helps developing countries switch",
+            "group": "mon"
+          },
+          {
+            "text": "Binding cuts, but only for listed developed countries",
+            "group": "kyo"
+          },
+          {
+            "text": "Weakened when the USA never ratified it",
+            "group": "kyo"
+          },
+          {
+            "text": "Every party sets its own Nationally Determined Contribution",
+            "group": "par"
+          },
+          {
+            "text": "A Global Stocktake every five years",
+            "group": "par"
+          }
+        ]
+      },
+      "explain": "**Montreal**: CFCs, a Multilateral Fund, universally ratified. **Kyoto**: binding cuts for Annex I only; the USA never ratified. **Paris**: universal, bottom-up NDCs, a ratchet and a Global Stocktake."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 7,
+      "body": "**Common but differentiated responsibilities and respective capabilities (CBDR-RC)** is the principle, written into the UNFCCC in 1992, that all countries share responsibility for the climate but not equally — because historical emissions, per capita emissions and capacity to act differ. It underpins **climate finance**: the $100 billion a year pledge from developed countries (met only belatedly), the new collective goal of **$300 billion a year by 2035** agreed at COP29 (Baku, 2024), and the **Loss and Damage Fund** agreed at COP27 (Sharm el-Sheikh, 2022) and operationalised at COP28 (Dubai, 2023) for harms that adaptation cannot prevent."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which argument fits the principle of **common but differentiated responsibilities**?",
+      "options": [
+        "Every country must cut emissions by exactly the same percentage",
+        "Only rich countries need to do anything about climate change",
+        "All countries share responsibility, but those with higher historical emissions and more capacity should do more"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Equal cuts ignore the differences in history, emissions per person and capacity.",
+        "*Common* means every country shares responsibility.",
+        null
+      ],
+      "explain": "**Common** = everyone is responsible. **Differentiated** = not equally, because historical emissions, per capita emissions and capacity to act differ. It underpins **climate finance**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**The situation.** Four neighbouring countries share one fishing ground. If a country adds an extra trawler fleet, it earns **₹12 crore** more. But the extra fishing depletes the stock, imposing a cost of **₹4 crore on each of the four countries**, including the one that added the fleet."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Look at it from the country adding the fleet. What's the next step?",
+      "options": [
+        "Its gain minus its own share of the damage: 12 − 4",
+        "Its gain minus all the damage: 12 − 16",
+        "Its gain only: 12"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is the world's view. The country only feels its *own* share of the damage, ₹4 crore.",
+        "The country feels some of the damage too: its own ₹4 crore share."
+      ],
+      "reveal": "**Step 1 — the private calculation of the country that acts.**\n`Private gain = +12`\n`Its own share of the damage = −4`\n`Net for that country = 12 − 4 = +8 crore`\nAdding the fleet is clearly worth doing for that country alone.",
+      "explain": "Net for that country = 12 − 4 = **+8 crore**. On its own sums, adding the fleet pays."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now look at all four countries together. What's the next step?",
+      "options": [
+        "12 − 4",
+        "12 − (4 × 4)",
+        "12 × 4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That counts only one country's share of the damage. All four suffer ₹4 crore each.",
+        null,
+        "Only one fleet was added, so the gain is 12, not 48."
+      ],
+      "reveal": "**Step 2 — the social calculation for all four countries together.**\n`Total gain = +12`\n`Total damage = 4 countries × 4 crore = −16`\n`Net for the group = 12 − 16 = −4 crore`\nThe world is **₹4 crore worse off**.",
+      "explain": "Total damage = 4 × 4 = 16, so net for the group = 12 − 16 = **−4 crore**. Good for one, bad for all."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "What happens when all four countries reason the same way and each adds a fleet?",
+      "options": [
+        "Each country ends up +8 crore",
+        "Each country ends up 0",
+        "Each country ends up −4 crore"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "+8 was the sum when only one country added a fleet. Now each suffers damage from all four fleets.",
+        "0 is what happens if *nobody* adds a fleet.",
+        null
+      ],
+      "reveal": "**Step 3 — what happens when everyone reasons the same way.**\nEach of the four adds a fleet. Each earns +12 and suffers 4 × 4 = 16 in damage from the four fleets combined.\n`Net per country = 12 − 16 = −4 crore each`\n`Net for the group = −16 crore`\nEvery country is worse off than if none had acted — even though each acted rationally at every step. **That is the tragedy of the commons in numbers.**",
+      "explain": "Each earns 12 but suffers 4 × 4 = 16, so each is at **−4 crore**: worse off than if nobody had acted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Step 4 — how cooperation fixes it.** A binding, monitored agreement in which all four refrain leaves every country at 0 — better than −4 each. The obstacles are exactly the ones treaty negotiators face: verifying who is fishing, punishing defectors, and deciding how to share a catch quota when the four countries differ in size, wealth and past over-fishing (the CBDR argument in miniature)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Translating this to climate.** Read 'trawler fleet' as 'coal-fired power station', 'gain' as cheap electricity captured nationally, and 'damage' as warming shared globally. Emissions cause damage everywhere while the benefit is captured locally, which is why an economist would call greenhouse gases a **negative externality** and why the solution requires a treaty, a carbon price, or both."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Five countries share a fishing ground. One adds a fleet and gains ₹10 crore, but the damage costs each of the five countries ₹3 crore. Altogether, the group ends up ₹___ crore worse off.",
+      "accepted": [
+        "5",
+        "five"
+      ],
+      "explain": "Total damage = 5 × 3 = 15. Net for the group = 10 − 15 = **−5 crore**, even though the country that acted gains 10 − 3 = +7."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**A clear success: the Montreal Protocol.** Scientists identified stratospheric ozone loss in the 1970s and the Antarctic 'hole' in 1985; within two years governments had signed a phase-out treaty. Why did it work when climate treaties have struggled? The number of substances was small, substitutes were commercially available, industry could see a profitable transition, the science was unambiguous, a **Multilateral Fund** paid for developing countries to switch, and trade restrictions on non-parties removed the incentive to free-ride. The ozone layer is recovering — proof that global cooperation *can* deliver."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l5/ozone-hole-2024.jpg",
+        "width": 720,
+        "height": 740,
+        "alt": "A satellite map of the Earth seen from below the South Pole. Over Antarctica is a large red and orange patch where ozone is thinnest, surrounded by blue where there is more ozone. A colour key at the bottom runs from 100 to 500 Dobson units, with the ozone hole below 220.",
+        "caption": "NASA's map of the Antarctic ozone hole in 2024, shown in red and orange. Since the Montreal Protocol, the hole has been slowly healing.",
+        "credit": {
+          "title": "File:Ozone Hole Continues Healing in 2024 (153523).jpg",
+          "author": "NASA Earth Observatory image by Lauren Dauphin",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ozone_Hole_Continues_Healing_in_2024_(153523).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the map: the hole is still there but healing. Which reason helped the Montreal Protocol succeed where climate treaties have struggled?",
+      "options": [
+        "Only a few substances were involved and substitutes already existed",
+        "It had no rules at all, so everyone joined",
+        "Rich countries were exempt from it",
+        "The science was still very uncertain"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It was legally binding, with trade restrictions on countries that stayed out.",
+        "It was universally ratified; nobody was exempt.",
+        "The opposite: the science was unambiguous."
+      ],
+      "explain": "**Few substances, ready substitutes, a profitable transition for industry, clear science, a Multilateral Fund and trade restrictions** on non-parties. Climate change touches the whole economy, which is much harder."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**A mixed record: climate.** Kyoto bound only a subset of countries and lost the world's then-largest emitter. Paris achieved near-universal participation but at the price of self-set, unenforceable targets, and current NDCs still point to warming well above 1.5 °C. Climate finance has repeatedly arrived late and largely as loans rather than grants. Yet Paris also transformed expectations: net-zero pledges now cover most of world GDP, and the price of solar power has collapsed by around 90% in a decade."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Beyond climate.** The **WHO** coordinated smallpox eradication (certified 1980) — perhaps the greatest public health achievement in history — and, with COVAX, distributed over a billion COVID-19 vaccine doses, though far too slowly and unequally. The **WTO** has settled hundreds of trade disputes, but its Doha round stalled and its Appellate Body has been paralysed. **UNHCR** protects tens of millions of refugees on chronically underfunded budgets. **UN peacekeeping**, to which India is one of the largest troop contributors, has stabilised many conflicts and failed conspicuously in others."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The WHO's record shows global cooperation can achieve something huge, such as wiping out smallpox.",
+      "answer": true,
+      "why": "The WHO coordinated smallpox eradication, certified in 1980, perhaps the greatest public health achievement in history.",
+      "explain": "Cooperation **can** deliver: smallpox, the ozone layer. But COVAX was slow and unequal, and the WTO's Appellate Body is paralysed. Real records are mixed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**India's position.** India argues from **CBDR-RC**: it has about 17-18% of the world's people but a small share of cumulative historical emissions and per capita emissions far below the global average. At **COP26 (Glasgow, 2021)** it announced the **Panchamrit** pledges, including **net zero by 2070**, 500 GW of non-fossil capacity, and a 45% cut in the emissions intensity of GDP by 2030 against 2005 levels. It co-founded the **International Solar Alliance** with France, launched the **Coalition for Disaster Resilient Infrastructure**, promotes **Mission LiFE** (Lifestyle for Environment), and used its **G20 presidency in 2023** to push development finance reform and to secure permanent G20 membership for the African Union."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these was one of India's Panchamrit pledges at COP26 in Glasgow?",
+      "options": [
+        "Net zero by 2050",
+        "Net zero by 2070",
+        "Stopping all coal use by 2030",
+        "Leaving the Paris Agreement"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "2050 is a date many rich countries chose. India's is later.",
+        null,
+        "That was not a pledge. India pledged 500 GW of non-fossil capacity.",
+        "India remains in the Paris Agreement."
+      ],
+      "explain": "Panchamrit included **net zero by 2070**, **500 GW** of non-fossil capacity, and a **45%** cut in emissions intensity of GDP by 2030 against 2005 levels."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Structure.** For *evaluate* or *to what extent* questions, use four moves: **(1)** define the issue and why it needs collective action; **(2)** evidence that cooperation has worked; **(3)** evidence that it has failed; **(4)** a reasoned judgement with a criterion. A judgement such as *'cooperation succeeds where costs are concentrated, substitutes exist and compliance is verifiable — Montreal — and struggles where costs are diffuse and touch the core of the economy — Paris'* is worth far more than 'so, in conclusion, it is partly effective'."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Get names and years right.** These are cheap marks and cheap losses.\n- Stockholm **1972**; Montreal Protocol **1987**; Brundtland Report **1987**; IPCC founded **1988**; Rio Earth Summit and UNFCCC **1992**; Kyoto Protocol **1997**; MDGs **2000-2015**; SDGs and Paris Agreement **2015**; Kigali Amendment **2016**; Loss and Damage Fund agreed **2022**, operationalised **2023**."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put these in time order, earliest first.",
+      "items": [
+        "Stockholm Conference",
+        "Montreal Protocol",
+        "Kyoto Protocol",
+        "Paris Agreement",
+        "Loss and Damage Fund agreed"
+      ],
+      "explain": "Stockholm **1972** → Montreal **1987** → Kyoto **1997** → Paris **2015** → Loss and Damage Fund **2022**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Distinguish binding from non-binding.** *Signature* expresses intent; **ratification** creates legal obligation under domestic law. Agenda 21 and General Assembly resolutions are soft law; the Montreal Protocol is hard law; the Paris Agreement is binding on procedure but not on targets. Confusing these is the commonest error in the topic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A country signs a treaty but its parliament never ratifies it. What is its position?",
+      "options": [
+        "It has shown intent, but has no legal obligation yet",
+        "It is fully bound by every part of the treaty",
+        "It has broken international law"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Legal obligation comes with **ratification**, not signature.",
+        "Not ratifying is not breaking the law; it means the obligation never began."
+      ],
+      "explain": "**Signature** expresses intent; **ratification** creates the legal obligation. The USA signed Kyoto but never ratified it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Always credit non-state actors.** Scientists (the IPCC), NGOs, courts (climate litigation), cities, companies and youth movements shift what governments find politically possible. An answer that treats states as the only actors is incomplete."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "**Board notes.** CBSE covers global institutions and cooperation through Political Science (democracy, international organisations) and Economics (globalisation and the WTO). ICSE History and Civics devotes explicit sections to the **United Nations and its agencies** — organs, functions and specialised agencies are directly examinable. IGCSE Global Perspectives rewards multiple perspectives and a personal, evidenced viewpoint. IB MYP Individuals and Societies assesses this under Criterion D (critical thinking): use sources, weigh them, and take a position."
+    }
+  ]
+}

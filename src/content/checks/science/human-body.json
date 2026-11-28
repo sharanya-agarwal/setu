@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The food you eat is made of large, insoluble molecules that are far too big to pass into your blood. The job of the **digestive system** is to break this food down into small, soluble molecules that *can* be absorbed and carried to your cells."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "You eat a piece of roti. Why can't it pass straight from your mouth into your blood?",
+      "options": [
+        "Blood can only carry water",
+        "Its molecules are too large and insoluble to pass into the blood",
+        "It is still too hot",
+        "Roti has no nutrients in it"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Blood carries plenty besides water: digested food, oxygen and waste. The problem is the size of the food molecules.",
+        null,
+        "Temperature isn't the problem. Even cold food has to be broken down first.",
+        "Roti is full of nutrients. They are just locked in molecules that are too big."
+      ],
+      "explain": "Food is made of **large, insoluble molecules**, far too big to pass into the blood. Digestion breaks them into small, soluble molecules that can be absorbed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "This breakdown happens in two ways. *Mechanical* digestion physically crushes food — your teeth chew it and your stomach churns it. *Chemical* digestion uses **enzymes**, which are biological catalysts that speed up the breakdown of large molecules into small ones. Food follows a one-way route: mouth, oesophagus, stomach, and then the long **small intestine**, where the digested nutrients are absorbed."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Crushing or chemistry?",
+      "instructions": "Sort each one: is it mechanical digestion (physically crushing food) or chemical digestion (enzymes breaking big molecules into small ones)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mech",
+            "label": "Mechanical"
+          },
+          {
+            "id": "chem",
+            "label": "Chemical"
+          }
+        ],
+        "items": [
+          {
+            "text": "Back teeth grinding a mouthful of rice",
+            "group": "mech"
+          },
+          {
+            "text": "Biting a piece off a guava",
+            "group": "mech"
+          },
+          {
+            "text": "Stomach muscles churning food",
+            "group": "mech"
+          },
+          {
+            "text": "Enzymes breaking large food molecules into small ones",
+            "group": "chem"
+          },
+          {
+            "text": "A biological catalyst speeding up the breakdown of food",
+            "group": "chem"
+          }
+        ]
+      },
+      "explain": "Teeth and stomach muscles **physically crush** food: mechanical digestion. **Enzymes**, the body's biological catalysts, break large molecules into small ones: chemical digestion."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The one-way route",
+      "body": "**M**y **O**ld **S**cooter **S**tops: **M**outh, **O**esophagus, **S**tomach, **S**mall intestine. Food only ever travels this way, never backwards."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Follow the food",
+      "instructions": "Food enters at the top of this picture and follows its one-way route down. Put each label on the part it names.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/human-body/digestive-tract.png",
+          "width": 500,
+          "height": 522,
+          "alt": "An outline drawing of the human digestive tract inside the body: a narrow tube at the top leads into a J-shaped bag, below which a long tube is coiled in loops in the middle, framed by a wider tube running around the edges.",
+          "caption": "The digestive tract, drawn without labels.",
+          "credit": {
+            "title": "File:Stomach colon rectum diagram (dumb version).png",
+            "author": "William Crochot (Medium69)",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stomach_colon_rectum_diagram_(dumb_version).png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 46,
+            "y": 4,
+            "label": "Oesophagus"
+          },
+          {
+            "x": 64,
+            "y": 10,
+            "label": "Stomach"
+          },
+          {
+            "x": 48,
+            "y": 54,
+            "label": "Small intestine"
+          }
+        ],
+        "distractors": [
+          "Lung",
+          "Heart"
+        ]
+      },
+      "explain": "Food goes down the narrow **oesophagus**, into the J-shaped **stomach**, and then through the long, coiled **small intestine**, where the nutrients are absorbed. The lungs and heart are not part of the digestive system."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The small intestine is beautifully adapted for absorption. Its inner wall is folded into millions of tiny finger-like projections called **villi**, which together give an enormous **surface area**. The larger the surface, the faster nutrients can pass into the blood — a design idea you will see again in the lungs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A towel covered in thousands of tiny loops soaks up a spill much faster than a smooth plastic sheet of the same size. Which part of the small intestine works like those loops?",
+      "options": [
+        "The enzymes",
+        "The stomach",
+        "The oesophagus",
+        "The villi"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Enzymes break food down; they don't add surface. Think about what folds the intestine's inner wall.",
+        "The stomach churns food before it reaches the small intestine. Look inside the small intestine itself.",
+        "The oesophagus just carries food down to the stomach.",
+        null
+      ],
+      "explain": "The **villi**, millions of tiny finger-like folds, give the small intestine an enormous surface area, just as the loops do for a towel. More surface means nutrients pass into the blood faster."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Once food is digested and oxygen is breathed in, they still have to reach every one of your cells. That delivery job belongs to the **circulatory system**: the heart, the blood and the blood vessels."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The **heart** is a muscular pump that pushes blood around the body. Blood travels in three kinds of vessel. **Arteries** carry blood *away* from the heart at high pressure; **veins** carry blood *back* towards the heart; and tiny **capillaries** link the two, with walls just one cell thick so that oxygen and nutrients can pass easily into the surrounding cells."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "A for away",
+      "body": "**A**rteries carry blood **a**way from the heart. **V**eins **v**isit the heart again, bringing blood back. Capillaries are the tiny go-betweens in the middle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "At a blood test, a nurse draws blood from a vessel in your arm that is carrying blood back towards your heart. What kind of vessel is it?",
+      "options": [
+        "An artery",
+        "A vein",
+        "A capillary",
+        "An alveolus"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Arteries carry blood away from the heart, at high pressure.",
+        null,
+        "Capillaries are the tiny vessels linking arteries and veins. This vessel is carrying blood back towards the heart.",
+        "Alveoli are air sacs in the lungs, not blood vessels."
+      ],
+      "explain": "Blood heading **back towards** the heart travels in **veins**. Arteries carry it away, and capillaries link the two."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The blood itself is a clever cargo carrier. Red blood cells contain a red pigment called **haemoglobin**, which picks up oxygen in the lungs and releases it wherever the body needs it. The same bloodstream collects the waste carbon dioxide your cells produce and carries it back to the lungs to be breathed out."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/human-body/red-blood-cells.jpg",
+        "width": 960,
+        "height": 800,
+        "alt": "A black-and-white electron microscope picture of several smooth, round, disc-shaped red blood cells, some seen from the side. The magnification, 8400x, is printed along the bottom.",
+        "caption": "Real red blood cells, magnified 8,400 times by an electron microscope. Each smooth disc is packed with haemoglobin.",
+        "credit": {
+          "title": "File:Red blood cells (2).jpg",
+          "author": "Scootdive",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_blood_cells_(2).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: millions of these little discs travel in your blood. What red pigment inside them grabs oxygen in the lungs?",
+      "options": [
+        "Haemoglobin",
+        "Chlorophyll",
+        "An enzyme",
+        "Carbon dioxide"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Chlorophyll is the green pigment in plant chloroplasts. Blood's pigment is red.",
+        "Enzymes speed up the breakdown of food in digestion; they don't carry oxygen.",
+        "Carbon dioxide is the waste gas the blood carries back to the lungs, not a pigment."
+      ],
+      "explain": "Red blood cells contain **haemoglobin**, a red pigment that picks up oxygen in the lungs and releases it wherever the body needs it, such as a working muscle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Your cells need a constant supply of oxygen to release energy from food, and they must get rid of the waste gas carbon dioxide. Managing this swap of gases is the task of the **respiratory system**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "When you breathe in, air travels down the windpipe into two **lungs**, ending in millions of tiny air sacs called **alveoli**. This is where **gas exchange** happens: oxygen passes from the air in the alveoli into the blood, while carbon dioxide passes the other way, out of the blood and into the air ready to be breathed out."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the oxygen's path in order, from the air you breathe in to your blood.",
+      "items": [
+        "The windpipe",
+        "The lungs",
+        "An alveolus",
+        "The blood"
+      ],
+      "explain": "Air travels down the **windpipe** into the **lungs**, which end in tiny air sacs called **alveoli**. From an alveolus, oxygen passes into the **blood**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/human-body/lung-alveoli.jpg",
+        "width": 475,
+        "height": 372,
+        "alt": "A labelled medical drawing. On the left, a boy with his windpipe, airways and two lungs shown inside his chest. On the right, a close-up of a tiny airway ending in a bunch of round air sacs labelled alveoli, with a mesh of blood vessels labelled capillary network wrapped around them.",
+        "caption": "The lungs, and a close-up of the alveoli at the ends of the tiniest airways.",
+        "credit": {
+          "title": "File:Lung structure normal.jpg",
+          "author": "National Heart Lung and Blood Institute",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lung_structure_normal.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The alveoli are superbly designed for the task. Like the villi of the small intestine, they provide a huge **surface area**; their walls are extremely thin and moist; and they are wrapped in capillaries. All three features make the exchange of gases fast and efficient — a recurring theme in biology is that good exchange surfaces are thin and have a large area."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the close-up in the picture: a mesh of tiny tubes is wrapped around the alveoli. What is it, and why does it help?",
+      "options": [
+        "Nerves, which make you breathe faster",
+        "Muscles, which squeeze the air out",
+        "Extra airways, which bring in more air",
+        "Capillaries, which carry blood close to the air so gases are exchanged fast"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "These tubes carry blood, not signals.",
+        "These tubes carry blood. Muscles are not wrapped around each air sac.",
+        "Airways end in the alveoli; the mesh around them carries blood.",
+        null
+      ],
+      "explain": "Each alveolus is wrapped in **capillaries**. With blood right next to the thin, moist wall, oxygen moves into the blood and carbon dioxide moves out quickly."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Spot a good exchange surface",
+      "body": "Any exchange surface in biology passes the same checklist: **thin** (a short trip across), **large area** (lots of room to cross at once), **good supply** (blood close by). Alveoli and villi both tick every box. Use the checklist whenever a question says *explain how it is adapted*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Let us follow a single oxygen molecule from the air to a working muscle cell, using all three systems at once."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "You breathe in. Where does the oxygen molecule go first?",
+      "options": [
+        "Into the stomach",
+        "Into an alveolus in the lung",
+        "Straight into the heart"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Air goes down the windpipe to the lungs; the stomach is part of the digestive system.",
+        null,
+        "The heart pumps blood, and the oxygen isn't in the blood yet."
+      ],
+      "reveal": "*Step 1:* you breathe in, and the molecule reaches an **alveolus** in the lung (respiratory system).",
+      "explain": "Breathed-in air goes down the windpipe and ends up in the **alveoli**: the respiratory system loads the oxygen."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "The molecule is in an alveolus. What's the next step?",
+      "options": [
+        "It stays in the alveolus until it is used",
+        "It is breathed straight back out",
+        "It crosses the thin wall into the blood and is picked up by haemoglobin"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Cells far away from the lungs need it, so it has to get on board the blood.",
+        "Some oxygen is breathed out, but this molecule is heading for a muscle. It must get into the blood.",
+        null
+      ],
+      "reveal": "*Step 2:* it diffuses across the thin alveolar wall into the blood, where **haemoglobin** in a red blood cell picks it up (circulatory system).",
+      "explain": "The oxygen **diffuses across the thin alveolar wall** into the blood, where haemoglobin in a red blood cell carries it."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "The oxygen is on board a red blood cell. What's the next step?",
+      "options": [
+        "The heart pumps the blood through arteries into capillaries feeding a muscle",
+        "The blood carries it through veins away from the heart",
+        "It travels down the oesophagus"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Veins carry blood back towards the heart. Blood leaves the heart in arteries.",
+        "The oesophagus carries food, not blood."
+      ],
+      "reveal": "*Step 3:* the heart pumps that blood through arteries and into the capillaries feeding a muscle.",
+      "explain": "The **heart** pumps the blood out through **arteries** and into the **capillaries** next to the muscle cells."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "*Step 4:* the oxygen is released, diffuses into a muscle cell, and is used in its mitochondria to release energy — energy that lets the muscle contract."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Notice how the systems hand off to one another like runners in a relay. The respiratory system loads the oxygen, the circulatory system transports it, and meanwhile the digestive system has supplied the glucose that same cell burns. No single system could keep you alive on its own."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "GVU_zANtroE",
+        "duration": 309,
+        "title": "Oxygen’s surprisingly complex journey through your body - Enda Butler",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "GVU_zANtroE",
+          "title": "Oxygen’s surprisingly complex journey through your body - Enda Butler",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how oxygen gets from the air into your lungs, how the blood carries it, and where in a cell it finally gets used."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, oxygen ends its journey inside a cell. Which part of the cell uses it to release energy?",
+      "options": [
+        "The nucleus",
+        "The mitochondria",
+        "The cell membrane",
+        "The haemoglobin"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The nucleus holds the DNA; it doesn't release energy.",
+        null,
+        "The membrane lets the oxygen in, but the energy is released deeper inside.",
+        "Haemoglobin carries oxygen in the blood; it lets go of it before the oxygen enters the cell."
+      ],
+      "explain": "Inside the muscle cell, the oxygen is used in the **mitochondria** to release energy from glucose, the energy that lets the muscle contract."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 4,
+      "prompt": "Roughly how much of the air you breathe out is oxygen?",
+      "options": [
+        "None: it is all carbon dioxide",
+        "About 16%",
+        "About 50%"
+      ],
+      "answer": 1,
+      "reveal": "About 16%. Breathed-in air is about 21% oxygen, and the air you breathe out still has about 16%.",
+      "explain": "Your lungs take only a fraction of the oxygen from each breath, so breathed-out air is lower in oxygen, not empty of it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Many people believe we breathe in oxygen and breathe out pure carbon dioxide, as if the two gases swapped completely. The real numbers tell a different story. Inhaled air is about 21% oxygen; exhaled air still contains roughly **16% oxygen** and only about 4% carbon dioxide."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Why does this matter? It explains why *rescue breaths* in first aid work — the air you breathe out still holds plenty of oxygen for someone else. Your lungs only ever take a fraction of the oxygen from each breath. Whenever a question mentions breathing, resist the tidy but false idea of a total swap: exhaled air is simply *lower* in oxygen and *higher* in carbon dioxide than the air you breathed in."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Oxygen in, oxygen out",
+      "instructions": "Each breath is about 500 ml of air: about 21% oxygen going in and 16% coming out. Drag to take more breaths and compare.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Breaths",
+          "min": 1,
+          "max": 12,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Oxygen breathed in",
+            "per": 105
+          },
+          {
+            "label": "Oxygen breathed out",
+            "per": 80
+          }
+        ],
+        "unit": "ml",
+        "readout": "{x} breaths: {0} ml of oxygen in, and still {1} ml of oxygen in the air you breathe out."
+      },
+      "challenge": {
+        "scenario": "In a first-aid class, the trainer gives rescue breaths to a practice dummy, each about 500 ml of air. A sensor in the dummy adds up the oxygen that arrives: 480 ml in all.",
+        "target": {
+          "x": 6
+        },
+        "ask": {
+          "prompt": "Slide until the oxygen breathed out reaches 480 ml. How many rescue breaths did the trainer give?",
+          "answer": 6,
+          "unit": "breaths",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Breaths slider and watch the Oxygen breathed out bar. Stop when it reaches the sensor's total.",
+          "Each breath out still carries about 80 ml of oxygen, about 16% of 500 ml. How many 80s make 480?"
+        ],
+        "explain": "Each exhaled breath holds about 16% of 500 ml = 80 ml of oxygen, so 480 ml ÷ 80 ml = **6 breaths**. Breathed-out air still carries plenty of oxygen, which is why rescue breaths can help someone.",
+        "hi": {
+          "scenario": "प्राथमिक चिकित्सा की कक्षा में प्रशिक्षक एक अभ्यास-पुतले को बचाव-साँसें देते हैं, हर एक लगभग 500 ml हवा की। पुतले के अंदर का सेंसर पहुँची ऑक्सीजन जोड़ता है: कुल 480 ml।",
+          "prompt": "स्लाइडर तब तक खिसकाइए जब तक छोड़ी गई ऑक्सीजन 480 ml न हो जाए। प्रशिक्षक ने कितनी बचाव-साँसें दीं?",
+          "unit": "साँसें",
+          "hints": [
+            "Breaths स्लाइडर खींचिए और Oxygen breathed out वाली पट्टी देखिए। जब वह सेंसर के कुल तक पहुँचे, तब रुकिए।",
+            "छोड़ी गई हर साँस में अब भी लगभग 80 ml ऑक्सीजन होती है, यानी 500 ml का लगभग 16%। 480 में कितने 80 हैं?"
+          ],
+          "explain": "छोड़ी गई हर साँस में 500 ml का लगभग 16% = 80 ml ऑक्सीजन होती है, तो 480 ml ÷ 80 ml = **6 साँसें**। छोड़ी गई हवा में अब भी काफ़ी ऑक्सीजन होती है, इसीलिए बचाव-साँसें किसी की मदद कर सकती हैं।"
+        }
+      },
+      "question": {
+        "prompt": "Start from 1 breath: 105 ml of oxygen in, 80 ml out. How much oxygen does your body actually keep from that one breath?",
+        "options": [
+          "105 ml",
+          "80 ml",
+          "25 ml",
+          "0 ml"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "105 ml is all the oxygen that went in, but 80 ml of it came straight back out.",
+          "80 ml is what you breathe back out. The body keeps the difference.",
+          null,
+          "If the body kept nothing, it couldn't release energy. Find the difference between in and out."
+        ],
+        "explain": "105 − 80 = **25 ml**. The body keeps only a small part of each breath's oxygen, which is why breathed-out air still has plenty left, enough for rescue breaths."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: compared with the air you breathe in, the air you breathe out has…",
+      "options": [
+        "no oxygen and only carbon dioxide",
+        "less oxygen and more carbon dioxide",
+        "more oxygen and less carbon dioxide",
+        "exactly the same amounts of both"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That's the tidy but false 'total swap'. Breathed-out air still has about 16% oxygen.",
+        null,
+        "That's the wrong way round: your cells use oxygen and make carbon dioxide.",
+        "Your body keeps some oxygen and adds carbon dioxide, so the air does change."
+      ],
+      "explain": "Breathed-out air is simply **lower in oxygen** (about 16% instead of 21%) and **higher in carbon dioxide** (about 4%) than the air you breathed in."
+    }
+  ]
+}

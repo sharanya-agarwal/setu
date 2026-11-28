@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Fiscal policy** is the use of *government spending* and *taxation* to influence aggregate demand, output, employment and prices. Its two tools map directly onto the AD identity `AD = C + I + G + (X − M)`:\n- **Government spending (G)** — infrastructure, salaries, transfer payments — affects AD directly.\n- **Taxation (T)** — direct taxes (income, corporate) and indirect taxes (GST/VAT) affect *disposable income* and hence C and I."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The government cuts the GST rate on two-wheelers. Through which part of AD does this mainly work?",
+      "options": [
+        "Consumption (C): households can afford to buy more",
+        "Government spending (G): the government is buying the scooters",
+        "Net exports (X − M): foreigners pay less tax"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The government isn't buying anything here. A tax change works through what households and firms can spend.",
+        "GST is charged on sales in India; the main effect is on Indian households' buying."
+      ],
+      "explain": "Taxes affect **disposable income** and prices, and hence **C** and **I**. Government spending (G) is the other tool, and it affects AD directly."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Two stances:\n- **Expansionary fiscal policy** — *increase G and/or cut T* to raise AD. Used to close a **recessionary gap** and reduce cyclical unemployment. It typically widens the budget deficit.\n- **Contractionary fiscal policy** — *cut G and/or raise T* to lower AD. Used to cool an overheating economy and curb **demand-pull inflation**; it moves the budget toward surplus."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Expansionary or contractionary?",
+      "instructions": "Tap each fiscal measure into the stance it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "exp",
+            "label": "Expansionary"
+          },
+          {
+            "id": "con",
+            "label": "Contractionary"
+          }
+        ],
+        "items": [
+          {
+            "text": "More spending on rural roads",
+            "group": "exp"
+          },
+          {
+            "text": "Lower income-tax rates",
+            "group": "exp"
+          },
+          {
+            "text": "Larger cash transfers to poor families",
+            "group": "exp"
+          },
+          {
+            "text": "Higher GST rates",
+            "group": "con"
+          },
+          {
+            "text": "Cancelling planned government building projects",
+            "group": "con"
+          },
+          {
+            "text": "Higher corporate tax rates",
+            "group": "con"
+          }
+        ]
+      },
+      "explain": "**Expansionary:** raise G and/or cut T to lift AD and close a recessionary gap. **Contractionary:** cut G and/or raise T to cool an overheating economy and curb demand-pull inflation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l4/pune-metro.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A purple Pune Metro train running along a concrete elevated viaduct above a road at sunset, with a bus passing underneath.",
+        "caption": "A Pune Metro train on its viaduct. Big public projects like this are government spending, G.",
+        "credit": {
+          "title": "File:Pune Metro on the viaduct from Bopodi to Dapodi.jpg",
+          "author": "DesiBoy101",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pune_Metro_on_the_viaduct_from_Bopodi_to_Dapodi.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. In a slump, the government borrows to build more metro lines like this one, without raising taxes. What is this, and what happens to the budget?",
+      "options": [
+        "Contractionary policy; the budget moves toward surplus",
+        "Expansionary policy; the budget deficit widens",
+        "Expansionary policy; the budget moves toward surplus"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Extra spending raises AD: that is expansionary, not contractionary.",
+        null,
+        "Spending more without raising taxes means spending grows faster than receipts, so the deficit widens."
+      ],
+      "explain": "Raising **G** lifts AD: **expansionary** fiscal policy. With taxes unchanged, it typically **widens the budget deficit**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The **government budget** compares receipts and expenditure:\n- **Balanced budget:** receipts = expenditure.\n- **Budget surplus:** receipts > expenditure.\n- **Budget deficit:** expenditure > receipts."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A government receives ₹20 lakh crore and spends ₹24 lakh crore in a year. It has a budget surplus.",
+      "answer": false,
+      "why": "Expenditure (₹24 lakh crore) is bigger than receipts (₹20 lakh crore), so this is a budget deficit of ₹4 lakh crore.",
+      "explain": "Surplus: receipts > expenditure. Deficit: expenditure > receipts. Balanced: the two are equal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "In Indian public finance the headline measure is the **fiscal deficit** = total expenditure − total receipts *excluding borrowings*. It equals how much the government must **borrow** in a year, and adds to the stock of **public debt**. (The **revenue deficit** is revenue expenditure − revenue receipts; the **primary deficit** is the fiscal deficit minus interest payments.)"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A government spends ₹45 lakh crore in total. Its total receipts, not counting borrowings, are ₹29 lakh crore. Its fiscal deficit is ₹___ lakh crore.",
+      "accepted": [
+        "16"
+      ],
+      "explain": "Fiscal deficit = total expenditure − total receipts excluding borrowings = 45 − 29 = **₹16 lakh crore**. That is how much it must borrow this year, adding to public debt."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Three deficits, three questions",
+      "body": "**Fiscal deficit:** how much must the government borrow? **Primary deficit:** the same, minus interest on old debt. **Revenue deficit:** do day-to-day revenue receipts cover day-to-day revenue spending?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Fiscal changes ripple through the economy via multipliers. With **MPC = 0.75** (so MPS = 0.25):\n\n**Spending multiplier** `k_G = 1/(1 − MPC) = 1/0.25 = 4`. A change in G is spent in full at the first round, then re-spent.\n\n**Tax multiplier** `k_T = −MPC/(1 − MPC) = −0.75/0.25 = −3`. It is *negative* (a tax cut raises income) and *smaller in size* than the spending multiplier, because the first-round effect of a tax cut is only the part households *spend* (MPC × the cut), not the whole amount — some is saved."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In another economy, MPC = 0.6. What is the tax multiplier, −MPC / (1 − MPC)?",
+      "options": [
+        "−1.5",
+        "2.5",
+        "−2.5",
+        "1.5"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "2.5 is the *spending* multiplier, 1 / (1 − 0.6). The tax multiplier has MPC on top and a minus sign.",
+        "That uses 1 on top instead of MPC. The first round of a tax cut is only the part households spend.",
+        "Right size, wrong sign. A tax *rise* lowers income, so the tax multiplier is negative."
+      ],
+      "explain": "k_T = −0.6 / 0.4 = **−1.5**, smaller in size than the spending multiplier of 2.5, because part of a tax cut is saved, not spent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Closing a gap.** Suppose there is a **recessionary gap of ₹200 crore**. Using G:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Recessionary gap = ₹200 crore and k_G = 4. What's the next step?",
+      "options": [
+        "ΔG = 200 × 4 = ₹800 crore",
+        "ΔG = 200 − 4 = ₹196 crore",
+        "ΔG = 200 / 4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would overshoot hugely. The multiplier enlarges the spending, so you need *less* than the gap.",
+        "The multiplier is used by dividing, not subtracting.",
+        null
+      ],
+      "reveal": "`required ΔG = gap / k_G = 200 / 4 = `**`₹50 crore`** of extra spending.",
+      "explain": "Each rupee of G raises income by ₹4, so the gap needs 200 / 4 = **₹50 crore** of extra spending."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Achieving the same via tax cuts would need a *larger* cut: `ΔT = −200 / 3 ≈ −₹66.7 crore`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "How much spending closes the gap?",
+      "instructions": "An economy has a recessionary gap of ₹150 crore and MPC = 0.8. Work out the extra government spending needed, then place the dot (₹ crore).",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 60,
+        "divisions": 12,
+        "target": 6,
+        "format": "integer"
+      },
+      "explain": "k_G = 1 / (1 − 0.8) = 5, so ΔG = 150 / 5 = **₹30 crore**. The multiplier turns that ₹30 crore into ₹150 crore of extra income, exactly closing the gap."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Balanced-budget multiplier.** If the government raises **both** G and T by ₹100 crore (budget stays balanced):"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "G and T both rise by ₹100 crore, with k_G = 4 and k_T = −3. What's the next step?",
+      "options": [
+        "ΔY = 4(100) + (−3)(100)",
+        "ΔY = 0, because the budget stays balanced",
+        "ΔY = 4(100) + 3(100)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A balanced budget is not neutral: spending injects the full amount, but the tax rise only cuts spending by part of it.",
+        "The tax rise *lowers* income, so its multiplier is negative."
+      ],
+      "reveal": "`ΔY = k_G × 100 + k_T × 100 = 4(100) + (−3)(100) = 400 − 300 = `**`₹100 crore`**.",
+      "explain": "Add the two effects: 400 − 300 = **₹100 crore**, exactly the change in G."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "The net effect equals the change in G itself — the **balanced-budget multiplier is 1**. Equal rises in spending and taxes are *not* neutral, because spending injects the full amount while the tax leaks partly into reduced saving."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Balanced budget? Answer = ΔG",
+      "body": "When G and T rise by the **same** amount, the balanced-budget multiplier is 1, so income rises by exactly that amount. Raise both by ₹70 crore and income rises by ₹70 crore, whatever the MPC."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Fiscal policy operates in two modes:\n- **Discretionary fiscal policy** — deliberate changes in spending or tax *rates* decided by government, e.g. a stimulus package or a budget tax cut. It is powerful but slow: it suffers **recognition, decision (implementation) and impact lags**, and can be politically driven."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Automatic stabilizers** — features of the budget that *change automatically* with the cycle, *without new legislation*, dampening fluctuations:\n  - **Progressive income taxes:** in a boom, rising incomes push people into higher brackets, so tax revenue rises and cools demand; in a recession the reverse cushions it.\n  - **Transfer payments / unemployment benefits:** spending on benefits *rises automatically* in a downturn (more claimants) and falls in a boom, supporting demand exactly when needed.\nAutomatic stabilizers act instantly and reduce the *amplitude* of the cycle, though they cannot by themselves close a large gap."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Automatic or discretionary?",
+      "instructions": "Tap each change into the right mode of fiscal policy.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "auto",
+            "label": "Automatic stabilizer"
+          },
+          {
+            "id": "disc",
+            "label": "Discretionary policy"
+          }
+        ],
+        "items": [
+          {
+            "text": "Income-tax collections rise on their own as incomes grow in a boom",
+            "group": "auto"
+          },
+          {
+            "text": "Unemployment benefit payments rise as more people lose jobs",
+            "group": "auto"
+          },
+          {
+            "text": "Tax revenue falls by itself as incomes shrink in a slump",
+            "group": "auto"
+          },
+          {
+            "text": "Parliament passes a special stimulus package",
+            "group": "disc"
+          },
+          {
+            "text": "The Budget announces lower income-tax rates",
+            "group": "disc"
+          },
+          {
+            "text": "A new highway programme is launched to fight a recession",
+            "group": "disc"
+          }
+        ]
+      },
+      "explain": "**Automatic stabilizers** change with the cycle **without new legislation**, so they act instantly. **Discretionary** policy is a deliberate decision, which makes it powerful but slow."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Limitations of fiscal policy** to evaluate:\n- **Time lags** can make discretionary action mistimed and destabilising.\n- **Crowding out:** government borrowing to fund a deficit can raise interest rates, reducing private **investment (I)** and offsetting part of the stimulus.\n- **Debt sustainability:** persistent deficits raise the debt-to-GDP ratio and future interest burdens; India's **FRBM Act** sets deficit targets for this reason.\n- **Supply-side limits:** near full employment, extra AD mainly raises prices, not output."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A stimulus package is planned during a slump, but the money only reaches people a year later, when the economy is already booming. Which limitation is this?",
+      "options": [
+        "Crowding out",
+        "Time lags",
+        "Debt sustainability",
+        "A liquidity trap"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Crowding out is about borrowing pushing up interest rates and reducing private investment.",
+        null,
+        "Debt sustainability is about the long-run burden of persistent deficits, not timing.",
+        "A liquidity trap is a problem for monetary policy when interest rates are near zero."
+      ],
+      "explain": "**Recognition, decision and impact lags** can make discretionary action arrive at the wrong time and even destabilise the economy."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "otmgFQHbaDo",
+        "start": 168,
+        "end": 648,
+        "duration": 713,
+        "title": "Fiscal Policy and Stimulus: Crash Course Economics #8",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "otmgFQHbaDo",
+          "title": "Fiscal Policy and Stimulus: Crash Course Economics #8",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "expansionary and contractionary fiscal policy, the Keynesian case for deficit spending in a slump, the worry about debt and crowding out, and how the multiplier spreads government spending."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Critics of stimulus spending warn that heavy government borrowing pushes up interest rates and makes it harder for businesses to invest. What is this called?",
+      "options": [
+        "The multiplier effect",
+        "An automatic stabilizer",
+        "Crowding out"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The multiplier makes spending's effect bigger. This is something that *reduces* the effect of stimulus.",
+        "Automatic stabilizers are budget features that change with the cycle, not a side-effect of borrowing.",
+        null
+      ],
+      "explain": "**Crowding out:** borrowing to fund a deficit can raise interest rates, reducing private **investment (I)** and offsetting part of the stimulus."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The COVID-19 downturn was a textbook case for **expansionary fiscal policy**. Governments worldwide combined direct spending (health, cash transfers, wage-support schemes), tax deferrals and credit guarantees to prop up collapsing aggregate demand. India's response mixed relief spending, food support and a large credit-guarantee programme for small firms, deliberately widening the **fiscal deficit** well beyond its **FRBM** target — an explicit choice to prioritise recovery over deficit rules during an emergency."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "During the COVID slump, tax collections fell while spending on relief, food support and health rose. What happened to India's fiscal deficit?",
+      "options": [
+        "It shrank",
+        "It stayed the same",
+        "It widened"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Less money coming in and more going out cannot shrink the deficit.",
+        "Both changes push the same way: receipts down, spending up.",
+        null
+      ],
+      "explain": "Lower receipts plus higher spending **widened the fiscal deficit** well beyond the FRBM target, a deliberate choice to put recovery first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The episode surfaced every trade-off in this lesson. **Automatic stabilizers** (unemployment support where it existed, lower tax take) softened the blow instantly, while **discretionary** packages took time to legislate and disburse — the *implementation lag* in action. Higher borrowing raised worries about **crowding out** and **debt sustainability**, which is why the withdrawal (*fiscal consolidation*) that followed was gradual."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In 2020, automatic stabilizers had to wait for Parliament to pass new laws before they could support demand.",
+      "answer": false,
+      "why": "Automatic stabilizers work without new legislation: as incomes fell, tax take dropped and support payments rose straight away. It was the discretionary packages that had to be legislated and paid out, which took time.",
+      "explain": "That contrast is the **implementation lag** in action: automatic stabilizers are instant, discretionary packages are slow."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Debates over whether stimulus was too large (feeding later inflation) or too small (risking a weak recovery) are exactly the *demand-management* judgement calls the AD-AS model frames. For exams, use COVID or 2008 to illustrate expansionary policy, then evaluate with lags, crowding out and debt."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A student writes: \"Fiscal stimulus always fixes a recession.\" Which point evaluates this best?",
+      "options": [
+        "It depends on lags, crowding out and debt: stimulus can arrive late, be partly offset, or leave a heavy debt burden",
+        "It is always true, because the multiplier makes every rupee count several times",
+        "It is never true, because governments can't change spending"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The multiplier is real, but lags, crowding out and debt can weaken or mistime the effect.",
+        "Governments clearly can change spending and taxes; the question is how well it works."
+      ],
+      "explain": "Good evaluation weighs the **benefit** (lifting AD) against **lags**, **crowding out** and **debt sustainability**, as in the COVID and 2008 examples."
+    }
+  ]
+}

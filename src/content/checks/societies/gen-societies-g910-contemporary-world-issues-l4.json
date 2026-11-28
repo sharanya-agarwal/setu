@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Absolute poverty** means lacking the minimum income or goods needed for survival and basic dignity — food, clothing, shelter, safe water, sanitation, basic health and schooling. It is measured against a fixed line and can, in principle, fall to zero.\n\n**Relative poverty** means falling far below the normal standard of one's own society — commonly defined in Europe as living on under 60% of median national income. A family can be relatively poor in Norway while being absolutely comfortable by global standards. Relative poverty can never fall to zero as long as incomes are unequal, which is why rich countries report it and poor countries report absolute poverty."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A family in Oslo, Norway, has a home, food and healthcare, but earns only half of what a typical Norwegian family earns. What kind of poverty is this?",
+      "options": [
+        "Absolute poverty",
+        "Relative poverty",
+        "Not poverty of any kind"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "They have the basics needed for survival and dignity, so they are not absolutely poor.",
+        null,
+        "Earning far below what is normal in your own society is a real kind of poverty: relative poverty."
+      ],
+      "explain": "Living far below the normal standard of **your own society** (in Europe, under 60% of median income) is **relative poverty**. It can never fall to zero while incomes are unequal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**How the lines are drawn.**\n- **India.** The poverty line has traditionally been anchored to a **calorie norm** — about **2,400 kcal per person per day in rural areas and 2,100 kcal in urban areas** (urban is lower because of less physical work) — converted into a monetary value covering food plus essential non-food items. Successive expert groups (Lakdawala, **Tendulkar**, Rangarajan) revised the method. On the **Tendulkar** methodology, the share of the population below the line fell from about **37% in 2004-05 to about 21.9% in 2011-12** — the pair of figures NCERT Class 9 Economics expects."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Why is India's urban calorie norm (2,100 kcal) lower than the rural one (2,400 kcal)?",
+      "options": [
+        "Food is cheaper in cities",
+        "City people do less physical work",
+        "City people are richer",
+        "There are fewer children in cities"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The norm counts calories needed, not what food costs.",
+        null,
+        "The norm measures how much energy a body needs, not income.",
+        "The lesson's reason is about work, not age."
+      ],
+      "explain": "Farm work burns more energy, so rural people need about **2,400 kcal** a day; urban work is less physical, so the norm is **2,100 kcal**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Internationally.** The **World Bank** uses an **international poverty line** based on purchasing power parity so that a rupee, a naira and a peso buy comparable baskets. The long-familiar line was **US$1.90 a day (2011 PPP)**, updated to **US$2.15 (2017 PPP)**, and revised again in 2025 to about **US$3.00 (2021 PPP)**. Higher lines of roughly $3.65 and $6.85 (2017 PPP) are used for lower- and upper-middle-income countries. Quote whichever figure your textbook uses, and say which PPP year it refers to."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Poverty is multidimensional.** Income alone misses a family that earns above the line but has no toilet, no electricity and a child out of school. The global **MPI** (UNDP and OPHI) and NITI Aayog's **National MPI** measure deprivation across:\n- **Health** — nutrition, child and adolescent mortality (India adds maternal health)\n- **Education** — years of schooling, school attendance\n- **Standard of living** — cooking fuel, sanitation, drinking water, electricity, housing, assets (India adds a bank account)"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which MPI dimension?",
+      "instructions": "Each line is a deprivation a survey might find in a household. Tap it into the MPI dimension it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "health",
+            "label": "Health"
+          },
+          {
+            "id": "edu",
+            "label": "Education"
+          },
+          {
+            "id": "sol",
+            "label": "Standard of living"
+          }
+        ],
+        "items": [
+          {
+            "text": "The children in the home are undernourished",
+            "group": "health"
+          },
+          {
+            "text": "A mother had no health check-up in pregnancy",
+            "group": "health"
+          },
+          {
+            "text": "A 10-year-old is not attending school",
+            "group": "edu"
+          },
+          {
+            "text": "No one in the house finished six years of school",
+            "group": "edu"
+          },
+          {
+            "text": "The family cooks on wood and cow-dung cakes",
+            "group": "sol"
+          },
+          {
+            "text": "There is no toilet at home",
+            "group": "sol"
+          },
+          {
+            "text": "The house has no electricity",
+            "group": "sol"
+          },
+          {
+            "text": "No one in the family has a bank account",
+            "group": "sol"
+          }
+        ]
+      },
+      "explain": "**Health**: nutrition, mortality, maternal health. **Education**: years of schooling, attendance. **Standard of living**: cooking fuel, sanitation, water, electricity, housing, assets and a bank account."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "A household is 'multidimensionally poor' if it is deprived in at least one-third of the weighted indicators. India's National MPI headcount fell from **24.85% in 2015-16 to 14.96% in 2019-21**, and further in later rounds."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "**Measuring inequality.**\n- The **Lorenz curve** plots the cumulative share of income (y-axis) against the cumulative share of the population, ranked poorest to richest (x-axis). Perfect equality is the 45° diagonal; the further the curve sags below it, the greater the inequality.\n- The **Gini coefficient** is the area between the diagonal and the Lorenz curve, divided by the whole area under the diagonal. It runs from **0 (perfect equality) to 1 (one person has everything)**, and is often reported ×100."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l4/lorenz-curve-gini.png",
+        "width": 960,
+        "height": 960,
+        "alt": "A graph with the cumulative share of people from lowest to highest incomes along the bottom and the cumulative share of income earned up the side, both to 100%. A straight diagonal is labelled Line of equality (45 degrees). Below it a curve bends down, labelled Lorenz curve. The area between the line and the curve is marked A; the area under the curve is marked B.",
+        "caption": "A Lorenz curve. The Gini coefficient is area A divided by the whole area under the diagonal, A + B.",
+        "credit": {
+          "title": "File:Economics Gini coefficient2.svg",
+          "author": "Reidpath",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Economics_Gini_coefficient2.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the diagram. If a country's incomes became more unequal, its Lorenz curve would sag further. What happens to the Gini coefficient?",
+      "options": [
+        "It falls towards 0, because area A shrinks",
+        "It stays the same, because the diagonal does not move",
+        "It rises towards 1, because area A grows"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A sagging curve moves *away* from the diagonal, so A gets bigger, not smaller.",
+        "The diagonal is fixed, but the Gini depends on area A between it and the curve.",
+        null
+      ],
+      "explain": "Gini = A ÷ (A + B). The more the curve sags, the bigger **A**, so the Gini **rises towards 1**. A curve lying on the diagonal gives A = 0: perfect equality."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 6,
+      "body": "- **Income inequality** (what people earn each year) is always smaller than **wealth inequality** (what they own). Globally the richest 1% own a far larger share of wealth than of income.\n\n**Human Development Index (HDI).** Created for UNDP in 1990 by **Mahbub ul Haq** with **Amartya Sen**, it combines three dimensions:\n- **A long and healthy life** — life expectancy at birth (index scaled between 20 and 85 years)\n- **Knowledge** — expected years of schooling (0-18) and mean years of schooling (0-15), averaged\n- **A decent standard of living** — GNI per capita (PPP), on a logarithmic scale"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "0xMCWr0O3Hs",
+        "duration": 616,
+        "title": "Income and Wealth Inequality: Crash Course Economics #17",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "0xMCWr0O3Hs",
+          "title": "Income and Wealth Inequality: Crash Course Economics #17",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "the difference between income inequality and wealth inequality, and why people disagree about whether inequality is a problem."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video separates income inequality from wealth inequality. Which one does the lesson say is always larger?",
+      "options": [
+        "Income inequality: what people earn each year",
+        "They are always exactly equal",
+        "Wealth inequality: what people own"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Earnings are spread less unequally than ownership.",
+        "They are measured differently and are not equal.",
+        null
+      ],
+      "explain": "**Wealth inequality** (what people own) is always bigger than **income inequality** (what they earn each year). The richest 1% own a far larger share of wealth than of income."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 7,
+      "body": "Each becomes an index between 0 and 1 using `(actual − minimum) ÷ (maximum − minimum)`, and the HDI is the **geometric mean** of the three. India's HDI was **0.685** in the 2025 Human Development Report, ranking about **130th of 193** countries — the *medium-to-high* human development band."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the HDI, why is GNI per capita put on a logarithmic scale rather than counted rupee for rupee?",
+      "options": [
+        "So that income can never count for anything",
+        "Because income is measured in a foreign currency",
+        "So that each extra rupee counts for less as a country gets richer"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Income still counts; it is one of the three dimensions.",
+        "PPP handles currencies. The log scale is about how much extra income adds.",
+        null
+      ],
+      "explain": "On a **logarithmic scale**, going from poor to middle-income raises the index a lot, but very high incomes add less. Income is one dimension alongside health and knowledge, not the whole story."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Example 1 — poverty headcount ratio.**\nA state has 250 lakh people, of whom 45 lakh live below the poverty line.\n`Headcount ratio = 45 ÷ 250 × 100 = 18%`\n\nThe headcount ratio tells you *how many* are poor, but nothing about *how poor*. Two states with 18% poverty differ enormously if in one the poor fall just below the line and in the other they live at half of it. That gap is captured by the **poverty gap index** (average shortfall from the line) and by the **squared poverty gap** (which weights the very poorest most heavily). Mentioning this limitation is a reliable evaluation mark."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "States P and Q both have 18% of people below the poverty line. In P the poor are just below the line; in Q many live at half of it. Which measure shows the difference?",
+      "options": [
+        "The headcount ratio",
+        "The poverty gap index",
+        "The population density"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both have the same headcount ratio, 18%. It counts *how many*, not *how poor*.",
+        null,
+        "Density counts people per km², not how poor they are."
+      ],
+      "explain": "The **poverty gap index** measures the average shortfall from the line, so it shows *how poor*. The squared poverty gap weights the very poorest most heavily."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Example 2 — the life expectancy index.**\nA country's life expectancy at birth is 72 years. UNDP's goalposts are a minimum of 20 and a maximum of 85."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Life expectancy is 72 and the goalposts are 20 and 85. What's the next step?",
+      "options": [
+        "72 ÷ 85",
+        "(72 − 20) ÷ (85 − 20)",
+        "(85 − 72) ÷ 85"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That ignores the minimum goalpost. Use (actual − minimum) ÷ (maximum − minimum).",
+        null,
+        "That measures how far short of the maximum, the wrong way round."
+      ],
+      "reveal": "`Health index = (72 − 20) ÷ (85 − 20) = 52 ÷ 65 = 0.800`",
+      "explain": "Index = (actual − minimum) ÷ (maximum − minimum) = 52 ÷ 65 = **0.800**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Another country has a life expectancy of 59 years. Using the same goalposts (20 and 85), its health index is ___ (to one decimal place).",
+      "accepted": [
+        "0.6",
+        "0.60"
+      ],
+      "explain": "(59 − 20) ÷ (85 − 20) = 39 ÷ 65 = **0.6**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Example 3 — building the HDI.**\nSuppose the same country has:\n- Health index = 0.800\n- Education index = 0.600\n- Income index = 0.450\n\nThe HDI is the **geometric mean** — the cube root of the product:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Health 0.800, education 0.600, income 0.450. What's the next step?",
+      "options": [
+        "Add them and divide by 3",
+        "Multiply the three and take the cube root",
+        "Pick the highest of the three"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the arithmetic mean. The HDI has used the geometric mean since 2010.",
+        null,
+        "The HDI combines all three dimensions, not just the best one."
+      ],
+      "reveal": "`HDI = (0.800 × 0.600 × 0.450)^(1/3)`\n`= (0.216)^(1/3)`\n`= 0.600`",
+      "explain": "0.800 × 0.600 × 0.450 = 0.216, and the cube root of 0.216 is **0.600**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Why a geometric mean and not a simple average?** The arithmetic mean of the same three numbers is `(0.8 + 0.6 + 0.45) ÷ 3 = 0.617` — slightly higher. The geometric mean **punishes imbalance**: a country cannot buy its way to a good HDI on oil revenue alone while leaving schooling and health behind, because a low value in any one dimension drags the whole product down. UNDP switched from the arithmetic to the geometric mean in 2010 for exactly this reason."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "One weak leg drags it down",
+      "body": "Think of the HDI as a three-legged stool. With the geometric mean, a very short leg tips the whole stool, however long the other two are. Oil money cannot make up for poor schools and hospitals."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Example 4 — reading a Gini.** Country M has a Gini of 0.25 and country N a Gini of 0.60. N is far more unequal: its Lorenz curve sags much further from the diagonal. Typical real values run from around 0.25 in the Nordic countries to over 0.55 in South Africa, the most unequal large economy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**India's anti-poverty architecture** works along three lines.\n- **Employment and income.** **MGNREGA (2005)** gives every rural household a legal right to **100 days** of unskilled manual work a year at a statutory wage, with an unemployment allowance if work is not provided within 15 days — the world's largest rights-based employment programme, and a self-targeting one, since only those who need the wage will do the work. Deendayal Antyodaya Yojana supports rural and urban livelihoods."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l4/mgnrega-workers-pond.jpg",
+        "width": 500,
+        "height": 500,
+        "alt": "A woman in a pink and red salwar kameez lifts a heavy pan of mud onto her head, helped by a man. They stand on the cracked, dry bed of a pond, with other workers digging in the background.",
+        "caption": "MGNREGA workers removing mud from a dry pond, so that it can hold more water in the next monsoon.",
+        "credit": {
+          "title": "File:MGNREGA workers removing mud from a dry pond.jpg",
+          "author": "Mulkh Singh",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MGNREGA_workers_removing_mud_from_a_dry_pond.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: the work is hard, manual and paid at the statutory wage. Why does the lesson call MGNREGA 'self-targeting'?",
+      "options": [
+        "Officials pick out the poorest families by hand",
+        "Only people who really need the wage will choose to do this work",
+        "Workers choose their own wage",
+        "It is only open to people who already have a job"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Self-targeting means nobody has to pick: people select themselves.",
+        null,
+        "The wage is fixed by law: the statutory wage.",
+        "It gives work to those who need it, not those who already have it."
+      ],
+      "explain": "Hard manual work at a modest wage attracts **only those who need it**, so the scheme reaches the poor without officials choosing. It guarantees **100 days** of work a year to every rural household."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Food and nutrition.** The **Public Distribution System** supplies subsidised grain through fair price shops; the **National Food Security Act (2013)** made it a legal entitlement for about two-thirds of the population; the **Mid-Day Meal (PM POSHAN)** scheme raises both nutrition and school attendance — a single intervention that hits three MPI dimensions at once."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- **Assets, services and inclusion.** PMAY (housing), Swachh Bharat (sanitation), Ujjwala (LPG connections), Saubhagya (electricity), Jan Dhan (bank accounts) and Ayushman Bharat (health insurance up to ₹5 lakh per family per year). These map almost exactly onto MPI indicators, which is why the National MPI headcount fell so steeply between 2015-16 and 2019-21."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A village gets its first LPG connections under Ujjwala. Which MPI indicator does this improve most directly?",
+      "options": [
+        "Cooking fuel",
+        "School attendance",
+        "Nutrition",
+        "Bank account"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Ujjwala is about gas for cooking, not schools.",
+        "Nutrition is about food. Ujjwala changes what the food is cooked on.",
+        "That is Jan Dhan."
+      ],
+      "explain": "Ujjwala replaces wood and dung with LPG, ticking off the **cooking fuel** indicator. Schemes like this map almost exactly onto MPI indicators."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Kerala's Kudumbashree** organises millions of women into neighbourhood groups combining savings, micro-credit, enterprise and local governance — poverty reduction through collective agency rather than transfer alone.\n\n**Internationally.** Bangladesh's **Grameen Bank** pioneered group-liability micro-credit for women, showing that the poor are bankable; later evidence suggests micro-credit raises resilience more than it raises incomes, so it is best evaluated honestly. Brazil's **Bolsa Família** paid cash to poor mothers conditional on school attendance and health check-ups, cutting poverty and inequality together and inspiring conditional cash transfers worldwide. China lifted several hundred million people out of extreme poverty largely through rapid, labour-absorbing industrial growth."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**The unavoidable evaluation point:** growth is necessary but not sufficient. Growth without redistribution can leave the Gini rising while poverty falls; redistribution without growth runs out of money. The most successful cases — Kerala, Bangladesh's female schooling drive, Brazil's transfers — combined growth with investment in human capability."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "If a country's economy grows fast, poverty and inequality will always both fall.",
+      "answer": false,
+      "why": "Growth without redistribution can leave the Gini rising while poverty falls. Growth is necessary but not sufficient.",
+      "explain": "The best cases, like Kerala, Bangladesh and Brazil, **combined growth with investment in human capability**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Structure a 'causes of poverty' answer in tiers** rather than as an undifferentiated list.\n- **Historical/structural:** colonial deindustrialisation and the drain of wealth; unequal landholding; caste and gender exclusion.\n- **Economic:** low growth in employment-intensive sectors; small and fragmented holdings; indebtedness to moneylenders; lack of capital.\n- **Social:** low levels of education and skill; poor health and out-of-pocket medical costs; large family size; social exclusion.\n- **Political/institutional:** leakage in delivery, weak land reform, low public spending on health."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Always name the vulnerable groups** the syllabus specifies: scheduled castes and scheduled tribes, rural agricultural labourers, urban casual labourers, female-headed households, elderly people and persons with disabilities. Recall the standard NCERT observation that poverty is far higher among these groups than in the population as a whole, and that inequality *within* a poor household — girls eating last and least — makes household averages misleading."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Know the difference between the two big critiques of the income measure.**\n- It ignores non-income deprivation (hence the MPI).\n- It is a *headcount*, so it hides depth and severity (hence the poverty gap).\n\n**Do not confuse the indices.** HDI measures average achievement in three dimensions; MPI measures the share of people simultaneously deprived across indicators; the Gini measures the *distribution* of income. A country can have a rising HDI *and* a rising Gini at the same time — noticing that is a mark of real understanding."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A report says a country's HDI rose last year. Can its Gini coefficient have risen too?",
+      "options": [
+        "No: a rising HDI always means falling inequality",
+        "Yes: HDI measures average achievement, while the Gini measures how income is distributed",
+        "No: the HDI and the Gini are the same measure"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "An average can rise while the gap between rich and poor widens.",
+        null,
+        "They measure different things: average achievement vs distribution."
+      ],
+      "explain": "HDI = **average achievement**; MPI = **share of people deprived**; Gini = **distribution of income**. A rising HDI *and* a rising Gini together is possible."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Board notes.** CBSE Class 9 Economics devotes *Poverty as a Challenge* to exactly this material — memorise the Tendulkar figures and the vulnerable groups. ICSE covers it under human development and economic problems. IGCSE Economics 0455 asks for absolute vs relative poverty and policies to redistribute income. IB MYP frames it through *Fairness and development*, and rewards students who question the measures themselves."
+    }
+  ]
+}

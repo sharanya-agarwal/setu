@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A school records the marks of **200 students** in a test out of 100. Nobody wants a list of 200 numbers. Instead the data is *grouped* into class intervals: 0-20, 20-40, 40-60, 60-80, 80-100, with a *frequency* (how many students) in each band."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-statistics-and-probability-l2/exam-hall.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Young men and women sitting on mats and on the floor of a covered courtyard, reading notes and booklets before an exam.",
+        "caption": "Candidates revise before the West Bengal Joint Entrance Examination in Howrah, 2011. With thousands of candidates, marks are far easier to read once they are grouped.",
+        "credit": {
+          "title": "File:West Bengal Joint Entrance Examination - Howrah 2011-05-22 00283.jpg",
+          "author": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Bengal_Joint_Entrance_Examination_-_Howrah_2011-05-22_00283.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo: suppose 5,000 candidates sat this exam, marked out of 100. In a table grouped as 0-20, 20-40, 40-60, 60-80, 80-100, how many rows of data are there?",
+      "options": [
+        "100",
+        "5",
+        "5,000",
+        "20"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "100 is the top mark. The rows are the class intervals, not the possible marks.",
+        null,
+        "5,000 rows is the ungrouped list that grouping saves us from.",
+        "20 is the width of each band. Count the bands instead."
+      ],
+      "explain": "Five class intervals means just **5** rows, each with a frequency, however many thousand candidates there are. That's the point of grouping."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Grouping makes the data readable, but it costs us information: once a student is 'in the 40-60 band' we no longer know their exact mark. To find an average we make a reasonable assumption — that every value in a class sits at the **midpoint** of that class. This midpoint is called the *class mark*, and it stands in for every observation in that interval."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Using the midpoint idea, what single value stands in for every mark in the 60-80 band? ___",
+      "accepted": [
+        "70"
+      ],
+      "explain": "The midpoint (class mark) of 60-80 is (60 + 80) ÷ 2 = **70**. Every student in that band is treated as if they scored 70."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "For each class interval:\n- **Class mark** `x = (lower limit + upper limit) / 2`.\n- **Class size** `h = upper limit - lower limit` (usually the same for all classes)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Heights (cm) are grouped as 150-155, 155-160, 160-165. For the class 155-160, what are the class mark and the class size?",
+      "options": [
+        "Class mark 157.5, class size 5",
+        "Class mark 155, class size 5",
+        "Class mark 157.5, class size 160",
+        "Class mark 2.5, class size 5"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "155 is the lower limit. The class mark is halfway between the limits.",
+        "160 is the upper limit. Class size is upper limit minus lower limit.",
+        "2.5 is half the class size. The class mark is the midpoint: add the limits, then halve."
+      ],
+      "explain": "Class mark = (155 + 160) ÷ 2 = **157.5** cm. Class size h = 160 − 155 = **5** cm."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Direct method for the mean**\n`x-bar = Sum(f*x) / Sum(f)`\nwhere *x* is the class mark and *f* is the class frequency.\n\nThe direct method is exact for the assumption we made, but the numbers f*x can get large. Two shortcuts reduce the arithmetic:"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Pocket money of 20 students: ₹0-100: 4 students, ₹100-200: 10 students, ₹200-300: 6 students. Use the direct method to find the mean. ₹___",
+      "accepted": [
+        "160"
+      ],
+      "explain": "Class marks: 50, 150, 250. Sum(f*x) = 4(50) + 10(150) + 6(250) = 200 + 1500 + 1500 = 3200. Sum(f) = 20. Mean = 3200 ÷ 20 = **₹160**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Assumed-mean method**\nChoose a convenient value *a* (usually a middle class mark). Let `d = x - a`. Then\n`x-bar = a + Sum(f*d) / Sum(f)`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Class marks are 10, 30, 50, 70, 90 and the assumed mean is a = 50. What are the deviations d = x − a?",
+      "options": [
+        "−40, −20, 0, 20, 40",
+        "40, 20, 0, 20, 40",
+        "−2, −1, 0, 1, 2",
+        "10, 30, 50, 70, 90"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Those lost their signs. A class mark below a gives a negative deviation.",
+        "Those are the step-deviations u, after dividing by h = 20. Here we only subtract a.",
+        "Those are the class marks themselves. Subtract a = 50 from each."
+      ],
+      "explain": "d = x − 50 gives **−40, −20, 0, 20, 40**. They are small and balanced around 0, which is why a middle class mark makes a good a."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Step-deviation method** (best when class sizes are equal)\nLet `u = (x - a) / h`. Then\n`x-bar = a + h * ( Sum(f*u) / Sum(f) )`.\nHere the *u* values are small whole numbers like -2, -1, 0, 1, 2, which makes mental arithmetic easy. All three methods give the **same** answer."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "From x to d to u",
+      "instructions": "Assumed mean a = 50, class size h = 20. Slide through the class marks and watch d and u.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Class mark x",
+          "min": 10,
+          "max": 90,
+          "step": 20,
+          "start": 10
+        },
+        "bars": [
+          {
+            "label": "d = x − 50",
+            "per": 1,
+            "plus": -50
+          },
+          {
+            "label": "u = d ÷ 20",
+            "per": 0.05,
+            "plus": -2.5
+          }
+        ],
+        "readout": "Class mark {x}: d = **{0}**, u = **{1}**. The bar shows the size; the sign tells you which side of a you are."
+      },
+      "challenge": {
+        "scenario": "Marks in a school test are grouped 0-20, 20-40, 40-60, 60-80 and 80-100. The class teacher finds the mean by the step-deviation method with a = 50 and h = 20, and needs u for the 60-80 class.",
+        "target": {
+          "x": 70
+        },
+        "ask": {
+          "prompt": "Slide to the class mark of the 60-80 class. What is u for that class?",
+          "answer": 1,
+          "reads": "bar:1"
+        },
+        "hints": [
+          "The class mark is the middle of the class. Slide to the middle of 60-80 and read the u bar.",
+          "The class mark is halfway between 60 and 80. Then d = x − 50, and u = d ÷ 20."
+        ],
+        "explain": "The class mark is (60 + 80) ÷ 2 = 70. Then d = 70 − 50 = 20 and u = 20 ÷ 20 = **1**: the class sits one step above the assumed mean.",
+        "hi": {
+          "scenario": "स्कूल की एक परीक्षा के अंक 0-20, 20-40, 40-60, 60-80 और 80-100 वर्गों में बँटे हैं। कक्षा-शिक्षक पद-विचलन विधि से a = 50 और h = 20 लेकर माध्य निकालते हैं, और उन्हें 60-80 वर्ग का u चाहिए।",
+          "prompt": "60-80 वर्ग के वर्ग-चिह्न पर स्लाइड कीजिए। उस वर्ग का u कितना है?",
+          "hints": [
+            "वर्ग-चिह्न वर्ग का बीच वाला मान होता है। 60-80 के बीच वाले मान पर स्लाइड कीजिए और u वाली पट्टी पढ़िए।",
+            "वर्ग-चिह्न 60 और 80 के ठीक बीच में है। फिर d = x − 50, और u = d ÷ 20।"
+          ],
+          "explain": "वर्ग-चिह्न (60 + 80) ÷ 2 = 70 है। तब d = 70 − 50 = 20 और u = 20 ÷ 20 = **1**: यह वर्ग कल्पित माध्य से एक कदम ऊपर है।"
+        }
+      },
+      "question": {
+        "prompt": "What value of u does the class mark **90** give?",
+        "options": [
+          "40",
+          "2",
+          "4.5",
+          "−2"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "40 is d = 90 − 50. Now divide by h = 20.",
+          null,
+          "4.5 is 90 ÷ 20, which forgot to subtract a = 50 first.",
+          "90 is above a = 50, so its u is positive."
+        ],
+        "explain": "u = (90 − 50) ÷ 20 = 40 ÷ 20 = **2**. The class marks 10, 30, 50, 70, 90 turn into −2, −1, 0, 1, 2: tiny whole numbers."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "u just counts classes",
+      "body": "When the classes are all the same size, u simply counts how many classes you are from the assumed mean: one class above a is u = 1, two classes below is u = −2. You can write the whole u column without dividing anything."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "ITsbd7Fp_AY",
+        "duration": 306,
+        "title": "Finding Mean of Grouped Data | Statistics | Class 10 | Maths | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "ITsbd7Fp_AY",
+          "title": "Finding Mean of Grouped Data | Statistics | Class 10 | Maths | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "the first, direct method: find each class mark, multiply it by its frequency, add up, and divide."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video's direct method, all the f*x products are added up. What is that total divided by?",
+      "options": [
+        "The number of classes",
+        "The class size h",
+        "The total frequency, Sum(f)",
+        "The sum of the class marks"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Dividing by the number of classes treats every class as if it held one student. Divide by how many observations there are.",
+        "h is used in the step-deviation method, not to finish the direct method.",
+        null,
+        "The class marks are the x values. Divide by the number of observations, Sum(f)."
+      ],
+      "explain": "Mean = Sum(f*x) ÷ **Sum(f)**: the total of all the values (estimated by class marks) shared over the total number of observations."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Marks of 50 students:\n- 0-20 : f = 7\n- 20-40 : f = 10\n- 40-60 : f = 15\n- 60-80 : f = 8\n- 80-100 : f = 10\n\nClass marks x: 10, 30, 50, 70, 90. Class size h = 20. Sum(f) = 50."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Class marks 10, 30, 50, 70, 90 with frequencies 7, 10, 15, 8, 10. For the direct method, what's the next step?",
+      "options": [
+        "Add the class marks and divide by 5",
+        "Multiply each class mark by its frequency, then add",
+        "Add the frequencies and divide by 5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That treats every class as equally full. 15 students scored around 50 but only 7 around 10, so each mark must be weighted by its frequency.",
+        null,
+        "That gives the average number of students per class, not the average mark."
+      ],
+      "reveal": "**Direct method:** Sum(f*x) = 7(10)+10(30)+15(50)+8(70)+10(90) = 70+300+750+560+900 = 2580.\n`x-bar = 2580/50 = 51.6`.",
+      "explain": "Sum(f*x) weights each class mark by how many students are in that class, then the total is shared over all 50 students."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Same table, now by step-deviation with a = 50 and h = 20. What's the next step?",
+      "options": [
+        "Divide each frequency by 20",
+        "Work out u = (x − 50)/20 for each class",
+        "Subtract 50 from each frequency"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The frequencies stay as they are. It's the class marks that get coded.",
+        null,
+        "Subtracting a applies to the class marks x, not to the frequencies f."
+      ],
+      "reveal": "**Step-deviation method:** take a = 50, h = 20. Then u = (x-50)/20 gives -2, -1, 0, 1, 2.\nf*u = 7(-2)+10(-1)+15(0)+8(1)+10(2) = -14 -10 +0 +8 +20 = 4.\n`x-bar = a + h*(Sum(f*u)/Sum(f)) = 50 + 20*(4/50) = 50 + 1.6 = 51.6`.",
+      "explain": "Code the class marks into u, multiply by f, add, then decode with a + h*(Sum(f*u)/Sum(f))."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Both give **51.6 marks** — the step-deviation method just made the numbers tiny."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Weights (kg) of 40 children: 20-25: 6, 25-30: 14, 30-35: 12, 35-40: 8. With a = 27.5 and h = 5 the u values are −1, 0, 1, 2. Find the mean weight. ___ kg",
+      "accepted": [
+        "30.25"
+      ],
+      "tolerance": 0.01,
+      "explain": "Sum(f*u) = 6(−1) + 14(0) + 12(1) + 8(2) = −6 + 0 + 12 + 16 = 22. Mean = 27.5 + 5 × (22/40) = 27.5 + 2.75 = **30.25 kg**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **Choose the assumed mean *a* to be a class mark near the middle** of the table. This keeps the deviations small and balanced around zero.\n- In the step-deviation method, *u* must come out as whole numbers. If it does not, you have used the wrong *h* or a non-uniform class size — fall back to the assumed-mean method."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Class marks are 15, 25, 35, 45, 55 with h = 10. Which assumed mean is the best choice for the step-deviation method?",
+      "options": [
+        "a = 15",
+        "a = 30",
+        "a = 55",
+        "a = 35"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "15 works, but it's at the end of the table, so the u values run 0 to 4 and get bigger than they need to be.",
+        "30 isn't a class mark, so u = (x − 30)/10 gives −1.5, −0.5, … not whole numbers.",
+        "55 is at the far end: u would run from −4 to 0.",
+        null
+      ],
+      "explain": "**a = 35** is the middle class mark, so u = −2, −1, 0, 1, 2: small, whole and balanced around zero."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Keep the sign of each deviation. A sign slip in f*u is the most common lost mark.\n- The final answer carries the **units of the original data** (marks, kg, rupees), even though the working uses coded values *u*.\n- If some classes are given as 1-10, 11-20 (inclusive form), convert to continuous 0.5-10.5, 10.5-20.5 before finding class marks."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Sign check before you add",
+      "body": "Classes below a get **negative** u; classes above get **positive** u. Quick test: if most of the frequency sits above a, Sum(f*u) should be positive and your mean should land above a. If it lands below, hunt for a lost minus sign."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Find the class mark",
+      "instructions": "The class 11-20 is written in inclusive form. Convert it to a continuous class, then place its class mark.",
+      "widget": {
+        "type": "number-line",
+        "min": 10,
+        "max": 21,
+        "divisions": 22,
+        "target": 11,
+        "format": "decimal",
+        "labelEvery": 2
+      },
+      "explain": "11-20 becomes **10.5-20.5**, so the class mark is (10.5 + 20.5) ÷ 2 = **15.5**. Notice it's the same as (11 + 20) ÷ 2: converting changes the limits, not the middle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: daily earnings of 40 street vendors in Jaipur are ₹200-300: 8, ₹300-400: 20, ₹400-500: 12. Using a = 350 and h = 100, what is the mean?",
+      "options": [
+        "₹350",
+        "₹400",
+        "₹354",
+        "₹360"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "₹350 is the assumed mean. You still have to add the correction h*(Sum(f*u)/Sum(f)).",
+        "₹400 comes from treating the −8 as +8. The class below a has u = −1, so its f*u is −8.",
+        "₹354 adds Sum(f*u) = 4 straight on. Divide by Sum(f) and multiply by h first.",
+        null
+      ],
+      "explain": "u = −1, 0, 1, so Sum(f*u) = −8 + 0 + 12 = 4. Mean = 350 + 100 × (4/40) = 350 + 10 = **₹360**. Most vendors earn above ₹350, so the mean lands above a, as it should."
+    }
+  ]
+}

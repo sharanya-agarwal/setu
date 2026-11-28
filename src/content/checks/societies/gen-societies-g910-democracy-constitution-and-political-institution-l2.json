@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **constitution** is the supreme law of a country: the set of written rules accepted by all people living together that determines how the government is formed, what powers it has, and what limits it must respect. Every democracy needs one, for four reasons.\n- **It generates trust and coordination.** In a diverse society, different groups need a guarantee that the majority will not use its power to crush minorities. The constitution is that guarantee.\n- **It specifies how the government will be constituted.** Who decides? How is a Prime Minister chosen? How long does a legislature last? These cannot be argued afresh after every election."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A new country has three language groups. The two smaller groups agree to join only if the largest group can never ban their languages, however many seats it wins. Which job of a constitution are they asking for?",
+      "options": [
+        "Expressing the aspirations of a people",
+        "Generating trust and coordination",
+        "Saying how long the legislature lasts"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Aspirations are shared goals like justice and equality. These groups want a guarantee against the majority.",
+        null,
+        "That is about how the government is set up. The groups want protection from the majority's power."
+      ],
+      "explain": "A promise that the majority will not crush minorities is what lets different groups **trust** each other enough to live under one government."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **It limits the government's power over citizens.** Fundamental rights mark out an area the government simply may not enter, whatever its majority.\n- **It expresses the aspirations of a people.** The Indian Constitution does not merely organise power; it commits the state to justice, liberty, equality and fraternity."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A party that wins 90% of the seats may pass an ordinary law banning all criticism of the government.",
+      "answer": false,
+      "why": "Fundamental rights mark out an area the government may not enter, whatever its majority. A law that breaks them can be struck down.",
+      "explain": "A huge majority still sits *under* the constitution. That is what limiting the government's power means."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Trust, team sheet, fence, dream",
+      "body": "The four reasons as pictures: **trust** between groups, a **team sheet** saying who plays which role, a **fence** the government cannot cross (rights), and a **dream** for the future (justice, liberty, equality, fraternity)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "A constitution is *supreme* — an ordinary law that contradicts it can be struck down. It is also *entrenched*: it can be amended, but only by a harder procedure than an ordinary law.\n*Board note:* Cambridge and American courses will contrast **codified** constitutions (India, USA) with the **uncodified** British constitution, which is scattered across statutes, conventions and judicial decisions and can be changed by an ordinary Act of Parliament."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the UK, Parliament can change a constitutional rule with an ordinary Act. In India it needs a harder procedure. Which word describes India's constitution here?",
+      "options": [
+        "Uncodified",
+        "Entrenched",
+        "Hereditary",
+        "Concurrent"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Uncodified describes Britain's constitution, scattered across statutes and conventions.",
+        null,
+        "Hereditary describes kings and queens, not constitutions.",
+        "Concurrent is a list of shared law-making subjects, borrowed from Australia."
+      ],
+      "explain": "**Entrenched**: it can be amended, but only by a harder procedure than an ordinary law. India's is also *codified*, written down in one document."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The Constitution was drafted not by the government of the day but by a specially chosen **Constituent Assembly**.\n- Elected indirectly by the members of the provincial assemblies under the Cabinet Mission Plan; first met on **9 December 1946**. After Partition, the Assembly for India had **299 members**.\n- On 13 December 1946 Nehru moved the **Objectives Resolution**, which laid down the philosophy later distilled into the Preamble."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- Dr **Rajendra Prasad** was the President of the Assembly; Dr **B. R. Ambedkar** chaired the seven-member **Drafting Committee**; B. N. Rau was the Constitutional Adviser.\n- The Assembly worked for **2 years, 11 months and 18 days**, in open sessions with published debates, clause by clause.\n- The Constitution was **adopted on 26 November 1949** and **came into force on 26 January 1950**, a date chosen deliberately because *Purna Swaraj* had been declared on 26 January 1930."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l2/ambedkar-final-draft.jpg",
+        "width": 500,
+        "height": 393,
+        "alt": "A black-and-white photo of Dr B. R. Ambedkar, in a dark suit and glasses, handing papers to a smiling Dr Rajendra Prasad, who wears a white cap.",
+        "caption": "Dr B. R. Ambedkar hands the final draft of the Constitution to Dr Rajendra Prasad on 25 November 1949, the day before it was adopted.",
+        "credit": {
+          "title": "File:Dr. Babasaheb Ambedkar, chairman of the Drafting Committee, presenting the final draft of the Indian Constitution to Dr. Rajendra Prasad on 25 November, 1949.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Babasaheb_Ambedkar%2C_chairman_of_the_Drafting_Committee%2C_presenting_the_final_draft_of_the_Indian_Constitution_to_Dr._Rajendra_Prasad_on_25_November%2C_1949.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: Ambedkar hands the finished draft to Rajendra Prasad. Why to Prasad?",
+      "options": [
+        "Prasad was the Prime Minister",
+        "Prasad was the President of the Constituent Assembly",
+        "Prasad was the Constitutional Adviser",
+        "Prasad chaired the Drafting Committee"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nehru was the Prime Minister. The draft goes to whoever leads the Assembly.",
+        null,
+        "B. N. Rau was the Constitutional Adviser.",
+        "That was Ambedkar himself, the one handing it over."
+      ],
+      "explain": "Ambedkar chaired the **Drafting Committee**, which wrote the draft; **Rajendra Prasad**, as President of the Assembly, received it for the whole Assembly to adopt."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put these events in order, earliest first.",
+      "items": [
+        "The Constituent Assembly first meets",
+        "Nehru moves the Objectives Resolution",
+        "The Constitution is adopted",
+        "The Constitution comes into force"
+      ],
+      "explain": "9 December 1946 → 13 December 1946 → **26 November 1949** (adopted, which is why it is Constitution Day) → **26 January 1950** (in force, Republic Day)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The framers borrowed openly and adapted carefully:\n- Parliamentary system, rule of law and single citizenship — **Britain**\n- Fundamental Rights, judicial review, independent judiciary — **United States**\n- Directive Principles of State Policy — **Ireland**\n- Federal scheme with a strong centre and residuary powers — **Canada** and the Government of India Act, 1935\n- Concurrent List and joint sittings — **Australia**"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Where did it come from?",
+      "instructions": "Tap each feature of India's Constitution into the country it was borrowed from.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "uk",
+            "label": "Britain"
+          },
+          {
+            "id": "us",
+            "label": "United States"
+          },
+          {
+            "id": "ie",
+            "label": "Ireland"
+          }
+        ],
+        "items": [
+          {
+            "text": "Parliamentary system",
+            "group": "uk"
+          },
+          {
+            "text": "Single citizenship",
+            "group": "uk"
+          },
+          {
+            "text": "Fundamental Rights",
+            "group": "us"
+          },
+          {
+            "text": "Judicial review",
+            "group": "us"
+          },
+          {
+            "text": "Independent judiciary",
+            "group": "us"
+          },
+          {
+            "text": "Directive Principles of State Policy",
+            "group": "ie"
+          }
+        ]
+      },
+      "explain": "Britain gave the **way Parliament works**, the USA the **rights and the courts that protect them**, and Ireland the **Directive Principles**, goals for the state."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Borrowing was legitimate because the institutions were reshaped for Indian conditions and, crucially, adopted by Indians themselves after debate."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Because so many features were borrowed, India's Constitution is simply a copy of other constitutions.",
+      "answer": false,
+      "why": "The borrowed institutions were reshaped for Indian conditions and adopted by Indians themselves after open debate, clause by clause.",
+      "explain": "Borrowing an idea and adapting it after debate is design, not copying."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "When apartheid ended, the Black majority that had been oppressed for decades could finally win power. What do you think happened next?",
+      "options": [
+        "The new majority took revenge on the white minority",
+        "Both sides negotiated one set of rules for everyone",
+        "The white minority kept power by force"
+      ],
+      "answer": 1,
+      "reveal": "Both sides **negotiated a common set of rules**. Each gave something up, and the result was one of the finest constitutions in the world.",
+      "explain": "Read on to see what each side demanded."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Under **apartheid** (1948-1994), South Africa's white minority government segregated every aspect of life by race. The African National Congress led resistance; **Nelson Mandela** was imprisoned for 28 years. By the late 1980s, sustained protest and international sanctions had made apartheid unsustainable.\nWhat followed is the classic case study of constitutional design."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- Apartheid was repealed in 1990-91 and the first non-racial election was held in **1994**, making Mandela President.\n- Instead of taking revenge, the oppressed majority and the former oppressors **negotiated a common set of rules**. Whites demanded protection of property and minority rights; the ANC demanded majority rule and social justice; both sides compromised.\n- The result — the interim constitution and then the Constitution of **1996** — contains an extensive Bill of Rights and is widely described as one of the finest in the world."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l2/mandela-voting-1994.jpg",
+        "width": 538,
+        "height": 800,
+        "alt": "A black-and-white photo of a smiling Nelson Mandela, in a white shirt, dropping a long ballot paper into a ballot box.",
+        "caption": "Nelson Mandela votes in South Africa's first non-racial election in 1994, after 28 years in prison.",
+        "credit": {
+          "title": "File:Mandela voting in 1994.jpg",
+          "author": "Paul Weinberg",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandela_voting_in_1994.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: Mandela votes in 1994. In the talks before it, white South Africans wanted their property and minority rights protected. What did the ANC demand?",
+      "options": [
+        "Majority rule and social justice",
+        "Revenge for apartheid",
+        "A separate country for Black South Africans",
+        "A ban on white political parties"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Revenge is exactly what was set aside. Both sides compromised instead.",
+        "Separation was apartheid's idea. The ANC wanted one country with equal votes.",
+        "Banning the other side would have ended the negotiation, not made it work."
+      ],
+      "explain": "The ANC wanted **majority rule and social justice**; whites wanted property and minority rights. Both compromised, and the 1996 Constitution with its Bill of Rights protects both."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**The lesson for constitutional design:** a constitution works only when *both* sides believe they are safer inside it than outside it. India's own framers faced a similar problem — Partition violence, integration of 565 princely states, and enormous social diversity — and answered it with the same instrument: guaranteed rights plus a fair procedure everyone could accept."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A country's winning party writes a constitution that protects only its own supporters' rights. Using the lesson for constitutional design, what is most likely?",
+      "options": [
+        "It will last, because the winners have the most votes",
+        "The losers feel safer outside it, so it is unlikely to hold",
+        "It is fine, as long as elections are held every five years"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Winning the most votes does not make the other side accept the rules. Ask who feels safe inside them.",
+        null,
+        "Elections alone do not make losers trust a set of rules that offers them no protection."
+      ],
+      "explain": "A constitution works only when **both sides** believe they are safer inside it than outside it. South Africa and India both answered this with guaranteed rights plus a fair procedure."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Learn the Preamble as a sequence of keywords, each with a one-line meaning:\n- **Sovereign** — India is internally supreme and externally free of foreign control.\n- **Socialist** — the state works to reduce inequality of wealth (a *democratic* socialism, not state ownership of everything).\n- **Secular** — the state has no official religion and treats all religions equally; there is a *principled distance*, not hostility, from religion."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A state government gives the same building grants to a temple, a mosque, a church and a gurdwara, under the same rules, and has no official religion. Which Preamble word does this fit?",
+      "options": [
+        "Sovereign",
+        "Socialist",
+        "Secular",
+        "Republic"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Sovereign is about freedom from foreign control.",
+        "Socialist is about reducing inequality of wealth.",
+        null,
+        "Republic means the head of state is elected."
+      ],
+      "explain": "**Secular** in India means no official religion and equal treatment of all religions: a principled distance, not hostility."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Democratic** — rulers are chosen by the people through universal adult franchise.\n- **Republic** — the head of state is elected, not hereditary.\n- **Justice** (social, economic, political), **Liberty** (of thought, expression, belief, faith and worship), **Equality** (of status and opportunity), **Fraternity** (assuring the dignity of the individual and the unity and integrity of the nation)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l2/preamble.jpg",
+        "width": 619,
+        "height": 960,
+        "alt": "The Preamble to the Constitution of India in gold letters on a pale stone panel, beginning \"We, the people of India\" and ending \"do hereby adopt, enact and give to ourselves this Constitution\".",
+        "caption": "The Preamble as it reads today, carved in gold letters. It is dated the twenty-sixth day of November, 1949.",
+        "credit": {
+          "title": "File:Preamble of Constitution of India.jpg",
+          "author": "Government of India",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Preamble_of_Constitution_of_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: India is called a *Sovereign Socialist Secular Democratic* **Republic**. Which of these would break the word *Republic*?",
+      "options": [
+        "The head of state's eldest child automatically becomes the next head of state",
+        "A party wins an election and forms the government",
+        "The state helps poorer families more than richer ones"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Winning an election is democratic, so it fits the Preamble.",
+        "That fits *Socialist*, reducing inequality of wealth."
+      ],
+      "explain": "In a **republic** the head of state is elected, not hereditary. India's President is elected, never born into the job."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Key fact:** the words *Socialist*, *Secular* and *Integrity* were **not** in the original 1950 Preamble; they were inserted by the **42nd Amendment, 1976**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The Preamble that came into force on 26 January 1950 already called India a secular republic.",
+      "answer": false,
+      "why": "Socialist, Secular and Integrity were inserted by the 42nd Amendment in 1976, so the 1950 Preamble did not contain them.",
+      "explain": "The words you see on today's Preamble are 26 years younger than the date carved at the bottom."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Amendment (Article 368) has three routes:**\n- **Simple majority** of those present and voting — e.g. creating a new state, changing state names.\n- **Special majority** — a majority of the total membership of each House *and* two-thirds of those present and voting — e.g. Fundamental Rights, Directive Principles.\n- **Special majority + ratification by at least half the state legislatures** — for federal provisions such as the election of the President, the distribution of powers between Union and states, and the Seventh Schedule."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which route to amend?",
+      "instructions": "Tap each change into the amendment route it needs.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "simple",
+            "label": "Simple majority"
+          },
+          {
+            "id": "special",
+            "label": "Special majority"
+          },
+          {
+            "id": "states",
+            "label": "Special majority + half the states"
+          }
+        ],
+        "items": [
+          {
+            "text": "Creating a new state",
+            "group": "simple"
+          },
+          {
+            "text": "Changing a state's name",
+            "group": "simple"
+          },
+          {
+            "text": "Changing a Fundamental Right",
+            "group": "special"
+          },
+          {
+            "text": "Changing a Directive Principle",
+            "group": "special"
+          },
+          {
+            "text": "Changing how the President is elected",
+            "group": "states"
+          },
+          {
+            "text": "Moving powers between the Union and the states",
+            "group": "states"
+          }
+        ]
+      },
+      "explain": "New states and names need only a **simple majority**. Rights and Directive Principles need a **special majority**. Anything about the federal balance (the President's election, Union-state powers, the Seventh Schedule) also needs **half the state legislatures**, because it affects the states themselves."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Does it touch the states?",
+      "body": "Ask one question: does the change affect how power is shared with the states? If **yes**, the states must agree too (half of them). If it is about rights or goals, a special majority in Parliament is enough."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "And since **Kesavananda Bharati (1973)**, no amendment may destroy the **basic structure** of the Constitution — supremacy of the Constitution, rule of law, judicial review, secularism, federalism, free and fair elections."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Parliament passes, by special majority, an amendment saying courts may no longer review any law. What happens if it is challenged?",
+      "options": [
+        "It stands, because a special majority voted for it",
+        "It stands only if half the states also agree",
+        "It is struck down, because judicial review is part of the basic structure"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A special majority is enough for most changes, but not for destroying the basic structure.",
+        "Even state ratification cannot save an amendment that destroys the basic structure.",
+        null
+      ],
+      "explain": "Since **Kesavananda Bharati (1973)**, no amendment may destroy the basic structure, and **judicial review** is part of it. Parliament can change the Constitution, but not dismantle it."
+    }
+  ]
+}

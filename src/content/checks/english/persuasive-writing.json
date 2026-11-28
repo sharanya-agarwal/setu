@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Ancient Greek thinkers noticed that speakers persuade in three main ways, and the labels have stuck for over two thousand years. **Ethos** is an appeal to *trust*: the writer convinces you they are credible and worth believing — *As a nurse of twenty years, I have seen what fizzy drinks do to young teeth.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/persuasive-writing/aristotle-bust.jpg",
+        "width": 500,
+        "height": 669,
+        "alt": "A white marble bust of a bearded man with curly hair, wearing a draped robe carved from striped brown and cream stone.",
+        "caption": "A marble bust of Aristotle, the Ancient Greek thinker whose book on persuasion gave us the words ethos, pathos and logos.",
+        "credit": {
+          "title": "File:Aristotle Altemps Inv8575.jpg",
+          "author": "After Lysippos",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A cricket coach writes in the school magazine: *I have coached state under-16 teams for twelve years, so believe me — warming up properly prevents injuries.* What makes this an appeal to **ethos**?",
+      "options": [
+        "It builds trust in the coach by telling us about his experience",
+        "It gives a statistic about injuries",
+        "It uses the word *believe*, which is an emotion",
+        "It mentions cricket, which readers love"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There is no number about injuries here. Look at what the coach tells us about *himself* before he makes his claim.",
+        "*Believe me* is a request to trust him, and trust is the point. But the trust comes from his twelve years of coaching: that is what ethos rests on.",
+        "Liking cricket would be a feeling. The sentence persuades through who is speaking: an experienced coach."
+      ],
+      "explain": "The coach puts his **credibility** first, twelve years with state teams, so we trust the advice that follows. Persuading through the speaker's experience and character is **ethos**, just like the nurse of twenty years."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Pathos** is an appeal to *emotion*: it makes you feel something — pity, anger, hope or fear. **Logos** is an appeal to *logic*: facts, statistics and reasoned steps that make the argument add up."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Hear the English word inside",
+      "body": "**Logos** sounds like *logic*: the head. **Pathos** hides inside *sympathy*: the heart. **Ethos** is close to *ethics*, a person's character: can you trust who is speaking?"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "3klMM9BkW5o",
+        "title": "How to use rhetoric to get what you want - Camille A. Langston",
+        "channel": "TED-Ed",
+        "duration": 269,
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "3klMM9BkW5o",
+          "title": "How to use rhetoric to get what you want - Camille A. Langston",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how Aristotle sorted ways of persuading, and what each of the three appeals, ethos, logos and pathos, leans on."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and the cards name three appeals. A notice on the school board says: *Our water tank holds 5,000 litres and we use 4,500 litres a day, so one tap left running could leave us dry by evening.* Which appeal is this?",
+      "options": [
+        "Ethos",
+        "Pathos",
+        "Logos"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Ethos would tell us why to trust the writer, such as their job or experience. This notice says nothing about who wrote it.",
+        "Running out of water is worrying, but the notice persuades with numbers and a chain of reasoning, not with a feeling.",
+        null
+      ],
+      "explain": "Figures (5,000 and 4,500 litres) and a reasoned step (*so* one tap left running could leave us dry) make this an appeal to **logos**, the head."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Head, heart or handshake?",
+      "instructions": "Each line comes from a letter asking for a new library in your colony. Tap each one into the appeal it uses.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ethos",
+            "label": "Ethos (trust)"
+          },
+          {
+            "id": "pathos",
+            "label": "Pathos (emotion)"
+          },
+          {
+            "id": "logos",
+            "label": "Logos (logic)"
+          }
+        ],
+        "items": [
+          {
+            "text": "As the colony's librarian for fifteen years, I know what children here ask for.",
+            "group": "ethos"
+          },
+          {
+            "text": "Our head teacher, who has run three school libraries, supports this plan.",
+            "group": "ethos"
+          },
+          {
+            "text": "Picture Meera, nine years old, with no book to read all summer.",
+            "group": "pathos"
+          },
+          {
+            "text": "Imagine the joy on a child's face when they borrow their first book.",
+            "group": "pathos"
+          },
+          {
+            "text": "The nearest library is 6 km away, and only 2 buses a day go there.",
+            "group": "logos"
+          },
+          {
+            "text": "A survey of 200 families found that 170 would use a library every week.",
+            "group": "logos"
+          }
+        ]
+      },
+      "explain": "Experience and authority (a librarian, a head teacher) build **ethos**. A child's story or an imagined feeling stirs **pathos**. Distances, bus times and survey numbers are **logos**. A strong letter would use some of each."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Strong persuasion usually blends all three. An argument that is pure emotion feels manipulative; one that is pure logic feels cold. The art is balancing the head (logos), the heart (pathos) and the handshake (ethos)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The most persuasive speech uses only pathos, because feelings are always stronger than facts.",
+      "answer": false,
+      "why": "An argument that is pure emotion feels manipulative, so readers start to distrust it. Strong persuasion blends the head (logos), the heart (pathos) and the handshake (ethos).",
+      "explain": "Balance wins: emotion to make people care, facts to show you are right, and credibility so they trust you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Direct address** speaks to the reader as *you*, pulling them into the argument and making it personal: *You already know how it feels to be ignored.* It is hard to stay neutral when a writer is talking straight to you."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/persuasive-writing/kitchener-poster.jpg",
+        "width": 827,
+        "height": 1238,
+        "alt": "An old magazine cover: under the red title London Opinion, a moustached army officer stares and points straight out at the viewer, above the words Your country needs YOU.",
+        "caption": "A 1914 magazine cover by Alfred Leete. The pointing finger and the huge YOU were soon copied onto army recruiting posters.",
+        "credit": {
+          "title": "File:Kitchener poster by Alfred Leete.jpg",
+          "author": "Alfred Leete",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchener_poster_by_Alfred_Leete.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: *Your country needs YOU*, with a finger pointing straight out of the page. Why does the word YOU make the message hard to ignore?",
+      "options": [
+        "It is direct address: each reader feels the message is aimed at them personally",
+        "It is a statistic, so it proves the argument",
+        "It tells us the speaker is an expert, so we trust him",
+        "It is printed in capital letters, which always makes writing persuasive"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There are no numbers on the cover. The power comes from who the message is spoken to.",
+        "The uniform might add some trust, but the question is about the word YOU. Who is it talking to?",
+        "Big letters catch the eye, but capitals alone persuade no one. It is *who* the word points at that matters."
+      ],
+      "explain": "*YOU* is **direct address**: it speaks straight to whoever is looking, and the pointing finger does the same with a picture. It is hard to stay neutral when a message is talking straight to you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A **rhetorical question** is a question asked for effect, not for an answer: *How much longer can we pretend this is fine?* The reader supplies the answer in their own head, so they feel they reached the conclusion themselves."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kabir is writing a speech asking for a cycle lane outside school. Which line is a **rhetorical question**?",
+      "options": [
+        "What time does the school bus leave in the morning?",
+        "Who among us wants to dodge lorries just to get to class?",
+        "You deserve a safe way to get to school.",
+        "A cycle lane would cost the city very little."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is a real question: someone needs the answer. A rhetorical question already has an obvious answer the reader supplies in their head.",
+        null,
+        "That speaks to *you*, so it is direct address, but it is a statement, not a question.",
+        "That is a statement making a point, not a question."
+      ],
+      "explain": "Nobody actually answers *Who among us wants to dodge lorries?* The answer, *nobody*, forms in the listener's own head, so they feel they reached the conclusion themselves. That is a **rhetorical question**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Both techniques close the gap between writer and reader. Used sparingly they feel powerful; used constantly they feel like nagging, so choose your moments with care."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Don't nag",
+      "body": "Save a rhetorical question for the moment that matters most, often the opening or the end of a paragraph. If three sentences in a row end with a question mark, cut two of them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The **rule of three** groups ideas in threes, because a trio feels complete, balanced and memorable: *this plan is unfair, unaffordable and unnecessary.* Politicians and advertisers lean on it constantly because our ears seem to love the rhythm of three."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which slogan for a clean-up drive at Juhu beach uses the **rule of three**?",
+      "options": [
+        "Please help us clean the beach this Sunday.",
+        "Our beach should be clean, safe and beautiful.",
+        "Isn't it time we cleaned our beach?",
+        "The beach is dirty and we need help."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is a polite request, but it doesn't group ideas in threes.",
+        null,
+        "This is a rhetorical question, a different technique.",
+        "Count the ideas: dirty, and we need help. That is two, not a balanced trio."
+      ],
+      "explain": "*Clean, safe and beautiful* is a trio of qualities with a satisfying rhythm: the **rule of three**. It feels complete, so it sticks in the memory."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Two feels unfinished, four feels like a list",
+      "body": "Read your trio aloud. Two items leave the ear waiting; four or more start to sound like a shopping list. Put the longest or strongest item last, so the trio ends with a punch."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Repetition more broadly hammers a phrase home — *We will not wait. We will not be silent. We will not back down.* — combining the rule of three with a repeated opening. Notice how the pattern itself carries force, almost before you register what is being said."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which closing line for a speech about saving the city's lakes combines the rule of three with a **repeated opening**?",
+      "options": [
+        "Our lakes are shrinking, birds are leaving and wells are drying.",
+        "We must clean them. We must protect them. We must keep them for our children.",
+        "Do we really want to lose our lakes forever?",
+        "Lakes matter because they store rainwater."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is a strong trio, but each part starts differently. Look for three parts that open with the same words.",
+        null,
+        "That is a rhetorical question, a single line with no pattern of three.",
+        "This is a reason (logos), with no trio and no repetition."
+      ],
+      "explain": "*We must… We must… We must…* repeats the same opening three times, so the rule of three and repetition work together, just like *We will not wait. We will not be silent. We will not back down.*"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Name the technique",
+      "instructions": "These lines come from speeches at a school assembly. Tap each into the technique it uses.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "direct",
+            "label": "Direct address"
+          },
+          {
+            "id": "question",
+            "label": "Rhetorical question"
+          },
+          {
+            "id": "three",
+            "label": "Rule of three"
+          }
+        ],
+        "items": [
+          {
+            "text": "You have the power to change this school.",
+            "group": "direct"
+          },
+          {
+            "text": "Each one of you can save a litre of water today.",
+            "group": "direct"
+          },
+          {
+            "text": "Is a cleaner playground really too much to ask?",
+            "group": "question"
+          },
+          {
+            "text": "Why should younger students always get the worst slot in the canteen?",
+            "group": "question"
+          },
+          {
+            "text": "Our garden will be greener, cooler and calmer.",
+            "group": "three"
+          },
+          {
+            "text": "We read together, we play together, we win together.",
+            "group": "three"
+          }
+        ]
+      },
+      "explain": "Lines that talk straight to *you* are **direct address**. Questions that don't need an answer are **rhetorical questions**. Balanced trios, like *greener, cooler and calmer*, use the **rule of three**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **counter-argument** is the opposing view, and weaving one in actually makes *your* case stronger, not weaker. When you write *Some will argue that a longer school day is exhausting — and they have a point — but a timetable with real breaks solves that*, you show the reader you have thought fairly and left no obvious gap for them to poke."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The move has two steps: name the objection honestly, then answer it (this reply is called a rebuttal). Ignoring the other side leaves your argument looking one-sided; facing it head-on makes you look reasonable and in control."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Ananya is arguing that the canteen should stop selling fried snacks. Put her paragraph in the best order.",
+      "items": [
+        "Our canteen should stop selling fried snacks every day.",
+        "Some students will say they should be free to choose what they eat, and choice does matter.",
+        "But the canteen can still offer tasty choices, such as poha, idli and fruit chaat, that keep us going all afternoon."
+      ],
+      "explain": "First her own view, then the objection named honestly (the **counter-argument**), then her answer to it (the **rebuttal**). Answering the other side leaves no obvious gap for a reader to poke."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Signal words do the work",
+      "body": "Open the objection with *Some people argue…* or *It is true that…*, then turn it round with *However…* or *But…*. Those turning words tell the reader your rebuttal is coming."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "If you mention the other side's argument, you weaken your own case, so it is best to leave it out.",
+      "answer": false,
+      "why": "Naming the objection and then answering it makes you look fair and in control. Ignoring the other side leaves your argument looking one-sided.",
+      "explain": "A counter-argument only weakens you if you leave it unanswered. Name it, then rebut it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Once you can name these techniques, you cannot un-see them. Charity appeals stack pathos (one child's story) on top of logos (the statistic underneath). Adverts borrow ethos by hiring a doctor or a champion athlete to vouch for a product. Political speeches roll out the rule of three and answer their critics before the critics can speak."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A TV advert shows a famous Indian badminton champion saying she drinks a certain health drink every morning. Which appeal is the advert borrowing?",
+      "options": [
+        "Logos, because she gives a fact about her mornings",
+        "Ethos, because we trust and admire the champion",
+        "Pathos, because adverts are always emotional",
+        "A counter-argument, because she answers the critics"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There is no evidence that the drink works, only a famous person using it. The persuasion rests on who is speaking.",
+        null,
+        "Some adverts do stir feelings, but this one works because of the champion's fame and success.",
+        "No opposing view is named or answered here."
+      ],
+      "explain": "The advert hires a champion athlete to vouch for the product, so it borrows her credibility: **ethos**. Notice that it proves nothing about the drink itself."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "This makes you a sharper writer and a safer reader. The same skills that help you win a debate or write a strong letter also help you recognise when someone is trying to steer you — and decide whether to let them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: you are giving a short talk to **Class 2** children about not wasting water. Which opening suits this audience best?",
+      "options": [
+        "Imagine you turn on the tap to brush your teeth and nothing comes out. What would you do?",
+        "Water-use data for each ward of the city shows a steady rise across several years.",
+        "As someone who has read many reports on water, I can assure you that waste is a problem.",
+        "Some may argue that water is a renewable resource; however, this argument fails to consider rising demand."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Data like this suits a council meeting, not seven-year-olds. Match the technique to the audience.",
+        "This is ethos, but young children won't be won over by reports. Think about what they can picture.",
+        "A counter-argument is useful for older readers. For small children this is far too complex."
+      ],
+      "explain": "Young children respond to something they can picture: direct address (*you*), a feeling (pathos) and a question to think about. Choosing techniques to suit the audience is the heart of persuasion."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **primary source** is created *at the time* of the events by someone who experienced them — a letter, a chronicle, a coin, a painting or a tax record from the period."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Razia Sultan ruled Delhi from 1236 to 1240. Which of these is a **primary source** about her reign?",
+      "options": [
+        "A TV serial about her life, made in 2015",
+        "A chronicle by Minhaj-us-Siraj, a scholar who lived at the Delhi court in her time",
+        "A modern school textbook chapter on the Delhi Sultanate",
+        "A website summary written last year"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A TV serial made centuries later is someone's interpretation, not evidence from the time.",
+        null,
+        "A modern textbook is written long after the events, using older evidence.",
+        "Anything written last year was made long after Razia's reign."
+      ],
+      "explain": "Minhaj-us-Siraj lived at the Delhi court in Razia's time and wrote about the period, so his chronicle was created **at the time** by someone who experienced it: a **primary source**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **secondary source** is made *later*, interpreting earlier evidence — a modern textbook, a documentary or a historian's biography. Knowing which kind you are holding shapes how you use it: primary sources bring you close to the event, while secondary sources offer analysis and hindsight."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Primary or secondary?",
+      "instructions": "Tap each source into the right group: made at the time, or made later?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "primary",
+            "label": "Primary source"
+          },
+          {
+            "id": "secondary",
+            "label": "Secondary source"
+          }
+        ],
+        "items": [
+          {
+            "text": "A coin minted by a medieval king",
+            "group": "primary"
+          },
+          {
+            "text": "A manor's tax record from 1340",
+            "group": "primary"
+          },
+          {
+            "text": "A merchant's letter written during the plague in 1348",
+            "group": "primary"
+          },
+          {
+            "text": "Ibn Battuta's account of his own years in Delhi, written in the 1350s",
+            "group": "primary"
+          },
+          {
+            "text": "A 2019 documentary about medieval castles",
+            "group": "secondary"
+          },
+          {
+            "text": "A historian's modern biography of Razia Sultan",
+            "group": "secondary"
+          },
+          {
+            "text": "Your school textbook's chapter on feudalism",
+            "group": "secondary"
+          }
+        ]
+      },
+      "explain": "The coin, the tax record, the letter and Ibn Battuta's account were all made **at the time** by people living through those years: **primary**. The documentary, the biography and the textbook were made **later** to interpret older evidence: **secondary**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Primary = present",
+      "body": "**P**rimary means the maker was **p**resent in that time. **S**econdary means it was made **s**ince, looking back. Ask one question: *was this made back then, or about back then?*"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "uwjKRjIfxhE",
+        "duration": 301,
+        "title": "Similarities and differences: primary and secondary sources | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "uwjKRjIfxhE",
+          "title": "Similarities and differences: primary and secondary sources | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a primary source and a secondary source tell the story of the same event, the 1893 World's Fair, in different ways."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video compares sources about the 1893 World's Fair in Chicago. Which of these would be a **secondary** source about the fair?",
+      "options": [
+        "A diary kept by a visitor at the fair in 1893",
+        "A photograph taken at the fair",
+        "An article written in 2020 explaining why the fair mattered",
+        "A ticket printed for the fair"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The diary was written at the time by someone who was there: a primary source.",
+        "A photograph taken at the fair was made at the time: a primary source.",
+        null,
+        "The ticket was made for the fair itself, at the time: a primary source."
+      ],
+      "explain": "The 2020 article was made **later** and interprets older evidence with hindsight: a **secondary source**. The diary, photo and ticket all come from 1893 itself."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Historians evaluate a source using **OPVL**. *Origin* asks who made it, when and where (its **provenance**). *Purpose* asks why it was created — to inform, to persuade, to record? *Value* asks what the source is genuinely useful for. *Limitation* asks what weaknesses reduce its reliability."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A student writes about a medieval tax record: *\"It only lists families who owned land, so it tells us nothing about the poorest villagers.\"* Which OPVL question is the student answering?",
+      "options": [
+        "Origin",
+        "Purpose",
+        "Limitation",
+        "Value"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Origin is about who made the source, when and where. The student is pointing out a gap.",
+        "Purpose is about why the record was made. The student is pointing out what it leaves out.",
+        null,
+        "Value is what a source is good for. The student is describing a weakness."
+      ],
+      "explain": "Pointing out what a source **cannot** tell us is a **Limitation**: a weakness that reduces how much we can rely on it for some questions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Asking these four questions turns you from a reader into an *investigator*, weighing a source instead of simply believing it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "*\"A poem written in 1300 by a poet paid by the king, to praise the king's victories.\"* Which two OPVL questions does this sentence answer?",
+      "options": [
+        "Value and Limitation",
+        "Origin and Purpose",
+        "Only Value",
+        "Limitation and Origin"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Value and Limitation are your judgements about the source. This sentence just tells you facts about where it came from and why.",
+        null,
+        "The sentence does not say what the poem is useful for. It says who made it, when, and why.",
+        "Nothing here is a weakness yet. Who, when and why are two other letters."
+      ],
+      "explain": "*Written in 1300 by a poet paid by the king* is the **Origin** (who and when); *to praise the king's victories* is the **Purpose** (why). Knowing both warns you the poem may flatter the king."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Four quick questions",
+      "body": "**O**: Who made it, when, where? **P**: Why? **V**: What is it good for? **L**: What's the catch? O and P are facts you find out; V and L are judgements you make using them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Imagine a chronicle written by a monk who only heard about a distant battle from travellers, weeks after it happened. Its *origin* is a monastery far from the fighting; its *purpose* may be to record God's will. Its *value* is that it shows what people believed and reported."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Now imagine a different account, written by a soldier who fought in the battle, on the evening after it ended. Compared with the monk's chronicle, what is its main **value**?",
+      "options": [
+        "It was written by an eyewitness, soon after the events",
+        "It is certain to be completely fair",
+        "It was written far from the fighting",
+        "It is a secondary source, so it has hindsight"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "An eyewitness can still be one-sided, especially a soldier writing about his own side.",
+        "That describes the monk's monastery, not the soldier.",
+        "A soldier writing the same evening was there at the time: that is a primary source."
+      ],
+      "explain": "The soldier **saw the battle himself** and wrote soon after, so his details are first-hand: a value the monk's chronicle lacks. He may still favour his own side, which OPVL would note as a limitation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "But a key *limitation* is that the monk was **not an eyewitness**, so his details may be second-hand or inaccurate. That does not make the source worthless — it makes it a source to weigh carefully."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Because the monk was not an eyewitness, historians should throw his chronicle away.",
+      "answer": false,
+      "why": "Not being an eyewitness is a **limitation**, not a reason to throw it away. The chronicle still shows what people believed and reported.",
+      "explain": "Every source has limitations. The skill is to weigh a source carefully, not to keep only the perfect ones, because there are none."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A source shows **bias** when it gives a one-sided view that favours a particular person or idea. But a biased source is not a useless source — a piece of propaganda is superb evidence of what its makers *wanted people to believe*. The skill is to notice the bias and the author's **perspective**, then use the source for what it can honestly tell you."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/medieval-sources-and-bias/bayeux-harold-oath.jpg",
+        "width": 500,
+        "height": 342,
+        "alt": "A section of an embroidered cloth. On the left, Duke William sits on a throne and points. In the middle, a man named Harold stands between two holy boxes, touching one with each hand. Above them, Latin words are stitched along the top.",
+        "caption": "The Bayeux Tapestry, made for the Norman side in the 1070s. The Latin says: Harold swore an oath to Duke William.",
+        "credit": {
+          "title": "File:Bayeux Tapestry scene23 Harold sacramentum fecit Willelmo duci.jpg",
+          "author": "Myrabella",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene23_Harold_sacramentum_fecit_Willelmo_duci.jpg"
+        }
+      },
+      "say": "This is part of the Bayeux Tapestry, nearly seventy metres of embroidery telling how William of Normandy conquered England in 1066."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the tapestry was made for the Normans, the winners of 1066. It shows Harold swearing a holy oath to William, before Harold became King of England and William invaded. Why might its makers want to show this oath?",
+      "options": [
+        "To show the weather in 1066",
+        "To prove the tapestry was made by the English",
+        "To show that both sides were equally to blame",
+        "To make William's invasion look fair, because Harold had broken his promise"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The scene is about a promise, not the weather.",
+        "It was made for the Norman side, the winners.",
+        "A one-sided source rarely shares the blame equally. Which side does this scene make look good?",
+        null
+      ],
+      "explain": "Showing Harold swearing loyalty to William made Harold look like an oath-breaker and William's invasion look **justified**. That is **bias**: a view that favours William and the Normans."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Because the Bayeux Tapestry is biased towards the Normans, it is useless to historians.",
+      "answer": false,
+      "why": "A biased source is not a useless source. The tapestry is superb evidence of what the Normans **wanted people to believe** about 1066, and it also shows clothes, weapons and ships of the time.",
+      "explain": "Notice the bias, name the perspective (the Norman winners), then use the source for what it can honestly tell you."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Biased is not the same as useless",
+      "body": "Don't write *\"it is biased, so it is unreliable\"* and stop. Finish the sentence: *\"it is biased towards ___, so it is useful for showing what ___ wanted people to believe.\"* That turns a weakness into evidence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "No single source tells the whole truth, so historians **corroborate**: they compare several sources to see whether they agree. When independent sources point to the same conclusion, we can trust it more; when they clash, that tells us something too."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/medieval-sources-and-bias/bayeux-harold-death.jpg",
+        "width": 500,
+        "height": 436,
+        "alt": "A battle scene from an embroidered cloth. One soldier holds an arrow that seems to stick out near his eye; next to him a man falls as a horseman strikes him with a sword. Latin words are stitched above.",
+        "caption": "The Bayeux Tapestry at the Battle of Hastings, 1066. The Latin says: King Harold is killed.",
+        "credit": {
+          "title": "File:Bayeux Tapestry scene57 Harold death.jpg",
+          "author": "Myrabella",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg"
+        }
+      },
+      "say": "The words above this scene say King Harold is killed. But which of these men is Harold?"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: one man seems to have an arrow near his eye, and another is cut down by a horseman. Historians still argue about which one is Harold. What is the best way for them to decide?",
+      "options": [
+        "Trust whichever figure looks most dramatic",
+        "Compare the tapestry with other independent sources written about the battle",
+        "Ask what most people believe today",
+        "Ignore the question, because sources from 1066 are useless"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "How dramatic a picture looks tells you nothing about whether it is accurate.",
+        null,
+        "Popular belief is not evidence. Many people believe the arrow story only because of this picture.",
+        "Old sources are not useless; they need to be weighed and cross-checked."
+      ],
+      "explain": "Historians **corroborate**: they compare the tapestry with written accounts of the battle. Where independent sources agree, we trust the claim more; where they clash, as they do over Harold's death, the disagreement is itself worth studying."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Cross-checking evidence is what separates careful history from simply repeating one person's account — and it is a skill you can use with news and social media today."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "mistake",
+      "title": "Ten copies are still one source",
+      "body": "Corroboration needs **independent** sources. If ten people forward the same message, that is one source copied ten times, not ten sources agreeing. Ask: did each source find this out separately?"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Kabir gets a forwarded message on his phone: *\"School is closed tomorrow because of heavy rain!\"* Three friends forward him the same message. What should he do, thinking like a historian?",
+      "options": [
+        "Believe it, because three friends sent it",
+        "Ignore all messages, because messages are always false",
+        "Forward it to everyone in the class straight away",
+        "Check it against an independent source, such as the school's own notice or a teacher"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Three forwards of the same message are one source copied three times, not three independent sources.",
+        "Some messages are true. Don't dismiss it; check it.",
+        "Spreading it before checking is how rumours grow.",
+        null
+      ],
+      "explain": "Corroborate with an **independent** source: the school's own notice, website or a teacher. If it agrees, trust the message more; if not, it was a rumour."
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The First World War (1914–18) created a new economic and political situation in India.\n\n- **Economic strain**: defence expenditure was financed by war loans and increased taxes; **customs duties were raised and income tax was introduced**. Prices roughly **doubled between 1913 and 1918**, causing extreme hardship for the common people."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Prices roughly doubled between 1913 and 1918. A family in Kanpur spent ₹6 a week on food in 1913. About how much did the same food cost them in 1918?",
+      "options": [
+        "₹8",
+        "₹12",
+        "₹6",
+        "₹3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is a rise of ₹2. Doubling means the price becomes twice as much: 6 × 2.",
+        null,
+        "Prices did not stay the same: they roughly doubled.",
+        "₹3 is half. Prices went up, not down."
+      ],
+      "explain": "Doubling ₹6 gives **₹12**. Wages did not double, so the same family could now afford far less: that is the *extreme hardship* the war brought."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Forced recruitment**: villages in many parts of India were compelled to supply soldiers, causing widespread anger.\n- **Crop failure and epidemic**: harvests failed in 1918–19 and again in 1920–21, and an influenza epidemic swept the country. According to the census of 1921, some **12 to 13 million people died** of famine and epidemic."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In the First World War, Indian soldiers were all volunteers who chose to join.",
+      "answer": false,
+      "why": "Villages in many parts of India were compelled to supply soldiers. This forced recruitment caused widespread anger.",
+      "explain": "War loans, new taxes, doubled prices, **forced recruitment**, failed harvests and influenza: by 1921, India was angry and suffering."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Into this situation came **Mohandas Karamchand Gandhi**, who returned from South Africa in **1915**. His method was **satyagraha**, a novel idea that emphasised the power of truth and the need to search for truth: if a cause was true and the struggle against injustice was just, physical force was not necessary, and a satyagrahi could win the battle by appealing to the conscience of the oppressor."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is an example of **satyagraha**?",
+      "options": [
+        "Workers burn the factory owner's car to make him listen",
+        "Farmers sit peacefully outside the tax office, refuse an unjust tax, and accept arrest",
+        "A protester bribes an official to cancel an order",
+        "A village hides from the police until the tax is forgotten"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Satyagraha rejects physical force. It wins by appealing to the oppressor's conscience.",
+        null,
+        "Bribery is a trick, not a search for truth. Satyagraha is open and honest.",
+        "Satyagraha is not hiding: it openly faces injustice and accepts the consequences."
+      ],
+      "explain": "**Satyagraha** means the power of truth: if your cause is just, you do not need force. You resist openly and without violence, so the oppressor's conscience is moved."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Its early trials:\n- **Champaran (1917, Bihar)** — against the oppressive plantation system that forced peasants to grow indigo;\n- **Kheda (1917, Gujarat)** — for the remission of revenue after crop failure and plague;\n- **Ahmedabad (1918)** — with cotton mill workers."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l3/gandhi-kheda.jpg",
+        "width": 500,
+        "height": 772,
+        "alt": "An old black-and-white photograph of Gandhi as a younger man with a moustache, wearing a white turban and white kurta and dhoti, sitting on a wooden chair in front of a carved screen.",
+        "caption": "Gandhi in Gujarat in 1918, around the time of his Kheda and Ahmedabad satyagrahas, three years after he returned from South Africa.",
+        "credit": {
+          "title": "File:Gandhi Kheda 1918.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_Kheda_1918.jpg"
+        }
+      },
+      "say": "This is Gandhi in 1918, wearing a Gujarati turban."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Three early trials",
+      "instructions": "Tap each clue into the satyagraha it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "champaran",
+            "label": "Champaran, 1917"
+          },
+          {
+            "id": "kheda",
+            "label": "Kheda, 1917"
+          },
+          {
+            "id": "ahmedabad",
+            "label": "Ahmedabad, 1918"
+          }
+        ],
+        "items": [
+          {
+            "text": "Peasants forced to grow indigo",
+            "group": "champaran"
+          },
+          {
+            "text": "A district in Bihar",
+            "group": "champaran"
+          },
+          {
+            "text": "Farmers ask to be let off revenue after crops fail",
+            "group": "kheda"
+          },
+          {
+            "text": "Plague and crop failure in rural Gujarat",
+            "group": "kheda"
+          },
+          {
+            "text": "Cotton mill workers",
+            "group": "ahmedabad"
+          },
+          {
+            "text": "A textile city",
+            "group": "ahmedabad"
+          }
+        ]
+      },
+      "explain": "**Champaran** (Bihar): indigo plantations. **Kheda** (Gujarat): remission of revenue after crop failure and plague. **Ahmedabad**: cotton mill workers. Peasants, farmers and workers: satyagraha worked for very different groups."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Fields, farms, factories",
+      "body": "Gandhi's first three trials move from **fields** (Champaran's indigo, Bihar) to **farms** (Kheda's revenue, Gujarat) to **factories** (Ahmedabad's mills). Same method, three kinds of people."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "Then came the breaking point. The **Rowlatt Act (1919)** was hurriedly passed by the Imperial Legislative Council despite the united opposition of its Indian members. It gave the government enormous powers to repress political activities, and allowed **detention of political prisoners without trial for two years**. Gandhi called for a nationwide *hartal* on 6 April 1919. As rallies and strikes spread, the administration moved to suppress them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In 1919 a newspaper editor in Lahore criticises the government. Under the Rowlatt Act, what could the government now do to him?",
+      "options": [
+        "Fine him only after a public trial",
+        "Detain him for up to two years without any trial",
+        "Nothing, because Indian members of the Council had opposed the Act",
+        "Give him a seat on the Imperial Legislative Council"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A trial is exactly what the Rowlatt Act let the government skip.",
+        null,
+        "The Indian members did oppose it, but it was passed anyway, and hurriedly.",
+        "The Act was about repressing critics, not rewarding them."
+      ],
+      "explain": "The **Rowlatt Act** allowed **detention without trial for two years**. Gandhi answered with a nationwide *hartal* on 6 April 1919."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "On **13 April 1919** in Amritsar, General Dyer entered the enclosed ground of **Jallianwala Bagh**, blocked the exit and ordered his troops to fire on a crowd — many of whom had come for the annual Baisakhi fair — killing hundreds. His stated object, he later declared, was to 'produce a moral effect'. As the news spread, crowds attacked government buildings; the government responded with brutal humiliations, including forcing people to crawl on the streets and to salaam all sahibs. Gandhi called off the movement when it turned violent — but Indian politics had permanently changed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l3/jallianwala-bagh-wall.jpg",
+        "width": 500,
+        "height": 440,
+        "alt": "An old red-brick wall with two small barred windows. Small white squares have been painted around holes in the bricks. A line of text underneath says the wall has 36 bullet marks fired on General Dyer's order at a crowd protesting the Rowlatt Act.",
+        "caption": "A wall at Jallianwala Bagh, Amritsar, today. The white frames mark bullet holes from 13 April 1919.",
+        "credit": {
+          "title": "File:Bullet holes on the wall of Jallianwala Bagh.jpg",
+          "author": "Ahoun Xinjitsu",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullet_holes_on_the_wall_of_Jallianwala_Bagh.jpg"
+        }
+      },
+      "say": "These bullet marks have been kept on purpose, so that no one forgets."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the bullet marks have been kept for over a hundred years. Dyer said he fired to *produce a moral effect*. What did he mean?",
+      "options": [
+        "To teach the crowd about the Baisakhi fair",
+        "To terrify Indians into obeying, by making an example of the crowd",
+        "To stop a crowd that was attacking his troops",
+        "To protect the people inside the garden"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Many had come for the Baisakhi fair, but Dyer's aim had nothing to do with the fair.",
+        null,
+        "The crowd was not attacking. Dyer blocked the only exit and fired on them.",
+        "He blocked the exit, which trapped the people inside."
+      ],
+      "explain": "Dyer wanted to create **terror and awe**: to frighten all Indians into submission. Instead the killing of hundreds, and the humiliations that followed, **permanently changed** Indian politics."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Question:** *\"Why did Gandhiji decide to launch the Non-Cooperation Movement together with the Khilafat movement?\" (5 marks)*\n\nStep 1 — **State the Khilafat issue precisely.** The First World War had ended with the defeat of Ottoman Turkey. Rumours circulated that a harsh peace treaty would be imposed on the Ottoman emperor — the spiritual head of the Islamic world, the **Khalifa**. A Khilafat Committee was formed in Bombay in **March 1919**, and young leaders such as **Muhammad Ali** and **Shaukat Ali** began discussing united mass action."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why did a harsh treaty against the Ottoman emperor anger Muslims in India, thousands of kilometres away?",
+      "options": [
+        "He was the Khalifa, the spiritual head of the Islamic world",
+        "He was the ruler of India",
+        "He had led the British army in the war",
+        "He owned the indigo plantations in Bihar"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "India was ruled by the British. His importance to Indian Muslims was religious.",
+        "Ottoman Turkey fought against Britain, and lost.",
+        "That is the Champaran story, which has nothing to do with the Ottoman emperor."
+      ],
+      "explain": "The Ottoman emperor was the **Khalifa**, the spiritual head of the Islamic world. So a Khilafat Committee formed in Bombay in **March 1919** to defend him."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Step 1 has stated the Khilafat grievance. What should Step 2 state?",
+      "options": [
+        "A list of every Ottoman battle in the war",
+        "Gandhi's strategic reason for joining the two causes",
+        "The date Gandhi was born"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The question asks why Gandhi decided something. Battle lists earn no marks here.",
+        null,
+        "That has nothing to do with the decision the question asks about."
+      ],
+      "reveal": "Step 2 — **State Gandhi's strategic reasoning.** Gandhi saw this as an opportunity to bring Muslims under the umbrella of a unified national movement. At the Calcutta session of September 1920, he convinced other leaders of the need to start a non-cooperation movement in support of Khilafat as well as for **swaraj**.",
+      "explain": "The question is about Gandhi's **decision**, so the next step is his reasoning: to bring Muslims under the umbrella of one national movement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Step 3 — **State the theory of the movement.** In his book **Hind Swaraj (1909)** Gandhi argued that British rule was established in India with the cooperation of Indians, and had survived only because of that cooperation. If Indians refused to cooperate, British rule in India would **collapse within a year**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "If, as *Hind Swaraj* argued, British rule survives only because Indians cooperate, what is the strongest weapon Indians have?",
+      "options": [
+        "Asking the British politely to leave",
+        "Building a bigger army than Britain's",
+        "Refusing to cooperate",
+        "Moving to another country"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Asking does not take away anything British rule depends on.",
+        "Gandhi rejected force, and the argument is about cooperation, not armies.",
+        null,
+        "Leaving does not end British rule in India."
+      ],
+      "explain": "If rule depends on cooperation, then **non-cooperation** removes its foundation. Gandhi claimed British rule would then **collapse within a year**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now Step 4 sets out the programme. Which stage should it start with?",
+      "options": [
+        "A full civil disobedience campaign straight away",
+        "Surrendering titles given by the government, then boycotts",
+        "An armed uprising"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Civil disobedience was the last stage, kept for if the government used repression.",
+        null,
+        "An armed uprising goes against satyagraha completely."
+      ],
+      "reveal": "Step 4 — **State the programme, in stages.** It should begin with the surrender of titles conferred by the government; then the boycott of civil services, army, police, courts, legislative councils, schools and foreign goods; and, if the government used repression, a full civil disobedience campaign would be launched.",
+      "explain": "The programme **climbed in stages**: give back titles, then boycott institutions and foreign goods, and only if repression came, civil disobedience."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Step 5 — **State the outcome of the debate.** Many were reluctant to boycott the council elections of November 1920, and there was a fear of the movement turning violent. After intense discussion the programme was adopted at the **Nagpur session of the Congress in December 1920**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Marking insight:** the mark scheme rewards the *link* between two things — a religious grievance and a political strategy — not a list of events. Your last sentence should say plainly: *Khilafat gave the Congress a mass Muslim constituency, and non-cooperation gave the Khilafat cause a nationwide method.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which closing sentence would earn the *link* marks for this question?",
+      "options": [
+        "Non-Cooperation was adopted at Nagpur in December 1920.",
+        "Khilafat gave the Congress a mass Muslim following, and non-cooperation gave the Khilafat cause a nationwide method.",
+        "Muhammad Ali and Shaukat Ali were young leaders.",
+        "Many people did not want to boycott the elections."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A correct date, but it describes. It does not link the two causes.",
+        null,
+        "True, but it is a detail, not a link between grievance and strategy.",
+        "True, but it is about the debate, not why the two movements were joined."
+      ],
+      "explain": "Marks come from the **link** between a religious grievance and a political strategy: each movement gave the other what it lacked."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "A two-way swap",
+      "body": "Picture a trade: **Khilafat → Congress**: a mass Muslim following. **Congress → Khilafat**: a nationwide method. If your answer shows what *each side got*, you've written the link."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The most examinable insight of this topic is that a national movement is not one movement. When the Congress said **swaraj**, different groups heard different things — and the movement's strength *and* its fragility both came from that."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Towns**: middle-class students left schools and colleges, teachers resigned and lawyers gave up practices; council elections were boycotted almost everywhere except Madras. Foreign goods were boycotted, liquor shops picketed, and foreign cloth burnt in huge bonfires. The import of foreign cloth **halved between 1921 and 1922**, its value dropping from ₹102 crore to ₹57 crore."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The value of foreign cloth imported fell from ₹102 crore to ₹57 crore. Roughly how big was the fall?",
+      "options": [
+        "About a tenth",
+        "About half",
+        "About three-quarters",
+        "It nearly doubled"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A tenth of 102 is about 10. The fall here is 102 − 57 = 45.",
+        null,
+        "Three-quarters of 102 is about 77. The fall was only 45.",
+        "The number went down, from 102 to 57."
+      ],
+      "explain": "102 − 57 = 45, which is close to half of 102. So the import of foreign cloth **roughly halved** in a single year."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "But the movement slowed in cities because *khadi* was more expensive than mass-produced mill cloth, and there were too few Indian institutions to replace the boycotted British ones."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A clerk in Bombay supports Non-Cooperation but keeps buying mill cloth. What is the most likely reason?",
+      "options": [
+        "Khadi was more expensive than mass-produced mill cloth",
+        "Khadi was banned by the British",
+        "Mill cloth was made in India by Gandhi",
+        "He had never heard of the boycott"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Khadi was not banned. The problem was its price.",
+        "Mass-produced mill cloth is the opposite of Gandhi's hand-spun khadi.",
+        "The boycott was everywhere in the towns, with bonfires of foreign cloth."
+      ],
+      "explain": "**Khadi cost more** than mill cloth, so many poor people could not afford to switch. That, and too few Indian institutions to replace British ones, slowed the movement in the cities."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "- **Awadh peasants**, led by **Baba Ramchandra**, were fighting talukdars and landlords who demanded very high rents and forced them to work at their farms without any payment (**begar**). For them swaraj meant the end of illegal levies and social boycott of oppressive landlords — and in some places, in the name of Gandhi, the looting of bazaars and grain hoards, which the Congress could not approve."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "- **Gudem Hills, Andhra Pradesh**: the colonial government's closure of large forest areas prevented hill people from entering forests to graze cattle or collect fuelwood and fruits. **Alluri Sitaram Raju** claimed special powers and said India could be liberated only by the use of force, not non-violence — yet he also asserted that Gandhi had inspired him and persuaded people to wear khadi and give up drinking."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Alluri Sitaram Raju said India could be freed only by force. Why is he still part of the story of Gandhi's movement?",
+      "options": [
+        "He worked for the British government",
+        "He said Gandhi had inspired him, and persuaded people to wear khadi and give up drinking",
+        "He led the Ahmedabad mill workers",
+        "He founded the Swaraj Party"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "He led hill people against the colonial government's forest closures.",
+        null,
+        "That was Gandhi's own satyagraha of 1918.",
+        "The Swaraj Party was formed by C. R. Das and Motilal Nehru."
+      ],
+      "explain": "Raju rejected non-violence but still used **Gandhi's name and symbols**. One slogan, many meanings: each group took from Gandhi what fitted its own struggle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 5,
+      "body": "- **Assam plantation workers**: under the Inland Emigration Act of 1859 they could not leave the tea gardens without permission. Hearing of Gandhi Raj, thousands defied the authorities and left the plantations for home, believing everyone would be given land in their own villages. Many were caught and beaten when the railway and steamer strike stranded them."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "What did swaraj mean to them?",
+      "instructions": "Tap each hope or action into the group it belonged to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "towns",
+            "label": "Town middle classes"
+          },
+          {
+            "id": "awadh",
+            "label": "Awadh peasants"
+          },
+          {
+            "id": "assam",
+            "label": "Assam plantation workers"
+          }
+        ],
+        "items": [
+          {
+            "text": "Students leave government colleges",
+            "group": "towns"
+          },
+          {
+            "text": "Lawyers give up their practices",
+            "group": "towns"
+          },
+          {
+            "text": "No more begar, unpaid forced work",
+            "group": "awadh"
+          },
+          {
+            "text": "Social boycott of oppressive landlords",
+            "group": "awadh"
+          },
+          {
+            "text": "Leave the tea gardens without permission",
+            "group": "assam"
+          },
+          {
+            "text": "Hope of land in their home villages",
+            "group": "assam"
+          }
+        ]
+      },
+      "explain": "For the towns, swaraj meant boycotting British institutions; for **Awadh** peasants, an end to **begar** and high rents; for **Assam** workers, freedom to leave the gardens and go home. One word, many meanings."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 6,
+      "body": "**The generalisable point** — useful in any IGCSE or MYP essay: *mass movements grow by allowing multiple interpretations of a single slogan, and they fracture for exactly the same reason.*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Not one movement",
+      "body": "Don't write *\"the Indians wanted swaraj\"* as if everyone meant the same thing. Name the group and what swaraj meant **to them**. That one habit turns a description into analysis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In **February 1922** at **Chauri Chaura** in Gorakhpur district, a peaceful demonstration in a bazaar turned into a violent clash with the police, and the crowd set fire to a police station in which policemen died. Gandhi called off the Non-Cooperation Movement.\n\nExpect this exact question: *\"Was Gandhi right to withdraw the movement?\"* Argue both sides, then decide."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**In defence of withdrawal**\n- Satyagraha is a method, not a tactic — a movement that kills cannot claim moral authority over the oppressor's conscience.\n- Gandhi felt the satyagrahis needed to be **properly trained** before they would be ready for mass struggles; an untrained movement risked being crushed with popular sympathy lost."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Against withdrawal**\n- Momentum was at its peak; many leaders, including **C. R. Das** and **Motilal Nehru**, were tired of mass struggles and formed the **Swaraj Party** to argue for a return to council politics.\n- Rural militancy was abandoned at the moment it was most intense, and some groups felt betrayed."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these is an argument **against** Gandhi's decision to withdraw the movement?",
+      "options": [
+        "A movement that kills cannot claim moral authority",
+        "Satyagrahis needed proper training first",
+        "Momentum was at its peak, and rural groups felt betrayed",
+        "Satyagraha is a method, not a tactic"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the main argument *for* withdrawal.",
+        "That was Gandhi's own reason for withdrawing.",
+        null,
+        "That defends withdrawal: non-violence is the whole point of the method."
+      ],
+      "explain": "Against withdrawal: the movement was at its **peak**, rural militancy was abandoned, and some felt betrayed. Leaders like C. R. Das and Motilal Nehru turned to the **Swaraj Party**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**A top-band conclusion** does not sit on the fence: *Withdrawal cost the movement its immediate momentum but preserved the credibility of non-violence, which is precisely what allowed Gandhi to mobilise even larger numbers in 1930.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which conclusion would land in the **top band** for *\"Was Gandhi right to withdraw the movement?\"*",
+      "options": [
+        "There are good points on both sides, so it is hard to say.",
+        "Gandhi was wrong because the movement was strong.",
+        "Withdrawal cost momentum but protected the credibility of non-violence, which let Gandhi mobilise even more people in 1930.",
+        "Chauri Chaura is in Gorakhpur district."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That sits on the fence. A top-band answer weighs both sides and then decides.",
+        "That picks a side but ignores the cost and the benefit. Weigh both first.",
+        null,
+        "A correct fact, but not a verdict."
+      ],
+      "explain": "A top-band conclusion **weighs both sides and then decides**, giving a reason that looks ahead to what happened next."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "**Anchor dates to memorise for this lesson:** 1915 (Gandhi returns), 1917 (Champaran, Kheda), 1919 (Rowlatt Act; 13 April Jallianwala Bagh), December 1920 (Nagpur session adopts Non-Cooperation), February 1922 (Chauri Chaura, withdrawal)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put this lesson's anchor events in order, earliest first.",
+      "items": [
+        "Gandhi returns from South Africa",
+        "Champaran and Kheda",
+        "Rowlatt Act and Jallianwala Bagh",
+        "Nagpur session adopts Non-Cooperation",
+        "Chauri Chaura, and the movement is withdrawn"
+      ],
+      "explain": "**1915** → **1917** → **1919** → **December 1920** → **February 1922**. Hang every other event of this lesson on these five hooks."
+    }
+  ]
+}

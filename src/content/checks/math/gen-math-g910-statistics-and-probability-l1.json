@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A batter scores **0, 4, 4, 6, 71** in five innings. Add the scores and divide by 5. Will the answer be close to what the batter *usually* scores?",
+      "options": [
+        "Yes, it comes out at about 4",
+        "No, it comes out well above most of the innings",
+        "No, it comes out below most of the innings"
+      ],
+      "answer": 1,
+      "reveal": "0 + 4 + 4 + 6 + 71 = 85, and 85 ÷ 5 = **17**. Four of the five innings were 6 or less, so 17 is far above a 'usual' innings. The single 71 did that.",
+      "explain": "Adding and dividing uses the *size* of every score, so one huge score drags the answer up. The next cards show two other ways of saying 'typical'."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A batter scores **0, 4, 4, 6, 71** in five innings. A selector asks: *how well does this player usually do?*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The five numbers pull in different directions. Add them and divide by 5 and you get **17** (the *mean*) — but four of the five innings were below that. The middle value when ordered is **4** (the *median*), and the score that appears most often is also **4** (the *mode*). One huge innings (**71**, an *outlier*) has dragged the mean far above what the player 'usually' does."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-statistics-and-probability-l1/tendulkar-graph.png",
+        "width": 960,
+        "height": 559,
+        "alt": "A bar chart of Sachin Tendulkar's Test innings from 1989 to 2008. Each innings is a thin red bar; most are below 50 runs, a few rise above 200. A wavy blue line runs through the bars at around 50 to 100.",
+        "caption": "Each red bar is one Test innings played by Sachin Tendulkar, 1989 to 2008. Most bars are short; a handful tower above 200.",
+        "credit": {
+          "title": "File:Sachin Tendulkar graph.png",
+          "author": "Raven4x4x at English Wikipedia",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_graph.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the graph: most of the red bars are under 50 runs, but a few innings shoot past 200. Which average do those few giant innings pull up the most?",
+      "options": [
+        "The mean",
+        "The median",
+        "The mode",
+        "None of them: averages ignore big scores"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The median only looks at the middle position. A 248 at the top end moves it hardly at all.",
+        "The mode is the score that appears most often. A one-off 248 appears once, so it can't change the mode.",
+        "The mean adds up every score, big ones included, so it can't ignore them."
+      ],
+      "explain": "The **mean** adds every innings and divides, so a few huge scores raise it a lot. That's why a batting average can sit well above what the batter scores in a typical innings."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "This is exactly why statisticians use three different *measures of central tendency*. Each answers 'what is typical?' in its own way, and the difference between them tells a story on its own."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "One big innings",
+      "instructions": "The first four innings are 0, 4, 4 and 6. Drag the fifth innings and watch the mean and the median.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Fifth innings",
+          "min": 4,
+          "max": 100,
+          "start": 71
+        },
+        "bars": [
+          {
+            "label": "Mean",
+            "per": 0.2,
+            "plus": 2.8
+          },
+          {
+            "label": "Median",
+            "per": 0,
+            "plus": 4
+          }
+        ],
+        "unit": "runs",
+        "readout": "Innings 0, 4, 4, 6 and {x}: the mean is **{0}** runs, the median stays at **{1}**."
+      },
+      "challenge": {
+        "scenario": "The batter's first four innings were 0, 4, 4 and 6. Before the fifth match, the coach says: get your mean up to exactly 20 runs over the five innings.",
+        "target": {
+          "x": 86
+        },
+        "ask": {
+          "prompt": "Use the slider to make the mean 20 runs. What must the fifth innings be?",
+          "answer": 86,
+          "unit": "runs",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Fifth innings slider and watch the Mean bar. Stop when it shows 20 runs.",
+          "A mean of 20 over five innings means 100 runs in total. The first four innings make 14."
+        ],
+        "explain": "Mean 20 × 5 innings = 100 runs in total. The first four add up to 0 + 4 + 4 + 6 = 14, so the fifth must be 100 − 14 = **86 runs**. The median stays at 4.",
+        "hi": {
+          "scenario": "बल्लेबाज़ की पहली चार पारियाँ 0, 4, 4 और 6 थीं। पाँचवें मैच से पहले कोच कहते हैं: पाँचों पारियों का माध्य ठीक 20 रन तक ले जाओ।",
+          "prompt": "स्लाइडर से माध्य 20 रन बनाइए। पाँचवीं पारी कितने रन की होनी चाहिए?",
+          "unit": "रन",
+          "hints": [
+            "Fifth innings स्लाइडर को खिसकाइए और Mean वाली पट्टी देखिए। जब वह 20 रन दिखाए, तब रुकिए।",
+            "पाँच पारियों का माध्य 20 हो तो कुल 100 रन चाहिए। पहली चार पारियों से 14 रन बने हैं।"
+          ],
+          "explain": "माध्य 20 × 5 पारियाँ = कुल 100 रन। पहली चार का योग 0 + 4 + 4 + 6 = 14 है, तो पाँचवीं पारी 100 − 14 = **86 रन** की होनी चाहिए। माध्यिका 4 ही रहती है।"
+        }
+      },
+      "question": {
+        "prompt": "Set the fifth innings to **6**, so the scores are 0, 4, 4, 6, 6. What is the mean now?",
+        "options": [
+          "17",
+          "4",
+          "6",
+          "5"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "17 was the mean with the 71 in it. Swap the 71 for a 6 and add again.",
+          null,
+          "6 is the mode and the biggest score here, not the mean. Add all five and divide by 5.",
+          "5 is not the total divided by 5. Add again: 0 + 4 + 4 + 6 + 6."
+        ],
+        "explain": "0 + 4 + 4 + 6 + 6 = 20, and 20 ÷ 5 = **4**. Without the outlier, the mean drops right back to the median. The single 71 alone added 13 runs to the mean."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "For *n* observations x1, x2, ..., xn:\n\n**Mean (arithmetic average)**\n- Raw data: `x-bar = (x1 + x2 + ... + xn) / n = Sum(x) / n`.\n- Discrete frequency data: `x-bar = Sum(f*x) / Sum(f)`, where each value *x* occurs with frequency *f*."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Aditi's runs in five school matches are 18, 22, 25, 31 and 24. Find her mean score. ___ runs",
+      "accepted": [
+        "24"
+      ],
+      "explain": "Sum = 18 + 22 + 25 + 31 + 24 = 120, and n = 5, so the mean is 120 ÷ 5 = **24** runs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ten students were asked how many siblings they have: **1 sibling: 2 students, 2 siblings: 3 students, 3 siblings: 5 students.** What is the mean number of siblings?",
+      "options": [
+        "2",
+        "7.67",
+        "2.3",
+        "10"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "2 is the mean of the values 1, 2, 3 on their own. Each value must count as many times as its frequency.",
+        "23 ÷ 3 divides by the number of different values. Divide by Sum(f), the number of students.",
+        null,
+        "10 is Sum(f), the number of students. Now divide Sum(f*x) by it."
+      ],
+      "explain": "Sum(f*x) = 2(1) + 3(2) + 5(3) = 2 + 6 + 15 = 23. Sum(f) = 10 students. Mean = 23 ÷ 10 = **2.3** siblings."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Median (the positional middle)**\n- First **arrange the data in ascending order**.\n- If *n* is **odd**, the median is the value in position `(n+1)/2`.\n- If *n* is **even**, the median is the *mean of the two middle values*, in positions `n/2` and `n/2 + 1`."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Eight plants have been measured. Put the steps for finding the median height in order.",
+      "items": [
+        "Arrange the eight heights in ascending order",
+        "Notice that n = 8 is even",
+        "Pick out the values in positions 4 and 5",
+        "Take the mean of those two values"
+      ],
+      "explain": "Order first, always. With n = 8 (even) there is no single middle value, so the median is the mean of the values in positions n/2 = 4 and n/2 + 1 = 5."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the median",
+      "instructions": "Six students' heights (cm) are 156, 148, 163, 150, 160, 152. Work out the median, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 145,
+        "max": 165,
+        "divisions": 20,
+        "target": 9,
+        "format": "integer",
+        "labelEvery": 5
+      },
+      "explain": "In order: 148, 150, **152, 156**, 160, 163. n = 6 is even, so the median is the mean of the 3rd and 4th values: (152 + 156) ÷ 2 = **154 cm**. It isn't one of the heights at all, and that's fine."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Mode (the most frequent)**\n- The observation that occurs the greatest number of times. A data set may have no mode, one mode (*unimodal*) or several modes."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Three Ms",
+      "body": "**Mode** = **Mo**st often. **Median** = **Med**ium, the one in the middle (like the median strip down the middle of a highway). **Mean** is the *mean* one: you have to add everything up and divide."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Key property to remember: the mean uses the *size* of every value, so a single extreme value changes it a lot. The median only cares about *position*, so it barely moves."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Data: 35, 40, 40, 42, 48, 40, 55. If the 55 is changed to 550, the median changes too.",
+      "answer": false,
+      "why": "In order the data is 35, 40, 40, 40, 42, 48, 55 and the median is the 4th value, 40. Changing 55 to 550 keeps it last in line, so the 4th value is still 40.",
+      "explain": "The median only cares about **position**. The mean, though, would jump from about 42.9 to about 113.6, because it uses the size of every value."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "k3aKKasOmIw",
+        "duration": 235,
+        "title": "Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "k3aKKasOmIw",
+          "title": "Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "one data set worked all the way through. Watch for the moment the numbers get rewritten from smallest to largest, and which average needs it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, the data is rewritten from smallest to largest partway through. Which average needs that step?",
+      "options": [
+        "The mean",
+        "The median",
+        "The mode",
+        "None: it's just to look neat"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The mean comes out the same whatever order you add the values in.",
+        null,
+        "The mode is the most frequent value: you can count that in a jumbled list.",
+        "It matters: the middle of an unordered list is meaningless."
+      ],
+      "explain": "The **median** is the middle *position*, so the data must be in ascending order first. Skipping that is the most common slip with the median."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Data (masses in kg): **35, 40, 40, 42, 48, 40, 55**.\n\n**Mean:** Sum = 35+40+40+42+48+40+55 = 300. n = 7.\n`x-bar = 300/7 = 42.86 kg` (2 d.p.)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Data: 35, 40, 40, 42, 48, 40, 55. The mean is done. For the median, what's the next step?",
+      "options": [
+        "Take the 4th value as it stands: 42",
+        "Arrange the data in ascending order",
+        "Divide the sum, 300, by 2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "42 is the 4th value of the *unordered* list. The middle only means something once the data is sorted.",
+        null,
+        "Half the sum is not an average of any kind. The median is about position, not totals."
+      ],
+      "reveal": "**Median:** order the data -> 35, 40, 40, **40**, 42, 48, 55. Here n = 7 (odd), so the median is the (7+1)/2 = 4th value = **40 kg**.",
+      "explain": "Order first, then count to the middle: with n = 7 the median is the (7 + 1)/2 = 4th value."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The median is 40 kg. Now the mode of 35, 40, 40, 42, 48, 40, 55. What's the next step?",
+      "options": [
+        "Pick the largest value, 55",
+        "Take the middle value again",
+        "Count how many times each value appears"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The largest value is the maximum, not the mode. The mode is about *frequency*.",
+        "That's the median again. The mode asks which value turns up most often.",
+        null
+      ],
+      "reveal": "**Mode:** 40 occurs three times, more than any other value, so mode = **40 kg**.",
+      "explain": "Count each value: 40 appears three times, every other value once, so the mode is 40 kg."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Notice the mean (42.86) sits above the median and mode (40) because the large value 55 pulls it up. When mean > median, we say the data is *positively (right) skewed*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Five friends get monthly pocket money of ₹200, ₹250, ₹250, ₹300 and ₹1,000. The mean is ₹400 and the median is ₹250. What does mean > median tell you?",
+      "options": [
+        "The data is symmetric",
+        "A small value is pulling the mean down",
+        "The data is positively (right) skewed: a large value pulls the mean up",
+        "The mode must be bigger than the mean"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "In symmetric data the mean and median sit close together. Here they are ₹150 apart.",
+        "It's the other way round: the ₹1,000 is pulling the mean *up*.",
+        null,
+        "The mode is ₹250, below the mean. A large value pulled the mean above both."
+      ],
+      "explain": "Mean (₹400) > median (₹250), so the data is **positively skewed**: the one big amount, ₹1,000, drags the mean up, just like the 55 kg did in the example."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Choosing an average**\n- Use the **mean** when data is fairly symmetric with no extreme values (e.g. exam marks of a class).\n- Use the **median** when there are outliers or skew (e.g. house prices, incomes).\n- Use the **mode** for categorical data or 'most popular' questions (e.g. most common shoe size)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Pick the right average",
+      "instructions": "Tap each situation into the average that suits it best.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mean",
+            "label": "Mean"
+          },
+          {
+            "id": "median",
+            "label": "Median"
+          },
+          {
+            "id": "mode",
+            "label": "Mode"
+          }
+        ],
+        "items": [
+          {
+            "text": "Marks of a class in a fair test, no extreme scores",
+            "group": "mean"
+          },
+          {
+            "text": "Heights of Class 9 students",
+            "group": "mean"
+          },
+          {
+            "text": "Flat prices in a Mumbai suburb",
+            "group": "median"
+          },
+          {
+            "text": "Monthly incomes in a village with one very rich landowner",
+            "group": "median"
+          },
+          {
+            "text": "The most common shoe size a shop should stock",
+            "group": "mode"
+          },
+          {
+            "text": "The favourite fruit of students in a class",
+            "group": "mode"
+          }
+        ]
+      },
+      "explain": "Fairly symmetric numbers with no outliers suit the **mean**. A few very large prices or incomes would drag the mean, so the **median** is safer there. 'Most common' questions and categories like fruit (which you can't add up) need the **mode**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Avoid these mistakes**\n- *Always order the data before finding the median.* Reading the middle of an unordered list is the most common exam error.\n- The mode is the value with the *highest frequency*, **not** the highest value.\n- For an even *n*, the median need not be one of the data values — it is the average of the two middle terms."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Mode is not the maximum",
+      "body": "In 2, 9, 9, 3, 15 the mode is **9**, because it appears twice; 15 is just the biggest value. Read the word *frequency* inside the definition: for the mode you are **counting**, not comparing sizes."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Find the median of 14, 3, 9, 20, 6, 11. ___",
+      "accepted": [
+        "10"
+      ],
+      "explain": "In order: 3, 6, **9, 11**, 14, 20. n = 6 is even, so the median is (9 + 11) ÷ 2 = **10**, which isn't one of the data values."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: the mean of six numbers is 8. Five of them are 5, 7, 8, 9 and 10. What is the sixth number?",
+      "options": [
+        "9",
+        "8",
+        "39",
+        "48"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "8 is the mean, but the sixth number has to make the total right. Find the total first: 6 × 8.",
+        "39 is the sum of the five numbers you know. Subtract it from the total the mean demands.",
+        "48 is the total of all six. Take away the five you know."
+      ],
+      "explain": "Mean 8 for 6 numbers means a total of 6 × 8 = 48. The five known numbers add to 39, so the sixth is 48 − 39 = **9**."
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Not every quadratic factorises with tidy integers. **Completing the square** rewrites the equation so the variable appears inside a single perfect square."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "*Method for a monic quadratic x^2 + bx + c = 0:*\n- Move the constant: x^2 + bx = -c.\n- Add (b/2)^2 to both sides to complete the square on the left.\n- The left side becomes (x + b/2)^2.\n- Take square roots (remembering ±) and solve."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l4/completing-the-square.png",
+        "width": 415,
+        "height": 421,
+        "alt": "An L-shaped diagram: a square labelled x^2 in the top-left corner, a rectangle labelled 5x to its right and another rectangle labelled 5x below it. The bottom-right corner is empty.",
+        "caption": "x^2 + 10x drawn as a square: an x by x square plus two strips of 5 by x. One small corner is missing.",
+        "credit": {
+          "title": "File:Completing the square visual1.png",
+          "author": "TentativeTypist",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Completing_the_square_visual1.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: x^2 + 10x is drawn as an x^2 square and two 5x strips. What must you add to fill the empty corner and make a complete square?",
+      "options": [
+        "10",
+        "25",
+        "5",
+        "100"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "10 is b itself. The corner is a square whose sides are half of 10.",
+        null,
+        "5 is the side of the corner. Its area is 5 × 5.",
+        "100 is 10 squared. Halve b first, then square: (10/2)^2."
+      ],
+      "explain": "The corner is a 5 by 5 square, so add **25**: x^2 + 10x + 25 = (x + 5)^2. That is the rule add (b/2)^2, seen as a picture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "*Worked example.* Solve x^2 - 6x + 5 = 0.\n- x^2 - 6x = -5\n- add (-6/2)^2 = 9: x^2 - 6x + 9 = -5 + 9\n- (x - 3)^2 = 4\n- x - 3 = ±2, so x = 5 or x = 1.\n\nIf a ≠ 1, divide the whole equation by a first."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Complete the square: x^2 + 6x - 7 = 0 becomes (x + 3)^2 = ___",
+      "accepted": [
+        "16"
+      ],
+      "explain": "Move the constant: x^2 + 6x = 7. Add (6/2)^2 = 9 to both sides: x^2 + 6x + 9 = 16, so (x + 3)^2 = **16**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "(x + 3)^2 = 16. What are the roots?",
+      "options": [
+        "x = 1 only",
+        "x = 4 or x = -4",
+        "x = 13 or x = -19",
+        "x = 1 or x = -7"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That forgets the ±. x + 3 can be +4 or -4.",
+        "Those are the square roots of 16. Still subtract 3: x + 3 = ±4.",
+        "That uses 16 instead of its square root. Take √16 = 4 first.",
+        null
+      ],
+      "explain": "x + 3 = ±4, so x = 4 - 3 = **1** or x = -4 - 3 = **-7**. Check: 1 + 6 - 7 = 0 and 49 - 42 - 7 = 0."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Halve it, square it",
+      "body": "To complete the square on x^2 + bx: **halve** b, **square** it, add it to both sides. x^2 - 8x: half of -8 is -4, (-4)^2 = 16, so x^2 - 8x + 16 = (x - 4)^2. The halved number goes inside the bracket."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Completing the square on the *general* equation ax^2 + bx + c = 0 produces a formula that solves **every** quadratic:\n\n`x = ( -b ± √(b^2 - 4ac) ) / (2a)`"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l4/quadratic-graph-key-values.png",
+        "width": 960,
+        "height": 960,
+        "alt": "The graph of the parabola y = ax^2 + bx + c, opening upwards. It crosses the x-axis at two red points labelled with the two halves of the quadratic formula, one with minus and one with plus before the square root. The y-axis crossing is labelled c.",
+        "caption": "The parabola y = ax^2 + bx + c meets the x-axis at the two roots given by the quadratic formula.",
+        "credit": {
+          "title": "File:Quadratic function graph key values.svg",
+          "author": "Cmglee",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quadratic_function_graph_key_values.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the two points where the curve crosses the x-axis are each labelled with a formula. How do the two labels differ?",
+      "options": [
+        "One divides by a, the other by 2a",
+        "Only the sign in front of the square root: minus for one, plus for the other",
+        "One uses b^2 - 4ac, the other b^2 + 4ac",
+        "They are the same, so there is one root"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both labels divide by 2a. Look at the sign before the square root.",
+        null,
+        "Both have b^2 - 4ac under the root. The difference is just before the root.",
+        "There are two different points, so two different values."
+      ],
+      "explain": "The ± in the formula makes two roots: (-b - √(b^2 - 4ac))/(2a) and (-b + √(b^2 - 4ac))/(2a). That is why a quadratic can have two roots."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The expression under the root, b^2 - 4ac, is called the **discriminant** and decides how many real roots there are (see the next lesson)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "For 2x^2 + 3x - 5 = 0, the discriminant b^2 - 4ac is 9 + 40 = 49.",
+      "answer": true,
+      "why": "a = 2, b = 3, c = -5: b^2 - 4ac = 9 - 4(2)(-5) = 9 + 40 = 49. Subtracting a negative adds.",
+      "explain": "Careful with c = -5: -4ac = -4 × 2 × (-5) = +40, so the discriminant is **49**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "To use the formula, first write the equation in standard form and read off a, b and c — being careful with signs. A negative b becomes -b = positive in the formula."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "For 3x^2 - 4x - 2 = 0, what are a, b and c?",
+      "options": [
+        "a = 3, b = 4, c = 2",
+        "a = -4, b = 3, c = -2",
+        "a = 3, b = -4, c = -2",
+        "a = 3, b = -4, c = 2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The signs belong to the numbers: the x term is -4x, so b = -4.",
+        "a is always the coefficient of x^2, which is 3.",
+        null,
+        "The constant term is -2, so c = -2."
+      ],
+      "explain": "Read each coefficient with its sign: **a = 3, b = -4, c = -2**. Then -b = 4 in the formula."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Bracket the b",
+      "body": "Write b in brackets when you substitute. If b = -7, then -b = -(-7) = 7 and b^2 = (-7)^2 = 49, not -49. Most formula slips are a lost minus sign."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "*Worked example.* Solve 2x^2 - 7x + 3 = 0.\nHere a = 2, b = -7, c = 3."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "a = 2, b = -7, c = 3. What's the next step?",
+      "options": [
+        "Add 7 to both sides",
+        "Work out the discriminant b^2 - 4ac",
+        "Take the square root of 3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There is no lone 7 to move. Start the formula: the part under the root first.",
+        null,
+        "The square root in the formula is of b^2 - 4ac, not of c."
+      ],
+      "reveal": "- Discriminant: b^2 - 4ac = 49 - 24 = 25.",
+      "explain": "Working out b^2 - 4ac first keeps the formula tidy: here it is 25."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The discriminant is 25. What's the next step?",
+      "options": [
+        "x = (-7 ± 5)/4",
+        "x = (7 ± 25)/4",
+        "x = (7 ± 5)/4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "-b with b = -7 is +7, not -7.",
+        "Take the square root: √25 = 5.",
+        null
+      ],
+      "reveal": "- x = (7 ± √25) / 4 = (7 ± 5) / 4.",
+      "explain": "-b = 7, √25 = 5 and 2a = 4."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "x = (7 ± 5)/4. What's the next step?",
+      "options": [
+        "Work out both: (7 + 5)/4 and (7 - 5)/4",
+        "Use only the plus sign: x = 3",
+        "Write x = 7/4 ± 5"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "± means two answers. Using only + loses a root.",
+        "The whole top, 7 ± 5, is divided by 4, not just the 7."
+      ],
+      "reveal": "- x = 12/4 = 3  or  x = 2/4 = 1/2.",
+      "explain": "The ± gives two roots: 3 and 1/2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "When the discriminant is not a perfect square, leave the answer as a **surd** for an exact value: the roots of x^2 - 4x + 1 = 0 are 2 ± √3, and you round (2 + √3 ≈ 3.73) only if the question asks for a decimal."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Use the formula on x^2 - 2x - 4 = 0. The roots are x = 1 ± √___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "b^2 - 4ac = 4 + 16 = 20, so x = (2 ± √20)/2. √20 = 2√5, so x = (2 ± 2√5)/2 = **1 ± √5**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Place the larger root",
+      "instructions": "Solve 4x^2 - 8x + 3 = 0 with the formula, then put the dot on the larger root.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 2,
+        "divisions": 4,
+        "target": 3,
+        "format": "decimal"
+      },
+      "explain": "a = 4, b = -8, c = 3: b^2 - 4ac = 64 - 48 = 16, so x = (8 ± 4)/8. That gives **1.5** or 0.5, and the larger root is 1.5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "All three methods give the same roots — pick the quickest:\n- **Factorisation** — fastest when the numbers are friendly (small integer roots).\n- **Completing the square** — best when a question asks for the *vertex* / minimum value, or for the form (x + p)^2 + q.\n- **Quadratic formula** — never fails; use it when factors are not obvious or the roots are irrational."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "_MllyJivas4",
+        "duration": 349,
+        "title": "Strategy in solving quadratic equations | Quadratic functions & equations | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "_MllyJivas4",
+          "title": "Strategy in solving quadratic equations | Quadratic functions & equations | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the form an equation is written in helps you choose a quick method to solve it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Pick the quickest method",
+      "instructions": "Every method works, but one is quickest for each job. Tap each one into the method the card recommends.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "factor",
+            "label": "Factorise"
+          },
+          {
+            "id": "square",
+            "label": "Complete the square"
+          },
+          {
+            "id": "formula",
+            "label": "Quadratic formula"
+          }
+        ],
+        "items": [
+          {
+            "text": "Solve x^2 + 3x - 10 = 0",
+            "group": "factor"
+          },
+          {
+            "text": "Solve x^2 - 9x + 20 = 0",
+            "group": "factor"
+          },
+          {
+            "text": "Write x^2 + 6x + 2 as (x + p)^2 + q",
+            "group": "square"
+          },
+          {
+            "text": "Find the minimum value of x^2 - 4x + 9",
+            "group": "square"
+          },
+          {
+            "text": "Solve 3x^2 + 5x - 1 = 0",
+            "group": "formula"
+          },
+          {
+            "text": "Solve 2x^2 - 3x - 7 = 0",
+            "group": "formula"
+          }
+        ]
+      },
+      "explain": "x^2 + 3x - 10 = (x + 5)(x - 2) and x^2 - 9x + 20 = (x - 4)(x - 5) factorise quickly. The form (x + p)^2 + q and a minimum value both need completing the square. 3x^2 + 5x - 1 and 2x^2 - 3x - 7 have discriminants 37 and 65, not perfect squares, so their roots are irrational: use the formula."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video and the card both say: look at the equation before you choose. Which method suits 5x^2 - 2x - 1 = 0 best?",
+      "options": [
+        "Factorise with whole numbers",
+        "The quadratic formula",
+        "Divide by x first"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Its discriminant is 4 + 20 = 24, not a perfect square, so there are no tidy whole-number factors.",
+        null,
+        "Never divide by the variable: it can lose a root and leaves a fraction."
+      ],
+      "explain": "b^2 - 4ac = 24 is not a perfect square, so the roots are irrational: (1 ± √6)/5. The **formula** never fails."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Common slips to avoid: forgetting the ± after a square root; mishandling the sign of b; and forgetting to divide by a before completing the square on a non-monic quadratic."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "To complete the square on 3x^2 + 12x - 6 = 0, you can add 36 to both sides straight away.",
+      "answer": false,
+      "why": "a = 3, so divide by 3 first: x^2 + 4x - 2 = 0. Then add (4/2)^2 = 4, not 36.",
+      "explain": "On a non-monic quadratic, **divide by a first**, then halve and square the new b."
+    }
+  ]
+}

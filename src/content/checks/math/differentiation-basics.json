@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Differentiation** answers one question: *how fast is something changing right now?* For a straight line, the rate of change is just the gradient — rise over run — and it never changes. But most real curves bend, so their steepness changes from point to point."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A Mumbai taxi meter adds ₹20 for every kilometre, so the fare line is y = 20x + 30. How fast is the fare changing at the 2nd kilometre, compared with the 10th?",
+      "options": [
+        "Faster at the 10th kilometre, because the fare is bigger there",
+        "₹20 per km at both: a straight line's rate of change never changes",
+        "Faster at the 2nd kilometre, because the ₹30 matters more at the start",
+        "It can't be found without a curve"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The fare is bigger, but it still grows by the same ₹20 for each extra kilometre. Rate of change is about how fast it grows, not how big it is.",
+        null,
+        "The ₹30 is a fixed starting charge. It shifts the line up but doesn't change its steepness.",
+        "A straight line has a rate of change too: it is the gradient, rise over run."
+      ],
+      "explain": "The fare line is straight, so its gradient is the same everywhere: **₹20 per km**. Only curves have a steepness that changes from point to point."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **derivative**, written `f′(x)` or `dy/dx`, gives the **gradient of the curve at each value of x** — equivalently, the gradient of the *tangent* line that just touches the curve there. Where the curve rises steeply the derivative is large and positive; where it falls, the derivative is negative; at a peak or trough (a turning point) the derivative is exactly 0."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/differentiation-basics/tangent-line.png",
+        "width": 960,
+        "height": 667,
+        "alt": "A red curve y = f(x) with a blue straight tangent line touching it at one marked point x0. A small green right-angled triangle on the tangent shows a run of delta x and a rise of delta y, with f prime of x0 equal to delta y over delta x.",
+        "caption": "The tangent line touches the curve at one point. Its gradient, rise over run, is the derivative at that point.",
+        "credit": {
+          "title": "File:Tangent line to a curve.svg",
+          "author": "Cristian Quinzacara",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tangent_line_to_a_curve.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the green triangle measures the tangent's rise (Δy) and run (Δx). If the tangent rises **6** for a run of **2**, what is the derivative at that point?",
+      "options": [
+        "12",
+        "1/3",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That multiplies rise by run. A gradient is rise **divided by** run.",
+        "That is run over rise, upside down. Gradient is rise over run.",
+        null,
+        "That subtracts the run from the rise. A gradient divides: rise ÷ run."
+      ],
+      "explain": "The derivative at a point is the gradient of the tangent there: rise ÷ run = 6 ÷ 2 = **3**. The curve is climbing 3 units up for every 1 across at that spot."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "So the derivative turns a curve into a formula for its own steepness — the single most powerful idea in senior mathematics."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "At the very top of a hill-shaped curve, the derivative is a large positive number, because the curve is at its highest there.",
+      "answer": false,
+      "why": "The top is a turning point: the curve has stopped rising and not yet started falling, so it is flat there and the derivative is exactly 0. Being high is not the same as being steep.",
+      "explain": "The derivative measures steepness, not height. At a peak or trough the tangent is flat, so the derivative is **0**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Walk the curve left to right",
+      "body": "Imagine walking along the graph from left to right. Climbing uphill? The derivative is **positive**. Going downhill? **Negative**. Standing on a flat hilltop or valley floor? **Zero**. Steeper climb, bigger number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Almost all of basic differentiation rests on one rule, the **power rule**:\n\n`d/dx (xⁿ) = n · xⁿ⁻¹`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The power rule says d/dx(xⁿ) = n · xⁿ⁻¹. Say it in words: what happens to the power n?",
+      "options": [
+        "The power stays where it is and the x disappears",
+        "The power comes down to the front as a multiplier, then the power drops by one",
+        "The power goes up by one, then you divide by the new power"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The x stays: the formula still has x in it, just with a power one lower.",
+        null,
+        "That is the reverse process (it undoes differentiation). The rule here takes one away from the power."
+      ],
+      "reveal": "In words: bring the power down to the front as a multiplier, then reduce the power by one.",
+      "explain": "n moves to the front as a multiplier and the new power is n − 1. Two moves, always in that order."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Use it on x³. What is d/dx(x³)?",
+      "options": [
+        "x²",
+        "3x⁴",
+        "3x²",
+        "2x³"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "You lowered the power but forgot to bring the old power 3 down to the front as a multiplier.",
+        "The power goes down by one, not up: 3 − 1 = 2.",
+        null,
+        "The 3 and 2 have swapped places. The old power, 3, multiplies; the new power is 2."
+      ],
+      "reveal": "So `d/dx(x³) = 3x²`, `d/dx(x²) = 2x`, and `d/dx(x) = 1` (since x = x¹ gives 1·x⁰ = 1).",
+      "explain": "Bring the 3 down and lower the power to 2: **3x²**. The same two moves give 2x for x², and 1 for x."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "bRZmfc1YFsQ",
+        "title": "Power rule | Derivative rules | AP Calculus AB | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 233,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "bRZmfc1YFsQ",
+          "title": "Power rule | Derivative rules | AP Calculus AB | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the power rule in action: watch the power come down to the front and drop by one each time."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The power rule works the same way for any power, even a big one like **x¹⁰⁰**. What is its derivative?",
+      "options": [
+        "100x⁹⁹",
+        "99x¹⁰⁰",
+        "x⁹⁹",
+        "100x¹⁰¹"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The numbers have swapped. The old power, 100, comes to the front; the new power is 100 − 1 = 99.",
+        "The power dropped to 99, but the old power 100 must also come down as a multiplier.",
+        "The power goes down by one, not up."
+      ],
+      "explain": "Bring the 100 down and take one off the power: d/dx(x¹⁰⁰) = **100x⁹⁹**. The rule works the same however big the power is."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A constant on its own has a derivative of **0** — a flat line has no slope, so `d/dx(7) = 0`. Watch the two-step order: *multiply by the old power, then subtract one from it.* Mixing up which number moves where is the most common early mistake."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Differentiate y = x⁵. Write powers with ^, like 3x^2. dy/dx = ___",
+      "accepted": [
+        "5x^4",
+        "5x⁴",
+        "5x4",
+        "5 x^4",
+        "5*x^4"
+      ],
+      "explain": "Bring the 5 down to the front, then lower the power to 4: dy/dx = **5x⁴**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Old power in front, new power on top",
+      "body": "For x⁶, the 6 moves to the front and the power on top becomes 5: **6x⁵**. If you get 5x⁶, the numbers have swapped. If you get x⁵, you forgot to bring the 6 down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Real functions have several terms, and two rules let you differentiate them term by term:\n\n• **Constant multiple:** a number multiplying a term stays put — `d/dx(5x²) = 5 · 2x = 10x`.\n• **Sum rule:** differentiate each term separately and add the results — `d/dx(x³ + x²) = 3x² + 2x`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Differentiate y = 3x⁴.",
+      "options": [
+        "3x³",
+        "4x³",
+        "12x⁴",
+        "12x³"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The 3 stays put, but the power 4 must also come down and multiply it: 3 × 4.",
+        "The power came down, but the 3 in front disappeared. A constant multiple stays and multiplies.",
+        "The multiplier is right, but the power must drop by one: 4 − 1 = 3.",
+        null
+      ],
+      "explain": "Keep the 3 and differentiate x⁴ to get 4x³: 3 × 4x³ = **12x³**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Put together, to differentiate `y = 4x³ − 2x² + 7x − 9`: term by term you get `12x² − 4x + 7 − 0 = 12x² − 4x + 7`. Notice the constant −9 vanishes. Working left to right, one term at a time, keeps even long polynomials manageable."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the working for differentiating y = 2x³ + 5x − 4 in order, left to right, one term at a time.",
+      "items": [
+        "Differentiate 2x³ to get 6x²",
+        "Differentiate 5x to get 5",
+        "Differentiate −4 to get 0",
+        "Add the results: dy/dx = 6x² + 5"
+      ],
+      "explain": "Term by term: 2 × 3x² = 6x², then 5x becomes 5, then the constant −4 vanishes. Together, dy/dx = **6x² + 5**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Differentiate y = 3x² − 6x + 11. dy/dx = ___",
+      "accepted": [
+        "6x-6",
+        "6x - 6",
+        "6x−6",
+        "6x − 6",
+        "-6+6x",
+        "−6 + 6x"
+      ],
+      "explain": "3x² becomes 3 × 2x = 6x, −6x becomes −6, and the constant 11 vanishes: dy/dx = **6x − 6**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Sort the derivatives",
+      "instructions": "Differentiate each function in your head, then put it in the group its derivative belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "zero",
+            "label": "Derivative is 0"
+          },
+          {
+            "id": "number",
+            "label": "Derivative is a number (not 0)"
+          },
+          {
+            "id": "hasx",
+            "label": "Derivative still has an x"
+          }
+        ],
+        "items": [
+          {
+            "text": "y = 250",
+            "group": "zero"
+          },
+          {
+            "text": "y = −9",
+            "group": "zero"
+          },
+          {
+            "text": "y = 4x",
+            "group": "number"
+          },
+          {
+            "text": "y = x + 15",
+            "group": "number"
+          },
+          {
+            "text": "y = −3x",
+            "group": "number"
+          },
+          {
+            "text": "y = x²",
+            "group": "hasx"
+          },
+          {
+            "text": "y = 5x³ + 2",
+            "group": "hasx"
+          }
+        ]
+      },
+      "explain": "Constants such as 250 and −9 are flat lines, so their derivative is **0**. A term in x on its own (4x, x, −3x) leaves just its number. Powers of 2 or more keep an x: x² gives 2x and 5x³ + 2 gives 15x²."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "What happens to each kind of term",
+      "body": "Each power drops by one level: a plain number vanishes, a term like 7x becomes just 7, and x² or higher still keeps an x. So you can predict the shape of the answer before you work it out."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Riya wants the gradient of y = x³ at x = 2. She puts x = 2 in first (y = 8), then differentiates 8. What does she get?",
+      "options": [
+        "0",
+        "12",
+        "8"
+      ],
+      "answer": 0,
+      "reveal": "She gets **0**, because 8 is a constant and every constant differentiates to 0. That is the wrong answer: the curve is clearly steep at x = 2.",
+      "explain": "Substituting first turns the curve into a plain number, which has no slope. The next card shows the right order."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The derivative is itself a *function* — feed it an x-value and it returns the gradient there. To find the gradient of `y = x²` at the point where x = 3: first differentiate to get `dy/dx = 2x`, then substitute x = 3 to get `2 × 3 = 6`. So the curve has gradient 6 at that point."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Now do Riya's question the right way: the gradient of y = x³ at x = 2 is ___",
+      "accepted": [
+        "12"
+      ],
+      "explain": "Differentiate first: dy/dx = 3x². Then substitute x = 2: 3 × 2² = 3 × 4 = **12**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Two separate steps, in order: **differentiate first, then substitute.** A frequent slip is substituting the number *before* differentiating — but you cannot differentiate a plain number, so you would just get 0. Always find the general derivative, then plug in."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "D before S",
+      "body": "**D**ifferentiate before you **S**ubstitute, just as D comes before S in the alphabet. If your gradient comes out as 0 at a point where the curve is obviously steep, you probably did them the wrong way round."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Feed x to the derivative",
+      "instructions": "Drag x and watch the gradients of y = x² (its derivative is 2x) and y = 3x² (its derivative is 6x) change.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "x",
+          "min": 0,
+          "max": 5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Gradient of y = x²",
+            "per": 2
+          },
+          {
+            "label": "Gradient of y = 3x²",
+            "per": 6
+          }
+        ],
+        "readout": "At x = {x}, y = x² has gradient {0} and y = 3x² has gradient {1}."
+      },
+      "challenge": {
+        "scenario": "A toy-car track is curved like y = 3x². The toy car's wheels start to slip once the track gets steeper than a gradient of 24.",
+        "target": {
+          "x": 4
+        },
+        "ask": {
+          "prompt": "Use the slider: at what value of x does the gradient of y = 3x² reach exactly 24?",
+          "answer": 4,
+          "reads": "x"
+        },
+        "hints": [
+          "Drag x and watch the Gradient of y = 3x² bar. Stop when it shows 24.",
+          "Differentiate first: the gradient of 3x² is 6x. Then solve 6x = 24."
+        ],
+        "explain": "The derivative of 3x² is 6x. Setting 6x = 24 gives x = 24 ÷ 6 = **4**, so the track reaches a gradient of 24 at x = 4.",
+        "hi": {
+          "scenario": "एक खिलौना-कार का ट्रैक y = 3x² की तरह मुड़ा है। जब ट्रैक की ढाल (gradient) 24 से ज़्यादा हो जाती है, तो कार के पहिए फिसलने लगते हैं।",
+          "prompt": "स्लाइडर से बताइए: x के किस मान पर y = 3x² की ढाल ठीक 24 होती है?",
+          "hints": [
+            "x को खिसकाइए और Gradient of y = 3x² वाली पट्टी देखिए। जब वह 24 दिखाए, तब रुकिए।",
+            "पहले अवकलन कीजिए: 3x² की ढाल 6x है। फिर 6x = 24 हल कीजिए।"
+          ],
+          "explain": "3x² का अवकलज 6x है। 6x = 24 रखने पर x = 24 ÷ 6 = **4** मिलता है, यानी x = 4 पर ट्रैक की ढाल 24 हो जाती है।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at 5. What is the gradient of y = 3x² at x = 7?",
+        "options": [
+          "147",
+          "14",
+          "42",
+          "21"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "147 is the height y = 3 × 7², not the gradient. Differentiate first: dy/dx = 6x.",
+          "14 is the gradient of y = x² at x = 7. The 3 in front triples it.",
+          null,
+          "21 is 3 × 7, which forgets to bring the power 2 down. The derivative is 6x."
+        ],
+        "explain": "dy/dx = 6x, so at x = 7 the gradient is 6 × 7 = **42**. The constant multiple 3 makes every gradient three times as steep as for y = x²."
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "A falling gradient",
+      "instructions": "On the left of x = 0, the curve y = x² is going downhill. Work out its gradient at x = −3, then put the dot on that value.",
+      "widget": {
+        "type": "number-line",
+        "min": -8,
+        "max": 8,
+        "divisions": 16,
+        "target": 2,
+        "format": "integer",
+        "labelEvery": 2
+      },
+      "explain": "Differentiate: dy/dx = 2x. Substitute x = −3: 2 × (−3) = **−6**. The answer is negative because the curve is falling there, just as the derivative's sign said it would be."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Differentiation is the mathematics of change, so it appears wherever quantities move. **Velocity** is the derivative of position (how fast distance changes), and **acceleration** is the derivative of velocity — this is the backbone of physics. Economists differentiate cost to find **marginal cost**; engineers use it to find the exact moment a stress peaks."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/differentiation-basics/bouncing-ball.jpg",
+        "width": 960,
+        "height": 618,
+        "alt": "A strobe photograph of one basketball bouncing from left to right, shown many times against a black background. The copies trace two arches, a tall one and a lower one, and they bunch close together at the top of each arch.",
+        "caption": "One bouncing ball, photographed many times a second. Near the top of each arch the ball slows, stops rising and starts to fall.",
+        "credit": {
+          "title": "File:Bouncing ball strobe edit.jpg",
+          "author": "MichaelMaggs Edit by Richard Bartz",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo: at the very top of each arch the ball stops going up and starts coming down. What is its upward velocity (the derivative of its height) at that instant?",
+      "options": [
+        "Its biggest value",
+        "Negative",
+        "0",
+        "The same as its height"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The ball is moving up fastest just after it leaves the ground, not at the top.",
+        "It becomes negative just after the top, once the ball is falling. At the top itself it is neither rising nor falling.",
+        null,
+        "Velocity is how fast the height changes, not the height itself."
+      ],
+      "explain": "At the top the height has a turning point, so its derivative, the velocity, is **0**. That is why the copies in the photo bunch up there: the ball is barely moving."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Every time an app finds the *maximum* profit, the *fastest* route, or the *steepest* part of a hill, a derivative set to zero is doing the work — because turning points, where the rate of change is 0, are almost always the interesting answer. Calculus is quite literally the language modern science and engineering are written in."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a cricket ball hit straight up has height y = 30x − 5x² metres after x seconds. When does it reach its highest point?",
+      "options": [
+        "x = 6 seconds",
+        "x = 3 seconds",
+        "x = 30 seconds",
+        "x = 0 seconds"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "At x = 6 the height is 30 × 6 − 5 × 36 = 0: that is when it lands. The top is where the velocity, not the height, is 0.",
+        null,
+        "30 is the velocity at the start. Set the whole derivative 30 − 10x equal to 0 and solve.",
+        "At x = 0 the ball is just leaving the bat at 30 m/s, still rising fast."
+      ],
+      "explain": "Differentiate: dy/dx = 30 − 10x. At the top, the velocity is 0: 30 − 10x = 0, so 10x = 30 and x = **3 seconds**."
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The first ten numbers are **एक** (*ek* — 1), **दो** (*do* — 2), **तीन** (*tīn* — 3), **चार** (*chār* — 4), **पाँच** (*pānch* — 5), **छह** (*chhah* — 6), **सात** (*sāt* — 7), **आठ** (*āṭh* — 8), **नौ** (*nau* — 9) and **दस** (*das* — 10)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Your auto-rickshaw number ends in the digit **8**. How do you read that digit out in Hindi?",
+      "options": [
+        "सात",
+        "नौ",
+        "आठ",
+        "छह"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "सात is 7, one before 8.",
+        "नौ is 9, one after 8.",
+        null,
+        "छह is 6. Count on two more."
+      ],
+      "explain": "**आठ** (*āṭh*) is 8. It sits between सात (7) and नौ (9)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Find नौ",
+      "instructions": "The line runs from 0 to दस (10). Put the marker on **नौ**.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 10,
+        "divisions": 10,
+        "target": 9,
+        "format": "integer"
+      },
+      "explain": "**नौ** (*nau*) is **9**, one step before दस (10)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Two of them catch learners out in speech: **पाँच** carries a nasal, marked by the little moon-dot **ँ**, and **छह** is written as two syllables but almost always said *chhe*. Numbers sit **before** the noun, exactly as in English: **तीन किताबें** (*tīn kitābeṁ* — *three books*), **पाँच केले** (*pānch kele* — *five bananas*)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Say छह as chhe",
+      "body": "Read छह letter by letter and you get *chha-ha*, which nobody says. Say it the way everyone does: **chhe**. And let पाँच hum a little through your nose: the moon-dot ँ is telling you to."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Write *four mangoes* in Hindi. The number goes first: ___ आम",
+      "accepted": [
+        "चार",
+        "char",
+        "chār",
+        "chaar"
+      ],
+      "explain": "**चार आम** (*chār ām*), four mangoes. Just as in English, the number comes **before** the thing being counted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**कितना** (*kitnā*) means *how much*, and like most Hindi adjectives it changes to match the thing you are pointing at: **यह कितना है?** (*yah kitnā hai?*) for a masculine item, **यह कितनी है?** (*yah kitnī hai?*) for a feminine one, **ये कितने हैं?** (*ye kitne haiṁ?*) for more than one. So a pen (**पेन**, masculine) gets *यह पेन कितना है?* and a book (**किताब**, feminine) gets *यह किताब कितनी है?*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You pick up one mango. **आम** is masculine. Which question asks its price?",
+      "options": [
+        "यह आम कितना है?",
+        "यह आम कितनी है?",
+        "यह आम कितने हैं?",
+        "यह आम कितना हैं?"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "कितनी is the feminine shape. आम is masculine.",
+        "कितने हैं is for more than one. You are holding one mango.",
+        "कितना is right, but one mango takes है, not the plural हैं."
+      ],
+      "explain": "**यह आम कितना है?** One masculine thing: **कितना** and **है**. For a pile of mangoes it would be *ये आम कितने हैं?*"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Which question fits?",
+      "instructions": "Tap each thing you might buy into the price question that matches it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "na", "label": "कितना है?" },
+          { "id": "ni", "label": "कितनी है?" },
+          { "id": "ne", "label": "कितने हैं?" }
+        ],
+        "items": [
+          { "text": "one pen (पेन, masculine)", "group": "na" },
+          { "text": "one mango (आम, masculine)", "group": "na" },
+          { "text": "one book (किताब, feminine)", "group": "ni" },
+          { "text": "one sari (साड़ी, feminine)", "group": "ni" },
+          { "text": "five bananas (पाँच केले)", "group": "ne" },
+          { "text": "three pens (तीन पेन)", "group": "ne" }
+        ]
+      },
+      "explain": "One masculine thing takes **कितना है?**, one feminine thing **कितनी है?**, and more than one thing **कितने हैं?** whatever its gender. Three pens are plural, so they move to कितने हैं even though one pen took कितना."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Same endings as मेरा and मेरी",
+      "body": "कितना changes exactly like मेरा: **-ā** for masculine (मेरा, कितना), **-ī** for feminine (मेरी, कितनी), **-e** for plural (मेरे, कितने). Learn the pattern once and it works for both words."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "To say *I want a pen*, which word do you think a Hindi sentence starts with?",
+      "options": [
+        "मैं (I)",
+        "मुझे (to me)",
+        "पेन (pen)"
+      ],
+      "answer": 1,
+      "reveal": "It starts with **मुझे**, *to me*. Hindi says *to me a pen is wanted*: **मुझे एक पेन चाहिए।**",
+      "explain": "Hindi does not use the word for *I* when you want something. The next card shows the pattern."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "To say what you want, Hindi does not use the word *I* at all. It uses **मुझे** (*mujhe* — *to me*) + the thing + **चाहिए** (*chāhie* — *is wanted*): **मुझे दो केले चाहिए।** (*mujhe do kele chāhie* — *I want two bananas.*) **चाहिए** itself never changes; the word in front of it does — **तुम्हें** (*tumheṁ* — to you), **आपको** (*āpko* — to you, respectful), **उसे** (*use* — to him or her)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Your grandfather's friend has come to visit. Ask him politely: *Do you want tea?* (चाय = tea)",
+      "options": [
+        "तुम्हें चाय चाहिए?",
+        "आप चाय चाहिए?",
+        "मुझे चाय चाहिए?",
+        "आपको चाय चाहिए?"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "तुम्हें is the friendly *to you*. An elder guest gets the respectful form.",
+        "आप is respectful, but this pattern needs the *to you* shape of it: आपको.",
+        "मुझे means *to me*. That asks whether *you* want tea.",
+        null
+      ],
+      "explain": "**आपको चाय चाहिए?** The guest is an elder, so you use **आपको**, the respectful *to you*. **चाहिए** stays exactly the same."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the words in order to say *I want three books.*",
+      "items": [
+        "मुझे",
+        "तीन",
+        "किताबें",
+        "चाहिए"
+      ],
+      "explain": "**मुझे तीन किताबें चाहिए।** *To me* first, then the number before the thing, and **चाहिए** right at the end."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Don't start with मैं",
+      "body": "English pulls you towards *मैं … चाहिए*, but that is wrong. When you want something, swap मैं for **मुझे**. Only the first word changes for other people: मुझे, तुम्हें, आपको, उसे. चाहिए never moves and never changes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Across a real counter you will more often hear the price asked another way: **यह कितने का है?** (*yah kitne kā hai?*) — literally *this is of how much?* — or **यह कितने की है?** (*yah kitne kī hai?*) for a feminine noun. It means exactly what *यह कितना है?* means, and sounds more natural in a shop."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "At a stationery shop in Pune you pick up a notebook. **कॉपी** (notebook) is feminine. Which is the natural shop question?",
+      "options": [
+        "यह कॉपी कितने का है?",
+        "यह कॉपी कितने की है?",
+        "यह कॉपी कितना है?",
+        "यह कॉपी कितने हैं?"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "कितने का is the shape for a masculine thing. कॉपी is feminine.",
+        null,
+        "कितना is masculine, and a feminine thing would need कितनी anyway.",
+        "कितने हैं is for more than one thing. You have one notebook."
+      ],
+      "explain": "**यह कॉपी कितने की है?** In the shop pattern, कितने stays the same and the little word after it matches the thing: **का** for masculine, **की** for feminine."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The money itself has two shapes. One rupee is **एक रुपया** (*ek rupayā*), but from two upwards it becomes **रुपये** (*rupaye*): **दस रुपये** (*das rupaye* — *ten rupees*), written with the sign **₹** as ₹10."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/hindi-numbers-shopping/two-rupee-coin.jpg",
+        "width": 960,
+        "height": 498,
+        "alt": "Both sides of an Indian coin from 2012. One side shows the Lion Capital with the words भारत and INDIA; the other shows the rupee sign ₹ above a large number 2.",
+        "caption": "A real ₹2 coin. The rupee sign ₹ sits above the number.",
+        "credit": {
+          "title": "File:2 Indian rupee (2012).jpg",
+          "author": "Reserve Bank of India / AKS.9955",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2_Indian_rupee_(2012).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the coin shows **₹** and the number **2**. How do you say its value in Hindi?",
+      "options": [
+        "दो रुपया",
+        "दो रुपये",
+        "एक रुपया",
+        "दो रुपयों"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "रुपया is the shape for exactly one rupee. From two upwards it changes.",
+        null,
+        "एक रुपया is a ₹1 coin. This one says 2.",
+        "रुपयों only appears before a little word like की, as in रुपयों की बात. After a number on its own it is रुपये."
+      ],
+      "explain": "**दो रुपये** (*do rupaye*). One rupee is **एक रुपया**; from **दो** upwards the word becomes **रुपये**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A toffee costs ₹1, so the shopkeeper says *एक रुपये*.",
+      "answer": false,
+      "why": "For exactly one rupee the word keeps its singular shape: **एक रुपया**. रुपये starts from two upwards, as in *पाँच रुपये* for ₹5.",
+      "explain": "One rupee: **एक रुपया**. Two or more: **रुपये**, like दो रुपये, पाँच रुपये, दस रुपये."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The first time you are sent out for vegetables, all three phrases arrive in one breath:"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/hindi-numbers-shopping/tomatoes-mandi.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A big heap of red, orange and pale green tomatoes on a sheet on the ground at a market, with a pile of green beans beside it and the edge of a woven basket in front.",
+        "caption": "Tomatoes piled up at a सब्ज़ी मंडी, a vegetable market. They are sold by the kilo.",
+        "credit": {
+          "title": "File:Fresh Tomatoes at the Subzi Mandi.jpg",
+          "author": "Tom1cruz",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_Tomatoes_at_the_Subzi_Mandi.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "— **भैया, ये टमाटर कितने के हैं?** (*bhaiyā, ye ṭamāṭar kitne ke haiṁ?* — *how much are these tomatoes?*)\n— **चालीस रुपये किलो।** (*chālīs rupaye kilo* — *forty rupees a kilo*)\n— **मुझे एक किलो चाहिए।** (*mujhe ek kilo chāhie* — *I want one kilo.*)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: a whole heap of **टमाटर**. Why does the shopper ask *ये टमाटर कितने के हैं?* and not *यह कितना है?*",
+      "options": [
+        "Because टमाटर is a feminine word",
+        "Because there are many tomatoes, so it is plural",
+        "Because the seller is older than the shopper",
+        "Because कितने is only used in markets"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A feminine thing would take की, not के. The clue is how many tomatoes there are.",
+        null,
+        "The respect word here is भैया. कितने के हैं is about the tomatoes, not the seller.",
+        "कितने is the plural shape of कितना. It is used anywhere you ask about more than one thing."
+      ],
+      "explain": "The shopper is asking about lots of tomatoes, so everything goes plural: **ये**, **कितने के** and **हैं**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Kilos and rupees",
+      "instructions": "Tomatoes are चालीस रुपये किलो, ₹40 a kilo. Drag the slider to buy more kilos and watch the price.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Kilos",
+          "min": 1,
+          "max": 5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Rupees",
+            "per": 40
+          }
+        ],
+        "readout": "{x} kg of tomatoes costs ₹{0}."
+      },
+      "challenge": {
+        "scenario": "At home you are handed ₹200, दो सौ रुपये, and asked to spend all of it on tomatoes. At the sabzi stall the seller says चालीस रुपये किलो.",
+        "target": {
+          "x": 5
+        },
+        "ask": {
+          "prompt": "Use the slider to spend exactly ₹200. How many kilos do you ask for?",
+          "answer": 5,
+          "unit": "kg",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Kilos slider and watch the Rupees bar. Stop when it shows exactly ₹200.",
+          "Each kilo costs ₹40, so count up in 40s: 40, 80, 120, 160... How many kilos reach 200?"
+        ],
+        "explain": "₹200 ÷ ₹40 = **5 kilos**. पाँच is 5, so you say **मुझे पाँच किलो चाहिए।**",
+        "hi": {
+          "scenario": "घर पर आपको ₹200, दो सौ रुपये, दिए जाते हैं और सारे पैसों के टमाटर लाने को कहा जाता है। सब्ज़ी वाले भैया कहते हैं: चालीस रुपये किलो।",
+          "prompt": "स्लाइडर से ठीक ₹200 ख़र्च कीजिए। आप कितने किलो माँगेंगे?",
+          "unit": "किलो",
+          "hints": [
+            "Kilos स्लाइडर खींचिए और Rupees वाली पट्टी देखिए। जब वह ठीक ₹200 दिखाए, तब रुकिए।",
+            "एक किलो ₹40 का है, तो 40-40 करके गिनिए: 40, 80, 120, 160... कितने किलो पर 200 होते हैं?"
+          ],
+          "explain": "₹200 ÷ ₹40 = **5 किलो**। पाँच यानी 5, तो आप कहेंगे **मुझे पाँच किलो चाहिए।**"
+        }
+      },
+      "question": {
+        "prompt": "You say **मुझे तीन किलो चाहिए।** How much do you pay?",
+        "options": [
+          "₹43",
+          "₹120",
+          "₹40",
+          "₹160"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That adds 3 to the price. Each kilo costs ₹40, so multiply.",
+          null,
+          "₹40 is the price of one kilo. तीन is three kilos.",
+          "₹160 is four kilos. तीन is 3."
+        ],
+        "explain": "**तीन** is 3, so 3 × ₹40 = **₹120**, or एक सौ बीस रुपये."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Notice that the seller answers with the price and nothing else — no verb, no sentence. And **भैया** (*bhaiyā*, literally *brother*) is how you open with a shopkeeper, an auto driver or a delivery rider; it is the most useful single word you can carry into an Indian market."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "When a fruit seller answers *पचास रुपये किलो*, she has made a mistake by leaving out the verb.",
+      "answer": false,
+      "why": "Sellers usually answer with just the price, no verb and no full sentence. *पचास रुपये किलो* (fifty rupees a kilo) is completely natural.",
+      "explain": "In a shop, the question is a full sentence, but the answer is often just the price and the unit, like *चालीस रुपये किलो*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: you need five bananas from the fruit stall. Which sentence asks for them correctly?",
+      "options": [
+        "मैं पाँच केले चाहिए।",
+        "मुझे केले पाँच चाहिए।",
+        "मुझे पाँच केले चाहिए।",
+        "मुझे पाँच केले चाहिए हूँ।"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "मैं is the English pattern. When you want something, Hindi starts with मुझे.",
+        "The number comes before the thing: पाँच केले, five bananas.",
+        null,
+        "चाहिए never takes an extra verb. It ends the sentence on its own."
+      ],
+      "explain": "**मुझे पाँच केले चाहिए।** *To me* first, the number before the noun, and **चाहिए** at the end, unchanged."
+    }
+  ]
+}

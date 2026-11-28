@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A small glass of boiling water and a huge pot of boiling water: which one has the higher temperature?",
+      "options": [
+        "The huge pot",
+        "The small glass",
+        "Neither: they are the same temperature"
+      ],
+      "answer": 2,
+      "reveal": "They are the **same temperature**: both are boiling at 100°C. But the pot holds far more energy. That difference is what this lesson is about.",
+      "explain": "Temperature and the amount of energy are two different things. Read on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Here is one of the most common misconceptions in all of school science: that *heat* and *temperature* are the same thing. They are not, and telling them apart will put you ahead of many adults."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Temperature** tells you how fast the particles in a substance are moving *on average*. It is measured in degrees Celsius (°C) and does not depend on how much substance you have. **Thermal energy** is the *total* energy stored in the motion of *all* the particles put together, measured in joules (J) — so it depends on both the temperature *and* the number of particles. A teaspoon of boiling water and a swimming pool of boiling water have the same temperature, but wildly different amounts of thermal energy."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A thermometer in a swimming pool reads 28°C. You scoop out one cupful of the pool water. A thermometer in the cup reads ___ °C.",
+      "accepted": [
+        "28"
+      ],
+      "explain": "Temperature is the **average** speed of the particles, and it does not depend on how much water you have. The cup is still **28°C**, even though it holds far less thermal energy than the pool."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Average marks vs total marks",
+      "body": "Temperature is like a class's **average** mark; thermal energy is like its **total** marks. A class of 40 averaging 70 scores 2,800 in total. A class of 4 averaging 90 scores only 360. Higher average, smaller total."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/heat-vs-temperature/kulhad-chai.jpg",
+        "width": 768,
+        "height": 508,
+        "alt": "Two clay kulhads filled with milky chai, standing on an orange table beside a menu card.",
+        "caption": "Two kulhads of chai. Each small clay cup holds only a little chai.",
+        "credit": {
+          "title": "File:Kulhad Wali chai.jpg",
+          "author": "Twit Rajat",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kulhad_Wali_chai.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo, and imagine both kulhads were filled from a chaiwala's big kettle, so the kettle and the kulhads are all at 80°C. Which holds the most thermal energy?",
+      "options": [
+        "One kulhad of chai",
+        "The big kettle of chai",
+        "They all hold the same, because they are all at 80°C",
+        "The two kulhads together, because there are two of them"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Each kulhad holds only a little chai, so fewer particles share the energy.",
+        null,
+        "Same temperature means the same average speed, not the same total energy. Count the particles too.",
+        "Two small cups still hold far less chai than a big kettle, so fewer particles."
+      ],
+      "explain": "They are all at the **same temperature**, so the particles move at the same speed on average. The kettle holds the most chai, so the most particles, so the **most thermal energy**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Which stores more thermal energy: a cup of boiling water at 100°C, or a bathtub of warm water at 40°C? Let us reason carefully instead of guessing."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Which stores more thermal energy: the cup at 100°C or the bathtub at 40°C? What's the first step?",
+      "options": [
+        "Compare their temperatures",
+        "Pick the cup, because it is hotter",
+        "Add 100 and 40 and share the total"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is guessing from temperature alone. Temperature is only half the story; look at it first, but don't stop there.",
+        "Adding the temperatures doesn't mean anything here. Compare one thing at a time."
+      ],
+      "reveal": "*Step 1:* temperature — the cup wins easily, 100°C against 40°C. Its particles move faster on average.",
+      "explain": "Start with **temperature**: the cup is hotter, so its particles move faster on average. Now there is one more thing to compare."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The cup is hotter. What's the next step?",
+      "options": [
+        "Decide the cup wins, because it is hotter",
+        "Average the two temperatures to get 70°C",
+        "Compare how many particles each one holds"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Hotter only tells you about the average speed. Thermal energy also depends on how many particles there are.",
+        "An average temperature doesn't tell you which one stores more energy. Compare the amounts of water.",
+        null
+      ],
+      "reveal": "*Step 2:* number of particles — the bathtub holds perhaps 500 times more water, so it contains enormously more moving particles.",
+      "explain": "Thermal energy depends on the **number of particles** too, and the bathtub holds hundreds of times more water."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Step 3:* thermal energy counts the energy of *every* particle, so the bathtub's colossal head-count beats the cup's higher speed. **The bathtub stores far more thermal energy**, even though the cup is hotter. Hotter does not mean more energy."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Fill the bathtub",
+      "instructions": "Each bucket holds the same amount of warm water at 40°C. Call one bucket's thermal energy 100 units. Add buckets and watch both bars.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Buckets of 40°C water",
+          "min": 1,
+          "max": 10,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Temperature (°C)",
+            "per": 0,
+            "plus": 40
+          },
+          {
+            "label": "Thermal energy (units)",
+            "per": 100
+          }
+        ],
+        "readout": "{x} buckets: the temperature is still {0}°C, but the thermal energy is {1} units."
+      },
+      "challenge": {
+        "scenario": "On a winter morning, a bath needs 700 units of thermal energy. Each bucket of warm water from the geyser holds 100 units, and every bucket is at the same temperature.",
+        "target": {
+          "x": 7
+        },
+        "ask": {
+          "prompt": "Use the slider to reach 700 units. How hot is the bath water then, in °C?",
+          "answer": 40,
+          "unit": "°C",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Buckets slider until the Thermal energy bar shows 700 units, then read the other bar.",
+          "Mixing water that is all at the same temperature adds more particles, not faster ones."
+        ],
+        "explain": "7 buckets give 7 × 100 = 700 units of thermal energy, but the temperature is still **40°C**. More water means more energy in total, not a hotter bath.",
+        "hi": {
+          "scenario": "सर्दियों की एक सुबह नहाने के पानी में 700 इकाई तापीय ऊर्जा चाहिए। गीज़र से भरी गुनगुने पानी की हर बाल्टी में 100 इकाई है, और हर बाल्टी का तापमान एक जैसा है।",
+          "prompt": "स्लाइडर से 700 इकाई तक पहुँचिए। तब नहाने का पानी कितने °C का है?",
+          "unit": "°C",
+          "hints": [
+            "Buckets स्लाइडर को तब तक खिसकाइए जब तक Thermal energy वाली पट्टी 700 इकाई न दिखाए, फिर दूसरी पट्टी पढ़िए।",
+            "एक ही तापमान वाले पानी को मिलाने से कण ज़्यादा होते हैं, तेज़ नहीं।"
+          ],
+          "explain": "7 बाल्टियों से 7 × 100 = 700 इकाई तापीय ऊर्जा मिलती है, पर तापमान अब भी **40°C** है। ज़्यादा पानी का मतलब कुल ऊर्जा ज़्यादा, पानी ज़्यादा गर्म नहीं।"
+        }
+      },
+      "question": {
+        "prompt": "You go from 3 buckets to 6 buckets of the same 40°C water. What happens?",
+        "options": [
+          "The temperature doubles and the thermal energy stays the same",
+          "Both the temperature and the thermal energy double",
+          "The temperature stays at 40°C and the thermal energy doubles"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "It is the other way round. Pouring in more of the same water can't make it hotter.",
+          "Mixing water at 40°C with more water at 40°C still gives 40°C. Only the total grows.",
+          null
+        ],
+        "explain": "Twice as much water means **twice as many particles**, so **twice the thermal energy**. The average speed doesn't change, so the temperature **stays at 40°C**."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Hotter is not more energy",
+      "body": "Before you answer an energy question, ask two things: *how fast?* (temperature) and *how many?* (amount). Thermal energy needs both. A hot cup can lose to a warm bathtub."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Whenever two objects at different temperatures touch, thermal energy always flows **from the hotter object to the colder one** — never the other way. The flow continues until both objects reach the same temperature, a state called **thermal equilibrium**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "n3boAYB7T3k",
+        "title": "Thermal energy and heat transfer | Middle school chemistry | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 439,
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "n3boAYB7T3k",
+          "title": "Thermal energy and heat transfer | Middle school chemistry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what thermal energy is, what temperature measures, and how energy flows from a warmer object to a cooler one until both are at the same temperature."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video shows energy flowing between a warmer and a cooler object. A steel tumbler of milk at 70°C stands in a bowl of tap water at 20°C. What happens?",
+      "options": [
+        "Thermal energy flows from the milk into the water until both reach the same temperature",
+        "Coldness flows from the water into the milk until the milk is 20°C",
+        "Thermal energy flows from the water into the milk",
+        "Nothing flows, because steel stops all energy"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Cold is not a thing that flows. The milk cools down because it loses energy, and the water warms up.",
+        "Energy never flows from the colder thing to the hotter thing on its own. The milk is hotter.",
+        "Steel is a metal, and metals pass thermal energy along very well."
+      ],
+      "explain": "Thermal energy flows **from hotter to colder**: from the 70°C milk into the 20°C water. It stops when both reach the same temperature, **thermal equilibrium**, somewhere in between."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Notice what this means for everyday language. When you hold an ice cube and your hand *feels cold*, no *coldness* is flowing into you. Cold is not a substance. What is really happening is that thermal energy is leaving your warm hand and flowing into the colder ice. Your nerves detect the energy leaving — and your brain labels that sensation *cold*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "When you hold a bottle of chilled water, coldness flows out of the bottle and into your hand.",
+      "answer": false,
+      "why": "Cold is not a substance. Thermal energy flows out of your warm hand into the colder bottle, and your nerves feel that loss as cold.",
+      "explain": "Energy only ever flows **from hot to cold**. Your hand feels cold because it is **losing** energy, not because anything cold arrived."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Energy flows downhill",
+      "body": "Think of thermal energy like water on a slope: it only flows **downhill**, from hot to cold. It stops when everything is level, at the same temperature."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "An iron park railing and a wooden bench have both been outside all night. A thermometer reads 12°C on both. Which do you think will feel colder to touch?",
+      "options": [
+        "The iron railing",
+        "The wooden bench",
+        "Both will feel the same, because they are both 12°C"
+      ],
+      "answer": 0,
+      "reveal": "The **iron railing** feels much colder, even though the thermometer says both are 12°C. Your skin is not measuring temperature.",
+      "explain": "So what is your skin feeling? Read on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Touch a metal pole and a wooden bench that have both been outside all night. The metal feels much colder — but a thermometer proves they are at exactly the **same temperature**. So what is going on?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Metal is an excellent **conductor**: it whisks thermal energy away from your hand very quickly, and your skin senses that rapid loss as *cold*. Wood is a poor conductor (an insulator), so it drains energy from your hand slowly and feels milder. Your skin is not a thermometer — it is a *rate-of-energy-flow* detector. Remember this the next time a metal door handle *feels* freezing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why do many steel cooking pans have a wooden or plastic handle?",
+      "options": [
+        "Wood and plastic are colder than steel",
+        "Wood and plastic make the pan heat up faster",
+        "Wood and plastic are poor conductors, so thermal energy flows into your hand only slowly",
+        "Wood and plastic stop the pan from getting hot at all"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "They are not colder; a handle on a hot pan warms up too. What matters is how fast energy passes through.",
+        "The handle is not where the pan gets heated. It is there to protect your hand.",
+        null,
+        "The pan still gets hot; that's the point of cooking. The handle just passes energy along slowly."
+      ],
+      "explain": "Metal is a good **conductor**, so a steel handle would whisk energy into your hand fast and burn it. Wood and plastic are **poor conductors (insulators)**, so energy flows into your hand slowly and you can hold it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Fast or slow?",
+      "instructions": "On a cold morning, which of these would whisk energy out of your hand fast, and which slowly? Tap each into a group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "fast",
+            "label": "Good conductor: feels very cold"
+          },
+          {
+            "id": "slow",
+            "label": "Poor conductor: feels milder"
+          }
+        ],
+        "items": [
+          {
+            "text": "An iron gate",
+            "group": "fast"
+          },
+          {
+            "text": "A steel tumbler",
+            "group": "fast"
+          },
+          {
+            "text": "An aluminium window frame",
+            "group": "fast"
+          },
+          {
+            "text": "A copper water pot",
+            "group": "fast"
+          },
+          {
+            "text": "A wooden door",
+            "group": "slow"
+          },
+          {
+            "text": "A woollen shawl",
+            "group": "slow"
+          },
+          {
+            "text": "A plastic chair",
+            "group": "slow"
+          },
+          {
+            "text": "A cork notice board",
+            "group": "slow"
+          }
+        ]
+      },
+      "explain": "**Metals** (iron, steel, aluminium, copper) are good conductors, so they pull energy out of your hand fast and feel cold. **Wood, wool, plastic and cork** are poor conductors, so they feel milder, even at the same temperature."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Your skin is not a thermometer",
+      "body": "Your skin feels how **fast** energy leaves it, not the temperature. Fast loss feels *freezing*; slow loss feels *mild*. To find out a temperature, trust a thermometer, not your fingers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "An iceberg at -5°C stores vastly more thermal energy than a cup of tea at 90°C, simply because the iceberg contains an astronomical number of particles, each still jiggling with some energy. Engineers use the same thinking in reverse: storage heaters warm up large heavy bricks overnight because a big mass can bank a huge amount of thermal energy at a modest temperature."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/heat-vs-temperature/iceberg.jpg",
+        "width": 960,
+        "height": 704,
+        "alt": "A huge blue-white iceberg with steep, jagged sides floating in dark sea water under a grey, cloudy sky.",
+        "caption": "An iceberg near Antarctica. Very cold, but enormous: a vast number of particles, each still jiggling.",
+        "credit": {
+          "title": "File:Iceberg Antarctica edit1.jpg",
+          "author": "Ben Stephenson from Beltsville, Maryland; derivative work by hike395",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iceberg_Antarctica_edit1.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo of the iceberg, at -5°C. Compare it with a cup of chai at 90°C. Which stores more thermal energy?",
+      "options": [
+        "The chai, because it is much hotter",
+        "The iceberg, because it has a vastly larger number of particles",
+        "Neither: ice is frozen, so it has no thermal energy",
+        "They store the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Hotter means faster particles on average, but the cup has very few particles compared with an iceberg.",
+        null,
+        "Even ice particles are vibrating, so each one still has some energy. Particles never stop moving.",
+        "The amounts of matter are wildly different, so the totals can't be the same."
+      ],
+      "explain": "Each iceberg particle has less energy than a chai particle, but there are **astronomically more** of them. Added together, the iceberg stores **far more thermal energy**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "This idea even explains why coastal cities have milder winters: the enormous mass of ocean water releases its stored thermal energy slowly, warming the air long after summer has ended."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Mumbai is beside the sea; Delhi is far inland. Using this lesson's idea, which city would you expect to have milder winters?",
+      "options": [
+        "Delhi, because it is far from the cold sea",
+        "Mumbai, because the huge mass of sea water slowly releases the thermal energy it stored",
+        "Neither: the sea has nothing to do with winter weather"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The sea is not a source of cold. Its huge mass stores a lot of thermal energy from summer.",
+        null,
+        "An enormous mass of water stores a huge amount of thermal energy, and releasing it warms the air nearby."
+      ],
+      "explain": "The ocean's vast mass banks a huge amount of thermal energy and **releases it slowly**, warming the air in winter. That is one reason **Mumbai** has much milder winters than **Delhi**."
+    }
+  ]
+}

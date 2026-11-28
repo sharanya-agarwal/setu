@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Take two points `A(x1, y1)` and `B(x2, y2)`. Drop a horizontal leg and a vertical leg to make a right-angled triangle with AB as the hypotenuse.\n\n- horizontal leg length = `|x2 - x1|`\n- vertical leg length = `|y2 - y1|`"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l2/distance-formula.png",
+        "width": 960,
+        "height": 769,
+        "alt": "Two points on a square grid, (x1, y1) at bottom left and (x2, y2) at top right, joined by a slanted blue line labelled d. A horizontal blue leg labelled x2 minus x1 and a vertical blue leg labelled y2 minus y1 complete a right-angled triangle.",
+        "caption": "The slanted distance d is the longest side of a right-angled triangle. Its legs are the change in x and the change in y.",
+        "credit": {
+          "title": "File:Distance Formula.svg",
+          "author": "Jim.belk",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distance_Formula.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. For the points **(1, 2)** and **(7, 6)**, how long are the horizontal and vertical legs?",
+      "options": [
+        "6 across and 4 up",
+        "8 across and 8 up",
+        "7 across and 6 up",
+        "1 across and 2 up"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That adds the coordinates (1 + 7, 2 + 6). A leg is a difference: subtract x from x and y from y.",
+        "7 and 6 are just the second point's coordinates. Subtract the first point's: 7 − 1 and 6 − 2.",
+        "1 and 2 are the first point's coordinates. Each leg is the change from one point to the other."
+      ],
+      "explain": "Horizontal leg = |7 − 1| = **6**; vertical leg = |6 − 2| = **4**. The slanted distance is the third side of that right-angled triangle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "By the **Pythagorean theorem**, `AB^2 = (x2 - x1)^2 + (y2 - y1)^2`. Taking the positive square root gives the **distance formula**:\n\n`AB = sqrt( (x2 - x1)^2 + (y2 - y1)^2 )`"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the distance between **(1, 1)** and **(7, 9)**. ___ units",
+      "accepted": [
+        "10"
+      ],
+      "explain": "The legs are 7 − 1 = 6 and 9 − 1 = 8. Distance = sqrt(36 + 64) = sqrt(100) = **10** units."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Spot the famous triangles",
+      "body": "Some legs give whole-number answers you can learn by heart: **3 and 4 give 5**, **6 and 8 give 10**, **5 and 12 give 13**. These are *Pythagorean triples*. When the legs match one, write the distance straight down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Because the differences are **squared**, it does not matter which point you call first: `(x2 - x1)^2 = (x1 - x2)^2`. A useful special case is the distance from the **origin**:\n\n`OP = sqrt( x^2 + y^2 )` for `P(x, y)`."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Measuring from **(9, 4)** to **(2, 1)** gives a different distance from measuring (2, 1) to (9, 4).",
+      "answer": false,
+      "why": "The differences are squared, so the signs disappear: (2 − 9)² = 49 and (9 − 2)² = 49. Both ways give sqrt(49 + 9) = sqrt(58).",
+      "explain": "Distance has no direction. Start from whichever point you like; just subtract x from x and y from y."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "How far is the point **(−5, 12)** from the origin? ___ units",
+      "accepted": [
+        "13"
+      ],
+      "explain": "Use OP = sqrt(x² + y²): sqrt(25 + 144) = sqrt(169) = **13** units. The minus sign vanishes when −5 is squared."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "nyZuite17Pc",
+        "duration": 579,
+        "title": "Distance formula | Analytic geometry | Geometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "nyZuite17Pc",
+          "title": "Distance formula | Analytic geometry | Geometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the distance between two points comes from drawing a right-angled triangle and using the Pythagorean theorem."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video builds the distance formula out of an older result. Which one?",
+      "options": [
+        "The angle sum of a triangle (180°)",
+        "The Pythagorean theorem",
+        "The area of a triangle",
+        "Simplifying a ratio"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The angles are not used at all. The formula works with the lengths of the three sides.",
+        null,
+        "Area is a different formula. Distance uses the squares of the two legs.",
+        "No ratio is needed. The two legs are squared and added."
+      ],
+      "explain": "The two legs and the slanted distance form a right-angled triangle, so **Pythagoras** gives AB² = (x2 − x1)² + (y2 − y1)²."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a) Distance between A(2, -1) and B(5, 3).**\n`AB = sqrt((5-2)^2 + (3-(-1))^2) = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5.`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In part (a) the vertical leg is 3 − (−1). Rahul writes it as 3 − 1 = 2 by mistake. What distance does he get?",
+      "options": [
+        "5",
+        "√13",
+        "√7",
+        "13"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "5 is the right answer, but Rahul's slip changes it. Use his legs, 3 and 2.",
+        null,
+        "Square both legs before adding: 3² + 2² = 9 + 4.",
+        "13 is what is under the square root. The distance is its square root."
+      ],
+      "explain": "With legs 3 and 2 he gets sqrt(9 + 4) = **√13**, not 5. Subtracting a negative adds: 3 − (−1) = 4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(b) Show that P(3, 2), Q(-2, 2), R(3, 7) form an isosceles right triangle.**\n- `PQ = sqrt((-2-3)^2 + (2-2)^2) = sqrt(25) = 5`\n- `PR = sqrt((3-3)^2 + (7-2)^2) = sqrt(25) = 5`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "PQ = 5 and PR = 5. Next, the third side QR, from Q(−2, 2) to R(3, 7). How does it start?",
+      "options": [
+        "QR = sqrt((3 − 2)² + (7 − 2)²)",
+        "QR = sqrt((3 + 7)² + (−2 + 2)²)",
+        "QR = sqrt((3 − (−2))² + (7 − 2)²)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Q's x-coordinate is −2, not 2. Keep the sign: 3 − (−2).",
+        "That adds coordinates from the same point. Subtract x from x (3 and −2) and y from y (7 and 2).",
+        null
+      ],
+      "reveal": "- `QR = sqrt((3-(-2))^2 + (7-2)^2) = sqrt(25 + 25) = sqrt(50)`",
+      "explain": "Subtract coordinate by coordinate: 3 − (−2) = 5 across and 7 − 2 = 5 up, so QR = sqrt(25 + 25) = sqrt(50)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The sides are PQ = 5, PR = 5 and QR = √50. What do the two equal sides tell us?",
+      "options": [
+        "The triangle is equilateral",
+        "The triangle is isosceles",
+        "The triangle is scalene"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Equilateral needs all THREE sides equal. √50 is about 7.07, not 5.",
+        null,
+        "Scalene means no sides are equal. Here two of them are."
+      ],
+      "reveal": "Since `PQ = PR`, the triangle is **isosceles**.",
+      "explain": "Two equal sides make a triangle **isosceles**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Since `PQ^2 + PR^2 = 25 + 25 = 50 = QR^2`, the angle at P is a **right angle** (converse of Pythagoras). The distance formula lets you prove such facts with pure arithmetic — no protractor required."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A triangle has sides **6, 8 and 10**. Does it have a right angle?",
+      "options": [
+        "No, because 6 + 8 is not 10",
+        "Yes, because 36 + 64 = 100",
+        "Only if two of its sides are equal"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The test squares the sides, it doesn't just add them.",
+        null,
+        "A right angle needs no equal sides. Check whether the two shorter sides squared add up to the longest squared."
+      ],
+      "explain": "6² + 8² = 36 + 64 = 100 = 10², so by the converse of Pythagoras the angle opposite the 10 is a **right angle**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "A straight-up distance",
+      "instructions": "A(1, −2) and B(1, 7) share the same x. Work out the distance AB, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 9
+      },
+      "explain": "Same x, so the segment is vertical and the distance is just the change in y: 7 − (−2) = **9**. The formula agrees: sqrt(0² + 9²) = 9. A dot at 5 would forget that subtracting −2 adds 2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A drone's control app shows the *straight-line* (as-the-crow-flies) distance to its home point — exactly `sqrt((Δx)^2 + (Δy)^2)` in metres of easting and northing. Aircraft collision-avoidance, video-game 'is the enemy in range?' checks, and the 'nearest store' button on a shopping site all reduce to the distance formula. It is one of the most-used lines of code in interactive software."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l2/drone-in-flight.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "A white four-rotor camera drone hovering in the air over the sea, with a camera hanging underneath it.",
+        "caption": "A camera drone. Its app shows how far away it is from home in a straight line, worked out with the distance formula.",
+        "credit": {
+          "title": "File:Quadcopter camera drone in flight.jpg",
+          "author": "Josh Sorenson",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo. The drone is **30 m east** and **40 m north** of its home point. What straight-line distance does its app show?",
+      "options": [
+        "70 m",
+        "10 m",
+        "50 m",
+        "2500 m"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "70 m is the walk east and then north. The straight line cuts the corner, so it is shorter.",
+        "10 m is 40 − 30. The legs are squared and added, not subtracted.",
+        null,
+        "2500 is 30² + 40², the distance squared. Take the square root."
+      ],
+      "explain": "Distance = sqrt(30² + 40²) = sqrt(900 + 1600) = sqrt(2500) = **50 m**, a 3-4-5 triangle ten times bigger."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- Subtract **coordinate-by-coordinate** — x with x, y with y. Never mix `(x2 - y1)`.\n- Distance is always **non-negative**; if you get a negative under control, you have squared wrongly.\n- Leave surds exact unless a decimal is asked: `sqrt(50)` is exact; `7.07` is rounded."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Brackets round every negative",
+      "body": "The most-lost mark: **3 − (−1)** is **4**, not 2. Write brackets round each negative coordinate when you substitute, and square the whole bracket. (−4)² is 16, never −16."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Find the distance between **(−3, 2)** and **(5, −4)**.",
+      "options": [
+        "√8",
+        "14",
+        "10",
+        "√20"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That uses 5 − 3 = 2 and −4 + 2 = −2. Keep the signs: 5 − (−3) = 8 and −4 − 2 = −6.",
+        "14 adds the legs 8 and 6. Square them, add, then take the square root.",
+        null,
+        "Check each subtraction again: 5 − (−3) = 8 across and −4 − 2 = −6 up."
+      ],
+      "explain": "Across: 5 − (−3) = 8. Up: −4 − 2 = −6. Distance = sqrt(64 + 36) = sqrt(100) = **10**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "√50 and 7.07 are both exact values of the distance QR.",
+      "answer": false,
+      "why": "√50 is exact. 7.07 is rounded: 7.07² is 49.98..., not 50.",
+      "explain": "Leave the surd unless the question asks for a decimal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Board note: the distance formula is core in CBSE Class 10, ICSE/ISC Class 10, IGCSE and MYP 4-5. CBSE often frames it as 'prove the points form a square/rhombus', which just needs the four side-distances and the two diagonals."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: the points **(0, 0)**, **(4, 0)**, **(4, 4)** and **(0, 4)** form a square. How long is each diagonal?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "√32"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "4 is a side. The diagonal is the slanted line across the square, so it is longer.",
+        "8 adds two sides. The diagonal cuts the corner: square the sides and add them first.",
+        "16 is the area. Use the distance formula from (0, 0) to (4, 4).",
+        null
+      ],
+      "explain": "From (0, 0) to (4, 4): sqrt(4² + 4²) = sqrt(32), which is about 5.66. Both diagonals are equal, as they must be in a square."
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **parabola** is the locus of points equidistant from a fixed point (the **focus**) and a fixed line (the **directrix**). Its **eccentricity is exactly 1**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l5/parabola-focus-directrix.png",
+        "width": 960,
+        "height": 655,
+        "alt": "A red parabola opening upwards with its lowest point on the x-axis. A focus point F sits above that lowest point and a dotted line L, the directrix, runs below. Three points P₁, P₂ and P₃ on the curve are each joined by a blue line to F and by a vertical blue line down to the directrix at Q₁, Q₂ and Q₃.",
+        "caption": "Every point P on a parabola is exactly as far from the focus F as it is from the directrix L.",
+        "credit": {
+          "title": "File:Parabola with focus and directrix.svg",
+          "author": "No machine-readable author provided. LucasVB assumed (based on copyright claims).",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parabola_with_focus_and_directrix.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Suppose P₂ is **5 units** from the focus F. How far is P₂ from the directrix L (the length P₂Q₂)?",
+      "options": [
+        "2.5 units",
+        "10 units",
+        "5 units"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nothing is halved: the definition says the two distances are equal.",
+        "Nothing is doubled: the two distances are equal.",
+        null
+      ],
+      "explain": "A parabola is made of exactly the points that are equally far from the focus and the directrix, so P₂Q₂ = P₂F = **5 units**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "With vertex at the origin and axis along a coordinate axis, the four standard forms are:\n\n- `y² = 4ax` — opens right; focus *(a, 0)*, directrix *x = −a*\n- `y² = −4ax` — opens left; focus *(−a, 0)*, directrix *x = a*\n- `x² = 4ay` — opens up; focus *(0, a)*, directrix *y = −a*\n- `x² = −4ay` — opens down; focus *(0, −a)*, directrix *y = a*"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Label the parabola",
+      "instructions": "This parabola is x² = 4ay, opening up. Put each label on its place in the picture.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l5/parabola-focus-directrix.png",
+          "width": 960,
+          "height": 655,
+          "alt": "The upward-opening parabola again, with its focus above the lowest point, the dotted directrix below, and points on the curve.",
+          "caption": "An upward-opening parabola, x² = 4ay.",
+          "credit": {
+            "title": "File:Parabola with focus and directrix.svg",
+            "author": "No machine-readable author provided. LucasVB assumed (based on copyright claims).",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parabola_with_focus_and_directrix.svg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 49.8,
+            "y": 29.5,
+            "label": "Focus (0, a)"
+          },
+          {
+            "x": 49.8,
+            "y": 53.7,
+            "label": "Vertex (0, 0)"
+          },
+          {
+            "x": 20.8,
+            "y": 77.1,
+            "label": "Directrix y = −a"
+          },
+          {
+            "x": 84.5,
+            "y": 26.3,
+            "label": "A point on the curve"
+          }
+        ],
+        "distractors": [
+          "Directrix y = a"
+        ]
+      },
+      "explain": "For x² = 4ay the vertex is the origin, the focus **(0, a)** is a units above it, and the directrix **y = −a** is the same distance below. Every point on the curve is equally far from the two. y = a would put the directrix on the same side as the focus."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Where is the focus of **x² = −8y**?",
+      "options": [
+        "(0, 2)",
+        "(−2, 0)",
+        "(0, −2)",
+        "(0, −8)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The minus sign makes this parabola open down, so the focus is below the vertex.",
+        "x² is squared, so the axis is the y-axis and the focus sits on it, not on the x-axis.",
+        null,
+        "−8 is −4a. Divide by 4 to get a = 2."
+      ],
+      "explain": "x² = −4ay with 4a = 8, so a = 2. It opens down, so the focus is **(0, −2)** and the directrix is y = 2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "In every case *a > 0* is the focal distance from the vertex, and the **latus rectum** (the focal chord perpendicular to the axis) has length **4a**. Comparing a given equation to *4a* immediately unlocks *a*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Find a",
+      "instructions": "The parabola is x² = 24y. Work out a, the distance from the vertex to the focus, and put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 6,
+        "format": "integer"
+      },
+      "explain": "Compare x² = 24y with x² = 4ay: 4a = 24, so a = **6**. The focus is (0, 6), and the latus rectum is 4a = 24 long."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "okXVhDMuGFg",
+        "duration": 587,
+        "title": "Equation for parabola from focus and directrix | Conic sections | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "okXVhDMuGFg",
+          "title": "Equation for parabola from focus and directrix | Conic sections | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the rule \"same distance from the focus as from the directrix\" turns, with the distance formula, into the equation of a parabola."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video builds a parabola from its focus and directrix. Which parabola has its vertex at the origin, focus **(0, 2)** and directrix **y = −2**?",
+      "options": [
+        "y² = 8x",
+        "x² = 8y",
+        "x² = 2y",
+        "x² = −8y"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The focus is on the y-axis, so x is the squared variable.",
+        null,
+        "a = 2, but the equation uses 4a: 4 × 2 = 8.",
+        "The focus is above the vertex, so the parabola opens up and the sign is positive."
+      ],
+      "explain": "The focus is a = 2 units above the vertex, so the parabola opens up: x² = 4ay = **8y**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Divide by 4 first",
+      "body": "The number in front of x (or y) is **4a**, not a. Always divide it by 4 before you write the focus. y² = 36x has a = 9, so its focus is (9, 0), not (36, 0)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*For y² = 12x, find a, the focus, the directrix and the latus rectum.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "y² = 12x. What's the next step?",
+      "options": [
+        "a = 12",
+        "Compare with y² = 4ax: 4a = 12, so a = 3",
+        "4a = 12, so a = 48"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "12 is 4a, not a. Divide by 4.",
+        null,
+        "That multiplies by 4 instead of dividing."
+      ],
+      "reveal": "Compare with *y² = 4ax*: `4a = 12` → *a = 3*.",
+      "explain": "Matching y² = 12x with y² = 4ax gives 4a = 12, so **a = 3**. Everything else follows from a."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- Focus: *(a, 0) = (3, 0)*\n- Directrix: *x = −a*, i.e. *x = −3*\n- Axis: the x-axis (*y = 0*)\n- Latus rectum length: *4a = 12*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "What is the directrix of **y² = 28x**?",
+      "options": [
+        "x = 7",
+        "y = −7",
+        "x = −28",
+        "x = −7"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "x = 7 passes through the focus side. The directrix is on the opposite side of the vertex: x = −a.",
+        "This parabola opens right, so the directrix is a vertical line x = …, not y = ….",
+        "28 is 4a. Divide by 4 first: a = 7.",
+        null
+      ],
+      "explain": "4a = 28, so a = 7. y² = 4ax opens right with focus (7, 0), and its directrix is **x = −7**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Reverse problem: vertex at origin, focus (0, −3).* The focus is below the vertex on the y-axis, so the form is *x² = −4ay* with *a = 3*: the equation is **x² = −12y**, and its latus rectum is *4a = 12*."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A parabola has its vertex at the origin and focus (−5, 0). Its equation is y² = −___x",
+      "accepted": [
+        "20"
+      ],
+      "explain": "The focus is on the x-axis, to the left, so the form is y² = −4ax with a = 5: **y² = −20x**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The parabola has a magic optical property: every ray arriving parallel to the axis reflects through the focus, and vice-versa. That is why a **satellite dish** is parabolic — incoming signals concentrate onto the receiver placed at the focus. Car **headlight** and torch reflectors invert the trick: a bulb at the focus throws out a parallel beam. Solar cookers and radio telescopes exploit the same geometry."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l5/satellite-dish.jpg",
+        "width": 960,
+        "height": 1092,
+        "alt": "A white DTH satellite TV dish on a rooftop in India. A bent metal arm holds a small receiver box out in front of the dish's curved face.",
+        "caption": "A home satellite TV dish: its curved face is part of a parabola, and the receiver box sits at the focus.",
+        "credit": {
+          "title": "File:DTH Satellite Dish - India - IMG 3474.jpg",
+          "author": "VicFic2006",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DTH_Satellite_Dish_-_India_-_IMG_3474.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: an arm holds the small receiver box in front of the dish. Where must that box be placed?",
+      "options": [
+        "At the dish's focus",
+        "Touching the centre of the dish",
+        "As far from the dish as possible"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The centre of the dish is the vertex. The signals do not gather there.",
+        "Too far out, the reflected signals would miss it. They meet at one particular point."
+      ],
+      "explain": "Signals arrive parallel to the dish's axis and every one reflects through the **focus**, so the receiver goes there."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A torch with its bulb at the focus of a parabolic reflector sends out a parallel beam.",
+      "answer": true,
+      "why": "The reflecting property works both ways: light from the focus reflects off the parabola parallel to its axis.",
+      "explain": "A dish gathers parallel rays into the focus; a torch or headlight does the reverse, sending light from the focus out as a parallel beam."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Separately, a projectile under gravity traces a parabola, and some suspension-bridge cables hang close to parabolic under a uniform deck load."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A dish is shaped like **y² = 16x**, measured in decimetres from its vertex. How far from the vertex should the receiver go?",
+      "options": [
+        "16 dm",
+        "4 dm",
+        "8 dm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "16 is 4a, the latus rectum length. The focus is a units from the vertex.",
+        null,
+        "8 is half of 16. Divide by 4, since the number in front of x is 4a."
+      ],
+      "explain": "4a = 16, so a = 4: the focus is (4, 0), **4 dm** from the vertex along the axis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Decide orientation from *which* variable is squared and the *sign* of the other term:\n\n- *y²* term → opens left/right (axis horizontal).\n- *x²* term → opens up/down (axis vertical).\n- Positive constant → opens toward positive axis (right or up); negative → toward negative axis (left or down)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which way does it open?",
+      "instructions": "Sort each parabola by its axis: does it open left or right, or up or down?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "lr",
+            "label": "Opens left or right"
+          },
+          {
+            "id": "ud",
+            "label": "Opens up or down"
+          }
+        ],
+        "items": [
+          {
+            "text": "y² = 6x",
+            "group": "lr"
+          },
+          {
+            "text": "y² = −3x",
+            "group": "lr"
+          },
+          {
+            "text": "y² + 8x = 0",
+            "group": "lr"
+          },
+          {
+            "text": "x² = −10y",
+            "group": "ud"
+          },
+          {
+            "text": "x² = 14y",
+            "group": "ud"
+          },
+          {
+            "text": "x² − 5y = 0",
+            "group": "ud"
+          }
+        ]
+      },
+      "explain": "A **y²** term means a horizontal axis, so it opens left or right (y² + 8x = 0 is y² = −8x, opening left). An **x²** term means a vertical axis, so it opens up or down (x² − 5y = 0 is x² = 5y, opening up)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "The unsquared letter points the way",
+      "body": "Look at the letter that is **not** squared: it names the axis, and its sign gives the direction. In x² = −12y, the unsquared y says \"y-axis\" and the minus says \"down\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Always set the equation into one of the four standard forms *before* extracting *a*. A common trap: in *y² = 12x*, *a = 3*, not 12 — remember the factor 4 in *4a*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The focus of y² = 20x is (20, 0).",
+      "answer": false,
+      "why": "20 is 4a, so a = 5 and the focus is (5, 0).",
+      "explain": "Divide the coefficient by 4 before reading off the focus."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which way does **x² = 10y** open, and where is its focus?",
+      "options": [
+        "Up, focus (0, 2.5)",
+        "Right, focus (2.5, 0)",
+        "Up, focus (0, 10)",
+        "Down, focus (0, −2.5)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "x is squared, so the axis is vertical: the parabola opens up or down.",
+        "10 is 4a. Divide by 4: a = 2.5.",
+        "The y term is positive, so it opens towards positive y: up."
+      ],
+      "explain": "x² term: vertical axis. Positive: opens **up**. 4a = 10, so a = 2.5 and the focus is **(0, 2.5)**."
+    }
+  ]
+}

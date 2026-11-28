@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Demand** is the quantity of a good buyers are willing and able to purchase at each price. The **law of demand** states that, all else equal, *as the price rises, the quantity demanded falls* — an **inverse** relationship. Plotted with price on the vertical axis, the demand curve slopes **downward**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Mangoes at the local market go from **₹80 a kg to ₹140 a kg**. Nothing else changes: same incomes, same tastes, same prices for other fruit. What does the law of demand predict?",
+      "options": [
+        "People buy more mangoes, because dearer mangoes must be better",
+        "People buy fewer mangoes",
+        "People buy exactly the same amount of mangoes",
+        "Sellers bring more mangoes to the market"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "With all else equal, price alone is changing. The law of demand says a higher price means a lower quantity demanded.",
+        null,
+        "Demand is about how much people buy *at each price*. When the price changes, the quantity demanded changes with it.",
+        "That is about sellers, which is supply. The law of demand is about what buyers do when the price rises."
+      ],
+      "explain": "Price and quantity demanded move in opposite directions, an **inverse** relationship. Dearer mangoes mean fewer kilos bought, which is why the demand curve slopes downward."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The logic is twofold. As something gets dearer, people feel poorer and buy less (the income effect), and they switch to cheaper substitutes (the substitution effect). A rise in the price of coffee sends some drinkers to tea."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Paneer becomes much more expensive, so Arjun's family cooks rajma and chana more often instead. Which effect is this?",
+      "options": [
+        "The income effect",
+        "The law of supply",
+        "The substitution effect",
+        "Ceteris paribus"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The income effect is feeling poorer and buying less overall. Here the family is swapping to a cheaper alternative.",
+        "Supply is about producers. Arjun's family are buyers.",
+        null,
+        "Ceteris paribus means 'all else equal'. It is an assumption, not a reason people buy less."
+      ],
+      "explain": "Switching from a dearer good to a cheaper one that does a similar job is the **substitution effect**, just like coffee drinkers moving to tea."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The phrase 'all else equal' (*ceteris paribus*) matters: the law isolates the effect of price alone, holding income, tastes and other prices constant so we can study one force at a time."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "D is for Down",
+      "body": "**D**emand slopes **D**own. Picture the curve as a slide: at the top the price is high and few people buy; slide down to a low price and the crowd of buyers grows."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Just before Diwali, the price of sweets goes up and people buy MORE sweets. This proves the law of demand is wrong.",
+      "answer": false,
+      "why": "All else was not equal: the festival changed people's tastes. The law of demand only describes the effect of price when income, tastes and other prices are held constant.",
+      "explain": "That is why *ceteris paribus* matters. When something other than price changes, you cannot use the law of demand on its own to predict what buyers do."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Supply** is the quantity producers are willing to offer at each price. The **law of supply** states that, all else equal, *as the price rises, the quantity supplied rises* — a **direct** relationship, so the supply curve slopes **upward**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The price farmers in Gujarat get for cotton rises a lot this year. All else equal, what does the law of supply predict?",
+      "options": [
+        "Farmers offer less cotton, because buyers will buy less",
+        "Farmers keep growing the same amount",
+        "Farmers offer more cotton",
+        "Cotton prices must fall straight back"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That mixes in the buyers' side. The law of supply is about producers, and they offer more when the price is higher.",
+        "Supply is about how much producers offer *at each price*. A higher price changes how much they want to offer.",
+        null,
+        "The law of supply tells us what sellers do at a higher price, not what happens to the price next."
+      ],
+      "explain": "Price and quantity supplied move in the **same** direction, a direct relationship. A better price for cotton makes growing more of it worthwhile."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The reason is profit: a higher price makes producing more worthwhile, covers the rising cost of extra output, and draws new firms into the market. When wheat prices climb, farmers plant more and new growers enter."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Phone covers suddenly sell for twice the old price. A month later, three new shops in the market sell phone covers. Why?",
+      "options": [
+        "The government ordered more shops to open",
+        "The higher price made selling phone covers more profitable, drawing in new sellers",
+        "Buyers wanted fewer phone covers",
+        "Phone covers became cheaper to make"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nobody ordered them to open. Ask what the higher price does for anyone thinking of selling.",
+        null,
+        "If buyers wanted fewer, that would not attract new shops. Look at what the price did for sellers.",
+        "Nothing in the story changed the cost of making them. It was the selling price that rose."
+      ],
+      "explain": "Profit is the reason supply rises with price: a better price makes producing more worthwhile and **draws new firms into the market**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Demand and supply pull in opposite directions on price — buyers want it low, sellers want it high. A market is the arena where these two forces meet, and where they balance sets the price."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Sellers climb up",
+      "body": "**S**upply is about **S**ellers, and its curve climbs **up**: the higher the price, the more sellers want to sell. Buyers walk down the demand slope; sellers climb up the supply slope. Where they meet is the price."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Equilibrium** is the price at which the quantity demanded exactly equals the quantity supplied — where the two curves cross. This is the **market-clearing price**: everyone willing to buy or sell at that price can do so, with nothing left over and no one turned away."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Find the market price",
+      "instructions": "This is a mango market. Drag the price and watch how many kilos buyers want and how many kilos sellers offer.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Price (₹ per kg)",
+          "min": 40,
+          "max": 140,
+          "step": 10,
+          "start": 40
+        },
+        "bars": [
+          {
+            "label": "Buyers want",
+            "per": -1,
+            "plus": 160
+          },
+          {
+            "label": "Sellers offer",
+            "per": 1,
+            "plus": -20
+          }
+        ],
+        "unit": "kg",
+        "readout": "At ₹{x} a kg, buyers want {0} kg and sellers offer {1} kg."
+      },
+      "challenge": {
+        "scenario": "In a hot summer, the mango sellers in this market want to sell 100 kg a day. They put the price where sellers offer exactly 100 kg.",
+        "target": {
+          "x": 120
+        },
+        "ask": {
+          "prompt": "Use the slider to find that price. How many kilos do buyers want at it?",
+          "answer": 40,
+          "unit": "kg",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the price and watch the Sellers offer bar. Stop when it shows 100 kg.",
+          "Sellers offer the price minus 20, so the price is 100 + 20 rupees. Now read the Buyers want bar at that price."
+        ],
+        "explain": "At ₹120 a kg sellers offer 100 kg, but buyers want only 160 − 120 = **40 kg**. That leaves 60 kg unsold, a surplus, so sellers will have to lower the price until buyers want as much as sellers offer.",
+        "hi": {
+          "scenario": "गर्मियों में इस बाज़ार के आम वाले रोज़ 100 kg बेचना चाहते हैं। वे दाम वहाँ रखते हैं जहाँ विक्रेता ठीक 100 kg बेचने को तैयार हों।",
+          "prompt": "स्लाइडर से वह दाम ढूँढिए। उस दाम पर ख़रीदार कितने किलो चाहते हैं?",
+          "unit": "kg",
+          "hints": [
+            "दाम खिसकाइए और Sellers offer वाली पट्टी देखिए। जब वह 100 kg दिखाए, तब रुकिए।",
+            "विक्रेता दाम में से 20 घटाकर उतने kg देते हैं, तो दाम 100 + 20 रुपये है। अब उस दाम पर Buyers want वाली पट्टी पढ़िए।"
+          ],
+          "explain": "₹120 प्रति kg पर विक्रेता 100 kg देते हैं, पर ख़रीदार सिर्फ़ 160 − 120 = **40 kg** चाहते हैं। 60 kg बिना बिके रह जाते हैं, यानी अधिशेष, इसलिए विक्रेताओं को दाम तब तक घटाना होगा जब तक ख़रीदार उतना न चाहें जितना विक्रेता देते हैं।"
+        }
+      },
+      "question": {
+        "prompt": "In this market, buyers want 160 minus the price, and sellers offer the price minus 20. At which price do the two bars match?",
+        "options": [
+          "₹70",
+          "₹80",
+          "₹90",
+          "₹140"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "At ₹70 buyers want 90 kg but sellers offer only 50 kg. Buyers want more, so the price is still too low.",
+          "At ₹80 buyers want 80 kg but sellers offer 60 kg. Still a gap: try a slightly higher price.",
+          null,
+          "At ₹140 sellers offer 120 kg but buyers want only 20 kg. That price is far too high."
+        ],
+        "explain": "At **₹90**, buyers want 160 − 90 = 70 kg and sellers offer 90 − 20 = 70 kg. Quantity demanded equals quantity supplied, so ₹90 is the **equilibrium**: the market clears."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Markets tend toward equilibrium automatically. If the price is **too high**, sellers offer more than buyers want — a **surplus** — so sellers cut prices to shift stock, pushing the price down. If the price is **too low**, buyers want more than is offered — a **shortage** — so competition among buyers bids the price up."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/demand-supply-markets/demand-supply-curves.jpg",
+        "width": 404,
+        "height": 284,
+        "alt": "A graph with price on the vertical axis and quantity of petrol on the horizontal axis. A downward-sloping demand line D crosses an upward-sloping supply line S at point E, the equilibrium price of 1.40 dollars. Above it, at 1.80 dollars, a bracket marks a surplus; below it, at 1.20 dollars, a bracket marks a shortage.",
+        "caption": "A real textbook graph of the petrol market in the USA (prices in dollars). The curves cross at E, the equilibrium.",
+        "credit": {
+          "title": "File:Economics demand and supply curves.jpg",
+          "author": "OpenStax College",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Economics_demand_and_supply_curves.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the graph. At a price of **$1.80**, buyers want 500 million gallons but sellers offer 680 million gallons. What is the market facing?",
+      "options": [
+        "A shortage of 180 million gallons",
+        "Equilibrium, because both numbers are large",
+        "A surplus of 1,180 million gallons",
+        "A surplus of 180 million gallons"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A shortage is when buyers want MORE than is offered. Here sellers offer more than buyers want.",
+        "Equilibrium needs the two quantities to be equal. 500 and 680 are not.",
+        "That adds the two quantities. The surplus is the gap between them: 680 − 500.",
+        null
+      ],
+      "explain": "Sellers offer more than buyers want, so there is a **surplus** of 680 − 500 = **180 million gallons**. This happens because $1.80 is above the equilibrium price, so sellers will cut prices to shift their stock."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/demand-supply-markets/vegetable-market.jpg",
+        "width": 500,
+        "height": 304,
+        "alt": "Women in bright saris sitting on a pavement in Ahmedabad selling leafy greens, carrots, radishes and other vegetables from baskets and bowls, with a customer standing nearby.",
+        "caption": "A street vegetable market in Ahmedabad. Every day, prices here move with how much buyers want and how much sellers bring.",
+        "credit": {
+          "title": "File:Vegetable market, Ahmedabad.jpg",
+          "author": "Bernard Gagnon",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_market%2C_Ahmedabad.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. It's late evening and a seller still has plenty of fresh spinach that will wilt by tomorrow, because her price was set above what buyers will pay. What will she most likely do?",
+      "options": [
+        "Raise the price, so each bunch earns more",
+        "Cut the price to sell the spinach before it wilts",
+        "Keep the price and throw away what is left",
+        "Hide some spinach to create a shortage"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A higher price would make even fewer people buy. She already has more than buyers want.",
+        null,
+        "She could, but she would lose money. Unsold stock gives sellers a strong reason to do something else.",
+        "Tomorrow the spinach will be wilted, so holding it back helps no one. She wants to sell it today."
+      ],
+      "explain": "Her price was too high, so there is a **surplus**. Sellers cut prices to shift stock, and that pushes the price down toward equilibrium. You can see this in many Indian markets near closing time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "This self-correcting pull is what Adam Smith called the 'invisible hand': no one plans the equilibrium, yet the market gravitates to it."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "PEMkfgrifDw",
+        "title": "Market equilibrium | Supply, demand, and market equilibrium | Microeconomics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 616,
+        "verified": {
+          "at": "2026-11-25",
+          "method": "oembed",
+          "id": "PEMkfgrifDw",
+          "title": "Market equilibrium | Supply, demand, and market equilibrium | Microeconomics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the demand curve and the supply curve for apples are drawn on one graph, and why the price settles where they cross."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, the price of apples settles where the demand curve and the supply curve cross. What is true at that price?",
+      "options": [
+        "The quantity buyers want equals the quantity sellers offer",
+        "Sellers sell the most apples they possibly could",
+        "Buyers pay the lowest price they possibly could",
+        "There is a small surplus left over"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Sellers would offer even more at a higher price, but buyers would not take it all. The crossing is about the two quantities matching.",
+        "At a lower price buyers would want more, but sellers would offer less, so there would be a shortage.",
+        "At the crossing there is nothing left over and no one turned away: no surplus and no shortage."
+      ],
+      "explain": "Where the curves cross, **quantity demanded equals quantity supplied**: the market-clearing price. No one planned it; surpluses push the price down and shortages push it up until it gets there."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Too high = surplus, too low = shortage",
+      "body": "Students often swap these. Think of a shop: if the price is **too high**, stock piles up on the shelf, so that is a **surplus**. If the price is **too low**, shelves empty and people queue, so that is a **shortage**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A crucial exam distinction. A **movement *along*** a curve is caused *only* by a change in the good's **own price** — you slide to a new point on the *same* curve. A **shift *of*** the whole curve is caused by a change in something *else* (a 'determinant'): income, tastes, the price of substitutes, the number of buyers, or — for supply — costs, technology and the number of sellers."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Petrol goes from ₹100 to ₹110 a litre, and drivers buy a little less petrol. On the demand curve for petrol, this is:",
+      "options": [
+        "A movement along the demand curve",
+        "A shift of the demand curve to the left",
+        "A shift of the supply curve to the right",
+        "A shift of the demand curve to the right"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A shift needs something other than petrol's own price to change. Here the only thing that changed was petrol's own price.",
+        "Nothing changed for petrol sellers' costs or technology. And the question is about the demand curve.",
+        "A rightward shift means buyers want more at every price. Here drivers simply buy less because the price rose."
+      ],
+      "explain": "Only petrol's **own price** changed, so drivers slide to a new point on the **same** demand curve: a **movement along** it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "So a rise in coffee's price causes a *movement* along its demand curve. But a health scare that makes people want less coffee at *every* price *shifts* the whole demand curve left. Mixing these up is the most common error in this topic — always ask: *was it the good's own price, or something else?*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Own price moves, anything else shifts",
+      "body": "Ask one question: **did the good's own price change?** Yes: it's a **movement along** the curve. No, something else changed (income, tastes, costs, technology, a substitute's price): the whole curve **shifts**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Movement or shift?",
+      "instructions": "Each card describes a change in one market. Put it in the right group: is it a movement along a curve, or a shift of the whole curve?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "move",
+            "label": "Movement along the curve"
+          },
+          {
+            "id": "shift",
+            "label": "Shift of the whole curve"
+          }
+        ],
+        "items": [
+          {
+            "text": "Onion prices fall from ₹60 to ₹30 a kg, so families buy more onions",
+            "group": "move"
+          },
+          {
+            "text": "A heatwave makes people want more ice cream at every price",
+            "group": "shift"
+          },
+          {
+            "text": "Wheat's price rises, so farmers offer more wheat",
+            "group": "move"
+          },
+          {
+            "text": "A new machine cuts the cost of making bicycles",
+            "group": "shift"
+          },
+          {
+            "text": "Floods destroy half of the year's onion crop",
+            "group": "shift"
+          },
+          {
+            "text": "Cinema tickets get dearer, so fewer people go to the cinema",
+            "group": "move"
+          },
+          {
+            "text": "Incomes rise and families want more cars at every price",
+            "group": "shift"
+          },
+          {
+            "text": "Tea gets cheaper, so some coffee drinkers switch to tea",
+            "group": "shift"
+          }
+        ]
+      },
+      "explain": "Only a change in the good's **own price** gives a movement along its curve: cheaper onions, dearer wheat, dearer cinema tickets. Weather, costs, technology, floods, incomes and a substitute's price are all *something else*, so they **shift** the whole curve. Cheaper tea shifts the demand curve for **coffee**, because tea's price is not coffee's own price."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Demand and supply explain the prices you meet every day. **Surge pricing** on ride apps is supply and demand in real time: when demand spikes, the price rises until enough drivers appear to clear the shortage. **Concert tickets** for a star sell out because the fixed supply meets huge demand at the set price, creating a shortage — and a resale market."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "It starts pouring in Mumbai at 6 pm and everyone wants a cab at once. The ride app's fares jump. Why does the higher price help?",
+      "options": [
+        "It stops all riders from booking",
+        "It makes the rain stop sooner",
+        "It draws more drivers onto the road and some riders wait, closing the shortage",
+        "It turns the shortage into a bigger shortage"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Some riders wait or take the train, but plenty still book. The price rations rides; it doesn't stop them.",
+        "Prices can't change the weather! Think about what a higher fare does for drivers.",
+        null,
+        "A higher price makes buyers want less and sellers offer more, so the gap gets smaller, not bigger."
+      ],
+      "explain": "A sudden rush of demand creates a **shortage** of cabs. The higher fare brings more drivers out (supply rises) and some riders wait (demand falls), until the shortage clears."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Governments intervene when they dislike the equilibrium: a **rent cap** (a price ceiling) below equilibrium creates a housing shortage; a **minimum wage** (a price floor) above equilibrium can create unemployment. Understanding these forces turns the economy from a mystery into a readable system of signals — which is exactly why economics begins here."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "mistake",
+      "title": "A ceiling sits low, a floor sits high",
+      "body": "It sounds backwards, but a price **ceiling** only matters when it is set **below** equilibrium (a ceiling above the market price changes nothing). A price **floor** only matters **above** equilibrium. Low ceiling: shortage. High floor: surplus."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "In one city, flats would rent for ₹12,000 a month at equilibrium. The city caps rent at ₹8,000. What happens?",
+      "options": [
+        "A surplus of empty flats",
+        "Nothing, because the cap is below the market price",
+        "Rents rise to ₹12,000 anyway, legally",
+        "A shortage: more people want flats than landlords offer"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A surplus comes from a price that is too high. ₹8,000 is below equilibrium, so the price is too low.",
+        "A ceiling below equilibrium is exactly the case that matters: it stops the price rising to where the market would clear.",
+        "The cap is the law, so legal rents cannot rise above ₹8,000. That is what keeps the market off equilibrium.",
+        null
+      ],
+      "explain": "A rent cap is a **price ceiling**. Set below equilibrium, the low price makes more people want flats while landlords offer fewer: a **housing shortage**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: tickets for a cricket final are fixed at ₹1,500, but far more fans want them than there are seats. Which statement is right?",
+      "options": [
+        "₹1,500 is above the equilibrium price, so there is a surplus",
+        "₹1,500 is below the equilibrium price, so there is a shortage",
+        "₹1,500 is the equilibrium price, because the tickets all sold",
+        "The demand curve shifted left when the tickets sold out"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "With a surplus, seats would be left empty. Here fans are being turned away.",
+        null,
+        "Selling out isn't enough: at equilibrium no one is turned away. Here many fans who would pay ₹1,500 get no ticket.",
+        "Lots of fans want tickets, so demand is high, not falling. The problem is the price is held too low."
+      ],
+      "explain": "Fixed supply plus huge demand at a set price that is too low gives a **shortage**, just like the concert tickets. That is also why a resale market appears, at prices well above ₹1,500."
+    }
+  ]
+}

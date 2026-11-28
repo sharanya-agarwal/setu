@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Two triangles are **congruent** when one can be placed exactly on top of the other — same shape *and* same size. We write it with the symbol *≅*, and the **order of letters matters**: in triangle ABC ≅ triangle DEF, vertex A corresponds to D, B to E, and C to F."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Triangle PQR ≅ triangle XYZ. Which side of triangle XYZ is equal to **QR**?",
+      "options": [
+        "XY",
+        "YZ",
+        "XZ",
+        "ZY is not matched to anything"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "XY matches PQ: P pairs with X and Q with Y. QR uses the 2nd and 3rd letters, so look at the 2nd and 3rd letters of XYZ.",
+        null,
+        "XZ matches PR (1st and 3rd letters). QR uses the 2nd and 3rd letters.",
+        "Every side has a partner. Q pairs with Y and R pairs with Z, so QR matches YZ."
+      ],
+      "explain": "Read the letters in order: P↔X, Q↔Y, R↔Z. So QR, the side joining the 2nd and 3rd letters, matches **YZ**, the 2nd and 3rd letters of XYZ."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "That single statement encodes six facts at once: three pairs of equal sides (AB = DE, BC = EF, CA = FD) and three pairs of equal angles (∠A = ∠D, ∠B = ∠E, ∠C = ∠F)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Triangle LMN ≅ triangle STU and ∠M = 64°. Which angle of triangle STU must also be 64°? ∠___",
+      "accepted": [
+        "t",
+        "∠t",
+        "angle t"
+      ],
+      "explain": "M is the 2nd letter of LMN, and the 2nd letter of STU is T. So ∠M = **∠T** = 64°."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Line the letters up like train seats",
+      "body": "Write the two names one above the other: *A B C* over *D E F*. Each letter sits on top of its partner, like passengers in matching seats of two coaches. Any side or angle you need, just read straight down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "We never need to check all six. A **congruence criterion** is a minimal set of matching parts that forces congruence:\n- **SSS** — all three pairs of sides equal.\n- **SAS** — two pairs of sides and the *included* angle (the angle between those two sides) equal.\n- **ASA** — two pairs of angles and the *included* side equal.\n- **AAS** (also written SAA) — two pairs of angles and a *non-included* side equal.\n- **RHS** — in right-angled triangles, the hypotenuses and one pair of legs equal.\n\nEach criterion is a theorem: given those equal parts, the triangles *must* coincide."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Two triangles both have sides of 7 cm and 9 cm, and the angle **between** those two sides is 50° in both. Which criterion proves them congruent?",
+      "options": [
+        "SSS",
+        "ASA",
+        "SAS",
+        "RHS"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "SSS needs all three pairs of sides. Only two sides are known here.",
+        "ASA needs two angles. Only one angle is known here.",
+        null,
+        "RHS is only for right-angled triangles, and 50° is not a right angle."
+      ],
+      "explain": "Two sides with the angle trapped between them is **SAS** (side, angle, side). The 50° angle is the *included* angle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Claim:** In triangle ABC with AB = AC, the base angles are equal, i.e. ∠B = ∠C.\n\n**Construction:** Draw AD, the bisector of ∠A, meeting BC at D."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want to prove ∠B = ∠C, and we have drawn AD, the bisector of ∠A. What's the next step?",
+      "options": [
+        "Measure ∠B and ∠C with a protractor",
+        "Compare triangles ABD and ACD, listing three pairs of equal parts",
+        "Say ∠B = ∠C because the triangle looks symmetrical"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Measuring checks one drawing, it doesn't prove the fact for every isosceles triangle. A proof uses reasons, not a protractor.",
+        null,
+        "'It looks symmetrical' is what we are trying to prove. A proof needs reasons for each step."
+      ],
+      "explain": "AD splits the big triangle into two smaller ones. If we can prove them congruent, their matching angles ∠B and ∠C must be equal.",
+      "reveal": "**Proof.** Compare triangles ABD and ACD:\n- AB = AC (given)\n- ∠BAD = ∠CAD (AD bisects ∠A)\n- AD = AD (common side)"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The three pairs are AB = AC, ∠BAD = ∠CAD and AD = AD. What's the next step?",
+      "options": [
+        "Quote SAS: the angle at A sits between the two sides",
+        "Quote SSS",
+        "Quote ASA",
+        "Quote RHS"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "SSS needs three pairs of sides. We have only two pairs of sides (AB, AC and the shared AD) plus an angle.",
+        "ASA needs two pairs of angles. We have one pair of angles.",
+        "RHS needs right angles, and we don't know any yet."
+      ],
+      "explain": "∠BAD sits between AB and AD, and ∠CAD between AC and AD, so the angle is the included angle: **SAS**.",
+      "reveal": "By **SAS**, triangle ABD ≅ triangle ACD."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Triangle ABD ≅ triangle ACD. What's the next step?",
+      "options": [
+        "Prove the same triangles congruent again using SSS",
+        "Conclude that AD = BC",
+        "Use CPCT: matching angles ∠ABD and ∠ACD are equal"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Once is enough. Now use the congruence to get the fact you wanted.",
+        "AD and BC are not matching parts of the two triangles. Check which angle in ABD pairs with which angle in ACD.",
+        null
+      ],
+      "explain": "CPCT means *corresponding parts of congruent triangles* are equal. B pairs with C, so ∠B = ∠C, which is what we wanted.",
+      "reveal": "Therefore, by **CPCT**, ∠ABD = ∠ACD, that is ∠B = ∠C. ∎"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Notice the pattern of every congruence proof: (1) name the two triangles, (2) list three matching parts with a reason for each, (3) quote the criterion, (4) use CPCT to extract the conclusion you actually wanted."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "In triangle PQR, PQ = PR and ∠Q = 68°. Using the fact just proved, find ∠P. ___°",
+      "accepted": [
+        "44"
+      ],
+      "explain": "PQ = PR, so the base angles are equal: ∠R = ∠Q = 68°. The angles add to 180°, so ∠P = 180° − 68° − 68° = **44°**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "CPCT always comes last",
+      "body": "You can only use CPCT *after* you have written ≅. Think of congruence as unlocking a box: SSS, SAS, ASA, AAS or RHS is the key, and CPCT is taking out the equal side or angle you wanted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Order matters.** Writing triangle ABC ≅ triangle DFE instead of DEF pairs the wrong vertices and gives wrong equalities. Always match up the equal parts *before* you write the statement."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Meera writes triangle ABC ≅ triangle PRQ. If that is correct, which side is equal to **AB**?",
+      "options": [
+        "PQ",
+        "RQ",
+        "PR"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "PQ would be right for triangle PQR, but the order here is P, R, Q. A↔P and B↔R.",
+        "RQ matches BC (2nd and 3rd letters). AB uses the 1st and 2nd letters.",
+        null
+      ],
+      "explain": "Match by position: A↔P, B↔R, C↔Q. AB uses the 1st and 2nd letters, so it matches **PR**. Writing the letters in the wrong order would pair the wrong sides."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**AAA is not congruence.** Equal angles guarantee the same *shape* but not the same *size* — a small and a large equilateral triangle have identical angles. AAA gives **similarity**, the topic of the next lesson."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "An equilateral triangle with 3 cm sides and one with 8 cm sides have all their angles equal, so they are congruent.",
+      "answer": false,
+      "why": "All their angles are 60°, so they have the same shape, but one is much bigger. Equal angles (AAA) give similar triangles, not congruent ones.",
+      "explain": "Congruent means same shape **and** same size. AAA only fixes the shape."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**SSA is ambiguous.** Two sides and a non-included angle can often produce *two* different triangles (the 'ambiguous case'). The one exception is a right angle, which is exactly why **RHS** is allowed: the right angle plus the hypotenuse pins down the third side through Pythagoras."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "f8svAm237xM",
+        "duration": 444,
+        "title": "More on why SSA is not a postulate | Congruence | Geometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "f8svAm237xM",
+          "title": "More on why SSA is not a postulate | Congruence | Geometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how two sides and an angle that is not between them can make two different triangles, and the special case where the angle is a right angle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, SSA does not prove congruence in general. In which special case does it work?",
+      "options": [
+        "When the given angle is a right angle (this is RHS)",
+        "When the given angle is less than 30°",
+        "When both sides are longer than 10 cm",
+        "It never works"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A small angle makes the 'two triangles' problem more likely, not less.",
+        "The size of the sides doesn't fix the problem: the third side can still swing two ways.",
+        "There is one exception, and it has its own name in the list of criteria."
+      ],
+      "explain": "With a **right angle**, the hypotenuse and one leg pin down the third side through Pythagoras. That is the **RHS** criterion."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Is the angle trapped?",
+      "body": "Point to the two given sides. If the given angle sits *between* them, it is trapped: SAS, and you are done. If it is outside them, the third side can swing to two places: SSA, which proves nothing (unless the angle is 90°)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Enough to prove it?",
+      "instructions": "Each card describes what two triangles have in common. Sort the ones that prove congruence from the ones that don't.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yes",
+            "label": "Proves congruence"
+          },
+          {
+            "id": "no",
+            "label": "Does not prove it"
+          }
+        ],
+        "items": [
+          {
+            "text": "Sides 4, 6 and 7 cm in both",
+            "group": "yes"
+          },
+          {
+            "text": "Sides 5 cm and 8 cm with a 40° angle between them",
+            "group": "yes"
+          },
+          {
+            "text": "Angles 50° and 70°, with a 6 cm side between them",
+            "group": "yes"
+          },
+          {
+            "text": "Right angle, hypotenuse 13 cm and one leg 5 cm",
+            "group": "yes"
+          },
+          {
+            "text": "Angles 60°, 60° and 60° in both",
+            "group": "no"
+          },
+          {
+            "text": "Sides 5 cm and 8 cm with a 40° angle not between them",
+            "group": "no"
+          },
+          {
+            "text": "Angles 30°, 70° and 80° in both",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "SSS, SAS, ASA and RHS all fix the triangle. Three equal angles (AAA) only fix the shape, and two sides with an angle that is *not* between them (SSA) can make two different triangles."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A triangle is the only polygon that cannot be deformed without changing a side length — its shape is *rigid*. That rigidity is a direct consequence of the **SSS** criterion: fix three side lengths and the triangle is completely determined. This is why bridges, roof trusses, cranes and bicycle frames are built from triangular units, and why a four-sided gate needs a diagonal brace to stop it sagging. In manufacturing, congruence is the guarantee that mass-produced parts are interchangeable: two brackets stamped from the same die are congruent, so either one fits the same slot."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l1/howrah-bridge-geometry.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Looking up from the road deck of Howrah Bridge in Kolkata: grey steel girders cross overhead in a pattern of triangles, with yellow taxis on the road below.",
+        "caption": "Howrah Bridge in Kolkata. Its steel frame is built from triangles, which cannot change shape.",
+        "credit": {
+          "title": "File:The Geometry of The Howrah Bridge.jpg",
+          "author": "Kolkatarchobiwala",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Geometry_of_The_Howrah_Bridge.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of Howrah Bridge. Why are its steel beams joined into triangles rather than squares?",
+      "options": [
+        "Triangles use less steel than any other shape",
+        "Once its three sides are fixed, a triangle cannot change shape",
+        "Triangles look more modern",
+        "Squares cannot be made from steel"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The reason is strength, not saving steel. Think about what happens when a heavy truck pushes on the frame.",
+        null,
+        "Engineers chose triangles for a mathematical reason, not for looks.",
+        "Squares can be made from steel, but a square frame can be pushed over into a slanted shape."
+      ],
+      "explain": "By **SSS**, three fixed side lengths fix the whole triangle, so a triangular frame is **rigid**. A square frame with the same fixed sides can still lean over."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A square wooden gate with no diagonal can sag into a slanted shape even though none of its four bars changes length.",
+      "answer": true,
+      "why": "Four fixed sides do not fix a four-sided shape: the corners can still turn, so the square leans into a rhombus. A diagonal brace splits it into two rigid triangles.",
+      "explain": "That is why gates and roof frames get a diagonal: it turns one floppy shape into two triangles fixed by SSS."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Riya cuts a cardboard triangle with sides 5 cm, 6 cm and 7 cm. Kabir cuts one with sides 7 cm, 5 cm and 6 cm. What can you say?",
+      "options": [
+        "They are congruent by SSS",
+        "They are not congruent: the sides are in a different order",
+        "We can't tell without measuring the angles"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The order you list them in doesn't matter: match the 5 with the 5, the 6 with the 6 and the 7 with the 7.",
+        "Three pairs of equal sides are enough on their own. The angles are then forced to match."
+      ],
+      "explain": "Both have sides 5, 6 and 7 cm, so all three pairs of sides match and they are congruent by **SSS**. Kabir's would sit exactly on Riya's."
+    }
+  ]
+}

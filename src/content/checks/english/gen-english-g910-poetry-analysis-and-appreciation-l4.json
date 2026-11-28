@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**The speaker is not the poet.** Even when a poem says 'I', the voice is a construction. Browning was not a murderous Duke; Owen's speaker is shaped and selected from experience, not a transcript of it. Writing 'the poet feels sad' is both imprecise and unprovable; writing 'the speaker's tone becomes elegiac' is textual and defensible. Use **speaker** or **persona** by default, and reserve the poet's name for choices of craft: *Owen structures*, *Rossetti chooses*, *the speaker laments*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l4/wilfred-owen-1920.jpg",
+        "width": 500,
+        "height": 697,
+        "alt": "A black-and-white portrait of a young man with neatly parted hair and a small moustache, wearing a British army officer's uniform.",
+        "caption": "Wilfred Owen in uniform, from his Poems, published in 1920 after he was killed in the war in 1918.",
+        "credit": {
+          "title": "File:Wilfred Owen plate from Poems (1920).jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilfred_Owen_plate_from_Poems_(1920).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the portrait: Owen really was a soldier. Which sentence is still the best way to write about a poem of his?",
+      "options": [
+        "Owen felt terrified when he wrote this.",
+        "The poet feels sad about the war.",
+        "The speaker's tone becomes bitter.",
+        "Owen was a soldier, so this poem is his diary."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Even for Owen, the voice is shaped and selected from experience. What he felt while writing can't be proved from the page.",
+        "\"Feels sad\" is imprecise and unprovable. Talk about the speaker's tone.",
+        null,
+        "A poem is a construction, not a transcript. Owen's speaker is shaped from experience, not a diary entry."
+      ],
+      "explain": "Use **speaker** by default: \"the speaker's tone becomes bitter\" is textual and defensible. Keep Owen's name for choices of craft, like *Owen structures*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Tone** is the speaker's attitude — to the subject, to the listener, or to themselves. Tone is produced by:\n- **Diction** — word choice and its connotations (*slim* vs *scrawny*; *frugal* vs *stingy*).\n- **Syntax** — long accumulating sentences suggest control or reverie; short fragments suggest shock, urgency, exhaustion.\n- **Punctuation** — exclamations, dashes, ellipses, and the total absence of punctuation.\n- **Sound and rhythm** — a jaunty anapaest cannot easily carry a solemn tone without producing irony.\n- **Imagery** — the vehicles chosen import their own emotional colour."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem describes a grandmother who never wastes food or money. Which word gives the **warmest** tone?",
+      "options": [
+        "stingy",
+        "miserly",
+        "thrifty",
+        "tight-fisted"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Stingy* denotes careful spending but connotes meanness: a cold judgement.",
+        "*Miserly* connotes greed and hoarding: hardly warm.",
+        null,
+        "*Tight-fisted* sounds grasping and mean."
+      ],
+      "explain": "All four describe someone careful with money, but **thrifty** connotes good sense and admiration. Diction alone can set the tone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Mood** is the atmosphere the reader is placed in. Tone and mood often align, but not always: a **detached, clinical** tone describing an atrocity can create a **horrified** mood precisely *because* the speaker refuses to be moved. That gap between tone and mood is where the best analysis lives."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A reporter describes a flood in calm, flat sentences, without one emotional word, and readers finish it horrified. What are the tone and the mood?",
+      "options": [
+        "Tone: horrified. Mood: calm.",
+        "Tone: detached. Mood: horrified.",
+        "Tone and mood are both calm.",
+        "Tone and mood are both horrified."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That swaps them. Tone belongs to the voice; mood is what the reader is placed in.",
+        null,
+        "The readers end up horrified, so the mood can't be calm.",
+        "The reporter's voice is flat and unmoved, so the tone isn't horrified."
+      ],
+      "explain": "The voice is **detached**, and the reader's mood is **horrified**, precisely *because* the voice refuses to be moved. That gap between tone and mood is where the best analysis lives."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Connotation versus denotation.** *Denotation* is dictionary meaning; *connotation* is accumulated emotional association. *Childlike* and *childish* denote the same age-related quality and connote opposite judgements. Board answers that discuss connotation precisely — rather than saying a word 'sounds negative' — reach the top bands."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Same meaning, different feeling",
+      "instructions": "Each pair of words has almost the same denotation. Sort them by connotation: does the word approve or disapprove?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "pos",
+            "label": "Approving connotation"
+          },
+          {
+            "id": "neg",
+            "label": "Disapproving connotation"
+          }
+        ],
+        "items": [
+          {
+            "text": "childlike",
+            "group": "pos"
+          },
+          {
+            "text": "childish",
+            "group": "neg"
+          },
+          {
+            "text": "confident",
+            "group": "pos"
+          },
+          {
+            "text": "arrogant",
+            "group": "neg"
+          },
+          {
+            "text": "curious",
+            "group": "pos"
+          },
+          {
+            "text": "nosy",
+            "group": "neg"
+          },
+          {
+            "text": "determined",
+            "group": "pos"
+          },
+          {
+            "text": "stubborn",
+            "group": "neg"
+          }
+        ]
+      },
+      "explain": "Each pair means nearly the same thing, but *childlike, confident, curious, determined* praise, while *childish, arrogant, nosy, stubborn* criticise. Discuss **connotation** this precisely instead of saying a word \"sounds negative\"."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "T is for Them, M is for Me",
+      "body": "**Tone** is *their* attitude: the speaker's. **Mood** is what *me*, the reader, is placed in. If you are describing how the poem makes you feel, you are writing about mood."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Owen's poem is the standard classroom case of a **tonal shift**, and it is worth tracing exactly where and how the turns occur.\n\n**Stanza 1 — exhausted, degraded.**\nOpening simile: \"Bent double, like old beggars under sacks\". Diction is deliberately unheroic — *beggars*, *sludge*, *trudge*, *limped*, *lame*, *blind*, *drunk*. The rhythm drags; the men are aged and impoverished by the vocabulary before the gas arrives."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Stanza 1 is weary and degraded. What's the next step in tracing the tone?",
+      "options": [
+        "Find where the tone changes, and what signals the change",
+        "Count the syllables in stanza 1",
+        "Look up Owen's army record"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Metre can signal a shift, but counting syllables alone won't show you where the tone turns.",
+        "Biography isn't on the page. Look for the shift in the poem itself."
+      ],
+      "reveal": "**Shift 1 — the gas attack.** \"GAS! Gas! Quick, boys!\" — capitals, exclamation marks, monosyllables, present participles (*fumbling*, *stumbling*, *yelling*). Syntax fragments. Tone moves from weary to **panicked**. The metre is disrupted at exactly the moment the men are.",
+      "explain": "The first shift is signalled by capitals, exclamation marks, monosyllables and fragments: **weary becomes panicked**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l4/gas-masks-1917.jpg",
+        "width": 960,
+        "height": 783,
+        "alt": "A hand-coloured old photograph of two soldiers standing in a trench lined with logs and sandbags, their whole faces covered by pale cloth gas masks.",
+        "caption": "Soldiers in early cloth gas masks in a trench, 1917. Getting a mask on fast enough could decide whether a man lived.",
+        "credit": {
+          "title": "File:Soldiers in trench wearing gas masks 1917.jpg",
+          "author": "John Wells Rahill",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soldiers_in_trench_wearing_gas_masks_1917.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: masks like these had to be pulled on in seconds. Which features of Owen's gas-attack lines carry the panic?",
+      "options": [
+        "Long, calm sentences and gentle rhymes",
+        "Capitals, exclamation marks, monosyllables and broken syntax",
+        "A Latin title",
+        "A slow, dragging rhythm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Calm sentences would carry calm. The gas attack breaks the syntax apart.",
+        null,
+        "The title's irony matters later, but it isn't what carries the panic in this moment.",
+        "The dragging rhythm belongs to stanza 1. At the gas attack the metre is disrupted."
+      ],
+      "explain": "\"GAS! Gas! Quick, boys!\": **capitals, exclamations, monosyllables and fragments**. The metre breaks at exactly the moment the men do."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Shift 2 — the isolated couplet.** Two lines set apart, moving into the present tense: \"In all my dreams, before my helpless sight, / He plunges at me\". Tone becomes **haunted and personal**. The white space around the couplet enacts the isolation of the traumatised speaker; the tense-change tells us the past will not stay past."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A poem begins \"Last year the flood took our house\" and later says \"Now I hear the water every night.\" What does the move from past to present tense suggest?",
+      "options": [
+        "The poet forgot which tense to use",
+        "The flood is over and forgotten",
+        "The past will not stay past: the speaker is still living through it",
+        "The poem has become happier"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Treat tense as a choice. A switch like this is one of the strongest signals of a shift.",
+        "\"Now I hear the water\" says the opposite: it hasn't gone away.",
+        null,
+        "Hearing the water every night is hardly happy. Think about what the present tense keeps alive."
+      ],
+      "explain": "Like Owen's \"He plunges at me\", the present tense **collapses the distance between memory and now**: the trauma is still happening to the speaker."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Shift 3 — the final address.** \"My friend, you would not tell with such high zest / To children ardent for some desperate glory, / The old Lie...\" Tone becomes **accusatory**. The speaker turns outward to a named 'you' (widely read as the pro-war propagandist Jessie Pope). \"My friend\" is bitterly ironic; the capital L on \"Lie\" convicts an entire national rhetoric."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "When Owen's speaker says \"My friend\" in the last stanza, the tone is warm and sincere.",
+      "answer": false,
+      "why": "\"My friend\" is bitterly ironic: the speaker is accusing the person he addresses.",
+      "explain": "The final address is **accusatory**. The polite words \"My friend\" sharpen the attack, and the capital L in \"Lie\" convicts a whole national rhetoric."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**The title's irony.** *Dulce et decorum est pro patria mori* — 'it is sweet and fitting to die for one's country'. Owen quotes Horace approvingly for a title and then spends the poem dismantling it, so the title becomes **verbal irony** retroactively: it says the opposite of what the poem means."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ravi gets 3 out of 50 in a test and says, \"Well, today is going just perfectly.\" What is this?",
+      "options": [
+        "Verbal irony",
+        "A simile",
+        "A metaphor",
+        "Personification"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There is no *like* or *as* comparison here.",
+        "Nothing is being described as something else. He is saying the opposite of what he means.",
+        "Nothing non-human is given human qualities."
+      ],
+      "explain": "Saying the opposite of what you mean is **verbal irony**, which is what Owen's title becomes once the poem has dismantled it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Model sentence:** *Owen's tone modulates from weary degradation to panic and finally to open accusation, and the pivot is grammatical as much as emotional: the shift into the present tense at \"He plunges at me\" collapses the distance between memory and now, so that the accusation of the final stanza arrives from a speaker who is still, demonstrably, inside the attack.*"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the tones of *Dulce et Decorum Est* in the order they appear.",
+      "items": [
+        "Weary and degraded",
+        "Panicked",
+        "Haunted and personal",
+        "Accusatory"
+      ],
+      "explain": "Weary (stanza 1) → panicked (the gas attack) → haunted (the isolated couplet in the present tense) → accusatory (the final address to \"My friend\")."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "'Sad' and 'happy' are almost never the right words. Build precision.\n\n**Sombre family:** elegiac, mournful, sombre, desolate, resigned, stoic, plaintive, wistful, melancholy.\n**Angry family:** indignant, bitter, caustic, vituperative, scathing, censorious, sardonic.\n**Detached family:** clinical, dispassionate, matter-of-fact, understated, laconic, ironic.\n**Warm family:** tender, reverent, celebratory, exultant, affectionate, nostalgic.\n**Unsettled family:** foreboding, ominous, uneasy, ambivalent, restless, defiant."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A quiet poem remembers a grandfather's funeral with calm acceptance and sorrow. Which tone word fits best?",
+      "options": [
+        "exultant",
+        "caustic",
+        "elegiac",
+        "sardonic"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Exultant* is from the warm family: triumphant joy. Not at a funeral.",
+        "*Caustic* is from the angry family: biting and harsh.",
+        null,
+        "*Sardonic* is mocking, from the angry family."
+      ],
+      "explain": "**Elegiac**, from the sombre family, means mournful in a dignified, reflective way: much more precise than \"sad\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Two rules for using them.**\n1. **Never assert a tone without evidence.** The formula is: *tone word + quotation + the feature that produces it.* 'The tone is wistful' is a guess; 'the tone is wistful, since the repeated conditional \"we might have\" holds the past open without ever claiming it' is analysis.\n2. **Prefer a compound where the tone is mixed**, because most good poems are: 'affectionate but exasperated', 'celebratory yet faintly elegiac'. Examiners reward the recognition of complexity; a single flat label often signals a flat reading."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which sentence follows **both** rules for using tone words?",
+      "options": [
+        "The tone is sad.",
+        "The tone is affectionate but exasperated, since the repeated question \"again, Amma?\" teases her and sighs at the same time.",
+        "The tone is wistful.",
+        "The tone is very emotional and makes the poem interesting."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "\"Sad\" is almost never the right word, and there is no evidence.",
+        null,
+        "A good word, but with no quotation or feature it is a guess.",
+        "No precise tone word, no evidence, and an empty word, \"interesting\"."
+      ],
+      "explain": "It uses a **compound** tone (affectionate but exasperated) and gives **evidence**: quotation plus the feature (the repeated question) that produces it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Spotting a shift fast under exam pressure.** Scan for:\n- **Conjunctions and adverbs of reversal**: *But*, *Yet*, *And yet*, *Still*, *However*, *Now*.\n- **Tense changes** (past → present is the most common carrier of trauma or immediacy).\n- **Pronoun changes** (*they* → *we* → *you*): a shift to 'you' almost always marks an accusation, a plea or an intimacy.\n- **Punctuation ruptures**: a dash, an ellipsis, a sudden short sentence.\n- **Stanza breaks and the volta**, especially line 9 of a sonnet."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "You are scanning an unseen poem for a tonal shift. Which line is the most likely signal?",
+      "options": [
+        "The mangoes were ripe and the courtyard was warm.",
+        "We sat in the shade and talked.",
+        "But now the house is quiet, and you are gone.",
+        "My cousins came on the evening train."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This continues a scene in the past tense, with no signal of change.",
+        "Same tense, same scene, no reversal word.",
+        null,
+        "A new arrival, but no reversal word, tense change or pronoun change."
+      ],
+      "explain": "It has three signals at once: the reversal word **But**, a jump to the **present** (\"now\"), and a turn to **you**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Shift radar",
+      "body": "In the exam, circle these first: **But / Yet / Now**, any **tense change**, any **pronoun change** (especially to *you*), any **dash or sudden short sentence**, and every **stanza break**. Where several cluster together, you have found the turn."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every ambiguity you have ever had over a text message is a tone problem. 'Fine.' is a masterclass in how punctuation and brevity carry attitude: *Fine* / *Fine.* / *Fine!!* denote the same word and connote three different relationships. You already perform sophisticated tonal analysis on WhatsApp; the exam asks you to make that analysis explicit and evidenced."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You send a friend a long, excited message about your plans. They reply: \"Fine.\" What tone does the full stop add?",
+      "options": [
+        "Delighted",
+        "Curt, possibly annoyed",
+        "Confused",
+        "Exactly the same as \"Fine!!\""
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "\"Fine!!\" might be delighted. The single full stop closes the conversation down.",
+        null,
+        "Nothing suggests confusion: the word is clear, the attitude is cool.",
+        "Same word, different punctuation, so a different relationship. That is the whole point."
+      ],
+      "explain": "*Fine* / *Fine.* / *Fine!!* denote the same word but connote three attitudes. Brevity plus a full stop sounds **curt**. You already read tone like this every day."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The stakes rise quickly:\n- **Journalism**: 'protesters clashed with police' and 'police charged protesters' report the same event with opposite sympathies. The tonal work is done by verb choice and grammatical agency.\n- **Sarcasm and satire online**: the entire problem of moderating irony at scale is a tone-detection problem, and it is why sincere posts get mistaken for parody and vice versa.",
+      "hi": "दाँव जल्दी ही बड़े हो जाते हैं:\n- **पत्रकारिता**: 'protesters clashed with police' और 'police charged protesters' एक ही घटना बताते हैं, पर सहानुभूति उलटी कर देते हैं। यह काम क्रिया के चुनाव और व्याकरणिक कर्तापन से होता है।\n- **ऑनलाइन कटाक्ष और व्यंग्य**: बड़े पैमाने पर व्यंग्य को पहचानने की पूरी दिक़्क़त स्वर-पहचान की दिक़्क़त है, और इसीलिए सच्ची बातें मज़ाक़ समझ ली जाती हैं और मज़ाक़ सच।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "One headline says \"Protesters clashed with police\"; another says \"Police charged protesters\". What does the tonal work?",
+      "options": [
+        "The number of words",
+        "The verb, and who is shown doing the action",
+        "The font size",
+        "Nothing: they mean the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both headlines are short. The difference is in the wording, not the length.",
+        null,
+        "Font isn't in the words at all.",
+        "They report the same event with opposite sympathies."
+      ],
+      "explain": "**Verb choice and grammatical agency**: in one, both sides *clash*; in the other, police *charge*. Same event, opposite sympathies."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **Workplace and institutional writing**: 'as previously discussed' and 'per my last email' are conventional carriers of controlled irritation, understood by everyone and stated by no one.\n- **Persuasion and propaganda**: Owen's target was tone — the 'high zest' with which death was recommended to children. Recognising when a confident tone is doing the work that evidence should be doing is the difference between being informed and being recruited.\n\nClose reading trains you to notice that *how* something is said is a claim in itself, and often the more consequential one.",
+      "hi": "- **दफ़्तर और संस्थागत लेखन**: 'as previously discussed' और 'per my last email' संयत झुंझलाहट के प्रचलित वाहक हैं — समझते सब हैं, कहता कोई नहीं।\n- **अनुनय और प्रचार**: Owen का निशाना स्वर ही था — वह 'high zest' जिसके साथ बच्चों को मरने की सलाह दी जा रही थी। यह पहचान लेना कि कहीं आत्मविश्वास से भरा स्वर वह काम तो नहीं कर रहा जो प्रमाण को करना चाहिए — यही सूचित होने और भर्ती कर लिए जाने के बीच का फ़र्क़ है।\n\nनिकट-पाठ (close reading) आपको यह देखना सिखाता है कि कोई बात *कैसे* कही गई है, यह अपने आप में एक दावा है — और अक्सर ज़्यादा बड़े परिणाम वाला दावा।"
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Matter contains two kinds of **electric charge**, historically named *positive* (carried by protons) and *negative* (carried by electrons). Like charges repel; unlike charges attract. The SI unit of charge is the **coulomb (C)**, defined via current: 1 C = 1 A·s."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l1/van-de-graaff-kolkata.jpg",
+        "width": 960,
+        "height": 629,
+        "alt": "A smiling girl rests both hands on the large metal dome of a Van de Graaff generator. Her hair stands straight out from her head in every direction.",
+        "caption": "A Van de Graaff generator at Science City, Kolkata. Touching the dome charges every strand of hair with the same sign.",
+        "credit": {
+          "title": "File:Van de Graaff Generator - Science City - Calcutta 1997 444.JPG",
+          "author": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_de_Graaff_Generator_-_Science_City_-_Calcutta_1997_444.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the girl's hair stands up and every strand spreads away from the others. Why?",
+      "options": [
+        "The strands are attracted upwards by the opposite charge of the ceiling",
+        "The strands all carry the same sign of charge, so each one repels the others",
+        "Charge has made the hair lighter than air",
+        "The strands carry opposite charges, so they push apart"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The strands point sideways and downwards too, not only up. Something is pushing them away from each other.",
+        null,
+        "Charging moves a tiny number of electrons: the mass hardly changes at all. The strands are being pushed apart.",
+        "Opposite charges attract. Strands with opposite charges would cling together, not spread out."
+      ],
+      "explain": "Every strand picks up charge of the **same sign** from the dome, and like charges repel. So each strand pushes away from its neighbours and the hair fans out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Three properties are central at this level:\n- **Quantization:** charge exists only in integer multiples of the elementary charge, `q = ne`, where `n` is an integer and `e = 1.6 × 10⁻¹⁹ C`. You can never isolate a charge of, say, 1.5e."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A small dust grain has a charge of +8.0 × 10⁻¹⁹ C. How many electrons has it lost? ___ electrons",
+      "accepted": [
+        "5",
+        "five"
+      ],
+      "explain": "Use q = ne, so n = q / e = (8.0 × 10⁻¹⁹) ÷ (1.6 × 10⁻¹⁹) = **5**. It is a whole number, as quantization says it must be."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Count electrons fast",
+      "body": "Dividing by 1.6 is the same as multiplying by 0.625. So n = q ÷ (1.6 × 10⁻¹⁹) = 0.625 × q × 10¹⁹. For 1 C that gives **6.25 × 10¹⁸ electrons**. If your n is not a whole number, recheck the powers of ten."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Conservation:** the total charge of an isolated system is constant. Charge is neither created nor destroyed, only transferred (e.g. by friction, conduction, or induction).\n- **Additivity:** charge is a scalar; the net charge of a body is the algebraic sum of its individual charges."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which property is it?",
+      "instructions": "Tap each statement into the property of charge it shows.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "q",
+            "label": "Quantization"
+          },
+          {
+            "id": "c",
+            "label": "Conservation"
+          },
+          {
+            "id": "a",
+            "label": "Additivity"
+          }
+        ],
+        "items": [
+          {
+            "text": "No object can carry a charge of 2.5e",
+            "group": "q"
+          },
+          {
+            "text": "A charge of 3.2 × 10⁻¹⁹ C is exactly 2 electrons' worth",
+            "group": "q"
+          },
+          {
+            "text": "After rubbing, the rod and the cloth together still have zero charge",
+            "group": "c"
+          },
+          {
+            "text": "The total charge inside a sealed box never changes",
+            "group": "c"
+          },
+          {
+            "text": "A sphere carrying +2 μC and −7 μC has a net charge of −5 μC",
+            "group": "a"
+          },
+          {
+            "text": "A body with 6 protons and 4 electrons has a net charge of +2e",
+            "group": "a"
+          }
+        ]
+      },
+      "explain": "**Quantization**: charge comes only in whole numbers of e. **Conservation**: charge moves around but the total never changes. **Additivity**: add the charges with their signs to get the net charge."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "A **point charge** is an idealization: a charged body whose size is negligible compared with the distances involved. Objects become charged by *transfer of electrons* — gaining electrons gives a net negative charge, losing them a net positive charge. The proton and electron are never split, which is why observable charge is always a multiple of e."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Riya runs a plastic comb through her dry hair. The comb picks up electrons from the hair. What is true afterwards?",
+      "options": [
+        "The comb is negative, the hair is positive, and the two charges are equal in size",
+        "The comb is negative and the hair stays neutral",
+        "The comb is positive because it gained electrons",
+        "The comb is negative because protons moved from the comb to the hair"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Charge is conserved: the electrons the comb gained came from the hair, so the hair must now be short of electrons.",
+        "Electrons are negative. Gaining them gives a net negative charge.",
+        "Protons stay locked in the nuclei. Only electrons are transferred when objects are rubbed."
+      ],
+      "explain": "Electrons moved from hair to comb. The comb has extra electrons (**negative**); the hair is short of exactly the same number (**positive**). The total charge is unchanged."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The electrostatic force between two stationary point charges is described by **Coulomb's law**. For charges `q₁` and `q₂` separated by distance `r` in vacuum, the magnitude of the force each exerts on the other is:\n\n`F = k · |q₁ q₂| / r²`, where `k = 1/(4πε₀) = 9 × 10⁹ N·m²·C⁻²`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l1/coulomb-torsion-balance.jpg",
+        "width": 960,
+        "height": 1203,
+        "alt": "An old engraving of Coulomb's torsion balance: a glass cylinder with a tall tube on top. A thin wire hangs down the tube and holds a light horizontal rod with a small ball at one end, next to a second fixed ball. A scale runs round the cylinder.",
+        "caption": "Coulomb's torsion balance (1785). The twist of a thin wire showed how hard two small charged balls pushed each other apart.",
+        "credit": {
+          "title": "File:Balance de Coulomb.jpg",
+          "author": "Charles-Augustin de Coulomb",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balance_de_Coulomb.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: Coulomb measured the push between two small charged balls. If he **halved** the distance between them, what happened to the force?",
+      "options": [
+        "It doubled",
+        "It halved",
+        "It became 4 times bigger",
+        "It stayed the same"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would be true if F depended on 1/r. Coulomb's law has r², so halving r multiplies F by 2².",
+        "Bringing like charges closer makes them push harder, not less.",
+        null,
+        "The force depends strongly on distance: r appears squared on the bottom of the formula."
+      ],
+      "explain": "F = k|q₁q₂| / r². Halving r makes r² a quarter as big, so F becomes **4 times** bigger."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Here **ε₀ = 8.85 × 10⁻¹² F·m⁻¹** is the *permittivity of free space*. The force is:\n- **inverse-square** in separation (double r → quarter the force),\n- directed **along the line joining the charges**,\n- **repulsive** for like charges, **attractive** for unlike charges,\n- and obeys **Newton's third law**: F₁₂ = −F₂₁ (equal magnitude, opposite direction)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Charge up q₁",
+      "instructions": "q₂ = 3 μC stays fixed. Drag q₁ and compare the force at 30 cm with the force at 60 cm.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "q₁ (μC)",
+          "min": 1,
+          "max": 6,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "Force at 30 cm",
+            "per": 0.3
+          },
+          {
+            "label": "Force at 60 cm",
+            "per": 0.075
+          }
+        ],
+        "unit": "N",
+        "readout": "q₁ = {x} μC: {0} N at 30 cm but only {1} N at 60 cm. Double the distance, a quarter of the force."
+      },
+      "challenge": {
+        "scenario": "In a lab demonstration, q₂ = 3 μC is fixed. When the two small charged spheres are 60 cm apart, the force sensor reads 0.375 N.",
+        "target": {
+          "x": 5
+        },
+        "ask": {
+          "prompt": "Use the slider to find q₁. What force would the spheres feel when held 30 cm apart?",
+          "answer": 1.5,
+          "unit": "N",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag q₁ and watch the Force at 60 cm bar. Stop when it shows 0.375 N, then read the Force at 30 cm bar.",
+          "Halving the distance makes the force four times as big, because F ∝ 1/r²."
+        ],
+        "explain": "At 60 cm each μC of q₁ gives 0.075 N, so q₁ = 0.375 ÷ 0.075 = 5 μC. At 30 cm the force is 4 times bigger: 4 × 0.375 = **1.5 N**.",
+        "hi": {
+          "scenario": "एक प्रयोगशाला प्रदर्शन में q₂ = 3 μC स्थिर है। जब दो छोटे आवेशित गोले 60 cm दूर होते हैं, तो बल-सेंसर 0.375 N दिखाता है।",
+          "prompt": "स्लाइडर से q₁ ढूँढिए। 30 cm दूर रखने पर गोलों पर कितना बल लगेगा?",
+          "unit": "N",
+          "hints": [
+            "q₁ को खिसकाइए और Force at 60 cm वाली पट्टी देखिए। जब वह 0.375 N दिखाए, तब रुकिए और Force at 30 cm वाली पट्टी पढ़िए।",
+            "दूरी आधी करने पर बल चार गुना हो जाता है, क्योंकि F ∝ 1/r²।"
+          ],
+          "explain": "60 cm पर q₁ का हर μC 0.075 N देता है, तो q₁ = 0.375 ÷ 0.075 = 5 μC। 30 cm पर बल 4 गुना है: 4 × 0.375 = **1.5 N**।"
+        }
+      },
+      "question": {
+        "prompt": "With q₁ = 4 μC the force at 30 cm is 1.2 N. What would it be at **90 cm**, three times as far?",
+        "options": [
+          "0.4 N",
+          "About 0.13 N",
+          "0.3 N",
+          "10.8 N"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "0.4 N divides by 3. The force falls with r², so three times the distance divides it by 3² = 9.",
+          null,
+          "0.3 N divides by 4, which is the rule for double the distance. Here the distance is tripled.",
+          "Moving charges apart makes the force smaller, not bigger. Divide by 9, don't multiply."
+        ],
+        "explain": "Three times the distance makes r² nine times bigger, so F = 1.2 ÷ 9 ≈ **0.13 N**. Doubling the charge doubles F; doubling the distance quarters it."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Square the distance factor",
+      "body": "Charges multiply straight in; distance comes in squared and upside down. Double r: ÷ 4. Triple r: ÷ 9. Halve r: × 4. Work out the factor first, then apply it to the old force. No need to redo the whole calculation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "In vector form, the force on charge 1 due to charge 2 is `F₁₂ = k q₁q₂ r̂₁₂ / r²`, where `r̂₁₂` points from 2 toward 1. In a medium of relative permittivity (dielectric constant) `εᵣ`, replace ε₀ with `εᵣε₀`, so the force is reduced by a factor `εᵣ`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Two charged beads feel a force of 1.6 N in air (about the same as vacuum). They are put in a liquid with εᵣ = 4, at the same distance. What is the force now?",
+      "options": [
+        "6.4 N",
+        "1.6 N",
+        "0.8 N",
+        "0.4 N"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A medium weakens the force. Divide by εᵣ, don't multiply.",
+        "The medium matters: ε₀ is replaced by εᵣε₀, which makes the force smaller.",
+        "0.8 N divides by 2. The force is reduced by the full factor εᵣ = 4.",
+        null
+      ],
+      "explain": "Replacing ε₀ with εᵣε₀ divides the force by εᵣ: 1.6 ÷ 4 = **0.4 N**. Water, with εᵣ ≈ 80, weakens the force about 80 times, which is why salt dissolves in it."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "UI4TbcMQP8w",
+        "duration": 677,
+        "title": "Coulomb's law | Grade 12 | Physics | NCERT | Khan Academy (IN accent)",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "UI4TbcMQP8w",
+          "title": "Coulomb's law | Grade 12 | Physics | NCERT | Khan Academy (IN accent)",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how the force depends on the two charges and on the distance between them, and the value of k."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, the force depends on the product q₁q₂. If **both** charges are doubled and the distance stays the same, the force becomes:",
+      "options": [
+        "2F",
+        "4F",
+        "F",
+        "F/4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Each charge doubles, and they multiply: 2 × 2 = 4.",
+        null,
+        "Nothing balances the change here: the distance is the same, so the bigger charges give a bigger force.",
+        "Dividing by 4 is what happens when the distance doubles. Here the charges double."
+      ],
+      "explain": "F ∝ q₁q₂, so doubling both gives 2 × 2 = **4F**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1 — two charges.** Charges q₁ = +2 μC and q₂ = +3 μC are 30 cm apart in vacuum. Find the force."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "q₁ = +2 μC, q₂ = +3 μC, 30 cm apart. What's the first step?",
+      "options": [
+        "Put r = 30 into F = kq₁q₂/r²",
+        "Write μC as × 10⁻⁶ C and 30 cm as 0.30 m, then substitute into F = kq₁q₂/r²",
+        "Add the charges: 2 + 3 = 5 μC"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "k is in N·m²·C⁻², so r must be in metres. 30 cm is 0.30 m.",
+        null,
+        "Coulomb's law multiplies the charges; it never adds them."
+      ],
+      "reveal": "`F = k q₁q₂ / r² = (9 × 10⁹)(2 × 10⁻⁶)(3 × 10⁻⁶) / (0.30)²`",
+      "explain": "Convert to SI units first (C and m), then substitute. Using 30 instead of 0.30 makes the answer 10 000 times too small."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We have F = (9 × 10⁹)(2 × 10⁻⁶)(3 × 10⁻⁶) / (0.30)². What's the next step?",
+      "options": [
+        "Multiply the charges to get 6 × 10⁻¹², and square 0.30 to get 0.09",
+        "Square 0.30 to get 0.6",
+        "Cancel the 9 × 10⁹ with the 0.09"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "0.30 × 0.30 = 0.09, not 0.6 (that is 0.30 × 2).",
+        "9 × 10⁹ and 0.09 are very different numbers; they don't cancel. Work out top and bottom first."
+      ],
+      "reveal": "`= (9 × 10⁹)(6 × 10⁻¹²) / 0.09 = 0.054 / 0.09 = 0.6 N` (repulsive).",
+      "explain": "(2 × 10⁻⁶)(3 × 10⁻⁶) = 6 × 10⁻¹² and 0.30² = 0.09. The top is 0.054, so F = 0.054 ÷ 0.09 = **0.6 N**, repulsive because both charges are positive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Example 2 — superposition.** Charges +3 μC at x = 0 and −3 μC at x = 2 m. Find the net force on q = +1 μC placed at the midpoint x = 1 m."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The test charge +1 μC sits at x = 1 m. Which way does the +3 μC charge at x = 0 push it, and how hard?",
+      "options": [
+        "Towards x = 0 (attraction), 0.027 N",
+        "In the +x direction (repulsion), 0.027 N",
+        "In the +x direction, 0.0135 N"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both charges are positive, so they repel: the push is away from x = 0.",
+        null,
+        "The distance is 1 m, so r² = 1. F = (9 × 10⁹)(3 × 10⁻⁶)(1 × 10⁻⁶)/1² = 0.027 N."
+      ],
+      "reveal": "- Force from +3 μC: *repulsive*, pushing the test charge in the +x direction. Magnitude `= (9 × 10⁹)(3 × 10⁻⁶)(1 × 10⁻⁶)/(1)² = 0.027 N`.",
+      "explain": "Like charges repel, so the push is away from x = 0, in the +x direction. With r = 1 m, F = 0.027 N."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now the −3 μC charge at x = 2 m. Which way does it pull the +1 μC test charge?",
+      "options": [
+        "In the −x direction, because its charge is negative",
+        "It does nothing, because it cancels the +3 μC charge",
+        "In the +x direction, towards itself"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A minus sign on the charge tells you attract or repel, not left or right. Unlike charges attract, so the pull is towards x = 2.",
+        "Each pair acts on its own. The two forces here point the same way, so they add.",
+        null
+      ],
+      "reveal": "- Force from −3 μC: *attractive*, pulling toward it, also in the +x direction. Magnitude = 0.027 N.",
+      "explain": "Unlike charges attract, so the test charge is pulled towards x = 2 m, which is the +x direction. Same size, 0.027 N, same direction as the first force."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "By the **superposition principle**, forces add as vectors: `F_net = 0.027 + 0.027 = 0.054 N` in the +x direction. Superposition means each pair interaction is computed independently and the results summed — other charges do not 'screen' the interaction."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Change the setup: **two +3 μC** charges at x = 0 and x = 2 m, and the +1 μC test charge at x = 1 m. What is the net force on it?",
+      "options": [
+        "0.054 N in the +x direction",
+        "0.027 N in the +x direction",
+        "Zero",
+        "0.054 N in the −x direction"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding 0.027 + 0.027 only works when both forces point the same way. Draw the arrows: both charges now repel the test charge.",
+        "That counts only one of the two charges. Both act on the test charge at once.",
+        null,
+        "Both pushes are the same size, so neither direction wins. Draw both arrows before adding."
+      ],
+      "explain": "Each charge pushes the test charge away with 0.027 N, but now in **opposite** directions (one +x, one −x). The vector sum is **0 N**. Always draw the arrows before adding."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Coulomb's law is the engine behind everyday electrostatics.\n- **Photocopiers and laser printers** charge a drum, then let oppositely charged toner particles cling to it before transferring to paper.\n- **Electrostatic precipitators** in power-station chimneys charge smoke particles and collect them on oppositely charged plates, cutting particulate pollution."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A thermal power plant's precipitator gives the smoke particles a **negative** charge. What charge should the collecting plates have?",
+      "options": [
+        "Negative, the same as the smoke",
+        "No charge at all",
+        "Positive",
+        "It doesn't matter"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Like charges repel: negative plates would push the smoke away and up the chimney.",
+        "A neutral plate would barely pull. Opposite charges give the strong attraction needed.",
+        null,
+        "It matters a lot: like charges repel and unlike charges attract."
+      ],
+      "explain": "Unlike charges attract, so **positive** plates pull the negative particles out of the gas before it leaves the chimney."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Lightning** is charge separation on a colossal scale: convection separates charge in a cloud until the field is strong enough to ionize air and discharge."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l1/lightning-eiffel-tower.jpg",
+        "width": 500,
+        "height": 757,
+        "alt": "An old black-and-white night photograph of a lightning bolt striking the top of the Eiffel Tower in Paris, with more branches of lightning across the dark sky.",
+        "caption": "Lightning striking the Eiffel Tower in 1902: charge separated in a storm cloud discharging through the air.",
+        "credit": {
+          "title": "File:Lightning striking the Eiffel Tower - NOAA.jpg",
+          "author": "Gabriel Loppé",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: a bolt jumps through the air to the tower. Air is normally an insulator. What lets the charge cross it?",
+      "options": [
+        "The cloud runs out of charge",
+        "The tower creates new charge",
+        "Rain carries the charge down drop by drop",
+        "The separated charge builds a field strong enough to ionize the air"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The flash happens when the cloud holds the most separated charge, not when it runs out.",
+        "Charge is conserved: nothing creates it. The tower just gives it an easy path.",
+        "Drops carry a little charge, but the flash is the air itself becoming a conductor.",
+        null
+      ],
+      "explain": "Convection separates charge until the field is strong enough to **ionize the air**. Ionized air conducts, so the charge rushes through it as a flash."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "A striking number: the ratio of the electric to gravitational force between two electrons is about 10⁴². Both are inverse-square, so this ratio is *independent of separation*. Electrostatic forces utterly dominate at the atomic scale — yet bulk matter is nearly neutral because positive and negative charges balance almost perfectly."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "If two electrons are moved 10 times farther apart, the electric force becomes much weaker compared with the gravitational force between them.",
+      "answer": false,
+      "why": "Both forces are inverse-square, so both drop by 10² = 100. Their ratio stays about 10⁴².",
+      "explain": "Since F_electric and F_gravity both follow 1/r², their ratio does not depend on the separation."
+    }
+  ]
+}

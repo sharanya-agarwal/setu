@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Two questions dominate probability: *what is the chance that A **or** B happens?* and *what is the chance that A **and** B happen?*\n\n**The addition rule (OR).** For any two events,\n`P(A ∪ B) = P(A) + P(B) − P(A ∩ B)`.\nWe subtract `P(A ∩ B)` because outcomes lying in both A and B are counted twice when we simply add. If A and B are **mutually exclusive** the overlap is empty and this collapses to `P(A ∪ B) = P(A) + P(B)`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l2/venn-regions.png",
+        "width": 960,
+        "height": 708,
+        "alt": "A Venn diagram of two overlapping circles, a green one labelled A and a blue one labelled B. Region 1 is in A only, region 2 is the overlap, region 3 is in B only, and region 4 is outside both circles.",
+        "caption": "Two events drawn as overlapping circles: region 2, the overlap, is the outcomes in both A and B.",
+        "credit": {
+          "title": "File:Venn Diagram with Labeled Regions.png",
+          "author": "Addemf",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venn_Diagram_with_Labeled_Regions.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. When you work out P(A) + P(B), which region's outcomes get counted **twice**?",
+      "options": [
+        "Region 1 (A only)",
+        "Region 3 (B only)",
+        "Region 4 (outside both)",
+        "Region 2 (the overlap)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Region 1 is inside A only, so it is counted once, in P(A).",
+        "Region 3 is inside B only, so it is counted once, in P(B).",
+        "Region 4 is in neither circle, so it isn't counted at all.",
+        null
+      ],
+      "explain": "Region 2 lies inside both circles, so it is counted once in P(A) and again in P(B). That's why the addition rule subtracts **P(A ∩ B)** once."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "QE2uR6Z-NcU",
+        "title": "Addition rule for probability | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 642,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "QE2uR6Z-NcU",
+          "title": "Addition rule for probability | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "a bag of 29 cubes and spheres: how many are yellow, how many are cubes, and why the yellow cubes must not be counted twice."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, a bag holds 29 objects: 12 are yellow, 13 are cubes, and 5 of them are yellow cubes. One is picked at random. What is P(yellow **or** cube)?",
+      "options": [
+        "25/29",
+        "5/29",
+        "20/29",
+        "30/29"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "12 + 13 counts the 5 yellow cubes twice. Take them away once.",
+        "5/29 is P(yellow **and** cube), only the overlap.",
+        null,
+        "A probability can't be bigger than 1. The overlap is subtracted, not added."
+      ],
+      "explain": "P(yellow ∪ cube) = 12/29 + 13/29 − 5/29 = **20/29**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "In a class of 40 in Pune, 22 students play cricket, 15 play chess and 6 play both. A student is picked at random. P(cricket or chess) = ___/40",
+      "accepted": [
+        "31"
+      ],
+      "explain": "22 + 15 − 6 = **31** students play at least one, so P = 31/40. Without subtracting the 6, you'd get 37."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Cup and cap",
+      "body": "**∪** looks like a cup: it holds everything in A or B, so it goes with **OR**. **∩** looks like a cap: it covers only the part in both, so it goes with **AND**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The multiplication rule (AND).** In general\n`P(A ∩ B) = P(A) · P(B | A)`,\nwhere `P(B | A)` is the probability of B *given that* A has occurred (Lesson 3). Two events are **independent** when the occurrence of one does not change the probability of the other, i.e. `P(B | A) = P(B)`. For independent events the rule simplifies to\n`P(A ∩ B) = P(A) · P(B)`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A fair coin is tossed and a spinner with 4 equal sections (red, blue, green, yellow) is spun. What is P(heads **and** red)?",
+      "options": [
+        "1/8",
+        "3/4",
+        "1/6",
+        "1/2"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That adds 1/2 + 1/4. 'And' for independent events means multiply.",
+        "1/6 would come from a die. The spinner has 4 equal sections, so P(red) = 1/4.",
+        "1/2 is just P(heads). Both things must happen, so the chance is smaller."
+      ],
+      "explain": "The coin doesn't affect the spinner, so they are independent: P = 1/2 × 1/4 = **1/8**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**A crucial distinction.** *Mutually exclusive* and *independent* are not the same — in fact they are near-opposites. If A and B are mutually exclusive and both have positive probability, then knowing A occurred tells you B did **not** occur, so they are **dependent**. Mutually exclusive events with positive probability can never be independent."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "One die is rolled. A = 'the number is odd' and B = 'the number is even'. A and B are independent.",
+      "answer": false,
+      "why": "A and B are mutually exclusive, and each has probability 1/2. If you know A happened, B has become impossible: P(B | A) = 0, not 1/2. So they are dependent.",
+      "explain": "Mutually exclusive events with positive probability are never independent: one happening tells you the other did not."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Can't both happen, or don't affect each other?",
+      "instructions": "Sort each pair of events: are they mutually exclusive (they can't both happen), or independent (one doesn't change the chance of the other)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "me",
+            "label": "Mutually exclusive"
+          },
+          {
+            "id": "ind",
+            "label": "Independent"
+          }
+        ],
+        "items": [
+          {
+            "text": "One roll of a die: 'a 1' and 'a 6'",
+            "group": "me"
+          },
+          {
+            "text": "Toss a coin, then roll a die: 'heads' and 'a six'",
+            "group": "ind"
+          },
+          {
+            "text": "Draw one card: 'it is a king' and 'it is a queen'",
+            "group": "me"
+          },
+          {
+            "text": "Ananya's coin shows heads, Kabir's coin shows heads",
+            "group": "ind"
+          },
+          {
+            "text": "Draw a card, put it back, draw again: 'first is red' and 'second is red'",
+            "group": "ind"
+          },
+          {
+            "text": "A cricket match result: 'India wins' and 'the match is a draw'",
+            "group": "me"
+          }
+        ]
+      },
+      "explain": "Mutually exclusive pairs are two results of the **same** trial that can't happen together. Independent pairs come from **separate** trials (or a card put back), so one result doesn't change the other's chance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A box contains 3 red and 2 blue balls; two balls are drawn.\n\n**Without replacement — P(both red).** First red: `3/5`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Without replacement: the first ball is red with probability 3/5. What's the next step?",
+      "options": [
+        "The second red is 3/5 again, since the box is the same",
+        "The second red is 2/5: one red has gone, but there are still 5 balls",
+        "The second red is 2/4: one red and one ball have gone"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The red ball wasn't put back, so the box has changed. That is the with-replacement answer.",
+        "The ball that left was taken out of the box, so the total drops to 4 as well.",
+        null
+      ],
+      "reveal": "A red is now gone, leaving 2 reds among 4 balls, so second red: `2/4`.",
+      "explain": "Without replacement both counts change: 2 reds left, 4 balls left. That is why the two draws are dependent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "By the multiplication rule\n`P(both red) = 3/5 × 2/4 = 6/20 = 0.3`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now the first ball is put back before the second draw. What's the next step to find P(both red)?",
+      "options": [
+        "Multiply 3/5 × 2/4, as before",
+        "Multiply 3/5 × 3/5",
+        "Add 3/5 + 3/5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "With the ball returned, the box is back to 3 reds out of 5 balls for the second draw.",
+        null,
+        "'Both red' is first red AND second red, so multiply. Adding gives 6/5, more than 1."
+      ],
+      "reveal": "**With replacement — P(both red).** The first ball is returned, so the draws are **independent**, each with `P(red) = 3/5`:\n`P(both red) = 3/5 × 3/5 = 9/25 = 0.36`.",
+      "explain": "Putting the ball back makes the second draw exactly like the first, so the draws are independent and P(red) stays 3/5."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Same box (3 red, 2 blue), two balls drawn **without** replacement. P(both blue) = ___",
+      "accepted": [
+        "1/10",
+        "0.1",
+        "2/20"
+      ],
+      "explain": "First blue: 2/5. Then 1 blue is left among 4 balls: 1/4. P = 2/5 × 1/4 = 2/20 = **1/10**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Reliability (AND).** A machine works only if *both* of two independent components work, each reliable with probability 0.9:\n`P(machine works) = 0.9 × 0.9 = 0.81`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A torch works only if both its battery and its bulb work. They are independent: P(battery works) = 0.8 and P(bulb works) = 0.9. What is P(torch works)?",
+      "options": [
+        "1.7",
+        "0.85",
+        "0.72",
+        "0.1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding gives more than 1. Both must work, which is an AND, so multiply.",
+        "That is the average of 0.8 and 0.9. For an AND, multiply the probabilities.",
+        null,
+        "0.1 is the bulb's chance of failing, not the torch's chance of working."
+      ],
+      "explain": "Both must work, and they are independent: 0.8 × 0.9 = **0.72**. Needing two parts makes the torch less reliable than either part."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Shrink the bottom too",
+      "body": "Without replacement, the **total** goes down by one after every draw, not just the colour you took. A common slip is 3/5 × 2/5: the red count shrank but the box size didn't. Write the new total first, then the new count."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l2/twin-engine-airliner.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "A white passenger jet with a maroon tail climbing into a blue sky with its wheels down. One of its two engines is visible under each wing.",
+        "caption": "A twin-engine airliner just after take-off. It is designed to keep flying safely on one engine, a built-in backup.",
+        "credit": {
+          "title": "File:Qatar Airways Boeing 787-8 Dreamliner A7-BCO MUC 2015 02.jpg",
+          "author": "Julian Herzog (Website)",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qatar_Airways_Boeing_787-8_Dreamliner_A7-BCO_MUC_2015_02.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Engineers design safety-critical systems with exactly these two rules. Components 'in series' must all work — an AND — so reliabilities multiply, and adding parts *lowers* total reliability. Components 'in parallel' (redundant backups) fail only if *all* fail, so we use the complement of an AND: `P(system works) = 1 − P(all fail)`. Aircraft, data centres and spacecraft build in redundancy because `1 − 0.1 × 0.1 = 0.99` is far safer than a single 0.9 component — the same arithmetic you use on exam problems keeps planes in the air."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the plane has two engines and can fly on either one. Just for practice, suppose each engine fails on a flight with probability 0.01, independently. What is P(both engines fail)?",
+      "options": [
+        "0.02",
+        "0.0001",
+        "0.01",
+        "0.99"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding is for 'or'. Both failing is an AND of independent events, so multiply.",
+        null,
+        "That is the chance for one engine. Both failing at once is far less likely.",
+        "0.99 is the chance one engine keeps working, not the chance both fail."
+      ],
+      "explain": "0.01 × 0.01 = **0.0001**, one flight in ten thousand. So P(at least one engine works) = 1 − 0.0001 = 0.9999. That is the power of a backup in parallel."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A housing society in Jaipur has two water pumps in parallel. Each fails with probability 0.2, independently. P(water still flows) = ___",
+      "accepted": [
+        "0.96",
+        "96%",
+        "24/25"
+      ],
+      "explain": "Water stops only if both fail: 0.2 × 0.2 = 0.04. So P(water flows) = 1 − 0.04 = **0.96**, much better than one pump's 0.8."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **'or' → addition**, **'and' → multiplication**. Translate the English before touching numbers.\n- Never forget to subtract `P(A ∩ B)` in the addition rule *unless* the events are mutually exclusive.\n- **With replacement → independent** (probabilities unchanged); **without replacement → dependent** (denominators shrink each draw).\n- Mutually exclusive is about events *not overlapping*; independent is about one *not affecting* the other. Keep them separate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Translate first: 'P(Meena's bus is late **or** it rains)', where both can happen on the same day. Which working is right?",
+      "options": [
+        "P(late) × P(rain)",
+        "P(late) + P(rain)",
+        "P(late) + P(rain) − P(late and rain)",
+        "1 − P(late) × P(rain)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Multiplying is for 'and'. This question says 'or'.",
+        "They can both happen, so the days with both are counted twice. Subtract the overlap.",
+        null,
+        "That is the complement of 'both happen', which is a different event."
+      ],
+      "explain": "'Or' means addition, and because the events overlap you subtract P(late ∩ rain) once."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Two cards are drawn from a pack one after the other, and the first is **not** put back. What can you say about the two draws?",
+      "options": [
+        "They are independent, so the probabilities stay the same",
+        "They are dependent: the second draw's denominator is one smaller",
+        "They are mutually exclusive",
+        "They are independent because the pack is shuffled"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is true with replacement. Here a card has left the pack.",
+        null,
+        "Both draws do happen, so they aren't mutually exclusive. The question is whether the first affects the second.",
+        "Shuffling doesn't bring the first card back: the pack now has 51 cards."
+      ],
+      "explain": "Without replacement → **dependent**: the second draw is out of 51 cards, and what's left depends on the first card."
+    }
+  ]
+}

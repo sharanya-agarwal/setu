@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For centuries, a painter's core job was to record the world — faces, battles, cities — as accurately as possible. Then, in 1839, **photography** arrived, and a machine could suddenly do that job in minutes. Painters were freed, and pushed, to explore everything a camera could *not* capture: the feel of light, several viewpoints at once, the world inside a dream."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/impressionism-to-modern-art/boulevard-du-temple.jpg",
+        "width": 500,
+        "height": 359,
+        "alt": "An old black-and-white photograph looking down on a long, tree-lined Paris street with tall stone buildings. The street looks almost empty; one tiny figure stands on the pavement at the lower left.",
+        "caption": "One of the earliest photographs ever made: a Paris street, taken by Louis Daguerre in 1838. Every window and chimney is recorded in detail.",
+        "credit": {
+          "title": "File:Boulevard du Temple by Daguerre.jpg",
+          "author": "Louis Daguerre",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: an early camera recorded a whole street in detail. Which of these could a camera of that time **not** capture, leaving it for painters to explore?",
+      "options": [
+        "The exact shape of every building",
+        "How many windows each house has",
+        "The feel of shimmering morning light",
+        "Where the trees stand along the street"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Shapes of buildings are exactly the kind of record a camera does well. That is the job painters lost.",
+        "Counting windows is accurate recording, and the camera took over that job.",
+        null,
+        "The position of things is accurate recording, which the camera could now do in minutes."
+      ],
+      "explain": "Cameras took over **accurate recording**: shapes, positions, details. What they could not capture was the *feel* of light, several viewpoints at once, or a dream, so that is where painters went next."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A smaller invention helped too: paint in portable metal **tubes**, introduced in the 1840s, meant artists could finally leave the studio and paint outdoors. Between the camera and the paint tube, the stage was set for a century of experiments — and each experiment became an **art movement**: a group of artists sharing a style and a set of ideas."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "One painter working alone in an unusual style is, by herself, an art movement.",
+      "answer": false,
+      "why": "An art movement is a **group** of artists sharing a style and a set of ideas. One painter with a new style is an individual artist; it becomes a movement when others share the style and ideas.",
+      "explain": "Movements such as Impressionism, Cubism and Surrealism were each a group of artists working on the same ideas at the same time."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Camera = why, tube = where",
+      "body": "Two inventions, two pushes. The **camera** changed *why* painters painted: copying the world was no longer their special job. The **tube** changed *where* they painted: they could carry paint outdoors."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In 1870s Paris, **Claude Monet** and his friends took their easels outdoors — **en plein air** — and painted with quick, visible brushstrokes, chasing the fleeting effects of sunlight rather than polished detail. Up close their canvases look like dabs and dashes; step back and the dabs melt into shimmering water and hazy morning air."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/impressionism-to-modern-art/impression-sunrise.jpg",
+        "width": 960,
+        "height": 745,
+        "alt": "A misty blue-grey harbour at dawn with the dark shapes of small rowing boats, ship masts and cranes. A small bright orange sun hangs in the sky and its reflection is a column of short orange dashes on the water.",
+        "caption": "Claude Monet, Impression, Sunrise (1872). The sun's reflection is just a few quick orange strokes.",
+        "credit": {
+          "title": "File:Monet - Impression, Sunrise.jpg",
+          "author": "Claude Monet",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the sun's reflection on the water is only a few quick orange dashes. Why did Monet paint it that way instead of in fine detail?",
+      "options": [
+        "To catch the effect of the light quickly, before it changed",
+        "He was copying a photograph of the harbour",
+        "To show the harbour from several viewpoints at once",
+        "He was not able to paint detail"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Photographs record sharp detail, and painters were moving away from copying. These dashes are about the feel of light, not exact record.",
+        "Several viewpoints at once is Cubism, about 35 years later. Monet is chasing light, from one spot.",
+        "The loose strokes were a choice. The Impressionists chose quick, visible brushstrokes on purpose, to catch fleeting light."
+      ],
+      "explain": "Sunrise light changes minute by minute, so Monet worked fast with **quick, visible brushstrokes**. Up close they are dashes; step back and they become light shimmering on water."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "When Monet showed *Impression, Sunrise* (1872) at an independent exhibition in 1874, the critic Louis Leroy mocked it as mere 'impressionism' — unfinished, he sneered. The insult stuck, and the artists wore it proudly. Monet spent the rest of his life proving the point, painting the same haystacks, cathedral front and water lilies again and again under changing light."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Monet and his friends chose the name 'Impressionism' themselves, to explain their aims to the public.",
+      "answer": false,
+      "why": "The name began as an **insult**: the critic Louis Leroy used 'impressionism' to mock Monet's painting as unfinished. The artists then took the insult and wore it proudly.",
+      "explain": "Many movement names started as jokes or jibes from critics, and the artists kept them anyway."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Same haystack, new subject",
+      "body": "Don't think Monet painted the same haystacks again and again because he ran out of ideas. He kept the object the same so that only the **light** changed. The light was the real subject of every painting."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Around 1907, **Pablo Picasso** and Georges Braque asked a strange question: why must a painting show its subject from a single viewpoint? A real observer moves, glances, remembers. So the Cubists broke their subjects into geometric planes and reassembled them, showing a face in profile *and* front-on, a guitar from above *and* the side — all at once."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/impressionism-to-modern-art/gris-portrait-of-picasso.jpg",
+        "width": 500,
+        "height": 636,
+        "alt": "A painting of a seated man in blue and grey, built out of flat angular shapes. His face is split into several planes and his body and the background are cut into triangles and blocks. He holds a painter's palette.",
+        "caption": "Juan Gris, another Cubist painter, made this portrait of Pablo Picasso in 1912. Face, coat and background are all broken into geometric planes.",
+        "credit": {
+          "title": "File:Juan Gris - Portrait of Pablo Picasso - Google Art Project.jpg",
+          "author": "Juan Gris",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. Which clue shows most clearly that it is a **Cubist** painting?",
+      "options": [
+        "Quick dabs of colour that catch the sunlight",
+        "Smooth, photo-like detail on the face",
+        "A melting object in a dream landscape",
+        "The face and body broken into flat geometric planes"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Quick dabs chasing sunlight are the mark of Impressionism. Look at how the shapes are built instead.",
+        "The face is not smooth or photo-like at all: it is cut into flat angled pieces.",
+        "Melting objects in a dream belong to Surrealism. Nothing here melts; it is split into planes.",
+        null
+      ],
+      "explain": "Cubists broke their subjects into **geometric planes** and put them back together. In this portrait the face, coat and even the background are cut into angular pieces."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Picasso's *Les Demoiselles d'Avignon* (1907) shocked even his friends and opened the door to **Cubism**. The style looks fractured, but it is deeply logical: it paints what the mind knows, not just what one frozen eye sees. Later, Picasso and Braque glued newspaper and wallpaper into their paintings — inventing collage as fine art along the way."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Think of a cube",
+      "body": "Hold a cube and you can only ever see 3 of its faces at once, yet you **know** it has 6. Cubism paints the faces you know are there, not just the ones one eye can see. Cube, Cubism."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Arjun says Cubist paintings are \"just broken and random\". Which reply best explains why the style is actually logical?",
+      "options": [
+        "It mixes several viewpoints, the way the mind remembers an object after moving round it",
+        "It copies exactly what one eye sees from one fixed spot",
+        "It uses bright colours to show how sunlight feels",
+        "It shows strange scenes from dreams"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "One eye from one fixed spot is exactly the rule Cubism broke. It shows more than one frozen eye sees.",
+        "Catching sunlight was the Impressionists' aim. Cubism is about viewpoints.",
+        "Dream scenes are Surrealism. Cubism's logic is about seeing a subject from several sides."
+      ],
+      "explain": "Cubism paints **what the mind knows**: a real observer moves, glances and remembers, so the painting puts profile and front view, top and side together."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "The Surrealists painted impossible dream scenes. Before you read on, guess: how do you think they painted them?",
+      "options": [
+        "Loosely and messily, like a quick sketch",
+        "With crisp, realistic detail, like a photograph",
+        "Only in geometric shapes"
+      ],
+      "answer": 1,
+      "reveal": "With **eerie precision**. Surrealists painted impossible things very carefully and realistically, so the impossible feels photographed.",
+      "explain": "Strange does not mean sloppy. The realistic technique is what makes a Surrealist dream so convincing, and so unsettling."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In 1920s Paris, the writer André Breton published the *Manifesto of Surrealism* (1924), inspired by Sigmund Freud's ideas about the unconscious mind. The **Surrealists** set out to paint dreams: impossible scenes rendered with eerie precision, so the impossible feels photographed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Salvador Dalí** became the movement's most famous showman. His *The Persistence of Memory* (1931) — pocket watches melting like cheese in a desert landscape — is painted with crisp, realistic technique, which is exactly what makes it so unsettling. René Magritte played quieter tricks: bowler-hatted men with apples for faces, and a painted pipe captioned *this is not a pipe*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Imagine a painting: an elephant on long, spider-thin legs walks across an empty desert, every wrinkle of its skin painted sharply. Which movement's ideas does it match best?",
+      "options": [
+        "Impressionism",
+        "Cubism",
+        "Surrealism",
+        "None: it is too realistic to belong to a movement"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Impressionism uses quick dabs to catch real light. This is an impossible scene painted in sharp detail.",
+        "Cubism breaks things into planes seen from several viewpoints. This elephant is in one piece, just impossible.",
+        null,
+        "Realistic technique is exactly what Surrealists used, to make impossible things look real."
+      ],
+      "explain": "An **impossible, dreamlike scene** painted with **crisp, realistic detail** is Surrealism, just like Dalí's melting watches in a desert."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Dalí's melting watches look unsettling mainly because they are painted roughly and loosely.",
+      "answer": false,
+      "why": "*The Persistence of Memory* is painted with **crisp, realistic technique**. That is what makes it unsettling: the impossible melting watches look as real as a photograph.",
+      "explain": "Surrealists made dreams feel real by painting them precisely."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Three movements, three questions. **Impressionism** (1870s) asked *how does light actually feel?* **Cubism** (1900s) asked *why only one viewpoint?* **Surrealism** (1920s) asked *what if we painted the dream?* Light → viewpoints → dreams: each generation pushed at whatever rule the previous one had left standing."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Put these events in the order they happened, earliest first.",
+      "items": [
+        "Photography arrives",
+        "Monet shows *Impression, Sunrise* at an independent exhibition",
+        "Picasso paints *Les Demoiselles d'Avignon*",
+        "Breton publishes the *Manifesto of Surrealism*"
+      ],
+      "explain": "Photography 1839, then *Impression, Sunrise* shown in 1874, *Les Demoiselles d'Avignon* in 1907, and the *Manifesto of Surrealism* in 1924: camera, light, viewpoints, dreams."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Which movement?",
+      "instructions": "Read each imagined artwork and tap it into the movement whose question it is asking: light, viewpoints or dreams.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "imp", "label": "Impressionism: light" },
+          { "id": "cub", "label": "Cubism: viewpoints" },
+          { "id": "sur", "label": "Surrealism: dreams" }
+        ],
+        "items": [
+          { "text": "Quick dabs of colour catch the sunset glittering on the Ganga", "group": "imp" },
+          { "text": "The same temple front painted at dawn, at noon and at dusk", "group": "imp" },
+          { "text": "Painted outdoors in one morning to catch the mist over a lake", "group": "imp" },
+          { "text": "A sitar shown from above and from the side in one picture", "group": "cub" },
+          { "text": "A face shown in profile and front-on at the same time", "group": "cub" },
+          { "text": "A still life with a real piece of newspaper glued into it", "group": "cub" },
+          { "text": "A clock melting over a tree branch, painted in sharp detail", "group": "sur" },
+          { "text": "A man in a bowler hat whose face is hidden by a floating apple", "group": "sur" },
+          { "text": "A fish swimming through the clouds above a perfectly painted city", "group": "sur" }
+        ]
+      },
+      "explain": "Light caught quickly or the same view under changing light is **Impressionism**; several viewpoints at once or glued-in collage is **Cubism**; impossible dream scenes painted precisely are **Surrealism**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "When you meet an unfamiliar modern artwork, try asking which rule of traditional painting it is breaking. That single question usually unlocks what the artist was up to."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A modern painting of a busy Mumbai street shows every building from below, from above and from the front, all in one picture. Which rule of traditional painting is it breaking?",
+      "options": [
+        "Paint indoors, in the studio",
+        "Show only scenes that could really happen",
+        "Paint polished detail rather than quick strokes",
+        "Show the subject from one single viewpoint"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Where it was painted doesn't show in the picture. Look at how the buildings are shown.",
+        "Buildings seen from several sides are not impossible dream objects: the rule being broken is about where we look from.",
+        "Nothing here is about loose brushwork. The clue is below, above and front all together.",
+        null
+      ],
+      "explain": "Several viewpoints in one picture breaks the **single-viewpoint** rule, which is the Cubist question: *why only one viewpoint?*"
+    }
+  ]
+}

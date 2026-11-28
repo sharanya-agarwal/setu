@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "You should know these on sight, with domain and range (R denotes all reals):\n- **Constant** f(x) = c: domain R, range {c}; a horizontal line.\n- **Identity** f(x) = x: domain R, range R; the line y = x.\n- **Polynomial** e.g. x² + 1: domain R."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A mobile plan charges a flat ₹299 a month, however much you use it. As a function of usage, c(x) = 299. What is its range?",
+      "options": [
+        "R, all real numbers",
+        "{299}",
+        "[0, 299]",
+        "[299, ∞)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "R is the domain-style answer for the identity function. A constant only ever outputs one value.",
+        null,
+        "The bill is never ₹100 or ₹0 here. Only one output is possible.",
+        "The bill never goes above ₹299 either. Every input gives exactly 299."
+      ],
+      "explain": "A constant function f(x) = c gives the same output for every input, so its range is the single value **{299}**. Its graph is a horizontal line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Modulus** f(x) = |x|: domain R, range [0, ∞); a V-shape.\n- **Signum** sgn(x) = −1, 0, 1 for x < 0, x = 0, x > 0: range {−1, 0, 1}."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l5/absolute-value-graph.png",
+        "width": 960,
+        "height": 640,
+        "alt": "The graph of y = |x| drawn in red for x from about −3.5 to 3.5. It is a V shape with its corner at the origin; grey guide lines show that x = −3 and x = 3 both give y = 3, x = −2 and x = 2 both give y = 2, and x = −1 and x = 1 both give y = 1.",
+        "caption": "The modulus function y = |x|: a V with its corner at the origin. Opposite inputs such as −2 and 2 reach the same height.",
+        "credit": {
+          "title": "File:Absolute value.svg",
+          "author": "Original: Ævar Arnfjörð Bjarmason Vector: Qef",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Absolute_value.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of y = |x|. The V never dips below the x-axis but touches it at the origin. What is the range of f(x) = |x|?",
+      "options": [
+        "(0, ∞)",
+        "(−∞, ∞)",
+        "(−∞, 0]",
+        "[0, ∞)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Close, but the corner of the V sits on the x-axis: |0| = 0, so 0 is an output and must be included.",
+        "The graph is never below the x-axis, so negative outputs never happen.",
+        "That is the wrong side: the V points upwards, so outputs are 0 or positive.",
+        null
+      ],
+      "explain": "|x| ≥ 0 for every x, |0| = 0, and the arms rise without end. So the range is **[0, ∞)**, with 0 included."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Signum only asks 'which side?'",
+      "body": "sgn(x) ignores how big x is and only asks where it sits: left of zero gives −1, on zero gives 0, right of zero gives 1. So sgn(−4), sgn(−0.01) and sgn(−1000) are all −1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Greatest integer / floor** f(x) = [x], the greatest integer ≤ x: range Z; a staircase.\n- **Rational** p(x)/q(x): domain excludes the zeros of q."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l5/floor-function-graph.png",
+        "width": 960,
+        "height": 960,
+        "alt": "The graph of the floor function for x from −3 to 3. It is a staircase of short flat blue steps, each one unit long: a filled dot at the left end of each step (for example at (−1, −1), (0, 0) and (1, 1)) and an open circle at the right end (for example at (0, −1) and (1, 0)).",
+        "caption": "The greatest integer (floor) function: flat steps that jump up by 1 at every whole number. A filled dot means that point is on the graph; an open circle means it is not.",
+        "credit": {
+          "title": "File:Floor function.svg",
+          "author": "Omegatron",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floor_function.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the staircase picture. Every x between −1 and 0 (not including 0) sits on the step from the filled dot at (−1, −1). So what is [−0.5]?",
+      "options": [
+        "0",
+        "−0.5",
+        "−1",
+        "1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "0 is bigger than −0.5, so it is not allowed: [x] can never be more than x. The open circle at (0, −1) shows the step ends just before 0.",
+        "The floor function only outputs integers (its range is Z).",
+        null,
+        "1 is bigger than −0.5. Look at the step that x = −0.5 lies on."
+      ],
+      "explain": "[−0.5] is the greatest integer ≤ −0.5. The integers at or below −0.5 are −1, −2, …, and the greatest of them is **−1**, exactly the height of that step."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Exponential** aˣ (a > 0, a ≠ 1): domain R, range (0, ∞).\n- **Logarithmic** logₐx: domain (0, ∞), range R — the inverse of the exponential."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What is the natural domain of the real function f(x) = log x?",
+      "options": [
+        "(0, ∞)",
+        "[0, ∞)",
+        "(−∞, ∞)",
+        "(−∞, 0)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "log 0 is not defined: no power of the base gives 0. The bracket at 0 must be round.",
+        "All of R is the domain of the exponential, and the range of the log. You cannot take the log of a negative number.",
+        "That is exactly the part that is left out. Logs need positive inputs."
+      ],
+      "explain": "The logarithm is defined only for strictly positive inputs, so its domain is **(0, ∞)**. It swaps roles with the exponential: domain and range trade places, because each is the inverse of the other."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which domains are all of R?",
+      "instructions": "Tap each function into the right group: can you feed it every real number, or must some inputs be left out?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "all",
+            "label": "Domain is all of R"
+          },
+          {
+            "id": "some",
+            "label": "Some inputs are left out"
+          }
+        ],
+        "items": [
+          {
+            "text": "|x|",
+            "group": "all"
+          },
+          {
+            "text": "x² + 1",
+            "group": "all"
+          },
+          {
+            "text": "2ˣ",
+            "group": "all"
+          },
+          {
+            "text": "sgn(x)",
+            "group": "all"
+          },
+          {
+            "text": "[x]",
+            "group": "all"
+          },
+          {
+            "text": "log₂x",
+            "group": "some"
+          },
+          {
+            "text": "1/(x − 3)",
+            "group": "some"
+          },
+          {
+            "text": "(x + 1)/(x − 2)",
+            "group": "some"
+          }
+        ]
+      },
+      "explain": "Modulus, polynomials, exponentials, signum and the floor function accept every real number. log₂x needs x > 0, and a rational function must leave out the zeros of its denominator: x = 3 for 1/(x − 3), and x = 2 for (x + 1)/(x − 2)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "- |−7| + |3| = 7 + 3 = 10 (the modulus makes every output non-negative).\n- sgn(−4) = −1; sgn(0) = 0."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Evaluate |−9| − |4|. ___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Take each modulus first: |−9| = 9 and |4| = 4. Then subtract: 9 − 4 = **5**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "sgn(−250) = −250.",
+      "answer": false,
+      "why": "The signum function outputs only −1, 0 or 1. Since −250 is negative, sgn(−250) = −1.",
+      "explain": "Signum keeps the sign and throws away the size, so every negative input gives −1."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now evaluate [3.9] − [−1.2]. [3.9] = 3 is easy. What is [−1.2]?",
+      "options": [
+        "−1, by chopping off the decimal",
+        "−1.2, because it is already a number",
+        "−2, the greatest integer not exceeding −1.2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Chopping moves towards zero, but −1 is bigger than −1.2, so it is not allowed. The floor always moves down.",
+        "The floor function only outputs integers, and −1.2 is not one.",
+        null
+      ],
+      "reveal": "- The greatest integer function needs care with negatives: [3.9] = 3, but [−1.2] = −2 (the greatest integer *not exceeding* −1.2 is −2, not −1). So [3.9] − [−1.2] = 3 − (−2) = 5.",
+      "explain": "The integers ≤ −1.2 are −2, −3, …, so [−1.2] = −2. Then 3 − (−2) = 3 + 2 = 5."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Floor always steps left",
+      "body": "Picture the number on a number line and walk LEFT to the first whole number you meet (stay put if you are already on one). For 3.9 you reach 3; for −1.2 you walk past −1.5 and land on −2. Never just chop off the decimal for a negative number."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Find [−2.5]",
+      "instructions": "Place the marker on the value of [−2.5], the greatest integer less than or equal to −2.5.",
+      "widget": {
+        "type": "number-line",
+        "min": -4,
+        "max": 2,
+        "divisions": 6,
+        "target": 1,
+        "format": "integer"
+      },
+      "explain": "−2.5 sits halfway between −3 and −2. Walking left from −2.5, the first integer you meet is **−3**, so [−2.5] = −3. (−2 is greater than −2.5, so it is not allowed.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "These 'special' functions model real steps — the floor function alone describes postage tiers, taxi fares and the integer-part operation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A courier in Pune charges ₹40 for each complete kilogram plus a fixed ₹50, so a parcel of w kg costs 40[w] + 50 rupees. What does a 2.8 kg parcel cost?",
+      "options": [
+        "₹162",
+        "₹130",
+        "₹170",
+        "₹50"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That uses 2.8 itself: 40 × 2.8 + 50. Apply the floor first.",
+        null,
+        "That rounds 2.8 up to 3. The floor rounds down.",
+        "That leaves out the per-kilogram part. [2.8] is not 0."
+      ],
+      "explain": "[2.8] = 2, so the cost is 40 × 2 + 50 = 80 + 50 = **₹130**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "If f and g are real functions, we build new ones pointwise:\n- (f + g)(x) = f(x) + g(x)\n- (f − g)(x) = f(x) − g(x)\n- (fg)(x) = f(x)·g(x)\n- (f/g)(x) = f(x)/g(x), wherever g(x) ≠ 0\n- (cf)(x) = c·f(x) for a scalar c"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "f(x) = x² + 1 and g(x) = 2x. Find (fg)(2). ___",
+      "accepted": [
+        "20"
+      ],
+      "explain": "Pointwise: (fg)(2) = f(2) · g(2). f(2) = 4 + 1 = 5 and g(2) = 4, so the product is 5 × 4 = **20**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The domain of a combination is the **intersection** of the individual domains (and, for a quotient, with the zeros of g removed). For example, with f(x) = x² + 1 and g(x) = 2x, (f + g)(3) = 10 + 6 = 16."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Both machines must work",
+      "body": "To find f(x) + g(x) you need BOTH f(x) and g(x), so x must be allowed in both domains: that is the intersection. For f/g, also cross out every x that makes g(x) = 0, because you cannot divide by zero."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "f(x) = x + 5 and g(x) = x − 4, both with domain R. What is the domain of f/g?",
+      "options": [
+        "All real numbers",
+        "All real numbers except −5",
+        "All real numbers except 4",
+        "Only x > 4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The intersection of the domains is R, but a quotient also removes the zeros of g.",
+        "x = −5 makes the top 0, and 0 divided by 9 is fine. Only a zero bottom is a problem.",
+        null,
+        "Numbers below 4 are fine: g(3) = −1 is not zero."
+      ],
+      "explain": "Both domains are R, so the intersection is R. Then remove the zeros of g: x − 4 = 0 at x = 4. The domain of f/g is **R except 4**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "f(x) = log x has domain (0, ∞) and g(x) = |x| has domain R. What is the domain of f + g?",
+      "options": [
+        "R",
+        "(0, ∞)",
+        "[0, ∞)",
+        "(−∞, 0)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "R is only g's domain. For f + g, x must also work in f, and log x needs x > 0.",
+        null,
+        "x = 0 is not allowed, because log 0 is undefined.",
+        "Those are exactly the numbers log x cannot take."
+      ],
+      "explain": "The domain of a sum is the intersection: (0, ∞) ∩ R = **(0, ∞)**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Graphs let engineers and economists *read* behaviour at a glance: a V-shaped |x| flags a distance or an absolute error; a staircase floor function shows quantities that jump (you pay for a whole gigabyte, not 0.3 of one); an exponential curve warns of runaway growth; the mirror-image pair aˣ and logₐx explains why log scales tame explosive data. Recognising the parent shape — and its domain and range — is the first step to modelling almost anything."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "6TxlqANDjKM",
+        "title": "Absolute value graphing exercise example | Functions and their graphs | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 192,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "6TxlqANDjKM",
+          "title": "Absolute value graphing exercise example | Functions and their graphs | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how an absolute value graph keeps its V shape: find the corner, where the expression inside the bars is zero, then the two straight arms rise from it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video graphs a V-shaped absolute value function. Which of these can NEVER be an output of f(x) = |x − 2|?",
+      "options": [
+        "0",
+        "2",
+        "−1",
+        "100"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "0 is the corner of the V: |2 − 2| = 0.",
+        "|4 − 2| = 2 and |0 − 2| = 2, so 2 is an output.",
+        null,
+        "|102 − 2| = 100, so 100 is an output: the arms rise without end."
+      ],
+      "explain": "A modulus is never negative, so the V never dips below the x-axis: **−1** can never be an output. Every number ≥ 0 can."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A data pack bills you for every gigabyte you START, so 0.3 GB and 0.9 GB cost the same as 1 GB. What shape does the graph of the bill against usage have?",
+      "options": [
+        "A V shape",
+        "A smooth curve that grows faster and faster",
+        "A single horizontal line",
+        "A staircase"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A V shows a distance or an absolute error, not a bill that jumps.",
+        "That is the exponential shape of runaway growth. The bill stays flat, then jumps.",
+        "The bill does change as usage grows past each whole gigabyte.",
+        null
+      ],
+      "explain": "The bill stays flat over each gigabyte, then jumps up at the next one: a **staircase**, the shape of the floor family of functions."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The graphs of 2ˣ and log₂x are mirror images of each other.",
+      "answer": true,
+      "why": "log₂x is the inverse of 2ˣ, and the graph of an inverse is the reflection in the line y = x. For example, (3, 8) is on 2ˣ and (8, 3) is on log₂x.",
+      "explain": "The lesson calls aˣ and logₐx a mirror-image pair: one undoes the other, so their domains and ranges swap, (0, ∞) and R."
+    }
+  ]
+}

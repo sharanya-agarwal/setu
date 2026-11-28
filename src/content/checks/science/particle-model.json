@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every substance you have ever touched — air, water, gold, your own skin — is made of **tiny particles** that are far too small to see, even with a school microscope. There are more particles in a single drop of water than there are people on Earth."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "With a good school microscope, you could see the separate particles in a grain of sugar.",
+      "answer": false,
+      "why": "Particles are far too small to see, even with a school microscope. A microscope shows you the shape of the sugar crystal, not the particles it is built from.",
+      "explain": "Particles are so tiny that a single drop of water holds more of them than there are people on Earth. We know about them from the way matter behaves, not from seeing them one by one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **particle model** is a scientific model: a simplified picture that helps us explain and *predict* how matter behaves. Two rules power the whole model. First, particles are **always moving** — even in a completely still block of ice, the particles are vibrating. Second, the *arrangement* and *speed* of the particles decide whether something is a solid, a liquid or a gas."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A tray of ice has been in the freezer all night and looks perfectly still. What are the particles in the ice doing?",
+      "options": [
+        "Vibrating on the spot",
+        "Sitting completely still, because it is frozen",
+        "Zooming around in all directions",
+        "Nothing, until the ice is taken out of the freezer"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Looking still is not the same as being still. One of the two big rules is that particles are always moving, even in ice.",
+        "Zooming around freely is what gas particles do. Ice is a solid, so its particles stay in their places.",
+        "Particles never wait to be switched on. They are always moving, inside the freezer and out of it."
+      ],
+      "explain": "Particles are **always moving**. In a solid like ice they cannot leave their places, so they vibrate on the spot."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Two rules run the whole model",
+      "body": "**Rule 1:** particles never stop moving. **Rule 2:** *how* they are arranged and *how fast* they move decide solid, liquid or gas. Almost every particle question is answered by one of these two rules."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "npv74D2MO6Q",
+        "title": "Part(icles) of Your World: Crash Course Kids #3.2",
+        "channel": "Crash Course Kids",
+        "duration": 229,
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "npv74D2MO6Q",
+          "title": "Part(icles) of Your World: Crash Course Kids #3.2",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "how everything around you is made of particles too small to see, and how matter can change from one state to another."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video says all matter is made of particles. Which of these is made of particles?",
+      "options": [
+        "Only solid things, like gold",
+        "Only things you can see, like your skin",
+        "Air, gold and your skin: all of them",
+        "None of them, particles are just an idea"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Liquids and gases are matter too. Water and air are made of particles just as gold is.",
+        "You cannot see air, but it is still made of particles. Seeing something is not what makes it matter.",
+        null,
+        "The particle model is a model, but it describes real particles. It explains and predicts how real matter behaves."
+      ],
+      "explain": "**Every** substance is made of particles: air, water, gold and your own skin. Being invisible (like air) does not stop something being made of particles."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In a **solid**, the particles are packed tightly together in a regular, repeating pattern. They cannot swap places; they can only *vibrate* on the spot. That is why solids keep a fixed shape."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "In a **liquid**, the particles are still touching, but the pattern has broken down. They slide and tumble past each other, which is why a liquid flows and takes the shape of its container while keeping the same volume."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ayaan pours 250 ml of milk from a tall glass into a wide bowl. What happens to the milk?",
+      "options": [
+        "Its volume changes, but its shape stays the same",
+        "Its shape changes to fit the bowl, but it is still 250 ml",
+        "Both its shape and its volume change",
+        "It keeps the shape of the glass inside the bowl"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It is the other way round. Liquid particles stay touching, so the volume cannot change.",
+        null,
+        "The particles in a liquid stay touching, so the milk still takes up the same space: 250 ml.",
+        "Only a solid keeps its own shape. Liquid particles slide past each other, so the milk flows."
+      ],
+      "explain": "Liquid particles slide past each other, so the milk **flows into the shape of the bowl**. They stay touching, so the **volume stays 250 ml**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "In a **gas**, the particles are far apart and zoom around at high speed in random directions, colliding with each other and with the walls of the container. A gas spreads out to fill *any* space it is given."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Heat the particles",
+      "instructions": "Start with a solid. Drag the slider to heat it up slowly, and watch how the particles move at each stage.",
+      "widget": {
+        "type": "states-of-matter",
+        "temperature": 15
+      },
+      "challenge": {
+        "scenario": "On a cold winter morning, the ghee in the kitchen jar is solid. Placed near the warm stove, it soon becomes runny enough to pour over hot rotis.",
+        "target": {
+          "phase": "liquid"
+        },
+        "ask": {
+          "prompt": "Heat the particles until the ghee could be poured. What are its particles doing now?",
+          "options": [
+            "Fixed in a regular pattern, only vibrating on the spot",
+            "Still touching, but sliding and tumbling past each other",
+            "Far apart, zooming around in random directions",
+            "Not moving at all"
+          ],
+          "answer": 1,
+          "perOptionFeedback": [
+            "That is the solid ghee from the cold morning. Keep heating until the label changes.",
+            null,
+            "That is a gas. Runny ghee still keeps its volume in the bowl, so its particles must still be touching.",
+            "Particles are always moving. Even in the solid they vibrate."
+          ]
+        },
+        "hints": [
+          "Drag the heat slider slowly up from the start and watch the label change from Solid to the next state.",
+          "Runny ghee flows and takes the shape of the bowl but keeps the same volume. What lets particles flow while staying close?"
+        ],
+        "explain": "Pourable ghee is a **liquid**. Its particles are still touching, so it keeps its volume, but the pattern has broken down and they slide past each other, so it flows.",
+        "hi": {
+          "scenario": "सर्दियों की एक ठंडी सुबह रसोई के डिब्बे में रखा घी जमा हुआ है। गर्म चूल्हे के पास रखने पर वह जल्दी ही इतना पतला हो जाता है कि गरम रोटियों पर डाला जा सके।",
+          "prompt": "कणों को तब तक गर्म कीजिए जब तक घी डालने लायक न हो जाए। अब उसके कण क्या कर रहे हैं?",
+          "options": [
+            "एक नियमित पैटर्न में जमे हैं, बस अपनी जगह पर काँप रहे हैं",
+            "अब भी एक-दूसरे को छू रहे हैं, पर एक-दूसरे के पास से फिसल और लुढ़क रहे हैं",
+            "दूर-दूर हैं और हर दिशा में तेज़ी से घूम रहे हैं",
+            "बिल्कुल नहीं हिल रहे"
+          ],
+          "hints": [
+            "हीट स्लाइडर को शुरुआत से धीरे-धीरे ऊपर खिसकाइए और देखिए कि लेबल Solid से अगली अवस्था में कब बदलता है।",
+            "पतला घी बहता है और कटोरी का आकार ले लेता है, पर उसका आयतन वही रहता है। कण पास-पास रहते हुए कैसे बह सकते हैं?"
+          ],
+          "explain": "डालने लायक घी एक **द्रव** है। उसके कण अब भी एक-दूसरे को छूते हैं, इसलिए आयतन वही रहता है, पर पैटर्न टूट गया है और कण एक-दूसरे के पास से फिसलते हैं, इसलिए वह बहता है।"
+        }
+      },
+      "question": {
+        "prompt": "Heat it all the way until it is a gas. Compared with the solid, what are the particles doing now?",
+        "options": [
+          "Still in rows, but each particle has grown bigger",
+          "Far apart and moving fast in random directions",
+          "Touching and sliding slowly past each other"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "Particles never grow. Heating changes how fast they move and how far apart they are, not their size.",
+          null,
+          "Touching and sliding is the liquid stage, in the middle of the slider. Keep heating."
+        ],
+        "explain": "In a gas the particles are **far apart** and **zoom around** in random directions, bumping into each other and the walls. That is why a gas spreads out to fill any space."
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Solid, liquid or gas?",
+      "instructions": "Tap each card into the state it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "solid",
+            "label": "Solid"
+          },
+          {
+            "id": "liquid",
+            "label": "Liquid"
+          },
+          {
+            "id": "gas",
+            "label": "Gas"
+          }
+        ],
+        "items": [
+          {
+            "text": "Particles vibrate on the spot in a regular pattern",
+            "group": "solid"
+          },
+          {
+            "text": "Keeps its own fixed shape",
+            "group": "solid"
+          },
+          {
+            "text": "A steel spoon",
+            "group": "solid"
+          },
+          {
+            "text": "Particles touch but slide and tumble past each other",
+            "group": "liquid"
+          },
+          {
+            "text": "Takes the shape of its container but keeps its volume",
+            "group": "liquid"
+          },
+          {
+            "text": "Mustard oil poured into a kadhai",
+            "group": "liquid"
+          },
+          {
+            "text": "Particles far apart, moving fast in random directions",
+            "group": "gas"
+          },
+          {
+            "text": "Spreads out to fill any space it is given",
+            "group": "gas"
+          },
+          {
+            "text": "The air inside a football",
+            "group": "gas"
+          }
+        ]
+      },
+      "explain": "**Solid:** fixed pattern, vibrating, fixed shape. **Liquid:** touching but sliding, so it flows but keeps its volume. **Gas:** far apart and fast, so it fills any space, like the air in a football."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Picture your school",
+      "body": "**Solid** = students standing in rows at assembly, swaying but staying put. **Liquid** = the crowd at the canteen, squeezing past each other but still close. **Gas** = the playground at break, everyone running everywhere."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Someone opens a bottle of perfume at the front of a classroom. Thirty seconds later, students at the back can smell it. Let us explain this with the particle model, step by step."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We want to explain the perfume smell with particles. What's the first step?",
+      "options": [
+        "A breeze carries the smell to the back of the room",
+        "Perfume particles escape from the liquid into the air",
+        "The perfume particles grow until they fill the room"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nobody fanned the air. The explanation has to come from what the particles do by themselves.",
+        null,
+        "Particles never grow. They have to travel instead."
+      ],
+      "reveal": "*Step 1:* perfume particles escape from the liquid into the air.",
+      "explain": "First the perfume particles must get into the air: some escape from the liquid. Only then can they travel across the room."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Perfume particles are now in the air. What's the next step?",
+      "options": [
+        "The air particles stay still while the perfume particles move",
+        "Every perfume particle flies in a straight line to the back of the room",
+        "Perfume and air particles keep moving randomly and bumping into each other"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Air particles are a gas, and gas particles are always zooming about. They do not stay still.",
+        "The particles keep colliding, so their paths zig-zag in random directions. That is why the smell takes some seconds to arrive.",
+        null
+      ],
+      "reveal": "*Step 2:* both the perfume particles and the air particles are moving randomly and constantly colliding.",
+      "explain": "All the particles, perfume and air, move **randomly** and **collide** all the time. That jostling is what slowly spreads the perfume out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Step 3:* over time, these random movements spread the perfume particles throughout the whole room. This spreading of particles from where they are crowded to where they are scarce is called **diffusion** — and notice that nobody had to fan the air to make it happen."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/particle-model/food-colouring-in-water.jpg",
+        "width": 960,
+        "height": 815,
+        "alt": "A student holds a clear plastic cup of water. Red and blue food colouring has just been dropped in and is spreading through the still water in curling streaks.",
+        "caption": "Food colouring dropped into still water. Nobody is stirring it, yet the colour is already spreading out.",
+        "credit": {
+          "title": "File:Dissolution of food coloring in water.jpg",
+          "author": "Gepsimos",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dissolution_of_food_coloring_in_water.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: the colour is spreading through still water. If nobody touches the cup, what will it look like after an hour?",
+      "options": [
+        "The colour will stay in streaks at the bottom",
+        "The colour will float up and stay in a layer at the top",
+        "The water will be evenly coloured all through",
+        "The water will turn clear, because the dye particles get used up"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The water and dye particles never stop moving, so the streaks cannot stay where they are.",
+        "There is no reason for the dye to collect in one place. Random movement spreads it everywhere.",
+        null,
+        "Particles are never used up. The dye particles are all still there, just spread out."
+      ],
+      "explain": "This is **diffusion** in a liquid. The water and dye particles keep moving randomly, so the dye spreads from where it is crowded to where it is scarce, until the colour is even all through."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Diffusion needs no push",
+      "body": "If your explanation needs a fan, a breeze, stirring or a current, it is not diffusion. Diffusion happens all by itself, because particles are always moving at random."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Steel railway tracks get slightly longer on a hot afternoon. What do you think happens to the steel particles?",
+      "options": [
+        "Each particle gets a little bigger",
+        "The particles vibrate more and push slightly further apart",
+        "New steel particles are made by the heat"
+      ],
+      "answer": 1,
+      "reveal": "The particles **vibrate more** and push **slightly further apart**. Each particle stays exactly the same size, and no new ones appear.",
+      "explain": "Read on: this is one of the most common mistakes in particle science."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "When a metal bar expands on a hot day, it is tempting to say *the particles get bigger*. They do not! The particles simply vibrate more vigorously and push slightly further apart — the particles themselves stay exactly the same size."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The same trap appears with melting: ice particles do not *melt* into something new. A water particle in ice, in liquid water and in steam is the **same particle** every time. Only the arrangement and movement change. Whenever you answer a particle question, check: have I accidentally given the particles the properties of the whole material?"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Meera draws an ice cube made of 30 particles. When it has all melted, her drawing of the water should have ___ particles.",
+      "accepted": [
+        "30",
+        "thirty"
+      ],
+      "explain": "Melting changes the **arrangement** and **movement** of the particles, not the particles themselves. All **30** are still there, now jumbled and sliding past each other."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "When water boils, its particles change into a different kind of particle called steam particles.",
+      "answer": false,
+      "why": "A water particle in ice, in liquid water and in steam is the same particle. Boiling only changes how far apart the particles are and how fast they move.",
+      "explain": "Steam is water as a gas. The particles are the same; only their arrangement and speed have changed."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "The particle test",
+      "body": "Read your answer back. Did you say a particle *melts*, *expands*, *gets hot* or *goes soft*? Those belong to the whole material. Particles only change their **speed** and their **spacing**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Hot air balloons rise because heating the air makes its particles move faster and spread out, so the air inside becomes less dense than the cooler air outside. Car tyres are pumped slightly softer in summer, because on hot roads the air particles inside speed up and push harder on the tyre walls."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/particle-model/hot-air-balloon.jpg",
+        "width": 960,
+        "height": 638,
+        "alt": "A yellow and green hot air balloon floats high above the tents and camels of the Pushkar fair in Rajasthan, with a hill in the hazy background. The burner glows orange under the balloon.",
+        "caption": "A hot air balloon over the Pushkar fair in Rajasthan. The glowing burner keeps heating the air inside.",
+        "credit": {
+          "title": "File:Hot Air Balloon Ride by Sky Waltz.jpg",
+          "author": "Meeta",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo: the burner heats the air inside the balloon. Why does the balloon rise?",
+      "options": [
+        "Heating makes each air particle lighter, so they float",
+        "The heated particles move faster and spread out, so the air inside is less dense than the cooler air outside",
+        "The burner's flame pushes the balloon upwards like a rocket",
+        "Heating creates extra air particles that lift the balloon"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Particles do not get lighter when heated. What changes is their speed and spacing.",
+        null,
+        "The burner points up into the balloon to heat the air, not down at the ground like a rocket.",
+        "Heating never creates particles. The same particles just spread out."
+      ],
+      "explain": "Hot air particles **move faster and spread out**, so the same space holds fewer of them. The hot air is **less dense** than the cool air outside, and the balloon floats up."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Even cooking uses the model: the smell of toast reaches you upstairs by diffusion, and a pressure cooker works by trapping fast-moving steam particles so they collide with the food more often. Once you know the model, you start seeing it everywhere."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Two cups hold the same amount of water: one hot, one cold. A drop of food colouring goes into each. Where does the colour spread out faster?",
+      "options": [
+        "In the cold water",
+        "In the hot water",
+        "At the same speed in both"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Cold water particles move more slowly, so they jostle the dye about more slowly too.",
+        null,
+        "Heating changes how fast the particles move, and faster particles spread the dye faster."
+      ],
+      "explain": "Heating makes particles **move faster**, so diffusion is faster in the **hot** water. It is the same reason the smell of fresh hot toast spreads so quickly."
+    }
+  ]
+}

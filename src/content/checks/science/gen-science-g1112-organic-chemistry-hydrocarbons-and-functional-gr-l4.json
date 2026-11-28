@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A covalent bond can break in two ways:\n- **Homolytic fission**: each atom keeps one electron → two **free radicals** (neutral, one unpaired electron). Shown with single-barbed 'fish-hook' arrows. Favoured by nonpolar bonds, UV/heat.\n- **Heterolytic fission**: one atom takes *both* electrons → a **cation** and an **anion**. Shown with a full double-barbed curly arrow."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The H–Br bond breaks so that bromine keeps **both** bonding electrons. What forms?",
+      "options": [
+        "Two free radicals, H• and Br•",
+        "H+ and Br−, by heterolytic fission",
+        "H− and Br+, by homolytic fission",
+        "H2 and Br2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Radicals form when each atom keeps one electron. Here bromine took both.",
+        null,
+        "If bromine keeps both electrons it becomes negative, not positive. And one atom taking both is heterolytic, not homolytic.",
+        "Breaking one H–Br bond gives two particles, not new molecules."
+      ],
+      "explain": "One atom taking **both** electrons is **heterolytic** fission. Bromine, now with an extra electron, becomes **Br−**, and hydrogen is left as **H+**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Homo = same, hetero = different",
+      "body": "**Homo**lytic: both atoms get the *same* share, one electron each, so radicals form. **Hetero**lytic: the shares are *different*, both electrons go to one atom, so ions form."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Reagents are classified by electron behaviour:\n- **Electrophile** ('electron-loving'): an electron-pair **acceptor**, e.g. `H+`, `Br+`, `NO2+`, carbocations.\n- **Nucleophile** ('nucleus-loving'): an electron-pair **donor**, e.g. `OH-`, `CN-`, `NH3`, water.\n\nReactive intermediates: **carbocations** (positive C), **carbanions** (negative C), and **free radicals**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Electrophile or nucleophile?",
+      "instructions": "Tap each species into its group. Ask: does it want an electron pair, or does it have one to give?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "e",
+            "label": "Electrophile (pair acceptor)"
+          },
+          {
+            "id": "n",
+            "label": "Nucleophile (pair donor)"
+          }
+        ],
+        "items": [
+          {
+            "text": "H+",
+            "group": "e"
+          },
+          {
+            "text": "NO2+",
+            "group": "e"
+          },
+          {
+            "text": "A carbocation, (CH3)3C+",
+            "group": "e"
+          },
+          {
+            "text": "OH−",
+            "group": "n"
+          },
+          {
+            "text": "CN−",
+            "group": "n"
+          },
+          {
+            "text": "NH3, with its lone pair",
+            "group": "n"
+          },
+          {
+            "text": "Cl− ion",
+            "group": "n"
+          },
+          {
+            "text": "H2O",
+            "group": "n"
+          }
+        ]
+      },
+      "explain": "Positive species with room for electrons, like **H+**, **NO2+** and **carbocations**, accept a pair: electrophiles. Species with a lone pair to share, like **OH−, CN−, Cl−, NH3 and water**, donate one: nucleophiles."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A carbanion, with its negative carbon, behaves as an electrophile.",
+      "answer": false,
+      "why": "A carbanion's carbon carries a spare electron pair, so it donates it: it is a nucleophile.",
+      "explain": "Negative and lone-pair-rich → **nucleophile**. Positive and electron-poor, like a carbocation → **electrophile**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A three-stage chain reaction, driven by UV light:\n\n**Initiation** (radicals created):\n`Cl2 →(hv) 2Cl•`\n\n**Propagation** (radicals consumed and regenerated — the chain):\n`Cl• + CH4 → •CH3 + HCl`\n`•CH3 + Cl2 → CH3Cl + Cl•`"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put these events in the chlorination of methane in order.",
+      "items": [
+        "UV light splits Cl2 into two Cl• radicals",
+        "Cl• takes an H from CH4, making HCl and •CH3",
+        "•CH3 takes a Cl from Cl2, making CH3Cl and a new Cl•",
+        "Two radicals meet and join, ending the chain"
+      ],
+      "explain": "**Initiation** makes radicals, the two **propagation** steps use one and make one, and **termination** removes them by joining two together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Termination** (radicals destroyed by combination):\n`Cl• + Cl• → Cl2`\n`•CH3 + Cl• → CH3Cl`\n`•CH3 + •CH3 → C2H6`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A little **ethane** is found among the products of chlorinating methane. Which step made it?",
+      "options": [
+        "Cl• + CH4 → •CH3 + HCl",
+        "Cl2 → 2Cl•",
+        "•CH3 + •CH3 → C2H6",
+        "•CH3 + Cl2 → CH3Cl + Cl•"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is a propagation step: it makes HCl, not ethane.",
+        "That is initiation: no carbon is involved at all.",
+        null,
+        "That propagation step makes chloromethane, not ethane."
+      ],
+      "explain": "Two methyl radicals meeting in a **termination** step join into **C2H6**. Finding ethane is good evidence that methyl radicals really exist."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Because each propagation step regenerates a chlorine radical, one photon can trigger many substitutions. Further substitution gives CH2Cl2, CHCl3 and CCl4, so a *mixture* results — a limitation of the method."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why can a single photon lead to thousands of CH3Cl molecules?",
+      "options": [
+        "Each photon splits thousands of Cl2 molecules",
+        "Each propagation step makes a new Cl• that carries the chain on",
+        "Termination steps make extra radicals",
+        "CH3Cl itself absorbs light and splits Cl2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A photon splits just one Cl2 molecule into two radicals.",
+        null,
+        "Termination destroys radicals; it never makes them.",
+        "The chain continues because of the propagation steps, not because the product absorbs light."
+      ],
+      "explain": "In the second propagation step •CH3 + Cl2 gives CH3Cl **and a new Cl•**, so the radical is never used up until a termination step."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Count the radicals",
+      "body": "Label each step by its radicals: **initiation** 0 → 2, **propagation** 1 → 1, **termination** 2 → 0. If a step has one radical on each side, it is propagation."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Ethane is brominated in UV light. Complete the propagation step: Br• + C2H6 → •C2H5 + ___",
+      "accepted": [
+        "hbr"
+      ],
+      "explain": "The bromine radical pulls off a hydrogen atom, so it becomes **HBr** and leaves an ethyl radical, •C2H5, just like Cl• and CH4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For an alkene + HX:\n1. The electron-rich pi bond attacks the electrophile `H+` (from H–X), forming a **carbocation** — the *rate-determining* step.\n2. The halide ion (nucleophile) attacks the carbocation → haloalkane."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l4/markovnikov.jpg",
+        "width": 467,
+        "height": 531,
+        "alt": "A black-and-white portrait photograph of an older man with a bald head, a large white beard and a dark buttoned jacket.",
+        "caption": "Vladimir Markovnikov, the Russian chemist who described this pattern of addition in 1870, long before anyone knew about carbocations.",
+        "credit": {
+          "title": "File:VladimirMarkovnikov.jpg",
+          "author": "William A. Tilden (1842–1926)",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VladimirMarkovnikov.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Markovnikov selectivity** is a consequence of carbocation stability: the H adds so as to generate the **more stable** (more substituted) carbocation. Stability order:\n`3° > 2° > 1° > methyl`\nexplained by:\n- **+I (inductive) effect**: alkyl groups push electron density toward the positive carbon.\n- **Hyperconjugation**: overlap of adjacent C–H sigma bonds with the empty p-orbital delocalises the charge (more alkyl groups → more hyperconjugative structures)."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "X-VCk3WrGlM",
+        "end": 480,
+        "title": "Markovnikov's rule and carbocations | Alkenes and Alkynes | Organic chemistry | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 549,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "X-VCk3WrGlM",
+          "title": "Markovnikov's rule and carbocations | Alkenes and Alkynes | Organic chemistry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the two ways HBr could add to an alkene, and why the route through the secondary carbocation wins over the primary one."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "As in the video, H+ adds to propene, CH3-CH=CH2. If the H goes to the end CH2 carbon, which carbocation forms?",
+      "options": [
+        "A secondary carbocation, CH3-CH+-CH3",
+        "A primary carbocation, CH3-CH2-CH2+",
+        "A tertiary carbocation",
+        "A methyl cation, CH3+"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is what forms if the H goes to the middle carbon instead, and it is the less stable choice.",
+        "The positive carbon here is joined to only two other carbons, not three.",
+        "A methyl cation has no carbon neighbours at all."
+      ],
+      "explain": "The positive charge lands on the middle carbon, joined to **two** carbons: a **secondary (2°)** carbocation. It is more stable than the primary one, so this route wins, and Br− then joins the middle carbon."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put these carbocations in order, most stable first.",
+      "items": [
+        "(CH3)2C+–CH2CH3 (tertiary)",
+        "CH3CH2CH+–CH3 (secondary)",
+        "CH3CH2CH2+ (primary)",
+        "CH3+ (methyl)"
+      ],
+      "explain": "The more alkyl groups on the positive carbon, the more **+I** electron push and the more **hyperconjugation**, so the more stable: **3° > 2° > 1° > methyl**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Draw both, keep the better one",
+      "body": "To predict the product, draw both possible carbocations. Keep the one whose + carbon has **more carbons** attached. The halide joins that carbon."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Peroxide effect**: with HBr and peroxides the mechanism switches to radicals; Br• adds first to give the more stable radical → *anti*-Markovnikov product."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "2-methylpropene, (CH3)2C=CH2, reacts with HBr **in the presence of peroxides**. What is the main product?",
+      "options": [
+        "2-bromo-2-methylpropane",
+        "1-bromo-2-methylpropane",
+        "2-methylpropane",
+        "1,2-dibromo-2-methylpropane"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the Markovnikov product, which forms without peroxides.",
+        null,
+        "That would need H2, not HBr.",
+        "One HBr adds only one Br atom."
+      ],
+      "explain": "With peroxides, **Br•** adds first, to the =CH2 end, leaving the more stable tertiary radical. H then joins that carbon, so the Br ends on C1: **1-bromo-2-methylpropane**, the anti-Markovnikov product."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- A **double-barbed** curly arrow shows movement of an *electron pair* (heterolytic/ionic steps). A **single-barbed** fish-hook shows movement of a *single electron* (radical steps). Mixing them up loses marks in every board's mechanism questions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which arrows show Cl2 splitting into two Cl• radicals?",
+      "options": [
+        "One double-barbed curly arrow towards one Cl",
+        "Two single-barbed fish-hook arrows, one to each Cl",
+        "A straight arrow with hv written above it, and no curly arrows",
+        "Two double-barbed arrows, one to each Cl"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A double-barbed arrow moves a pair of electrons to one atom: that would make ions.",
+        null,
+        "The equation arrow is fine, but the question asks how the electrons move.",
+        "A double-barbed arrow always moves two electrons. Each Cl gets only one."
+      ],
+      "explain": "Homolytic fission sends **one electron** to each atom, so it is drawn with **two fish-hook arrows**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Do not memorise Markovnikov as merely 'H to the carbon with more H'. That is only the *outcome*; the *reason* is that the more substituted carbocation is more stable. Examiners increasingly ask 'why', and IB/A-Level mark schemes require the carbocation-stability justification.\n- The rate-determining step of electrophilic addition is formation of the carbocation, so anything stabilising that intermediate speeds the reaction."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A group that stabilises the carbocation makes electrophilic addition go faster.",
+      "answer": true,
+      "why": "Carbocation formation is the rate-determining step, so making that intermediate easier to form speeds up the whole reaction.",
+      "explain": "That is why 2-methylpropene, which can form a tertiary carbocation, adds HBr faster than ethene, which can only form a primary one."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An exam asks: *why* does HBr + propene give mainly 2-bromopropane? Which answer earns the mark?",
+      "options": [
+        "Because H goes to the carbon with more H",
+        "Because Br is bigger than H",
+        "Because H+ adds to make the more stable secondary carbocation",
+        "Because the reaction uses radicals"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the outcome of Markovnikov's rule, not the reason for it.",
+        "Size has nothing to do with it: the deciding factor is the intermediate.",
+        null,
+        "Without peroxides the mechanism is ionic, not radical."
+      ],
+      "explain": "The **reason** is carbocation stability: the H+ adds so that the **more stable (secondary)** carbocation forms, and Br− then joins that carbon."
+    }
+  ]
+}

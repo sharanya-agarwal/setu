@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "There is a popular myth that great artworks arrive in a lightning bolt of inspiration. The truth is less magical and far more useful: professionals **develop** ideas — gathering influences, sketching options, testing versions, and improving step by step. The first idea is a first draft, and treating it that way takes the pressure off completely."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Rohan's very first sketch for his Diwali card should become the finished card, because real artists get their best idea in one flash.",
+      "answer": false,
+      "why": "That is the lightning-bolt myth. A first idea is a first draft: professionals gather influences, try options and improve step by step before anything is final.",
+      "explain": "Treat the first sketch as **draft 1**. Rohan's best card is more likely to be found by sketching more options and improving them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "When teachers look at how you **develop** an idea, they reward exactly this: showing how your idea grew and changed, not just presenting a polished final piece. This lesson gives you the three core tools of development — **mood boards**, **thumbnails** and **iteration** — plus the habit that ties them together: keeping a record."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ananya hands in a beautiful final painting of a banyan tree, but nothing else. To show how her idea developed, what is missing?",
+      "options": [
+        "A bigger frame for the painting",
+        "A second, even more polished painting",
+        "A record of how her idea grew and changed on the way",
+        "A longer title"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A frame changes how the work is shown, not how the idea developed. Development is about the journey.",
+        "More polish still shows only the end. Development means showing how the idea grew and changed.",
+        null,
+        "A title says nothing about how the idea developed. Development needs the journey, recorded."
+      ],
+      "explain": "Development means **showing how the idea grew and changed**. Without mood boards, thumbnails or versions on record, there is no development for anyone to see, however good the final painting is."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Write \"Draft 1\" on it",
+      "body": "When an idea arrives, label it **Draft 1** in the corner of the page. The number tells you, and anyone marking your work, that more versions are on the way. Pressure off, journey on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **mood board** is a collage of gathered material — images, colours, textures, patterns, materials, even words — that captures the *feeling* you want your project to have. Making one comes first, before any final decisions, because it sets your palette and direction while everything is still cheap to change."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Meera is starting a poster for her school's monsoon festival. What should she make first?",
+      "options": [
+        "The final poster, in paint",
+        "A mood board of rain photos, colours, textures and words",
+        "A frame to display the poster in",
+        "A list of everyone who will see the poster"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Starting with the final piece means making big decisions before she knows the feeling she wants. That is the expensive way to change course.",
+        null,
+        "Display comes at the very end. First she needs a direction for the poster itself.",
+        "Knowing the audience helps, but it doesn't set the palette or feeling. A collage of gathered material does."
+      ],
+      "explain": "A **mood board** comes first: gathering rain photos, colours and textures sets Meera's palette and direction while everything is still cheap to change."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A mood board is not copying; it is collecting influences and noticing what they share. If every image you pinned is moody, blue and rain-soaked, you have just learned something important about the artwork you actually want to make. Film directors, fashion houses and game studios all start projects exactly this way."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kabir's mood board for a festival painting has 12 pictures. Nine of them are full of bright pinks, yellows and oranges from Holi. What has his mood board just told him?",
+      "options": [
+        "He should copy the best of the nine pictures exactly",
+        "He collected too many pictures and should start again",
+        "His painting wants a warm, bright, joyful palette",
+        "Mood boards can't tell you anything about your own artwork"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A mood board is for collecting influences, not copying. The useful part is noticing what the pictures share.",
+        "Twelve pictures is fine. What matters is what they have in common, and here most of them agree.",
+        null,
+        "They can: when most of your pictures share a feeling, that is a clue about the artwork you want to make."
+      ],
+      "explain": "Noticing what the pictures **share** is the point. Nine bright, warm Holi images tell Kabir the feeling and palette his painting is reaching for."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Collect, don't copy",
+      "body": "A mood board is a clue hunt, not a shopping list. Under your board, write three words for what the pictures **share**, like *misty, blue, quiet*. Your artwork follows those three words, not any one picture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Thumbnails** are tiny, fast, rough sketches — postage-stamp size, thirty seconds to two minutes each. Their job is to explore compositions and ideas in *quantity*: where the horizon sits, where the figure stands, what fills the foreground. They are meant to look scruffy; a beautiful thumbnail is usually a thumbnail that took too long."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these is a good thumbnail for a painting of a boat on the Ganga?",
+      "options": [
+        "A carefully shaded A4 drawing of the boat that took an hour",
+        "A sketch the size of a stamp, done in one minute, trying the boat low on the left",
+        "A photo of the finished painting",
+        "A neat tracing of someone else's river painting"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "An hour of shading is far too long for a thumbnail. Thumbnails take thirty seconds to two minutes and are meant to look scruffy.",
+        null,
+        "A thumbnail comes before the painting. It is for exploring where things could go.",
+        "Tracing copies someone else's composition. A thumbnail explores your own options, quickly."
+      ],
+      "explain": "Tiny, fast and rough: a stamp-sized, one-minute sketch testing **where the boat sits** is exactly a thumbnail. Make ten of those, and you can compare."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/developing-ideas/leonardo-cat-studies.jpg",
+        "width": 500,
+        "height": 654,
+        "alt": "A sheet of quick brown-ink sketches by Leonardo da Vinci: a mother holding a baby, the baby hugging a cat drawn again and again in different poses, and a woman's face in profile, all scattered over one page.",
+        "caption": "Leonardo da Vinci tried the same idea, a mother, a baby and a cat, again and again on one sheet before choosing a pose.",
+        "credit": {
+          "title": "File:Leonardo da Vinci - 1860,0616.98, Two studies of the Virgin and Child with a cat and three studies of the Child with a cat.jpg",
+          "author": "Leonardo da Vinci",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_1860%2C0616.98%2C_Two_studies_of_the_Virgin_and_Child_with_a_cat_and_three_studies_of_the_Child_with_a_cat.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: Leonardo drew the baby and the cat several times on one page, quickly and roughly. Why work like this?",
+      "options": [
+        "He couldn't afford more paper, so he crammed drawings together",
+        "To compare different poses side by side before committing to one",
+        "Each sketch was meant to be sold as a finished artwork",
+        "Rough drawing was the only style he knew"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The page is full because he was trying lots of options, not saving paper. Seeing them together is the useful part.",
+        null,
+        "These are quick, scruffy studies, not finished works. Their job was to explore.",
+        "Leonardo could draw in great detail. Here he chose to be quick, because speed lets you try many ideas."
+      ],
+      "explain": "Quick, rough versions let an artist **compare options side by side** before spending hours on one. Even Leonardo worked this way, more than 500 years ago."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Ten rough thumbnails teach you more than one polished drawing, because they let you **compare options** side by side before committing hours to any of them. Professional illustrators may thumbnail thirty compositions for a single book cover — then choose the strongest three to develop further."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Boxes first, then a timer",
+      "body": "Draw six small boxes the same shape as your final paper. Set a two-minute timer for each box and stop when it rings. The boxes keep thumbnails tiny, and the timer stops you polishing."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "M21jHWxdI2w",
+        "duration": 255,
+        "title": "Making a TED-Ed Lesson: Creative process",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "M21jHWxdI2w",
+          "title": "Making a TED-Ed Lesson: Creative process",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how one animation grows in stages: a first draft, then a storyboard of rough sketches, then the final drawing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, the animation goes from a first draft, to a **storyboard**, to the final drawing. A storyboard is a row of small, quick sketches planning each scene. Which tool from this lesson is it most like?",
+      "options": [
+        "A mood board",
+        "Thumbnails",
+        "The finished artwork",
+        "A gallery label"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A mood board collects other people's images and colours to set a feeling. A storyboard is the artist's own rough sketches.",
+        null,
+        "A storyboard comes before the final drawing. It plans the scenes roughly so they can be changed cheaply.",
+        "A label sits beside a finished work. A storyboard is part of making it."
+      ],
+      "explain": "Small, quick, rough sketches that plan compositions are **thumbnails**. A storyboard is a set of them, one per scene, so the team can compare and change ideas before the slow drawing starts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Iteration** means making a version, evaluating it, then making a better one — around and around. Watch it work on a school-event poster. *Version 1*: all the effort went into fancy lettering, but from across a room the poster is unreadable."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Version 1 can't be read from across the room. What's the next step?",
+      "options": [
+        "Add even more fancy lettering",
+        "Make the headline huge and bold",
+        "Give up and choose a different event"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "More decoration makes the reading problem worse. The evaluation said: unreadable, so fix readability.",
+        null,
+        "Iteration keeps the project and improves it. The problem is the lettering, not the event."
+      ],
+      "reveal": "*Version 2*: a huge bold headline fixes the readability — but now the red text on an orange background barely shows.",
+      "explain": "Evaluate, then fix what failed: a **huge bold headline** solves readability. And making version 2 reveals the next problem, which nobody had noticed before."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Version 2 is readable, but red text on an orange background barely shows. What's the next step?",
+      "options": [
+        "Change the colours so the text and background contrast strongly",
+        "Make the headline even bigger",
+        "Go back to version 1"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Size is already fixed. The new problem is colour: red and orange are too alike to stand apart.",
+        "Version 1 was unreadable. Iteration keeps what worked (the big headline) and changes what didn't (the colours)."
+      ],
+      "reveal": "*Version 3*: swapping to a complementary scheme, orange on deep blue, makes the whole design snap into focus.",
+      "explain": "Keep the big headline, change the colours: **complementary** orange and deep blue sit opposite each other on the colour wheel, so the text stands out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Each version keeps what worked and changes what did not. Nobody could have planned version 3 from the start — it was *discovered* by making versions 1 and 2. That is the quiet power of iteration: the work teaches you what it needs."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Ishaan is designing a clay diya for a craft fair. Put one loop of iteration in order.",
+      "items": [
+        "Make version 1 of the diya",
+        "Evaluate it: the base wobbles, but the petal rim looks great",
+        "Keep the petal rim and make the base wider",
+        "Make version 2 and evaluate it again"
+      ],
+      "explain": "**Make → evaluate → keep what worked, change what didn't → make again.** Version 2 keeps the good rim and fixes the wobbly base, and then the loop goes round once more."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Keep, change, repeat",
+      "body": "After every version, ask two questions: **What do I keep?** and **What do I change?** Answer both, then make the next version. Three words to remember the whole loop: *keep, change, repeat*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Keep a **process journal** and date every page: glue in your thumbnails, tape in mood-board clippings, and add **annotations** — short written notes explaining what you tried and why. *Moved the figure off-centre — felt more dramatic* is one line, and it is worth marks."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Read Leonardo's working page",
+      "instructions": "This red-chalk sketch is Leonardo da Vinci's early plan for his wall painting The Last Supper. Put each label on the part of the sketch it describes.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/developing-ideas/last-supper-study.jpg",
+          "width": 960,
+          "height": 641,
+          "alt": "A red chalk sketch by Leonardo da Vinci: a row of men seated behind a long table, small handwritten words above their heads, one man sitting alone on the near side of the table at the left, and a second row of separate figure studies below.",
+          "caption": "Leonardo's early study for The Last Supper, with names written above the figures.",
+          "credit": {
+            "title": "File:Leonardo da vinci, Study for the Last Supper.jpg",
+            "author": "Leonardo da Vinci",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci%2C_Study_for_the_Last_Supper.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 63,
+            "y": 5,
+            "label": "A handwritten note naming a figure"
+          },
+          {
+            "x": 17,
+            "y": 48,
+            "label": "A figure sitting alone on the near side of the table"
+          },
+          {
+            "x": 55,
+            "y": 43,
+            "label": "The long table"
+          },
+          {
+            "x": 66,
+            "y": 76,
+            "label": "More figures tried out separately"
+          }
+        ],
+        "distractors": [
+          "The finished, painted version"
+        ]
+      },
+      "explain": "The tiny words above the heads are Leonardo's **annotations**, naming who is who. This is a working page, not the finished painting: in the final wall painting in Milan, he moved everyone to the far side of the table. The sketch kept a record of an idea he later changed."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Zara glues a thumbnail of her street-food painting into her journal. Which annotation is most useful beside it?",
+      "options": [
+        "Page 6",
+        "Nice!",
+        "Moved the chaat stall to the right so the steam leads your eye to the seller",
+        "Used a 2B pencil"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A page number organises the journal, but it says nothing about what she tried or why.",
+        "A feeling, not a reason. A useful annotation says what was tried and why.",
+        null,
+        "That names a material, but gives no reason. Add *why* and it becomes evidence of thinking."
+      ],
+      "explain": "A strong annotation says **what she tried and why**: moved the stall, so the steam leads the eye. One line like that turns a sketch into evidence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "When your art is assessed, your development counts, so the 'messy' pages are not embarrassing — they are **evidence**. A bin full of discarded sketches and a journal that explains them shows exactly the kind of thinking a teacher wants to see."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Sana tears out her rejected sketches so her journal looks neat. This makes her development easier to assess.",
+      "answer": false,
+      "why": "The rejected sketches are the evidence. Without them, nobody can see the options she tried or why she changed course.",
+      "explain": "Keep every scrap and explain it: **messy pages are evidence**, and that is exactly what a teacher wants to see."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Which tool is it?",
+      "instructions": "Each item comes from a student's project about a rainy city. Tap each one into the tool it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mood",
+            "label": "Mood board"
+          },
+          {
+            "id": "thumb",
+            "label": "Thumbnails"
+          },
+          {
+            "id": "journal",
+            "label": "Process journal notes"
+          }
+        ],
+        "items": [
+          {
+            "text": "Photos of rain-soaked Mumbai streets pinned together",
+            "group": "mood"
+          },
+          {
+            "text": "A strip of shiny fabric with a texture like wet roads",
+            "group": "mood"
+          },
+          {
+            "text": "Six stamp-sized sketches trying different horizon heights",
+            "group": "thumb"
+          },
+          {
+            "text": "A one-minute sketch with the umbrella on the far left",
+            "group": "thumb"
+          },
+          {
+            "text": "\"12 March: blue felt too cold, tried grey-green instead\"",
+            "group": "journal"
+          },
+          {
+            "text": "A rejected sketch glued in, with \"too crowded\" written beside it",
+            "group": "journal"
+          }
+        ]
+      },
+      "explain": "Collected images and textures that set the feeling are the **mood board**. Tiny, fast composition tries are **thumbnails**. Dated notes explaining what was tried and why, even beside rejected sketches, belong in the **process journal**."
+    }
+  ]
+}

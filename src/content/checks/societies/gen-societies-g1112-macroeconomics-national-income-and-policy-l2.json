@@ -1,0 +1,526 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Inflation** is a *sustained rise in the general price level*, which lowers the **purchasing power** of money. Related ideas:\n- **Deflation** — a sustained *fall* in the price level (a negative inflation rate).\n- **Disinflation** — a *fall in the inflation rate* while it stays positive (prices still rise, but more slowly).\n- **Hyperinflation** — extremely rapid, out-of-control inflation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "India's inflation rate falls from 7% one year to 4% the next. Which word describes this?",
+      "options": [
+        "Deflation",
+        "Hyperinflation",
+        "Disinflation"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Deflation means prices are actually *falling*. At 4% inflation, prices are still rising.",
+        "Hyperinflation is extremely rapid inflation, nothing like 4%.",
+        null
+      ],
+      "explain": "The inflation **rate** fell but stayed positive, so prices still rise, only more slowly. That is **disinflation**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l2/zimbabwe-100-trillion.jpg",
+        "width": 500,
+        "height": 248,
+        "alt": "A blue Zimbabwean banknote reading One Hundred Trillion Dollars, with the number 100 000 000 000 000 printed in each corner and a picture of balancing rocks.",
+        "caption": "A Zimbabwean 100 trillion dollar note, dated 2008. Prices there rose so fast that even notes this large bought very little.",
+        "credit": {
+          "title": "File:Zimbabwe $100 trillion 2009 Obverse.jpg",
+          "author": "Reserve Bank of Zimbabwe",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zimbabwe_%24100_trillion_2009_Obverse.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Why would a central bank ever need a note worth 100 trillion dollars?",
+      "options": [
+        "The country had become extremely rich",
+        "Prices were falling every month",
+        "Prices had risen so fast that money had lost almost all its purchasing power"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Huge notes are a sign of money losing value, not of people becoming richer.",
+        "Falling prices (deflation) would make *smaller* notes enough, not bigger ones.",
+        null
+      ],
+      "explain": "This is **hyperinflation**: extremely rapid, out-of-control inflation. Each dollar bought so little that ordinary shopping needed trillions of them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Inflation is measured with a **price index** that tracks the cost of a fixed *basket* of goods:\n`Price index = (cost of basket in current year / cost of basket in base year) × 100`.\n- The **Consumer Price Index (CPI)** tracks retail prices faced by households. India also publishes the **Wholesale Price Index (WPI)**; the US and UK headline the CPI/RPI.\n- The **inflation rate** between two years = the percentage change in the index:\n`inflation rate = ((index₂ − index₁) / index₁) × 100`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A family's basket of groceries cost ₹4,000 in the base year and costs ₹4,600 this year. The price index for this year is ___",
+      "accepted": [
+        "115"
+      ],
+      "explain": "Price index = (4,600 / 4,000) × 100 = **115**. On average, the basket costs 15% more than in the base year."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Two distinct causes:\n- **Demand-pull inflation** — aggregate demand grows faster than the economy's capacity to supply, so 'too much money chases too few goods'. Prices are *pulled* up.\n- **Cost-push inflation** — rising costs of production (wages, imported raw materials, oil) *push* prices up even when demand is unchanged; it can cause **stagflation** (rising prices with rising unemployment)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Pulled or pushed?",
+      "instructions": "Tap each cause of rising prices into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "pull",
+            "label": "Demand-pull"
+          },
+          {
+            "id": "push",
+            "label": "Cost-push"
+          }
+        ],
+        "items": [
+          {
+            "text": "Festival shoppers with bonus money crowd markets that can't produce more",
+            "group": "pull"
+          },
+          {
+            "text": "Cheap loans spark a buying spree for cars and homes",
+            "group": "pull"
+          },
+          {
+            "text": "Big government cash handouts while factories already run at full capacity",
+            "group": "pull"
+          },
+          {
+            "text": "A jump in global crude oil prices",
+            "group": "push"
+          },
+          {
+            "text": "Wages rise across the economy faster than output",
+            "group": "push"
+          },
+          {
+            "text": "Imported raw materials get dearer for factories",
+            "group": "push"
+          }
+        ]
+      },
+      "explain": "**Demand-pull:** spending grows faster than the economy can supply, so too much money chases too few goods. **Cost-push:** production costs (oil, wages, imported inputs) rise, so firms raise prices even when demand hasn't changed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l2/petrol-pump.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "An Indian Oil petrol station in Hyderabad at dusk, with its orange and blue canopy, fuel pumps and motorbikes on the road beside it.",
+        "caption": "A petrol station in Hyderabad. Fuel is an input for almost everything that is grown, made or moved.",
+        "credit": {
+          "title": "File:Indian Oil Petrol Pump at Chanchalguda jail.jpg",
+          "author": "HyderabadEditor",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Oil_Petrol_Pump_at_Chanchalguda_jail.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. Diesel prices jump 20%. Trucks bringing vegetables into the city cost more to run, and vegetable prices rise, even though families are not buying more vegetables. What kind of inflation is this?",
+      "options": [
+        "Cost-push inflation",
+        "Demand-pull inflation",
+        "Deflation"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Demand-pull needs buyers to be spending more. Here demand has not changed; costs have.",
+        "Prices are rising, not falling."
+      ],
+      "explain": "A higher cost of production (fuel) **pushes** prices up with demand unchanged: **cost-push inflation**. If it also slows output and raises unemployment, it can cause **stagflation**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Buyers pull, costs push",
+      "body": "Picture a cart. **Buyers pull** prices up from the front when they want more than can be made. **Costs push** prices up from behind when it gets dearer to make things. Ask: did spending change, or did costs change?"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "T8-85cZRI9o",
+        "start": 0,
+        "end": 380,
+        "duration": 625,
+        "title": "Inflation and Bubbles and Tulips: Crash Course Economics #7",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "T8-85cZRI9o",
+          "title": "Inflation and Bubbles and Tulips: Crash Course Economics #7",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "what purchasing power means, how the Consumer Price Index tracks a basket of goods, and the difference between demand-pull and cost-push inflation (the clip stops before the part on bubbles)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video describes a \"supply shock\" that raises the cost of making goods, so producers charge more. Which kind of inflation does that cause?",
+      "options": [
+        "Demand-pull inflation",
+        "Disinflation",
+        "Cost-push inflation",
+        "Hyperinflation"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Demand-pull starts with buyers spending more, not with costs rising.",
+        "Disinflation is a slowdown in the inflation rate, not a cause of it.",
+        null,
+        "Hyperinflation describes how fast prices rise, not why a supply shock raises them."
+      ],
+      "explain": "Rising costs of production **push** prices up even when demand is unchanged: **cost-push inflation**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(1) Building a CPI.** A simplified consumer basket cost **₹2,500** in the base year and **₹2,750** this year."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The basket cost ₹2,500 in the base year and ₹2,750 this year. What's the next step?",
+      "options": [
+        "CPI = 2,750 − 2,500 = 250",
+        "CPI = (2,750 / 2,500) × 100",
+        "CPI = (2,500 / 2,750) × 100"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A price index is a ratio scaled to 100, not a difference in rupees.",
+        null,
+        "That puts the years the wrong way round. The current year goes on top, the base year underneath."
+      ],
+      "reveal": "`CPI = (2750 / 2500) × 100 = `**`110`**.\nPrices are on average 10% higher than the base year.",
+      "explain": "Current-year cost over base-year cost, times 100: (2,750 / 2,500) × 100 = **110**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(2) Inflation rate from an index.** The CPI rises from **120** in 2023 to **132** in 2024."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The CPI rises from 120 to 132. What's the next step?",
+      "options": [
+        "Inflation = 132 − 120 = 12%",
+        "Inflation = ((132 − 120) / 132) × 100",
+        "Inflation = ((132 − 120) / 120) × 100"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "12 is the rise in index *points*. The rate is that rise as a percentage of the starting index.",
+        "Divide by the *starting* value (120), not the new one.",
+        null
+      ],
+      "reveal": "`inflation rate = ((132 − 120) / 120) × 100 = (12 / 120) × 100 = `**`10%`**.",
+      "explain": "Percentage change = rise ÷ starting value × 100 = (12 / 120) × 100 = **10%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**(3) Real vs nominal interest — who really gains?** Inflation transfers wealth. Use the *Fisher approximation*:\n`real interest rate ≈ nominal interest rate − inflation rate`.\nA saver earns a **nominal** 9% while inflation is 5%:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The nominal rate is 9% and inflation is 5%. What's the next step?",
+      "options": [
+        "Real rate ≈ 9 − 5",
+        "Real rate ≈ 9 + 5",
+        "Real rate ≈ 9 ÷ 5"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Inflation eats into the return, so it is taken away, not added.",
+        "The Fisher approximation subtracts; it doesn't divide."
+      ],
+      "reveal": "`real rate ≈ 9 − 5 = `**`4%`**.",
+      "explain": "Real interest rate ≈ nominal rate − inflation rate = 9 − 5 = **4%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "If inflation had been 9%, the real return would be **0%** — the saver's money grows but buys no more. This is why *unexpected inflation* hurts **lenders and fixed-income earners** (pensioners, bondholders) and benefits **borrowers**, whose debts are repaid in cheaper money. It also imposes **menu costs** (re-pricing) and **shoe-leather costs** (managing cash), and erodes international competitiveness."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "What does 9% really earn?",
+      "instructions": "A deposit pays a nominal 9%. Drag inflation up and watch the real return shrink.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Inflation (%)",
+          "min": 0,
+          "max": 9,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "Nominal rate",
+            "per": 0,
+            "plus": 9
+          },
+          {
+            "label": "Real rate",
+            "per": -1,
+            "plus": 9
+          }
+        ],
+        "unit": "%",
+        "readout": "Inflation {x}%: the deposit pays {0}%, but the money really grows by only about {1}%."
+      },
+      "challenge": {
+        "scenario": "A retired teacher keeps her savings in a fixed deposit paying a nominal 9%. To keep up with her plans, she needs the money to grow by at least 3% in real terms.",
+        "target": {
+          "x": 6
+        },
+        "ask": {
+          "prompt": "Use the slider to find where the real rate falls to 3%. What is the highest inflation rate she can cope with?",
+          "answer": 6,
+          "unit": "%",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag inflation up and watch the Real rate bar. Stop when it shows 3%.",
+          "Real rate ≈ nominal rate − inflation, so 3 = 9 − inflation. Any inflation above that pushes her real return below 3%."
+        ],
+        "explain": "Real rate ≈ 9 − inflation, so 9 − inflation = 3 gives inflation = **6%**. Above 6% her real return drops below 3%: fixed-income savers are the ones inflation hurts.",
+        "hi": {
+          "scenario": "एक सेवानिवृत्त शिक्षिका अपनी बचत 9% नाममात्र ब्याज वाली सावधि जमा (FD) में रखती हैं। अपनी योजनाएँ पूरी करने के लिए उन्हें पैसे की वास्तविक बढ़त कम से कम 3% चाहिए।",
+          "prompt": "स्लाइडर से ढूँढिए कि वास्तविक दर कहाँ 3% पर आती है। वे ज़्यादा से ज़्यादा कितनी मुद्रास्फीति सह सकती हैं?",
+          "unit": "%",
+          "hints": [
+            "मुद्रास्फीति बढ़ाइए और Real rate वाली पट्टी देखिए। जब वह 3% दिखाए, तब रुकिए।",
+            "वास्तविक दर ≈ नाममात्र दर − मुद्रास्फीति, तो 3 = 9 − मुद्रास्फीति। इससे ज़्यादा मुद्रास्फीति उनकी वास्तविक बढ़त को 3% से नीचे ले जाएगी।"
+          ],
+          "explain": "वास्तविक दर ≈ 9 − मुद्रास्फीति, तो 9 − मुद्रास्फीति = 3 से मुद्रास्फीति = **6%** मिलती है। 6% से ऊपर उनकी वास्तविक बढ़त 3% से नीचे गिर जाती है: मुद्रास्फीति की मार तय आय वाले बचतकर्ताओं पर पड़ती है।"
+        }
+      },
+      "question": {
+        "prompt": "A bank pays 7% on a fixed deposit, but inflation turns out to be 8%. What is the real interest rate, roughly?",
+        "options": [
+          "1%",
+          "15%",
+          "−1%",
+          "7%"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "That is 8 − 7, the wrong way round. Start from the nominal rate and take away inflation.",
+          "Inflation is subtracted from the nominal rate, not added.",
+          null,
+          "7% is the nominal rate, the number on the bank slip. Take away inflation to see what it really buys."
+        ],
+        "explain": "Real rate ≈ 7 − 8 = **−1%**. The saver's money grows, but it buys less than before. Unexpected inflation like this hurts lenders and fixed-income earners and helps borrowers."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "The slip says nominal",
+      "body": "The rate printed on a bank slip is **nominal**. Before deciding whether a saver gained, take away inflation. A big-looking rate in a year of high inflation can leave the saver no better off, or worse off."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The **labour force** = everyone of working age who is *willing and able to work* = the **employed + the unemployed**. People not seeking work (students, retirees, homemakers) are *outside* the labour force.\n- **Unemployment rate** = (unemployed / labour force) × 100.\n- **Labour force participation rate** = (labour force / working-age population) × 100.\nBecause the unemployed must be *actively seeking* work, **discouraged workers** who give up drop out of the labour force and can make the unemployment rate understate the problem."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A state has a labour force of 250 lakh people, of whom 20 lakh are unemployed. The unemployment rate is ___%",
+      "accepted": [
+        "8",
+        "8%"
+      ],
+      "explain": "Unemployment rate = (20 / 250) × 100 = **8%**. The bottom number is the labour force, not the whole population."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "After months of rejections, Ravi stops looking for work. The unemployment rate goes down, even though he still has no job.",
+      "answer": true,
+      "why": "Ravi is now a discouraged worker. He is no longer actively seeking work, so he drops out of the labour force and stops being counted as unemployed.",
+      "explain": "This is why discouraged workers can make the unemployment rate **understate** the problem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Four types of unemployment:\n- **Frictional** — short-term, between jobs or entering the workforce; always some exists as people search.\n- **Structural** — a *mismatch* between workers' skills/location and available jobs (e.g. automation makes assembly-line skills obsolete); tends to be long-term.\n- **Cyclical (demand-deficient)** — caused by a downturn in the business cycle when aggregate demand falls; it rises in recessions and disappears in booms.\n- **Seasonal** — regular, predictable variation (agriculture, tourism, festival retail)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Which kind of unemployment?",
+      "instructions": "Tap each person into the type of unemployment that fits.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "structural",
+            "label": "Structural"
+          },
+          {
+            "id": "cyclical",
+            "label": "Cyclical"
+          },
+          {
+            "id": "seasonal",
+            "label": "Seasonal"
+          }
+        ],
+        "items": [
+          {
+            "text": "A typist whose job disappears as offices switch to software",
+            "group": "structural"
+          },
+          {
+            "text": "A coal miner whose mine closes as the country moves to solar power",
+            "group": "structural"
+          },
+          {
+            "text": "Car factory workers laid off when a recession cuts car sales",
+            "group": "cyclical"
+          },
+          {
+            "text": "Builders let go as a downturn halts new projects",
+            "group": "cyclical"
+          },
+          {
+            "text": "A farm labourer with no work after the harvest",
+            "group": "seasonal"
+          },
+          {
+            "text": "A Kerala houseboat guide with few tourists in the monsoon",
+            "group": "seasonal"
+          }
+        ]
+      },
+      "explain": "**Structural:** skills no longer match the jobs available, and it tends to last. **Cyclical:** a fall in aggregate demand in a downturn. **Seasonal:** regular, predictable gaps in farming and tourism."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Ask why the job is missing",
+      "body": "**Between** jobs? Frictional. **Wrong skills** for the jobs there are? Structural. **Not enough spending** in a slump? Cyclical. **Wrong time of year**? Seasonal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Full employment** does *not* mean zero unemployment. It means no *cyclical* unemployment; the remaining frictional + structural unemployment is the **natural rate of unemployment** (closely related to the **NAIRU**, the rate consistent with stable inflation)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "An economy reaches full employment. Which kind of unemployment has disappeared?",
+      "options": [
+        "Frictional",
+        "Cyclical",
+        "Structural",
+        "All of them: unemployment is zero"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "People are always moving between jobs, so some frictional unemployment remains.",
+        null,
+        "Structural mismatches don't vanish just because demand is strong.",
+        "Full employment does not mean zero unemployment."
+      ],
+      "explain": "Full employment means **no cyclical unemployment**. The frictional and structural unemployment left over make up the **natural rate of unemployment**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "After the COVID-19 shock, the world saw its sharpest inflation in decades. Two forces combined: **demand-pull** pressure from stimulus and pent-up spending, and **cost-push** pressure from broken supply chains and an energy price spike after Russia's invasion of Ukraine. India's **CPI inflation** breached the Reserve Bank's upper tolerance band, prompting a sequence of interest-rate hikes; the US Federal Reserve and Bank of England did the same."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "This episode revived debate over the **Phillips curve** — the observed *short-run* inverse relationship between inflation and unemployment. Intuitively, when demand is strong, unemployment falls but wage and price pressure rises; the curve suggests a policy *trade-off*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the short run, strong demand cuts unemployment from 6% to 4%. According to the Phillips curve, what is likely to happen to inflation?",
+      "options": [
+        "It falls",
+        "It rises",
+        "It stays exactly the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The short-run curve is an *inverse* relationship: lower unemployment goes with higher inflation.",
+        null,
+        "Tighter labour markets add to wage and price pressure, so inflation does not stay put."
+      ],
+      "explain": "The short-run Phillips curve shows a **trade-off**: lower unemployment comes with more wage and price pressure, so **inflation rises**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "But economists (Friedman, Phelps) argued that in the **long run** the curve is **vertical** at the natural rate: once workers expect higher inflation, they demand higher wages, and any gain in employment vanishes — leaving only higher inflation. The 2021–23 mix of high inflation *and*, at times, tight labour markets shows how expectations and supply shocks can shift the whole relationship. For exams: describe the short-run trade-off, then note it may break down once inflation expectations adjust."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "According to Friedman and Phelps, a government can keep unemployment below the natural rate for ever, as long as it accepts higher inflation.",
+      "answer": false,
+      "why": "Once workers expect higher inflation, they demand higher wages and the employment gain vanishes. In the long run the Phillips curve is vertical at the natural rate.",
+      "explain": "The short-run trade-off can break down once **inflation expectations** adjust, leaving only higher inflation."
+    }
+  ]
+}

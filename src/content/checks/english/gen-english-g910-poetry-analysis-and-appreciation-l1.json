@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A poem is an argument with a shape. Before you write a word about imagery, ask what the poem *looks* like, because form is the first meaning a reader receives."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The building blocks**\n- **Line** — the poet's unit of attention. Where a line ends is a decision. A short line isolates and emphasises; a long line spills and accumulates.\n- **Stanza** — a group of lines set off by white space. A *couplet* is 2 lines, a *tercet* 3, a *quatrain* 4, a *sestet* 6, an *octave* 8.",
+      "hi": "**बनावट की ईंटें**\n- **Line (पंक्ति)** — कवि के ध्यान की इकाई। पंक्ति कहाँ समाप्त होगी, यह एक निर्णय है। छोटी पंक्ति किसी बात को अलग करके उभार देती है; लंबी पंक्ति बहती है और जमा होती जाती है।\n- **Stanza (पद)** — सफ़ेद जगह से अलग किया गया पंक्तियों का समूह। *couplet* 2 पंक्तियों का होता है, *tercet* 3, *quatrain* 4, *sestet* 6 और *octave* 8 का।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir's *dohas* are written as pairs of lines that belong together. What is a two-line stanza called?",
+      "options": [
+        "A couplet",
+        "A tercet",
+        "A quatrain",
+        "A sestet"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A tercet has 3 lines. A doha has only 2.",
+        "A quatrain has 4 lines, twice as many as a doha.",
+        "A sestet has 6 lines. Count again: a doha is a pair."
+      ],
+      "explain": "Two lines make a **couplet**. The names count up: couplet 2, tercet 3, quatrain 4, sestet 6, octave 8."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Enjambment** — a sentence running over the line-break without punctuation, creating momentum, suspense or a spilling-over of feeling.\n- **End-stopping** — a line closed by punctuation, creating containment, finality or control.\n- **Caesura** — a strong pause *inside* a line (usually a full stop, dash, colon or semicolon). It fractures the rhythm and often marks hesitation, shock or turning.",
+      "hi": "- **Enjambment** — वाक्य का बिना किसी विराम-चिह्न के पंक्ति-अंत को पार करके आगे बह जाना, जिससे गति, उत्सुकता या भावना का छलक पड़ना पैदा होता है।\n- **End-stopping** — विराम-चिह्न से बंद होती पंक्ति, जो संयम, अंतिमता या नियंत्रण का भाव देती है।\n- **Caesura** — पंक्ति के *भीतर* आया हुआ तेज़ ठहराव (प्रायः पूर्ण विराम, डैश, कोलन या सेमीकोलन)। यह लय को तोड़ देता है और अक्सर झिझक, आघात या मोड़ का संकेत देता है।"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Run on, or stop?",
+      "instructions": "The slash / shows where each line ends. Sort each pair of lines: does the sentence run over the line-break, or does punctuation close the line?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "enj",
+            "label": "Enjambed: the sentence runs on"
+          },
+          {
+            "id": "end",
+            "label": "End-stopped: punctuation closes the line"
+          }
+        ],
+        "items": [
+          {
+            "text": "I waited for the bus that never / came",
+            "group": "enj"
+          },
+          {
+            "text": "We carried the kite up to the / roof before the wind could drop",
+            "group": "enj"
+          },
+          {
+            "text": "She folded the letter and put it / away",
+            "group": "enj"
+          },
+          {
+            "text": "The bell rang. / We ran outside.",
+            "group": "end"
+          },
+          {
+            "text": "Dust on the fan. / Dust on the shelf.",
+            "group": "end"
+          },
+          {
+            "text": "Nobody spoke; / the rain kept falling.",
+            "group": "end"
+          }
+        ]
+      },
+      "explain": "In the enjambed pairs the sentence is unfinished at the slash (*never / came*), so the reader is carried straight over the break, and the last word lands with extra force. In the end-stopped pairs a full stop or semicolon closes the line, so each line feels contained and final."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which line has a **caesura**?",
+      "options": [
+        "The lights went out across the town",
+        "He stopped. The street was empty now.",
+        "and all the dogs began to bark",
+        "We walked along the river bank"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This line has no pause inside it: it runs from start to end without a break.",
+        null,
+        "No punctuation stops this line in the middle, so there is no caesura.",
+        "This line flows in one piece. A caesura needs a strong pause *inside* the line."
+      ],
+      "explain": "The full stop after *He stopped.* is a strong pause **inside** the line, so it is a caesura. It breaks the rhythm just as the man stops walking, a sudden halt you can hear."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Jump or cut?",
+      "body": "**Enjambment**: the sentence *jumps* over the line-end, like a runner who doesn't stop at the line. **Caesura** comes from the Latin for *cutting*: it is a cut *inside* the line. **End-stopping**: the full stop sits at the end, like a station at the end of the track."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**The forms boards expect you to recognise**\n- **Petrarchan (Italian) sonnet** — 14 lines: an octave rhyming *abbaabba* which poses a problem, then a sestet (*cdecde* or *cdcdcd*) which answers it. The **volta**, or turn, usually arrives at line 9.\n- **Shakespearean (English) sonnet** — 14 lines: three quatrains *abab cdcd efef* plus a clinching couplet *gg*. The volta is often at line 9, but the couplet delivers the final twist or summary.",
+      "hi": "**वे रूप जिन्हें पहचानने की अपेक्षा बोर्ड करते हैं**\n- **Petrarchan (Italian) sonnet** — 14 पंक्तियाँ: *abbaabba* तुक वाला एक octave जो समस्या रखता है, फिर एक sestet (*cdecde* या *cdcdcd*) जो उसका उत्तर देता है। **Volta**, यानी मोड़, प्रायः पंक्ति 9 पर आता है।\n- **Shakespearean (English) sonnet** — 14 पंक्तियाँ: तीन quatrain *abab cdcd efef* और अंत में निर्णायक couplet *gg*। Volta अक्सर पंक्ति 9 पर होता है, पर आख़िरी पलटाव या सार couplet ही देता है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A 14-line poem rhymes *abab cdcd efef gg*, and its last two lines deliver a twist. Which form is it?",
+      "options": [
+        "A Petrarchan sonnet",
+        "A Shakespearean sonnet",
+        "A ballad",
+        "Free verse"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A Petrarchan sonnet splits into an octave (*abbaabba*) and a sestet, and has no rhyming couplet at the end.",
+        null,
+        "A ballad is made of *abcb* quatrains that tell a story, and it has no fixed 14 lines.",
+        "Free verse has no fixed rhyme scheme, but this poem rhymes in a strict pattern."
+      ],
+      "explain": "Three quatrains (*abab cdcd efef*) plus a clinching couplet (*gg*) is the **Shakespearean sonnet**. The couplet is where the final twist or summary arrives."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Blank verse** — unrhymed iambic pentameter. The workhorse of Shakespeare's plays, Milton, Wordsworth's *The Prelude* and Tennyson's *Ulysses*. It sounds like elevated speech.\n- **Free verse** — no fixed metre or rhyme scheme. *Not* formless: it substitutes line-break, spacing and repetition for metre.",
+      "hi": "- **Blank verse** — बिना तुक वाला iambic pentameter। Shakespeare के नाटकों, Milton, Wordsworth की *The Prelude* और Tennyson की *Ulysses* का प्रमुख छंद। यह ऊँचे स्तर की बोलचाल जैसा सुनाई देता है।\n- **Free verse** — कोई निश्चित छंद या तुक-योजना नहीं। यह रूपहीन *नहीं* है: यह छंद की जगह पंक्ति-विभाजन, रिक्त स्थान और पुनरावृत्ति रख देता है।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "- **Ballad** — quatrains, usually *abcb*, alternating four-stress and three-stress lines, telling a story simply and often with a refrain (Coleridge, *The Rime of the Ancient Mariner*).\n- **Dramatic monologue** — one invented speaker addressing a silent listener at a charged moment, unintentionally revealing their own character (Browning, *My Last Duchess*).\n- **Ode** — a sustained, elevated address to a thing or idea (Keats). **Elegy** — a formal lament for the dead (Gray, Tennyson).",
+      "hi": "- **Ballad** — quatrain, प्रायः *abcb*, जिनमें चार-बल और तीन-बल वाली पंक्तियाँ बारी-बारी आती हैं; कहानी सरलता से और अक्सर एक टेक के साथ कही जाती है (Coleridge, *The Rime of the Ancient Mariner*)।\n- **Dramatic monologue** — एक गढ़ा हुआ वक्ता किसी निर्णायक क्षण में एक मौन श्रोता से बात करता है और अनजाने में अपना ही चरित्र खोल देता है (Browning, *My Last Duchess*)।\n- **Ode** — किसी वस्तु या विचार को संबोधित लंबी, उदात्त कविता (Keats)। **Elegy** — मृतक के लिए औपचारिक शोक-गीत (Gray, Tennyson)।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A student writes a formal, solemn poem mourning her grandfather after his death. Which form is she writing?",
+      "options": [
+        "An ode",
+        "A ballad",
+        "An elegy",
+        "A dramatic monologue"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "An ode is an elevated address to a thing or an idea. A formal lament for someone who has died has its own name.",
+        "A ballad tells a story in simple quatrains, often with a refrain. This poem is a lament.",
+        null,
+        "A dramatic monologue is an invented speaker talking to a silent listener and revealing their own character."
+      ],
+      "explain": "A formal lament for the dead is an **elegy**, like Gray's and Tennyson's."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "JwhouCNq-Fc",
+        "duration": 320,
+        "title": "What makes a poem … a poem? - Melissa Kovacs",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "JwhouCNq-Fc",
+          "title": "What makes a poem … a poem? - Melissa Kovacs",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what poems usually have in common, and how some poets use the way a poem looks on the page."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows poems whose shape on the page is part of their meaning. Which idea from this lesson says the same thing?",
+      "options": [
+        "Form is the first meaning a reader receives",
+        "Free verse is formless",
+        "Only rhyme turns writing into a poem",
+        "Where a line ends is up to the printer"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The lesson says free verse is *not* formless: line-breaks, spacing and repetition do the work that metre would.",
+        "Free verse and blank verse don't rhyme at all, and they are still poems.",
+        "The lesson says the opposite: where a line ends is the poet's decision."
+      ],
+      "explain": "The lesson opens with it: before writing about imagery, ask what the poem *looks* like, because **form is the first meaning a reader receives**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 6,
+      "body": "Board note: ICSE and ISC prescribe set poems and reward precise naming of form in contextual questions; Cambridge IGCSE Literature (0475/0992) and IB DP Paper 1 give you an *unseen* poem and expect form to be discussed only insofar as it shapes meaning. CBSE Class X extract questions rarely ask you to name a form outright, but the highest-band answers still notice stanza patterns and shifts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Shelley's *Ozymandias* (1818) is a sonnet, but a deliberately damaged one. Work through it the way an examiner wants.\n\n**Step 1 — Count.** 14 lines, iambic pentameter, one single unbroken block. It *is* a sonnet."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l1/ozymandias-examiner-1818.jpg",
+        "width": 500,
+        "height": 442,
+        "alt": "A page of an old newspaper headed Original Poetry, printing the poem Ozymandias as one block of 14 lines, signed Glirastes.",
+        "caption": "Ozymandias as it was first printed, in The Examiner newspaper in 1818. Shelley signed it with a pen-name, Glirastes.",
+        "credit": {
+          "title": "File:Ozymandias The Examiner 1818.jpg",
+          "author": "Percy Bysshe Shelley.",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ozymandias_The_Examiner_1818.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the 1818 printing. How many stanzas does *Ozymandias* have?",
+      "options": [
+        "Two: an octave and a sestet",
+        "Four: three quatrains and a couplet",
+        "One single block",
+        "Fourteen, one per line"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "There is no white space after line 8. A textbook Petrarchan sonnet might split there, but this one doesn't.",
+        "That is the Shakespearean pattern, but there are no gaps between groups of lines here.",
+        null,
+        "A stanza is a group of lines set off by white space. There is no white space between these lines."
+      ],
+      "explain": "All 14 lines sit in **one single unbroken block**, with no white space. Step 5 will show why that matters."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have counted: 14 lines of iambic pentameter in one block, so it is a sonnet. What's the next step?",
+      "options": [
+        "Write about the statue's frown and sneer",
+        "Trace the rhyme scheme",
+        "Look up what happened to Ramesses II"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Imagery comes later. Finish reading the poem's shape first: after counting comes the rhyme.",
+        null,
+        "History is outside the poem. The examiner wants what is on the page: shape, then rhyme."
+      ],
+      "reveal": "**Step 2 — Trace the rhyme.** *ababacdcedefef*. This matches neither the Petrarchan nor the Shakespearean pattern. The rhyme scheme decays exactly as the statue has decayed. This is your first analytical point, and it is a structural one.",
+      "explain": "After counting, map the rhyme. Here the rhyme scheme itself is broken, just like the statue, and that is a structural point worth marks."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "A new sound, a new letter",
+      "body": "When you map rhymes, every *new* sound gets the *next* letter, even late in the poem. Don't restart at *a* for each stanza, and don't reuse a letter for a sound that only looks similar. A scheme like *ababacdcedefef* shows at a glance that old rhymes are being dropped."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The rhyme scheme fits no standard pattern. What's the next step?",
+      "options": [
+        "Find where the poem turns",
+        "Count the syllables in every line",
+        "Decide whether Shelley liked the traveller"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Step 1 already showed the metre is iambic pentameter. Counting every syllable again adds nothing.",
+        "The poem never tells us that, so it cannot be evidence. Look for the turn instead."
+      ],
+      "reveal": "**Step 3 — Find the volta.** The turn comes not at line 9 but mid-line 9, at the pedestal inscription, and again at the caesura in line 12: \"Nothing beside remains.\" Three words, a full stop, and the whole boast collapses.",
+      "explain": "Every sonnet has a turn, the **volta**. Here it comes mid-line 9, and again at the caesura in line 12."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Step 4 — Notice the frame.** \"I met a traveller\" — the poem is hearsay at two removes: Shelley reports a traveller who reports a sculptor who reports a king. The tyrant's voice reaches us only as a quotation inside a quotation inside a quotation. Structure enacts the theme: power is mediated, diminished, finally inaudible."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Before the king's boast reaches us, the reader, who has passed it on?",
+      "options": [
+        "Nobody: the king speaks to us directly",
+        "Only the traveller",
+        "The sculptor, the traveller and Shelley's speaker",
+        "Only the sculptor"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The king never speaks directly: his words are carved, then reported.",
+        "The traveller reports it, but he only read what the sculptor carved, and the speaker tells us what the traveller said.",
+        null,
+        "The sculptor carved the words, but they reach us through the traveller and the speaker too."
+      ],
+      "explain": "The sculptor carved the words, the traveller reported them, and the speaker (\"I met a traveller\") tells us. The tyrant's voice is **a quotation inside a quotation inside a quotation**: power that has shrunk until it is nearly inaudible."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Step 5 — Note the single stanza.** No stanza breaks, no white space, no resting place — the desert of the final lines is already there in the layout, an unbroken expanse on the page."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Label the structure",
+      "instructions": "This is the 1818 printing of *Ozymandias*. Put each label on the line where it belongs.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l1/ozymandias-examiner-1818.jpg",
+          "width": 500,
+          "height": 442,
+          "alt": "The 1818 newspaper printing of Ozymandias. Marker 1 is on the first line, marker 2 on line 9, marker 3 inside line 12 after the words No thing beside remains, and marker 4 on the last line.",
+          "caption": "Ozymandias, The Examiner, 1818.",
+          "credit": {
+            "title": "File:Ozymandias The Examiner 1818.jpg",
+            "author": "Percy Bysshe Shelley.",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ozymandias_The_Examiner_1818.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 16,
+            "y": 21.3,
+            "label": "The frame: \"I met a Traveller\""
+          },
+          {
+            "x": 16,
+            "y": 61.3,
+            "label": "Volta: the inscription begins"
+          },
+          {
+            "x": 46,
+            "y": 76.2,
+            "label": "Caesura: a full stop mid-line"
+          },
+          {
+            "x": 62,
+            "y": 86.3,
+            "label": "Final image: empty, level sand"
+          }
+        ],
+        "distractors": [
+          "Clinching couplet"
+        ]
+      },
+      "explain": "Line 1 sets up the **frame** (hearsay). Line 9 brings the pedestal inscription, the **volta**. The full stop after \"beside remains\" in line 12 is the **caesura**, and the last line leaves us in **empty sand**. There is no clinching couplet: the rhyme scheme is too broken for one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Model sentence:** *Shelley writes a sonnet whose rhyme scheme fits no established pattern, so that the form itself is a ruin; the abrupt caesura of \"Nothing beside remains\" amputates the line just as time has amputated the statue, and the reader experiences the collapse of Ozymandias's authority as a metrical event rather than merely a reported fact.*\n\nNotice what that sentence does: it names the feature, quotes briefly and precisely, and then explains the *effect on the reader*. Naming alone earns almost nothing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "What does the model sentence do that \"Shelley uses a caesura\" does not?",
+      "options": [
+        "It uses longer words",
+        "It quotes the whole poem",
+        "It explains the effect on the reader",
+        "It names more devices"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Long words earn nothing by themselves. What matters is what the sentence explains.",
+        "It quotes only three words, briefly and precisely.",
+        null,
+        "Naming alone earns almost nothing, however many devices you name."
+      ],
+      "explain": "It names the feature, quotes briefly, and then explains the **effect on the reader**: the line is amputated just as the statue was."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l1/ramesses-younger-memnon.jpg",
+        "width": 344,
+        "height": 574,
+        "alt": "A huge stone head and shoulders of the Egyptian king Ramesses II, on display in a museum hall with a high ceiling.",
+        "caption": "The upper part of a giant statue of Ramesses II, the king the Greeks called Ozymandias, now in the British Museum.",
+        "credit": {
+          "title": "File:Colossal bust of Ramesses II, the Younger Memnon (1250 BC) - British Museum.jpg",
+          "author": "Andres Rueda",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colossal_bust_of_Ramesses_II%2C_the_Younger_Memnon_(1250_BC)_-_British_Museum.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The single most common way to lose marks in poetry papers is **feature-spotting** — writing \"the poet uses enjambment\" and moving on.\n\nUse this three-move sentence pattern instead:\n- **Move 1 — Name and quote:** the enjambment across \"...and do not speak / of who...\"\n- **Move 2 — Describe the effect precisely:** \"the sentence hangs unfinished across the break, so the reader waits\"\n- **Move 3 — Link to meaning:** \"enacting the family's own refusal to finish the subject\""
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "A useful discipline: after every structural observation, force yourself to write the words *\"so that\"* or *\"which means that\"*. If you cannot complete the sentence, the observation is not yet analysis.\n\nAlso avoid these empty formulas, which examiners across CBSE, ICSE, IGCSE and IB explicitly discount:\n- \"This makes the reader want to read on.\"\n- \"This makes the poem flow.\"\n- \"The poet uses this to make it more interesting.\""
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A poem about a girl leaving her village ends a line with \"and then she turned towards\" and starts the next with \"home\". Which comment would an examiner reward?",
+      "options": [
+        "The enjambment makes the poem flow.",
+        "The poet uses enjambment to make it more interesting.",
+        "The enjambment holds back the word \"home\" until the next line, so that the reader, like the girl, has to wait for it.",
+        "This makes the reader want to read on."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "\"Flow\" is one of the empty formulas examiners discount. Say what the line-break *does*.",
+        "\"More interesting\" could be said of anything, so it proves nothing.",
+        null,
+        "Examiners discount this formula: it fits every poem ever written."
+      ],
+      "explain": "It names the feature, says exactly what it does (*delays* the word \"home\") and links it to meaning with **so that**. The other three are the empty formulas from the card."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Replace \"flow\" with something falsifiable: does the enjambment *accelerate*, *delay*, *conceal a word until the turn*, or *set up a false expectation that the next line overturns*?"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The \"so that\" test",
+      "body": "After every point, write **so that…** and finish the sentence. If you can't finish it, you have only spotted a feature. Swap \"flow\" for a verb you could prove wrong: *accelerates*, *delays*, *hides a word until*, *sets up a false expectation*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Structure is not a museum skill. Every rap verse you know is built on the ballad's four-stress line; battle rappers and Bollywood lyricists deploy the couplet exactly as Shakespeare did — as a punchline, a clinching two lines that snap a section shut. The Urdu *ghazal* works by a stricter version of the same principle: each *sher* is a self-contained couplet, and the pleasure lies in the return of the *radif*, the repeated end-phrase, which functions like a refrain in an English ballad."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A film song's verse ends with two rhyming lines that snap the section shut like a punchline. Which poetic habit is the lyricist using?",
+      "options": [
+        "Shakespeare's clinching couplet",
+        "The free-verse line-break",
+        "The caesura",
+        "The octave"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Free verse has no fixed rhyme. These two lines rhyme on purpose to close the section.",
+        "A caesura is a pause inside a line, not two rhyming lines at the end.",
+        "An octave is eight lines. The punchline here is just two."
+      ],
+      "explain": "Two rhyming lines that close a section are a **couplet**, used exactly as Shakespeare used his clinching couplet."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Spoken-word and slam poetry, from Delhi's open mics to Instagram reels, is free verse whose line-breaks are audible as breath. When a performer pauses mid-sentence, that is a caesura, and it is doing the same work Shelley's did.\n\nThe transferable skill is this: whenever a text is *arranged* rather than merely written — a legal contract's numbered clauses, a news headline's stack, a UI screen's hierarchy — the arrangement is arguing with you. Learning to read stanza shape is learning to notice when layout is persuasion."
+    }
+  ]
+}

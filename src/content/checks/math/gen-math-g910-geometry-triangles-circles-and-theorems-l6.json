@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Classical **construction** uses only two tools: an unmarked **straightedge** (to draw straight lines) and a **compass** (to draw arcs and copy lengths). No measuring — every construction must be justified by geometry, not by a ruler's scale."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In a classical construction, Meera may read off 3.5 cm from the scale on her ruler to mark the midpoint of a 7 cm line.",
+      "answer": false,
+      "why": "The straightedge is unmarked: it only draws straight lines. Midpoints, equal lengths and angles must come from compass arcs and geometry, not from a scale.",
+      "explain": "Two tools only: a compass for arcs and equal lengths, and a straightedge for straight lines. **No measuring.**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Many constructions are built on the idea of a **locus** — the set of all points satisfying a condition:\n- The **perpendicular bisector** of a segment is the locus of points *equidistant from its two endpoints*.\n- The **angle bisector** is the locus of points *equidistant from the two arms of the angle*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Two friends live at points A and B. Kabir wants to stand somewhere that is exactly the same distance from both houses. On which line can he stand?",
+      "options": [
+        "The angle bisector of AB",
+        "The perpendicular bisector of AB",
+        "A tangent at A",
+        "The line AB itself, anywhere on it"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "An angle bisector is equidistant from two *arms* of an angle. Here we want equal distance from two *points*.",
+        null,
+        "A tangent belongs to a circle, and has nothing to do with two equal distances.",
+        "On line AB only the midpoint works. Most points of AB are closer to one house."
+      ],
+      "explain": "The set of all points equidistant from the two endpoints of a segment is its **perpendicular bisector**: it crosses AB at the midpoint, at right angles."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Two points or two arms?",
+      "body": "Ask: equal distance from *what*? From two **points** means the perpendicular bisector of the segment joining them. From two **lines** (the arms of an angle) means the angle bisector."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Because the compass draws equal radii, it naturally builds points equidistant from given points, which is why these two constructions are so fundamental. A **60° angle** is constructible directly by building an equilateral triangle (all angles 60°); bisecting it gives 30°, then 15°, and a perpendicular gives 90° and 45°."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Why does drawing an equilateral triangle give you a 60° angle straight away?",
+      "options": [
+        "Its three angles are equal and add up to 180°, so each is 60°",
+        "Its sides are all 60 mm long",
+        "Because the compass is opened to 60°",
+        "Because every triangle has a 60° angle"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Side lengths don't set the angle. Any size of equilateral triangle has the same angles.",
+        "A compass sets a radius (a length), not an angle.",
+        "Not every triangle has one: a 30°-60°-90° does, but a 40°-70°-70° triangle does not."
+      ],
+      "explain": "An equilateral triangle has three equal angles summing to 180°, so each is 180° ÷ 3 = **60°**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Halving angles with a bisector",
+      "instructions": "Pick a starting angle you can construct. Each bisection cuts the angle in half. Watch what one and two bisections give.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Starting angle (°)",
+          "min": 30,
+          "max": 120,
+          "step": 30,
+          "start": 90
+        },
+        "bars": [
+          {
+            "label": "Starting angle",
+            "per": 1
+          },
+          {
+            "label": "After one bisection",
+            "per": 0.5
+          },
+          {
+            "label": "After two bisections",
+            "per": 0.25
+          }
+        ],
+        "unit": "°",
+        "readout": "Start at {0}°. Bisect once: {1}°. Bisect again: {2}°."
+      },
+      "challenge": {
+        "scenario": "For a kite frame in the craft workshop, the teacher needs a 30° angle, made with only a compass and straightedge by bisecting a constructible angle exactly twice.",
+        "target": {
+          "x": 120
+        },
+        "ask": {
+          "prompt": "Use the slider: which starting angle gives 30° after two bisections?",
+          "answer": 120,
+          "unit": "°",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the starting angle and watch the After two bisections bar. Stop when it shows 30°.",
+          "Two bisections cut the angle into quarters, so the starting angle must be 4 times as big as 30°."
+        ],
+        "explain": "Each bisection halves the angle, so two bisections divide it by 4. The start must be 4 × 30° = **120°**: 120° → 60° → 30°.",
+        "hi": {
+          "scenario": "क्राफ़्ट कार्यशाला में पतंग के ढाँचे के लिए शिक्षक को 30° का कोण चाहिए, जो सिर्फ़ परकार और पटरी से, किसी बनाए जा सकने वाले कोण को ठीक दो बार समद्विभाजित करके बने।",
+          "prompt": "स्लाइडर से बताइए: कौन-सा शुरुआती कोण दो बार समद्विभाजन के बाद 30° देता है?",
+          "unit": "°",
+          "hints": [
+            "शुरुआती कोण को खिसकाइए और After two bisections वाली पट्टी देखिए। जब वह 30° दिखाए, तब रुकिए।",
+            "दो बार समद्विभाजन कोण को चौथाई कर देता है, तो शुरुआती कोण 30° का 4 गुना होना चाहिए।"
+          ],
+          "explain": "हर समद्विभाजन कोण को आधा करता है, तो दो बार में कोण 4 से भाग हो जाता है। शुरुआती कोण 4 × 30° = **120°** है: 120° → 60° → 30°।"
+        }
+      },
+      "question": {
+        "prompt": "Set the slider to 60°. What angle do you get after bisecting twice?",
+        "options": [
+          "30°",
+          "20°",
+          "15°"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "30° is after only one bisection. Bisect once more.",
+          "20° would be a third of 60°. Bisecting always halves.",
+          null
+        ],
+        "explain": "Each bisection halves the angle: 60° ÷ 2 = 30°, then 30° ÷ 2 = **15°**. Two bisections divide by 4."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Construct the perpendicular bisector of segment PQ.**\n1. Open the compass to more than half of PQ.\n2. With centre P, draw arcs above and below the segment."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Arcs from P are drawn above and below PQ. What's the next step?",
+      "options": [
+        "Open the compass a little wider, then draw arcs from Q",
+        "Draw a line straight down from P",
+        "Keep the same radius and draw arcs from Q that cut the first pair at X (above) and Y (below)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Changing the width spoils it: X and Y would no longer be the same distance from P and Q.",
+        "A line from P doesn't use the arcs at all, and wouldn't pass through the middle of PQ.",
+        null
+      ],
+      "explain": "The same radius from Q makes the crossing points equally far from P and from Q.",
+      "reveal": "3. Keeping the *same* radius, with centre Q draw arcs cutting the first pair at points X (above) and Y (below)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The arcs cross at X above PQ and Y below it. What's the next step?",
+      "options": [
+        "Draw the straight line XY",
+        "Draw a circle through X and Y",
+        "Join X to P and stop"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "No more arcs are needed. Two points are enough to fix a line.",
+        "XP is just a radius of one arc. The bisector passes through both X and Y."
+      ],
+      "explain": "Joining the two crossing points finishes the construction.",
+      "reveal": "4. Draw the straight line XY. This is the perpendicular bisector."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l6/perpendicular-construction.png",
+        "width": 302,
+        "height": 302,
+        "alt": "A horizontal black line with points A and B on it, joined by a grey arc. Two small crosses, one above the line at point C and one below, mark where compass arcs meet. A red vertical line passes through both crosses, meets the black line at a right-angle mark, and the two halves of AB carry equal-length tick marks.",
+        "caption": "A real construction: equal arcs from A and B cross above and below the line, and the red line through the crossings cuts AB in half at 90°.",
+        "credit": {
+          "title": "File:Perpendicular-construction.svg",
+          "author": "345Kai",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perpendicular-construction.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. The two halves of AB carry the same tick marks, and there is a small square where the red line meets AB. What do these marks tell you about the red line?",
+      "options": [
+        "It meets AB at its midpoint and at right angles",
+        "It is a tangent to the arc",
+        "It is longer than AB"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The red line cuts right through the arc, so it does not just touch it.",
+        "The marks say nothing about length. Equal ticks mean equal halves; the square means 90°."
+      ],
+      "explain": "Equal ticks mean the two halves are equal (a midpoint), and the square means 90°: the red line is the **perpendicular bisector** of AB, built from two arc crossings just like X and Y."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "1beKcgU9ogE",
+        "title": "Perpendicular Bisectors - Corbettmaths",
+        "channel": "corbettmaths",
+        "duration": 385,
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "1beKcgU9ogE",
+          "title": "Perpendicular Bisectors - Corbettmaths",
+          "channel": "corbettmaths"
+        }
+      },
+      "caption": "how the compass stays at the same width for both pairs of arcs, and where the final line is drawn."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video the compass is kept at one width for both sets of arcs. If the width were changed before drawing from the second endpoint, what would go wrong?",
+      "options": [
+        "Nothing: any two arcs will do",
+        "The arcs would not be allowed to cross",
+        "The crossing points would no longer be equally far from both endpoints, so the line would not be the bisector"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The radii matter: equal radii are what make X and Y equidistant from P and Q.",
+        "They might still cross. The trouble is where they cross.",
+        null
+      ],
+      "explain": "PX = QX only because both arcs used the **same radius**. Change it, and the crossing point is closer to one end, off the perpendicular bisector."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the steps for constructing the perpendicular bisector of PQ in order.",
+      "items": [
+        "Open the compass to more than half of PQ",
+        "With centre P, draw arcs above and below PQ",
+        "With the same radius and centre Q, draw arcs crossing the first pair at X and Y",
+        "Draw the straight line XY"
+      ],
+      "explain": "Set the radius, arcs from P, arcs from Q with the same radius, then join the two crossing points."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Why it works.** By construction PX = QX (same radius) and PY = QY. So X and Y are each equidistant from P and Q — they lie on the locus that is the perpendicular bisector. Two points determine that line, so XY is it."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "For a fuller proof, compare triangles PXY and QXY. We know PX = QX, PY = QY and XY is shared. Which fact proves the triangles congruent?",
+      "options": [
+        "Pythagoras' theorem",
+        "SSS congruence",
+        "Similar triangles",
+        "The tangent-radius property"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "We don't yet know there is a right angle; that is what we are trying to prove.",
+        null,
+        "Similar triangles only match shape. Here all three pairs of sides are equal, which gives congruence.",
+        "There is no tangent in this construction."
+      ],
+      "explain": "Three pairs of equal sides is the **SSS** condition. Matching parts (CPCT) then give the equal halves and the right angles.",
+      "reveal": "A fuller proof compares triangles PXY and QXY: PX = QX, PY = QY, XY common, so by **SSS** the triangles are congruent, forcing XY to bisect PQ at right angles (by CPCT)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The single most common construction error is nudging the compass width between steps. Many constructions (copying a length, equilateral triangle, perpendicular bisector) depend on the radius staying *exactly* the same — set it once and leave it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Hold the hinge, not the legs",
+      "body": "Pick the compass up by the top knob only. Gripping the legs squeezes them and changes the width without you noticing. A quick test: before the second set of arcs, put the point back on the first centre and check the pencil still lands on your first arc."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Know what a data set can build. A triangle is uniquely constructible from **SSS, SAS, ASA/AAS or RHS** — exactly the congruence conditions. It is *not* determined by **AAA** (shape only, no size) and the **SSA** case may be ambiguous (two triangles or none)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Does the data fix one triangle?",
+      "instructions": "Tap each set of data into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "unique",
+            "label": "Fixes exactly one triangle"
+          },
+          {
+            "id": "not",
+            "label": "Does not fix one triangle"
+          }
+        ],
+        "items": [
+          {
+            "text": "Sides 5 cm, 6 cm and 7 cm (SSS)",
+            "group": "unique"
+          },
+          {
+            "text": "Sides 4 cm and 6 cm with a 50° angle between them (SAS)",
+            "group": "unique"
+          },
+          {
+            "text": "Angles 40° and 70° with the 8 cm side between them (ASA)",
+            "group": "unique"
+          },
+          {
+            "text": "A right angle, hypotenuse 10 cm and one side 6 cm (RHS)",
+            "group": "unique"
+          },
+          {
+            "text": "Angles 50°, 60° and 70° only (AAA)",
+            "group": "not"
+          },
+          {
+            "text": "Two sides and an angle that is not between them (SSA)",
+            "group": "not"
+          }
+        ]
+      },
+      "explain": "SSS, SAS, ASA/AAS and RHS are the congruence conditions, so each builds **one** triangle. AAA fixes only the shape (any size works), and SSA can give two triangles or none."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Ananya's teacher asks her to construct one exact triangle. Which set of data is enough?",
+      "options": [
+        "Three angles, all 60°",
+        "One angle only",
+        "Two sides and the included angle",
+        "The perimeter only"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Three 60° angles fix the shape, but the triangle could be any size.",
+        "One angle leaves the other angles and all the sides free.",
+        null,
+        "Many different triangles share the same perimeter."
+      ],
+      "explain": "**Two sides and the included angle** is SAS, a congruence condition, so it fixes the triangle completely."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Angles that are repeated halvings of 60° or 90° (30°, 45°, 15°, 22.5°…) are constructible; a general angle such as 20° is not."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these angles can NOT be constructed with only a compass and straightedge?",
+      "options": [
+        "22.5°",
+        "20°",
+        "15°",
+        "45°"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "22.5° is 90° halved twice, so it can be built.",
+        null,
+        "15° is 60° halved twice, so it can be built.",
+        "45° is 90° halved once, so it can be built."
+      ],
+      "explain": "30°, 45°, 15° and 22.5° are halvings of 60° or 90°. **20°** is not, and it cannot be constructed this way."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Before computers, every engineering drawing, map and architectural plan was produced with compass and straightedge on a drafting board, and the constructions in this lesson were daily tools. Modern **CAD** software still implements exactly these operations — 'perpendicular bisector', 'bisect angle', 'offset', 'divide' — as geometric primitives, now executed by algorithms rather than by hand."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l6/woman-teaching-geometry.jpg",
+        "width": 500,
+        "height": 552,
+        "alt": "A painted picture inside a decorated letter from an old manuscript. A woman holds a compass over a round board covered with drawn shapes: triangles, squares and arcs. She also holds a set square. A crowd of students stands around the board watching.",
+        "caption": "A geometry lesson painted in a medieval European manuscript, about 700 years old. The teacher works with a compass and a set square.",
+        "credit": {
+          "title": "File:Woman teaching geometry.jpg",
+          "author": "Attributed to Meliacin Master",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. Which construction tool is the teacher holding over the board?",
+      "options": [
+        "A calculator",
+        "A protractor",
+        "A compass"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Calculators came hundreds of years later.",
+        "A protractor is a half-circle with degree marks. Look at the two-legged tool in her hand.",
+        null
+      ],
+      "explain": "She holds a **compass**, the tool for arcs and equal lengths. Long before computers and CAD, drawings were made with exactly these tools."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Carpenters, tilers and masons continue to use the perpendicular-bisector and 3-4-5 constructions on site to mark true right angles and centre lines without electronic instruments."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A mason in Jaipur marks 6 m along one wall and 8 m along the other from the same corner. For a true right angle, the distance between the two marks must be ___ m.",
+      "accepted": [
+        "10"
+      ],
+      "explain": "This is the 3-4-5 check scaled up by 2. By Pythagoras, 6² + 8² = 36 + 64 = 100 = 10². So the diagonal is **10 m** exactly when the corner is 90°."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a carpenter needs the centre line of a plank edge, at right angles to it, without a ruler. Which construction does she use?",
+      "options": [
+        "The angle bisector of the plank's corner",
+        "The perpendicular bisector of the edge",
+        "An equilateral triangle on the edge, and its third side"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Bisecting the corner gives a 45° line, not a line at right angles through the middle of the edge.",
+        null,
+        "The third side of that triangle is not at right angles to the edge."
+      ],
+      "explain": "The **perpendicular bisector** passes through the midpoint at 90°: equal arcs from both ends, then join the crossings."
+    }
+  ]
+}

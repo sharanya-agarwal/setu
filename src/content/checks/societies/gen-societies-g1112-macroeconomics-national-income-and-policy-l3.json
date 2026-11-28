@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Aggregate demand (AD)** is the total planned spending on an economy's final goods and services at each price level:\n`AD = C + I + G + (X − M)` — consumption + investment + government spending + net exports.\n\nThe AD curve slopes *downward* (more real output demanded at a lower price level), but **not** for the microeconomic reason a single good's demand slopes down. Three macro effects explain it:"
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The AD curve slopes down for the same reason the demand curve for mangoes does: buyers switch to cheaper substitutes.",
+      "answer": false,
+      "why": "When the whole price level falls there is no cheaper substitute to switch to. AD slopes down because of three macro effects: the wealth, interest-rate and net-export effects.",
+      "explain": "A single good's demand curve is microeconomics. AD is about **all** final goods and services at once, so it needs its own explanation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Wealth (real-balance) effect** — a lower price level raises the *real value* of money and fixed-value assets, so households feel richer and consume more.\n- **Interest-rate effect** — a lower price level reduces money demand and interest rates, encouraging more investment and interest-sensitive consumption.\n- **Net-export (exchange-rate) effect** — a lower domestic price level makes exports cheaper and imports dearer, raising net exports."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The general price level in India falls by 5%. Arjun's family has ₹50,000 in savings, which now buys more, so they feel better off and spend more. Which effect is this?",
+      "options": [
+        "Net-export effect",
+        "Interest-rate effect",
+        "Wealth (real-balance) effect"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The net-export effect is about exports becoming cheaper for foreign buyers. Arjun's family is spending at home.",
+        "Nothing here works through borrowing costs; it is the real value of their savings that rose.",
+        null
+      ],
+      "explain": "A lower price level raises the **real value** of money and fixed-value assets, so households feel richer and consume more: the **wealth effect**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "oLhohwfwf_U",
+        "start": 330,
+        "end": 810,
+        "duration": 833,
+        "title": "Aggregate demand | Aggregate demand and aggregate supply | Macroeconomics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "oLhohwfwf_U",
+          "title": "Aggregate demand | Aggregate demand and aggregate supply | Macroeconomics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "three reasons the aggregate demand curve slopes downward: the wealth effect, the interest-rate effect, and the exchange-rate (net exports) effect, explained with a car priced in dollars and pounds."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the dollar weakens, so an American car becomes cheaper for British buyers and more of them buy it. Which reason for AD's downward slope is this?",
+      "options": [
+        "The wealth effect",
+        "The net-export (exchange-rate) effect",
+        "The interest-rate effect",
+        "A shift of AD caused by government spending"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The wealth effect is about households feeling richer at home, not about foreign buyers.",
+        null,
+        "Interest rates start the chain, but the effect that reaches the car buyers abroad is the cheaper exports.",
+        "No government spending changes here; the price level and exchange rate do."
+      ],
+      "explain": "A lower domestic price level (and the lower interest rates it brings) makes exports cheaper and imports dearer, raising **net exports**: the net-export effect."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Shifts** in AD come from changes in the *components* at a given price level — e.g. a rise in consumer confidence, a cut in interest rates, higher government spending, a fall in the exchange rate, or a boom among trading partners. An increase in any component shifts AD *rightward*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which way does AD shift?",
+      "instructions": "Each change happens at the same price level. Tap it into the direction it shifts AD.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "right",
+            "label": "AD shifts right"
+          },
+          {
+            "id": "left",
+            "label": "AD shifts left"
+          }
+        ],
+        "items": [
+          {
+            "text": "Consumer confidence rises after a good monsoon",
+            "group": "right"
+          },
+          {
+            "text": "The RBI cuts interest rates",
+            "group": "right"
+          },
+          {
+            "text": "The government spends more on highways",
+            "group": "right"
+          },
+          {
+            "text": "A boom in India's trading partners",
+            "group": "right"
+          },
+          {
+            "text": "Families worried about job losses cut spending",
+            "group": "left"
+          },
+          {
+            "text": "Interest rates on loans rise",
+            "group": "left"
+          },
+          {
+            "text": "A recession in the countries that buy India's exports",
+            "group": "left"
+          }
+        ]
+      },
+      "explain": "A rise in any component of AD (C, I, G or X − M) at a given price level shifts AD **right**; a fall shifts it **left**. Changes in the price level itself only move the economy *along* the curve."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Slide or shift?",
+      "body": "If the **price level** changes, you **slide along** the AD curve. If something changes **C, I, G or X − M** while the price level stays the same, the whole curve **shifts**. Never shift AD because prices changed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Aggregate supply (AS)** is the total output firms are willing to produce at each price level. Its shape depends on the time horizon:\n- **Short-run aggregate supply (SRAS)** slopes *upward*: in the short run some input prices (especially nominal wages) are 'sticky', so a higher output price widens profit margins and firms produce more. Rising input costs, energy shocks or supply disruptions shift SRAS *leftward*; falling costs shift it *rightward*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A severe drought pushes up the cost of food and raw materials across the economy. What happens to SRAS?",
+      "options": [
+        "It shifts leftward",
+        "It shifts rightward",
+        "Nothing: only AD changes",
+        "It becomes vertical"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Rising costs make production less profitable, so firms supply *less* at each price level.",
+        "Input costs are an SRAS shifter. A drought hits supply directly.",
+        "SRAS stays upward-sloping; it is LRAS that is vertical."
+      ],
+      "explain": "Rising input costs and supply disruptions shift **SRAS leftward**: less output is supplied at every price level."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Long-run aggregate supply (LRAS)** is *vertical* at the economy's **potential output** — the full-employment level determined by the *quantity and productivity of resources* (labour, capital, technology, institutions), not by the price level. In the long run, wages and prices fully adjust, so output returns to potential regardless of the price level."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which of these would shift the **LRAS** curve to the right?",
+      "options": [
+        "A rise in the general price level",
+        "A rise in consumer confidence",
+        "Better technology and a more skilled workforce",
+        "A cut in interest rates"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "LRAS does not depend on the price level; that is why it is vertical.",
+        "Confidence affects spending, which is AD, not the economy's capacity.",
+        null,
+        "Interest rates work through spending (AD), not through the economy's potential output."
+      ],
+      "explain": "LRAS sits at **potential output**, set by the quantity and productivity of resources. Better technology and skills raise potential output, so LRAS shifts right."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Two schools frame this:\n- **Classical** view: the economy self-corrects to potential output; AD changes affect only the price level in the long run.\n- **Keynesian** view: because of sticky prices/wages and possible spare capacity, AD changes can affect real output for extended periods — justifying active demand management. The **Keynesian AS curve** is often drawn flat at low output (spare capacity), rising, then vertical near full employment."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In a deep slump, with idle factories and many workers unemployed, the government raises its spending. What would a **Keynesian** economist expect?",
+      "options": [
+        "Only the price level rises, even in the short run",
+        "Real output rises a lot, with little rise in prices",
+        "Nothing happens, because the economy always self-corrects instantly"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is closer to the classical long-run view. With spare capacity, firms can produce more without raising prices much.",
+        null,
+        "Keynesians argue that self-correction can be slow because wages and prices are sticky."
+      ],
+      "explain": "With **spare capacity**, the Keynesian AS curve is flat at low output, so extra AD mainly raises **real output**. Near full employment the curve turns vertical and extra AD mostly raises prices."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Short-run equilibrium** is where AD meets SRAS: the price level and real output at which planned spending equals planned production.\n\n**The multiplier.** An initial injection of spending circulates repeatedly — one person's spending is another's income, part of which is re-spent. The share re-spent is the **marginal propensity to consume (MPC)**; the share saved is **MPS = 1 − MPC**. The **spending multiplier** is:\n`k = 1 / (1 − MPC) = 1 / MPS`, and `ΔY = k × Δ(autonomous spending)`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "If households spend 0.6 of every extra rupee they earn (MPC = 0.6), the spending multiplier is ___",
+      "accepted": [
+        "2.5"
+      ],
+      "explain": "MPS = 1 − 0.6 = 0.4, so k = 1 / 0.4 = **2.5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Worked example.* With **MPC = 0.75**, `k = 1 / (1 − 0.75) = 1 / 0.25 = 4`. If government spending rises by ₹40 crore:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "k = 4 and government spending rises by ₹40 crore. What's the next step?",
+      "options": [
+        "ΔY = 40 ÷ 4 = ₹10 crore",
+        "ΔY = 4 × 40",
+        "ΔY = 40 + 4 = ₹44 crore"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The multiplier makes the effect *bigger* than the injection, not smaller.",
+        null,
+        "The multiplier multiplies; it isn't added on."
+      ],
+      "reveal": "`ΔY = 4 × 40 = `**`₹160 crore`**. A ₹40 crore injection raises income by ₹160 crore because it is re-spent through successive rounds.",
+      "explain": "ΔY = k × Δ(autonomous spending) = 4 × 40 = **₹160 crore**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Watch the multiplier work",
+      "instructions": "With MPC = 0.75 the multiplier is 4. Drag the extra government spending and compare it with the total rise in income.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Extra government spending (₹ crore)",
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "start": 20
+        },
+        "bars": [
+          {
+            "label": "Injection",
+            "per": 1
+          },
+          {
+            "label": "Total rise in income",
+            "per": 4
+          }
+        ],
+        "readout": "An injection of ₹{x} crore is re-spent round after round, raising income by ₹{1} crore in total."
+      },
+      "challenge": {
+        "scenario": "A state government plans a road-building programme. It wants total income in the state to rise by ₹280 crore, and households re-spend 0.75 of every extra rupee (MPC = 0.75).",
+        "target": {
+          "x": 70
+        },
+        "ask": {
+          "prompt": "Use the slider to reach a ₹280 crore rise in income. How big must the government's injection be?",
+          "answer": 70,
+          "unit": "crore",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the extra government spending and watch the Total rise in income bar. Stop at ₹280 crore.",
+          "With MPC = 0.75 the multiplier k is 4, and ΔY = k × injection, so the injection is 280 ÷ 4."
+        ],
+        "explain": "k = 1 / (1 − 0.75) = 4, so injection = ΔY ÷ k = 280 ÷ 4 = **₹70 crore**. Each rupee spent on roads is re-spent round after round until income has grown four times over.",
+        "hi": {
+          "scenario": "एक राज्य सरकार सड़क-निर्माण कार्यक्रम की योजना बना रही है। वह चाहती है कि राज्य की कुल आय ₹280 करोड़ बढ़े, और परिवार हर अतिरिक्त रुपये का 0.75 फिर से ख़र्च करते हैं (MPC = 0.75)।",
+          "prompt": "स्लाइडर से आय में ₹280 करोड़ की बढ़त तक पहुँचिए। सरकार का निवेश (injection) कितना होना चाहिए?",
+          "unit": "करोड़",
+          "hints": [
+            "अतिरिक्त सरकारी ख़र्च खिसकाइए और Total rise in income वाली पट्टी देखिए। ₹280 करोड़ पर रुकिए।",
+            "MPC = 0.75 पर गुणक k = 4 है, और ΔY = k × निवेश, तो निवेश = 280 ÷ 4।"
+          ],
+          "explain": "k = 1 / (1 − 0.75) = 4, तो निवेश = ΔY ÷ k = 280 ÷ 4 = **₹70 करोड़**। सड़कों पर ख़र्च हुआ हर रुपया बार-बार ख़र्च होता है, जब तक आय चार गुना न बढ़ जाए।"
+        }
+      },
+      "question": {
+        "prompt": "Suppose people re-spent more: MPC = 0.9 instead of 0.75. How much would a ₹10 crore injection raise income?",
+        "options": [
+          "₹19 crore",
+          "₹40 crore",
+          "₹90 crore",
+          "₹100 crore"
+        ],
+        "answer": 3,
+        "perOptionFeedback": [
+          "That just adds 0.9 rounds on. The multiplier is 1 / (1 − MPC).",
+          "₹40 crore uses the old multiplier of 4. Recalculate k with MPC = 0.9.",
+          "₹90 crore is 9 × 10. Check the multiplier: 1 / (1 − 0.9).",
+          null
+        ],
+        "explain": "k = 1 / (1 − 0.9) = 1 / 0.1 = **10**, so ΔY = 10 × 10 = **₹100 crore**. The more of each rupee that is re-spent, the bigger the multiplier."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Flip the saving share",
+      "body": "The multiplier is just **1 ÷ MPS**. Flip the share that is saved: MPS 0.5 gives 2, MPS 0.25 gives 4, MPS 0.2 gives 5, MPS 0.1 gives 10."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Output gaps** compare actual output with potential output (LRAS):\n- **Recessionary (negative) gap** — actual output *below* potential; unemployment above the natural rate. Example: equilibrium ₹900 crore vs potential ₹1,000 crore → a ₹100 crore recessionary gap."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Equilibrium output is ₹1,450 crore and potential output is ₹1,500 crore. What does the economy have?",
+      "options": [
+        "An inflationary gap of ₹50 crore",
+        "A recessionary gap of ₹50 crore",
+        "No gap, because the numbers are close",
+        "A recessionary gap of ₹1,450 crore"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Output is *below* potential, not above it.",
+        null,
+        "Any difference between actual and potential output is a gap.",
+        "The gap is the difference between the two: 1,500 − 1,450."
+      ],
+      "explain": "Actual output is **below** potential by 1,500 − 1,450 = ₹50 crore: a **recessionary gap**, with unemployment above the natural rate."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "- **Inflationary (positive) gap** — actual output *above* potential; the economy overheats and demand-pull inflation builds.\nPolicy then aims to shift AD (or, less easily, SRAS) to close the gap — the bridge into fiscal and monetary policy in the next two lessons."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In an inflationary gap, unemployment is above the natural rate.",
+      "answer": false,
+      "why": "In an inflationary gap, actual output is above potential: the economy is overheating, unemployment is below the natural rate, and demand-pull inflation builds.",
+      "explain": "Unemployment above the natural rate goes with a **recessionary** gap, when output is below potential."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The **AD-AS model** is how economists read real crises. In the **2008 global financial crisis**, collapsing house and asset prices, frozen credit and plunging confidence cut consumption and investment — a huge *leftward* shift of **AD**. Real output fell below potential, opening a wide **recessionary gap** and pushing unemployment up. Governments responded with fiscal stimulus and central banks with rate cuts to shift AD back rightward."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l3/lehman-brothers-2008.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "TV reporters and onlookers on a New York street at night outside the brightly lit Lehman Brothers building, with a sign showing the date Sep 15.",
+        "caption": "Reporters outside Lehman Brothers in New York on 15 September 2008, the night the bank collapsed during the global financial crisis.",
+        "credit": {
+          "title": "File:Lehman Brothers-NYC-20080915.jpg",
+          "author": "Robert Scoble",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers-NYC-20080915.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo. As banks like this one failed in 2008, credit froze and confidence plunged, so people and firms cut consumption and investment. In the AD-AS model, what happened?",
+      "options": [
+        "SRAS shifted right",
+        "AD shifted left, opening a recessionary gap",
+        "AD shifted right, causing inflation",
+        "LRAS shifted left"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing here makes production cheaper. The shock hit spending.",
+        null,
+        "Spending fell, so AD moved left, not right.",
+        "The economy's long-run capacity didn't suddenly shrink; spending did."
+      ],
+      "explain": "Falling C and I is a **leftward shift of AD**. Output fell below potential, opening a **recessionary gap** and pushing unemployment up."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The **2020 COVID-19 shock** was unusual — a simultaneous **AD** collapse (lockdowns, fear, lost incomes) *and* an **SRAS** contraction (closed factories, snarled supply chains). That is why, as economies reopened with restored demand but still-constrained supply, prices surged: AD recovered faster than SRAS."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l3/lockdown-empty-street.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "An almost empty main road in a small Kerala town during the COVID-19 lockdown, with closed shops, a police checkpoint tent and traffic cones across the road.",
+        "caption": "Ponkunnam, Kerala, during the 2020 lockdown: shops shut, the road nearly empty, and a police checkpoint in the middle.",
+        "credit": {
+          "title": "File:Empty street during COVID-19 pandemic lockdown in India @ Ponkunnam.jpg",
+          "author": "Praveenp",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_street_during_COVID-19_pandemic_lockdown_in_India_%40_Ponkunnam.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. During lockdown, shoppers stayed home **and** many workplaces could not open. Which curves shifted left?",
+      "options": [
+        "Only AD",
+        "Only SRAS",
+        "Both AD and SRAS"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Spending did collapse, but closed factories and broken supply chains also cut what could be produced.",
+        "Supply was hit, but lost incomes and fear also cut spending.",
+        null
+      ],
+      "explain": "2020 was unusual: an **AD collapse** (lockdowns, fear, lost incomes) together with an **SRAS contraction** (closed factories, snarled supply chains)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Understanding *which curve shifts* is the analytical heart of the model. A pure AD fall lowers both output and prices (recession with disinflation); a pure SRAS fall lowers output but *raises* prices (stagflation). For exam diagrams, always state the initiating shock, the curve it shifts, the direction, and the resulting change in the price level and real output."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A sudden jump in world oil prices raises costs for every firm, while spending plans stay the same. What does the model predict?",
+      "options": [
+        "Output falls and the price level falls",
+        "Output rises and the price level rises",
+        "Output falls and the price level rises",
+        "Nothing changes in the short run"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Falling output *and* prices is what a pure AD fall gives. This shock hits supply.",
+        "Higher costs make firms produce less, not more.",
+        null,
+        "Higher costs shift SRAS straight away."
+      ],
+      "explain": "A pure **SRAS fall** lowers output but **raises** prices: **stagflation**. Always name the shock, the curve, the direction, and what happens to prices and output."
+    }
+  ]
+}

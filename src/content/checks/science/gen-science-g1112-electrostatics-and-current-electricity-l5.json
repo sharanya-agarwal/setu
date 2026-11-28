@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For circuits too complex for simple series/parallel reduction, we use **Kirchhoff's laws**.\n\n**Junction (current) rule — KCL:** the algebraic sum of currents entering a junction equals the sum leaving it:\n`ΣI_in = ΣI_out`.\nThis expresses **conservation of charge** — charge cannot accumulate at a point."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "At a junction, 5 A and 2 A flow in. One wire carries 4 A out. How much current flows out along the only other wire? ___ A",
+      "accepted": [
+        "3"
+      ],
+      "explain": "Current in = current out: 5 + 2 = 4 + I, so I = **3 A**. Charge can't pile up at the junction."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "OYerdzZPSI0",
+        "duration": 363,
+        "title": "Kirchhoff's current law | Circuit analysis | Electrical engineering | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "OYerdzZPSI0",
+          "title": "Kirchhoff's current law | Circuit analysis | Electrical engineering | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "why the currents flowing into a node must add up to zero, counting currents that flow out as negative."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Use the rule from the video. Four wires meet at a node. Counting currents **into** the node: +3 A, +2 A, −4 A and an unknown I. What is I?",
+      "options": [
+        "+1 A",
+        "−1 A, so 1 A actually flows out",
+        "+9 A",
+        "0 A"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Add them up: 3 + 2 − 4 + 1 = 2, not 0. The sum must be zero.",
+        null,
+        "That adds all the sizes, ignoring that −4 A flows out.",
+        "3 + 2 − 4 = 1, so I must cancel that 1 A."
+      ],
+      "explain": "3 + 2 − 4 + I = 0 gives I = **−1 A**. The minus sign just means 1 A flows out. Same rule as ΣI_in = ΣI_out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Loop (voltage) rule — KVL:** around any closed loop, the algebraic sum of potential changes is zero:\n`ΣΔV = 0`.\nThis expresses **conservation of energy** — a charge returning to its start has no net energy change."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A single loop has a 12 V cell and two resistors. The voltage across one resistor is 7 V. What is the voltage across the other?",
+      "options": [
+        "19 V",
+        "12 V",
+        "5 V",
+        "7 V"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The drops can't add up to more than the cell gives: going round the loop, the sum of changes is zero.",
+        "12 V is the whole cell. Part of it is already used across the first resistor.",
+        null,
+        "The resistors needn't share the voltage equally. Use the loop rule."
+      ],
+      "explain": "Round the loop: +12 − 7 − V = 0, so V = **5 V**. The energy each coulomb gets from the cell is all used up by the time it returns."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "*Sign conventions* for a loop: crossing a resistor in the direction of current gives −IR (a drop); against it, +IR. Crossing a cell from − to + terminal gives +ε; from + to − gives −ε. Choose a direction for each unknown current; a negative answer simply means the true current is opposite to your guess."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Going round a loop, you cross a 4 Ω resistor **against** the direction of its 2 A current. What potential change do you write?",
+      "options": [
+        "−8 V",
+        "+8 V",
+        "+2 V",
+        "−0.5 V"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "−IR is for crossing in the direction of the current. Against it, the sign flips.",
+        null,
+        "The change is I × R, not I alone: 2 × 4.",
+        "IR means multiply, not divide: 2 × 4 = 8."
+      ],
+      "explain": "Against the current you go from low to high potential: **+IR** = +2 × 4 = **+8 V**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "A minus answer isn't wrong",
+      "body": "You must guess a direction for each unknown current before you start. If you get I = −0.5 A, don't redo the problem: the current is 0.5 A in the **opposite** direction to your arrow. Keep your guesses fixed until the end."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Charge or energy?",
+      "instructions": "Tap each statement into the Kirchhoff law it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "j",
+            "label": "Junction rule (charge)"
+          },
+          {
+            "id": "l",
+            "label": "Loop rule (energy)"
+          }
+        ],
+        "items": [
+          {
+            "text": "3 A flows into a junction; 1 A and 2 A flow out",
+            "group": "j"
+          },
+          {
+            "text": "Branch currents in a parallel circuit add up to the main current",
+            "group": "j"
+          },
+          {
+            "text": "Charge can't pile up at a point in a wire",
+            "group": "j"
+          },
+          {
+            "text": "The voltages across lamps in series add up to the battery's voltage",
+            "group": "l"
+          },
+          {
+            "text": "A charge back at its starting point has gained no energy overall",
+            "group": "l"
+          },
+          {
+            "text": "+9 V in the cell, −4 V and −5 V across two resistors",
+            "group": "l"
+          }
+        ]
+      },
+      "explain": "Anything about currents meeting at a point is the **junction rule** (conservation of charge). Anything about voltages adding round a path is the **loop rule** (conservation of energy)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A real cell does work per unit charge as it drives current — this is its **electromotive force (EMF)**, ε, measured in volts. It is *not* a force; it is energy supplied per coulomb."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Every cell also has some **internal resistance** r (from its electrolyte and electrodes). When current I flows, some energy is dissipated inside the cell, so the **terminal potential difference** — the voltage actually available across the terminals — is less than the EMF:\n\n`V = ε − Ir`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A cell of EMF 9 V has internal resistance 0.5 Ω. It supplies 2 A. What is its terminal voltage? ___ V",
+      "accepted": [
+        "8"
+      ],
+      "explain": "V = ε − Ir = 9 − (2)(0.5) = 9 − 1 = **8 V**. The other 1 V is used up inside the cell."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "For a cell driving an external resistance R (the load):\n`ε = I(R + r)`, giving `I = ε/(R + r)`, and `V = IR`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Draw more current",
+      "instructions": "This cell has EMF 12 V and internal resistance 1 Ω. Drag the current and watch the terminal voltage sag.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Current (A)",
+          "min": 0,
+          "max": 6,
+          "step": 0.5,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "Terminal voltage",
+            "per": -1,
+            "plus": 12
+          },
+          {
+            "label": "Lost inside the cell",
+            "per": 1
+          }
+        ],
+        "unit": "V",
+        "readout": "I = {x} A: {0} V across the terminals and {1} V used up inside. Together they always make the 12 V EMF."
+      },
+      "challenge": {
+        "scenario": "A model car's motor works only while it gets at least 9.5 V across the cell's terminals. The cell has EMF 12 V and internal resistance 1 Ω.",
+        "target": {
+          "x": 2.5
+        },
+        "ask": {
+          "prompt": "Use the slider: what is the largest current the cell can deliver while still giving 9.5 V?",
+          "answer": 2.5,
+          "unit": "A",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Current slider and watch the Terminal voltage bar. Stop when it shows 9.5 V.",
+          "V = ε − Ir: the volts lost inside the cell are the gap between 12 V and 9.5 V, and r is 1 Ω."
+        ],
+        "explain": "9.5 = 12 − I × 1, so I = 12 − 9.5 = **2.5 A**. Any bigger current loses more volts inside the cell and the terminal voltage drops below 9.5 V.",
+        "hi": {
+          "scenario": "एक मॉडल कार की मोटर तभी चलती है जब सेल के टर्मिनलों पर कम से कम 9.5 V मिले। सेल का EMF 12 V और आंतरिक प्रतिरोध 1 Ω है।",
+          "prompt": "स्लाइडर से बताइए: 9.5 V देते हुए सेल अधिकतम कितनी धारा दे सकता है?",
+          "unit": "A",
+          "hints": [
+            "Current स्लाइडर को खिसकाइए और Terminal voltage वाली पट्टी देखिए। जब वह 9.5 V दिखाए, तब रुकिए।",
+            "V = ε − Ir: सेल के अंदर खोए वोल्ट 12 V और 9.5 V का अंतर हैं, और r = 1 Ω है।"
+          ],
+          "explain": "9.5 = 12 − I × 1, तो I = 12 − 9.5 = **2.5 A**। इससे ज़्यादा धारा पर सेल के अंदर ज़्यादा वोल्ट खोते हैं और टर्मिनल वोल्टेज 9.5 V से नीचे गिर जाता है।"
+        }
+      },
+      "question": {
+        "prompt": "Keep going past the end of the slider. At what current would the terminal voltage reach **zero**?",
+        "options": [
+          "6 A",
+          "24 A",
+          "It never reaches zero",
+          "12 A"
+        ],
+        "answer": 3,
+        "perOptionFeedback": [
+          "At 6 A the terminal voltage is still 12 − 6 = 6 V.",
+          "At 24 A, Ir would be 24 V, more than the whole EMF.",
+          "V = ε − Ir keeps falling as I grows: it hits zero when Ir = ε.",
+          null
+        ],
+        "explain": "V = 0 when Ir = ε, so I = ε/r = 12 ÷ 1 = **12 A**. That is the short-circuit current, the most the cell can ever give."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Key limits:\n- **Open circuit** (I = 0): V = ε — the terminal voltage equals the EMF only when no current is drawn.\n- **Short circuit** (R = 0): I = ε/r, the maximum current the cell can deliver.\nA good cell has small r, so its terminal voltage stays close to ε even under load."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A 1.5 V cell has internal resistance 0.5 Ω. Its terminals are joined by a thick wire (R ≈ 0). What current flows?",
+      "options": [
+        "0.75 A",
+        "3 A",
+        "Infinite current",
+        "1.5 A"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That multiplies by r. Short-circuit current is ε divided by r.",
+        null,
+        "The internal resistance still limits the current, even with no outside resistance.",
+        "That would need r = 1 Ω. Here r = 0.5 Ω."
+      ],
+      "explain": "Short circuit: I = ε/r = 1.5 ÷ 0.5 = **3 A**. It also heats the cell, so never short a battery."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1 — single loop.** A cell of EMF 6.0 V and internal resistance 1.0 Ω drives a 5.0 Ω resistor."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "EMF 6.0 V, r = 1.0 Ω, load R = 5.0 Ω. What's the first step?",
+      "options": [
+        "I = ε/R = 6.0/5.0 = 1.2 A",
+        "I = ε/(R + r) = 6.0/(5.0 + 1.0)",
+        "I = ε/r = 6.0/1.0 = 6 A"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That ignores the internal resistance. The current passes through r as well as R.",
+        null,
+        "ε/r is the short-circuit current, with no load at all."
+      ],
+      "reveal": "`I = ε/(R + r) = 6.0/(5.0 + 1.0) = 1.0 A`.",
+      "explain": "The current flows through both resistances, so I = ε/(R + r) = 6.0 ÷ 6.0 = **1.0 A**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "I = 1.0 A. What's the next step to find the terminal voltage?",
+      "options": [
+        "V = ε = 6.0 V",
+        "V = Ir = 1.0 × 1.0 = 1.0 V",
+        "V = ε − Ir = 6.0 − 1.0 × 1.0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "V equals ε only when no current flows. Here 1.0 A flows.",
+        "Ir is the voltage lost inside the cell, not the voltage at the terminals.",
+        null
+      ],
+      "reveal": "Terminal voltage: `V = ε − Ir = 6.0 − (1.0)(1.0) = 5.0 V` (equivalently V = IR = 1.0 × 5.0 = 5.0 V).",
+      "explain": "V = ε − Ir = **5.0 V**, and IR across the load gives the same 5.0 V: a handy check."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Example 2 — finding ε and r from data.** A cell gives terminal voltage 10 V when supplying 2.0 A, and 8.0 V when supplying 4.0 A. Using V = ε − Ir twice:\n`ε − 2.0r = 10` and `ε − 4.0r = 8.0`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We have ε − 2.0r = 10 and ε − 4.0r = 8.0. What's the next step?",
+      "options": [
+        "Subtract the second equation from the first to remove ε",
+        "Add the two equations",
+        "Set ε = 10 because that is the bigger voltage"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Adding gives 2ε − 6.0r = 18, which still has both unknowns.",
+        "10 V is a terminal voltage while current flows, so it's less than ε."
+      ],
+      "reveal": "Subtract: `2.0r = 2.0 → r = 1.0 Ω`, then `ε = 10 + 2.0(1.0) = 12 V`.",
+      "explain": "Subtracting cancels ε and leaves 2.0r = 2.0, so r = 1.0 Ω. Put r back into either equation: ε = **12 V**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "So the cell has EMF 12 V and internal resistance 1.0 Ω. This is exactly how EMF and r are measured experimentally from a V–I graph: intercept = ε, gradient = −r."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A torch cell gives 1.4 V when supplying 0.2 A, and 1.2 V when supplying 0.6 A. What is its internal resistance? ___ Ω",
+      "accepted": [
+        "0.5",
+        ".5"
+      ],
+      "explain": "The voltage fell by 0.2 V when the current rose by 0.4 A, so r = 0.2 ÷ 0.4 = **0.5 Ω**. Then ε = 1.4 + 0.2 × 0.5 = 1.5 V."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Internal resistance is why real power sources behave imperfectly.\n- **Starting a car:** cranking the engine draws a huge current (hundreds of amps). Because V = ε − Ir, the large I causes a big voltage drop across the battery's internal resistance, so the terminal voltage sags — you may see the headlights or dashboard dim for that moment."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A car battery has EMF 12.6 V and internal resistance 0.02 Ω. The starter motor draws 200 A. What is the terminal voltage while it cranks?",
+      "options": [
+        "12.6 V",
+        "4 V",
+        "8.6 V",
+        "12.2 V"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the EMF, the voltage only when no current flows.",
+        "4 V is the drop Ir inside the battery. Take it away from the EMF.",
+        null,
+        "Check the drop: 200 × 0.02 = 4 V, not 0.4 V."
+      ],
+      "explain": "V = ε − Ir = 12.6 − 200 × 0.02 = 12.6 − 4 = **8.6 V**. That sudden sag is why the headlights dim."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Batteries warming up:** the I²r dissipated inside the cell heats it, which is why heavily loaded battery packs (phones fast-charging, drone motors) get warm.\n- **Old or cold batteries** have higher internal resistance, so they cannot deliver high currents without their terminal voltage collapsing — the reason a phone may shut off in the cold even at '20%'."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A phone that switches off in the cold at 20% has lost its stored charge to the cold air.",
+      "answer": false,
+      "why": "The charge is still there. Cold raises the internal resistance, so under load V = ε − Ir drops too low for the phone.",
+      "explain": "Warm the phone up and it usually works again: the stored energy was never lost."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **Jump-starting** works by paralleling a healthy battery, effectively lowering the combined internal resistance so enough current reaches the starter motor.\n\nEvery one of these is V = ε − Ir made visible."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l5/jump-start.jpg",
+        "width": 800,
+        "height": 600,
+        "alt": "Inside a car's engine bay, red and black jump-lead clamps are fixed to the terminals of a car battery.",
+        "caption": "Jump leads clamped to a car battery: a second, healthy battery is joined in parallel.",
+        "credit": {
+          "title": "File:Battery-boost-whitby.jpg",
+          "author": "Mobiletireservicegta",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battery-boost-whitby.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: jump leads join a healthy battery to this one, + to + and − to −. Why does this help a weak battery start the car?",
+      "options": [
+        "It adds the two EMFs to make 24 V",
+        "It lowers the combined internal resistance, so a big current can flow without the voltage collapsing",
+        "It makes new charge for the weak battery",
+        "It cools the weak battery down"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding EMFs would need the batteries in series. Jump leads join them in parallel: + to +.",
+        null,
+        "Charge is never made, only moved. The help comes from lower internal resistance.",
+        "Temperature isn't the point: the two batteries share the large current."
+      ],
+      "explain": "In parallel the two internal resistances combine to a **smaller** one, so the large starter current causes a smaller Ir drop. The terminal voltage stays high enough to turn the motor."
+    }
+  ]
+}

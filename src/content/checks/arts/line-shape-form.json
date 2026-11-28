@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Artists build images from the **elements of art**: line, shape, form, space, colour, value (lightness/darkness), and texture. Learning to name them lets you *analyse* any artwork instead of just liking it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Meera is writing about a painting for her art notebook. Which of these is **not** one of the seven elements of art?",
+      "options": [
+        "Value",
+        "Texture",
+        "Frame",
+        "Space"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Value is on the list: it means how light or dark something is.",
+        "Texture is on the list: it is how a surface feels, or looks like it would feel.",
+        null,
+        "Space is on the list, even though it is the part artists don't draw."
+      ],
+      "explain": "The seven elements are line, shape, form, space, colour, value and texture. A **frame** goes around a painting, but it is not one of the building blocks the image is made from."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Seven in one sentence",
+      "body": "Take the first letters, L S F S C V T, and make a silly sentence: *Little Sita Feeds Sixteen Cows Very Tenderly*. Line, Shape, Form, Space, Colour, Value, Texture. A silly sentence is easier to remember than a list."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/line-shape-form/warli-painting.jpg",
+        "width": 500,
+        "height": 500,
+        "alt": "A Warli painting in white on a brown mud wall: a ring of dancing figures holding hands, each body made of two triangles with a small circle for the head, inside a circular border of stripes and dots.",
+        "caption": "A Warli painting from Maharashtra. Every dancer is built from two triangles, a circle and a few thin lines.",
+        "credit": {
+          "title": "File:Warli painting.jpg",
+          "author": "Omrmankar",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warli_painting.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the Warli painting: each dancer is two flat white triangles and a circle, with thin arms and legs, and there is no shading anywhere. Which two elements is the painter mainly using?",
+      "options": [
+        "Form and value",
+        "Line and shape",
+        "Texture and colour",
+        "Value and space"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Form needs shading to look solid, and these figures have none. They are flat outlines and lines.",
+        null,
+        "The painting uses only one colour, white, so colour is not doing the main work. Look at what each dancer is built from.",
+        "There is no light-to-dark shading, so value is not the main element. Look at what each dancer is built from."
+      ],
+      "explain": "The dancers are flat **shapes** (triangles and circles) joined by thin **lines** for arms and legs. With no shading there is no form: Warli painters tell a whole story with just line and shape."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **shape** is flat (2D) — a circle. A **form** is 3D — a sphere. Adding **value** (shading from light to dark) is what turns a flat circle into a form that looks round and solid."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Arjun draws a laddoo as a plain circle outline with no shading at all. On paper, what is his laddoo?",
+      "options": [
+        "A form, because a real laddoo is round",
+        "A shape, because it is flat with no shading",
+        "Negative space",
+        "Implied texture"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A real laddoo is a form, but the drawing is only an outline. Without shading it stays flat on the page.",
+        null,
+        "Negative space is the empty area around the laddoo, not the laddoo itself.",
+        "Texture is about how a surface feels or looks like it would feel. A plain outline shows no surface at all."
+      ],
+      "explain": "A plain outline is a flat **shape**. To turn it into a **form** that looks round and solid, Arjun would add **value**: light on one side, darker shading on the other."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Flat or solid?",
+      "instructions": "Tap each one into the right group: is it a flat 2D shape, or a 3D form with depth?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "shape",
+            "label": "Shape (2D, flat)"
+          },
+          {
+            "id": "form",
+            "label": "Form (3D, depth)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Circle",
+            "group": "shape"
+          },
+          {
+            "text": "Sphere",
+            "group": "form"
+          },
+          {
+            "text": "Square",
+            "group": "shape"
+          },
+          {
+            "text": "Cube",
+            "group": "form"
+          },
+          {
+            "text": "Triangle",
+            "group": "shape"
+          },
+          {
+            "text": "Cone",
+            "group": "form"
+          },
+          {
+            "text": "A rangoli pattern on the floor",
+            "group": "shape"
+          },
+          {
+            "text": "A clay diya you can hold",
+            "group": "form"
+          }
+        ]
+      },
+      "explain": "Every **form** has a flat **shape** partner: circle and sphere, square and cube, triangle and cone. A rangoli lies flat on the floor, so it is made of shapes; a clay diya has depth you can hold, so it is a form."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Chapati or laddoo?",
+      "body": "A **shape** is flat as a chapati; a **form** is round as a laddoo. To turn the chapati into a laddoo on paper, you need **value**: keep one side light where the light hits it, and shade the far side dark."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Space** is the element that surrounds and sits between things. The area your subject fills is **positive space**; the 'empty' area around it is **negative space** — and it is never wasted. Skilled designers shape the negative space just as deliberately as the subject itself."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A photo shows one red kite flying in a huge, clear blue sky. Which part of the photo is the **negative space**?",
+      "options": [
+        "The kite",
+        "The kite's string",
+        "The empty sky around the kite",
+        "The red colour of the kite"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The kite is the subject, so it fills the positive space.",
+        "The string belongs to the subject, so it is part of the positive space too.",
+        null,
+        "Red is a colour, not an area of the picture. Space is about areas: the subject, and what is around it."
+      ],
+      "explain": "The kite (and its string) is the subject, the **positive space**. The empty sky around it is the **negative space**, and here it does a job: all that empty blue makes the small kite feel high and free."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/line-shape-form/rubin-vase.png",
+        "width": 960,
+        "height": 540,
+        "alt": "A white, shaded vase standing in the middle of a dark grey background. The dark areas on its left and right are shaped like two faces in profile, looking at each other.",
+        "caption": "Rubin's vase: look at the white vase, then look only at the dark areas on either side of it.",
+        "credit": {
+          "title": "File:Rubin vase.png",
+          "author": "PaoloGonzalez",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubin_vase.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the white vase is the subject. The dark areas on either side of it are shaped like two faces looking at each other. What are those dark areas?",
+      "options": [
+        "Negative space",
+        "Positive space",
+        "Implied texture",
+        "Form"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "If the vase is the subject, the vase fills the positive space. The dark areas are what surrounds it.",
+        "Texture is about how a surface feels or looks like it would feel. These dark areas are about where things are.",
+        "Form is a 3D object. The dark areas are the 'empty' surroundings of the vase."
+      ],
+      "explain": "The vase fills the **positive space**, and the dark surroundings are the **negative space**. The artist shaped that negative space so carefully that it hides a second picture: two faces. That is why negative space is never wasted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Some famous logos hide a second image inside their negative space, and portrait artists often check a drawing by looking only at the gaps between features. If the empty shapes are right, the figure must be right too."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kavya's drawing of her grandmother's face looks a little wrong, but she can't see why. What check could she do, using negative space?",
+      "options": [
+        "Add more colour to the face",
+        "Look only at the gaps between the eyes, nose and mouth, and compare them with the real face",
+        "Make every line darker",
+        "Rub out the background"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Colour won't fix shapes that are in the wrong place. Look at the empty areas instead.",
+        null,
+        "Darker lines make mistakes easier to see, not easier to find. Look at the empty areas instead.",
+        "The background isn't the problem. The useful empty areas are the gaps between the features."
+      ],
+      "explain": "Portrait artists check a drawing by looking only at the **gaps between features**. If those empty shapes match the real face, the features must be in the right places too."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The squint test",
+      "body": "Squint at your drawing until the details blur. Now you only see big light and dark areas, so the empty shapes around your subject jump out. If an empty shape looks odd, the subject next to it is probably off too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Horizontal** lines feel calm, **vertical** lines feel strong and stable, and **diagonal** or zig-zag lines feel full of energy and movement. Artists choose line direction deliberately to set a mood."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Lie down, stand up, run",
+      "body": "Act the lines out. **Horizontal** is you lying down to sleep: calm. **Vertical** is you standing tall: strong and stable. **Diagonal** is you leaning forward to run: energy and movement."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "What mood do these lines make?",
+      "instructions": "Each picture idea is mostly one kind of line. Tap it into the mood those lines create.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "calm",
+            "label": "Calm (horizontal)"
+          },
+          {
+            "id": "strong",
+            "label": "Strong and stable (vertical)"
+          },
+          {
+            "id": "energy",
+            "label": "Energy and movement (diagonal)"
+          }
+        ],
+        "items": [
+          {
+            "text": "A flat sea meeting the sky at sunset",
+            "group": "calm"
+          },
+          {
+            "text": "A child asleep, lying on a mat",
+            "group": "calm"
+          },
+          {
+            "text": "Tall temple pillars standing in a row",
+            "group": "strong"
+          },
+          {
+            "text": "The Qutub Minar rising straight up",
+            "group": "strong"
+          },
+          {
+            "text": "A zig-zag lightning bolt",
+            "group": "energy"
+          },
+          {
+            "text": "Rain slanting sideways in a storm",
+            "group": "energy"
+          },
+          {
+            "text": "A cricketer leaning forward mid-sprint",
+            "group": "energy"
+          }
+        ]
+      },
+      "explain": "The sea's horizon and a sleeping child are **horizontal**: calm. Pillars and the Qutub Minar are **vertical**: strong and stable. Lightning, slanting rain and a leaning runner are **diagonal** or zig-zag: full of energy and movement."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Rohan is designing a poster for a quiet evening of lullabies. Which lines should fill his background?",
+      "options": [
+        "Sharp zig-zags",
+        "Steep diagonals",
+        "Long, gentle horizontal lines",
+        "Crossing lines pointing every way"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Zig-zags are full of energy: great for a dance party, wrong for lullabies.",
+        "Diagonals feel like movement, which would fight the quiet mood.",
+        null,
+        "Lines going every way feel busy and restless, not quiet."
+      ],
+      "explain": "**Horizontal** lines feel calm, like a flat horizon or someone lying down to sleep, so they match a quiet lullaby evening. Diagonals and zig-zags would make the poster feel full of energy instead."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "**Texture** is how a surface feels — or how it *looks* like it would feel. A sculpture's rough bronze is **actual texture**; a painting of a dragon whose scales look bumpy on a perfectly smooth canvas is **implied texture**, created with clever marks of line and value."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/line-shape-form/durer-rhinoceros.jpg",
+        "width": 500,
+        "height": 393,
+        "alt": "A black-and-white print of a rhinoceros in side view. Its skin is drawn like armour plates covered in small dots, circles and scaly patterns, made entirely of fine lines. German writing runs along the top.",
+        "caption": "Albrecht Dürer's Rhinoceros (1515), a print on flat paper. Every bump and scale is made with lines.",
+        "credit": {
+          "title": "File:Albrecht Dürer, The Rhinoceros, 1515, NGA 47903.jpg",
+          "author": "Albrecht Dürer",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer%2C_The_Rhinoceros%2C_1515%2C_NGA_47903.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the rhino's skin looks like bumpy, scaly armour, but the print is on flat, smooth paper. What kind of texture is that?",
+      "options": [
+        "Actual texture",
+        "Negative space",
+        "Implied texture",
+        "Form"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Actual texture is one you could really feel. Run a finger over this print and you would feel flat paper.",
+        "Negative space is the empty area around the rhino. The question is about how its skin looks.",
+        null,
+        "Form is about looking 3D and solid. The question is about how the skin's surface looks like it would feel."
+      ],
+      "explain": "The bumps exist only to the eye, so this is **implied texture**. Dürer made it with patterns of tiny lines, dots and circles, which is exactly the clever marks of line and value the card describes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Which of these is **actual** texture?",
+      "options": [
+        "Scales painted on a smooth poster",
+        "The rough bark of a neem tree you can touch",
+        "Fluffy idlis in a menu photo",
+        "Shiny fur drawn in a cartoon"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The poster is smooth, so the scales only look bumpy: that is implied texture.",
+        null,
+        "A photo is flat. The idlis only look fluffy: that is implied texture.",
+        "A drawing is flat. The fur only looks soft: that is implied texture."
+      ],
+      "explain": "**Actual texture** is a texture you could really feel with your fingers, like tree bark or rough bronze. The other three only *look* that way on a flat surface, so they are implied texture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Advertisers rely on implied texture constantly: the gleam on a new car, the fizz on a cold drink, the softness of a jumper in a catalogue photo. None of it is really there — your eye is being persuaded by the elements of art."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "The crunchy look of a samosa on a printed food-delivery menu is actual texture.",
+      "answer": false,
+      "why": "The menu is smooth paper, so the crunch only looks real. That is implied texture, made with careful light and dark in the photo.",
+      "explain": "If you can't feel it with your fingers, it is **implied** texture. Adverts and menus use it all the time to make you want what they show."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "shortcut",
+      "title": "The fingertip test",
+      "body": "Not sure which texture it is? Imagine touching it. If your fingertip would feel the bumps, it is **actual** texture. If your fingertip would feel flat paper, screen or canvas, it is **implied** texture."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "A jute bag feels rough and scratchy when you hold it. Its roughness is ___ texture.",
+      "accepted": [
+        "actual",
+        "real"
+      ],
+      "explain": "You can really feel the jute's roughness with your fingers, so it is **actual** texture."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Priya draws a mango as a plain outline. Then she shades one side dark, leaves a light patch where the sun hits it, and adds tiny dots so the skin looks slightly bumpy. Which elements has she added to her outline?",
+      "options": [
+        "Line and negative space",
+        "Colour and space",
+        "Vertical and horizontal lines",
+        "Value and implied texture"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The outline was already line, and nothing about the space around the mango changed. Look at the shading and the dots.",
+        "She hasn't changed any colours. Light and dark shading is a different element.",
+        "Line direction isn't the point here. Look at what the shading and the dots do.",
+        null
+      ],
+      "explain": "The light-to-dark shading is **value**, which turns her flat mango **shape** into a round **form**. The tiny dots make the skin look bumpy on smooth paper, which is **implied texture**."
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Electric current** is the rate of flow of charge past a point:\n\n`I = Q / t` (steady current), SI unit the **ampere (A)** = C·s⁻¹.\n\nConventional current is taken in the direction positive charge would flow — opposite to the actual electron drift in a metal."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A phone charger pushes 1800 C of charge into a phone in 30 minutes. What is the average current? ___ A",
+      "accepted": [
+        "1",
+        "1.0"
+      ],
+      "explain": "Change the time to seconds first: 30 min = 1800 s. I = Q / t = 1800 ÷ 1800 = **1 A**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Inside a metal, free electrons move randomly at high speed, but an applied field superimposes a slow net **drift velocity** v_d. If there are n free electrons per unit volume in a wire of cross-sectional area A:\n\n`I = n A v_d e`."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "v-En7qY5vzY",
+        "duration": 744,
+        "title": "Drift velocity (concept & intuition) | Electricity | Physics | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "v-En7qY5vzY",
+          "title": "Drift velocity (concept & intuition) | Electricity | Physics | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "the difference between the fast, random thermal motion of free electrons and the slow drift that an electric field adds on top."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows two kinds of electron motion in a wire. Which one makes the electric current?",
+      "options": [
+        "The fast random thermal motion",
+        "Both equally",
+        "The slow drift caused by the applied field",
+        "Neither: current is the movement of the metal ions"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Random motion goes every way equally, so it carries no net charge past a point.",
+        "The random part cancels out over many electrons. Only one part gives a net flow.",
+        null,
+        "The ions stay fixed in the lattice. Free electrons carry the current in a metal."
+      ],
+      "explain": "The random motion averages to zero. The field adds a slow net **drift** in one direction, and that drift is what I = nAv_d e counts."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Guess first: in a wire carrying a few amperes, how fast do the electrons drift along?",
+      "options": [
+        "Close to the speed of light",
+        "About 1 km per second",
+        "Less than 1 mm per second"
+      ],
+      "answer": 2,
+      "reveal": "Drift speeds are only fractions of a millimetre per second. A snail is faster. The lamp still lights at once, for the reason on the next card.",
+      "explain": "There are so many free electrons in a metal (n is huge) that a tiny v_d already gives a large current."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Drift velocities are tiny (fractions of a mm·s⁻¹), yet lamps light instantly because the *field* propagates near light-speed, setting all electrons moving almost at once. The **current density** J = I/A relates the microscopic and macroscopic pictures."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Electrons crawl, the signal flies",
+      "body": "Think of a pipe already full of marbles: push one in at one end and one pops out at the other end at once. The wire is already full of free electrons, and the field reaches all of them almost instantly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The same current flows through a thick part and a thin part of one wire. Where do the electrons drift faster?",
+      "options": [
+        "In the thick part",
+        "In the thin part",
+        "The same in both",
+        "They stop in the thin part"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "With more area, the same current needs less drift speed. Look at I = nAv_d e.",
+        null,
+        "I, n and e are the same, so if A changes, v_d must change too.",
+        "Current is the same all along the wire, so the electrons must keep moving."
+      ],
+      "explain": "I = nAv_d e with I, n and e fixed, so v_d ∝ 1/A. A smaller area means a **faster drift in the thin part**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Ohm's law** states that, at constant temperature, the current through a conductor is proportional to the potential difference across it:\n\n`V = IR`,\n\nwhere R is the **resistance** in **ohms (Ω)**. A conductor obeying this (a straight-line V–I graph through the origin) is **ohmic**; a filament lamp or diode is **non-ohmic** (curved V–I graph)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A 9 V battery drives 0.3 A through a resistor. What is its resistance? ___ Ω",
+      "accepted": [
+        "30"
+      ],
+      "explain": "R = V / I = 9 ÷ 0.3 = **30 Ω**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Resistance depends on the material and the conductor's shape:\n\n`R = ρ L / A`,\n\nwhere `ρ` is the **resistivity** (Ω·m), L the length, and A the cross-sectional area. Resistivity is an intrinsic material property; its reciprocal is conductivity σ = 1/ρ."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A wire is stretched to **twice its length**. Its volume stays the same, so its cross-section halves. What happens to its resistance?",
+      "options": [
+        "It doubles",
+        "It stays the same",
+        "It halves",
+        "It becomes 4 times bigger"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That counts only the longer length. The thinner area raises R again.",
+        "The material is the same, so ρ stays the same, but L and A both changed.",
+        "A longer, thinner wire resists more, not less.",
+        null
+      ],
+      "explain": "R = ρL/A. L doubles (× 2) and A halves (another × 2), so R becomes **4 times** bigger."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Copper or nichrome?",
+      "instructions": "Both wires have a 1 mm² cross-section. Copper has 0.017 Ω per metre, nichrome 1.1 Ω per metre. Drag the length.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Length (m)",
+          "min": 1,
+          "max": 10,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Copper",
+            "per": 0.017
+          },
+          {
+            "label": "Nichrome",
+            "per": 1.1
+          }
+        ],
+        "unit": "Ω",
+        "readout": "{x} m of wire: copper {0} Ω, nichrome {1} Ω. Same shape, very different resistivity."
+      },
+      "challenge": {
+        "scenario": "A room heater's coil needs a resistance of 8.8 Ω, made from this nichrome wire (1 mm² cross-section).",
+        "target": {
+          "x": 8
+        },
+        "ask": {
+          "prompt": "Use the slider: how many metres of nichrome wire does the coil need?",
+          "answer": 8,
+          "unit": "m",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Length slider and watch the Nichrome bar. Stop when it shows 8.8 Ω.",
+          "Each metre of this nichrome adds 1.1 Ω. Divide 8.8 by 1.1."
+        ],
+        "explain": "R = ρL/A grows in step with length: each metre gives 1.1 Ω, so L = 8.8 ÷ 1.1 = **8 m**. The same 8 m of copper would give only about 0.14 Ω.",
+        "hi": {
+          "scenario": "एक रूम हीटर की कुंडली को 8.8 Ω प्रतिरोध चाहिए, जो इसी नाइक्रोम तार (1 mm² अनुप्रस्थ काट) से बनेगी।",
+          "prompt": "स्लाइडर से बताइए: कुंडली के लिए कितने मीटर नाइक्रोम तार चाहिए?",
+          "unit": "m",
+          "hints": [
+            "Length स्लाइडर को खिसकाइए और Nichrome वाली पट्टी देखिए। जब वह 8.8 Ω दिखाए, तब रुकिए।",
+            "इस नाइक्रोम का हर मीटर 1.1 Ω जोड़ता है। 8.8 को 1.1 से भाग दीजिए।"
+          ],
+          "explain": "R = ρL/A लंबाई के साथ बढ़ता है: हर मीटर 1.1 Ω देता है, तो L = 8.8 ÷ 1.1 = **8 m**। उतना ही 8 m ताँबा सिर्फ़ लगभग 0.14 Ω देता।"
+        }
+      },
+      "question": {
+        "prompt": "5 m of the nichrome wire has 5.5 Ω. How long must the copper wire (same area) be to have the same resistance?",
+        "options": [
+          "5 m",
+          "About 65 m",
+          "About 320 m",
+          "About 0.08 m"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "Same length gives copper only 0.085 Ω. Copper resists far less per metre.",
+          "Check the division: 5.5 ÷ 0.017 is a few hundred.",
+          null,
+          "Copper needs to be longer, not shorter: it has a much lower resistivity."
+        ],
+        "explain": "Copper has 0.017 Ω per metre, so 5.5 ÷ 0.017 ≈ **320 m**. That is why heaters use nichrome and wiring uses copper."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "For metals, ρ *increases* with temperature (more lattice vibration scattering electrons); for semiconductors it typically *decreases* with temperature (more charge carriers freed)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "When a copper wire gets hotter, its resistance goes down.",
+      "answer": false,
+      "why": "Copper is a metal. Its ions vibrate more when hot and scatter the electrons more, so ρ and R go up.",
+      "explain": "Metals: hotter means **higher** resistance. Semiconductors usually go the other way, because heat frees more charge carriers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Series:** the same current flows through each resistor; the voltages add. The equivalent resistance is the sum:\n`R_series = R₁ + R₂ + R₃ + …` (larger than any single resistor)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Resistors of 10 Ω, 20 Ω and 30 Ω are joined in series. What is the equivalent resistance? ___ Ω",
+      "accepted": [
+        "60"
+      ],
+      "explain": "In series the resistances add: 10 + 20 + 30 = **60 Ω**, bigger than any one of them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Parallel:** each resistor has the same voltage; the currents add. The reciprocals add:\n`1/R_parallel = 1/R₁ + 1/R₂ + …` (smaller than the smallest resistor). For two: `R = R₁R₂/(R₁ + R₂)`.\n\n(Note the contrast with capacitors, which combine the opposite way.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A 12 Ω and a 4 Ω resistor are joined in **parallel**. What is the equivalent resistance?",
+      "options": [
+        "16 Ω",
+        "8 Ω",
+        "0.33 Ω",
+        "3 Ω"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Adding is the series rule. Parallel gives less than the smallest.",
+        "8 is the average. Use product over sum.",
+        "0.33 is 1/R. Turn it back over: R = 1 ÷ (1/3) = 3 Ω.",
+        null
+      ],
+      "explain": "R = R₁R₂/(R₁ + R₂) = 48 ÷ 16 = **3 Ω**, smaller than 4 Ω."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Equal resistors in parallel",
+      "body": "n equal resistors R in parallel give **R ÷ n**. Two 10 Ω resistors make 5 Ω; four 20 Ω resistors make 5 Ω. For two unequal ones, product over sum. Your answer must be smaller than the smallest resistor."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Electrical power** dissipated in a resistor:\n`P = VI = I²R = V²/R`,\nmeasured in watts (W). The energy dissipated as heat in time t is `E = Pt`, the basis of the kilowatt-hour used for domestic billing (1 kWh = 3.6 × 10⁶ J)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Aarav's family runs a 2000 W geyser for 30 minutes every day for 30 days. Electricity costs ₹7 per kWh (one unit). What does the geyser cost that month?",
+      "options": [
+        "₹210",
+        "₹420",
+        "₹7",
+        "₹2,10,000"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That uses 1 hour a day. 30 minutes is 0.5 h.",
+        "₹7 is the cost of a single unit. Count all the kWh first.",
+        "That uses watts instead of kilowatts. 2000 W = 2 kW."
+      ],
+      "explain": "E = Pt = 2 kW × 0.5 h × 30 days = 30 kWh, and 30 × ₹7 = **₹210**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The relations P = I²R and R = ρL/A shape electrical engineering.\n- **High-voltage transmission:** to deliver a fixed power P = VI, using a very high voltage means a small current, and since line losses are I²R, minimizing current drastically cuts wasted heat. This is why the grid steps voltage up to hundreds of kilovolts."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l4/transmission-lines-pattiseema.jpg",
+        "width": 500,
+        "height": 750,
+        "alt": "A tall steel lattice transmission tower stands on concrete pillars in a wide river, carrying several high-voltage cables across, with green hills behind.",
+        "caption": "High-tension lines crossing the Godavari at Pattiseema, Andhra Pradesh. The grid sends power at very high voltage.",
+        "credit": {
+          "title": "File:Power transmission lines (High Tension) at Pattiseema.jpg",
+          "author": "vijay chennupati",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_transmission_lines_(High_Tension)_at_Pattiseema.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: these lines carry power at very high voltage. If the same power is sent at **10 times** the voltage, what happens to the heat wasted in the lines?",
+      "options": [
+        "It falls to 1/10",
+        "It falls to 1/100",
+        "It rises 10 times",
+        "It stays the same, because the power is the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The current falls to 1/10, but the loss is I²R, so square that.",
+        null,
+        "Higher voltage means a smaller current for the same power, and less heat.",
+        "The power delivered is the same, but the loss in the line depends on the current, which has changed."
+      ],
+      "explain": "P = VI fixed, so 10 times V means I falls to 1/10. Loss = I²R falls to (1/10)² = **1/100**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Heating elements** (kettles, toasters, ovens) use high-resistivity alloys like nichrome so that P = V²/R produces useful heat; the wire is chosen thin and long to raise R.\n- **Fuses and circuit breakers** exploit I²R heating: excess current melts a thin wire, breaking the circuit before damage or fire."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l4/toaster-glowing.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A white two-slice toaster seen from above, with thin heating wires glowing bright red inside both slots.",
+        "caption": "A toaster's heating wires glow red-hot: P = V²/R turning electrical energy into heat.",
+        "credit": {
+          "title": "File:Toaster with filament glowing.JPG",
+          "author": "Meganbeckett27",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toaster_with_filament_glowing.JPG"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l4/fuses-ok-and-melted.jpg",
+        "width": 960,
+        "height": 481,
+        "alt": "Two pink plug-in car fuses side by side. Through the window of the left one, a thin metal strip is unbroken. In the right one the strip has a gap and the plastic around the window is scorched.",
+        "caption": "Two fuses of the same rating: the left one is fine, the right one has blown.",
+        "credit": {
+          "title": "File:4 A insert fuses - OK and melted.jpg",
+          "author": "Cjp24",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4_A_insert_fuses_-_OK_and_melted.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the two fuses: the strip in the right one has melted. What melted it?",
+      "options": [
+        "Too much voltage pressed the strip apart",
+        "A current bigger than its rating heated the strip (I²R) until it melted",
+        "The strip wore out from normal use",
+        "Static charge built up on the plastic"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Voltage doesn't push metal apart. The strip was heated by the current through it.",
+        null,
+        "A fuse is built to stay whole at its normal current. It melts when the current is too large.",
+        "The scorch marks show heating by current, not static charge."
+      ],
+      "explain": "Heat produced = I²R. Too much current heats the thin strip until it **melts**, which breaks the circuit before the wiring can overheat or catch fire."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The same equations explain why thick copper cables (large A, small R) carry current with little loss, while a thin filament (small A, large R) glows white-hot."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "House wiring uses thick copper cable because a large cross-section gives a small resistance, so little energy is wasted as heat.",
+      "answer": true,
+      "why": "R = ρL/A: copper has a low ρ, and a large A makes R even smaller, so the I²R loss is small.",
+      "explain": "Thick and copper means **low R**, so little heat in the walls. A thin, high-resistance filament does the opposite on purpose."
+    }
+  ]
+}

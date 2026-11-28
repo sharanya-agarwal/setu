@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The **slope** (gradient) *m* measures steepness as 'rise over run':\n\n`m = (y₂ − y₁)/(x₂ − x₁) = tan θ`\n\nwhere *θ* is the **angle of inclination** the line makes with the positive x-axis (0° ≤ θ < 180°). A horizontal line has *m = 0*; a vertical line has *undefined* slope because the run is zero."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l2/slope-rise-run.png",
+        "width": 960,
+        "height": 1035,
+        "alt": "A straight orange line on x and y axes passing through two blue points, (x₁, y₁) lower down and (x₂, y₂) higher up. A purple horizontal step Δx = x₂ − x₁ and a green vertical step Δy = y₂ − y₁ make a right angle between them, and the angle θ between the line and the x-axis is marked twice.",
+        "caption": "Slope is the vertical step Δy divided by the horizontal step Δx; the angle θ is the line's angle of inclination.",
+        "credit": {
+          "title": "File:Wiki slope in 2d.svg",
+          "author": "Maschen",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiki_slope_in_2d.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Suppose the two points are **(1, 2)** and **(4, 8)**. What is the slope of the line?",
+      "options": [
+        "1/2",
+        "2",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is run over rise, upside down. Slope is rise (Δy) over run (Δx).",
+        null,
+        "6 is only the rise, Δy = 8 − 2. Divide it by the run.",
+        "3 is only the run, Δx = 4 − 1. Slope is the rise divided by the run."
+      ],
+      "explain": "Rise Δy = 8 − 2 = 6, run Δx = 4 − 1 = 3, so m = 6/3 = **2**: the line climbs 2 units for every 1 unit across."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The line through (3, 1) and (3, 7) has slope 0.",
+      "answer": false,
+      "why": "Both points have x = 3, so the run is 3 − 3 = 0. That makes the line vertical, and its slope is undefined, not 0. Slope 0 belongs to a horizontal line.",
+      "explain": "Rise 6 over run 0 cannot be worked out: a vertical line has undefined slope."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "You rise before you run",
+      "body": "Every morning you rise out of bed before you run to school. Slope works the same way: **rise on top, run underneath**. And remember that a run of 0, a wall, cannot be climbed: that slope is undefined."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The main equational forms are:\n\n- **Slope-intercept:** `y = mx + c` (slope *m*, y-intercept *c*)\n- **Point-slope:** `y − y₁ = m(x − x₁)` (through a known point)\n- **Two-point:** `y − y₁ = ((y₂−y₁)/(x₂−x₁))(x − x₁)`\n- **Intercept form:** `x/a + y/b = 1` (x-intercept *a*, y-intercept *b*)\n- **General form:** `ax + by + c = 0`\n\nEvery line is expressible in the general form; its slope is *−a/b* (for *b ≠ 0*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What is the slope of the line **2x + 5y − 10 = 0**?",
+      "options": [
+        "−2/5",
+        "2/5",
+        "−5/2",
+        "2"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The general-form slope is −a/b. The minus sign is part of it.",
+        "That is −b/a, upside down. Put a on top: −a/b.",
+        "2 is just the coefficient of x. Divide by b and keep the minus: −a/b."
+      ],
+      "explain": "a = 2, b = 5, so m = −a/b = **−2/5**. Check by solving for y: 5y = −2x + 10, so y = −(2/5)x + 2."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In intercept form, the line **x/4 + y/(−3) = 1** crosses the y-axis at which point?",
+      "options": [
+        "(0, 4)",
+        "(4, 0)",
+        "(0, −3)",
+        "(0, 3)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "4 sits under x, so it is the x-intercept. The y-intercept sits under y.",
+        "(4, 0) is where the line crosses the x-axis.",
+        null,
+        "Keep the sign: the number under y is −3."
+      ],
+      "explain": "In x/a + y/b = 1, b is the y-intercept. Here b = −3, so the line crosses the y-axis at **(0, −3)**. Check: put x = 0 and y/(−3) = 1 gives y = −3."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "IL3UCuXrUzE",
+        "duration": 539,
+        "title": "Slope-intercept form | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "IL3UCuXrUzE",
+          "title": "Slope-intercept form | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the two numbers in y = mx + b tell you the slope and the point where the line crosses the y-axis. Setu writes c where the video writes b."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video the form is written y = mx + b. For **y = −2x + 7**, what are the slope and the y-intercept?",
+      "options": [
+        "Slope 7, y-intercept −2",
+        "Slope −2, y-intercept 7",
+        "Slope 2, y-intercept 7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Those are swapped. The number multiplying x is the slope.",
+        null,
+        "The minus sign belongs to the slope: this line goes down from left to right."
+      ],
+      "explain": "In y = mx + c, m multiplies x and c stands alone. So m = **−2** and the y-intercept is **7**: the line crosses at (0, 7)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Find the equation of the line through (1, 2) with slope 3.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Line through (1, 2) with slope 3. What's the next step?",
+      "options": [
+        "Write y = 3x + 2",
+        "Use point-slope: y − 2 = 3(x − 1), then tidy up",
+        "Write y − 1 = 3(x − 2)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That uses 2 as the y-intercept, but (1, 2) is not on the y-axis: its x is 1, not 0.",
+        null,
+        "The coordinates are swapped. In y − y₁ = m(x − x₁), y₁ = 2 and x₁ = 1."
+      ],
+      "reveal": "Use point-slope: `y − 2 = 3(x − 1)` → `y − 2 = 3x − 3` → `y = 3x − 1`.",
+      "explain": "Point-slope with (x₁, y₁) = (1, 2) and m = 3 gives y − 2 = 3(x − 1). Expanding and adding 2 gives **y = 3x − 1**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "So the slope-intercept form is *y = 3x − 1*, revealing a y-intercept of *−1*.\n\n*Now a line through (2, 3) and (5, 9).*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Line through (2, 3) and (5, 9). What's the next step?",
+      "options": [
+        "Find the slope: (5 − 2)/(9 − 3)",
+        "Find the slope: (9 − 3)/(5 − 2)",
+        "Write y = 9x + 5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is run over rise, upside down. Put the change in y on top.",
+        null,
+        "You cannot read a line off two points like that: find its slope first."
+      ],
+      "reveal": "First the slope: `m = (9 − 3)/(5 − 2) = 6/3 = 2`.",
+      "explain": "With two points, the slope comes first: rise 9 − 3 = 6 over run 5 − 2 = 3, so m = **2**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The slope is 2 and the line passes through (2, 3). What's the next step?",
+      "options": [
+        "y − 2 = 2(x − 3), so y = 2x − 4",
+        "y = 2x + 3",
+        "y − 3 = 2(x − 2), so y = 2x − 1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "x₁ and y₁ are swapped. The point is (2, 3), so y₁ = 3 and x₁ = 2.",
+        "3 is the point's y-value, not the y-intercept: the point is not on the y-axis.",
+        null
+      ],
+      "reveal": "Then point-slope through (2, 3): `y − 3 = 2(x − 2)` → `y = 2x − 1`. Either given point yields the same line — a useful self-check.",
+      "explain": "Point-slope through (2, 3): y − 3 = 2(x − 2), so **y = 2x − 1**. Using (5, 9) instead gives y − 9 = 2(x − 5), the same line."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A line passes through (2, 1) with slope −3. Written as y = mx + c, its c is ___",
+      "accepted": [
+        "7",
+        "+7"
+      ],
+      "explain": "y − 1 = −3(x − 2), so y − 1 = −3x + 6 and **y = −3x + 7**. Check: at x = 2, y = −6 + 7 = 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Slope is not an abstraction to a civil engineer — it is a legal limit. Wheelchair-access ramps are typically capped at a 1 : 12 gradient (slope ≈ 0.083), meaning every 1 unit of rise needs at least 12 units of run."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l2/wheelchair-ramp.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A gently sloping tiled ramp beside a few stone steps, with a green metal handrail along its edge.",
+        "caption": "A wheelchair ramp built next to steps: its gentle slope is a design rule, not a choice.",
+        "credit": {
+          "title": "File:Gerai Selera Impian Kota Damansara - Wheelchair Ramp.jpg",
+          "author": "Wiki Farazi",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerai_Selera_Impian_Kota_Damansara_-_Wheelchair_Ramp.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: a ramp like this may be no steeper than **1 : 12**. A school entrance is **0.5 m** above the ground. What is the shortest run the ramp can have?",
+      "options": [
+        "12 m",
+        "24 m",
+        "6 m",
+        "0.04 m"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "12 m is the run for a full 1 m of rise. This rise is only half of that.",
+        "That doubles 12 instead of halving it. 0.5 m is half of 1 m.",
+        null,
+        "That divides 0.5 by 12. Every 1 unit of rise needs 12 units of run, so multiply."
+      ],
+      "explain": "Every 1 m of rise needs 12 m of run, so 0.5 m of rise needs 0.5 × 12 = **6 m** of run. The slope is then 0.5/6 ≈ 0.083, right at the limit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Road engineers post steep grades as percentages (an 8% grade is slope 0.08); railway lines demand far gentler slopes because steel wheels grip poorly. Ski-run difficulty, roof pitch and solar-panel tilt are all slope decisions. Reading `y = mx + c` fluently means reading these constraints directly off a plan."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A sign on a ghat road near Mahabaleshwar warns of a **6% grade**. What slope is that?",
+      "options": [
+        "0.06",
+        "6",
+        "0.6"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A slope of 6 would climb 6 m for every 1 m forward, far steeper than any road. A percentage is out of 100.",
+        "0.6 is 60%. Divide 6 by 100, not by 10."
+      ],
+      "explain": "6% means 6 out of 100: the road rises 6 m for every 100 m across, a slope of 6/100 = **0.06**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **Parallel lines** have *equal slopes*: `m₁ = m₂`.\n- **Perpendicular lines** have slopes whose product is −1: `m₁·m₂ = −1`, i.e. one slope is the negative reciprocal of the other.\n- A **vertical line** *x = k* has undefined slope and cannot be written as *y = mx + c*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Two lines, same slope",
+      "instructions": "Drag x and compare the two lines y = 2x + 1 and y = 2x + 5. Watch how far apart they stay.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "x",
+          "min": 0,
+          "max": 6,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "y on y = 2x + 1",
+            "per": 2,
+            "plus": 1
+          },
+          {
+            "label": "y on y = 2x + 5",
+            "per": 2,
+            "plus": 5
+          }
+        ],
+        "readout": "At x = {x}: the first line is at y = {0}, the second at y = {1}."
+      },
+      "challenge": {
+        "scenario": "Two water tanks fill from identical taps, each rising 2 cm a minute. The first starts with 1 cm of water and the second with 5 cm, so after x minutes their depths are 2x + 1 and 2x + 5 cm. The second tank is full at 15 cm.",
+        "target": {
+          "x": 5
+        },
+        "ask": {
+          "prompt": "Use the slider to fill the second tank to 15 cm. How deep is the water in the first tank at that moment?",
+          "answer": 11,
+          "unit": "cm",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag x (the minutes) and watch the second line's bar. Stop when it reaches 15.",
+          "Find the x where 2x + 5 = 15, then read the first line, y = 2x + 1, at that same x."
+        ],
+        "explain": "2x + 5 = 15 gives x = 5 minutes. Then the first tank holds 2 × 5 + 1 = **11 cm**. The gap is always 4 cm: equal slopes, so the lines are parallel.",
+        "hi": {
+          "scenario": "पानी की दो टंकियाँ एक जैसे नलों से भरती हैं, और हर एक में पानी हर मिनट 2 cm बढ़ता है। पहली में शुरू में 1 cm पानी है और दूसरी में 5 cm, तो x मिनट बाद गहराइयाँ 2x + 1 और 2x + 5 cm हैं। दूसरी टंकी 15 cm पर भर जाती है।",
+          "prompt": "स्लाइडर से दूसरी टंकी को 15 cm तक भरिए। उस समय पहली टंकी में पानी कितना गहरा है?",
+          "unit": "cm",
+          "hints": [
+            "x (मिनट) को खिसकाइए और दूसरी रेखा की पट्टी देखिए। जब वह 15 पर पहुँचे, तब रुकिए।",
+            "वह x ढूँढिए जहाँ 2x + 5 = 15 है, फिर उसी x पर पहली रेखा y = 2x + 1 पढ़िए।"
+          ],
+          "explain": "2x + 5 = 15 से x = 5 मिनट। तब पहली टंकी में 2 × 5 + 1 = **11 cm** पानी है। अंतर हमेशा 4 cm रहता है: ढाल बराबर हैं, इसलिए रेखाएँ समांतर हैं।"
+        }
+      },
+      "question": {
+        "prompt": "As x goes up, what happens to the gap between the two lines?",
+        "options": [
+          "It grows by 2 each step, so they spread apart",
+          "It stays 4, so the lines never meet: they are parallel",
+          "It shrinks until they cross at x = 4"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "Each line grows by 2 for each step in x, so the gap between them does not change.",
+          null,
+          "Both lines climb at the same rate, so one can never catch the other."
+        ],
+        "explain": "Both lines have slope **2**, so they rise at the same rate and the gap stays 5 − 1 = 4. Equal slopes mean **parallel** lines."
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Sort the lines",
+      "instructions": "Compare each line with y = 3x + 2. Is it parallel to it, perpendicular to it, or neither?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "par",
+            "label": "Parallel"
+          },
+          {
+            "id": "perp",
+            "label": "Perpendicular"
+          },
+          {
+            "id": "none",
+            "label": "Neither"
+          }
+        ],
+        "items": [
+          {
+            "text": "y = 3x − 7",
+            "group": "par"
+          },
+          {
+            "text": "6x − 2y + 1 = 0",
+            "group": "par"
+          },
+          {
+            "text": "y = −x/3 + 4",
+            "group": "perp"
+          },
+          {
+            "text": "x + 3y = 9",
+            "group": "perp"
+          },
+          {
+            "text": "y = −3x + 2",
+            "group": "none"
+          },
+          {
+            "text": "y = x/3 − 1",
+            "group": "none"
+          }
+        ]
+      },
+      "explain": "y = 3x + 2 has slope 3. **Parallel**: slope 3 (6x − 2y + 1 = 0 has slope −6/(−2) = 3). **Perpendicular**: slope −1/3, since 3 × (−1/3) = −1 (x + 3y = 9 has slope −1/3). y = −3x + 2 only flips the sign and y = x/3 − 1 only flips the fraction: you need both for perpendicular."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "When converting *ax + by + c = 0* to slope-intercept form, solve for *y* carefully; the slope is *−a/b*, not *a/b*. Sign errors here cascade into every later step."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "What is the slope of **4x − 2y + 7 = 0**?",
+      "options": [
+        "−2",
+        "1/2",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is a/b without the minus. Here a = 4 and b = −2, so −a/b = −4/(−2).",
+        "That is upside down. The slope is −a/b with a = 4 on top.",
+        "4 is just the coefficient of x. Divide by b and use the minus: −4/(−2).",
+        null
+      ],
+      "explain": "a = 4, b = −2, so m = −a/b = −4/(−2) = **2**. Solving for y agrees: 2y = 4x + 7, y = 2x + 3.5."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Flip and change the sign",
+      "body": "To get a perpendicular slope, flip the fraction **and** change its sign. Slope 2/3 becomes −3/2; slope −4 (which is −4/1) becomes 1/4. Doing only one of the two is the classic slip."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The lines y = (1/2)x + 3 and y = −2x − 1 are perpendicular.",
+      "answer": true,
+      "why": "Their slopes are 1/2 and −2, and (1/2) × (−2) = −1. A product of −1 means the lines meet at a right angle.",
+      "explain": "Multiply the slopes: −1 means perpendicular, and equal slopes would mean parallel."
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Finishing an artwork is not the last step — **reflection** is. Reflection means examining your finished work honestly: what succeeded, what fell short, and *why*. It is how each artwork improves the next one, the same way athletes review match footage instead of just playing the next game."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Arjun has just finished a painting of Marine Drive at night. What does reflection ask him to do now?",
+      "options": [
+        "Start the next painting straight away and forget this one",
+        "Look honestly at what worked, what fell short, and why",
+        "Ask everyone whether they like it, and count the votes",
+        "Frame it, because finishing is the last step"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is playing the next game without watching the match footage. Reflection is how this painting improves the next one.",
+        null,
+        "Votes tell him how people feel, not what worked or why. Reflection is his own honest look at the work.",
+        "Finishing is not the last step. Reflection comes after it."
+      ],
+      "explain": "Reflection is the honest look back: **what succeeded, what fell short, and why**. That is how Arjun's next painting gets better."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Evaluating** your own work means exactly this: an appraisal of your own work and process. The skill is being specific. 'It went well' teaches you nothing; 'the cool background pushed the warm figure forward, but my rushed brushwork flattened the face' hands you a to-do list for next time."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Nisha made a rangoli design for Diwali. Which sentence hands her a to-do list for next time?",
+      "options": [
+        "It went well and I enjoyed making it.",
+        "My rangoli is very colourful.",
+        "Everyone said it looked lovely.",
+        "The bright border pulled the eye outwards, but the lotus in the centre was too small to notice, so next time I'll make it bigger."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "'It went well' is exactly the kind of sentence that teaches you nothing. Which part went well, and why?",
+        "That describes the rangoli, but doesn't judge what worked or what to change.",
+        "Other people's praise is pleasant, but it isn't Nisha's own appraisal, and it gives her nothing to do next.",
+        null
+      ],
+      "explain": "Being **specific** is the skill: it names a choice (the bright border), its effect, a problem (the tiny lotus) and what to do about it. That is a to-do list."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "What? So what? Now what?",
+      "body": "Reflect in three questions. **What** did I do? **So what**: did it work, and why? **Now what**: what will I change next time? If you can't answer the third one, you haven't been specific enough yet."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "An **artist statement** is a short, first-person text displayed beside your work. A strong one covers three things: your **intention** (what you wanted to express), your key choices (materials, colours, composition) and *why* you made them, and what you hope viewers notice or feel."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/evaluating-your-work/thiebaud-label.jpg",
+        "width": 960,
+        "height": 702,
+        "alt": "A white gallery label on a wall. It reads: Wayne Thiebaud (b. 1920). Diagonal Freeway, 1993. Acrylic on canvas. Partial gift of Morgan Flagg in memory of his son Lawrence J. Flagg. 1998.186.",
+        "caption": "A real museum label in San Francisco. It lists the artist, the title, the year and the material, and nothing else.",
+        "credit": {
+          "title": "File:Wayne-Thiebaud---De-Young-1 label.jpg",
+          "author": "Marshall Astor",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayne-Thiebaud---De-Young-1_label.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the label gives the artist, the title, the year and \"Acrylic on canvas\". What would an artist statement add?",
+      "options": [
+        "The price of the painting",
+        "The artist's intention, and why they made their key choices",
+        "A longer list of materials",
+        "The museum's opening hours"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Prices belong on a sales list, not in an artist statement.",
+        null,
+        "Naming more materials still doesn't explain anything. A statement says *why* the choices were made.",
+        "That is visitor information, not part of how the artwork speaks."
+      ],
+      "explain": "A label like this gives facts. An artist statement adds the **intention** (what the artist wanted to express), the **reasons** behind the key choices, and what viewers might notice or feel."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Specific beats grand. 'My work explores the human condition' says almost nothing; 'I painted my grandmother's kitchen from a low angle, the way I saw it aged five, using warm tints to hold the memory' tells the viewer exactly how to look. Galleries print artist statements beside artworks for precisely this reason — they are part of how art speaks."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Diya drew the Howrah Bridge. Which opening line for her artist statement is strongest?",
+      "options": [
+        "My art is about life and the world.",
+        "This is a drawing I did with pastels.",
+        "My work explores beauty and nature.",
+        "I drew the Howrah Bridge from below at dusk, using deep blues to show how small I felt crossing it."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is grand but says almost nothing. It could describe anyone's artwork.",
+        "A material with no reason behind it. What did she want to express, and why pastels?",
+        "Grand words again. Which beauty? Which choices? The viewer still doesn't know how to look.",
+        null
+      ],
+      "explain": "Specific beats grand. Diya's line gives a **viewpoint** (from below), a **time** (dusk), a **colour choice** (deep blues) and the **reason** (to show how small she felt)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Could it be anyone's?",
+      "body": "Test each sentence of your statement: could it describe a stranger's artwork too? If yes, it's too grand. Fix it by adding a real place, a viewpoint, a colour and a reason."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Weak: *I think my painting is good. I like the colours and I worked hard on it.* It is cheerful, but it names no intention, points to no evidence and plans no improvement."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "\"I'm proud of my painting because I spent three whole weekends on it\" is a strong reflection.",
+      "answer": false,
+      "why": "Effort and pride are good feelings, but the sentence names no intention, points to nothing in the painting and plans no improvement.",
+      "explain": "Like the weak example, it is cheerful but empty. Time spent is not **evidence** of what worked."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Strong: *I wanted the figure to feel isolated. Placing her low in the frame with cold, empty space above achieved that — the emptiness presses down on her. But the busy background texture competes for attention, so next time I would simplify it and let the space do the work.* Intention, evidence, honest limitation, concrete next step — that is strong evaluation in four sentences."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/evaluating-your-work/monk-by-the-sea.jpg",
+        "width": 960,
+        "height": 611,
+        "alt": "A painting of a pale sandy shore, a strip of dark sea and an enormous grey-blue cloudy sky that fills most of the canvas. One tiny dark figure stands alone on the sand near the bottom.",
+        "caption": "The Monk by the Sea, painted by Caspar David Friedrich around 1808 to 1810. One tiny figure, low in the frame, under a huge cold sky.",
+        "credit": {
+          "title": "File:Caspar David Friedrich - Der Mönch am Meer - Google Art Project.jpg",
+          "author": "Caspar David Friedrich",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: a tiny figure stands low in the frame, with a huge, cold, empty sky above. If this were your painting, which sentence gives **evidence** the way the strong reflection does?",
+      "options": [
+        "Putting the figure so small and low, under all that empty sky, makes him feel completely alone.",
+        "I think the painting is really nice.",
+        "I worked very hard on the clouds.",
+        "It is painted in oil on canvas."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is a feeling about the painting, not evidence. Point to a choice and say what it does.",
+        "Effort isn't evidence. Which choice in the painting creates the effect?",
+        "A fact about materials, with no effect named. Evidence links a choice to what it does."
+      ],
+      "explain": "Evidence points to a **choice** (a small figure, low, under empty space) and its **effect** (he feels alone), just like *the emptiness presses down on her* in the strong example."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Build a strong reflection",
+      "instructions": "These sentences come from Kavya's reflection on her painting of a busy market. Tap each one into the part of the reflection it is.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "intent", "label": "Intention" },
+          { "id": "evidence", "label": "Evidence" },
+          { "id": "next", "label": "Next step" }
+        ],
+        "items": [
+          { "text": "I wanted the market to feel loud and crowded.", "group": "intent" },
+          { "text": "My aim was to show how small I feel in a crowd.", "group": "intent" },
+          { "text": "Overlapping the stalls fills every gap, so it does feel crowded.", "group": "evidence" },
+          { "text": "The hot reds and yellows make the whole scene feel noisy.", "group": "evidence" },
+          { "text": "Next time I'll paint the people at the back smaller, to add depth.", "group": "next" },
+          { "text": "I would add one quiet, plain area so the busy parts stand out more.", "group": "next" }
+        ]
+      },
+      "explain": "**Intention** says what you set out to express. **Evidence** points to a choice and its effect. A **next step** is a concrete change for next time. Add an honest limitation and you have the full evaluation package."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Four sentence starters",
+      "body": "Write a strong reflection in four lines: **I wanted…** (intention) / **It worked because…** (evidence) / **But…** (honest limitation) / **Next time…** (next step)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Constructive critique** is feedback that is *specific, kind and helpful*, aimed at the work rather than the person. Sentence stems keep it that way: *I notice…* (describe what you see) followed by *I wonder…* (offer a possibility) — or the classic 'two stars and a wish': two specific strengths and one suggestion."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Tanvi shows the class her poster for a school science fair. Which piece of feedback is constructive critique?",
+      "options": [
+        "It's nice.",
+        "You always pick boring colours.",
+        "I notice the title is tucked in the top corner. I wonder if it would stand out more in the centre.",
+        "Change the title. It's wrong."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Kind, but not specific or helpful. Tanvi learns nothing she can use.",
+        "That is aimed at Tanvi, not the poster, and it isn't kind.",
+        null,
+        "An order, with no reason or detail. Constructive critique offers a possibility, not a command."
+      ],
+      "explain": "*I notice…* points to something **specific** in the work; *I wonder…* offers a **possibility**. It is about the poster, not the person, and it gives Tanvi something useful to try."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Dev gives 'two stars and a wish' feedback on 3 classmates' sketches. How many specific strengths does he name altogether? ___",
+      "accepted": ["6", "six"],
+      "explain": "Each 'two stars and a wish' has **2** strengths (and 1 suggestion). For 3 sketches that is 3 × 2 = **6** strengths, and 3 suggestions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Receiving critique is a skill of its own. Listen fully without defending, thank the person, then decide — measured against *your* intention — what to take and what to leave. You are the artist: feedback is information, not instruction."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Receiving critique",
+      "instructions": "Your classmates are giving feedback on your painting. Tap each reaction into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "good", "label": "Good way to receive critique" },
+          { "id": "bad", "label": "Not a helpful reaction" }
+        ],
+        "items": [
+          { "text": "Listen to the end without interrupting", "group": "good" },
+          { "text": "Say thank you", "group": "good" },
+          { "text": "Check each idea against what you wanted to express", "group": "good" },
+          { "text": "Decide later which ideas to take and which to leave", "group": "good" },
+          { "text": "Interrupt to explain why they are wrong", "group": "bad" },
+          { "text": "Change everything they mention, straight away", "group": "bad" },
+          { "text": "Ignore all feedback from now on", "group": "bad" }
+        ]
+      },
+      "explain": "Listen, **thank**, then **weigh** each idea against your own intention and decide. Arguing, obeying everything and ignoring everything all waste the information. Feedback is information, not instruction."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Rahul's intention is a calm, quiet painting of a lake at dawn. A classmate suggests adding bright neon colours. What should Rahul do?",
+      "options": [
+        "Add the neon colours, because feedback must always be followed",
+        "Thank them, then probably leave it out, because neon works against the calm feeling he wants",
+        "Tell the classmate their idea is silly",
+        "Stop showing his work to anyone"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Feedback is information, not instruction. Following every suggestion would take the painting away from his intention.",
+        null,
+        "That attacks the person and defends instead of listening. A simple thank-you keeps feedback coming.",
+        "Then he'd lose all the useful feedback too. He just needs to weigh each idea."
+      ],
+      "explain": "Measured against **his intention** (calm and quiet), loud neon doesn't fit. Rahul thanks his classmate and decides as the artist."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Write it down, decide later",
+      "body": "When people give you feedback, don't answer back. Write each suggestion down while you listen. Decide what to take and what to leave **later**, once you've compared each idea with your intention."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Animation studios hold daily review sessions — 'dailies' — where unfinished work is screened for feedback in front of the whole team. Architecture schools run 'crits', design teams run reviews, writers join workshops. In every creative career, showing unfinished work and hearing critique gracefully is simply how the work gets good."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Why does an animation studio show **unfinished** scenes to the team every day, instead of waiting for the finished film?",
+      "options": [
+        "So that problems are spotted and fixed while the work can still change",
+        "To prove that everyone came to work",
+        "Because finished films are never shown to anyone",
+        "So the boss can choose one person to blame"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Dailies are about the work, not attendance. The point is feedback.",
+        "Finished films are shown to audiences. Dailies happen earlier, while the work can still be improved.",
+        "Critique is aimed at the work, not the person. Dailies are how the work gets good."
+      ],
+      "explain": "Showing **unfinished** work and hearing critique is how the work gets good: a problem spotted today is far easier to fix than one found after the film is done."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The students who learn to say *I notice… I wonder…* — and to hear it without flinching — are practising the exact skill that studios hire for. The classroom critique circle is a rehearsal for the professional one."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Giving and hearing critique only matters in school art lessons. In real creative jobs, people just work alone.",
+      "answer": false,
+      "why": "Animation studios run dailies, architecture schools run crits, design teams run reviews and writers join workshops. Critique is part of every creative career.",
+      "explain": "The classroom critique circle is a **rehearsal** for the professional one. *I notice… I wonder…* is a skill studios hire for."
+    }
+  ]
+}

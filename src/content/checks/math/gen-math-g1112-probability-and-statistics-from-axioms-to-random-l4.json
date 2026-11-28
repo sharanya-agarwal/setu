@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **random variable** `X` assigns a *number* to each outcome of an experiment — the number of heads in three tosses, the score on a die, tomorrow's product demand. A **discrete** random variable takes isolated values (0, 1, 2, …); its behaviour is captured by a **probability distribution** listing each value `xi` with `pi = P(X = xi)`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l4/one-rupee-coin.jpg",
+        "width": 800,
+        "height": 757,
+        "alt": "A shiny Indian one-rupee coin on a black background. It shows a large 1, the word RUPEE, the year 1997, and two ears of grain on either side.",
+        "caption": "An Indian one-rupee coin. Toss it three times and count the heads: that count is a random variable.",
+        "credit": {
+          "title": "File:One Rupee.jpg",
+          "author": "Reserve Bank of India / Sujit kumar",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_Rupee.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. You toss this coin three times and let X = the number of heads. Which values can X take?",
+      "options": [
+        "1, 2 and 3",
+        "0, 1, 2 and 3",
+        "H and T",
+        "0, 1 and 2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "You might get no heads at all (TTT), so 0 is possible too.",
+        null,
+        "H and T are the outcomes of one toss. A random variable turns outcomes into numbers.",
+        "Three tosses can give three heads (HHH), so 3 is possible too."
+      ],
+      "explain": "X counts heads in three tosses, so X can be **0, 1, 2 or 3**. These are isolated values, so X is discrete."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A valid distribution obeys the axioms:\n- `0 <= pi <= 1` for every value, and\n- `Σ pi = 1`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "X takes the values 0, 1 and 2 with probabilities 0.3, 0.45 and k. For this to be a valid distribution, k = ___",
+      "accepted": [
+        "0.25",
+        "1/4",
+        "25%"
+      ],
+      "explain": "The probabilities must add to 1: 0.3 + 0.45 + k = 1, so k = **0.25**. It also lies between 0 and 1, so the distribution is valid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Expectation (mean).** The long-run average value of X is\n`E(X) = μ = Σ xi·pi` — each value weighted by its probability. It is the 'balance point' of the distribution and need not be attainable (a die's mean is 3.5)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l4/dice-coins-distributions.png",
+        "width": 960,
+        "height": 656,
+        "alt": "A graph titled Casting two dice or 10 coins. Orange dots show the probability of each sum of two dice from 2 to 12, rising in a straight line to a peak of about 17% at 7 and falling evenly again. Blue dots show the probability of 0 to 10 heads in 10 coin tosses, a taller bell shape peaking at about 25% for 5 heads.",
+        "caption": "Two probability distributions: the sum of two dice (orange) and the number of heads in 10 coin tosses (blue).",
+        "credit": {
+          "title": "File:Probability distributions casting two dice or 10 coins.png",
+          "author": "Nø",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Probability_distributions_casting_two_dice_or_10_coins.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture's orange dots, for the sum of two dice. They are perfectly symmetric about 7. What is the expected sum, E(X)?",
+      "options": [
+        "6",
+        "12",
+        "7",
+        "3.5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The dots balance on either side of 7, not 6: P(2) = P(12), P(3) = P(11), and so on.",
+        "12 is the largest possible sum, not the long-run average.",
+        null,
+        "3.5 is the mean of one die. Two dice add up, so double it."
+      ],
+      "explain": "The mean is the balance point, and a symmetric distribution balances at its centre: **7**. Check: each die has mean 3.5, and 3.5 + 3.5 = 7."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Find the balance point",
+      "instructions": "In a game, X = 0 points with probability 0.25 and X = 4 points with probability 0.75. Work out E(X) and put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 4,
+        "divisions": 8,
+        "target": 6,
+        "format": "decimal"
+      },
+      "explain": "E(X) = 0 × 0.25 + 4 × 0.75 = **3**. The mean sits closer to 4 because 4 has more weight. Like the die's 3.5, the mean doesn't have to be a value X can take."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "qafPcWNUiM8",
+        "title": "Mean (expected value) of a discrete random variable | AP Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 271,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "qafPcWNUiM8",
+          "title": "Mean (expected value) of a discrete random variable | AP Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "a table for the number of workouts in a week, and how each value is weighted by its probability to find the mean."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, X = workouts in a week, with P(0) = 0.1, P(1) = 0.15, P(2) = 0.4, P(3) = 0.25 and P(4) = 0.1. What is E(X)?",
+      "options": [
+        "2",
+        "0.2",
+        "2.1",
+        "1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "2 is the average of the values 0 to 4, ignoring the probabilities. Weight each value by its probability.",
+        "That averages the probabilities. Multiply each value by its probability, then add.",
+        null,
+        "1 is the sum of the probabilities. E(X) is the sum of x × p."
+      ],
+      "explain": "E(X) = 0(0.1) + 1(0.15) + 2(0.4) + 3(0.25) + 4(0.1) = 0 + 0.15 + 0.8 + 0.75 + 0.4 = **2.1**. Not a whole number of workouts, and that's fine: it's a long-run average."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The see-saw",
+      "body": "Picture a see-saw with a weight of p at each value x. E(X) is where you'd put the pivot so it balances. A heavy weight far out pulls the balance point towards it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Variance and standard deviation.** These measure spread about the mean:\n`Var(X) = σ² = E[(X − μ)²] = Σ (xi − μ)²·pi`.\nThe algebraically easier **computational formula** is\n`Var(X) = E(X²) − [E(X)]²`, where `E(X²) = Σ xi²·pi`.\nThe **standard deviation** is `σ = √Var(X)`, in the same units as X."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "X is 0 or 2, each with probability 1/2, so E(X) = 1. Use Var(X) = E(X²) − [E(X)]² to find Var(X).",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "2 is E(X²) = 0² × ½ + 2² × ½. You still need to subtract [E(X)]² = 1.",
+        null,
+        "Variance is 0 only when X never changes. Here X is sometimes 0 and sometimes 2.",
+        "4 is the square of the largest value. Use the formula: E(X²) − [E(X)]²."
+      ],
+      "explain": "E(X²) = 0 × ½ + 4 × ½ = 2, so Var(X) = 2 − 1² = **1**, and σ = 1. Each value is exactly 1 away from the mean."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "**Linear-change rules.** For constants a, b:\n- `E(aX + b) = a·E(X) + b`\n- `Var(aX + b) = a²·Var(X)` — adding a constant shifts the mean but never the spread."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "E(X) = 5 and Var(X) = 2. For Y = 3X + 4, E(Y) = ___",
+      "accepted": [
+        "19"
+      ],
+      "explain": "E(3X + 4) = 3 × E(X) + 4 = 15 + 4 = **19**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Same X (E(X) = 5, Var(X) = 2). What is Var(3X + 4)?",
+      "options": [
+        "6",
+        "22",
+        "10",
+        "18"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That multiplies by 3, not 3². Variance is in squared units, so the scale factor is squared.",
+        "That squares the 3 correctly but also adds the 4. Adding a constant doesn't change the spread.",
+        "That is 3 × 2 + 4, the rule for the mean. Variance follows a different rule.",
+        null
+      ],
+      "explain": "Var(aX + b) = a² Var(X) = 9 × 2 = **18**. The + 4 shifts everything along but doesn't spread it out."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Slide, don't stretch",
+      "body": "Adding b slides the whole distribution along: the mean moves, the spread doesn't, so b vanishes from the variance. Multiplying by a stretches it: spread is measured in squared units, so a comes out squared."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Toss a fair coin twice; let `X` = number of heads. Outcomes HH, HT, TH, TT give:\n- `P(X=0) = 1/4`, `P(X=1) = 1/2`, `P(X=2) = 1/4`  (they sum to 1 ✓)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "P(X=0) = ¼, P(X=1) = ½, P(X=2) = ¼. What's the next step to find the mean?",
+      "options": [
+        "Average the values: (0 + 1 + 2) ÷ 3",
+        "Add up the probabilities",
+        "Multiply each value by its probability, then add"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That treats the values as equally likely. X = 1 is twice as likely as the others, so weight by probability.",
+        "The probabilities always add to 1. That was the check, not the mean.",
+        null
+      ],
+      "reveal": "**Mean:** `E(X) = 0×¼ + 1×½ + 2×¼ = 1`.",
+      "explain": "E(X) = Σ x·p: each value weighted by how likely it is."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "E(X) = 1. Next we need E(X²). What's the next step?",
+      "options": [
+        "Square E(X): 1² = 1",
+        "Square each value, multiply by its probability, then add",
+        "Square each probability, then add"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is [E(X)]², which is different from E(X²). Their difference is exactly the variance.",
+        null,
+        "The probabilities stay as they are. It's the values that get squared."
+      ],
+      "reveal": "**E(X²):** `0²×¼ + 1²×½ + 2²×¼ = 0 + 0.5 + 1 = 1.5`.",
+      "explain": "E(X²) = Σ x²·p: square the values, keep the probabilities."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "E(X²) = 1.5 and E(X) = 1. What's the next step?",
+      "options": [
+        "Subtract the square of the mean from E(X²)",
+        "Subtract E(X²) from the square of the mean",
+        "Divide E(X²) by E(X)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That gives −0.5, and variance is never negative. It's E(X²) minus [E(X)]².",
+        "There is no division in the variance formula."
+      ],
+      "reveal": "**Variance:** `Var(X) = E(X²) − [E(X)]² = 1.5 − 1² = 0.5`.",
+      "explain": "Var(X) = E(X²) − [E(X)]² = 1.5 − 1 = 0.5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Standard deviation:** `σ = √0.5 ≈ 0.707`.\n\nSo we expect 1 head on average, with a typical spread of about 0.7 heads."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Now toss the coin **three** times. X = number of heads has P(0) = 1/8, P(1) = 3/8, P(2) = 3/8, P(3) = 1/8. E(X) = ___",
+      "accepted": [
+        "1.5",
+        "3/2"
+      ],
+      "explain": "E(X) = 0 × 1/8 + 1 × 3/8 + 2 × 3/8 + 3 × 1/8 = 12/8 = **1.5** heads. Two tosses gave 1, three tosses give 1.5."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Add a bonus",
+      "instructions": "Start with X = heads in two tosses (mean 1, variance 0.5). Everyone gets a bonus of b points: drag b and watch the mean and the variance of X + b.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Bonus b",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "E(X + b)",
+            "per": 1,
+            "plus": 1
+          },
+          {
+            "label": "Var(X + b)",
+            "per": 0,
+            "plus": 0.5
+          }
+        ],
+        "readout": "Bonus {x}: the mean is **{0}**, and the variance is still **{1}**."
+      },
+      "challenge": {
+        "scenario": "In a class game, each player tosses a coin twice and scores 1 point per head. The game host gives every player the same starting bonus, and wants the average score to be exactly 4 points.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to make the mean 4. What bonus b should the host give?",
+          "answer": 3,
+          "unit": "points",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag Bonus b and watch the E(X + b) bar. Stop when it shows 4.",
+          "Without a bonus the mean is 1 head. Adding b to every score adds b to the mean."
+        ],
+        "explain": "E(X + b) = E(X) + b = 1 + b. For a mean of 4, b = 4 − 1 = **3**. The variance stays 0.5: a bonus shifts every score but does not spread them out.",
+        "hi": {
+          "scenario": "कक्षा के एक खेल में हर खिलाड़ी सिक्का दो बार उछालता है और हर चित (head) का 1 अंक पाता है। खेल चलाने वाले हर खिलाड़ी को एक जैसा शुरुआती बोनस देते हैं, और चाहते हैं कि औसत अंक ठीक 4 हो।",
+          "prompt": "स्लाइडर से माध्य 4 बनाइए। बोनस b कितना होना चाहिए?",
+          "unit": "अंक",
+          "hints": [
+            "Bonus b को खिसकाइए और E(X + b) वाली पट्टी देखिए। जब वह 4 दिखाए, तब रुकिए।",
+            "बिना बोनस के माध्य 1 चित है। हर अंक में b जोड़ने से माध्य में भी b जुड़ता है।"
+          ],
+          "explain": "E(X + b) = E(X) + b = 1 + b। माध्य 4 के लिए b = 4 − 1 = **3**। प्रसरण 0.5 ही रहता है: बोनस हर अंक को खिसकाता है, फैलाव नहीं बढ़ाता।"
+        }
+      },
+      "question": {
+        "prompt": "Slide the bonus from 0 to 5. What happens to Var(X + b)?",
+        "options": [
+          "It goes up by 5",
+          "It goes up by 25",
+          "It stays at 0.5"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "The mean goes up by 5, not the variance. Every value moves the same amount, so the spread is unchanged.",
+          "b is added, not multiplied, so nothing gets squared. Only a multiplier a gives a².",
+          null
+        ],
+        "explain": "Var(X + b) = 1² × Var(X) = **0.5** for every b. Adding a constant shifts the mean but never the spread."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Expected value is the language of decisions under uncertainty. An insurer prices a policy so the premium exceeds the *expected* payout; a casino sets rules so every game has a small **negative** expected value for the player; a firm picks the project with the higher expected profit. But expectation alone is not enough — two investments can share the same mean return while one is far riskier. That risk is exactly the **variance**, which is why finance always quotes both expected return and standard deviation (volatility)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "At a school fair, a game costs ₹10 to play. You win ₹50 with probability 0.1, and nothing otherwise. What is your expected gain per game?",
+      "options": [
+        "₹5",
+        "−₹5",
+        "₹40",
+        "₹0"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "₹5 is the expected prize. You still have to pay ₹10 to play.",
+        null,
+        "₹40 is your gain only when you win, which happens just 1 time in 10.",
+        "Work it out: the expected prize is 0.1 × 50 = ₹5, but the game costs ₹10."
+      ],
+      "explain": "Expected prize = 0.1 × ₹50 = ₹5, minus the ₹10 to play: **−₹5** per game. Like a casino game, it has a negative expected value for the player, which is how the fair raises money."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Two investments with the same expected return are equally risky.",
+      "answer": false,
+      "why": "The mean says nothing about spread. One investment can swing far more than the other around the same average: that risk is measured by the variance.",
+      "explain": "That's why finance quotes both the expected return and the standard deviation (volatility)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- Always check `Σ p = 1` before anything else.\n- Build columns `x`, `p`, `xp`, `x²p`; then `E(X) = Σ xp` and `E(X²) = Σ x²p`.\n- **`E(X²) ≠ [E(X)]²`** — the mean of the squares is not the square of the mean; their difference *is* the variance.\n- Variance is never negative; a negative result means an arithmetic slip.\n- Remember `Var(aX + b) = a²Var(X)`: adding b changes nothing, scaling by a multiplies spread by a²."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Riya calculates E(X) = 2 and E(X²) = 3 for a distribution. What should she conclude?",
+      "options": [
+        "Var(X) = 7",
+        "Var(X) = −1, so X has very little spread",
+        "There's an arithmetic slip: the variance would be negative",
+        "Var(X) = 3 − 2 = 1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That adds [E(X)]² instead of subtracting it: Var(X) = E(X²) − [E(X)]².",
+        "Variance can never be negative, not even for a very tight distribution.",
+        null,
+        "That subtracts E(X), not [E(X)]². The formula squares the mean."
+      ],
+      "explain": "Var(X) = 3 − 2² = −1, which is impossible. **Variance is never negative**, so one of her numbers is wrong. Recheck Σp = 1 and the x²p column."
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Two data sets can share the *same* mean yet look completely different — one tightly clustered, one wildly scattered. **Measures of dispersion** quantify that scatter."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l5/comparison-standard-deviations.png",
+        "width": 960,
+        "height": 710,
+        "alt": "A graph of two distributions with the same average of 100, marked by a dashed line. A tall, narrow red shape (SD = 10) is bunched between about 70 and 125. A low, wide blue shape (SD = 50) spreads from below 0 to above 230.",
+        "caption": "Two data sets with the same average, 100: the red one is tightly clustered (SD 10), the blue one widely scattered (SD 50).",
+        "credit": {
+          "title": "File:Comparison standard deviations.svg",
+          "author": "JRBrown",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparison_standard_deviations.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: both data sets have an average of 100. Which one is more spread out?",
+      "options": [
+        "The red one, because it is taller",
+        "The blue one, with SD 50",
+        "Neither: the same mean means the same spread",
+        "You can't tell from a graph"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Tall and narrow means the values are bunched close to 100. That's less spread, not more.",
+        null,
+        "That's the whole point of the picture: the same mean can hide very different spreads.",
+        "You can: the blue values reach from below 0 to above 230, the red ones stay near 100."
+      ],
+      "explain": "The **blue** data stretch far from 100 on both sides, so they are more spread out. The larger standard deviation (50 against 10) measures exactly that."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Range** = largest − smallest value. Quick, but uses only two data points."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Chennai's maximum temperatures one week were 31, 34, 33, 36, 32, 35 and 30 °C. The range is ___ °C",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Range = largest − smallest = 36 − 30 = **6 °C**. Quick to find, but it uses only those two days."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Variance and standard deviation** use every value. For `n` ungrouped observations with mean `x̄`:\n`σ² = (1/n) Σ (xi − x̄)²`, and `σ = √σ²`.\nThe equivalent **short-cut formula** avoids messy decimals:\n`σ² = (Σ xi²)/n − x̄²`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "For the data 1, 3, 5: Σx² = 35 and x̄ = 3. Use the short-cut formula to find σ².",
+      "options": [
+        "26",
+        "8/3",
+        "35/3",
+        "4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is 35 − 9. Divide Σx² by n first: 35/3, then subtract x̄².",
+        null,
+        "35/3 is Σx²/n. You still need to subtract x̄² = 9.",
+        "4 comes from dividing the squared deviations (8) by n − 1 = 2. This formula divides by n = 3."
+      ],
+      "explain": "σ² = 35/3 − 3² = 35/3 − 27/3 = **8/3** ≈ 2.67. Check with deviations: (−2)² + 0² + 2² = 8, and 8/3 is the same."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "PWiWkqHmum0",
+        "title": "Population standard deviation | Descriptive statistics | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 484,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "PWiWkqHmum0",
+          "title": "Population standard deviation | Descriptive statistics | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the lengths of five cars (4, 4.2, 5, 4.3 and 5.5 metres): their mean, the squared distance of each from it, the variance and the standard deviation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, five car lengths have mean 4.6 m, and their squared deviations add up to 1.58. What is the population variance?",
+      "options": [
+        "0.395 m²",
+        "1.58 m²",
+        "0.562 m²",
+        "0.316 m²"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That divides by n − 1 = 4, the sample convention. Population variance divides by n = 5.",
+        "That's the sum of the squared deviations. Variance is their average.",
+        "0.562 m is the standard deviation, the square root of the variance.",
+        null
+      ],
+      "explain": "σ² = 1.58 / 5 = **0.316 m²**, and σ = √0.316 ≈ 0.562 m, back in metres."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "For **grouped data** with values `xi` and frequencies `fi` (total `N = Σfi`):\n`x̄ = (Σ fi·xi)/N`, and `σ² = (Σ fi·xi²)/N − x̄²`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Grouped data: x = 0, 2, 4 with frequencies f = 1, 2, 1. The mean is 2 and Σf·x² = 24. Find σ² = ___",
+      "accepted": [
+        "2"
+      ],
+      "explain": "N = 1 + 2 + 1 = 4. σ² = 24/4 − 2² = 6 − 4 = **2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "**Population vs sample.** Dividing by `n` gives the *population* variance (the CBSE/ISC/Cambridge default at this level). Some IB and statistics courses divide by `n − 1` for a *sample* variance (an unbiased estimate). Always check which convention your syllabus and calculator use."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "For the same data, dividing by n − 1 gives a slightly bigger variance than dividing by n.",
+      "answer": true,
+      "why": "The top (the sum of squared deviations) is the same, and n − 1 is smaller than n, so the answer is a little bigger. For the five cars: 1.58/4 = 0.395 against 1.58/5 = 0.316.",
+      "explain": "So always check which convention your syllabus and your calculator use: they give different answers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "**Coefficient of variation** compares the *relative* spread of two data sets, even in different units:\n`CV = (σ / x̄) × 100%`.\nA smaller CV means more consistent (less relatively variable) data."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a class, heights have mean 150 cm and SD 6 cm; weights have mean 40 kg and SD 4 kg. Which is relatively more variable?",
+      "options": [
+        "Heights, because 6 is bigger than 4",
+        "They can't be compared: the units are different",
+        "Weights: CV 10% against 4%",
+        "Both are equally variable"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "6 cm and 4 kg are in different units, so the raw SDs can't be compared. Use the CV.",
+        "The CV has no units, which is exactly what lets you compare them.",
+        null,
+        "Work out each CV: they come out quite different."
+      ],
+      "explain": "CV(heights) = 6/150 × 100 = 4%. CV(weights) = 4/40 × 100 = 10%. The **weights** vary more relative to their mean."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Wobble compared with size",
+      "body": "CV asks: how big is the wobble compared with the thing itself? A 2 kg wobble is huge for a 10 kg puppy (CV 20%) and tiny for a 500 kg buffalo (CV 0.4%). Same SD, very different consistency."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Marks of 8 students: **2, 4, 4, 4, 5, 5, 7, 9**.\n\n**Mean:** `x̄ = (2+4+4+4+5+5+7+9)/8 = 40/8 = 5`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The mean mark is 5. What's the next step towards the standard deviation?",
+      "options": [
+        "Subtract the smallest mark from the largest",
+        "Subtract the mean from every mark",
+        "Divide every mark by the mean"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That gives the range (7), which uses only two marks. SD uses every mark.",
+        null,
+        "That compares each mark with the mean as a ratio. Spread is measured by distances: subtract."
+      ],
+      "reveal": "**Deviations (x − x̄):** −3, −1, −1, −1, 0, 0, 2, 4.",
+      "explain": "Deviations measure how far each mark is from the mean. Notice they add up to 0: that's always true, which is why we square them next."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Deviations: −3, −1, −1, −1, 0, 0, 2, 4. What's the next step?",
+      "options": [
+        "Add the deviations up",
+        "Take the biggest deviation, 4",
+        "Square each deviation, then add them up"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "They add to 0: the negatives cancel the positives. Squaring stops that cancelling.",
+        "That uses only one mark. The SD uses every mark.",
+        null
+      ],
+      "reveal": "**Squared deviations:** 9, 1, 1, 1, 0, 0, 4, 16 → sum = 32.",
+      "explain": "Squaring makes every deviation count as positive, and weights big deviations more heavily."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Variance:** `σ² = 32/8 = 4`.\n**Standard deviation:** `σ = √4 = 2`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "New marks: 1, 3, 5, 7 (mean 4). The squared deviations are 9, 1, 1, 9. The variance σ² = ___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "9 + 1 + 1 + 9 = 20, and 20/4 = **5**. So σ = √5 ≈ 2.24."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Coefficient of variation:** `CV = (2/5)×100 = 40%`.\n\nInterpretation: a typical mark lies about 2 marks from the mean of 5."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l5/batsman-in-village.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A young man in a striped shirt and jeans takes his stance with a cricket bat on a sandy open ground, with buildings and trees behind him.",
+        "caption": "A batsman takes guard in a game of street cricket. A batsman's scores vary from match to match, and the SD measures how much.",
+        "credit": {
+          "title": "File:Batsman in village.jpg",
+          "author": "Superbmust",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batsman_in_village.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A cricket selector comparing two batsmen with the *same* average of 45 will pick the one with the **smaller standard deviation** — the more consistent performer. The same logic drives investing (lower SD of returns = lower risk for the same average return) and manufacturing (a process with small SD stays within tolerance and wastes less). When the two data sets have different means or units — say, comparing the variability of heights with that of weights — the **coefficient of variation** makes the comparison fair because it is unit-free."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture, then picture two batters in a school team who both average 38 runs. Ishaan's scores have SD 6; Arjun's have SD 21. Who would a selector call more consistent?",
+      "options": [
+        "Arjun, because a bigger SD means bigger scores",
+        "Ishaan, with the smaller SD",
+        "Neither: their averages are the same",
+        "Arjun, because he takes more risks"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A bigger SD means the scores are more spread out, some very high and some very low. It says nothing about the average.",
+        null,
+        "The same average is exactly why the SD decides: it shows whose scores stay close to 38.",
+        "Taking more risks is what a big SD looks like, and that's the opposite of consistent."
+      ],
+      "explain": "**Ishaan**: his scores typically lie about 6 runs from 38, while Arjun's swing about 21 runs either way."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The coefficient of variation of heights measured in cm changes if you measure the heights in metres instead.",
+      "answer": false,
+      "why": "Changing cm to m divides both σ and x̄ by 100, so σ / x̄ is unchanged. The CV is unit-free.",
+      "explain": "That's why the CV can compare the spread of heights with that of weights."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **Variance is in squared units** (cm² if the data is in cm); standard deviation returns to the original units — which is why SD is usually the reported figure.\n- Use the short-cut `σ² = Σx²/n − x̄²` to avoid rounding errors from subtracting the mean first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Multiplying every value by `a` multiplies the SD by `|a|` and the variance by `a²`; adding a constant to every value leaves both unchanged.\n- Use CV (not SD) to compare consistency when means or units differ.\n- SD is never negative, and it is zero only when all values are identical."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Does the SD change?",
+      "instructions": "A class's test marks have SD 4. Sort each change to every mark: does it change the standard deviation, or leave it the same?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "same",
+            "label": "SD stays the same"
+          },
+          {
+            "id": "change",
+            "label": "SD changes"
+          }
+        ],
+        "items": [
+          {
+            "text": "Everyone gets 5 bonus marks",
+            "group": "same"
+          },
+          {
+            "text": "Every mark is doubled",
+            "group": "change"
+          },
+          {
+            "text": "2 marks are taken off every paper",
+            "group": "same"
+          },
+          {
+            "text": "Marks are turned into percentages: out of 50, so × 2",
+            "group": "change"
+          },
+          {
+            "text": "Every mark is halved",
+            "group": "change"
+          },
+          {
+            "text": "Every mark has 10 added, then 10 taken away",
+            "group": "same"
+          }
+        ]
+      },
+      "explain": "Adding or subtracting the same amount slides every mark along, so the spread is unchanged. Multiplying by a (doubling, halving, × 2 for percentages) multiplies the SD by |a|: 8, 8 and 2 here."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A data set has SD 3. Every value is multiplied by −2 and then 7 is added. What is the new SD?",
+      "options": [
+        "−6",
+        "13",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "An SD is never negative. Multiplying by a scales it by |a| = 2.",
+        "The + 7 doesn't change the spread, and the SD is multiplied by |−2|, not added to.",
+        null,
+        "Multiplying by −2 does stretch the data: the values end up twice as far apart."
+      ],
+      "explain": "New SD = |−2| × 3 = **6**. The + 7 changes nothing, and the variance goes from 9 to (−2)² × 9 = 36."
+    }
+  ]
+}

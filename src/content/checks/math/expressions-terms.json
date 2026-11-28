@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Algebra uses letters, called **variables**, to stand for numbers we do not know yet or that can change. The expression `3x + 5` is a short sentence in this language. It has two **terms** — `3x` and `5` — separated by the plus sign."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "How many terms are there in the expression `7p + 2q + 9`?",
+      "options": [
+        "2",
+        "3",
+        "18",
+        "1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Count every piece between the + signs, including the plain number at the end: 7p, 2q and 9.",
+        null,
+        "18 comes from adding 7 + 2 + 9. Terms are counted, not added: each piece between the + signs is one term.",
+        "The whole thing is one expression, but it is built from several terms. Count the pieces between the + signs."
+      ],
+      "explain": "The + signs split `7p + 2q + 9` into **3** terms: `7p`, `2q` and `9`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "In the term `3x`, the number 3 is the **coefficient**: it tells you how many x's you have, and `3x` always means 3 × x with the multiplication sign hidden. The lonely 5, with no letter attached, is a **constant** — it never changes. One more secret: `x` on its own has an invisible coefficient of 1."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Name the parts",
+      "instructions": "Each card points at one part of an expression. Tap it into the right group: a variable, a coefficient, or a constant.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "variable",
+            "label": "Variable"
+          },
+          {
+            "id": "coefficient",
+            "label": "Coefficient"
+          },
+          {
+            "id": "constant",
+            "label": "Constant"
+          }
+        ],
+        "items": [
+          {
+            "text": "the k in 8k + 3",
+            "group": "variable"
+          },
+          {
+            "text": "the 8 in 8k + 3",
+            "group": "coefficient"
+          },
+          {
+            "text": "the 3 in 8k + 3",
+            "group": "constant"
+          },
+          {
+            "text": "the m in m + 6",
+            "group": "variable"
+          },
+          {
+            "text": "the invisible 1 in m + 6",
+            "group": "coefficient"
+          },
+          {
+            "text": "the 6 in m + 6",
+            "group": "constant"
+          },
+          {
+            "text": "the 12 in 12 + 5w",
+            "group": "constant"
+          },
+          {
+            "text": "the 5 in 12 + 5w",
+            "group": "coefficient"
+          }
+        ]
+      },
+      "explain": "A **coefficient** is the number stuck to a letter (8 in 8k, 5 in 5w, and the invisible 1 in m). A **constant** stands alone with no letter (3, 6 and 12). The letters themselves (k, m) are the **variables**. A constant can come first, as in 12 + 5w: it is still the term with no letter."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Stuck or alone?",
+      "body": "A **coefficient** is *stuck* to a letter, like the 4 in `4y`. A **constant** stands *alone*, so it can never change. See a letter with no number in front, like `y`? Picture a tiny 1 there: `y` is `1y`."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In the expression `y + 10`, the variable y has no coefficient at all.",
+      "answer": false,
+      "why": "A letter on its own has an invisible coefficient of 1, so `y` means `1y`: one lot of y.",
+      "explain": "Every variable term has a coefficient. When none is written, it is 1."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/expressions-terms/al-khwarizmi-algebra.jpg",
+        "width": 500,
+        "height": 361,
+        "alt": "Two old handwritten pages in Arabic script, with lines of brown writing and small red-ink diagrams of squares near the bottom.",
+        "caption": "Pages from an old handwritten copy of Al-Jabr, the book al-Khwarizmi wrote in Baghdad about 1,200 years ago. The word \"algebra\" comes from its title. He wrote every rule out in words, with no letters like x.",
+        "credit": {
+          "title": "File:Bodleian MS. Huntington 214 roll332 frame36.jpg",
+          "author": "Muḥammad ibn Musa al-Khwarizmi",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: al-Khwarizmi wrote his algebra in words. Using x for the unknown number, how would we write *\"three times a number, plus five\"*?",
+      "options": [
+        "35x",
+        "x + 3 + 5",
+        "5x + 3",
+        "3x + 5"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "35x would be thirty-five lots of x. \"Three times a number\" is 3 × x, written 3x, and the five is a separate term.",
+        "That adds 3 to the number. \"Three times\" means multiply: 3 × x, written 3x.",
+        "That is five times the number, plus three. Keep each number in its own job: 3 multiplies x, and 5 is added.",
+        null
+      ],
+      "explain": "\"Three times a number\" is 3 × x, written **3x**, and \"plus five\" adds the constant 5: **3x + 5**. One short line of algebra says what took al-Khwarizmi a whole sentence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Like terms** have exactly the same letter part: `3x` and `7x` are like terms, but `3x` and `3y` are not, and neither are `3x` and `3x²` — the power changes what kind of term it is."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Like 4a or not?",
+      "instructions": "Tap each term into the right group: is it a like term with 4a, or not? Look only at the letter part.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "like",
+            "label": "Like term with 4a"
+          },
+          {
+            "id": "unlike",
+            "label": "Not a like term"
+          }
+        ],
+        "items": [
+          {
+            "text": "9a",
+            "group": "like"
+          },
+          {
+            "text": "a",
+            "group": "like"
+          },
+          {
+            "text": "−2a",
+            "group": "like"
+          },
+          {
+            "text": "4b",
+            "group": "unlike"
+          },
+          {
+            "text": "4a²",
+            "group": "unlike"
+          },
+          {
+            "text": "4",
+            "group": "unlike"
+          },
+          {
+            "text": "ab",
+            "group": "unlike"
+          }
+        ]
+      },
+      "explain": "9a, a (which is 1a) and −2a all have the letter part **a**, so they are like terms with 4a. 4b has a different letter, 4a² has a different power, 4 has no letter at all, and ab has an extra letter. Sharing the number 4 doesn't make terms alike."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Think of terms as objects on a desk: x's in one pile, y's in another, plain numbers in a third. You can merge piles of the same kind — 3 x's plus 7 x's makes 10 x's, so `3x + 7x = 10x` — but an x-pile and a y-pile can never merge into one pile. That is why `3x + 2y` is already as simple as it gets: two different kinds of object, sitting side by side."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/expressions-terms/fruit-stall.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A vegetable seller at her stall in India. Tomatoes, cucumbers, brinjals, cabbages and a bunch of green bananas are each kept in their own heap.",
+        "caption": "At a market stall every kind of vegetable has its own heap: tomatoes with tomatoes, cucumbers with cucumbers. Like terms work the same way.",
+        "credit": {
+          "title": "File:India - Fruit stall - 7170.jpg",
+          "author": "Jorge Royan",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_-_Fruit_stall_-_7170.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. Write t for one tomato and c for one cucumber. A bag holds `5t + 2c`, and the seller adds `3t`. What is in the bag now?",
+      "options": [
+        "8t + 2c",
+        "10tc",
+        "5t + 5c",
+        "8t + 2"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Tomatoes and cucumbers are different kinds, so they can't merge into one pile. Only the t-terms join.",
+        "The 3 extra were tomatoes, so they join the t-pile, not the c-pile.",
+        "The 2 cucumbers don't stop being cucumbers. Keep the letter: 2c."
+      ],
+      "explain": "Only the tomato pile grows: 5t + 3t = 8t. The cucumbers stay as they are, so the bag holds **8t + 2c**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Match letters, not numbers",
+      "body": "Check the **letter part**, never the number in front. `4a` and `4b` both start with 4 but sit in different piles. `4a` and `9a` share the letter, so they join to make `13a`. Check the power too: `a` and `a²` are different piles."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "PJxXEi1F3jU",
+        "duration": 248,
+        "title": "Identifying like and unlike terms | Algebraic expressions | NCERT 7 | Math | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "PJxXEi1F3jU",
+          "title": "Identifying like and unlike terms | Algebraic expressions | NCERT 7 | Math | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how to tell like terms from unlike terms: what must match, and what is allowed to be different."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video sorts terms into like and unlike. Which pair are **unlike** terms?",
+      "options": [
+        "2m and 9m",
+        "m and 5m",
+        "7m and 7n",
+        "−3m and m"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Both have the letter part m, so they are like terms: they make 11m.",
+        "m is 1m, so this pair has the same letter part. They are like terms.",
+        null,
+        "The minus sign belongs to the coefficient. Both have the letter part m, so they are like terms."
+      ],
+      "explain": "7m and 7n share the number 7, but their letter parts are different, so they are **unlike** terms. Like terms need the same letter part. The coefficients may be anything."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Simplify `6k + 2j + 4k`. ___",
+      "accepted": [
+        "10k + 2j",
+        "10k+2j",
+        "2j + 10k",
+        "2j+10k"
+      ],
+      "explain": "The k-terms join: 6k + 4k = 10k. The j-term has nothing to join, so it stays: **10k + 2j**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Simplify `4a + 3b - a + 5b`.\n\nFirst, remember every term owns the sign directly in front of it: the terms are +4a, +3b, −a and +5b."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The a-terms are +4a and −a. What's the next step?",
+      "options": [
+        "4a − a = 4, because the a's cancel out",
+        "4a − a = 3a, because the lone a is 1a",
+        "4a − a = 5a, adding the a on"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Taking away one a leaves some a's behind, so the letter stays. 4 lots of a, minus 1 lot of a, is 3 lots of a.",
+        null,
+        "The −a owns the minus sign in front of it, so it is taken away, not added."
+      ],
+      "reveal": "Now gather each kind. The a-terms: 4a − a = 3a (that lone `a` is 1a, thanks to the invisible coefficient).",
+      "explain": "The lone `a` has an invisible coefficient of 1, and its sign is minus: 4a − 1a = **3a**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The a-terms make 3a. The b-terms are +3b and +5b. What's the next step?",
+      "options": [
+        "3b + 5b = 15b",
+        "3b + 5b = 8b²",
+        "3b + 5b = 8b"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "15 comes from 3 × 5. Collecting adds the coefficients: 3 b's and 5 b's make 8 b's.",
+        "Adding terms never changes the power. 3 b's plus 5 b's is still a pile of plain b's.",
+        null
+      ],
+      "reveal": "The b-terms: 3b + 5b = 8b.",
+      "explain": "Add the coefficients and keep the letter: 3b + 5b = **8b**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The simplified expression is **3a + 8b**. Nothing was solved and no answer was found — simplifying just rewrites the same expression in its tidiest form, like organising a messy desk without throwing anything away."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the steps for simplifying `7p - 2q + p + 6q` in order.",
+      "items": [
+        "Give each term its sign: +7p, −2q, +p, +6q",
+        "Collect the p-terms: 7p + p = 8p",
+        "Collect the q-terms: −2q + 6q = 4q",
+        "Write the tidy answer: 8p + 4q"
+      ],
+      "explain": "Signs first, then one kind at a time: 7p + p = 8p and −2q + 6q = 4q, so the answer is **8p + 4q**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Circle, box, add",
+      "body": "Before adding anything, **circle** every x-term and **box** every plain number, each one *with the sign in front of it*. Then add up the circles, then the boxes. The sign travels with its term, so `−3` in a box is still minus 3."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Simplify `9y - 4 + 2 - 3y`. ___",
+      "accepted": [
+        "6y - 2",
+        "6y-2",
+        "6y − 2",
+        "6y−2",
+        "-2 + 6y",
+        "-2+6y"
+      ],
+      "explain": "The y-terms: 9y − 3y = 6y. The constants: −4 + 2 = −2. Together: **6y − 2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Substituting** means replacing a letter with a number. If x = 5, then `3x + 4` becomes 3 × 5 + 4 = 19. Two habits prevent nearly all substitution mistakes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "If n = 6, what is `4n + 1`?",
+      "options": [
+        "47",
+        "11",
+        "25",
+        "24"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "47 reads 4n as the digits 46. But 4n means 4 × n, which is 4 × 6.",
+        "11 adds 4 + 6 + 1. The 4 multiplies n: 4 × 6 first.",
+        null,
+        "4 × 6 = 24 is right so far. Don't forget the + 1."
+      ],
+      "explain": "Replace n with 6: 4 × 6 + 1 = 24 + 1 = **25**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "First, keep the invisible multiplication in mind: `3x` means 3 × 5, never the digits '35'. Second, respect the order of operations — powers before multiplication, multiplication before addition. With x = 4, the expression `2x²` means 2 × (4²) = 2 × 16 = 32, *not* (2 × 4)² = 64. Squaring first is the rule the exam setters love to test."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "If k = 3, what is `5k²`?",
+      "options": [
+        "225",
+        "45",
+        "30",
+        "53"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "225 is (5 × 3)², which multiplies before squaring. Only the k is squared: square 3 first.",
+        null,
+        "30 is 5 × 3 × 2. The little 2 means squared (3 × 3), not times 2.",
+        "There is a hidden × between 5 and k². The digits are never just written side by side."
+      ],
+      "explain": "Powers come first: k² = 3² = 9. Then multiply: 5 × 9 = **45**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Swap in brackets",
+      "body": "When you substitute, write the number in **brackets**: with x = 4, `3x` becomes 3(4) and `2x²` becomes 2(4)². The brackets stop you writing 34, and remind you to square the 4 before you multiply."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Substitute and compare",
+      "instructions": "Drag x to substitute different numbers into 2x + 6 and 4x, and watch both values change.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "x",
+          "min": 0,
+          "max": 8,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "2x + 6",
+            "per": 2,
+            "plus": 6
+          },
+          {
+            "label": "4x",
+            "per": 4
+          }
+        ],
+        "readout": "x = {x}: 2x + 6 = {0} and 4x = {1}."
+      },
+      "challenge": {
+        "scenario": "At the school fair, the ring-toss stall charges ₹6 to enter plus ₹2 for every throw. So x throws cost 2x + 6 rupees. You spent ₹18 at the stall.",
+        "target": {
+          "x": 6
+        },
+        "ask": {
+          "prompt": "Use the slider to make 2x + 6 equal 18. How many throws did you get?",
+          "answer": 6,
+          "unit": "throws",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag x and watch the first bar, the price at the stall. Stop when it shows 18.",
+          "Take away the entry fee first, then share what is left between throws at ₹2 each."
+        ],
+        "explain": "2x + 6 = 18 means 2x = 18 − 6 = 12, so x = 12 ÷ 2 = **6 throws**. Check: 2 × 6 + 6 = 18.",
+        "hi": {
+          "scenario": "स्कूल मेले में रिंग फेंकने वाला स्टॉल प्रवेश के ₹6 और हर फेंक के ₹2 लेता है। यानी x बार फेंकने का ख़र्च 2x + 6 रुपये है। आपने उस स्टॉल पर ₹18 ख़र्च किए।",
+          "prompt": "स्लाइडर से 2x + 6 को 18 के बराबर बनाइए। आपको कितनी बार फेंकने को मिला?",
+          "unit": "बार",
+          "hints": [
+            "x को खिसकाइए और पहली पट्टी, यानी स्टॉल का ख़र्च, देखिए। जब वह 18 दिखाए, तब रुकिए।",
+            "पहले प्रवेश शुल्क घटाइए, फिर बचे पैसों को ₹2 प्रति फेंक के हिसाब से बाँटिए।"
+          ],
+          "explain": "2x + 6 = 18 का मतलब 2x = 18 − 6 = 12, तो x = 12 ÷ 2 = **6 बार**। जाँच: 2 × 6 + 6 = 18।"
+        }
+      },
+      "question": {
+        "prompt": "Which value of x makes `2x + 6` and `4x` equal?",
+        "options": [
+          "6",
+          "2",
+          "3",
+          "8"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "With x = 6: 2 × 6 + 6 = 18 but 4 × 6 = 24. Not equal yet.",
+          "With x = 2: 2 × 2 + 6 = 10 but 4 × 2 = 8. Not equal yet.",
+          null,
+          "With x = 8: 2 × 8 + 6 = 22 but 4 × 8 = 32. Too far."
+        ],
+        "explain": "With x = 3: 2 × 3 + 6 = 12 and 4 × 3 = 12. The bars are the same height, so **x = 3**. The same expression gives a different value for every x you substitute."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Every formula you will ever use is an expression waiting for substitution. A phone plan costing £10 plus 5p per text is `10 + 0.05t` pounds for t texts. A taxi firm charging £2.50 plus £1.50 per kilometre uses `2.5 + 1.5k`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "An auto-rickshaw in Pune charges ₹30 to start plus ₹15 for every kilometre. Which expression gives the fare, in rupees, for k kilometres?",
+      "options": [
+        "45k",
+        "15 + 30k",
+        "30k + 15k",
+        "30 + 15k"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "45k charges ₹45 for every kilometre. The ₹30 is paid only once, at the start.",
+        "That swaps the two charges: ₹30 per kilometre and ₹15 to start.",
+        "The ₹30 start charge doesn't depend on k, so it is a constant with no letter.",
+        null
+      ],
+      "explain": "The ₹30 start charge is paid once: a constant. The ₹15 is paid k times: 15k. Fare = **30 + 15k**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "Use the fare `30 + 15k`. What does a 4 km ride cost? ₹___",
+      "accepted": [
+        "90"
+      ],
+      "explain": "Substitute k = 4: 30 + 15 × 4 = 30 + 60 = **₹90**. Multiply before you add."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Spreadsheets, computer games, weather models and bank interest calculators all run on expressions like these — write the rule once with letters, then substitute new numbers whenever the situation changes. Algebra is simply the art of writing rules that work for every number at once."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Aarav has m marbles. Diya has twice as many as Aarav, plus 3 more. Which expression gives Diya's marbles?",
+      "options": [
+        "2m + 3",
+        "m + 2 + 3",
+        "3m + 2",
+        "m + 5"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "\"Twice as many\" means 2 × m, not m + 2.",
+        "The numbers have swapped jobs. \"Twice\" multiplies m by 2, and the 3 is added on.",
+        "m + 5 adds 2 and 3 to m. \"Twice as many\" means multiply m by 2 first."
+      ],
+      "explain": "Twice Aarav's marbles is 2 × m = 2m, and 3 more makes **2m + 3**. Once the rule is written, substitute any m: if Aarav has 10, Diya has 2 × 10 + 3 = 23."
+    }
+  ]
+}

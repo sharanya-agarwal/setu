@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Four oxygen-containing families, each with a diagnostic group and IUPAC suffix:\n- **Alcohols** `-OH` → suffix **-ol** (e.g. ethanol). Classified by the carbon bearing OH: **1°** (one carbon attached), **2°** (two), **3°** (three).\n- **Aldehydes** `-CHO` (carbonyl at chain end) → suffix **-al** (ethanal).\n- **Ketones** `>C=O` (carbonyl within the chain) → suffix **-one** (propanone).\n- **Carboxylic acids** `-COOH` → suffix **-oic acid** (ethanoic acid)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Spot the family",
+      "instructions": "Tap each formula into its family. Look for -OH, -CHO at the end, or C=O inside the chain.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ol",
+            "label": "Alcohol (-ol)"
+          },
+          {
+            "id": "al",
+            "label": "Aldehyde (-al)"
+          },
+          {
+            "id": "one",
+            "label": "Ketone (-one)"
+          }
+        ],
+        "items": [
+          {
+            "text": "CH3CH2CH2OH",
+            "group": "ol"
+          },
+          {
+            "text": "CH3CH(OH)CH3",
+            "group": "ol"
+          },
+          {
+            "text": "CH3CH2CHO",
+            "group": "al"
+          },
+          {
+            "text": "HCHO",
+            "group": "al"
+          },
+          {
+            "text": "CH3COCH3",
+            "group": "one"
+          },
+          {
+            "text": "CH3COCH2CH3",
+            "group": "one"
+          }
+        ]
+      },
+      "explain": "**-OH** makes an alcohol. **-CHO** is a carbonyl at the end of the chain: an aldehyde, even in HCHO, methanal. **-CO-** between two carbons is a carbonyl inside the chain: a ketone, like propanone and butanone."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "How is 2-methylpropan-2-ol, (CH3)3C-OH, classified?",
+      "options": [
+        "Primary (1°)",
+        "Secondary (2°)",
+        "Tertiary (3°)",
+        "It is not an alcohol"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A primary alcohol's C–OH carbon is joined to only one other carbon.",
+        "Count again: the C–OH carbon carries three CH3 groups.",
+        null,
+        "It has an -OH group on a carbon, so it is an alcohol."
+      ],
+      "explain": "The carbon bearing the OH is joined to **three** other carbons, so it is a **tertiary (3°)** alcohol."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "End or inside?",
+      "body": "Aldehyde: the C=O sits at the **end** of the chain, still holding an H (-CHO). Ketone: the C=O is **inside**, with carbon on both sides. Listen to the suffix: -**al** at the end, -**one** within."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "When more than one group is present, IUPAC assigns the *principal characteristic group* by a priority order (carboxylic acid > ester > amide > … > aldehyde > ketone > alcohol), which takes the suffix; lower-priority groups become prefixes. Note IUPAC names differ from trivial names: acetic acid → **ethanoic acid**, acetone → **propanone**, formaldehyde → **methanal**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Acetaldehyde, CH3CHO, is its trivial name. What is its IUPAC name?",
+      "options": [
+        "Ethanol",
+        "Methanal",
+        "Ethanoic acid",
+        "Ethanal"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "-ol is for an -OH group. CH3CHO has a -CHO group.",
+        "Methanal is HCHO, with one carbon. CH3CHO has two.",
+        "Ethanoic acid is CH3COOH: it has a second oxygen.",
+        null
+      ],
+      "explain": "Two carbons (**eth-**) and a -CHO group (**-al**): **ethanal**. Just as acetic acid becomes ethanoic acid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Using an oxidant such as acidified potassium dichromate(VI) `K2Cr2O7/H+` or acidified KMnO4 (orange → green for dichromate):\n- **Primary alcohol** →[O] **aldehyde** →[O] **carboxylic acid**. Distilling off the aldehyde as it forms stops at the aldehyde; heating under **reflux** with excess oxidant drives it to the acid."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ethanol is warmed with acidified dichromate, and the product is **distilled off as soon as it forms**. What is collected?",
+      "options": [
+        "Ethanoic acid",
+        "Ethanal",
+        "Propanone",
+        "Nothing: ethanol cannot be oxidised"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Ethanoic acid forms when the mixture is heated under reflux, so the aldehyde stays in and keeps being oxidised.",
+        null,
+        "Propanone has three carbons. Oxidation does not add a carbon to ethanol.",
+        "Ethanol is a primary alcohol, so it is oxidised readily."
+      ],
+      "explain": "Removing the product at once stops it at the first rung: the aldehyde, **ethanal**. Reflux would keep it in the flask and carry it on to ethanoic acid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Secondary alcohol** →[O] **ketone** (no further easy oxidation, as the carbonyl carbon has no H to remove without breaking C–C).\n- **Tertiary alcohol**: **resists oxidation** — the carbon bearing OH has *no* hydrogen atom to be removed.\n\nThis pattern is a mainstay of CBSE, ISC, IB and A-Level and is often used to *identify* an unknown alcohol from its oxidation behaviour."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "j04zMFwDeDU",
+        "start": 550,
+        "end": 749,
+        "duration": 749,
+        "title": "Alcohols, Ethers, and Epoxides: Crash Course Organic Chemistry #24",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "j04zMFwDeDU",
+          "title": "Alcohols, Ethers, and Epoxides: Crash Course Organic Chemistry #24",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how a primary alcohol becomes an aldehyde, a secondary alcohol becomes a ketone, and why a tertiary alcohol is 'out of luck'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, a tertiary alcohol is 'out of luck' with oxidising agents. Which alcohol will **not** turn orange dichromate green?",
+      "options": [
+        "Butan-1-ol",
+        "Butan-2-ol",
+        "Propan-1-ol",
+        "2-methylbutan-2-ol"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A primary alcohol: oxidised to an aldehyde, then an acid.",
+        "A secondary alcohol: oxidised to a ketone.",
+        "A primary alcohol: oxidised to an aldehyde, then an acid.",
+        null
+      ],
+      "explain": "In 2-methylbutan-2-ol the C–OH carbon is joined to three carbons and has **no H** to remove, so it resists oxidation and the dichromate stays orange."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Propan-1-ol is heated under reflux with excess acidified dichromate. Put the compounds in the order they appear.",
+      "items": [
+        "Propan-1-ol",
+        "Propanal",
+        "Propanoic acid"
+      ],
+      "explain": "A primary alcohol climbs the ladder: **alcohol → aldehyde → carboxylic acid**. Reflux keeps the propanal in the flask, so it is oxidised on to propanoic acid."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Count the H on the C–OH carbon",
+      "body": "**2** H on that carbon (1° alcohol): oxidised twice, aldehyde then acid. **1** H (2°): once, to a ketone. **0** H (3°): no oxidation at all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Aldehyde vs ketone** — aldehydes are readily oxidised, ketones are not:\n- **Tollens' reagent** (ammoniacal AgNO3): aldehydes give a **silver mirror**; ketones do not.\n- **Fehling's / Benedict's solution**: aliphatic aldehydes give a **brick-red** Cu2O precipitate; ketones do not."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l5/silver-mirror.jpg",
+        "width": 509,
+        "height": 413,
+        "alt": "Two test tubes standing in a beaker of warm water. The left tube is coated inside with shiny silver; the right tube is clear and colourless.",
+        "caption": "Tollens' test: the left tube held an aldehyde and is coated with a silver mirror; the right tube did not react.",
+        "credit": {
+          "title": "File:Tollens.JPG",
+          "author": "FK1954",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tollens.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of Tollens' test: the left tube made a silver mirror and the right one stayed clear. One tube held propanal, the other propanone. Which is which?",
+      "options": [
+        "Left: propanone. Right: propanal.",
+        "Both held propanal.",
+        "Left: propanal. Right: propanone.",
+        "Both held propanone."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Ketones such as propanone do not reduce Tollens' reagent, so they cannot make the mirror.",
+        "Then both tubes would show a mirror.",
+        null,
+        "Then neither tube would show a mirror."
+      ],
+      "explain": "Aldehydes are easily oxidised, so **propanal** reduces silver ions to a **silver mirror**. The ketone, **propanone**, leaves the reagent unchanged."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l5/benedict-test.png",
+        "width": 960,
+        "height": 439,
+        "alt": "A row of eight test tubes labelled from 0% to more than 4%. The colours change from blue through green, yellow and orange to red-brown.",
+        "caption": "Benedict's solution starts blue and turns green, yellow, orange and finally brick-red as more of a reducing substance, like an aldehyde, reacts.",
+        "credit": {
+          "title": "File:Benedict's test for Sugars.png",
+          "author": "Thebiologyprimer",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benedict's_test_for_Sugars.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: blue Benedict's solution turns brick-red when it is reduced. You warm Fehling's solution with **propanone**. What do you see?",
+      "options": [
+        "A brick-red precipitate",
+        "It stays blue",
+        "A silver mirror",
+        "Brisk fizzing"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Brick-red Cu2O forms only with something that is easily oxidised, like an aliphatic aldehyde.",
+        null,
+        "A silver mirror comes from Tollens' reagent, not from Fehling's.",
+        "Fizzing is the NaHCO3 test for a carboxylic acid."
+      ],
+      "explain": "Propanone is a **ketone**, which is not easily oxidised, so the Cu2+ is not reduced and the solution **stays blue**, like the 0% tube in the picture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Carboxylic acid** — distinguished from alcohols and phenols:\n- Reacts with **sodium hydrogencarbonate (NaHCO3)** to release **CO2** (brisk effervescence). Alcohols and phenols do not."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Adding sodium hydrogencarbonate to ethanol gives brisk fizzing.",
+      "answer": false,
+      "why": "Only a carboxylic acid is acidic enough to release CO2 from NaHCO3. Ethanol is an alcohol, so nothing happens.",
+      "explain": "Brisk effervescence with **NaHCO3** is the test that picks out a **carboxylic acid**, such as ethanoic acid, from alcohols and phenols."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Why are carboxylic acids acidic?** On losing H+, the carboxylate ion `RCOO−` is **resonance-stabilised**: the negative charge is delocalised equally over two oxygen atoms (equivalent resonance structures). This stabilisation of the conjugate base makes carboxylic acids far stronger acids than alcohols (whose alkoxide has no such delocalisation)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the ethanoate ion, CH3COO−, how do the two carbon–oxygen bonds compare?",
+      "options": [
+        "One is C=O and one is C–O−, always the same oxygen",
+        "Both are equal: the charge is shared over both oxygens",
+        "Both are C=O double bonds",
+        "Both are C–O single bonds with no charge"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is just one resonance structure. The real ion is a blend of two equivalent structures.",
+        null,
+        "Then carbon would have too many bonds, and the ion would have no charge.",
+        "The ion carries a negative charge, and it is spread over the two oxygens."
+      ],
+      "explain": "Because the two resonance structures are **equivalent**, the negative charge is **delocalised equally** over both oxygens and the two C–O bonds are the same. That extra stability is what makes the acid give up H+."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **Ethanol** is produced by fermentation of sugars and is the alcohol in beverages, a fuel additive, and a solvent/sanitiser.\n- **Ethanoic acid** (as ~5% solution) is **vinegar**; industrially it is made by oxidising ethanol or ethanal.\n- **Methanal (formaldehyde)** as 'formalin' preserves biological specimens and makes resins; **propanone (acetone)** is a ubiquitous solvent and nail-polish remover."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Riya uses nail-polish remover to clean her nails. Which functional group is in its main ingredient?",
+      "options": [
+        "Ketone",
+        "Aldehyde",
+        "Carboxylic acid",
+        "Alcohol"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Methanal, an aldehyde, is used as formalin to preserve specimens, not on nails.",
+        "Ethanoic acid is the acid in vinegar.",
+        "Ethanol is a sanitiser and solvent, but nail-polish remover is mainly propanone."
+      ],
+      "explain": "Nail-polish remover is mostly **propanone (acetone)**: its C=O sits inside the chain, so it is a **ketone**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Carboxylic acids + alcohols undergo **esterification** to give esters — the fragrant compounds of fruits and the basis of biodiesel (transesterification of fats).\n\nThe oxidation ladder even underlies the breathalyser: ethanol reduces orange dichromate to green Cr3+, a colour change proportional to blood-alcohol level."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In a breathalyser, orange dichromate turns green. Which substance has been **oxidised**?",
+      "options": [
+        "The dichromate",
+        "Ethanol from the breath",
+        "Carbon dioxide",
+        "Water vapour"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The dichromate is **reduced** to green Cr3+: it is the oxidising agent.",
+        null,
+        "CO2 cannot be oxidised any further.",
+        "Water is not oxidised by dichromate."
+      ],
+      "explain": "Ethanol, a primary alcohol, is **oxidised**; in doing so it reduces orange dichromate to green **Cr3+**. The more ethanol, the more green."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: compound X, C3H8O, is oxidised gently, and the product gives a silver mirror with Tollens' reagent. What is X?",
+      "options": [
+        "Propan-2-ol",
+        "Propanone",
+        "Propan-1-ol",
+        "2-methylpropan-2-ol"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Propan-2-ol is secondary: it is oxidised to a ketone, propanone, which gives no silver mirror.",
+        "Propanone is C3H6O, and it is the product of oxidising propan-2-ol, not X itself.",
+        null,
+        "That has four carbons (C4H10O) and is tertiary, so it would not be oxidised at all."
+      ],
+      "explain": "A silver mirror means the product is an **aldehyde**, and only a **primary** alcohol gives one. So X is **propan-1-ol**, oxidised to propanal."
+    }
+  ]
+}

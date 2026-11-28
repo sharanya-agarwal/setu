@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Make a guess: a hockey puck is hit across **perfectly smooth ice** with no friction and no air to slow it. After the hit, nothing touches it. What does it do?",
+      "options": [
+        "It slows down and stops, because nothing keeps pushing it",
+        "It keeps sliding at the same speed in a straight line",
+        "It speeds up, because nothing holds it back"
+      ],
+      "answer": 1,
+      "reveal": "It keeps sliding at the same speed, in the same straight line, for ever. Real pucks stop only because friction and air push against them.",
+      "explain": "Moving things do not need a push to keep moving. That surprising idea is Newton's first law, on the next card."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Newton's first law** states that an object stays at rest, or keeps moving at constant velocity in a straight line, *unless acted on by an unbalanced (net) force*. This tendency to keep doing what it is already doing is called **inertia**, and it increases with **mass** — a loaded truck is far harder to start or stop than a bicycle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir is standing in a moving BEST bus in Mumbai. The driver brakes suddenly and Kabir lurches **forward**. Why?",
+      "options": [
+        "The brakes push him forward",
+        "His body's inertia keeps it moving forward while the bus slows",
+        "The air in the bus rushes forward and pushes him",
+        "Gravity pulls him towards the front of the bus"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The brakes push on the wheels, not on Kabir. Nothing pushes him forward; he simply keeps going.",
+        null,
+        "The air is not what moves him. Even in a bus with no air he would lurch forward.",
+        "Gravity pulls down, towards the ground, not towards the front of the bus."
+      ],
+      "explain": "Kabir was moving forward with the bus. When the bus slows, nothing slows him at first, so his **inertia** keeps him moving forward until his feet and a handrail stop him."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The key word is **unbalanced**. Forces that cancel out (balanced) cause no change in motion; only a *net* force does. A book on a table has gravity pulling down and the table pushing up in balance, so it stays put."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A car cruising at a steady 60 km/h along a straight highway must have an unbalanced forward force acting on it.",
+      "answer": false,
+      "why": "Steady speed in a straight line means the motion is not changing, so the forces are balanced: the engine's forward push exactly cancels friction and air resistance.",
+      "explain": "An unbalanced force is needed only to **change** motion: to speed up, slow down or turn."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The first law overturns everyday intuition: a moving object does not need a force to *keep* moving — it needs one only to *change* how it moves."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Force changes motion",
+      "body": "Don't ask *what keeps it moving?* Ask *what is changing its motion?* No change in speed or direction means the forces are balanced. Any change, even just turning, means an unbalanced force is acting."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "kKKM8Y-u7ds",
+        "title": "Newton's Laws: Crash Course Physics #5",
+        "channel": "CrashCourse",
+        "duration": 664,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "kKKM8Y-u7ds",
+          "title": "Newton's Laws: Crash Course Physics #5",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "what inertia is, how mass and net force are linked, and how a free-body diagram adds up the forces on an object."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video links inertia to mass. Which of these is **hardest** to start moving or to stop?",
+      "options": [
+        "A bicycle",
+        "A cricket ball",
+        "An empty auto-rickshaw",
+        "A truck loaded with sacks of rice"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A bicycle has a small mass, so it has little inertia.",
+        "A cricket ball has the smallest mass here, so the least inertia.",
+        "An auto-rickshaw is heavier than a bicycle, but much lighter than a loaded truck.",
+        null
+      ],
+      "explain": "Inertia increases with **mass**, and the loaded truck has by far the most mass, so it is the hardest to start or stop."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Balanced or unbalanced?",
+      "instructions": "Tap each situation into the right group. Ask: is the speed or direction changing?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "balanced",
+            "label": "Balanced: no change in motion"
+          },
+          {
+            "id": "unbalanced",
+            "label": "Unbalanced: motion is changing"
+          }
+        ],
+        "items": [
+          {
+            "text": "A book resting on a table",
+            "group": "balanced"
+          },
+          {
+            "text": "A lift going up at a steady speed",
+            "group": "balanced"
+          },
+          {
+            "text": "A parked scooter",
+            "group": "balanced"
+          },
+          {
+            "text": "A cyclist speeding up downhill",
+            "group": "unbalanced"
+          },
+          {
+            "text": "A football slowing down as it rolls on grass",
+            "group": "unbalanced"
+          },
+          {
+            "text": "A car going round a corner at a steady 30 km/h",
+            "group": "unbalanced"
+          }
+        ]
+      },
+      "explain": "Still things and things moving steadily in a straight line have **balanced** forces. Speeding up, slowing down **and turning** are all changes in motion, so they need an **unbalanced** force. The car on the corner keeps the same speed, but its direction changes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Newton's second law** makes the first law quantitative: the net force on an object equals its mass times its acceleration:\n\n`F = m × a`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "A net force of 10 N pushes a 2 kg trolley. What's the next step to find its acceleration?",
+      "options": [
+        "Multiply: a = F × m = 10 × 2",
+        "Divide: a = F ÷ m = 10 ÷ 2",
+        "Divide: a = m ÷ F = 2 ÷ 10"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "F × m is not an acceleration. Rearrange F = m × a by dividing both sides by m.",
+        null,
+        "That is upside down. From F = m × a, dividing both sides by m gives a = F ÷ m."
+      ],
+      "reveal": "Force is in **newtons (N)**, mass in kilograms, acceleration in m/s². So pushing a 2 kg trolley with a net force of 10 N gives an acceleration of a = F/m = 10/2 = **5 m/s²**.",
+      "explain": "Rearrange F = m × a to **a = F ÷ m**: 10 ÷ 2 = 5 m/s²."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Double the force and you double the acceleration; double the mass and you halve it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Push two trolleys",
+      "instructions": "Drag the slider to change the net force. The same force pushes a 2 kg trolley and a 4 kg trolley.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Net force (N)",
+          "min": 0,
+          "max": 40,
+          "step": 2,
+          "start": 10
+        },
+        "bars": [
+          {
+            "label": "2 kg trolley",
+            "per": 0.5
+          },
+          {
+            "label": "4 kg trolley",
+            "per": 0.25
+          }
+        ],
+        "unit": "m/s²",
+        "readout": "Net force **{x} N**: the 2 kg trolley accelerates at **{0} m/s²**, the 4 kg trolley at **{1} m/s²**."
+      },
+      "challenge": {
+        "scenario": "In a science lab, a 4 kg trolley must speed up at 7 m/s². The same push will then be tried on the 2 kg trolley.",
+        "target": {
+          "x": 28
+        },
+        "ask": {
+          "prompt": "Use the slider to give the 4 kg trolley 7 m/s². With that same force, what is the 2 kg trolley's acceleration?",
+          "answer": 14,
+          "unit": "m/s²",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Net force slider and watch the 4 kg trolley bar. Stop when it shows 7 m/s², then read the 2 kg trolley bar.",
+          "F = m × a gives the force for the 4 kg trolley. Half the mass with the same force means double the acceleration."
+        ],
+        "explain": "F = 4 kg × 7 m/s² = 28 N. The 2 kg trolley then gets a = 28 ÷ 2 = **14 m/s²**: half the mass, double the acceleration.",
+        "hi": {
+          "scenario": "विज्ञान प्रयोगशाला में एक 4 kg की ट्रॉली को 7 m/s² से गति बढ़ानी है। फिर वही धक्का 2 kg की ट्रॉली पर आज़माया जाएगा।",
+          "prompt": "स्लाइडर से 4 kg ट्रॉली को 7 m/s² दीजिए। उसी बल से 2 kg ट्रॉली का त्वरण कितना है?",
+          "unit": "m/s²",
+          "hints": [
+            "Net force स्लाइडर को खिसकाइए और 4 kg trolley वाली पट्टी देखिए। जब वह 7 m/s² दिखाए, तब रुकिए और 2 kg trolley वाली पट्टी पढ़िए।",
+            "F = m × a से 4 kg ट्रॉली का बल मिलता है। उसी बल पर आधा द्रव्यमान यानी दोगुना त्वरण।"
+          ],
+          "explain": "F = 4 kg × 7 m/s² = 28 N। तब 2 kg ट्रॉली का a = 28 ÷ 2 = **14 m/s²**: आधा द्रव्यमान, दोगुना त्वरण।"
+        }
+      },
+      "question": {
+        "prompt": "Set the force to 20 N. How does the 4 kg trolley's acceleration compare with the 2 kg trolley's?",
+        "options": [
+          "It is double",
+          "It is the same",
+          "It is half"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "More mass makes it harder to speed up, not easier. Look at the bars: the 4 kg bar is shorter.",
+          "The force is the same, but the masses are not. a = F ÷ m, so a bigger m gives a smaller a.",
+          null
+        ],
+        "explain": "20 ÷ 2 = 10 m/s² and 20 ÷ 4 = 5 m/s². Double the mass and, for the same force, the acceleration **halves**."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "This single equation explains why a lighter object accelerates more for the same push, and it is the workhorse of mechanics — rearrange it as F = ma, a = F/m, or m = F/a depending on what you need to find."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "The F-m-a triangle",
+      "body": "Draw a triangle with **F** on top and **m** and **a** side by side underneath. Cover the one you want: cover F and you see m × a; cover a and you see F over m; cover m and you see F over a."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A 1500 kg car speeds up at 2 m/s². What net force is acting on it? ___ N",
+      "accepted": [
+        "3000"
+      ],
+      "explain": "F = m × a = 1500 × 2 = **3000 N**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Newton's third law** states that for every action there is an **equal and opposite reaction**: if object A pushes on object B, then B pushes back on A with the same size force in the opposite direction."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Smriti's bat hits a cricket ball with a force of **500 N** towards the boundary. What force does the ball put on the bat?",
+      "options": [
+        "500 N, back towards Smriti",
+        "Much less than 500 N, because the ball is lighter",
+        "0 N, because the ball is not pushing anything",
+        "500 N, towards the boundary"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The ball is lighter, so it accelerates more, but the forces in the pair are always **equal** in size.",
+        "The ball pushes back on the bat; that is why your hands feel the jolt.",
+        "The size is right, but the reaction acts in the **opposite** direction to the action."
+      ],
+      "explain": "Action and reaction are **equal and opposite**: the ball pushes the bat with 500 N, back towards the batter."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Crucially, the two forces act on **different objects**, which is why they do not simply cancel. When you step forward, your foot pushes back on the ground and the ground pushes you forward — that forward push is what moves you. A rocket pushes exhaust gases down and the gases push the rocket up."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/laws-of-motion/rocket-launch.jpg",
+        "width": 960,
+        "height": 960,
+        "alt": "A space shuttle lifting off beside its launch tower, with a bright flame shooting down from its engines and huge white clouds of exhaust billowing out at the bottom.",
+        "caption": "NASA's Space Shuttle Columbia lifting off in 1981. Its engines blast hot gas downwards at enormous speed.",
+        "credit": {
+          "title": "File:Space Shuttle Columbia launching.jpg",
+          "author": "NASA",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: what pushes the shuttle **upwards**?",
+      "options": [
+        "The launch tower beside it",
+        "The ground pushing up on the flames",
+        "The air underneath it",
+        "The exhaust gases pushing back on the engines"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The tower only holds the shuttle steady before launch; it lets go as the shuttle rises.",
+        "The flames do not need the ground: rockets work in space, where there is no ground at all.",
+        "Rockets work in empty space, where there is no air, so the air cannot be what pushes them.",
+        null
+      ],
+      "explain": "The engines push the exhaust gases **down** (action), and the gases push the shuttle **up** (reaction). Two forces, equal and opposite, on two different objects."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Spotting genuine **action–reaction pairs** — always the same type of force, equal in size, opposite in direction, on two different bodies — is the classic skill this law tests."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A book rests on a table. The book's weight (pulled down by the Earth) and the table's upward push on the book are an action–reaction pair.",
+      "answer": false,
+      "why": "Both forces act on the **same object**, the book, and they are different types of force (gravity and a contact push). They are balanced forces, not a third-law pair. The real partner of the book's weight is the book pulling the Earth upwards.",
+      "explain": "A genuine pair is the same type of force, equal, opposite and on **two different bodies**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Swap the names",
+      "body": "Write the force as *A pushes B*. Its partner is always *B pushes A*: just swap the two names. *Foot pushes ground* pairs with *ground pushes foot*. If the two forces you picked both act on the same object, they are not a pair."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A frequent confusion: **mass** (in kg) is how much matter an object contains and never changes, while **weight** (in newtons) is the *force* of gravity on it, weight = m × g, where g ≈ 9.8 m/s² on Earth. So a 2 kg bag has weight ≈ 19.6 N on Earth but less on the Moon — same mass, different weight."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Meera has a mass of 50 kg. Using g = 9.8 m/s², her weight on Earth is ___ N.",
+      "accepted": [
+        "490"
+      ],
+      "explain": "weight = m × g = 50 × 9.8 = **490 N**. Her mass is 50 kg; her weight is a force, 490 N."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera travels to the Moon, where g ≈ 1.6 m/s². What are her **mass** and **weight** there?",
+      "options": [
+        "8 kg and 80 N",
+        "50 kg and 490 N",
+        "50 kg and 80 N",
+        "80 kg and 80 N"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Her mass does not shrink: she is made of exactly the same matter on the Moon.",
+        "490 N is her weight on **Earth**. On the Moon gravity is weaker, so her weight is less.",
+        null,
+        "80 is her weight in newtons. Her mass stays 50 kg wherever she goes."
+      ],
+      "explain": "Mass never changes: still **50 kg**. Weight = m × g = 50 × 1.6 = **80 N**. Same mass, different weight."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Another trap in the second law: F must be the **net** force. If a 10 N push meets 4 N of friction, the object accelerates under the *net* 6 N, not 10 N. Always add up forces (with direction) to find the net force before using F = ma."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Find the net force",
+      "instructions": "Arjun pushes a box of books with 12 N, and 5 N of friction pushes back. Place the dot on the net force on the box.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 7,
+        "format": "integer"
+      },
+      "explain": "The forces point in opposite directions, so subtract: 12 − 5 = **7 N** forwards. 12 N ignores friction, and 17 N would add forces that pull against each other."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Newton's laws describe motion from a dropped pencil to a spacecraft. **Seatbelts and airbags** exist because of the first law: in a crash the car stops but your body's inertia keeps it moving forward. **Car and rocket design** rests on F = ma — engineers balance engine force against mass to hit target accelerations."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The third law launches every **rocket and jet**, lets **swimmers** push water back to move forward, and explains the recoil of a fired gun. Space agencies still use these three laws, written down in 1687, to plot missions to other planets. Few ideas in science are so old, so simple, and so completely essential."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/laws-of-motion/newtons-principia.jpg",
+        "width": 960,
+        "height": 638,
+        "alt": "An old open book. The right-hand page is the printed title page of Philosophiae Naturalis Principia Mathematica by Isaac Newton, with handwritten notes, and ends with the year MDCLXXXVII.",
+        "caption": "Newton's own copy of the first edition of the Principia, the book in which he set out his three laws of motion. His handwritten corrections are on the page.",
+        "credit": {
+          "title": "File:NewtonsPrincipia.jpg",
+          "author": "Isaac Newton",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NewtonsPrincipia.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the title page ends with the year in Roman numerals, **MDCLXXXVII** (M = 1000, D = 500, C = 100, L = 50, X = 10, V = 5, I = 1). Which year is that?",
+      "options": [
+        "1587",
+        "1687",
+        "1667",
+        "1787"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Check the D: M + D = 1500, then C = 100 takes you to 1600, before the L.",
+        null,
+        "Count the X's: there are three of them (30), so LXXX is 80, not 60.",
+        "There is only one C (100) after MD, so it is the 1600s."
+      ],
+      "explain": "1000 + 500 + 100 + 50 + 30 + 5 + 2 = **1687**, the year the lesson says Newton's laws were written down."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a swimmer at a Kolkata pool pushes the water **backwards** with a force of 80 N. What moves her forwards?",
+      "options": [
+        "Her inertia from diving in",
+        "The water pushing her forwards with 80 N",
+        "Gravity pulling her along the pool",
+        "The water pushing her forwards with less than 80 N"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Inertia only keeps her going; without a forward force, friction from the water would soon stop her.",
+        null,
+        "Gravity pulls down, not along the pool.",
+        "Action and reaction are always **equal** in size: 80 N back on the water means 80 N forward on her."
+      ],
+      "explain": "Third law: she pushes the water back with 80 N (action), so the water pushes her **forwards with 80 N** (reaction)."
+    }
+  ]
+}

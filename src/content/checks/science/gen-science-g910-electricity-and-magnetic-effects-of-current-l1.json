@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Everything electrical begins with **electric charge**, symbol *Q*, measured in **coulomb (C)**. Charge is quantised: it always comes in whole multiples of the elementary charge *e* = 1.6 x 10^-19 C.\n\n`Q = n e`  where *n* is the number of electrons."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A speck of dust carries a charge of **1.6 x 10^-18 C**. Using `Q = n e` with e = 1.6 x 10^-19 C, how many extra electrons is that?",
+      "options": [
+        "1.6",
+        "10",
+        "100",
+        "0.1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "1.6 is just the front number of the charge. Divide the whole charge by e: n = Q / e.",
+        null,
+        "Check the powers of ten: 10^-18 ÷ 10^-19 = 10^1, not 10^2.",
+        "You divided e by Q. Charge comes in whole electrons, so n = Q / e must be a whole number bigger than 1 here."
+      ],
+      "explain": "n = Q / e = (1.6 x 10^-18) ÷ (1.6 x 10^-19) = **10 electrons**. Charge always comes in whole multiples of e, so n is always a whole number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "In a metal, the outer electrons of the atoms are not bound to any one atom. These **free electrons** drift randomly at high speed (about 10^5 m/s) but with **no net flow** — so an isolated copper wire carries no current. Connect a cell across it and the electric field set up inside the wire gives every free electron a slow **drift velocity** of roughly 10^-4 m/s (a fraction of a millimetre per second). The *signal* travels near the speed of light, which is why a bulb lights instantly even though the electrons themselves crawl."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When Aarav flips a switch, the bulb lights at once because electrons from the switch race to the bulb at nearly the speed of light.",
+      "answer": false,
+      "why": "The electrons themselves crawl along at a drift velocity of about 10^-4 m/s. It is the *signal*, the electric field set up in the wire, that travels near the speed of light and sets every free electron moving almost together.",
+      "explain": "Electrons are already in every part of the wire. Switching on gives all of them a slow drift at once, which is why the bulb lights instantly even though no electron travels from the switch to the bulb that fast."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Electric current** is the *rate of flow of charge*:\n\n`I = Q / t`   and so   `Q = I t`\n\nThe SI unit is the **ampere (A)**: 1 A = 1 C/s. One ampere is a flow of about 6.25 x 10^18 electrons per second past a point."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A charge of 90 C flows through the wire of a mixer-grinder in 30 s. The current is ___ A.",
+      "accepted": [
+        "3"
+      ],
+      "explain": "I = Q / t = 90 ÷ 30 = **3 A**. That means 3 coulombs pass any point in the wire every second."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "An amp is a coulomb a second",
+      "body": "Picture a gate in the wire that counts charge. **1 A** means **1 coulomb** walks through the gate **every second**. So 3 A is 3 C each second, and in 10 s that is 30 C: Q = I t."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "8Wjs7OGIQJ8",
+        "duration": 290,
+        "title": "Electric current and circuit | Electricity | Class 10 Physics | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "8Wjs7OGIQJ8",
+          "title": "Electric current and circuit | Electricity | Class 10 Physics | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what an electric circuit is, why current is the rate of flow of charge, and how I = Q / t is used in a couple of examples."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, current is worked out from charge and time. If **600 C** passes through a bulb in **2 minutes**, what is the current?",
+      "options": [
+        "300 A",
+        "1200 A",
+        "0.2 A",
+        "5 A"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That uses t = 2, in minutes. Change 2 minutes to seconds first.",
+        "Current is charge divided by time, not multiplied.",
+        "You divided time by charge. Current is charge ÷ time: I = Q / t.",
+        null
+      ],
+      "explain": "2 minutes = 120 s, so I = Q / t = 600 ÷ 120 = **5 A**. Always change the time to seconds before you divide."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "A vital convention: **conventional current flows from the positive terminal to the negative terminal outside the cell** — the direction a *positive* charge would move. Electrons, being negative, actually drift the *opposite* way. All circuit rules, Fleming's rules and ammeter markings use conventional current, so always use it in answers unless the question says \"electron flow\".\n\nCurrent is a **scalar** quantity even though we draw arrows for it; the arrows show sense along a wire, not a direction in space."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A cell lights a torch bulb. Outside the cell, which way do the **electrons** in the wire actually drift?",
+      "options": [
+        "From the positive terminal to the negative terminal",
+        "From the negative terminal to the positive terminal",
+        "They do not move at all; only the current moves",
+        "Back and forth, so there is no direction"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the direction of **conventional** current, the way a positive charge would move. Electrons are negative, so they drift the other way.",
+        null,
+        "Current *is* charge moving. In a metal wire, the charges that move are the free electrons.",
+        "With a cell, the drift has one steady direction."
+      ],
+      "explain": "Conventional current flows from **+ to -** outside the cell. Electrons are negative, so they drift the opposite way, from **- to +**. Use conventional current in answers unless the question says \"electron flow\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Charge does not flow by itself — something must do work on it. The **cell** converts chemical energy into electrical energy and maintains a **potential difference** across the circuit.\n\n**Potential difference (pd)** between two points is the *work done in moving unit positive charge from one point to the other*:\n\n`V = W / Q`\n\nThe SI unit is the **volt (V)**: 1 V = 1 J/C. A pd of 6 V means 6 joules of electrical energy is converted for every coulomb that passes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "An inverter battery at home is rated **12 V**. How much energy does it give to every coulomb that passes through the circuit?",
+      "options": [
+        "12 J",
+        "1 J",
+        "12 C",
+        "1/12 J"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "1 V is 1 J per coulomb, so 12 V is 12 times that.",
+        "Coulomb is the unit of charge, not energy. Volts tell you joules per coulomb.",
+        "1 V = 1 J/C, so you multiply, not divide: 12 V means 12 J for each coulomb."
+      ],
+      "explain": "1 V = 1 J/C, so a pd of 12 V means **12 joules** of electrical energy for every coulomb. From V = W / Q, W = V Q = 12 x 1 = 12 J."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**EMF (electromotive force)**, symbol *E* or ε, is the *total* energy the source gives per coulomb — measured across the terminals of a cell **on open circuit**. When current flows, some energy is lost inside the cell against its **internal resistance** *r*, so the **terminal potential difference** is smaller:\n\n`V = E - I r`\n\n(ICSE and IGCSE examine internal resistance explicitly; CBSE Class 10 treats cells as ideal, so there E = V.) Despite its name, EMF is *not* a force — it is energy per unit charge, measured in volts."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A cell has EMF 2.0 V and internal resistance 0.5 Ω. When it sends a current of 0.4 A, the terminal pd is ___ V.",
+      "accepted": [
+        "1.8"
+      ],
+      "explain": "V = E - I r = 2.0 - (0.4 x 0.5) = 2.0 - 0.2 = **1.8 V**. The missing 0.2 V is the energy per coulomb used up inside the cell."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "EMF is not a force",
+      "body": "Don't let the name fool you. EMF is **energy per coulomb**, measured in **volts**, just like pd. And the terminal pd is never more than the EMF: V = E - I r, so it only drops when current flows."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Measuring instruments**\n- An **ammeter** measures current and is always connected **in series** in the branch. It must have very **low** resistance so it does not alter the current.\n- A **voltmeter** measures pd and is always connected **in parallel** across the component. It must have very **high** resistance so it draws almost no current.\n- Both are connected with the **positive (red) terminal towards the positive terminal of the cell**; reversing them makes the needle kick backwards."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Ammeter or voltmeter?",
+      "instructions": "Tap each fact into the meter it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "a",
+            "label": "Ammeter"
+          },
+          {
+            "id": "v",
+            "label": "Voltmeter"
+          }
+        ],
+        "items": [
+          {
+            "text": "Measures current",
+            "group": "a"
+          },
+          {
+            "text": "Measures potential difference",
+            "group": "v"
+          },
+          {
+            "text": "Connected in series in the branch",
+            "group": "a"
+          },
+          {
+            "text": "Connected in parallel across the component",
+            "group": "v"
+          },
+          {
+            "text": "Has very low resistance",
+            "group": "a"
+          },
+          {
+            "text": "Has very high resistance",
+            "group": "v"
+          },
+          {
+            "text": "Draws almost no current",
+            "group": "v"
+          }
+        ]
+      },
+      "explain": "An **ammeter** sits *in* the path of the current (series), so it must have very **low** resistance or it would reduce the current it measures. A **voltmeter** sits *across* a component (parallel), so it needs very **high** resistance to draw almost no current."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l1/ammeter.jpg",
+        "width": 960,
+        "height": 1024,
+        "alt": "An old black laboratory meter with three terminal knobs on top. Its white dial has a large letter A and two curved scales, one marked 0 to 1 and one marked 0 to 5. The needle rests at zero.",
+        "caption": "A laboratory ammeter: the letter A on the dial means it measures current in amperes.",
+        "credit": {
+          "title": "File:Ammeter.jpg",
+          "author": "Andejons",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ammeter.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the meter has an **A** on its dial. Riya wants to measure the current through a bulb. How should she connect it?",
+      "options": [
+        "Across the bulb, in parallel",
+        "In series with the bulb, red terminal towards the + of the cell",
+        "Directly across the cell, with nothing else",
+        "In series, red terminal towards the - of the cell"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Parallel is how a voltmeter is connected. An ammeter must have the current flow *through* it.",
+        null,
+        "An ammeter has very low resistance. Put straight across the cell, it would carry a huge current and could be damaged.",
+        "Series is right, but the red (+) terminal goes towards the + of the cell. The wrong way round, the needle kicks backwards."
+      ],
+      "explain": "An ammeter goes **in series**, so the same current flows through it as through the bulb, with its **positive (red) terminal towards the positive terminal** of the cell."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Circuit symbols to recognise (described):** a cell is a long thin line (positive) beside a short thick line (negative); a battery is two or more cells in line; a fixed resistor is a plain rectangle; a rheostat (variable resistor) is a rectangle with an arrow through it; a bulb is a circle with a cross inside; an ammeter is a circle marked A; a voltmeter a circle marked V; a switch (key) is a break in the wire with a hinged line."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In a circuit diagram you see a **rectangle with an arrow through it**. What is it?",
+      "options": [
+        "A fixed resistor",
+        "A bulb",
+        "A rheostat (variable resistor)",
+        "A switch (key)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A fixed resistor is a *plain* rectangle. The arrow shows the resistance can be changed.",
+        "A bulb is a circle with a cross inside.",
+        null,
+        "A switch is a break in the wire with a hinged line."
+      ],
+      "explain": "A plain rectangle is a fixed resistor; add an **arrow through it** and it becomes a **rheostat**, a resistor you can vary."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1.** A current of 0.5 A flows through a torch bulb for 4 minutes. Find (a) the charge that passes and (b) the number of electrons."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Example 1: I = 0.5 A for 4 minutes. What's the first step?",
+      "options": [
+        "Q = 0.5 x 4 = 2 C",
+        "Change 4 minutes into seconds",
+        "n = 0.5 / (1.6 x 10^-19)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That uses time in minutes. In Q = I t, t must be in seconds, so this answer is 60 times too small.",
+        null,
+        "That skips finding the charge, and puts the current where the charge should be."
+      ],
+      "explain": "Time in seconds always comes first: 4 x 60 = 240 s.",
+      "reveal": "- *t* = 4 x 60 = **240 s**"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "t = 240 s. What's the next step?",
+      "options": [
+        "Q = I / t = 0.5 / 240",
+        "Q = I t = 0.5 x 240",
+        "Q = t / I = 240 / 0.5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "I = Q / t, so Q = I x t, not I ÷ t.",
+        null,
+        "That gives 480, the wrong way round. Rearrange I = Q / t to Q = I t."
+      ],
+      "explain": "From I = Q / t, the charge is Q = I t = 0.5 x 240 = 120 C.",
+      "reveal": "- `Q = I t = 0.5 x 240 =` **120 C**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- `n = Q / e = 120 / (1.6 x 10^-19) =` **7.5 x 10^20 electrons**\n\n*Note the first step:* time in a numerical must always be converted to seconds.\n\n**Example 2.** How much work is done in moving a charge of 20 C through a potential difference of 15 V?\n\n`W = V Q = 15 x 20 =` **300 J**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Example 3.** A 6 V battery drives a current of 0.4 A through a lamp for 5 minutes. Find the energy converted in the lamp.\n\n- `W = V Q = V I t = 6 x 0.4 x 300 =` **720 J**"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A 9 V battery drives a current of 0.5 A through a toy car's motor for 2 minutes. The energy converted is ___ J.",
+      "accepted": [
+        "540"
+      ],
+      "explain": "Time first: 2 minutes = 120 s. Then W = V I t = 9 x 0.5 x 120 = **540 J**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Example 4 (internal resistance, ICSE/IGCSE).** A cell of EMF 1.5 V and internal resistance 0.5 Ω sends a current of 0.2 A. Find the terminal pd.\n\n`V = E - I r = 1.5 - (0.2 x 0.5) = 1.5 - 0.1 =` **1.4 V**"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "One chain links them all",
+      "body": "Q = I t and W = V Q join up into **W = V I t**. So for energy, you never need Q on its own: multiply volts x amps x **seconds**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Look at any phone charger: it says something like *5 V, 3 A*. The volts tell you the \"push\" per coulomb; the amps tell you how many coulombs per second it can deliver. Multiply them and you get the power in watts (5 x 3 = 15 W) — which is why a 3 A charger fills a battery faster than a 1 A one at the same voltage."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera's old charger is marked **5 V, 2 A**. Her new one is **5 V, 3 A**. Why does the new one fill her phone faster?",
+      "options": [
+        "It pushes harder: each coulomb gets more energy",
+        "It delivers more coulombs every second, so its power is higher",
+        "It has a higher voltage",
+        "It doesn't; both are 5 V so they charge at the same speed"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The \"push\" per coulomb is the voltage, and both are 5 V.",
+        null,
+        "Both chargers are 5 V. The difference is in the amps.",
+        "Same voltage, but more amps means more coulombs per second: 15 W instead of 10 W."
+      ],
+      "explain": "Amps tell you how many coulombs per second the charger delivers. Power = volts x amps: 5 x 2 = 10 W for the old one, 5 x 3 = **15 W** for the new one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A power bank rated **10000 mAh** is quoting *charge*, not energy: 10000 milliampere-hours = 10 A x 3600 s = **36000 C**. At the cell voltage of 3.7 V that is about 133 kJ of stored energy."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A small power bank is rated 5000 mAh, which is 5 A for one hour. That is a charge of ___ C.",
+      "accepted": [
+        "18000",
+        "18,000"
+      ],
+      "explain": "5000 mAh = 5 A x 3600 s = **18000 C**. mAh measures *charge* (current x time), not energy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "And the classic question: why is a bird on an 11 kV line unharmed? Because current needs a **potential difference** across the body. Both the bird's feet touch the *same* wire, so the pd between them is nearly zero and almost no charge flows. A person touching that wire while standing on the ground creates a huge pd — and a lethal current. Voltage alone is not dangerous; **voltage across you** is."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l1/birds-on-power-line.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "Two small swallows perched on a single thick black overhead power cable against a clear blue sky.",
+        "caption": "Two swallows resting on a power cable. Both feet of each bird are on the same wire.",
+        "credit": {
+          "title": "File:Barn Swallows on Power Line.jpg",
+          "author": "Mathieu Landretti",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barn_Swallows_on_Power_Line.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: the swallows sit on a live cable. Why is no dangerous current flowing through them?",
+      "options": [
+        "Birds' feet are made of rubber",
+        "The cable is switched off while birds sit on it",
+        "Both feet are on the same wire, so there is almost no pd across the bird",
+        "The voltage is too high for current to flow"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Birds' feet are not insulators. The real reason is about potential difference.",
+        "The cable stays live. The bird is safe for another reason.",
+        null,
+        "A high voltage would make *more* current flow, if there were a pd across something."
+      ],
+      "explain": "Current needs a **potential difference** across the body. Both feet touch the *same* wire, so the pd between them is nearly zero and almost no charge flows. A person touching the wire while standing on the ground has a huge pd across them, and that is lethal."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A bird sitting on one wire would still be safe if its wing also touched a second wire at a different potential.",
+      "answer": false,
+      "why": "Touching two wires at different potentials puts a large pd across the bird's body, so a large current would flow through it.",
+      "explain": "Voltage alone is not dangerous; **voltage across you** is. One wire: almost no pd. Two wires at different potentials: a big pd, and a big current."
+    }
+  ]
+}

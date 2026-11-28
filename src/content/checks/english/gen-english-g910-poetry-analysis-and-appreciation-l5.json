@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An unseen poem is not a memory test; it is a demonstration that you can read. Work the same six steps every time and the panic disappears.\n\n**Step 1 — Title and first reading (2 min).** Read once for sense, without a pen. Ask only: *who is speaking, to whom, about what, and in what situation?* Write a one-sentence gist in the margin. Reread the title afterwards — titles are frequently ironic, and their meaning is often only completed by the last line."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "You meet an unseen poem about a lighthouse keeper. After your first reading, what should your one-sentence gist answer?",
+      "options": [
+        "Which devices the poet uses",
+        "Who is speaking, to whom, about what, and in what situation",
+        "How many syllables are in each line",
+        "Whether you liked the poem"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Devices come later (Steps 4 and 5). First, just make sense of the poem.",
+        null,
+        "Scansion is Step 5, and one line is enough.",
+        "Personal response comes later. The gist is about the poem's basic situation."
+      ],
+      "explain": "Step 1 is for sense: **who is speaking, to whom, about what, and in what situation?** Then reread the title, which may only make sense after the last line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Step 2 — Shape (1 min).** Count lines and stanzas. Note the form (sonnet? free verse? quatrains?), the rhyme scheme if there is one, and the line length. Mark enjambment and caesura where they are conspicuous, not everywhere.\n\n**Step 3 — Shifts (2 min).** Draw a horizontal line across the poem wherever the tone, tense, pronoun or subject changes. Most poems have one or two. These lines will become your paragraph divisions — the structure of your answer should follow the structure of the poem."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In Step 2 you should mark every enjambment and caesura in the poem.",
+      "answer": false,
+      "why": "Mark them only where they are conspicuous. Marking everything wastes time and hides what matters.",
+      "explain": "Note the form, rhyme scheme and line length, and mark enjambment and caesura **where they stand out**. The lines you draw in Step 3 become your paragraphs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Step 4 — Language clusters (3 min).** Circle recurring semantic fields: words of light, of illness, of confinement, of money, of war. Poems argue by accumulation, and a cluster is worth more than three isolated devices. Note the one or two words that seem *wrong* or surprising — the unexpected word is almost always where the meaning is concentrated.\n\n**Step 5 — Sound and rhythm (1 min).** Scan a single representative line. Note any conspicuous sibilance, plosives, half-rhyme or metrical disruption. One well-analysed sound effect is enough."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "An unseen poem keeps using the words *locked*, *bars*, *cage* and *key*. Which semantic field have you found?",
+      "options": [
+        "Money",
+        "Confinement",
+        "Illness",
+        "Light"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A key and a lock can guard money, but bars and a cage point somewhere else.",
+        null,
+        "None of these words is about the body or sickness.",
+        "Nothing here is about brightness or darkness."
+      ],
+      "explain": "Locked, bars, cage, key: a cluster of **confinement**. One cluster is worth more than three isolated devices, because poems argue by accumulation."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "eREopphW5Bw",
+        "duration": 252,
+        "title": "Mining literature for deeper meanings - Amy E. Harter",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "eREopphW5Bw",
+          "title": "Mining literature for deeper meanings - Amy E. Harter",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how readers dig beneath the surface of a text by noticing details and asking what they mean."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video is about digging for deeper meaning. According to the six-step protocol, where is a poem's meaning almost always concentrated?",
+      "options": [
+        "In the title only",
+        "In the unexpected, surprising word",
+        "In the longest line",
+        "In the rhyme scheme"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The title matters, but it is often only completed by the last line.",
+        null,
+        "Length alone tells you little. Look for what seems wrong or out of place.",
+        "Rhyme is part of the shape, but Step 4 points to a different clue."
+      ],
+      "explain": "Step 4: note the one or two words that seem **wrong or surprising**. The unexpected word is almost always where the meaning is concentrated."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Step 6 — 'So what?' (1 min).** Write a single sentence stating what the poem is *doing* — its argument, not its subject. 'This poem is about grief' is a topic. 'This poem argues that grief is not the absence of a person but the persistence of their habits' is a **thesis**, and it will hold your whole essay together."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Topic or thesis?",
+      "instructions": "Sort each sentence: does it only name what the poem is about (a topic), or does it argue what the poem is doing (a thesis)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "topic",
+            "label": "Topic: what it's about"
+          },
+          {
+            "id": "thesis",
+            "label": "Thesis: what it argues"
+          }
+        ],
+        "items": [
+          {
+            "text": "This poem is about a grandmother.",
+            "group": "topic"
+          },
+          {
+            "text": "This poem is about the monsoon.",
+            "group": "topic"
+          },
+          {
+            "text": "This poem is about leaving home.",
+            "group": "topic"
+          },
+          {
+            "text": "This poem argues that a grandmother's love survives in the recipes she left behind.",
+            "group": "thesis"
+          },
+          {
+            "text": "This poem argues that the monsoon washes away the city's pretences as well as its dust.",
+            "group": "thesis"
+          },
+          {
+            "text": "This poem argues that leaving home only shows you what home was.",
+            "group": "thesis"
+          }
+        ]
+      },
+      "explain": "\"About a grandmother\" names a **topic**. \"Argues that her love survives in her recipes\" makes a claim you could prove or disprove from the poem: a **thesis**, which will hold your whole essay together."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the six annotation steps in order.",
+      "items": [
+        "Title and first reading",
+        "Shape",
+        "Shifts",
+        "Language clusters",
+        "Sound and rhythm",
+        "'So what?': the thesis"
+      ],
+      "explain": "Sense → shape → shifts → clusters → sound → thesis. About ten minutes in all, and the same order every time."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "2-1-2-3-1-1",
+      "body": "The six steps take **2, 1, 2, 3, 1 and 1 minutes**: ten minutes in all. The longest slot, 3 minutes, goes to language clusters, because that is where most of your evidence comes from."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "**Board requirements at a glance**\n- **CBSE (IX–X)**: extract-based questions — MCQs plus short answers of roughly 40–50 words, and longer responses of 100–120 words. Precision and direct textual reference matter more than length.\n- **ICSE/ISC**: contextual questions on prescribed poems; expect to quote from memory and to comment on the poet's craft and the passage's place in the whole poem.\n- **Cambridge IGCSE Literature (0475/0992)**: a 25-mark essay assessed on AO1 (knowledge and response), AO2 (language, structure and form), AO3 (relationships within/between texts) and AO4 (personal response). Unseen questions specify a focus — answer that focus.",
+      "hi": "**एक नज़र में बोर्ड की अपेक्षाएँ**\n- **CBSE (IX–X)**: अंश-आधारित प्रश्न — MCQ के साथ लगभग 40–50 शब्दों के लघु उत्तर, और 100–120 शब्दों के दीर्घ उत्तर। लंबाई से अधिक महत्व सटीकता और पाठ से सीधे संदर्भ का है।\n- **ICSE/ISC**: निर्धारित कविताओं पर संदर्भ-प्रश्न; उद्धरण याद से देने तथा कवि के शिल्प और अंश के पूरी कविता में स्थान पर टिप्पणी करने की अपेक्षा रहती है।\n- **Cambridge IGCSE Literature (0475/0992)**: 25 अंकों का निबंध, जिसका मूल्यांकन AO1 (ज्ञान और प्रतिक्रिया), AO2 (भाषा, संरचना और रूप), AO3 (पाठों के भीतर तथा उनके बीच संबंध) और AO4 (वैयक्तिक प्रतिक्रिया) पर होता है। अपठित प्रश्न एक केंद्र-बिंदु बताते हैं — उसी का उत्तर दीजिए।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "- **IB MYP 4–5**: Criterion A (analysing), B (organising), C (producing text), D (using language). Criterion A explicitly rewards analysis of the effects of creators' choices.\n- **IB DP Paper 1**: a guided analysis responding to a guiding question, requiring a sustained line of interpretation.\n- **AQA/Edexcel GCSE (British system)**: unseen poetry, plus a comparison of a second unseen poem — where comparison is usually of *methods*, not content.",
+      "hi": "- **IB MYP 4–5**: Criterion A (विश्लेषण), B (संगठन), C (पाठ-रचना), D (भाषा-प्रयोग)। Criterion A स्पष्ट रूप से रचनाकार के चुनावों के प्रभावों के विश्लेषण को अंक देता है।\n- **IB DP Paper 1**: मार्गदर्शक प्रश्न पर आधारित निर्देशित विश्लेषण, जिसमें व्याख्या की एक सतत रेखा चाहिए।\n- **AQA/Edexcel GCSE (ब्रिटिश प्रणाली)**: अपठित कविता, और साथ में दूसरी अपठित कविता से तुलना — जहाँ तुलना प्रायः विषय की नहीं, *पद्धतियों* की होती है।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**The poem (Christina Rossetti, 1862)** is a Petrarchan sonnet. The octave asks the beloved to \"Remember me when I am gone away\"; the sestet reverses that plea, ending with the wish that he should \"forget and smile\" rather than \"remember and be sad\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Annotation output (Steps 1–6):**\n- Gist: a dying speaker instructs her beloved on how to mourn.\n- Shape: Petrarchan sonnet, *abbaabba cddece*; volta at line 9 (\"Yet if you should forget me for a while\").\n- Shift: at line 9, the imperative *Remember* gives way to the conditional *if you should forget*. Command becomes permission.\n- Clusters: departure euphemisms (\"gone away\", \"the silent land\"); memory versus forgetting, which trade places across the volta.\n- Sound: the repetition of *remember* four times in the octave, then its dismissal in the final line.\n- **Thesis:** the poem argues that genuine love culminates in releasing the beloved from the obligation to grieve."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In a new poem, the speaker's octave says \"Call me every evening\"; after the volta she says \"But if you're busy, I won't mind.\" Which shift is this, like Rossetti's?",
+      "options": [
+        "Permission becomes a command",
+        "A command becomes permission",
+        "Past becomes present",
+        "Hope becomes despair"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It runs the other way: the poem starts with an order.",
+        null,
+        "No tense change here. Look at the type of sentence: an order, then a softer \"if\".",
+        "The tone softens, but the shift is grammatical: an imperative becomes a conditional."
+      ],
+      "explain": "The imperative *Call me* gives way to the conditional *if you're busy*: **command becomes permission**, the same turn as Rossetti's \"Yet if you should forget me\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Model paragraph (PETAL):**\n\n*Rossetti uses the sonnet's structural turn to reverse the very demand her octave has been making. The octave repeats the imperative* \"Remember me\" *until memory sounds like a duty, but the volta introduces the conditional —* \"Yet if you should forget me for a while\" *— and the modal* should *quietly grants the permission that the imperative had withheld. The reversal is completed by the closing antithesis between* \"forget and smile\" *and* \"remember and be sad\"*, where the parallel grammar makes the two futures weigh exactly the same and so exposes remembrance as the costlier option. Because Rossetti places this concession in the sestet — the part of a Petrarchan sonnet conventionally reserved for resolution — the form itself insists that release, not remembrance, is the poem's true answer to the problem of dying.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The model paragraph sets \"forget and smile\" against \"remember and be sad\" in parallel grammar. What is this device called?",
+      "options": [
+        "Antithesis",
+        "Enjambment",
+        "Sibilance",
+        "Simile"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Enjambment is about a sentence running over a line-break, not about opposed phrases.",
+        "Sibilance is a hissing sound pattern. This is about opposed ideas.",
+        "There is no *like* or *as* comparison here."
+      ],
+      "explain": "Two opposed ideas in matching grammar make an **antithesis**. Here it makes the two futures weigh exactly the same, so remembrance shows up as the costlier one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Why this scores.** Every quotation is **embedded** inside the writer's own grammar. Each device is named *and* cashed out (\"the modal *should* quietly grants the permission\"). The paragraph connects language to structure to meaning, and it argues a case rather than touring the poem line by line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**PEEL / PETAL — use it as scaffolding, not a cage.**\n- **P**oint — an analytical claim that answers the question.\n- **E**vidence — a short, precisely chosen quotation.\n- **T**echnique — name it accurately.\n- **A**nalysis — what the choice *does* to the reader, and why.\n- **L**ink — back to the question, or forward to the next paragraph."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "These sentences make one PETAL paragraph about a poem. Put them in order.",
+      "items": [
+        "The speaker hides her grief behind everyday chores.",
+        "Each morning she \"sweeps the same clean floor\".",
+        "The repeated action works like a refrain.",
+        "Its sameness traps the reader in her routine, so the grief shows through the order she keeps.",
+        "This control cracks at the volta, where the floor is finally left unswept."
+      ],
+      "explain": "**P**oint (grief hidden in chores) → **E**vidence (the quotation) → **T**echnique (refrain) → **A**nalysis (what it does to the reader) → **L**ink (forward to the volta)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Embedding quotations.** Weave the quotation into your own sentence so the grammar stays intact.\n- Weak: *The poet says, \"Nothing beside remains.\" This shows the statue is ruined.*\n- Strong: *The flat monosyllables of* \"Nothing beside remains\" *arrest the pentameter mid-line, so the collapse registers as a rhythmic event.*\nKeep quotations short — three to eight words is usually ideal. Long block quotations consume time and prove nothing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A poem about Mumbai after a loss says \"the trains kept running\". Which sentence embeds the quotation best?",
+      "options": [
+        "The poet says, \"the trains kept running.\" This shows the city doesn't stop.",
+        "The flat, steady rhythm of \"the trains kept running\" makes the city's indifference mechanical, as if grief cannot stop a timetable.",
+        "The poet uses good language about trains, which is very effective."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The quotation is bolted on with \"The poet says\" and then paraphrased.",
+        null,
+        "No quotation, and \"good\" and \"very effective\" are empty evaluation."
+      ],
+      "explain": "The quotation sits **inside the writer's own sentence**, is short, and is followed by its effect. The first option is the weak pattern from the card; the third quotes nothing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Zoom to the single word.** The highest-scoring commentary usually isolates one word: *why* \"plods\" and not \"walks\"? *Why* \"thing\" and not \"bird\"?"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The swap test",
+      "body": "To zoom in on a word, swap it for a plainer one: *plods* → *walks*, *thing* → *bird*. Whatever is lost in the swap is your analysis. Write about that difference."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Six mistakes that cap your band**\n- **Feature-spotting** — naming devices with no effect attached.\n- **Paraphrase** — retelling the poem in your own words.\n- **Empty evaluation** — 'effective', 'interesting', 'makes you want to read on'.\n- **Unevidenced biography** — 'the poet was depressed at the time'. Not on the page, not admissible.\n- **Ignoring the question's focus** — an IGCSE unseen question that asks *how the poet conveys the speaker's isolation* is not an invitation to write everything you noticed.\n- **No thesis** — a tour of stanza 1, stanza 2, stanza 3 with no argument. Structure your answer by *idea*, not by stanza order."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A candidate ends a paragraph: \"The imagery in this stanza is very effective and interesting.\" Which band-capping mistake is this?",
+      "options": [
+        "Paraphrase",
+        "Empty evaluation",
+        "Unevidenced biography",
+        "No thesis"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Paraphrase retells the poem. This sentence doesn't retell anything: it just praises.",
+        null,
+        "Nothing here is about the poet's life.",
+        "A missing thesis is a problem with the whole essay. This one sentence has a narrower fault."
+      ],
+      "explain": "\"Effective\" and \"interesting\" are **empty evaluation**: they could be said of any poem. Say *what* the imagery does and *how*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l5/christina-rossetti.jpg",
+        "width": 430,
+        "height": 501,
+        "alt": "A soft pencil and chalk drawing of a young woman in profile, with her hair pulled back and a serious, thoughtful expression.",
+        "caption": "Christina Rossetti, drawn by her brother, the painter Dante Gabriel Rossetti, around 1866.",
+        "credit": {
+          "title": "File:Dante Gabriel Rossetti - Christina Rossetti (1866 circa).jpg",
+          "author": "Dante Gabriel Rossetti",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Christina_Rossetti_(1866_circa).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the portrait. A candidate writes: \"Rossetti looks serious in her portrait, so she must have been depressed when she wrote *Remember*.\" Which mistake is this?",
+      "options": [
+        "Feature-spotting",
+        "Ignoring the question's focus",
+        "Unevidenced biography",
+        "Empty evaluation"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Feature-spotting names a device without its effect. This sentence makes a claim about the poet's life.",
+        "The problem here isn't the question's focus: it's where the claim comes from.",
+        null,
+        "No empty praise here: the problem is a guess about the poet's mind."
+      ],
+      "explain": "A guess about the poet's state of mind is **unevidenced biography**: it isn't on the page, so it isn't admissible. Write about the **speaker** and what the words do."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Comparative answers (AQA second unseen, IGCSE AO3, MYP).** Never write all of poem A then all of poem B. Organise by point of comparison and use connectives of similarity and contrast — *similarly*, *by contrast*, *where X uses..., Y instead...*. Compare **methods and effects**, not just subjects. 'Both poems are about loss' is a topic; 'both figure loss through domestic objects, but where X's are still in use, Y's have been packed away' is a comparison."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "\"Both poems are about losing a parent\" is a strong point of comparison.",
+      "answer": false,
+      "why": "That names a shared topic. A real comparison sets the poets' methods and effects side by side.",
+      "explain": "Compare **methods and effects**: for example, both poems show loss through objects, but one keeps them in use while the other packs them away."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The unseen poem is a training device for a general capacity: encountering an unfamiliar text under time pressure and producing a defensible reading of it from evidence. That capacity is what a barrister does with a contested clause, what a doctor does with a patient's ambiguous account, what an engineer does with an incident report, and what any competent reader does with a viral claim before resharing it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The specific transferable moves are:\n- **Evidence-bound assertion.** You may claim anything, provided you can quote the grounds. The habit of never asserting without citing is the whole of intellectual honesty in miniature.\n- **Distinguishing what a text says from what it does.** Advertising, political speech and algorithmic feeds all rely on readers who cannot separate the claim from the technique.",
+      "hi": "जो कौशल सीधे आगे काम आते हैं, वे ये हैं:\n- **प्रमाण से बँधा दावा।** आप कुछ भी कह सकते हैं, बशर्ते उसका आधार उद्धृत कर सकें। बिना संदर्भ दिए कभी दावा न करने की आदत ही, छोटे रूप में, पूरी बौद्धिक ईमानदारी है।\n- **पाठ क्या कहता है और क्या करता है, इनमें अंतर करना।** विज्ञापन, राजनीतिक भाषण और एल्गोरिद्म से चलने वाले फ़ीड — सब ऐसे पाठकों पर टिके हैं जो दावे को तकनीक से अलग नहीं कर पाते।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A dramatic claim goes viral in your family WhatsApp group. Which unseen-poem habit helps most before you forward it?",
+      "options": [
+        "Counting its syllables",
+        "Evidence-bound assertion: ask what grounds it can quote",
+        "Finding its rhyme scheme",
+        "Grabbing the first interpretation that comes to mind"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Syllables won't tell you whether a claim is true.",
+        null,
+        "A message's rhyme says nothing about its truth.",
+        "Poems reward readers who *don't* grab the first reading, but test it on evidence."
+      ],
+      "explain": "**Evidence-bound assertion**: you may claim anything, provided you can quote the grounds. Ask the same of the viral claim before you share it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **Tolerating ambiguity long enough to test it.** Poems reward readers who can hold two readings in mind and then adjudicate between them on evidence, instead of grabbing the first interpretation available.\n- **Writing a case.** A PETAL paragraph is a miniature argument: claim, evidence, reasoning, conclusion. That is also the shape of a lab discussion, a policy memo and a university essay.\n\nSong lyrics, film dialogue, protest slogans and stand-up routines all yield to the same six-step protocol. Once the method is automatic, the exam is simply the least interesting place you will ever use it.",
+      "hi": "- **अनिश्चितता को इतनी देर सह जाना कि उसे परखा जा सके।** कविताएँ उन पाठकों को पुरस्कृत करती हैं जो दो अर्थ एक साथ मन में रख सकें और फिर प्रमाण के आधार पर उनमें निर्णय करें, न कि पहली मिली व्याख्या को झपट लें।\n- **अपना पक्ष लिखना।** एक PETAL अनुच्छेद छोटा-सा तर्क है: दावा, प्रमाण, विवेचन, निष्कर्ष। किसी प्रयोग-रिपोर्ट की चर्चा, नीति-पत्र और विश्वविद्यालय के निबंध का आकार भी यही है।\n\nगीतों के बोल, फ़िल्म के संवाद, विरोध के नारे और stand-up के चुटकुले — सब इसी छह-चरणीय विधि से खुल जाते हैं। एक बार विधि स्वाभाविक हो गई, तो परीक्षा उसका सबसे कम दिलचस्प उपयोग-स्थान साबित होगी।"
+    }
+  ]
+}

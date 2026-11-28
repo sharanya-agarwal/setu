@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **climate graph** shows a place's average weather across the twelve months of a year. By convention, **temperature** is drawn as a smooth *line* and **precipitation** is drawn as *bars*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ananya draws a climate graph for Shillong. She draws twelve tall blue **bars**. What do the bars show?",
+      "options": [
+        "The temperature each month",
+        "The number of sunny days",
+        "The precipitation (rain and snow) each month",
+        "The height of the land"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Temperature is drawn as a smooth line, not as bars.",
+        "A climate graph shows two things: temperature and precipitation. Sunny days are not one of them.",
+        null,
+        "A climate graph is about weather over a year, not about the shape of the land."
+      ],
+      "explain": "By convention, **precipitation is drawn as bars** and temperature as a smooth line. Each bar is one month's rain or snow."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The two data sets use different vertical axes: temperature (°C) is usually on the right, and rainfall (mm) on the left. The first skill is always to check *which axis* belongs to the data point you are reading."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Label the climate graph",
+      "instructions": "This is a real climate graph for Bishop's Stortford, a town in England. Read the axis titles, then put each label on its numbered spot.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/biomes-climate-graphs/climate-graph-bishops-stortford.jpg",
+          "width": 844,
+          "height": 536,
+          "alt": "A climate graph titled Climate Graph for Bishop's Stortford. Blue bars show average rainfall for each month from January to December, read on the right-hand axis in millimetres. A red line with diamond markers shows average temperature, read on the left-hand axis in degrees Celsius; it rises from about 3 degrees in February to about 17 degrees in July, then falls. Marker 1 is on the left axis, marker 2 on the right axis, marker 3 on the top of the red line and marker 4 on a blue bar.",
+          "caption": "Average temperature and rainfall in Bishop's Stortford, England.",
+          "credit": {
+            "title": "File:Climate graph BS.JPG",
+            "author": "Cimex (talk) (Uploads)",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Climate_graph_BS.JPG"
+          }
+        },
+        "hotspots": [
+          { "x": 5, "y": 45, "label": "Temperature axis (°C)" },
+          { "x": 95, "y": 45, "label": "Rainfall axis (mm)" },
+          { "x": 57, "y": 18, "label": "Temperature line" },
+          { "x": 53, "y": 75, "label": "Rainfall bar" }
+        ]
+      },
+      "explain": "On this graph the axis titles show **temperature on the left** and **rainfall on the right**, the opposite of the usual layout. That is exactly why the first skill is to check which axis belongs to the data you are reading. The red line is temperature; the blue bars are rainfall."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the graph for Bishop's Stortford. Which month has the highest average temperature?",
+      "options": [
+        "February",
+        "December",
+        "October",
+        "July"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "February is the lowest point of the red line: the coolest month, not the warmest.",
+        "In December the red line is low, at about 5°C.",
+        "October has one of the taller rain bars, but for temperature you read the red line, which is falling by then.",
+        null
+      ],
+      "explain": "Temperature is the **line**, so find its highest point: **July**, at about 17°C on the left-hand axis."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Read the axis title first",
+      "body": "Before reading any value, put your finger on the **axis title**. Some graphs, like the one you just labelled, swap the usual sides. Read a rain bar against the °C axis and your answer is wrong before you even start."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **temperature range** is the *difference* between the warmest and coolest months. You *subtract*, because a range measures spread, not a total."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Suppose the warmest month averages 29°C and the coolest averages 8°C."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Warmest month 29°C, coolest month 8°C. What's the next step to find the temperature range?",
+      "options": [
+        "Add them: 29 + 8",
+        "Subtract the coolest from the warmest: 29 − 8",
+        "Find the average: (29 + 8) ÷ 2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding gives a total, but a range measures spread: how far apart the two months are.",
+        null,
+        "That gives a middle temperature, not how spread out the year is."
+      ],
+      "reveal": "The range is 29 − 8 = 21°C.",
+      "explain": "A range is a **difference**, so subtract the coolest from the warmest: 29 − 8 = **21°C**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Watch out for negatives: if the coolest month is −22°C and the warmest is 10°C, the range is 10 − (−22) = 32°C."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A city's climate graph shows its warmest month at 34°C and its coolest month at 14°C. The temperature range is ___ °C.",
+      "accepted": [
+        "20"
+      ],
+      "explain": "Subtract the coolest from the warmest: 34 − 14 = **20°C**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the range",
+      "instructions": "A mountain town's warmest month averages 18°C and its coolest month averages −6°C. Work out the temperature range, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 40,
+        "divisions": 20,
+        "target": 12,
+        "labelEvery": 5
+      },
+      "explain": "18 − (−6) = 18 + 6 = **24°C**. Taking away a negative is the same as adding. A dot at 12 would have done 18 − 6, forgetting the minus sign."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Count through zero",
+      "body": "Below zero? Count in two hops on a thermometer. From −6°C up to 0°C is 6 degrees, and from 0°C up to 18°C is 18 more. 6 + 18 = **24°C**. No minus signs to trip over."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "To find **total** annual rainfall you *add* every month's bar together. To find the **average** (mean) monthly rainfall you take that total and divide by 12."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Four monsoon months on a town's climate graph show 500 mm, 650 mm, 400 mm and 250 mm of rain. The total for these months is ___ mm.",
+      "accepted": [
+        "1800"
+      ],
+      "explain": "A total means **add** every bar: 500 + 650 + 400 + 250 = **1800 mm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "For example, a rainforest with 2400 mm of rain spread evenly across the year averages 2400 ÷ 12 = 200 mm each month. Totals are useful for comparing whole years; averages summarise a year in a single figure."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "From a month to a year",
+      "instructions": "Drag the slider to set the average monthly rainfall. Watch the year's total: it is always 12 times bigger.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Average rain per month (mm)",
+          "min": 0,
+          "max": 300,
+          "step": 5,
+          "start": 50
+        },
+        "bars": [
+          { "label": "Each month", "per": 1 },
+          { "label": "Whole year", "per": 12 }
+        ],
+        "unit": "mm",
+        "readout": "An average of {0} mm a month for 12 months makes a total of **{1} mm** in a year."
+      },
+      "challenge": {
+        "scenario": "Your school's weather club records the rain in a coastal town for a whole year. Its climate graph works out to an average of 185 mm of rain a month.",
+        "target": {
+          "x": 185
+        },
+        "ask": {
+          "prompt": "Set the slider to the town's monthly average. How much rain falls in the whole year?",
+          "answer": 2220,
+          "unit": "mm",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the slider until it shows 185 mm a month, then look at the Whole year bar.",
+          "A year has 12 months, so the total is 185 × 12. Check your sum against the Whole year bar."
+        ],
+        "explain": "Total = average × 12 = 185 × 12 = **2220 mm** in a year, a wet climate. Going the other way, 2220 ÷ 12 brings you back to 185 mm a month.",
+        "hi": {
+          "scenario": "आपके स्कूल का मौसम क्लब एक तटीय शहर की पूरे साल की बारिश दर्ज करता है। उसके जलवायु ग्राफ़ से औसत 185 mm बारिश हर महीने निकलती है।",
+          "prompt": "स्लाइडर को शहर के मासिक औसत पर रखिए। पूरे साल में कितनी बारिश होती है?",
+          "unit": "mm",
+          "hints": [
+            "स्लाइडर को तब तक खींचिए जब तक वह हर महीने 185 mm न दिखाए, फिर Whole year वाली पट्टी देखिए।",
+            "साल में 12 महीने होते हैं, तो कुल = 185 × 12। अपना जवाब Whole year वाली पट्टी से मिलाइए।"
+          ],
+          "explain": "कुल = औसत × 12 = 185 × 12 = **2220 mm** साल भर में, यानी एक गीली जलवायु। उल्टा चलें तो 2220 ÷ 12 फिर से हर महीने 185 mm देता है।"
+        }
+      },
+      "question": {
+        "prompt": "A town's climate graph adds up to 1500 mm of rain in a year. What is its average monthly rainfall?",
+        "options": [
+          "125 mm",
+          "150 mm",
+          "1488 mm",
+          "18000 mm"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "150 × 12 = 1800, not 1500. Divide 1500 by 12.",
+          "That takes 12 away. To share a total over 12 months, divide by 12.",
+          "That multiplies by 12. Going from a year's total to one month, divide instead."
+        ],
+        "explain": "Average = total ÷ 12, so 1500 ÷ 12 = **125 mm**. Check it with the slider: set 125 and the year bar shows 1500."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Divide by 12 in two easy hops",
+      "body": "Dividing by 12 is the same as dividing by 3, then by 4. For 1500 mm: 1500 ÷ 3 = 500, then 500 ÷ 4 = **125 mm**. Two small divisions are easier than one big one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "When you *describe* data, state the overall pattern first, then point out any **anomaly** (a value that breaks the pattern). For example: *'Rainfall is high from June to September, but there is an unusually dry spell in August.'* Using precise phrases like this — and quoting figures from the graph — is exactly what earns marks in geography."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which is the best description of a climate graph?",
+      "options": [
+        "It rains a lot sometimes.",
+        "Rainfall is low from November to April, mostly under 20 mm, but rises sharply to over 300 mm a month from June to September.",
+        "There is an anomaly in August.",
+        "July has 320 mm."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Too vague: which months, and how much? Quote figures from the graph.",
+        null,
+        "An anomaly only makes sense after the overall pattern. Start with the pattern.",
+        "One figure on its own is not a pattern. Describe the overall shape first."
+      ],
+      "explain": "The best answer states the **overall pattern** first and backs it with **figures** from the graph. An anomaly, if there is one, comes after."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "P, E, F",
+      "body": "Describe any graph with **P-E-F**: the **P**attern first, then the **E**xception (the anomaly), and **F**igures from the graph for both. Words like *peaks*, *rises sharply* and *unusually dry* make it precise."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Climate data is *evidence*. If a place is warm all year (about 27°C) with over 2000 mm of rain, the data points to a **tropical rainforest**. If it is hot but receives under 250 mm of rain, the data points to a **hot desert**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/biomes-climate-graphs/thar-desert.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "Rolling golden sand dunes in the Thar Desert, Rajasthan, with one person in red walking on a dune and a line of scattered bushes and small trees in the hazy distance.",
+        "caption": "Sand dunes in the Thar Desert, Rajasthan. Around Jaisalmer, only about 200 mm of rain falls in an average year.",
+        "credit": {
+          "title": "File:Thar desert Rajasthan India.jpg",
+          "author": "sushmita balasubramani",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thar_desert_Rajasthan_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo of the Thar Desert. The area gets very hot summers but only about **200 mm** of rain a year. What does this data point to?",
+      "options": [
+        "Tropical rainforest, because it is hot",
+        "Tundra, because it has few trees",
+        "Hot desert, because it is hot with under 250 mm of rain",
+        "You can't tell from data"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Heat alone doesn't make a rainforest. A rainforest also needs over 2000 mm of rain.",
+        "Tundra is a cold biome. This place has very hot summers.",
+        null,
+        "Climate data is evidence: temperature and rainfall together point to a biome."
+      ],
+      "explain": "Hot, with under 250 mm of rain a year: the data points to a **hot desert**. Both pieces of data were needed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Using two pieces of data together gives a far stronger conclusion than using one alone — a habit that makes you think like a real scientist."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A place averages about 27°C every month. That fact alone proves it is a tropical rainforest.",
+      "answer": false,
+      "why": "A hot desert can be just as warm. You also need the rainfall: over 2000 mm points to rainforest, under 250 mm to desert.",
+      "explain": "Two pieces of data together, temperature **and** rainfall, give a far stronger conclusion than one alone."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Place A averages 26°C all year with 2600 mm of rain. Place B averages 26°C all year with 180 mm of rain. Which statement is right?",
+      "options": [
+        "A and B are the same biome, because their temperatures match",
+        "A is a hot desert and B is a tropical rainforest",
+        "B gets more rain, so it is the rainforest",
+        "A points to tropical rainforest and B points to hot desert"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Matching temperatures aren't enough. Their rainfall is completely different, so their biomes are too.",
+        "That's swapped. The rainforest is the wet one: over 2000 mm of rain.",
+        "Check the figures: B gets only 180 mm, far less than A's 2600 mm.",
+        null
+      ],
+      "explain": "Same warmth, very different rain. A (2600 mm) points to a **tropical rainforest**; B (180 mm, under 250 mm) points to a **hot desert**."
+    }
+  ]
+}

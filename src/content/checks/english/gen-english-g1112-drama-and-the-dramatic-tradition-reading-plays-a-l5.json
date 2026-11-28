@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Reading drama *as performance* means attending to the theatrical dimension the page only encodes. Key staging vocabulary:\n- **Mise-en-scene** — literally 'putting on stage': the total visual arrangement of the performance space — set, props, lighting, costume, and the placement of actors.\n- **Blocking** — the planned movement and positioning of actors on stage, as worked out by the director."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A director decides that in Scene 2 the mother enters from the left, crosses slowly to the window, and stays with her back to her son for the whole argument. What is the director planning?",
+      "options": [
+        "The blocking",
+        "The props",
+        "The stage directions",
+        "The fourth wall"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Props are moveable objects the actors handle. This is about where the actors move and stand.",
+        "Stage directions are the *playwright's* written instructions. This plan is the director's.",
+        "The fourth wall is the imaginary wall the audience watches through, not the actors' movements."
+      ],
+      "explain": "The planned movement and positioning of actors, worked out by the director, is **blocking**. Notice how much it says: her turned back is part of the argument."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Set** and **props** — the physical scenery and the moveable objects handled by actors (a prop can carry huge symbolic weight — think of the handkerchief in *Othello*).\n- **The fourth wall** — the imaginary 'wall' at the front of a box set, through which the audience watches; the convention that the actors behave as though unobserved. A realistic 'box set' physically builds **three** walls and leaves the fourth imaginary.\n- **Stage directions** — the playwright's written instructions for action, setting, and delivery."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a new play, a grandmother's gold bangle is lost in Act 1, worn by the wrong daughter in Act 2 and returned with an apology at the end. Like the handkerchief in *Othello*, what is the bangle?",
+      "options": [
+        "Part of the set",
+        "A prop carrying symbolic weight",
+        "A stage direction",
+        "The mise-en-scene's lighting"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The set is the fixed scenery. A bangle is a small moveable object handled by actors.",
+        null,
+        "A stage direction is a written instruction, not an object on stage.",
+        "Lighting is part of the mise-en-scene, but the bangle is an object."
+      ],
+      "explain": "A moveable object handled by the actors is a **prop**, and this one carries **symbolic weight**: the family's trust is lost and restored along with it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Stage directions are notes the director adds to a script during rehearsals.",
+      "answer": false,
+      "why": "Stage directions are the **playwright's** written instructions for action, setting and delivery. The director's plan for where actors move is the *blocking*.",
+      "explain": "Playwright writes the stage directions; director works out the blocking."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Two great modern movements defined themselves *for* and *against* this illusion. **Naturalism/realism** (Ibsen, Chekhov, Stanislavski) perfected the illusion of real life behind an intact fourth wall. **Bertolt Brecht's epic theatre** deliberately *shattered* it, using the **Verfremdungseffekt** ('alienation' or 'distancing effect') to remind the audience they are watching a constructed play, so they *think critically* rather than lose themselves in emotion."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "c7fqMPDcKXM",
+        "title": "Bertolt Brecht and Epic Theater: Crash Course Theater #44",
+        "channel": "CrashCourse",
+        "duration": 711,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "c7fqMPDcKXM",
+          "title": "Bertolt Brecht and Epic Theater: Crash Course Theater #44",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "who Bertolt Brecht was, what made his epic theatre different, and how he used theatre to change the way an audience thinks."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video introduces Brecht's epic theatre. What was his *Verfremdungseffekt* (alienation effect) meant to make the audience do?",
+      "options": [
+        "Forget they are in a theatre",
+        "Cry for the hero",
+        "Think critically about what they are watching",
+        "Fall asleep"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That was the aim of realism. Brecht wanted the opposite.",
+        "Brecht wanted audiences *not* to lose themselves in emotion.",
+        null,
+        "Brecht wanted wide-awake, questioning audiences."
+      ],
+      "explain": "The alienation (distancing) effect reminds the audience they are watching a constructed play, so they **think critically** rather than lose themselves in emotion."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Keep the wall or break it?",
+      "instructions": "Sort these staging choices: do they keep the illusion of real life, or shatter it like Brecht?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "real",
+            "label": "Realism: keeps the fourth wall"
+          },
+          {
+            "id": "epic",
+            "label": "Brecht: shatters the illusion"
+          }
+        ],
+        "items": [
+          {
+            "text": "A detailed living room with real furniture and a working tap",
+            "group": "real"
+          },
+          {
+            "text": "Actors never look at the audience, as if unobserved",
+            "group": "real"
+          },
+          {
+            "text": "Lighting that looks like real afternoon sun through a window",
+            "group": "real"
+          },
+          {
+            "text": "A placard tells the audience what will happen in the next scene",
+            "group": "epic"
+          },
+          {
+            "text": "Songs interrupt the story to comment on it",
+            "group": "epic"
+          },
+          {
+            "text": "Stagehands change the scenery in full view",
+            "group": "epic"
+          }
+        ]
+      },
+      "explain": "**Realism** (Ibsen, Chekhov, Stanislavski) perfects the illusion of real life behind an intact fourth wall. **Brecht's epic theatre** shatters it with placards, songs and visible scene changes, so the audience keeps thinking."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The **Theatre of the Absurd** (Beckett, Ionesco) rejected coherent plot altogether to dramatise the meaninglessness of existence."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Real, Brecht, Absurd",
+      "body": "Three movements, three attitudes to the illusion: **realism** keeps the fourth wall and wants you to *forget* the theatre; **Brecht** breaks it and wants you to *think*; the **Absurd** drops coherent plot to show a world without meaning."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Ibsen's *A Doll's House* ends as Nora walks out on her husband and children. Guess: what is the very last thing the audience experiences?",
+      "options": [
+        "Nora's long farewell speech",
+        "The sound of a door slamming",
+        "A wedding song"
+      ],
+      "answer": 1,
+      "reveal": "The closing direction: Nora leaves and 'the sound of a door slamming is heard from below'. No speech, just a sound.",
+      "explain": "One off-stage sound can carry a whole play's meaning. Read on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Compare three modern approaches to the stage direction:\n- **Ibsen, realism:** the famous closing direction of *A Doll's House* — Nora leaves and 'the sound of a door slamming is heard from below'. That off-stage *sound* is a complete dramatic statement: a marriage and a social order collapsing. The direction is not neutral; it is the play's thesis in an acoustic image."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l5/betty-hennings-nora.jpg",
+        "width": 500,
+        "height": 796,
+        "alt": "An old sepia photograph of a young woman in a long, ruffled 1870s dress, holding a paper bag and smiling secretively as she stands by a dark wooden door.",
+        "caption": "The Danish actress Betty Hennings, who played Nora in the very first production of A Doll's House in Copenhagen in 1879.",
+        "credit": {
+          "title": "File:Betty Hennings Nora 1.jpg",
+          "author": "J. A. Schulz",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betty_Hennings_Nora_1.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the first Nora, smiling at the start of the play. By the end, she leaves and a door slams off stage. What does that one sound express?",
+      "options": [
+        "That Nora has forgotten her keys",
+        "A marriage and a social order collapsing",
+        "That the play has run out of time",
+        "That another character has arrived"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Treating the sound as a practical detail misses the point: stage directions are authored meaning.",
+        null,
+        "The sound is chosen, not an accident of timing.",
+        "The door slams because Nora is *leaving*, not because someone arrives."
+      ],
+      "explain": "The slam is a complete dramatic statement: **a marriage and a social order collapsing**. That is the play's thesis in an acoustic image."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Beckett, absurd:** *Waiting for Godot* opens on 'A country road. A tree. Evening.' The radical *minimalism* of the set — near-empty, timeless, placeless — enacts the play's vision of a world stripped of meaning and progress. The bareness *is* the meaning."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l5/godot-student-production.jpg",
+        "width": 700,
+        "height": 503,
+        "alt": "A black-and-white photograph of a student production of Waiting for Godot: four actors in shabby clothes and hats on a dark, nearly empty stage, with a bare, stylised white tree behind them.",
+        "caption": "A student production of Waiting for Godot. The stage is nearly empty: a country road, a tree, evening.",
+        "credit": {
+          "title": "File:A student production of \"Waiting for Godot\".jpg",
+          "author": "User:Vrahbani",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_student_production_of_%22Waiting_for_Godot%22.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: a bare stage with a single bare tree. Why does Beckett ask for such an empty set?",
+      "options": [
+        "The theatre could not afford scenery.",
+        "So the audience can imagine a detailed real place.",
+        "Its near-empty, timeless, placeless bareness enacts a world stripped of meaning and progress.",
+        "To make the play easier to tour."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The minimalism is written into the script as a choice, not forced by money.",
+        "Realism builds a detailed real place. Beckett strips it away on purpose.",
+        null,
+        "Practical reasons miss the point: the bareness *is* the meaning."
+      ],
+      "explain": "Beckett's radical **minimalism** enacts the play's vision of a world stripped of meaning and progress. The bareness *is* the meaning."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- **Brecht, epic:** in *Mother Courage*, placards, songs, and visible scene changes deliberately interrupt the story so the audience never forgets it is watching a lesson about war and profit, not a life to weep over.\n\n*Analytical move:* treat stage directions as *authored*, never as mere technical notes. Ask: what does this setting, sound, or movement *mean*, and how would it feel in a real theatre?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A frequent weakness is skipping stage directions to quote only the dialogue. At senior level, stage directions are prime evidence. Playwrights such as Shaw, Williams, and Beckett write them as authorial *voice*. Frame analysis thus: *'Williams's stage direction that the set should be 'poetic' and semi-transparent signals that The Glass Menagerie is a 'memory play', shaping how we trust everything we see.'*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A student is writing about a scene in a new play. Which sentence uses the stage directions best?",
+      "options": [
+        "The scene ends with the father saying, 'Go, then.'",
+        "The stage directions say the lights go down.",
+        "The direction that a single lamp stays lit on the empty chair after the son leaves keeps his absence on stage, so the audience feels the father's loss in silence.",
+        "The stage directions are not important because the actors say the words."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This quotes only the dialogue and skips the direction entirely.",
+        "That reports the direction but says nothing about what it *means*.",
+        null,
+        "Stage directions are prime evidence: playwrights write them as authorial voice."
+      ],
+      "explain": "The strong answer treats the stage direction as **authored meaning** and says how it would feel in a real theatre."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Board note: A-Level and IB DP explicitly reward 'awareness of the text as a play designed for performance'. Whenever you cite dialogue, ask whether a nearby stage direction strengthens your point — and comment on staging, not just words."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Look up from the dialogue",
+      "body": "Each time you pick a quotation, glance at the stage directions just before and after it. If a sound, a light or a movement backs up your point, **quote that too**, and say how it would feel in the theatre."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Immersive and site-specific productions — where the audience walks through the rooms of a story, choosing what to follow — are the boldest modern answer to a very old question: what is the relationship between the watcher and the watched? Every choice a director makes about space, distance, and the fourth wall is an argument about how you should feel. Brecht wanted you kept at a critical distance; Stanislavskian realism wanted you to forget the theatre entirely; immersive theatre dissolves the boundary altogether. Learning staging vocabulary lets you read those choices as the meaning-making acts they are — in a school hall production as much as on the West End."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In an immersive production in a Mumbai bungalow, the audience wanders from room to room choosing which characters to follow. What does this do to the boundary between watcher and watched?",
+      "options": [
+        "It keeps the audience at a critical distance, like Brecht.",
+        "It hides the audience behind an intact fourth wall, like realism.",
+        "It dissolves the boundary altogether.",
+        "It removes the actors from the play."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Brecht kept audiences at a distance. Here they walk among the actors.",
+        "There is no wall at all: the audience is inside the story.",
+        null,
+        "The actors are still there. The audience simply moves among them."
+      ],
+      "explain": "Immersive theatre **dissolves the boundary** between watcher and watched: the boldest modern answer to the old question of where the audience belongs."
+    }
+  ]
+}

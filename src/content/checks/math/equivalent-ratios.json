@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Mia runs a lemonade stand, and her signature recipe is **2 lemons for every 3 cups of water**. One scorching Saturday a queue forms, and one jug is nowhere near enough. She needs a bigger batch that tastes *exactly* the same."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Mia's friend says: just add 1 more lemon and 1 more cup of water, so the recipe becomes **3 lemons to 4 cups**. Will it taste exactly the same?",
+      "options": [
+        "Yes, she added the same amount to both",
+        "No, the taste will change"
+      ],
+      "answer": 1,
+      "reveal": "The taste changes. One more lemon is a big jump when you only had 2 (half as much lemon again), but one more cup is a smaller jump when you had 3. The two ingredients didn't grow at the same rate, so the mix is different.",
+      "explain": "To keep a mix the same, both parts have to grow *at the same rate*. The next card shows what does work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Her friend suggests adding one extra lemon and one extra cup of water — 3 lemons to 4 cups. Reasonable-sounding, but wrong: 3:4 is a weaker mix than 2:3, and customers would notice. What actually keeps the taste identical is **multiplying both parts by the same number** — 4 lemons and 6 cups, or 6 lemons and 9 cups. That is the whole idea of equivalent ratios, and this lesson is about mastering it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/equivalent-ratios/nimbu-pani-vendor.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A nimbu pani stall in Pune: a man adds a spoonful from a jar into glasses of lemon water on a wooden cart, with cut limes and a lemon squeezer on the counter.",
+        "caption": "A nimbu pani seller in Pune. Every glass has to taste the same, so the lime juice and water must stay in the same ratio however many glasses he makes.",
+        "credit": {
+          "title": "File:Nimbu Pani vendor in Pune.jpg",
+          "author": "Meghavbafana",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nimbu_Pani_vendor_in_Pune.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: a nimbu pani seller uses **3 limes for every 5 glasses of water**. A wedding party orders a big batch made with **12 limes**. How many glasses of water keep the taste the same?",
+      "options": [
+        "14",
+        "15",
+        "20",
+        "17"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "14 adds 9 to the water because the limes went up by 9. Adding changes the taste: multiply instead. 3 limes became 12 limes, so what was the multiplier?",
+        "15 multiplies the water by 3, but the limes went from 3 to 12, which is × 4. Use the same multiplier on both parts.",
+        null,
+        "17 adds the 12 limes to the 5 glasses. Find the multiplier first: 12 ÷ 3."
+      ],
+      "explain": "3 limes became 12 limes, so the multiplier is 12 ÷ 3 = 4. Multiply the water by the same number: 5 × 4 = **20 glasses**. 12:20 is just 3:5 made 4 times bigger."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two ratios are **equivalent** when one can be turned into the other by multiplying or dividing *both* parts by the same number, called the **multiplier**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Multiply both parts of 3:4 by the multiplier 5. Write the equivalent ratio like a:b. ___",
+      "accepted": [
+        "15:20",
+        "15 to 20"
+      ],
+      "explain": "3 × 5 = 15 and 4 × 5 = 20, so 3:4 is equivalent to **15:20**. Both parts were multiplied by the same number, so the relationship hasn't changed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Start from 2:3. Multiplying both parts by 2 gives 4:6; by 5 gives 10:15; by 10 gives 20:30. Every one of these mixes tastes identical, because the *relationship* between lemons and water never changes. Going the other way works too: 20:30 divided by 10 lands back on 2:3."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Scale up the recipe",
+      "instructions": "Each batch of this lemonade is 2 lemons and 3 cups of water. Drag the slider to make more batches and watch both amounts grow together.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Multiplier (batches)",
+          "min": 1,
+          "max": 10,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Lemons",
+            "per": 2
+          },
+          {
+            "label": "Cups of water",
+            "per": 3
+          }
+        ],
+        "readout": "Multiplier {x}: {0} lemons to {1} cups of water, which is still 2:3."
+      },
+      "challenge": {
+        "scenario": "Your class is making nimbu pani for Sports Day with the same recipe: 2 lemons for every 3 cups of water. The big steel drum holds 24 cups of water, and the class wants to fill it.",
+        "target": {
+          "x": 8
+        },
+        "ask": {
+          "prompt": "Use the slider to fill the drum with 24 cups of water. How many lemons does the class need?",
+          "answer": 16,
+          "unit": "lemons",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the slider and watch the Cups of water bar. Stop when it shows 24 cups.",
+          "Each batch uses 3 cups of water, so 24 ÷ 3 = 8 batches. Read the Lemons bar at that multiplier."
+        ],
+        "explain": "24 cups ÷ 3 cups per batch = **8** batches. Each batch needs 2 lemons, so 8 × 2 = **16 lemons**. The mix is 16:24, which is still 2:3.",
+        "hi": {
+          "scenario": "आपकी कक्षा खेल दिवस के लिए उसी नुस्ख़े से नींबू पानी बना रही है: हर 3 कप पानी में 2 नींबू। स्टील के बड़े ड्रम में 24 कप पानी आता है, और कक्षा उसे भरना चाहती है।",
+          "prompt": "स्लाइडर से ड्रम को 24 कप पानी से भरिए। कक्षा को कितने नींबू चाहिए?",
+          "unit": "नींबू",
+          "hints": [
+            "स्लाइडर को खिसकाइए और Cups of water वाली पट्टी देखिए। जब वह 24 कप दिखाए, तब रुकिए।",
+            "हर बैच में 3 कप पानी लगता है, तो 24 ÷ 3 = 8 बैच। उसी गुणक पर Lemons वाली पट्टी पढ़िए।"
+          ],
+          "explain": "24 कप ÷ हर बैच के 3 कप = **8** बैच। हर बैच में 2 नींबू लगते हैं, तो 8 × 2 = **16 नींबू**। मिश्रण 16:24 है, जो अब भी 2:3 ही है।"
+        }
+      },
+      "question": {
+        "prompt": "A lemonade stall has **14 lemons**. How many cups of water keep its lemonade tasting the same?",
+        "options": [
+          "15",
+          "21",
+          "28"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "15 adds 12 to the water because the lemons went up by 12 (from 2 to 14). Adding changes the mix: find the multiplier, 14 ÷ 2.",
+          null,
+          "28 doubles the 14 lemons. The water is 3 for every 2 lemons, not 2 for every 1. Find the multiplier first: 14 ÷ 2 = 7."
+        ],
+        "explain": "From 2 lemons to 14 lemons the multiplier is 14 ÷ 2 = 7. Water: 3 × 7 = **21 cups**. Slide to 7 and you'll see 14 lemons next to 21 cups."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The quickest test for equivalence is to simplify both ratios fully. If they simplify to the same thing, they are equivalent; if not, they are different recipes."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Same simplest form, same recipe",
+      "body": "Think of the simplest form as a ratio's *name tag*. 4:6, 10:15 and 20:30 all wear the tag **2:3**, so they belong together. 3:4 wears a different tag, so it is a different recipe, however close the numbers look."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Same recipe or not?",
+      "instructions": "Simplify each ratio in your head. Put it under 2:3 if it is equivalent to 2:3, or under Different if it is not.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "same",
+            "label": "Equivalent to 2:3"
+          },
+          {
+            "id": "diff",
+            "label": "Different"
+          }
+        ],
+        "items": [
+          {
+            "text": "6:9",
+            "group": "same"
+          },
+          {
+            "text": "14:21",
+            "group": "same"
+          },
+          {
+            "text": "18:27",
+            "group": "same"
+          },
+          {
+            "text": "3:4",
+            "group": "diff"
+          },
+          {
+            "text": "7:8",
+            "group": "diff"
+          },
+          {
+            "text": "12:20",
+            "group": "diff"
+          }
+        ]
+      },
+      "explain": "6:9 (÷ 3), 14:21 (÷ 7) and 18:27 (÷ 9) all simplify to **2:3**. 3:4 and 7:8 are already in simplest form and are not 2:3; they come from *adding* 1 and 5 to both parts. 12:20 simplifies to 3:5."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "VWO1m0S-a9Y",
+        "duration": 290,
+        "title": "Ratios for recipes",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "VWO1m0S-a9Y",
+          "title": "Ratios for recipes",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a cake recipe for 32 people is cut down for 16 guests, and why the eggs-to-flour ratio 8:6 is the same as 4:3."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, a cake for 32 people uses **8 eggs and 6 cups of flour**. The smaller cake for 16 people uses 4 eggs. How many cups of flour does it need?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "12"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "2 takes away 4 cups because 4 eggs were taken away. Taking away changes the recipe: the eggs were halved, so halve the flour.",
+        "4 makes the eggs and flour equal, but the recipe has more eggs than cups of flour. Halve the 6 cups instead.",
+        "12 doubles the flour, but the cake is getting smaller. 8 eggs became 4 eggs, which is dividing by 2."
+      ],
+      "explain": "8 eggs became 4 eggs, so both parts were divided by 2: 6 ÷ 2 = **3 cups of flour**. 8:6 and 4:3 are equivalent ratios, so the smaller cake tastes exactly the same."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Suppose Mia has **8 lemons** and wants to know how much water to use. Set up a **ratio table**: one row for lemons, one for water. The first column reads 2 and 3 — the original recipe."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The ratio table starts with 2 lemons and 3 cups. Mia has 8 lemons. What's the next step?",
+      "options": [
+        "Add 6 cups of water, because the lemons went up by 6",
+        "Find the multiplier: 8 ÷ 2",
+        "Divide 8 by 3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding the same number to both rows changes the recipe (2:3 would become 8:9). Ratio tables multiply.",
+        null,
+        "That mixes up the rows. Compare lemons with lemons first: how many times bigger is 8 than 2?"
+      ],
+      "reveal": "To get from 2 lemons to 8 lemons the multiplier is 8 ÷ 2 = 4.",
+      "explain": "Compare the same row: 8 lemons is 4 times 2 lemons, so the multiplier is **4**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The multiplier is 4 (2 lemons became 8). What's the next step?",
+      "options": [
+        "Add 4 to the water: 3 + 4",
+        "Leave the water at 3 cups",
+        "Multiply the water by 4: 3 × 4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding the multiplier isn't the same as multiplying by it. 7 cups would make the lemonade too strong.",
+        "If only the lemons grow, the mix becomes far stronger. Whatever happens to one row happens to the other.",
+        null
+      ],
+      "reveal": "Whatever happens to one row must happen to the other, so the water becomes 3 × 4 = **12 cups**.",
+      "explain": "The lemons were multiplied by 4, so the water is multiplied by 4 too: 3 × 4 = **12 cups**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The finished column reads 8 and 12, and 8:12 simplifies back to 2:3 — proof the taste is safe."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Start from the row you know",
+      "body": "Find the multiplier in the row where you have **both** numbers, then use it on the other row. Know the water instead of the lemons? Same trick, just start from the water row."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "For Diwali, Anaya mixes rangoli powder: 3 scoops of red for every 4 scoops of white. She uses 15 scoops of red. How many scoops of white does she need? ___ scoops",
+      "accepted": [
+        "20",
+        "twenty"
+      ],
+      "explain": "In the red row, 3 became 15, so the multiplier is 15 ÷ 3 = 5. Do the same to the white row: 4 × 5 = **20 scoops**. Check: 15:20 simplifies back to 3:4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Ratio tables shine because you can move in any direction: double a column, halve it, or combine two columns by adding them. Every column you build is another equivalent ratio."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Halve, then multiply",
+      "instructions": "A paint mix uses 2 tins of blue for every 5 tins of white. Halve that column to get 1 tin of blue to 2.5 tins of white. How many tins of white go with 3 tins of blue? Put the dot there.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 10,
+        "divisions": 20,
+        "target": 15,
+        "format": "decimal",
+        "labelEvery": 2
+      },
+      "explain": "Halving 2:5 gives 1:2.5, so each tin of blue needs 2.5 tins of white. For 3 tins of blue: 3 × 2.5 = **7.5 tins** of white. Check: 3:7.5 doubled is 6:15, which simplifies to 2:5."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In a ratio table for 2:3, adding the column 2:3 to the column 8:12 gives 10:15, which is still equivalent to 2:3.",
+      "answer": true,
+      "why": "2:3 is one batch and 8:12 is four batches, so together they make five batches: 10:15, which simplifies back to 2:3.",
+      "explain": "Adding two **whole columns** is fine, because each column is already the right mix. What breaks a ratio is adding the *same number* to both parts, which the next card is about."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The single most common mistake with ratios is **adding the same number to both parts**. It feels fair, but it quietly changes the relationship: 2:3 is not the same as 3:4 (add 1) or 4:5 (add 2)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "5:7 and 8:10 are equivalent ratios, because 3 was added to both parts.",
+      "answer": false,
+      "why": "Adding the same number to both parts changes the relationship. 8:10 simplifies to 4:5, and 5:7 is already in simplest form, so they are different.",
+      "explain": "Only multiplying or dividing both parts makes an equivalent ratio. 5:7 × 2 = 10:14 would be equivalent; 8:10 is not."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Check it with fractions: 2/3 ≈ 0.67 but 3/4 = 0.75 — the mix has genuinely changed. Only **multiplying or dividing** both parts keeps a ratio equivalent. If you catch yourself adding, stop and reach for a multiplier instead."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Spot the adding trap",
+      "body": "If the *difference* between the parts stays the same (2:3, 3:4, 4:5 all differ by 1), someone added. In a true scale-up the difference grows too: 2:3 → 4:6 → 6:9."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which ratio is **not** equivalent to 4:10?",
+      "options": [
+        "6:12",
+        "2:5",
+        "8:20",
+        "10:25"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "2:5 is 4:10 divided by 2, so it is equivalent. Look for the one where a number was added instead.",
+        "8:20 is 4:10 multiplied by 2, so it is equivalent. Look for the one where a number was added instead.",
+        "10:25 simplifies (÷ 5) to 2:5, and so does 4:10, so they are equivalent."
+      ],
+      "explain": "4:10 simplifies to 2:5, and so do 2:5, 8:20 and 10:25. But **6:12** simplifies to 1:2: it came from adding 2 to both parts of 4:10, and adding always changes a ratio."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Final check: Ravi's masala chai uses 2 spoons of sugar for every 5 cups. For a family gathering he makes 15 cups. How many spoons of sugar keep it tasting the same? ___ spoons",
+      "accepted": [
+        "6",
+        "six"
+      ],
+      "explain": "5 cups became 15 cups, so the multiplier is 15 ÷ 5 = 3. Sugar: 2 × 3 = **6 spoons**. Adding 10 spoons because the cups went up by 10 is the adding trap, and would give 12 spoons of very sweet chai."
+    }
+  ]
+}

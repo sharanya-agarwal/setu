@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Trigonometry links the **angles** of a right-angled triangle to the **lengths** of its sides. Three names do the work, always defined *relative to the angle you are looking at* (call it θ):\n\n• The **hypotenuse** is the longest side, always opposite the right angle — it never changes.\n• The **opposite** is the side directly across from θ.\n• The **adjacent** is the side next to θ (but not the hypotenuse)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Name the sides",
+      "instructions": "The angle θ is marked at the bottom-right corner, and the little square marks the right angle. Put each name on its side.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 260\"><polygon class=\"a1\" points=\"60,220 400,220 60,40\"/><path class=\"line\" d=\"M 60 200 h 20 v 20\"/><path class=\"line\" d=\"M 360 220 A 40 40 0 0 1 364.6 201.3\"/><text x=\"338\" y=\"212\" font-size=\"22\">θ</text></svg>",
+          "alt": "A right-angled triangle. The right angle, marked with a small square, is at the bottom-left corner; the angle θ is at the bottom-right corner. Marker 1 is on the long sloping side, marker 2 on the upright left side, and marker 3 on the bottom side.",
+          "caption": "A right triangle, looked at from the angle θ."
+        },
+        "hotspots": [
+          {
+            "x": 50,
+            "y": 50,
+            "label": "Hypotenuse"
+          },
+          {
+            "x": 13,
+            "y": 50,
+            "label": "Opposite"
+          },
+          {
+            "x": 50,
+            "y": 84.6,
+            "label": "Adjacent"
+          }
+        ]
+      },
+      "explain": "The **hypotenuse** is the long sloping side, across from the right angle. Standing at θ, the upright side is across from you, so it is the **opposite**. The bottom side touches θ and is not the hypotenuse, so it is the **adjacent**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Swap to the other acute angle and the opposite and adjacent swap too, while the hypotenuse stays put. Getting these labels right is the whole battle — the ratios that follow are just fractions of these three sides."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In triangle PQR the right angle is at Q. Looking from the angle at **P**, which side is the **opposite**?",
+      "options": [
+        "PR",
+        "PQ",
+        "QR"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "PR is across from the right angle at Q, so it is the hypotenuse.",
+        "PQ touches P, so it is the adjacent side for angle P.",
+        null
+      ],
+      "explain": "The side across from P is the one that does not touch P: **QR**. PR is the hypotenuse (across from the right angle) and PQ is adjacent to P. Look from R instead and QR and PQ would swap roles."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Hypotenuse first, always",
+      "body": "Label the hypotenuse first: it is across from the little square. Then stand at θ. The side you are not touching is the opposite; the other side you touch is the adjacent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "For an angle θ in a right triangle, the three trigonometric ratios are:\n\n• **sin θ = Opposite / Hypotenuse**  (SOH)\n• **cos θ = Adjacent / Hypotenuse**  (CAH)\n• **tan θ = Opposite / Adjacent**  (TOA)"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "I3jyBUyjg48",
+        "title": "Example: Using soh cah toa | Basic trigonometry | Trigonometry | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 244,
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "I3jyBUyjg48",
+          "title": "Example: Using soh cah toa | Basic trigonometry | Trigonometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how SOH CAH TOA is used to work out sine and cosine from the side lengths of a right triangle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, SOH CAH TOA is the memory word. What does **TOA** stand for?",
+      "options": [
+        "tan θ = Adjacent / Opposite",
+        "tan θ = Opposite / Adjacent",
+        "cos θ = Opposite / Adjacent"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The letters come in order: T, then O on top, then A underneath. So it is Opposite over Adjacent.",
+        null,
+        "C goes with CAH, not TOA. The T in TOA is tangent."
+      ],
+      "explain": "**T**an = **O**pposite / **A**djacent. The first letter is the ratio, the second is on top of the fraction and the third is underneath."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Take the classic **3-4-5 triangle** with θ at the corner where the opposite = 3, adjacent = 4, hypotenuse = 5."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Opposite = 3, adjacent = 4, hypotenuse = 5. What's the next step to find sin θ?",
+      "options": [
+        "Divide opposite by hypotenuse: 3/5",
+        "Divide opposite by adjacent: 3/4",
+        "Divide hypotenuse by opposite: 5/3"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Opposite / adjacent is TOA, the tangent. Sine is SOH.",
+        "That is upside down. In SOH the O is on top and the H underneath."
+      ],
+      "reveal": "Then `sin θ = 3/5 = 0.6`, `cos θ = 4/5 = 0.8`, and `tan θ = 3/4 = 0.75`. The mnemonic **SOH-CAH-TOA** is the single most useful thing to memorise in this whole topic.",
+      "explain": "SOH: sin θ = Opposite / Hypotenuse = 3/5 = 0.6. The same triangle gives cos θ = 4/5 and tan θ = 3/4."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "For angle θ in a right triangle, the opposite is 8, the adjacent is 15 and the hypotenuse is 17. Find tan θ as a fraction. ___",
+      "accepted": [
+        "8/15"
+      ],
+      "explain": "TOA: tan θ = Opposite / Adjacent = **8/15**. The hypotenuse, 17, is not used for tangent."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "tan is sin ÷ cos",
+      "body": "tan θ = sin θ ÷ cos θ, because the hypotenuses cancel. In the 3-4-5 triangle: 0.6 ÷ 0.8 = 0.75, which matches 3/4. Know sin and cos, and you know tan."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Certain angles appear again and again, so their exact values are worth memorising. Reading each as **sin θ, cos θ, tan θ**:\n• **0°** → 0,  1,  0\n• **30°** → 1/2,  √3/2,  1/√3\n• **45°** → 1/√2,  1/√2,  1\n• **60°** → √3/2,  1/2,  √3\n• **90°** → 1,  0,  undefined"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Match the exact values",
+      "instructions": "Use the values on the card. Tap each ratio into the group with the same value.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "half",
+            "label": "Equals 1/2"
+          },
+          {
+            "id": "one",
+            "label": "Equals 1"
+          },
+          {
+            "id": "root3",
+            "label": "Equals √3/2"
+          }
+        ],
+        "items": [
+          {
+            "text": "sin 30°",
+            "group": "half"
+          },
+          {
+            "text": "cos 60°",
+            "group": "half"
+          },
+          {
+            "text": "tan 45°",
+            "group": "one"
+          },
+          {
+            "text": "sin 90°",
+            "group": "one"
+          },
+          {
+            "text": "cos 0°",
+            "group": "one"
+          },
+          {
+            "text": "sin 60°",
+            "group": "root3"
+          },
+          {
+            "text": "cos 30°",
+            "group": "root3"
+          }
+        ]
+      },
+      "explain": "sin 30° and cos 60° are both **1/2**. tan 45°, sin 90° and cos 0° are all **1**. sin 60° and cos 30° are both **√3/2**. Notice the pairs: sin of an angle equals cos of what is left to make 90°."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Notice the elegant symmetry: as the angle increases from 0° to 90°, sine climbs from 0 to 1 while cosine falls from 1 to 0 — they are mirror images. In particular `sin 30° = cos 60° = 1/2` and `tan 45° = 1`. These crop up constantly in exams."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these is equal to **cos 30°**?",
+      "options": [
+        "sin 30°",
+        "tan 60°",
+        "cos 60°",
+        "sin 60°"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "sin 30° is 1/2, but cos 30° is √3/2.",
+        "tan 60° is √3, which is bigger than 1. cos 30° is √3/2.",
+        "cos 60° is 1/2. Cosine falls as the angle grows, so cos 30° is bigger.",
+        null
+      ],
+      "explain": "cos 30° = √3/2 and sin 60° = √3/2, so they are equal. Sine and cosine are mirror images: sin 60° = cos 30°, just as sin 30° = cos 60°."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Count 0, 1, 2, 3, 4",
+      "body": "For sin of 0°, 30°, 45°, 60°, 90°, write √0/2, √1/2, √2/2, √3/2, √4/2. That gives 0, 1/2, 1/√2, √3/2, 1. Cosine is the same list read backwards."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "One identity underpins much of trigonometry:\n\n`sin²θ + cos²θ = 1`\n\n(Here sin²θ means (sin θ)².) It comes straight from Pythagoras applied to a triangle with hypotenuse 1. It lets you find one ratio from another: if `sin θ = 0.6`, then `cos²θ = 1 − 0.36 = 0.64`, so `cos θ = 0.8`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "If sin θ = 5/13, use sin²θ + cos²θ = 1 to find cos θ (the positive value) as a fraction. ___",
+      "accepted": [
+        "12/13"
+      ],
+      "explain": "sin²θ = 25/169, so cos²θ = 1 − 25/169 = 144/169, and **cos θ = 12/13**. It is the 5-12-13 right triangle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A frequent slip is writing sin θ² (squaring the angle) when you mean sin²θ (squaring the ratio) — they are completely different. Whenever a question gives you one ratio and asks for another, this identity is usually the key."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "sin²30° = 1/4.",
+      "answer": true,
+      "why": "sin²30° means (sin 30°)², and sin 30° = 1/2, so it is (1/2)² = 1/4. It does not mean the sine of 30² degrees.",
+      "explain": "Square the ratio, not the angle: sin²θ = (sin θ)²."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Test it with 30°",
+      "body": "Unsure you have the identity right? Try an angle you know. sin 30° = 1/2 and cos 30° = √3/2, so sin² + cos² = 1/4 + 3/4 = 1. If your version doesn't give 1, it is wrong."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Trigonometry lets us measure things we cannot reach. Point an instrument at the top of a tower, measure the **angle of elevation**, pace out your distance from the base, and `tan θ` gives the height — no ladder required. Surveyors, architects and navigators have used exactly this for centuries."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/introduction-to-trigonometry/qutub-minar.jpg",
+        "width": 960,
+        "height": 1280,
+        "alt": "The Qutub Minar in Delhi: a very tall, tapering tower of red and buff sandstone with carved bands and balconies, rising high above visitors in the courtyard below.",
+        "caption": "The Qutub Minar in Delhi is about 73 m tall. Its height can be found from the ground with tan θ, without climbing it.",
+        "credit": {
+          "title": "File:Qutub Minar Full View 1.jpg",
+          "author": "Mainaksinghabarma",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qutub_Minar_Full_View_1.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo of the Qutub Minar, about 73 m tall. You stand at the spot where the angle of elevation to its top is **45°**. How far are you from its base?",
+      "options": [
+        "36.5 m",
+        "73 m",
+        "146 m",
+        "45 m"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "36.5 m is half the height. tan 45° = 1, so the distance is not halved.",
+        null,
+        "146 m is double the height. tan 45° = 1, so height ÷ distance = 1.",
+        "45 is the angle in degrees, not a distance."
+      ],
+      "explain": "tan 45° = height / distance = 1, so the distance equals the height: about **73 m**. At 45°, the triangle's two shorter sides are equal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The same ratios steer ships and aircraft, position satellites, and let game engines work out sight-lines and lighting. Even your phone's ability to know which way up it is relies on trigonometry. Any time a right angle and a slope meet, these three ratios turn one known measurement into another."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/introduction-to-trigonometry/great-theodolite.jpg",
+        "width": 500,
+        "height": 750,
+        "alt": "A large brass surveying instrument in a glass case: a telescope mounted between two upright supports above big circular angle scales, standing on a wooden stand.",
+        "caption": "A theodolite built in 1830 for the Great Trigonometrical Survey of India, now in the Victoria Memorial, Kolkata. Surveyors used it to measure angles across the country.",
+        "credit": {
+          "title": "File:Inside the Victoria Memorial 02.jpg",
+          "author": "Kritzolina",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Victoria_Memorial_02.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a surveyor with an instrument like the one in the picture stands 50 m from a building and measures the angle of elevation of its top as 30°. Using tan 30° = 1/√3 ≈ 0.577, about how far does the top rise above the instrument?",
+      "options": [
+        "About 87 m",
+        "About 25 m",
+        "About 58 m",
+        "About 29 m"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "87 m is 50 × √3, which uses tan 60°. The angle here is 30°.",
+        "25 m is 50 × sin 30°. Height and distance are opposite and adjacent, so use tan.",
+        "58 m is 50 ÷ cos 30°: the length of the sloping line of sight, the hypotenuse, not the height.",
+        null
+      ],
+      "explain": "tan 30° = height / 50, so height = 50 × 0.577 ≈ **29 m** above the instrument. Opposite and adjacent are the height and the distance, so tan is the ratio to use."
+    }
+  ]
+}

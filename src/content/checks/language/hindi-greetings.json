@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "In English you switch between *good morning*, *good afternoon* and *good evening* as the day goes on. Guess: how many everyday greetings does Hindi use for the different times of day?",
+      "options": [
+        "Three, one for each part of the day",
+        "Just one, for every hour",
+        "Two, one for day and one for night"
+      ],
+      "answer": 1,
+      "reveal": "Just one. **नमस्ते** (namaste) works at any hour, and it means both hello and goodbye.",
+      "explain": "Hindi does not change its greeting with the clock, as the next card explains."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**नमस्ते** (namaste) — *hello* — is the first word to learn, and it does more work than any English greeting. It says hello and it says goodbye, and it works at any hour, so there is no morning/afternoon/evening set to memorise. **नमस्कार** (namaskaar) is the same greeting in a slightly more formal coat, the version you hear from a newsreader or a stage announcer."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "**नमस्कार** (namaskaar) is a different greeting that is only used in the evening.",
+      "answer": false,
+      "why": "नमस्कार is the same greeting as नमस्ते, just a little more formal, like a newsreader would use. It works at any time of day.",
+      "explain": "Both नमस्ते and नमस्कार work at any hour; नमस्कार simply sounds more formal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Hindi does have **सुप्रभात** (suprabhaat) — *good morning* — but it sounds bookish in ordinary speech; नमस्ते is what people actually say. It usually travels with a gesture: palms pressed together in front of the chest, and a small bow of the head towards anyone older than you."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/hindi-greetings/namaste-gesture.jpg",
+        "width": 500,
+        "height": 750,
+        "alt": "A young man in a cream shirt standing outdoors under a tree, with his palms pressed together in front of his chest in a greeting.",
+        "caption": "Palms pressed together in front of the chest: the gesture that usually goes with नमस्ते.",
+        "credit": {
+          "title": "File:A tamil youth with greeting gesture.JPG",
+          "author": "Livingston",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tamil_youth_with_greeting_gesture.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. You are greeting your friend's grandfather with नमस्ते. What do you do with your hands and head, as the young man shows?",
+      "options": [
+        "Wave one hand high above your head",
+        "Hold out your right hand for a handshake",
+        "Press your palms together in front of your chest and bow your head a little"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A wave is how you might greet a friend across the playground, not the gesture that goes with नमस्ते.",
+        "A handshake is common in offices, but the gesture that travels with नमस्ते uses both hands, palms together.",
+        null
+      ],
+      "explain": "नमस्ते usually comes with palms pressed together in front of the chest, and a small bow of the head to anyone older than you, like a grandfather."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "It is 9 o'clock at night and you are leaving your friend's house. What do you say to her mother as you go?",
+      "options": [
+        "नमस्ते (namaste)",
+        "सुप्रभात (suprabhaat)",
+        "Nothing: Hindi has no word for goodbye"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "सुप्रभात means *good morning*, and it sounds bookish even in the morning.",
+        "Hindi does have one: the same word you use for hello."
+      ],
+      "explain": "**नमस्ते** says goodbye as well as hello, at any hour, so it is right at 9 at night too."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "One word, all day",
+      "body": "Arriving or leaving, 7 in the morning or 10 at night: the answer is always **नमस्ते**. Leave सुप्रभात to books and speeches."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "— **नमस्ते! आपका नाम क्या है?** (namaste! aapkaa naam kyaa hai?) — *Hello! What is your name?*\n— **मेरा नाम रिया है।** (meraa naam Riyaa hai.) — *My name is Riya.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A new classmate asks Kabir: **आपका नाम क्या है?** Which reply is right for him?",
+      "options": [
+        "आपका नाम कबीर है। (aapkaa naam Kabiir hai.)",
+        "नमस्ते! नाम क्या है? (namaste! naam kyaa hai?)",
+        "मेरा नाम कबीर है। (meraa naam Kabiir hai.)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That starts with *your*: it tells the classmate that *their* name is Kabir.",
+        "That asks a question back instead of answering it.",
+        null
+      ],
+      "explain": "Riya's reply works for anyone: swap in your own name. **मेरा नाम कबीर है।** means *My name is Kabir*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Look at where the verb lands. **है** (hai) — *is* — sits at the very end, because Hindi puts its verb last: word for word, the reply says *my name Riya is*. Swap **मेरा** (meraa) — *my* — for **आपका** (aapkaa) — *your* — and the same frame turns straight back into the question. Notice the full stop too: Hindi closes a sentence with a vertical bar, **।**, not a dot."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the words in Hindi order to say *My name is Kabir*.",
+      "items": [
+        "मेरा (meraa) — my",
+        "नाम (naam) — name",
+        "कबीर (Kabiir)",
+        "है। (hai.) — is"
+      ],
+      "explain": "Hindi puts the verb last: **मेरा नाम कबीर है।**, word for word *my name Kabir is*, closed with the vertical bar ।."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Carry the verb to the end",
+      "body": "Say the English, then pick up *is* and carry it to the end: *My name is Kabir* → *my name Kabir* + **है**. It works for every simple Hindi sentence you will build."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "A written Hindi sentence ends with a dot, just like an English one.",
+      "answer": false,
+      "why": "Hindi closes a sentence with a vertical bar, **।**, as in मेरा नाम रिया है।",
+      "explain": "Look for the upright bar । at the end of a Hindi sentence; it does the job of the full stop."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You want to turn **मेरा नाम ... है।** into the question *What is your name?* Which word replaces मेरा (my)?",
+      "options": [
+        "है (hai)",
+        "आपका (aapkaa)",
+        "नाम (naam)",
+        "नमस्ते (namaste)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "है means *is* and already sits at the end. The word that changes is the one for *my*.",
+        null,
+        "नाम means *name*, and the question still needs it.",
+        "नमस्ते is a greeting, not a word for *your*."
+      ],
+      "explain": "Swap मेरा (*my*) for **आपका** (*your*) and put क्या (*what*) in the name's place: **आपका नाम क्या है?**"
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "You meet your friend's grandmother for the first time. Guess: do you use the same Hindi word for *you* with her as with your best friend?",
+      "options": [
+        "Yes, Hindi has just one word for you",
+        "No, she gets a more respectful word"
+      ],
+      "answer": 1,
+      "reveal": "No. Hindi has a respectful *you* for elders and people you have just met, and a friendly one for friends.",
+      "explain": "Picking the right *you* matters a lot in Hindi, as the next card shows."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Hindi has more than one word for *you*, and choosing the wrong one is the quickest way to sound rude. **आप** (aap) is the respectful form — teachers, elders, shopkeepers, anyone you have just met — while **तुम** (tum) is for friends, classmates and children. The verb moves with it: **आप कैसे हैं?** (aap kaise hain?) but **तुम कैसे हो?** (tum kaise ho?), and *your* becomes **आपका** (aapkaa) or **तुम्हारा** (tumhaaraa)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "आप or तुम?",
+      "instructions": "Decide which *you* each person gets, and tap them into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "aap",
+            "label": "आप (aap), respectful"
+          },
+          {
+            "id": "tum",
+            "label": "तुम (tum), friendly"
+          }
+        ],
+        "items": [
+          {
+            "text": "Your maths teacher",
+            "group": "aap"
+          },
+          {
+            "text": "A shopkeeper at the market",
+            "group": "aap"
+          },
+          {
+            "text": "Your friend's grandfather",
+            "group": "aap"
+          },
+          {
+            "text": "A lady asking you the way to the station",
+            "group": "aap"
+          },
+          {
+            "text": "Your best friend",
+            "group": "tum"
+          },
+          {
+            "text": "A classmate",
+            "group": "tum"
+          },
+          {
+            "text": "Your five-year-old cousin",
+            "group": "tum"
+          }
+        ]
+      },
+      "explain": "Teachers, elders, shopkeepers and anyone you have just met get **आप** (aap). Friends, classmates and children get **तुम** (tum)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "You want to ask your friend Kabir how he is, using the friendly तुम. Which sentence is right?",
+      "options": [
+        "तुम कैसे हैं? (tum kaise hain?)",
+        "आप कैसे हो? (aap kaise ho?)",
+        "तुम कैसे हो? (tum kaise ho?)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "हैं goes with the respectful आप. With तुम the verb changes too.",
+        "This mixes the respectful आप with the friendly verb हो. The verb has to match the *you*.",
+        null
+      ],
+      "explain": "The verb moves with the *you*: **तुम कैसे हो?** for a friend, but आप कैसे हैं? for someone you respect."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The question word also agrees with the person's gender: **कैसे** (kaise) to a man, **कैसी** (kaisii) to a woman. When you are unsure, use आप — nobody has ever taken offence at too much respect."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Your classmate and friend Meera is a girl. How do you ask her how she is?",
+      "options": [
+        "तुम कैसे हो? (tum kaise ho?)",
+        "तुम कैसी हो? (tum kaisii ho?)",
+        "तुम कैसी हैं? (tum kaisii hain?)",
+        "आप कैसे हैं? (aap kaise hain?)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The *you* and the verb are right for a friend, but कैसे is the form for a boy or a man.",
+        null,
+        "कैसी is right for Meera, but हैं goes with आप. With तुम the verb is हो.",
+        "आप is very polite for a friend, and कैसे is the form for a man."
+      ],
+      "explain": "A classmate gets **तुम** with the verb **हो**, and because Meera is a girl the question word is **कैसी**: तुम कैसी हो?"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "When in doubt, आप",
+      "body": "Not sure whether someone is a तुम? Use **आप**. Too much respect never offends, but तुम to a teacher, an elder or a stranger can sound rude."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The first time you use this for real will probably be at someone's front door or on the telephone. Visiting an Indian home, you often greet the grandmother — **दादी** (daadii) — first, and returning her **नमस्ते** with your own, followed by **मेरा नाम … है** (meraa naam … hai), is most of Hindi etiquette in a single move. Ringing a friend's house works the same way: greet the parent who answers, then give your name before you ask for anyone."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You visit your friend Aditi's home. Her दादी (grandmother) opens the door and says नमस्ते. What do you say first?",
+      "options": [
+        "तुम कैसी हो? (tum kaisii ho?)",
+        "आपका नाम क्या है? (aapkaa naam kyaa hai?)",
+        "अदिति कहाँ है? (Aditi kahaan hai?)",
+        "नमस्ते। मेरा नाम ईशा है। (namaste. meraa naam Iishaa hai.)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "तुम is the friendly *you*: to a grandmother it sounds rude. And she greeted you first.",
+        "She greeted you first, so return the greeting and say who you are before asking her anything.",
+        "Asking for your friend straight away skips the greeting and your name.",
+        null
+      ],
+      "explain": "Return her नमस्ते, then give your name with **मेरा नाम … है**. That is most of Hindi etiquette in one move."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Listen for the age line in a room. Teenagers greet each other with an English *hi*, then turn to an aunt or a teacher and switch to नमस्ते and the आप form in the same breath. Copying that switch is what makes your Hindi sound learned rather than recited."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A teenager who says *hi* to her friends should still switch to नमस्ते and आप when she turns to greet her friend's aunt.",
+      "answer": true,
+      "why": "Friends of your own age can get an English *hi*, but older people like an aunt or a teacher get नमस्ते and the respectful आप.",
+      "explain": "Watch the age line: *hi* for friends, नमस्ते and आप for elders."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: your new neighbour, an older man, says **नमस्ते! आपका नाम क्या है?** Your name is Ishaan. Which is the best reply?",
+      "options": [
+        "नमस्ते। मेरा नाम ईशान है। (namaste. meraa naam Iishaan hai.)",
+        "नमस्ते। आपका नाम ईशान है। (namaste. aapkaa naam Iishaan hai.)",
+        "नमस्ते। मेरा है नाम ईशान। (namaste. meraa hai naam Iishaan.)",
+        "हाय! तुम कैसे हो? (haay! tum kaise ho?)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "आपका means *your*: this tells him that *his* name is Ishaan.",
+        "The verb है has to come last: मेरा नाम ईशान है।",
+        "*Hi* and तुम are for friends of your own age, and this does not answer his question."
+      ],
+      "explain": "Return the greeting, use **मेरा** for *my*, and put **है** at the end: नमस्ते। मेरा नाम ईशान है।"
+    }
+  ]
+}

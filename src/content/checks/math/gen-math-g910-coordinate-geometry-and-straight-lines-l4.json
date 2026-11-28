@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For a triangle with vertices `A(x1, y1)`, `B(x2, y2)`, `C(x3, y3)`:\n\n`Area = (1/2) * | x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2) |`\n\nThe vertical bars are the **modulus** (absolute value): area is a size, so it is never negative. The expression inside can come out positive or negative depending on the order in which you list the vertices; the modulus fixes that."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Before the modulus is applied, Neha's bracket comes out as **−24**. What is the area of her triangle?",
+      "options": [
+        "−12 square units",
+        "12 square units",
+        "24 square units",
+        "−24 square units"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Area is a size, so it can't be negative. The modulus turns −24 into 24 before you halve it.",
+        null,
+        "24 is the size of the bracket, but the formula also multiplies by 1/2.",
+        "An area can never be negative, and the 1/2 is still missing."
+      ],
+      "explain": "Take the modulus, |−24| = 24, then halve: (1/2)(24) = **12** square units. The minus sign only came from the order the vertices were listed in."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Use the formula: find the area of the triangle with vertices **(0, 0)**, **(6, 0)** and **(0, 5)**. ___ square units",
+      "accepted": [
+        "15"
+      ],
+      "explain": "(1/2)|0(0 − 5) + 6(5 − 0) + 0(0 − 0)| = (1/2)|30| = **15**. Check: it is a right triangle with base 6 and height 5, and (1/2)(6)(5) = 15."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "An equivalent, easy-to-remember version is the **shoelace** pattern: list the coordinates in a column, going down-right minus down-left. Both give the same number."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l4/shoelace-example.png",
+        "width": 960,
+        "height": 480,
+        "alt": "The shoelace pattern for five points written in two rows: x-values 1, 3, 7, 4, 8 and y-values 6, 1, 2, 4, 5, with the first point repeated at the end. Blue arrows go down-right and give products +1, +6, +28, +20, +48. Red arrows go up-right and give products -18, -7, -8, -32, -5. A bracket shows the total, 33.",
+        "caption": "The shoelace pattern for a five-sided shape with corners (1, 6), (3, 1), (7, 2), (4, 4) and (8, 5). Blue products are added, red ones subtracted, and the arrows cross like the laces of a shoe.",
+        "credit": {
+          "title": "File:Shoelace formula example.svg",
+          "author": "cmglee",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shoelace_formula_example.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. The blue products add to **103** and the red ones to **70**, so the bracket is 103 − 70 = **33**. As in the coordinate formula, the area is half of this bracket. What is the shape's area?",
+      "options": [
+        "33 square units",
+        "16.5 square units",
+        "66 square units",
+        "173 square units"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "33 is the bracket. Don't forget the 1/2 at the front of the formula.",
+        null,
+        "That doubles 33. The formula halves it.",
+        "173 adds the two totals. The red products are subtracted."
+      ],
+      "explain": "(1/2) × 33 = **16.5** square units. The shoelace pattern and the coordinate formula do the same sums, so both need the 1/2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Key idea — collinearity:** if the three points lie on one straight line they enclose no triangle, so `Area = 0`. This makes the area formula a clean test for **collinear** points."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "For the points (2, 3), (4, 7) and (6, 11), the bracket comes out as 0. So the three points make a very thin triangle.",
+      "answer": false,
+      "why": "An area of exactly 0 means there is no triangle at all: the points are **collinear**. Check: 2(7 − 11) + 4(11 − 3) + 6(3 − 7) = −8 + 32 − 24 = 0.",
+      "explain": "Zero area is the test for three points on one straight line."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "ur5ZPOa5lGU",
+        "duration": 427,
+        "title": "Area of triangle from coordinates example | Coordinate geometry | Class 10 (India) | Math",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "ur5ZPOa5lGU",
+          "title": "Area of triangle from coordinates example | Coordinate geometry | Class 10 (India) | Math",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how a triangle's area can be worked out from nothing but the coordinates of its three corners."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video finds a triangle's area from its corner coordinates. Which of these does the coordinate method **not** need?",
+      "options": [
+        "The x-coordinates of the corners",
+        "The y-coordinates of the corners",
+        "A height measured with a ruler"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Every term uses an x-coordinate: x1, x2 and x3.",
+        "The brackets are built from the y-coordinates, so they are needed.",
+        null
+      ],
+      "explain": "Six numbers, the x and y of each corner, are all it takes. No height has to be measured, which is why surveyors and mapping apps love it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a) Area of A(-5, -1), B(3, -5), C(5, 2).**\n`Area = (1/2)| (-5)(-5 - 2) + 3(2 - (-1)) + 5((-1) - (-5)) |`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Next, work out each bracket. What does the line become?",
+      "options": [
+        "(1/2)| (-5)(3) + 3(-7) + 5(4) |",
+        "(1/2)| (-5)(-7) + 3(1) + 5(-6) |",
+        "(1/2)| (-5)(-7) + 3(3) + 5(4) |"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The brackets have been swapped between the x's. Keep each x with its own bracket.",
+        "Two signs slipped: 2 − (−1) is 3, and (−1) − (−5) is 4. Minus a negative adds.",
+        null
+      ],
+      "reveal": "`= (1/2)| (-5)(-7) + 3(3) + 5(4) |`",
+      "explain": "−5 − 2 = −7, 2 − (−1) = 3 and (−1) − (−5) = 4. Each 'minus a negative' turns into an addition."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now multiply out and finish.",
+      "options": [
+        "(1/2)| 35 + 9 + 20 | = 32",
+        "(1/2)| −35 + 9 + 20 | = −3",
+        "35 + 9 + 20 = 64 square units"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "(−5)(−7) is +35: a negative times a negative is positive.",
+        "64 is the bracket. The formula still halves it."
+      ],
+      "reveal": "`= (1/2)| 35 + 9 + 20 | = (1/2)(64) = 32` square units.",
+      "explain": "(−5)(−7) = 35, 3(3) = 9 and 5(4) = 20. The bracket is 64, so the area is 32 square units."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(b) Are (1, 2), (3, 4), (5, 6) collinear?**\n`Area = (1/2)| 1(4 - 6) + 3(6 - 2) + 5(2 - 4) | = (1/2)| -2 + 12 - 10 | = (1/2)(0) = 0.`\nArea is 0, so the three points are **collinear**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "For what value of k are the points **(1, 1)**, **(2, 3)** and **(4, k)** collinear? k = ___",
+      "accepted": [
+        "7"
+      ],
+      "explain": "Set the bracket to 0: 1(3 − k) + 2(k − 1) + 4(1 − 3) = 3 − k + 2k − 2 − 8 = k − 7 = 0, so **k = 7**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Line or triangle?",
+      "instructions": "Work out the bracket x1(y2 − y3) + x2(y3 − y1) + x3(y1 − y2) for each set of three points. Zero means collinear.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "line",
+            "label": "Collinear (area 0)"
+          },
+          {
+            "id": "tri",
+            "label": "A real triangle"
+          }
+        ],
+        "items": [
+          {
+            "text": "(0, 0), (1, 1), (5, 5)",
+            "group": "line"
+          },
+          {
+            "text": "(0, 0), (4, 0), (0, 4)",
+            "group": "tri"
+          },
+          {
+            "text": "(0, 3), (2, 2), (4, 1)",
+            "group": "line"
+          },
+          {
+            "text": "(1, 1), (2, 3), (4, 4)",
+            "group": "tri"
+          },
+          {
+            "text": "(−1, −1), (0, 1), (1, 3)",
+            "group": "line"
+          },
+          {
+            "text": "(3, 1), (5, 2), (9, 5)",
+            "group": "tri"
+          }
+        ]
+      },
+      "explain": "The three collinear sets give a bracket of 0. The triangles give 16, −3 and 2 (in the order listed), so each encloses some area. The last one is close to a line, but 'close' still makes a triangle."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Slide a corner to the origin",
+      "body": "Subtract one corner from all three: the triangle slides so that corner sits at (0, 0), and the area doesn't change. The formula shrinks to **(1/2)|x2*y3 − x3*y2|**. In (a), B becomes (8, −4) and C becomes (10, 3): (1/2)|24 + 40| = 32."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A surveyor walking the corners of an irregular field records GPS coordinates at each corner, then a computer splits the field into triangles and sums their areas — every triangle handled by exactly this formula. The same shoelace calculation measures the area of a polygon in a mapping app or a CAD drawing. It turns a boundary of corner points directly into an area, with no need to measure any heights on the ground."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l4/gnss-surveyor.jpg",
+        "width": 960,
+        "height": 681,
+        "alt": "A surveyor in a hard hat and orange safety vest stands on a muddy building site, holding a tall pole with a satellite receiver on top over a point on the ground.",
+        "caption": "A surveyor holds a satellite (GNSS) receiver over a corner of a building site. The corner's coordinates go straight into the computer.",
+        "credit": {
+          "title": "File:GNSS surveyor on a wet development site.jpg",
+          "author": "Cvstr",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GNSS_surveyor_on_a_wet_development_site.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo. Suppose the surveyor logs three corners of a plot at **(0, 0)**, **(40, 0)** and **(10, 30)**, in metres. What is the plot's area?",
+      "options": [
+        "1200 m²",
+        "300 m²",
+        "600 m²",
+        "800 m²"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "1200 is the bracket. The formula halves it.",
+        "That halves twice. The bracket 0(0 − 30) + 40(30 − 0) + 10(0 − 0) = 1200 is halved only once.",
+        null,
+        "Check the bracket: 0(0 − 30) + 40(30 − 0) + 10(0 − 0) = 1200."
+      ],
+      "explain": "(1/2)|0(0 − 30) + 40(30 − 0) + 10(0 − 0)| = (1/2)(1200) = **600 m²**. Base 40 m along the x-axis and height 30 m give the same: (1/2)(40)(30) = 600."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- The pattern is: each x multiplied by (the *next* y minus the *previous* y). Keep the cycle A→B→C→A.\n- Always apply the **modulus last**; a negative result before the bars just means you listed the vertices clockwise.\n- For collinearity you do **not** need the (1/2) or the modulus — just show the bracket equals 0."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Listing a triangle's corners clockwise instead of anticlockwise changes its area.",
+      "answer": false,
+      "why": "The order can flip the sign of the bracket, but the modulus is applied last, so the area is the same.",
+      "explain": "A negative bracket only means the vertices were listed clockwise."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Are the points **(2, 5)**, **(4, 9)** and **(7, 15)** collinear?",
+      "options": [
+        "Yes: the bracket is 0",
+        "No: the bracket is 24",
+        "No: the bracket is −28"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That treats 2(9 − 15) as +12. But 9 − 15 is −6, so the first term is −12.",
+        "−28 is just the last term, 7(5 − 9). Add all three terms together."
+      ],
+      "explain": "2(9 − 15) + 4(15 − 5) + 7(5 − 9) = −12 + 40 − 28 = **0**, so yes, they are collinear. For this test there is no need for the 1/2 or the modulus."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Board note: the area-from-coordinates formula is standard in ICSE/ISC, IGCSE and MYP, and was a long-standing CBSE Class 10 topic (trimmed from some recent CBSE syllabi but still widely taught and examinable across boards). The *collinearity* application is universal."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Final check: a triangular flower bed in a Jaipur park has corners at **(1, 2)**, **(7, 2)** and **(4, 8)**, in metres. One packet of seeds covers 3 m². How many packets are needed?",
+      "options": [
+        "6",
+        "12",
+        "36",
+        "18"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "12 packets would cover 36 m², which is the bracket, not the area. Halve it first.",
+        "36 is the bracket. Halve it to get the area, then divide by 3 m² per packet.",
+        "18 is the area in m². Each packet covers 3 m²."
+      ],
+      "explain": "(1/2)|1(2 − 8) + 7(8 − 2) + 4(2 − 2)| = (1/2)|−6 + 42 + 0| = 18 m². At 3 m² a packet, 18 ÷ 3 = **6** packets."
+    }
+  ]
+}

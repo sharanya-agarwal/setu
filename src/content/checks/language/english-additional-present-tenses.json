@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "English has two present tenses and they answer different questions. The **present simple** (*I play*, *she plays*) answers *what usually happens* — habits, routines, timetables and facts that stay true: *I play cricket every Sunday.* The **present continuous** (*I am playing*, *she is playing*) answers *what is happening now, or around now*: *I am playing cricket, call me later.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence tells you about Ananya's **habit**, something that usually happens?",
+      "options": [
+        "Ananya is drawing a map right now.",
+        "Ananya is drawing at the moment, so she can't come.",
+        "Ananya draws in her sketchbook every evening."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Is drawing ... right now* is the present continuous: it tells you what is happening at this moment, not what usually happens.",
+        "*Is drawing at the moment* is happening now. A habit is something repeated again and again.",
+        null
+      ],
+      "explain": "*Every evening* is a routine, so it takes the present simple: *Ananya **draws***. The other two describe this moment, so they take *is drawing*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The forms are easy to see: the simple is the plain verb, with **-s** added for *he, she, it*, while the continuous is *am / is / are* plus the **-ing** form. Dropping that -s (*he play*) and stretching a state into the continuous (*I am knowing*) are the two errors that cost students the most marks."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "He, she, it: add the bit",
+      "body": "In the present simple, a *he*, *she* or *it* subject needs an -s on the verb: *she plays*, *it rains*, *Dadi cooks*. Chant **he, she, it: add the bit** and check every verb that follows one of them."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Use the present simple: *Every morning my grandfather ___ (walk) in Lodhi Garden.*",
+      "accepted": [
+        "walks"
+      ],
+      "explain": "*Every morning* is a routine, so present simple, and *my grandfather* is a *he* subject, so add -s: *my grandfather **walks***."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/english-additional-present-tenses/beach-cricket.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Boys playing cricket on a sandy beach: one boy swings a bat, another runs, and others stand fielding, with wooden fishing boats pulled up on the sand behind them and the sea beyond.",
+        "caption": "A game of cricket on the beach at Mamallapuram, Tamil Nadu.",
+        "credit": {
+          "title": "File:Beach Cricket Mamallapuram Tamil Nadu India.jpg",
+          "author": "McKay Savage from London, UK",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach_Cricket_Mamallapuram_Tamil_Nadu_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the boys are in the middle of a game. Which sentence describes what is happening in the photo?",
+      "options": [
+        "The boys play cricket on the beach.",
+        "The boys are playing cricket on the beach.",
+        "The boys is playing cricket on the beach.",
+        "The boys playing cricket on the beach."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*The boys play cricket* is the present simple: it describes a habit, not a game happening at this moment.",
+        null,
+        "*The boys* is plural, so the form of *be* is *are*, not *is*.",
+        "The continuous needs both halves: a form of *be* (*are*) and the -ing form."
+      ],
+      "explain": "The game is happening now, so the present continuous: *are* (for *the boys*) plus *playing*. *The boys play cricket on the beach* would be fine for a habit, like *every Sunday*."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "-PhyqbvnoCg",
+        "title": "Progressive Aspect | The parts of speech | Grammar | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 164,
+        "verified": {
+          "at": "2026-11-01",
+          "method": "oembed",
+          "id": "-PhyqbvnoCg",
+          "title": "Progressive Aspect | The parts of speech | Grammar | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the progressive (another name for continuous) shows an action that is still going on, and the two pieces it is built from."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video calls the continuous the *progressive*. *I am walking* shows an action that is still going on. What two pieces is it built from?",
+      "options": [
+        "The plain verb plus -s",
+        "*do* or *does* plus the plain verb",
+        "A form of *be* plus the -ing form of the verb",
+        "The verb plus -ed"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Verb + -s is the present simple with *he, she, it*: *she walks*.",
+        "*Do* and *does* help with present simple questions: *Do you walk?*",
+        null,
+        "-ed is for the past: *I walked*."
+      ],
+      "explain": "The continuous (progressive) is *am / is / are* plus the **-ing** form: *I **am walking***, *she **is walking***, *they **are walking***."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Here is one verb changing tense inside one conversation. *— What **do** you **do** after school? — I **go** for tuition on Mondays and Wednesdays.* That is a routine repeated week after week, so both verbs are present simple."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Neha has dance class every Tuesday and Friday. A new friend asks her about it. What should Neha say?",
+      "options": [
+        "I go for dance class on Tuesdays and Fridays.",
+        "I am going for dance class on Tuesdays and Fridays.",
+        "I goes for dance class on Tuesdays and Fridays.",
+        "I going for dance class on Tuesdays and Fridays."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*Am going* describes one trip happening now. A class that comes back every week is a routine, so it takes the present simple.",
+        "The -s is only for *he, she, it*. With *I* it is the plain verb: *I go*.",
+        "This has the -ing form without *am*, and a weekly routine takes the present simple anyway."
+      ],
+      "explain": "Every Tuesday and Friday is a routine repeated week after week, so present simple: *I **go** for dance class*, just like *I go for tuition on Mondays and Wednesdays*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Ten minutes later the same person is asked: *— What **are** you **doing**? — I **am waiting** outside the tuition centre, because sir **is** still **teaching** the earlier batch.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Why does every verb in this answer use *am / is* plus -ing?",
+      "options": [
+        "Because the actions happen every week",
+        "Because the speaker is being polite to sir",
+        "Because each action is still going on, unfinished, at this moment"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Things that happen every week are routines, and routines take the present simple: *I go for tuition on Mondays*.",
+        "Politeness doesn't choose the tense. Ask: is this a habit, or happening right now?",
+        null
+      ],
+      "reveal": "Nothing here is a habit; every action is unfinished at this moment, so each verb takes *am / is / are* plus -ing.",
+      "explain": "Waiting and teaching are both in progress as the person speaks, so both are present continuous."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Swap in *sir teaches the earlier batch* and the meaning changes to *that is his job in general*, not *he is busy this minute*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "*Mrs Iyer teaches Class 6.* tells you she is in a Class 6 lesson at this very minute.",
+      "answer": false,
+      "why": "The present simple *teaches* describes her job in general. To say she is in the lesson right now, use the continuous: *Mrs Iyer is teaching Class 6.*",
+      "explain": "Present simple: what is generally true. Present continuous: what is happening this minute."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Time expressions point straight at the tense. *Always, usually, often, never, every day, on Fridays, twice a week* pull the **present simple**; *now, at the moment, today, this week, look!, listen!* pull the **present continuous**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Habit or happening now?",
+      "instructions": "Look for the time words and the verb forms, then put each sentence in the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "simple",
+            "label": "Present simple: habit, timetable or fact"
+          },
+          {
+            "id": "continuous",
+            "label": "Present continuous: happening now"
+          }
+        ],
+        "items": [
+          {
+            "text": "Diya takes the metro to school every day.",
+            "group": "simple"
+          },
+          {
+            "text": "Look! It is raining.",
+            "group": "continuous"
+          },
+          {
+            "text": "The sun rises in the east.",
+            "group": "simple"
+          },
+          {
+            "text": "Be quiet, the baby is sleeping.",
+            "group": "continuous"
+          },
+          {
+            "text": "We visit Nani twice a year.",
+            "group": "simple"
+          },
+          {
+            "text": "I am doing my homework at the moment.",
+            "group": "continuous"
+          },
+          {
+            "text": "The Chennai train leaves at 6:15 on Fridays.",
+            "group": "simple"
+          },
+          {
+            "text": "Arjun is talking to the principal now.",
+            "group": "continuous"
+          }
+        ]
+      },
+      "explain": "*Every day*, *twice a year* and *on Fridays* pull the present simple, and so do facts like *the sun rises*. *Look!*, *at the moment* and *now* pull the present continuous, and *be quiet* tells you the baby is asleep this minute."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Spell the -ing form carefully: drop a silent final e (*write → writing*, *make → making*), double a final consonant after a single stressed vowel (*sit → sitting*, *begin → beginning*, but *visit → visiting*), and keep the y (*study → studying*)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Three spelling moves",
+      "body": "Ends in a silent e? Drop it: *dance → dancing*. Short vowel then one consonant? Double it: *run → running*, *shop → shopping*. Ends in y? Keep it: *fly → flying*. Everything else: just add -ing."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Kiran is ___ (ride) her cycle to the park.",
+      "accepted": [
+        "riding"
+      ],
+      "explain": "*Ride* ends in a silent e, so drop the e before adding -ing: ***riding***."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Our puppy is ___ (dig) a hole in the garden again!",
+      "accepted": [
+        "digging"
+      ],
+      "explain": "*Dig* has a single short vowel and then one consonant, so double the g: ***digging***. Without the double g, *diging* would look like it has a long vowel."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Then learn the **stative verbs** — *verbs that describe a state rather than an action* — such as *know, want, believe, belong, understand, need, own*: they stay in the simple form even when you mean this exact second, so it is *I know the answer*, never *I am knowing the answer*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Complete the sentence: *This blue water bottle ___ to my cousin.*",
+      "options": [
+        "is belonging",
+        "belong",
+        "is belong",
+        "belongs"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Belong* is a stative verb: it describes a state, so it stays in the simple form, even right now.",
+        "*This water bottle* is an *it* subject, so the present simple verb needs -s.",
+        "This mixes the two tenses. *Belong* is stative, so use the present simple only.",
+        null
+      ],
+      "explain": "*Belong* is a **stative verb**, so no -ing, and *this water bottle* is an *it* subject, so add -s: *This blue water bottle **belongs** to my cousin.*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "State or action?",
+      "body": "Before adding -ing, ask: can I start and stop doing this, like *eat*, *run* or *write*? Then it's an action and the continuous is fine. If it's something you just *have* in your head or life, like *know*, *want*, *own* or *belong*, it's a state: keep it simple."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You need this the second your phone rings. If your cousin asks *What are you doing?* she wants the continuous — *I am eating, I will call you back* — but *What do you do on Saturdays?* asks about your life in general, and *I go for cricket coaching* is the answer. Reply to the first question with *I eat* and you have described your eating habits instead of this moment."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Your aunt phones and asks: *What do you do on Sunday mornings?* You have swimming class every Sunday. What do you reply?",
+      "options": [
+        "I am swimming, I will call you back.",
+        "I go for swimming class.",
+        "I am go for swimming class.",
+        "I goes for swimming class."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That answers *What are you doing?*: it describes this moment. Your aunt asked about Sunday mornings in general.",
+        null,
+        "*Am* never goes with the plain verb. And a routine takes the present simple anyway.",
+        "With *I* there is no -s: *I go*."
+      ],
+      "explain": "*What do you do...?* asks about your life in general, so answer with the present simple: *I **go** for swimming class.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The same split runs through your school day: your science teacher writes *Water boils at 100 degrees Celsius* on the board, a permanent fact, then says *Careful, the water is boiling* about the beaker in front of you. Speaking examiners often open with exactly this pair of questions, so the tense you choose is worth real marks in the first minute."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/english-additional-present-tenses/water-boiling.jpg",
+        "width": 500,
+        "height": 503,
+        "alt": "Looking down into a dark saucepan on a gas stove: the water inside is full of bubbles as it boils.",
+        "caption": "Water bubbling in a pan on the stove.",
+        "credit": {
+          "title": "File:Water boiling in a pot on a stove.jpg",
+          "author": "Tomwsulcer",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_boiling_in_a_pot_on_a_stove.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the water in the pan is bubbling right now. Mum wants to warn you. What does she say?",
+      "options": [
+        "Careful, the water boils!",
+        "Careful, the water is boil!",
+        "Careful, the water is boiling!",
+        "Careful, the water boiling!"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*The water boils* is the present simple, the tense for facts like *Water boils at 100 degrees Celsius*. This is happening right now.",
+        "After *is*, use the -ing form: *is boiling*.",
+        null,
+        "The continuous needs both halves: *is* plus *boiling*."
+      ],
+      "explain": "It's happening at this moment, so the present continuous: *the water **is boiling***. *Water boils at 100 degrees Celsius* is the permanent fact, in the present simple."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which sentence is correct English?",
+      "options": [
+        "I am understanding the question now.",
+        "Riya is owning two cats.",
+        "He go to tuition on Mondays.",
+        "Look! The school bus is coming."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Understand* is a stative verb, so it stays simple even right now: *I understand the question now.*",
+        "*Own* is a stative verb: *Riya owns two cats.*",
+        "*He* needs the -s, and *go* takes -es: *He goes to tuition on Mondays.*",
+        null
+      ],
+      "explain": "*Look!* signals something happening now, and *come* is an action verb, so the continuous is right: *The school bus **is coming**.* (Note the spelling: drop the silent e, *come → coming*.)"
+    }
+  ]
+}

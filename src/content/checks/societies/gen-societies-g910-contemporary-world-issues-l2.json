@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Weather** is the state of the atmosphere at a place over hours or days; **climate** is the average and variability of weather over 30 years or more. Climate change means a shift in those long-run averages and extremes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these statements is about **climate**, not weather?",
+      "options": [
+        "It rained heavily in Kolkata this afternoon",
+        "Chennai will be cloudy tomorrow",
+        "Over the last 30 years, Delhi's summers have averaged above 40 °C",
+        "There is a cyclone warning for Odisha this week"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "One afternoon is weather: the state of the atmosphere over hours or days.",
+        "A forecast for tomorrow is weather.",
+        null,
+        "A warning for this week is about days, so it is weather."
+      ],
+      "explain": "**Climate** is the average and variability of weather over **30 years or more**. Anything about hours or days is weather."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The natural greenhouse effect (a good thing).**\n- The Sun sends mostly **short-wave** radiation; roughly 30% is reflected straight back by clouds, ice and light surfaces (the planet's **albedo**).\n- The rest is absorbed by land and ocean, which warm and re-radiate energy as **long-wave infrared**.\n- Greenhouse gas molecules absorb this outgoing infrared and re-emit it in all directions, including downward, warming the lower atmosphere.\n- Without it, Earth's mean surface temperature would be about **−18 °C** instead of about **+15 °C** — a 33 °C gift that makes liquid water and life possible."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "If Earth had no greenhouse gases at all, what would happen?",
+      "options": [
+        "Earth would be about 33 °C colder, around −18 °C, and its water would freeze",
+        "Nothing would change, because greenhouse gases only cause pollution",
+        "Earth would be hotter, because more sunlight would get in"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The natural greenhouse effect is a good thing: it keeps the planet warm enough for life.",
+        "Greenhouse gases hardly block incoming sunlight. Without them, the outgoing heat escapes and the planet cools."
+      ],
+      "explain": "The natural greenhouse effect is a **33 °C gift**: about **+15 °C** instead of **−18 °C**, which makes liquid water and life possible."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Short in, long out",
+      "body": "Sunlight comes in **short-wave** and passes through the gases. The warm Earth sends heat back out as **long-wave infrared**, and that is what greenhouse gases catch. *Short comes in, long gets caught.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**The enhanced greenhouse effect (the problem).** Since about 1750 human activity has thickened the blanket. The main gases, their chief sources, and their **global warming potential (GWP)** over 100 years relative to CO2:\n- **Carbon dioxide (CO2)** — GWP 1. Burning coal, oil and gas; cement manufacture; deforestation. Long-lived, so it dominates total warming.\n- **Methane (CH4)** — GWP about 28. Paddy fields, enteric fermentation in cattle, landfills, leaks from oil, gas and coal. Short-lived but very potent (about 80 times CO2 over 20 years)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Methane traps far more heat per tonne than CO2. So why does CO2 still dominate total warming?",
+      "options": [
+        "CO2 has a higher global warming potential",
+        "CO2 is released in huge amounts and stays in the air a long time",
+        "Methane does not trap infrared at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "CO2's GWP is 1, the lowest of all. Methane's is about 28.",
+        null,
+        "Methane is a very potent greenhouse gas, about 28 times CO2 over 100 years."
+      ],
+      "explain": "Per tonne, methane is about **28 times** as strong. But CO2 is emitted in enormous amounts and is **long-lived**, so it dominates total warming."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Nitrous oxide (N2O)** — GWP about 265. Nitrogenous fertilisers, manure, some industry.\n- **Halocarbons (CFCs, HFCs, SF6)** — GWP in the thousands to tens of thousands, though present in tiny quantities.\n- **Water vapour** is the most abundant greenhouse gas but acts as a **feedback**, not a driver: warmer air holds more of it, which amplifies warming."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "**The evidence, in the numbers examiners like to see.**\n- Atmospheric CO2 has risen from about **280 parts per million (ppm)** before industrialisation to over **420 ppm** today — the highest in at least 800,000 years, read directly from Antarctic ice cores and from the Keeling Curve at Mauna Loa.\n- Global mean surface temperature is roughly **1.1-1.5 °C** above the 1850-1900 baseline, with every recent decade warmer than the one before."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "- **Sea level** is rising by about 3-4 mm a year, from thermal expansion plus melting glaciers and ice sheets.\n- **Arctic sea ice** in September has shrunk dramatically; glaciers are in retreat on every continent, including the Gangotri."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l2/keeling-curve.png",
+        "width": 960,
+        "height": 576,
+        "alt": "A graph titled Carbon dioxide concentration at Mauna Loa Observatory. Dots rise in a zig-zag line from about 315 ppm in 1958 to about 410 ppm in 2017. The latest reading shown is 410.52 ppm on 4 May 2017.",
+        "caption": "The Keeling Curve: CO2 measured at Mauna Loa, Hawaii, every year since 1958.",
+        "credit": {
+          "title": "File:Keeling Curve full record.png",
+          "author": "Scrippsnews",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keeling_Curve_full_record.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the graph: it reached about 410 ppm in 2017. Before industrialisation, CO2 was about 280 ppm. Roughly how much higher was the 2017 reading?",
+      "options": [
+        "About 130 ppm",
+        "About 410 ppm",
+        "About 690 ppm",
+        "About 30 ppm"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "410 is the reading itself. Subtract the pre-industrial 280.",
+        "That adds the two readings. Find the difference instead.",
+        "That is closer to the rise since the late 1990s. Compare with 280, before industrialisation."
+      ],
+      "explain": "410 − 280 = **130 ppm** higher. Today it is over **420 ppm**, the highest in at least 800,000 years."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 6,
+      "body": "- The ocean has absorbed much of the excess CO2, lowering surface pH by about 0.1 — **ocean acidification**, which weakens coral and shellfish.\n\n**Feedback loops** explain why change can accelerate: the **ice-albedo feedback** (melting bright ice exposes dark ocean, which absorbs more heat, causing more melting) and **permafrost thaw** releasing trapped methane are both *positive* (self-reinforcing) feedbacks. The scientific assessment is compiled by the **IPCC**, set up in 1988 by the **WMO** and **UNEP**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Arctic sea ice melts and exposes dark ocean, which absorbs more heat and melts more ice. What is this an example of?",
+      "options": [
+        "A negative feedback that slows warming",
+        "Ocean acidification",
+        "The ozone hole",
+        "A positive feedback that speeds up warming"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "It does the opposite: each round makes the next one bigger.",
+        "Acidification is the ocean absorbing CO2 and its pH falling. This is about heat and ice.",
+        "The ozone hole is a different problem, caused by CFCs.",
+        null
+      ],
+      "explain": "This is the **ice-albedo feedback**. It is *positive* (self-reinforcing), like methane released by thawing permafrost."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "ztWHqUFJRTs",
+        "duration": 168,
+        "title": "Climate change: Earth's giant game of Tetris - Joss Fong",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "ztWHqUFJRTs",
+          "title": "Climate change: Earth's giant game of Tetris - Joss Fong",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how carbon dioxide from burning fossil fuels piles up in the atmosphere like blocks in Tetris, and why that leads to climate change."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, CO2 piles up like Tetris blocks that never clear. Which fact from the lesson explains why it piles up?",
+      "options": [
+        "CO2 is short-lived and disappears within a few months",
+        "CO2 is long-lived, so what we emit keeps adding to what is already there",
+        "CO2 is mostly removed by water vapour"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That describes methane better. CO2 is long-lived.",
+        null,
+        "Water vapour is a feedback; it does not remove CO2."
+      ],
+      "explain": "CO2 is **long-lived**, so each year's emissions add to the stock already in the air. That is how it rose from about 280 ppm to over 420 ppm."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Example 1 — converting methane to CO2-equivalent.**\nA municipal landfill releases **450 tonnes of methane** a year. Methane's 100-year GWP is **28**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "How do we compare this methane with CO2? What's the next step?",
+      "options": [
+        "Divide 450 by 28",
+        "Add 28 to 450",
+        "Multiply the mass of methane by its GWP"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Dividing would make methane look weaker than CO2, but each tonne of methane traps about 28 times as much heat.",
+        "GWP is a multiplier, not something to add.",
+        null
+      ],
+      "reveal": "`CO2e = mass of gas × GWP = 450 × 28 = 12,600 tonnes CO2e`",
+      "explain": "**CO2e = mass × GWP** = 450 × 28 = **12,600 t CO2e**. Each tonne of methane counts as 28 tonnes of CO2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "So, for climate purposes, that landfill behaves like a source of 12,600 t of CO2 — about the annual emissions of 6,000 average Indian citizens. This is why capturing landfill gas, or composting wet waste so it never forms, is such a cheap climate measure."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Turn gases into CO2-equivalent",
+      "instructions": "Drag the number of tonnes released. Watch how much CO2 the same mass of methane and of nitrous oxide is worth.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Tonnes of gas",
+          "min": 0,
+          "max": 20,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Methane (GWP 28)",
+            "per": 28
+          },
+          {
+            "label": "Nitrous oxide (GWP 265)",
+            "per": 265
+          }
+        ],
+        "unit": "t CO2e",
+        "readout": "{x} tonnes of methane = {0} t CO2e. {x} tonnes of nitrous oxide = {1} t CO2e."
+      },
+      "challenge": {
+        "scenario": "Rice grows in flooded paddy fields, and the wet soil gives off methane. One village's paddy fields give off methane worth 336 t CO2e a year.",
+        "target": {
+          "x": 12
+        },
+        "ask": {
+          "prompt": "Use the slider to find how many tonnes of methane that is. If the same mass were nitrous oxide from fertiliser, how many t CO2e would it be?",
+          "answer": 3180,
+          "unit": "t CO2e",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the tonnes and watch the Methane bar. Stop when it shows 336 t CO2e.",
+          "Methane's GWP is 28, so the mass is 336 ÷ 28 tonnes. Now read the Nitrous oxide bar at that setting."
+        ],
+        "explain": "336 ÷ 28 = **12 tonnes** of methane. The same 12 tonnes of nitrous oxide would be 12 × 265 = **3180 t CO2e**, almost ten times more, which is why careful fertiliser use matters so much.",
+        "hi": {
+          "scenario": "धान पानी भरे खेतों में उगता है, और गीली मिट्टी से मीथेन निकलती है। एक गाँव के धान के खेत हर साल 336 t CO2e जितनी मीथेन छोड़ते हैं।",
+          "prompt": "स्लाइडर से पता कीजिए कि यह कितने टन मीथेन है। अगर उतना ही द्रव्यमान खाद से निकली नाइट्रस ऑक्साइड होता, तो वह कितने t CO2e होता?",
+          "unit": "t CO2e",
+          "hints": [
+            "टन खिसकाइए और Methane वाली पट्टी देखिए। जब वह 336 t CO2e दिखाए, तब रुकिए।",
+            "मीथेन का GWP 28 है, तो द्रव्यमान = 336 ÷ 28 टन। अब उसी सेटिंग पर Nitrous oxide वाली पट्टी पढ़िए।"
+          ],
+          "explain": "336 ÷ 28 = **12 टन** मीथेन। वही 12 टन नाइट्रस ऑक्साइड 12 × 265 = **3180 t CO2e** होती, लगभग दस गुना, इसीलिए खाद का सोच-समझकर इस्तेमाल इतना ज़रूरी है।"
+        }
+      },
+      "question": {
+        "prompt": "A fertiliser plant in Uttar Pradesh releases 4 tonnes of nitrous oxide. How many tonnes of CO2e is that?",
+        "options": [
+          "269",
+          "1,060",
+          "112",
+          "66"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That adds 4 to 265. GWP multiplies.",
+          null,
+          "112 = 4 × 28 uses methane's GWP. Nitrous oxide's is 265.",
+          "That divides 265 by 4. Multiply instead."
+        ],
+        "explain": "CO2e = mass × GWP = 4 × 265 = **1,060 t CO2e**."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Example 2 — total versus per capita emissions.**\n- Country A: 5,000 million tonnes (Mt) CO2, population 340 million.\n `5,000 ÷ 340 = 14.7 tonnes per person`\n- Country B: 2,900 Mt CO2, population 1,450 million.\n `2,900 ÷ 1,450 = 2.0 tonnes per person`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Country B emits less in total *and* about **seven times less per person**. Add the **cumulative** dimension — the CO2 already in the air, most of it emitted by early industrialisers since 1750 — and you have the whole basis of the developing world's negotiating position: **common but differentiated responsibilities**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which fact is the basis of the developing world's position of **common but differentiated responsibilities**?",
+      "options": [
+        "Developing countries have the biggest populations",
+        "All countries have emitted the same amount since 1750",
+        "Rich countries emit more per person and most CO2 already in the air came from early industrialisers"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Size alone is not the argument. The point is emissions per person and over time.",
+        "The opposite: most CO2 emitted since 1750 came from early industrialisers.",
+        null
+      ],
+      "explain": "Country B emits about **seven times less per person**, and most **cumulative** CO2 came from early industrialisers. So all share responsibility, but not equally."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Example 3 — reading a concentration change.**\nCO2 rises from 280 ppm to 420 ppm.\n`Increase = 420 − 280 = 140 ppm`\n`Percentage increase = 140 ÷ 280 × 100 = 50%`\nA 50% rise in the concentration of the main long-lived greenhouse gas, achieved in roughly two and a half centuries, is the single most important number in the whole unit."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Methane in the air has risen from about 700 parts per billion before industrialisation to about 1,925 parts per billion. The percentage increase is ___%.",
+      "accepted": [
+        "175"
+      ],
+      "explain": "Increase = 1,925 − 700 = 1,225. Percentage increase = 1,225 ÷ 700 × 100 = **175%**. Always divide by the *starting* value, just as 140 ÷ 280 gave 50%."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**The Himalaya — the 'Third Pole'.** Himalayan glaciers feed the Indus, Ganga and Brahmaputra, the water supply of hundreds of millions. Most are retreating; the Gangotri glacier has pulled back by several kilometres over the last century. In the short run, extra meltwater raises flood and **glacial lake outburst flood (GLOF)** risk — the 2021 Chamoli and 2023 South Lhonak (Sikkim) disasters are recent examples. In the long run, less stored ice means lower dry-season river flow."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l2/gangotri-glacier-retreat.jpg",
+        "width": 540,
+        "height": 405,
+        "alt": "A satellite image of the Gangotri Glacier, a long grey river of ice between red-brown mountains. Blue lines near its top-left end mark where the glacier's front was in 1780, 1935, 1956, 1964, 1971 and 2001, each one further back.",
+        "caption": "NASA's satellite image of the Gangotri Glacier. The blue lines show its front pulling back from 1780 to 2001.",
+        "credit": {
+          "title": "File:Gangotri Glacier, retreat from 1780 to 2001.jpg",
+          "author": "NASA Earth Observatory",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gangotri_Glacier%2C_retreat_from_1780_to_2001.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the glacier keeps shrinking. What happens to the Ganga **in the long run** if this continues?",
+      "options": [
+        "More water all year, for ever",
+        "Less water in the dry season",
+        "No change, because the monsoon refills it"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Extra meltwater comes only in the short run. Once the ice is gone, so is the meltwater.",
+        null,
+        "The monsoon falls in a few months; glacier melt is what keeps rivers flowing in the dry season."
+      ],
+      "explain": "Short run: extra meltwater raises flood and **GLOF** risk. Long run: less stored ice means **lower dry-season river flow** for hundreds of millions of people."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**The Sundarbans.** The world's largest mangrove delta, shared by India and Bangladesh, faces rising seas, sinking land, saline intrusion into fields and ponds, and intensifying cyclones (Aila 2009, Amphan 2020). Several low islands have already been lost and their residents have moved to the mainland — among the clearest South Asian cases of **climate-induced migration**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Cities and farms.** Indian summers now regularly bring heatwaves above 45 °C, which raise deaths among outdoor workers and cut wheat yields when they arrive early. Monsoon rainfall is becoming more erratic — long dry spells punctuated by extreme downpours, as in the Chennai floods of 2015 and the repeated urban floods in Mumbai and Bengaluru, where concreted-over wetlands cannot absorb the rain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Small island developing states.** The Maldives averages about 1.5 m above sea level; Tuvalu and Kiribati are comparably exposed. These countries emit almost nothing yet face existential loss of territory, freshwater lenses and coral reefs. Their coalition, **AOSIS**, pushed the 1.5 °C target into the Paris Agreement and campaigned for the **Loss and Damage Fund**.\n\n**And the responses.** India announced net zero by **2070** and the *Panchamrit* pledges at COP26 (Glasgow, 2021), co-founded the **International Solar Alliance** with France, and runs the National Action Plan on Climate Change with eight national missions."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The Maldives, Tuvalu and Kiribati face losing territory to rising seas even though they emit almost nothing.",
+      "answer": true,
+      "why": "These low island states sit about 1.5 m above sea level but produce almost no emissions, which is why they campaigned for the 1.5 °C target and the Loss and Damage Fund.",
+      "explain": "Climate impacts are **unequal**: those who emit least can lose most. Their coalition, **AOSIS**, pushed 1.5 °C into the Paris Agreement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Mitigation** = reducing the *cause*: cutting greenhouse gas emissions or increasing sinks.\n- Solar, wind, nuclear and hydro replacing coal; electric buses; energy-efficient appliances (BEE star ratings); afforestation; capturing landfill methane; carbon pricing.\n\n**Adaptation** = living with the *consequences* that can no longer be avoided.\n- Cyclone shelters and early-warning systems; salt-tolerant and drought-tolerant crop varieties; raising house plinths in flood-prone Assam; heat action plans (Ahmedabad's was India's first); mangrove belts as storm buffers; desalination and rainwater harvesting."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Mitigation or adaptation?",
+      "instructions": "Ask: does it reduce the gases, or reduce the harm? Tap each action into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mit",
+            "label": "Mitigation (reduce the cause)"
+          },
+          {
+            "id": "ada",
+            "label": "Adaptation (live with the effects)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Replacing a coal power station with a solar park",
+            "group": "mit"
+          },
+          {
+            "text": "Running Delhi buses on electricity",
+            "group": "mit"
+          },
+          {
+            "text": "Planting a new forest to absorb CO2",
+            "group": "mit"
+          },
+          {
+            "text": "Building cyclone shelters in coastal Odisha",
+            "group": "ada"
+          },
+          {
+            "text": "Sowing drought-tolerant crops in Marathwada",
+            "group": "ada"
+          },
+          {
+            "text": "Raising house plinths in flood-prone Assam",
+            "group": "ada"
+          },
+          {
+            "text": "A heat action plan for summer in Ahmedabad",
+            "group": "ada"
+          }
+        ]
+      },
+      "explain": "Solar, electric buses and new forests **cut the gases or add sinks**: mitigation. Shelters, tough crops, raised plinths and heat plans **reduce the harm**: adaptation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**The one-line test:** ask *does it reduce the gases, or reduce the harm?* Note that a few measures do both — mangrove restoration stores carbon **and** blunts storm surge — and saying so explicitly earns credit."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Mitigate the cause, adapt to the effect",
+      "body": "**M**itigation = **M**ake less gas. **A**daptation = **A**djust to the harm. And if it does both, like mangroves, say so for an extra mark."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Other frequent slips.**\n- Do not confuse the **ozone hole** with **global warming**. Ozone depletion is caused by CFCs destroying stratospheric ozone and is being fixed by the Montreal Protocol; warming is caused by greenhouse gases trapping infrared. They overlap only because CFCs happen to be powerful greenhouse gases too."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A student writes: 'The ozone hole lets in more heat, which causes global warming.' What is the best correction?",
+      "options": [
+        "Correct: the ozone hole is the main cause of global warming",
+        "The ozone hole is caused by CFCs destroying ozone; warming is caused by greenhouse gases trapping infrared",
+        "Global warming is caused by the Montreal Protocol"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "They are different problems with different causes.",
+        null,
+        "The Montreal Protocol is the treaty that is *fixing* the ozone hole."
+      ],
+      "explain": "Two separate problems: **ozone depletion** (CFCs, fixed by the Montreal Protocol) and **warming** (greenhouse gases trapping infrared). They overlap only because CFCs are also greenhouse gases."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "- Do not call CO2 a pollutant that 'blocks the Sun'. It lets short-wave sunlight *in* and traps long-wave infrared on the way *out*. Examiners reward that wording precisely.\n- **Global warming** is the rise in average temperature; **climate change** is the wider set of consequences — shifted rainfall, extremes, sea-level rise, ocean chemistry. Use the right one.\n\n**Board notes.** CBSE X handles this through Geography (resources, agriculture, minerals and energy) and Economics (sustainable development). IGCSE Geography 0460 asks for named examples with data. IB MYP rewards multiple perspectives — the atoll state, the coal-mining district and the fossil-fuel exporter each read the same evidence differently."
+    }
+  ]
+}

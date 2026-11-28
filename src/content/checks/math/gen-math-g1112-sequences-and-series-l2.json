@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An **arithmetic progression (AP)** is a sequence in which consecutive terms differ by a *constant*, the **common difference** `d = aₙ − aₙ₋₁`.\n\nWith first term `a`, the terms are\n`a, a + d, a + 2d, a + 3d, …`\nso the **nth term** is\n`aₙ = a + (n − 1)d`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "An AP starts 7, 11, 15, … What is its 10th term? ___",
+      "accepted": [
+        "43"
+      ],
+      "explain": "a = 7 and d = 4, so a₁₀ = 7 + (10 − 1) × 4 = 7 + 36 = **43**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Why n − 1?",
+      "body": "To get from the 1st term to the nth term you make **n − 1 jumps** of d, just as 10 fence posts have only 9 gaps between them. From term 1 to term 10: 9 jumps. That is where the (n − 1) in a + (n − 1)d comes from."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The common difference sets the behaviour:\n- `d > 0`: increasing (e.g. 5, 8, 11, …, with a = 5, d = 3, so aₙ = 3n + 2)\n- `d < 0`: decreasing (e.g. 20, 17, 14, …)\n- `d = 0`: constant\n\n**Test for an AP:** the difference `aₙ − aₙ₋₁` must be the same for every pair."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "AP or not?",
+      "instructions": "Test each list: is the difference between neighbours always the same?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ap",
+            "label": "Arithmetic progression"
+          },
+          {
+            "id": "no",
+            "label": "Not an AP"
+          }
+        ],
+        "items": [
+          {
+            "text": "4, 9, 14, 19",
+            "group": "ap"
+          },
+          {
+            "text": "30, 26, 22, 18",
+            "group": "ap"
+          },
+          {
+            "text": "6, 6, 6, 6",
+            "group": "ap"
+          },
+          {
+            "text": "−5, −2, 1, 4",
+            "group": "ap"
+          },
+          {
+            "text": "1, 4, 9, 16",
+            "group": "no"
+          },
+          {
+            "text": "2, 4, 8, 16",
+            "group": "no"
+          },
+          {
+            "text": "3, 5, 8, 12",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "In an AP the gap never changes: +5, −4, 0 and +3 all work, even when d is negative or zero. 1, 4, 9, 16 has gaps 3, 5, 7; 2, 4, 8, 16 doubles; 3, 5, 8, 12 has gaps 2, 3, 4. None of those keeps the same gap."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "What is the common difference of 50, 46.5, 43, …? d = ___",
+      "accepted": [
+        "-3.5",
+        "−3.5"
+      ],
+      "explain": "d = 46.5 − 50 = **−3.5**. The terms go down, so d is negative: always take a term minus the one *before* it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Arithmetic mean.** If `a, b, c` are in AP then `b − a = c − b`, giving `b = (a + c)/2`. This middle value is the **arithmetic mean (AM)** of a and c. More generally you can *insert* several arithmetic means between two numbers so that the whole list forms one AP."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Insert three arithmetic means between 3 and 19, so that 3, __, __, __, 19 is one AP. What are they?",
+      "options": [
+        "8, 13, 18",
+        "11 only",
+        "7, 11, 15",
+        "6, 9, 12"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That uses d = 5. From 3 to 19 is 16, shared over 4 jumps, not 3.",
+        "11 is the single arithmetic mean of 3 and 19. We need three numbers in between.",
+        null,
+        "That uses d = 3, and the next term would be 15, not 19."
+      ],
+      "explain": "Five terms means 4 jumps: 3 + 4d = 19, so d = 4. The means are **7, 11, 15**. The middle one, 11, is (3 + 19)/2, as it should be."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "AGQlSuBCQwk",
+        "duration": 322,
+        "title": "Intro to arithmetic progressions | Arithmetic progressions | Class 10 | Maths | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "AGQlSuBCQwk",
+          "title": "Intro to arithmetic progressions | Arithmetic progressions | Class 10 | Maths | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what makes a list of numbers an arithmetic progression, and how the common difference is found by taking any term away from the term after it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video finds d by subtracting. What is the common difference of 12, 9, 6, 3, …?",
+      "options": [
+        "3",
+        "−3",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That subtracts the wrong way round (12 − 9). Take a term minus the one before: 9 − 12.",
+        null,
+        "12 is the first term, a, not the difference.",
+        "9 is the second term. The difference is between neighbours."
+      ],
+      "explain": "d = 9 − 12 = **−3**. A negative d means the AP is decreasing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Legend says the young Gauss added 1 + 2 + … + 100 in seconds by pairing the ends: (1 + 100) + (2 + 99) + … = 50 pairs each worth 101, giving 5050. The same trick gives the general formula."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-sequences-and-series-l2/gauss-portrait.jpg",
+        "width": 500,
+        "height": 637,
+        "alt": "An oil painting of an elderly man with white hair, wearing a black cap and a dark coat over a white ruffled shirt.",
+        "caption": "Carl Friedrich Gauss, painted in 1840. The schoolroom story about him may be a legend, but his pairing trick works on every AP.",
+        "credit": {
+          "title": "File:Carl Friedrich Gauss 1840 by Jensen.jpg",
+          "author": "Christian Albrecht Jensen",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The picture shows Gauss. Use his pairing trick to add 1 + 2 + 3 + … + 40.",
+      "options": [
+        "1600",
+        "410",
+        "840",
+        "820"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is 40 × 40. Pair the ends instead: 1 + 40, 2 + 39, …",
+        "That is 41 × 10. How many pairs do 40 numbers make?",
+        "That uses 20 pairs of 42. The ends add to 1 + 40 = 41.",
+        null
+      ],
+      "explain": "Pair the ends: 1 + 40 = 41, 2 + 39 = 41, … 40 numbers make 20 pairs, so the total is 20 × 41 = **820**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Writing `l` for the **last term** `aₙ`:\n`Sₙ = n/2 (a + l)`  — \"number of terms × average of first and last\".\n\nSubstituting `l = a + (n − 1)d` gives the form used when you don't yet know the last term:\n`Sₙ = n/2 [2a + (n − 1)d]`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find 3 + 7 + 11 + … + 39. (First work out how many terms there are.) ___",
+      "accepted": [
+        "210"
+      ],
+      "explain": "39 = 3 + (n − 1) × 4 gives n = 10 terms. Then Sₙ = n/2 (a + l) = 10/2 × (3 + 39) = 5 × 42 = **210**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A useful bridge between term and sum:\n`aₙ = Sₙ − Sₙ₋₁`.\nChoose whichever sum formula matches the information you are given — `n/2(a + l)` when the last term is known, otherwise `n/2[2a + (n − 1)d]`."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Pick the formula by what you know",
+      "body": "Last term given? Use **n/2 (a + l)**. Only a, d and n given? Use **n/2 [2a + (n − 1)d]**. Both say the same thing: *number of terms × the average term*. If you forget them both, that sentence rebuilds them."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "The sum of the first n terms of an AP is `Sₙ = n² + 2n`. Use `aₙ = Sₙ − Sₙ₋₁` to find the 5th term. ___",
+      "accepted": [
+        "11"
+      ],
+      "explain": "S₅ = 25 + 10 = 35 and S₄ = 16 + 8 = 24, so a₅ = 35 − 24 = **11**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**(a) A term.** 7th term of 3, 7, 11, …: `a = 3, d = 4`, so `a₇ = 3 + 6(4) = 27`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Place the term",
+      "instructions": "The AP is 10, 13, 16, … Work out its 11th term, then move the dot to it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 60,
+        "divisions": 12,
+        "target": 8,
+        "format": "integer"
+      },
+      "explain": "a = 10 and d = 3, so a₁₁ = 10 + 10 × 3 = **40**. Using 11 × 3 = 33 would add one jump too many and land on 43."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**(b) A sum.** Sum of the first 20 terms of 2, 5, 8, …: `a = 2, d = 3`,"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Sum of the first 20 terms of 2, 5, 8, … with a = 2 and d = 3. What's the next step?",
+      "options": [
+        "Use Sₙ = n/2 (a + l) with l = 20",
+        "Work out 20 × 3 = 60, the total of all the jumps",
+        "Put a = 2, d = 3, n = 20 into Sₙ = n/2 [2a + (n − 1)d]"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "20 is the number of terms, not the last term. The last term isn't known yet.",
+        "That only counts jumps; a sum adds up every term.",
+        null
+      ],
+      "reveal": "`S₂₀ = 20/2 [2(2) + 19(3)] = 10[4 + 57] = 610`.",
+      "explain": "The last term isn't given, so the a-and-d formula is the one to use: 10 × 61 = 610."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**(c) Which term?** Which term of 5, 9, 13, … equals 101? Here `aₙ = 4n + 1`. Set `4n + 1 = 101 ⇒ n = 25`, so it is the 25th term."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Which term of 7, 12, 17, … is 102? It is term number ___",
+      "accepted": [
+        "20"
+      ],
+      "explain": "aₙ = 7 + (n − 1) × 5 = 5n + 2. Set 5n + 2 = 102, so 5n = 100 and n = **20**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**(d) Two conditions.** The 4th term is 11 and the 7th is 20. Then\n- `a + 3d = 11`\n- `a + 6d = 20`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "a + 3d = 11 and a + 6d = 20. What's the next step?",
+      "options": [
+        "Subtract the first equation from the second, so a disappears",
+        "Guess d = 11 − 4 = 7",
+        "Add them to get 2a + 9d = 31 and stop there"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There is no need to guess: the two equations pin d down exactly.",
+        "Adding keeps both a and d, so it can't be solved yet. Subtracting removes a."
+      ],
+      "reveal": "Subtracting: `3d = 9 ⇒ d = 3`, and back-substituting `a = 2`. The AP is 2, 5, 8, 11, …",
+      "explain": "Both equations contain a once, so subtracting removes it and leaves 3d = 9."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Arithmetic progressions describe *constant, repeated change*:\n\n- **Simple interest** adds the same amount each year, so the balance is an AP.\n- **Straight-line depreciation** subtracts a fixed value from an asset's worth annually.\n- **Salary with a fixed annual increment** — the salary each year is an AP; total earnings over a career is an AP sum."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A ₹60,000 scooter loses ₹6,000 of value every year. Its values year by year form an AP with d = −6000.",
+      "answer": true,
+      "why": "The same amount is taken away each year: 60,000, 54,000, 48,000, … That is straight-line depreciation, an AP with a negative d.",
+      "explain": "Same change every step means AP. Here the change is a fall, so d is negative."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Seating and stacking:** a theatre with 22 seats in the front row and 2 more in each successive row — the total number of seats is `Sₙ`.\n- **Saving a fixed extra amount each month** builds an AP of monthly deposits.\n\nWhenever a quantity changes by the *same* amount each step, reach for the AP formulas."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Seats in the theatre",
+      "instructions": "The front row has 22 seats and each row has 2 more. Drag to choose a row.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Row",
+          "min": 1,
+          "max": 15,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Seats in this row",
+            "per": 2,
+            "plus": 20
+          }
+        ],
+        "unit": "seats",
+        "readout": "Row {x} has {0} seats: 22 + 2 × ({x} − 1)."
+      },
+      "challenge": {
+        "scenario": "The school auditorium has 22 seats in the front row and 2 more in each row behind. Your class of 46 wants to sit together in one full row for the annual day show.",
+        "target": {
+          "x": 13
+        },
+        "ask": {
+          "prompt": "Use the slider: which row has exactly 46 seats?",
+          "answer": 13,
+          "unit": "row",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Row slider and watch the Seats in this row bar. Stop when it shows 46.",
+          "Row n has 22 + 2(n − 1) seats. How many extra 2s get you from 22 up to 46?"
+        ],
+        "explain": "22 + 2(n − 1) = 46 gives 2(n − 1) = 24, so n − 1 = 12 and n = **13**. Row 13 has exactly 46 seats.",
+        "hi": {
+          "scenario": "स्कूल के सभागार की पहली पंक्ति में 22 सीटें हैं, और हर पिछली पंक्ति में 2 सीटें ज़्यादा। वार्षिक समारोह में आपकी 46 बच्चों की कक्षा एक पूरी पंक्ति में साथ बैठना चाहती है।",
+          "prompt": "स्लाइडर से बताइए: किस पंक्ति में ठीक 46 सीटें हैं?",
+          "unit": "पंक्ति",
+          "hints": [
+            "Row स्लाइडर को खिसकाइए और Seats in this row वाली पट्टी देखिए। जब वह 46 दिखाए, तब रुकिए।",
+            "पंक्ति n में 22 + 2(n − 1) सीटें हैं। 22 से 46 तक पहुँचने में कितनी बार 2 जोड़ना पड़ेगा?"
+          ],
+          "explain": "22 + 2(n − 1) = 46 से 2(n − 1) = 24, तो n − 1 = 12 और n = **13**। पंक्ति 13 में ठीक 46 सीटें हैं।"
+        }
+      },
+      "question": {
+        "prompt": "The theatre has 10 rows. How many seats are there altogether?",
+        "options": [
+          "400",
+          "310",
+          "620",
+          "220"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That is 10 × 40, as if every row had as many seats as the back row.",
+          null,
+          "That forgets the halving in n/2: it is 10 × 62.",
+          "That is 10 × 22, as if no row were bigger than the front."
+        ],
+        "explain": "Row 10 has 22 + 9 × 2 = 40 seats. Sₙ = n/2 (a + l) = 10/2 × (22 + 40) = 5 × 62 = **310**."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Priya's starting salary is ₹30,000 a month, with a fixed rise of ₹2,000 a month every year. What is her monthly salary in year 8?",
+      "options": [
+        "₹46,000",
+        "₹44,000",
+        "₹16,000",
+        "₹2,40,000"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That adds 8 rises. Year 1 has no rise yet, so year 8 has only 7.",
+        null,
+        "That is just 8 rises of ₹2,000, without the starting salary.",
+        "That is 8 × ₹30,000, as if the salary never rose."
+      ],
+      "explain": "a₈ = 30,000 + 7 × 2,000 = **₹44,000**: the same (n − 1) jumps as any AP."
+    }
+  ]
+}

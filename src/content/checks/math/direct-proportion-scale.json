@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Two quantities are in **direct proportion** when they grow and shrink together at the same rate: double one and the other doubles, halve one and the other halves. Buy twice as many kilograms of apples and you pay twice as much — cost and quantity are directly proportional."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/direct-proportion-scale/weighing-tomatoes.jpg",
+        "width": 500,
+        "height": 582,
+        "alt": "A heap of red and green tomatoes at a market in Madurai, with a hanging balance scale above them holding a pan of tomatoes being weighed.",
+        "caption": "Tomatoes being weighed on a hand-held balance in Madurai. They are sold by the kilogram, so the price grows in step with the weight.",
+        "credit": {
+          "title": "File:A man weighing tomatoes using his Tharasu in Madurai.jpg",
+          "author": "எஸ்ஸார்",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_weighing_tomatoes_using_his_Tharasu_in_Madurai.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: tomatoes are sold by the kilogram. If **2 kg cost ₹70**, how much do **4 kg** cost?",
+      "options": [
+        "₹72",
+        "₹140",
+        "₹35",
+        "₹90"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "₹72 adds 2 to the price because the weight went up by 2 kg. Cost and weight grow at the same rate: the weight doubled, so the cost doubles.",
+        null,
+        "₹35 is the price of 1 kg, which is half of 2 kg. 4 kg is double 2 kg, so the cost is double too.",
+        "₹90 is a guess that's too small. 4 kg is exactly twice 2 kg, so the cost is exactly twice ₹70."
+      ],
+      "explain": "4 kg is double 2 kg, and cost is directly proportional to weight, so the cost doubles too: 2 × ₹70 = **₹140**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Not everything works this way. Doubling the number of painters does *not* double the time a job takes (it halves it), and doubling your age certainly does not double your height. Before using proportion methods, always ask the doubling question: *if one quantity doubled, would the other genuinely double too?*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The doubling test",
+      "body": "Imagine doubling the first thing. Does the second thing **exactly** double too? Yes means direct proportion. If it halves, stays the same, or just changes a bit, it is not direct proportion, so the unitary method won't work."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Doubling test",
+      "instructions": "Use the doubling test on each pair. Put it under Direct proportion if doubling one exactly doubles the other, or under Not direct proportion if it doesn't.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "direct",
+            "label": "Direct proportion"
+          },
+          {
+            "id": "not",
+            "label": "Not direct proportion"
+          }
+        ],
+        "items": [
+          {
+            "text": "Samosas bought and total cost (₹15 each)",
+            "group": "direct"
+          },
+          {
+            "text": "Litres of petrol and the price paid",
+            "group": "direct"
+          },
+          {
+            "text": "Metres of cloth and its cost",
+            "group": "direct"
+          },
+          {
+            "text": "Workers building a wall and the days it takes",
+            "group": "not"
+          },
+          {
+            "text": "A child's age and their shoe size",
+            "group": "not"
+          },
+          {
+            "text": "Speed of a bus and the time for a Delhi to Agra trip",
+            "group": "not"
+          }
+        ]
+      },
+      "explain": "Twice as many samosas, litres or metres cost exactly twice as much: **direct proportion**. Twice as many workers or twice the speed *halves* the time, and doubling your age doesn't double your shoe size, so those are not direct proportion."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **unitary method** solves proportion problems by first finding the value of *one* unit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Suppose 5 identical pens cost £3.50 and you want the cost of 8 pens."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "5 pens cost £3.50 and we want the cost of 8 pens. What's the next step?",
+      "options": [
+        "Multiply £3.50 by 8",
+        "Find the cost of one pen: £3.50 ÷ 5",
+        "Add 3 to £3.50, because 8 is 3 more than 5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "£3.50 is the cost of 5 pens, not 1 pen, so multiplying it by 8 gives the cost of 40 pens. Step down to one pen first.",
+        null,
+        "Adding 3 mixes pens with pounds. Find what one pen costs first, then multiply up."
+      ],
+      "reveal": "Step down to one pen: £3.50 ÷ 5 = **£0.70** each.",
+      "explain": "The unitary method starts by finding the value of **one** unit: £3.50 shared between 5 pens is £0.70 each."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "One pen costs £0.70. What's the next step to find the cost of 8 pens?",
+      "options": [
+        "Divide £0.70 by 8",
+        "Multiply £0.70 by 5",
+        "Multiply £0.70 by 8"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Dividing makes it smaller than one pen's price, but 8 pens must cost more than 1 pen. Multiply up.",
+        "£0.70 × 5 takes you back to the 5 pens you started with (£3.50). We want 8 pens.",
+        null
+      ],
+      "reveal": "Then step up to eight: 8 × £0.70 = **£5.60**.",
+      "explain": "Once you know one pen, multiply up to as many as you need: 8 × £0.70 = **£5.60**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The pattern is always *divide down to one, multiply up to many*. It works for pens, recipe ingredients, currency exchange, fuel consumption — any pair of quantities in direct proportion. A quick sense-check helps too: 8 pens is a bit more than 5 pens, so the answer should be a bit more than £3.50, and £5.60 fits."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "Tv800FbKQf0",
+        "duration": 206,
+        "title": "Unitary method |Ratio and proportion| NCERT class 6 math | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "Tv800FbKQf0",
+          "title": "Unitary method |Ratio and proportion| NCERT class 6 math | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how the cost of 9 shirts is used to find the cost of 1 shirt and then 5 shirts, and how runs in 3 overs give the runs in 7 overs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, **9 shirts cost ₹3,600**. Use the unitary method: how much do **5 shirts** cost?",
+      "options": [
+        "₹400",
+        "₹1,800",
+        "₹2,000",
+        "₹3,200"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "₹400 is the cost of one shirt. That's the 'divide down' step done; now multiply up to 5 shirts.",
+        "₹1,800 halves the price, but 5 shirts is not half of 9 shirts. Find one shirt first: ₹3,600 ÷ 9.",
+        null,
+        "₹3,200 takes off ₹400 once, but there are 4 fewer shirts. Find one shirt (₹400), then multiply by 5."
+      ],
+      "explain": "Divide down to one: ₹3,600 ÷ 9 = ₹400 a shirt. Multiply up to five: 5 × ₹400 = **₹2,000**. Sense-check: 5 shirts is fewer than 9, so it should cost less than ₹3,600, and it does."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Sometimes skip the one",
+      "body": "If the new amount is a simple multiple of the old one, jump straight there. 4 notebooks cost ₹60, so 12 notebooks (3 times as many) cost 3 × ₹60 = ₹180. When the numbers don't fit neatly, go through one."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "6 bananas cost ₹42. At the same price, how much do 10 bananas cost? ₹___",
+      "accepted": [
+        "70"
+      ],
+      "explain": "Divide down to one: ₹42 ÷ 6 = ₹7 a banana. Multiply up to ten: 10 × ₹7 = **₹70**. Sense-check: 10 bananas is more than 6, so it should cost more than ₹42."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A **scale** is a ratio between a drawing and reality. A floor plan marked `1:100` means every 1 cm on the paper represents 100 cm (that is, 1 metre) in the real building. The first number is always the drawing; the second is always real life."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A school plan is drawn at a scale of 1:300. So 1 cm on the plan stands for 300 cm in real life. How many metres is that? ___ m",
+      "accepted": [
+        "3",
+        "three"
+      ],
+      "explain": "100 cm = 1 m, so 300 cm = **3 m**. Every 1 cm on this plan is 3 metres of real school."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "To go from map to reality, **multiply** by the scale factor. To go from reality to the map, **divide**. A corridor drawn 6 cm long at 1:100 is really 6 × 100 = 600 cm = 6 m. The trap is almost never the multiplication — it is the units. Convert centimetres to metres or kilometres at the end, and write the units at every step so nothing slips."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "How long is the path?",
+      "instructions": "A garden plan is drawn at 1:200. A path is 4 cm long on the plan. Work out its real length in metres, then put the dot there.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 10,
+        "divisions": 10,
+        "target": 8,
+        "format": "integer"
+      },
+      "explain": "Plan to reality means multiply: 4 × 200 = 800 cm. Then change units: 800 ÷ 100 = **8 m**. A dot near 0 would come from dividing by 200 instead of multiplying."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Units ride along",
+      "body": "Write the unit after every number: 4 cm × 200 = 800 **cm**. Then convert once, at the end. Handy facts: 100 cm = 1 m and 100 000 cm = 1 km."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A real classroom wall is **12 m** long. An architect draws it at a scale of 1:100. How long is it on the drawing?",
+      "options": [
+        "1200 cm",
+        "12 cm",
+        "0.12 cm",
+        "120 cm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "1200 cm is the real wall in centimetres. Reality to drawing means divide by 100.",
+        null,
+        "0.12 cm divides 12 by 100 without first changing metres into centimetres. Convert 12 m to 1200 cm, then divide.",
+        "120 cm would be a 1.2 m line on paper, bigger than most desks. Convert 12 m to 1200 cm, then divide by 100."
+      ],
+      "explain": "12 m = 1200 cm. Reality to drawing means **divide**: 1200 ÷ 100 = **12 cm**. That's the 1:100 shortcut again: centimetres on the plan match metres in real life."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "On a plan drawn at 1:50, a door is 2 cm wide. So the real door is 100 m wide.",
+      "answer": false,
+      "why": "2 × 50 = 100, but that is 100 **cm**, because the plan was measured in centimetres. 100 cm = 1 m, which is a sensible door.",
+      "explain": "The multiplication was right; the units slipped. Keep the unit with the number (2 cm × 50 = 100 cm), then convert at the end."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Model cars are often built at 1:18 or 1:20 scale, architectural models at around 1:50, and walkers' maps at 1:25 000, where 1 cm on the map is 25 000 cm — a quarter of a kilometre — on the ground."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/direct-proportion-scale/model-car.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "The back of a small yellow model sports car, an Alpine Renault A310, with a number plate reading A 310, photographed on a stone surface.",
+        "caption": "A model of a Renault A310 sports car built at 1:18 scale: every length on the model is 18 times smaller than on the real car.",
+        "credit": {
+          "title": "File:Renault A 310 in 1-18 scale (15980731694).jpg",
+          "author": "Andrew Bone from Weymouth, England",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renault_A_310_in_1-18_scale_(15980731694).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: the model is built at **1:18**. Suppose the model is **25 cm** long. How long is the real car?",
+      "options": [
+        "45 m",
+        "1.4 m",
+        "450 m",
+        "4.5 m"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "45 m is as long as about ten cars parked in a row. 25 × 18 = 450 cm, and 450 cm ÷ 100 is 4.5 m, not 45 m.",
+        "1.4 m comes from dividing 25 by 18. Model to real life means multiply.",
+        "450 is right in centimetres, but 450 m would be longer than four football fields. Change cm into m.",
+        null
+      ],
+      "explain": "Model to real car means multiply: 25 × 18 = 450 cm. Then 450 ÷ 100 = **4.5 m**, a sensible length for a car."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "On a walkers' map at 1:25 000, a forest trail in the Western Ghats is 6 cm long. How long is the real trail? ___ km",
+      "accepted": [
+        "1.5"
+      ],
+      "explain": "6 × 25 000 = 150 000 cm. 100 000 cm = 1 km, so 150 000 cm = **1.5 km**. Or use the card: each 1 cm is a quarter of a kilometre, and 6 quarters make 1.5 km."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Film studios use scale models for cities and spaceships, and mapmakers choose their scale to balance detail against coverage. Whenever you zoom a photo, resize a design, or judge distances on a map app, you are doing proportional reasoning — the same *divide down, multiply up* thinking from this lesson."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Kabir enlarges a photo for the school magazine without stretching it. It was 6 cm wide and 4 cm tall. Now it is 15 cm wide. How tall is it?",
+      "options": [
+        "13 cm",
+        "10 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "13 cm adds 9 because the width went up by 9. Adding stretches the photo out of shape: width and height must grow by the same multiplier.",
+        null,
+        "6 cm is the old width, not the new height. The height grows by the same multiplier as the width.",
+        "8 cm doubles the height, but the width grew from 6 to 15, which is more than double (× 2.5)."
+      ],
+      "explain": "Divide down to one: 1 cm of old width became 15 ÷ 6 = 2.5 cm, so the multiplier is 2.5. The height grows the same way: 4 × 2.5 = **10 cm**. Check: 6:4 and 15:10 both simplify to 3:2."
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every time you set a 4-digit phone PIN, pick a password, or read a vehicle number plate, you rely on counting. A newer Indian number plate follows a pattern like *state-letters, district digits, series-letters, number* — for example `SS 09 AB 1234`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l1/hsrp-format.jpg",
+        "width": 845,
+        "height": 456,
+        "alt": "A labelled Indian high-security number plate reading XX88 XY8888. Labels point to the state letters, the district digits, the alpha-numeric code at the end, the Ashok Chakra hologram and the IND code.",
+        "caption": "How an Indian number plate is built: state letters, then district digits, then a series and number code.",
+        "credit": {
+          "title": "File:HSRP Format.jpg",
+          "author": "GIZMOFY",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSRP_Format.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "How many vehicles can a single series hold before the format runs out? Listing every plate is hopeless, but the **Fundamental Principle of Counting** answers such questions in one line. This lesson gives you that tool and the factorial notation that powers the rest of the unit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the district part is **two digits** (88 in the picture). If each digit can be anything from 0 to 9, how many district codes (00 to 99) are possible?",
+      "options": [
+        "20",
+        "100",
+        "19",
+        "10"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "20 adds 10 + 10. But the first digit AND the second digit are both chosen: each of the 10 first digits pairs with all 10 second digits.",
+        null,
+        "19 counts the digits you can see, not the codes you can make. Every first digit goes with every second digit.",
+        "10 is only the choices for one digit. There are two digits to fill."
+      ],
+      "explain": "10 choices for the first digit and 10 for the second, and every pair is a different code: 10 × 10 = **100**, which is exactly 00, 01, …, 99. No listing needed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Multiplication principle (the AND rule).** If a task is a sequence of stages — stage 1 in `m` ways, stage 2 in `n` ways (independently), and so on — then the whole task can be done in `m x n x ...` ways."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l1/word-lock.jpg",
+        "width": 960,
+        "height": 964,
+        "alt": "A black padlock with five rotating wheels of letters under a steel shackle. The wheels are lined up to spell the word BASIN.",
+        "caption": "A word lock: each of the 5 wheels is set separately, so setting the lock is a 5-stage task.",
+        "credit": {
+          "title": "File:5-digit Wordlock locked with combination Basin and hardened shackle.jpg",
+          "author": "User:Mysid",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:5-digit_Wordlock_locked_with_combination_Basin_and_hardened_shackle.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: the lock has **5 wheels**. If each wheel can show any of **10** letters, how many different settings does the lock have?",
+      "options": [
+        "50",
+        "15",
+        "100,000",
+        "10"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "50 is 5 × 10, which multiplies the number of wheels by the letters. Each wheel is its own stage with 10 ways: 10 × 10 × 10 × 10 × 10.",
+        "15 adds instead of multiplying. Wheel 1 AND wheel 2 AND … are all set, so multiply.",
+        null,
+        "10 is the choices for just one wheel. All five wheels are set, one after another."
+      ],
+      "explain": "Five stages, 10 ways each: 10 × 10 × 10 × 10 × 10 = **100,000** settings. That is why a thief can't simply try them all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Addition principle (the OR rule).** If a task is done by choosing exactly one of several *mutually exclusive* alternatives — case A in `p` ways OR case B in `q` ways, with no overlap — then there are `p + q` ways."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Meera's school trip goes by train or by bus — not both. There are 4 trains and 6 buses that day. In how many ways can she travel? ___ ways",
+      "accepted": [
+        "10",
+        "ten"
+      ],
+      "explain": "She picks **one** option: a train OR a bus, and no train is also a bus. So the ways add: 4 + 6 = **10**. Multiplying (24) would count a train-and-bus pair, which she never takes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**How to decide:** a chain of choices that all happen (choose a starter AND a main AND a dessert) -> multiply. A single choice among separate, non-overlapping options (a science elective OR an arts elective) -> add."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "AND makes it grow",
+      "body": "Read the task out loud. If you hear **and then** (first this, and then that), every earlier choice gets combined with every later one, so the count grows fast: **multiply**. If you hear **either … or**, you are making one pick from separate piles: **add** the piles."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "AND or OR?",
+      "instructions": "Tap each counting task into the rule it needs.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mul",
+            "label": "Multiply (AND)"
+          },
+          {
+            "id": "add",
+            "label": "Add (OR)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Choose a shirt and a pair of trousers",
+            "group": "mul"
+          },
+          {
+            "text": "Set each of the 3 digits on a suitcase lock",
+            "group": "mul"
+          },
+          {
+            "text": "Pick a first and a second letter for a code",
+            "group": "mul"
+          },
+          {
+            "text": "Watch one film: a Hindi one or a Tamil one",
+            "group": "add"
+          },
+          {
+            "text": "Buy one snack: a samosa or a vada pav",
+            "group": "add"
+          },
+          {
+            "text": "Join exactly one club: chess or music",
+            "group": "add"
+          }
+        ]
+      },
+      "explain": "Shirt AND trousers, digit AND digit AND digit, letter AND letter: every stage happens, so **multiply**. One film, one snack, one club: a single pick from separate piles, so **add**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A cafeteria offers 3 starters, 4 mains and 2 desserts."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "(a) How many three-course meals can be made, with **one starter, one main and one dessert**? What's the next step?",
+      "options": [
+        "Add them: 3 + 4 + 2",
+        "Multiply them: 3 × 4 × 2",
+        "Multiply only the biggest two: 4 × 3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding counts single items, not meals. A meal needs a starter AND a main AND a dessert.",
+        null,
+        "Every meal also has a dessert, and there are 2 choices for it. Leave out a stage and you miss half the meals."
+      ],
+      "reveal": "(a) *How many three-course meals (one of each)?* The three stages are independent, so by the multiplication principle: `3 x 4 x 2 = 24`.",
+      "explain": "Each of the 3 starters goes with each of the 4 mains (12 pairs), and each pair goes with each of the 2 desserts: **24** meals."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "(b) Now a customer wants **just one item**: a starter, or else a dessert. What's the next step?",
+      "options": [
+        "Multiply: 3 × 2",
+        "Add: 3 + 2",
+        "Add everything: 3 + 4 + 2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "3 × 2 = 6 counts starter-and-dessert pairs. This customer takes only one item.",
+        null,
+        "Mains aren't allowed here: the choice is only a starter or a dessert."
+      ],
+      "reveal": "(b) *A customer wants only a starter or only a dessert (one item).* These are mutually exclusive, so by the addition principle: `3 + 2 = 5`.",
+      "explain": "One pick from two separate piles, starters OR desserts, so the piles add: 3 + 2 = **5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Notice the language: 'one of each' signals AND (multiply); 'either ... or ... one item' signals OR (add)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Grow the menu",
+      "instructions": "The cafeteria keeps 3 starters and 2 desserts. Drag to change the number of mains and watch the two counts.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Mains",
+          "min": 1,
+          "max": 8,
+          "start": 4
+        },
+        "bars": [
+          {
+            "label": "Three-course meals",
+            "per": 6
+          },
+          {
+            "label": "One item: starter or dessert",
+            "per": 0,
+            "plus": 5
+          }
+        ],
+        "readout": "{x} mains: {0} three-course meals (3 × {x} × 2), but still {1} one-item choices (3 + 2)."
+      },
+      "challenge": {
+        "scenario": "The canteen keeps its 3 starters and 2 desserts. The manager wants exactly 30 different three-course meals (one starter, one main, one dessert), so a student could try a new meal every school day for six weeks.",
+        "target": {
+          "x": 5
+        },
+        "ask": {
+          "prompt": "Use the slider to reach 30 three-course meals. How many mains does the canteen need?",
+          "answer": 5,
+          "unit": "mains",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Mains slider and watch the Three-course meals bar. Stop when it shows 30.",
+          "One of each means multiply: 3 × mains × 2. Each main adds 6 meals, so divide 30 by 6."
+        ],
+        "explain": "Three-course meals = 3 × (mains) × 2 = 6 × (mains). For 30 meals, mains = 30 ÷ 6 = **5**. The one-item count stays 3 + 2 = 5 whatever the mains.",
+        "hi": {
+          "scenario": "कैंटीन में 3 स्टार्टर और 2 मिठाइयाँ वही रहती हैं। मैनेजर ठीक 30 अलग-अलग तीन-कोर्स भोजन (एक स्टार्टर, एक मेन, एक मिठाई) चाहते हैं, ताकि छह हफ़्तों तक हर स्कूल-दिन नया भोजन मिले।",
+          "prompt": "स्लाइडर से 30 तीन-कोर्स भोजन तक पहुँचिए। कैंटीन को कितने मेन चाहिए?",
+          "unit": "मेन",
+          "hints": [
+            "Mains स्लाइडर को खिसकाइए और Three-course meals वाली पट्टी देखिए। जब वह 30 दिखाए, तब रुकिए।",
+            "'हर एक में से एक' का मतलब गुणा: 3 × मेन × 2। हर मेन 6 भोजन जोड़ता है, तो 30 को 6 से भाग दीजिए।"
+          ],
+          "explain": "तीन-कोर्स भोजन = 3 × (मेन) × 2 = 6 × (मेन)। 30 भोजन के लिए मेन = 30 ÷ 6 = **5**। एक-चीज़ वाले विकल्प 3 + 2 = 5 ही रहते हैं, मेन कितने भी हों।"
+        }
+      },
+      "question": {
+        "prompt": "The cafeteria adds mains until there are 7. How many three-course meals are there now?",
+        "options": [
+          "12",
+          "42",
+          "14",
+          "21"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "12 adds 3 + 7 + 2. A meal is a starter AND a main AND a dessert, so multiply.",
+          null,
+          "14 is 7 × 2: it forgets the 3 starters.",
+          "21 is 3 × 7: it forgets the 2 desserts."
+        ],
+        "explain": "3 × 7 × 2 = **42**. Each extra main adds 3 × 2 = 6 new meals, which is why the meals bar climbs while the one-item count stays at 5."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "For a positive integer n, **n factorial** is `n! = n x (n-1) x (n-2) x ... x 2 x 1`. By convention `0! = 1` (there is exactly one way to arrange nothing), which keeps later formulas valid."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Work out 5! ___",
+      "accepted": [
+        "120"
+      ],
+      "explain": "5! = 5 × 4 × 3 × 2 × 1 = **120**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "Z1zdkcwosD4",
+        "end": 300,
+        "duration": 540,
+        "title": "Factorial and counting seat arrangements | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "Z1zdkcwosD4",
+          "title": "Factorial and counting seat arrangements | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how three people on a three-seat sofa can sit in 3 × 2 × 1 ways, and how the same falling pattern becomes the factorial when more people fill more seats."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, people sit down one seat at a time. Say 5 people fill 5 seats: the first seat has 5 choices. Why does the second seat have only **4**?",
+      "options": [
+        "One person is already sitting in the first seat",
+        "Seat 2 is smaller than seat 1",
+        "Because 5 − 1 = 4 is a rule for every second stage",
+        "Because the answer must be 5 + 4 + 3 + 2 + 1"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "All the seats are the same. What changes is how many people are still standing.",
+        "It's not a fixed rule: on a lock, the second wheel has just as many choices as the first. Here it drops because a person can't sit in two seats.",
+        "The stages all happen (seat 1 AND seat 2 AND …), so they multiply: 5 × 4 × 3 × 2 × 1 = 120."
+      ],
+      "explain": "Whoever takes seat 1 can't also take seat 2, so only **4** people are left for it, then 3, 2 and 1. That falling chain 5 × 4 × 3 × 2 × 1 is exactly **5! = 120**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The key identity is `n! = n x (n-1)!`. It lets you simplify ratios without multiplying everything out:\n- `8!/6! = (8 x 7 x 6!)/6! = 8 x 7 = 56`\n- `n!/(n-2)! = n(n-1)`"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Count the top factors",
+      "body": "For a!/b! with a bigger than b, write down just the numbers from a counting **down**, and stop before you reach b. For 9!/6! that is 9 × 8 × 7 = 504: three factors, because 9 − 6 = 3."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Place 6!/4!",
+      "instructions": "Simplify 6!/4! without multiplying everything out, then put the dot on its value.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 60,
+        "divisions": 12,
+        "target": 6,
+        "format": "integer"
+      },
+      "explain": "6! = 6 × 5 × 4!, so the 4! cancels and 6!/4! = 6 × 5 = **30**. A dot at 1.5 (6 ÷ 4) treats the ! signs as if they weren't there."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "This 'peel off the top factors and cancel' move appears constantly in permutations and combinations."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "10!/5! = 2!, because 10 ÷ 5 = 2.",
+      "answer": false,
+      "why": "Factorials don't divide like that. 10! = 10 × 9 × 8 × 7 × 6 × 5!, so 10!/5! = 10 × 9 × 8 × 7 × 6 = 30,240, not 2! = 2.",
+      "explain": "Peel off the top factors until you reach the smaller factorial, then cancel it. Never divide the numbers in front of the ! signs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a class prefect, then a deputy, are picked from 12 students (different people). Which expression counts the ways?",
+      "options": [
+        "12 + 11",
+        "12!/10!",
+        "12!",
+        "12 × 12"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both posts are filled (prefect AND deputy), so the stages multiply, not add.",
+        null,
+        "12! fills 12 posts in order. Only two posts are being filled here.",
+        "12 × 12 lets the same student be both prefect and deputy. Once the prefect is chosen, 11 students are left."
+      ],
+      "explain": "12 choices for prefect AND 11 for deputy: 12 × 11 = 132. Peeling off the top two factors of 12! gives the same thing: **12!/10! = 12 × 11 = 132**."
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Ask a young child to draw a face and the eyes usually land near the top of the head. Ask almost anyone to draw a table and the legs sprout from impossible corners. That happens because beginners draw **symbols** — what they *know* about an object — instead of what is actually in front of them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir draws a steel glass standing on the table in front of him. He knows the top of the glass is round, so he draws its rim as a perfect circle, even though from his chair it looks like a flat oval. What is he doing?",
+      "options": [
+        "Drawing a symbol: what he knows, not what he sees",
+        "Drawing exactly what is in front of him",
+        "Using perspective to show depth",
+        "Measuring the glass by sighting"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "From his chair the rim looks like a flat oval, but he drew a circle. The circle came from his memory, not his eyes.",
+        "Perspective would squash the rim into the oval he can actually see. A perfect circle ignores the angle he is looking from.",
+        "He didn't measure anything. He drew the rim from what he knows about glasses."
+      ],
+      "explain": "Kabir drew what he *knows* (glasses are round) instead of what he *sees* (a flat oval). That is a **symbol**, the same habit that puts a child's eyes near the top of the head."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Observational drawing is the skill of switching those symbols off. Artists slow down, measure, compare, and trust their eyes over their assumptions. The two most powerful tools for the job are **proportion** — getting sizes right relative to each other — and **perspective** — creating a believable illusion of depth. This lesson gives you both."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Symbol or observation?",
+      "instructions": "Sort each habit: is the artist drawing a symbol from memory, or really observing?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "symbol", "label": "Drawing a symbol" },
+          { "id": "observe", "label": "Observing" }
+        ],
+        "items": [
+          { "text": "Drawing every tree as a lollipop on a stick", "group": "symbol" },
+          { "text": "Giving the sun spiky rays in every picture", "group": "symbol" },
+          { "text": "Drawing a face from memory without looking up", "group": "symbol" },
+          { "text": "Comparing how wide the window is with the door", "group": "observe" },
+          { "text": "Looking up at the subject more often than at the paper", "group": "observe" },
+          { "text": "Slowing down to check a size before drawing it", "group": "observe" }
+        ]
+      },
+      "explain": "Lollipop trees, spiky suns and faces drawn without looking are **symbols**: the same shape every time, whatever is really there. Comparing sizes, looking up often and checking before drawing are what observers do: slow down, measure, compare, and trust your eyes."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Forget the name",
+      "body": "Pretend you have never seen the object before and don't know what it is called. Then you can't draw the symbol for *glass* or *tree*, only the shapes and sizes actually in front of you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **horizon line** is a horizontal line across your drawing at the height of the viewer's eyes — which is why artists also call it **eye level**. Stand on a beach and it really is the horizon; indoors it is invisible, but it is still there, hiding behind the walls and furniture at exactly your eye height."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "You are drawing your classroom. There is no sky in view, so this drawing has no horizon line.",
+      "answer": false,
+      "why": "The horizon line is your eye level, not the sky. Indoors it is hidden behind the walls and furniture, but it is still there at exactly your eye height.",
+      "explain": "Every perspective drawing has a horizon line, because every viewer has eyes. Indoors you just can't see it, so you imagine it at your own eye height."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The horizon line organises the whole scene. Anything below it is seen slightly from above; anything above it is seen from below. Crouch down and the horizon line drops with you, so everything now towers overhead — which is exactly how comic artists make a superhero look gigantic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ananya stands on her terrace, three floors up, and draws the street market below. Where is her horizon line, and how does she see the stalls?",
+      "options": [
+        "High up, at her raised eye level, so she sees the stalls from above",
+        "Low down, at the height of the stalls, so she sees them from below",
+        "At the bottom edge of the page, whatever her height",
+        "There is none, because she is looking down"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The horizon line follows the viewer's eyes, not the stalls. Ananya is three floors up, so her eye level is high.",
+        "The horizon line is not fixed to the page. It sits wherever the viewer's eyes are.",
+        "Looking down doesn't remove the horizon line. It is still at her eye level, and everything below it is seen from above."
+      ],
+      "explain": "Up on the terrace, Ananya's eyes are high, so her horizon line is **high**. The stalls sit far below it, and anything below the horizon line is seen from above: she sees the tops of the stalls. Crouching does the opposite."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Find it with a ruler",
+      "body": "Hold a ruler flat, right in front of your eyes, and look past it. Whatever the edge of the ruler crosses in the room is sitting on your horizon line. Mark that height lightly before you draw anything else."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**One-point perspective** creates depth using a single **vanishing point** — the spot on the horizon line where parallel lines running away from you appear to meet. Stand on a long straight road: its edges are parallel, yet they seem to converge at a point in the distance."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/proportion-perspective/hampi-street.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "A long double row of tall carved stone pillars at Hampi, with green plants growing between them. The pillars get shorter and closer together as they go back, and the two rows seem to meet at a small point in the middle of the picture.",
+        "caption": "Courtesan's Street at Hampi, Karnataka. The pillars are all about the same height, but they shrink towards one point in the distance.",
+        "credit": {
+          "title": "File:One Point Perspective of Courtesan's street (Landscape).jpg",
+          "author": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_Point_Perspective_of_Courtesan's_street_(Landscape).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the Hampi pillars. The two rows are parallel in real life, yet they seem to meet at one spot far away. On which line does that spot sit?",
+      "options": [
+        "The top edge of the picture",
+        "The horizon line, at the photographer's eye level",
+        "The ground at the bottom of the nearest pillar",
+        "It moves to wherever the tallest pillar is"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The meeting spot is not at the edge of the picture. Parallel lines appear to meet on the horizon line.",
+        null,
+        "The bottom of the nearest pillar is close to you, not far away. The meeting point is in the distance, on the horizon line.",
+        "The vanishing point doesn't follow the tallest object. It sits on the horizon line, which is the viewer's eye level."
+      ],
+      "explain": "That spot is the **vanishing point**, and it always sits on the **horizon line**: the photographer's eye level. In the photo it is near the middle, about level with the camera."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "You want to draw a long straight road in one-point perspective. What's the first step?",
+      "options": [
+        "Draw the road edges as two parallel lines that never meet",
+        "Draw a row of fence posts all the same height",
+        "Rule a horizon line and mark one vanishing point on it"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Parallel edges on the page would make a flat strip, not a road running into the distance. The edges need a point to meet at first.",
+        "The fence posts come later, and they shouldn't all be the same height. First set up the lines everything else hangs on.",
+        null
+      ],
+      "reveal": "To draw that road, rule a horizon line, mark one vanishing point on it, then draw the road edges as two lines meeting at that point.",
+      "explain": "Everything in the drawing is measured from the **horizon line** and the **vanishing point**, so they go in first. Then the two road edges are drawn as lines meeting at that point."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The horizon line, vanishing point and road edges are drawn. Now you add fence posts and trees along the road. What's next?",
+      "options": [
+        "Make the posts shrink as they near the vanishing point, with tree bases creeping up towards the horizon",
+        "Make every post and tree the same size, because they are the same size in real life",
+        "Make the posts grow taller as they get further away"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "They are the same size in real life, but distance makes them look smaller. Equal sizes would flatten the road.",
+        "Further away means smaller, not bigger. Look at the Hampi pillars: the far ones are the shortest."
+      ],
+      "reveal": "Add fence posts that shrink as they approach the vanishing point, and trees whose bases sit closer and closer to the horizon as they recede.",
+      "explain": "Equal objects look **smaller** the further away they are, so the posts shrink towards the vanishing point, and the trees' bases climb closer to the horizon line as they recede."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The receding lines that aim at the vanishing point are called **orthogonals**. Vertical lines, and horizontal lines that run parallel to the picture surface, never converge — they stay truly vertical and truly horizontal."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Label the perspective",
+      "instructions": "Put each label on the numbered spot where it belongs in the Hampi photo.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/proportion-perspective/hampi-street.jpg",
+          "width": 500,
+          "height": 333,
+          "alt": "The Hampi pillar street. Marker 1 is where the two rows of pillars seem to meet in the distance. Marker 2 is on the distant building at the far right, level with that meeting point. Marker 3 is on the upright side of a near pillar on the right. Marker 4 is at the top of the right-hand row of pillars, on the line that slopes down towards the meeting point.",
+          "caption": "One-point perspective in a real street at Hampi.",
+          "credit": {
+            "title": "File:One Point Perspective of Courtesan's street (Landscape).jpg",
+            "author": "iMahesh",
+            "licence": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_Point_Perspective_of_Courtesan's_street_(Landscape).jpg"
+          }
+        },
+        "hotspots": [
+          { "x": 48.6, "y": 49.5, "label": "Vanishing point" },
+          { "x": 90, "y": 49, "label": "Horizon line (eye level)" },
+          { "x": 72.4, "y": 70, "label": "Vertical: stays vertical" },
+          { "x": 60, "y": 31, "label": "Orthogonal" }
+        ],
+        "distractors": ["Second vanishing point"]
+      },
+      "explain": "The rows meet at the **vanishing point** (1), and the distant building on the right sits at the same height: that is the **horizon line**, the camera's eye level (2). The upright side of a pillar stays truly **vertical** (3), while the line along the tops of the pillars runs away from you and aims at the vanishing point: an **orthogonal** (4). One-point perspective has only one vanishing point."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Not every line goes to the point",
+      "body": "Before ruling a line to the vanishing point, ask: *does this edge travel away from me?* If yes, it is an orthogonal. If it goes straight up, or straight across facing you, keep it vertical or horizontal."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "You draw your school corridor in one-point perspective, standing at one end. Which line should you aim at the vanishing point?",
+      "options": [
+        "The upright side of a classroom door",
+        "The top edge of the notice board on the far wall, which faces you",
+        "A line of floor tiles running away from you down the corridor",
+        "A vertical water pipe"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Vertical lines never converge. Door sides stay truly vertical.",
+        "That edge runs parallel to the picture surface, straight across in front of you, so it stays truly horizontal.",
+        null,
+        "Vertical lines stay vertical in one-point perspective, however far away they are."
+      ],
+      "explain": "Only edges that run **away from you** are orthogonals, so the floor-tile line aims at the vanishing point. Door sides and pipes stay vertical, and the notice board facing you stays horizontal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "To check **proportions**, artists use **sighting**: hold a pencil at arm's length, close one eye, and line the pencil tip up with the top of your subject. Slide your thumb down the pencil until it marks the bottom. That tip-to-thumb distance becomes a unit you can compare against anything else in the scene — *the vase is two heads tall, the doorway is four*."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Meera sights a stool in her room: it measures 2 pencil-lengths tall. The almirah next to it measures 6 of the same lengths. In her drawing, the almirah should be ___ times as tall as the stool.",
+      "accepted": ["3", "three"],
+      "explain": "6 ÷ 2 = **3**, so the almirah is 3 times as tall as the stool. Sighting doesn't give real centimetres; it gives the *comparison*, which is exactly what a drawing needs."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Lock your elbow",
+      "body": "Keep your arm straight every time you sight, and stand in the same spot. Bend your elbow or step closer and the pencil unit changes size, so your comparisons stop matching."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A few proportion rules are worth memorising as starting points. On a real face, the eyes sit roughly **halfway** down the head — the forehead takes far more room than beginners expect. A standing adult is about **seven and a half heads tall**. Treat these as checks to measure against, not rules that replace looking."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You draw a head that is 8 cm from the top of the head to the chin. How far down from the top should the eyes go?",
+      "options": [
+        "About 2 cm",
+        "About 6 cm",
+        "About 1 cm",
+        "About 4 cm"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "2 cm is a quarter of the way down: the classic beginner's mistake of putting the eyes too high.",
+        "6 cm is three-quarters of the way down, nearer the mouth than the middle.",
+        "1 cm puts the eyes almost on top of the head, where a symbol drawing puts them.",
+        null
+      ],
+      "explain": "The eyes sit roughly **halfway** down the head: 8 ÷ 2 = **4 cm**. The forehead and hair take up the whole top half."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Heads tall",
+      "instructions": "Drag the head size and watch how tall the whole standing figure should be, using the seven-and-a-half-heads rule.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": { "label": "Head height (cm)", "min": 1, "max": 3, "step": 0.5, "start": 1 },
+        "bars": [
+          { "label": "Head", "per": 1 },
+          { "label": "Whole figure", "per": 7.5 }
+        ],
+        "unit": "cm",
+        "readout": "A head of {0} cm means a figure about {1} cm tall: seven and a half heads."
+      },
+      "challenge": {
+        "scenario": "Your class is painting a mural for the school wall. Each standing figure must fit on a strip of chart paper exactly 22.5 cm tall, from the top of the head to the feet.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to make the whole figure fill the strip. How tall should each head be?",
+          "answer": 3,
+          "unit": "cm",
+          "reads": "x"
+        },
+        "hints": [
+          "Move the Head height slider and watch the Whole figure bar. Stop when it shows 22.5 cm.",
+          "The figure is seven and a half heads tall, so one head is 22.5 ÷ 7.5. Check your slider setting by multiplying it by 7.5."
+        ],
+        "explain": "The figure is 7.5 heads tall, so one head is 22.5 ÷ 7.5 = **3 cm**. Check: 3 × 7.5 = 22.5 cm, which fills the strip exactly.",
+        "hi": {
+          "scenario": "आपकी कक्षा स्कूल की दीवार पर एक भित्ति-चित्र बना रही है। हर खड़ी आकृति को चार्ट पेपर की ठीक 22.5 cm ऊँची पट्टी में आना है, सिर के ऊपर से पैरों तक।",
+          "prompt": "स्लाइडर से पूरी आकृति को पट्टी जितना ऊँचा कीजिए। हर सिर कितना ऊँचा होना चाहिए?",
+          "unit": "cm",
+          "hints": [
+            "Head height स्लाइडर को खिसकाइए और Whole figure वाली पट्टी देखिए। जब वह 22.5 cm दिखाए, तब रुकिए।",
+            "आकृति साढ़े सात सिर ऊँची होती है, तो एक सिर = 22.5 ÷ 7.5। अपनी स्लाइडर की सेटिंग को 7.5 से गुणा करके जाँचिए।"
+          ],
+          "explain": "आकृति 7.5 सिर ऊँची है, तो एक सिर 22.5 ÷ 7.5 = **3 cm** का होगा। जाँच: 3 × 7.5 = 22.5 cm, जो पट्टी को ठीक भर देता है।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at 3 cm. You want your standing figure to be 30 cm tall on a big chart paper. About how tall should the head be?",
+        "options": [
+          "About 22.5 cm",
+          "About 4 cm",
+          "About 7.5 cm"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That takes 7.5 away from 30. The rule multiplies: figure = head × 7.5, so divide 30 by 7.5.",
+          null,
+          "7.5 is the number of heads, not the size of one. Divide the figure's height by 7.5."
+        ],
+        "explain": "The figure is 7.5 heads tall, so one head is 30 ÷ 7.5 = **4 cm**. Check: 4 × 7.5 = 30."
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Once you know the seven-and-a-half-heads rule, you can draw any person without looking at them.",
+      "answer": false,
+      "why": "The rules are starting points to measure against, not replacements for looking. Real people differ: a child has a much bigger head for their height than an adult.",
+      "explain": "Use the rule as a check, then trust your eyes and your sighting. That is the whole point of observational drawing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Linear perspective was worked out in Florence around **1415** by the architect **Filippo Brunelleschi**, who demonstrated it with a famous mirror experiment outside the city's cathedral. Painters seized on the idea at once: when **Masaccio** used it in his fresco *Holy Trinity* in the 1420s, viewers felt the flat chapel wall had been carved open into deep space."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/proportion-perspective/masaccio-holy-trinity.jpg",
+        "width": 531,
+        "height": 1073,
+        "alt": "Masaccio's tall fresco Holy Trinity: painted columns and a round arch frame a deep, curved ceiling of square panels that get smaller towards the back, with figures standing inside and kneeling in front.",
+        "caption": "Masaccio's Holy Trinity, painted on a flat wall in Florence in the 1420s. The ceiling seems to curve far back into the wall.",
+        "credit": {
+          "title": "File:Masaccio trinity.jpg",
+          "author": "Masaccio",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masaccio_trinity.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the square panels of the painted ceiling get smaller and closer together towards the back. Why did this make viewers feel the flat wall had been opened up?",
+      "options": [
+        "Masaccio carved the wall away to make a real space",
+        "He used linear perspective: shrinking shapes and lines that converge read as depth",
+        "The ceiling was painted larger at the back to look important",
+        "He used sighting to measure the people in the room"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The wall is flat: it is a fresco, paint on plaster. The depth is an illusion.",
+        null,
+        "The panels get smaller at the back, not larger. Shrinking with distance is what creates the depth.",
+        "Sighting checks proportions, but the feeling of deep space comes from perspective: shrinking shapes and converging lines."
+      ],
+      "explain": "The wall is flat, but Masaccio used **linear perspective**, the method Brunelleschi had worked out: shapes shrink and receding lines converge, just like the Hampi pillars. Our eyes read that as deep space."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Six hundred years later, the same geometry runs video games, animated films and architects' visualisations. Every 3D engine that draws a scene on your flat screen is applying the rules you are practising in this lesson."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Final check: put the steps for drawing a street with lamp posts in one-point perspective in order.",
+      "items": [
+        "Rule the horizon line at eye level",
+        "Mark one vanishing point on the horizon line",
+        "Draw the street edges as orthogonals meeting at the vanishing point",
+        "Add lamp posts that shrink as they approach the vanishing point, keeping them truly vertical"
+      ],
+      "explain": "Horizon line first, then the vanishing point on it, then the orthogonals that aim at it, and only then the objects that shrink into the distance. Lamp posts shrink, but they never lean: verticals stay vertical."
+    }
+  ]
+}

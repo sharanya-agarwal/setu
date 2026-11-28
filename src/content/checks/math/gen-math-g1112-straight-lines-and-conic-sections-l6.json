@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An **ellipse** is the locus of points whose distances to two fixed foci have a constant *sum*; a **hyperbola** is the locus whose distances have a constant *difference*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l6/conic-sections.png",
+        "width": 960,
+        "height": 960,
+        "alt": "A cone cut by four flat planes. A level cut near the top makes a red circle, a tilted cut makes a green ellipse, a cut parallel to the cone's side makes a blue parabola, and a steep cut near the base makes an orange hyperbola.",
+        "caption": "The four conic sections are the curves you get by slicing a cone with a flat plane.",
+        "credit": {
+          "title": "File:Conic Sections.svg",
+          "author": "Original: Magister Mathematicae Derivative work: Phancy Physicist Internationalization: Glrx Translations: no linguistic content: IketsiAfrikaans: IketsiInari Sami: Kimberli Mäkäräinen, IketsiAsturian: IketsiAzerbaijani: IketsiBosnian: IketsiCatalan: GlrxCzech: IketsiWelsh: Llywelyn2000Danish: Dipsacus fullonumGerman: GlrxEstonian: IketsiEnglish: Phancy PhysicistSpanish: Magister Mathematicae (original)Esperanto: IketsiBasque: IketsiFrench: GlrxGalician: IketsiUpper Sorbian: Iketsi (in progress)Croatian: IketsiIdo: Joao Xavier, IketsiIcelandic: IketsiLatin: IketsiLatvian: IketsiLithuanian: ZygimantusHungarian: Alfa-ketosavNorwegian: GlrxNorwegian Bokmål: IketsiNorwegian Nynorsk: IketsiPolish: TengwarPiedmontese: IketsiPortuguese: GlrxSerbo-Croatian: IketsiSerbo-Croatian (Latin script): Iketsi qhl: Iketsi Serbo-Croatian (Cyrillic script): Iketsi qhc: Iketsi Finnish: GlrxSwedish: MjältenTurkish: GlrxVõro: IketsiBashkir: IketsiBelarusian: IketsiBelarusian (Taraškievica orthography): Iketsi qbt: Iketsi Kazakh: Kotyatzhan Macedonian: Bjankuloski06Rusyn: IketsiRussian: GlrxSerbian: IketsiSerbian (Cyrillic script): Kizule qsc: Iketsi Serbian (Latin script): Kizule qsl: Iketsi Ukrainian: Inna ZHindi: MSG17Bangla: কুউ পুলকJapanese: GlrxHebrew: GlrxPersian: Glrx",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conic_Sections.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: it shows four conics. Which two are defined using distances to **two** fixed foci?",
+      "options": [
+        "Circle and parabola",
+        "Parabola and hyperbola",
+        "Ellipse and hyperbola",
+        "Circle and ellipse"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A circle uses one centre, and a parabola uses one focus and a directrix.",
+        "A parabola has only one focus (plus a directrix).",
+        null,
+        "A circle uses a single centre, not two foci."
+      ],
+      "explain": "An **ellipse** keeps the *sum* of the distances to two foci constant; a **hyperbola** keeps their *difference* constant."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A point on an ellipse is 7 units from one focus and 3 units from the other. Another point on the same ellipse is 6 units from the first focus, so it must be 4 units from the second.",
+      "answer": true,
+      "why": "For an ellipse the sum of the two distances is the same for every point: 7 + 3 = 10, so 6 + 4 = 10 as well.",
+      "explain": "Constant **sum** is the ellipse's defining rule, so knowing one distance fixes the other."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Ellipse** `x²/a² + y²/b² = 1` (with *a > b*, major axis horizontal):\n- Semi-major axis *a*, semi-minor axis *b*\n- Focal distance *c* with `c² = a² − b²`\n- Foci *(±c, 0)*, vertices *(±a, 0)*\n- Eccentricity `e = c/a`, and *0 < e < 1*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Where are the foci of the ellipse **x²/169 + y²/25 = 1**?",
+      "options": [
+        "(±13, 0)",
+        "(±12, 0)",
+        "(±√194, 0)",
+        "(±5, 0)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "(±13, 0) are the vertices, where a = 13. The foci are closer in, at c.",
+        null,
+        "That adds: √(169 + 25). For an ellipse, c² = a² − b².",
+        "5 is b, the semi-minor axis. The foci lie on the major axis at ±c."
+      ],
+      "explain": "a² = 169 and b² = 25, so c² = 169 − 25 = 144 and c = 12. The foci are **(±12, 0)**, inside the vertices (±13, 0)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Place the eccentricity",
+      "instructions": "For the ellipse x²/169 + y²/144 = 1, work out e = c/a and put the dot on it. The line runs from 0 to 1 in thirteenths.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 13,
+        "target": 5,
+        "format": "fraction",
+        "labelEvery": 1
+      },
+      "explain": "a² = 169, so a = 13; c² = 169 − 144 = 25, so c = 5. e = c/a = **5/13**, between 0 and 1 as every ellipse's must be. 12/13 would be b/a, not c/a."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Hyperbola** `x²/a² − y²/b² = 1`:\n- Vertices *(±a, 0)* on the transverse axis\n- Focal distance *c* with `c² = a² + b²`\n- Foci *(±c, 0)*, eccentricity `e = c/a > 1`\n- Asymptotes `y = ±(b/a)x`\n\nFor both, the **latus rectum length is 2b²/a**. The single sign difference — *minus* in *c²* for the ellipse, *plus* for the hyperbola — drives everything."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What are the asymptotes of the hyperbola **x²/9 − y²/16 = 1**?",
+      "options": [
+        "y = ±(3/4)x",
+        "y = ±(4/3)x",
+        "y = ±(16/9)x",
+        "y = ±5x"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is a/b, upside down. The asymptotes are y = ±(b/a)x.",
+        null,
+        "That uses b²/a². Take square roots first: a = 3, b = 4.",
+        "5 is c (since c² = 9 + 16). The asymptotes use b/a."
+      ],
+      "explain": "a = 3 and b = 4, so the asymptotes are y = ±(b/a)x = **±(4/3)x**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "QR2vxfwiHAU",
+        "duration": 829,
+        "title": "Foci of an ellipse | Conic sections | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "QR2vxfwiHAU",
+          "title": "Foci of an ellipse | Conic sections | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "where an ellipse's two foci sit, why the distances from any point to them always add up to the same total, and how to find them from the equation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video finds an ellipse's foci from its equation. For **x²/100 + y²/36 = 1**, how far is each focus from the centre?",
+      "options": [
+        "8",
+        "√136",
+        "64",
+        "4"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That adds a² and b², which is the hyperbola's rule. For an ellipse, c² = a² − b².",
+        "64 is c². Take the square root.",
+        "4 is 10 − 6, a − b. Subtract the squares instead: c² = 100 − 36."
+      ],
+      "explain": "c² = a² − b² = 100 − 36 = 64, so c = **8**. The foci are (±8, 0)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Inside minus, outside plus",
+      "body": "An ellipse's foci are **inside** the curve, closer to the centre than the vertices, so c is smaller than a: **c² = a² − b²**. A hyperbola's foci lie **outside** its vertices, so c is bigger: **c² = a² + b²**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Ellipse x²/25 + y²/9 = 1.* Here *a² = 25 → a = 5*, *b² = 9 → b = 3*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Ellipse with a = 5 and b = 3. What's the next step?",
+      "options": [
+        "c² = 25 + 9 = 34",
+        "c² = a² − b² = 25 − 9 = 16, so c = 4",
+        "c = 5 − 3 = 2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Plus is the hyperbola's rule. An ellipse's foci are inside, so subtract.",
+        null,
+        "Subtract the squares, not the lengths: c² = a² − b²."
+      ],
+      "reveal": "- `c² = a² − b² = 25 − 9 = 16` → *c = 4*, foci *(±4, 0)*",
+      "explain": "For an ellipse, c² = a² − b² = 16, so c = **4** and the foci are (±4, 0)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- `e = c/a = 4/5 = 0.8`\n- Latus rectum `= 2b²/a = 2·9/5 = 3.6`"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "For the ellipse x²/36 + y²/20 = 1, the eccentricity e = c/a = ___ (as a fraction)",
+      "accepted": [
+        "2/3",
+        "0.667",
+        "0.67"
+      ],
+      "tolerance": 0.005,
+      "explain": "a² = 36 so a = 6; c² = 36 − 20 = 16 so c = 4. e = c/a = 4/6 = **2/3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Hyperbola x²/16 − y²/9 = 1.* Here *a² = 16 → a = 4*, *b² = 9 → b = 3*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Hyperbola with a = 4 and b = 3. What's the next step?",
+      "options": [
+        "c² = 16 − 9 = 7",
+        "c = 4 + 3 = 7",
+        "c² = a² + b² = 16 + 9 = 25, so c = 5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Minus is the ellipse's rule. A hyperbola's foci are outside its vertices, so add.",
+        "Add the squares, not the lengths: c² = a² + b².",
+        null
+      ],
+      "reveal": "- `c² = a² + b² = 16 + 9 = 25` → *c = 5*, foci *(±5, 0)*",
+      "explain": "For a hyperbola, c² = a² + b² = 25, so c = **5**: the foci (±5, 0) are outside the vertices (±4, 0)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "- `e = c/a = 5/4 = 1.25`\n- Asymptotes `y = ±(b/a)x = ±(3/4)x`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "What is the eccentricity of the hyperbola **x²/144 − y²/25 = 1**?",
+      "options": [
+        "12/13",
+        "13/12",
+        "5/12",
+        "√119/12"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is a/c, upside down, and it is less than 1. A hyperbola's e is bigger than 1.",
+        null,
+        "That is b/a, which gives the asymptotes' slope, not e.",
+        "√119 comes from 144 − 25, the ellipse rule. For a hyperbola, add: c² = 144 + 25."
+      ],
+      "explain": "a = 12; c² = 144 + 25 = 169, so c = 13. e = c/a = **13/12**, which is more than 1, as it must be for a hyperbola."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Kepler's first law states that **planets orbit the Sun in ellipses** with the Sun at one focus — the eccentricity of Earth's orbit is a gentle 0.017, nearly circular, while comets can exceed 0.9. Whispering galleries (like St Paul's dome) use the ellipse's two-focus reflection so a whisper at one focus is heard clearly at the other."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Earth's orbit has eccentricity 0.017, so it is very nearly a circle.",
+      "answer": true,
+      "why": "An eccentricity close to 0 means c is tiny compared with a: the two foci almost sit on top of each other, and the ellipse is nearly round.",
+      "explain": "The closer e is to 0, the rounder the ellipse; the closer to 1, the more stretched."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Hyperbolas appear in the cross-section of power-station **cooling towers** (a hyperboloid is strong and self-draining) and in the paths of non-returning comets. Old **LORAN** and modern multilateration navigation fix a position on hyperbolas of constant time-difference between signals — the 'difference of distances' definition made practical."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l6/cooling-tower-korba.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A huge concrete cooling tower at a thermal power plant in Korba, Chhattisgarh. Its sides curve inwards to a narrow waist and then flare out again at the top. Trees and a Hindi road sign are in front of it.",
+        "caption": "A cooling tower at a thermal power plant in Korba, Chhattisgarh: its curved sides narrow to a waist and flare out again.",
+        "credit": {
+          "title": "File:Cooling tower in CSEB west thermal power plant darri, Korba Chhattisgarh.jpg",
+          "author": "Mettle30",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooling_tower_in_CSEB_west_thermal_power_plant_darri,_Korba_Chhattisgarh.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the cooling tower. If you cut it straight down through the middle, which conic would its curved sides make?",
+      "options": [
+        "A circle",
+        "An ellipse",
+        "A hyperbola"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A level cut across the tower gives circles, but a cut straight down shows the sides curving in and out.",
+        "An ellipse is a closed curve. The tower's sides open outwards at both ends.",
+        null
+      ],
+      "explain": "Cooling towers are hyperboloids, so their cross-section is a **hyperbola**: the two sides pinch in to a waist and then spread out, like the two branches of a hyperbola."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Identify the conic from the algebra:\n\n- Both squared terms **added**, unequal denominators → *ellipse*.\n- Both squared terms added, **equal** denominators → *circle*.\n- One term **subtracted** → *hyperbola*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Name the conic",
+      "instructions": "Look at the signs and the denominators, then sort each equation.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "circle",
+            "label": "Circle"
+          },
+          {
+            "id": "ellipse",
+            "label": "Ellipse"
+          },
+          {
+            "id": "hyperbola",
+            "label": "Hyperbola"
+          }
+        ],
+        "items": [
+          {
+            "text": "x²/16 + y²/16 = 1",
+            "group": "circle"
+          },
+          {
+            "text": "x² + y² = 49",
+            "group": "circle"
+          },
+          {
+            "text": "x²/9 + y²/4 = 1",
+            "group": "ellipse"
+          },
+          {
+            "text": "x²/4 + y²/36 = 1",
+            "group": "ellipse"
+          },
+          {
+            "text": "x²/9 − y²/4 = 1",
+            "group": "hyperbola"
+          },
+          {
+            "text": "y²/25 − x²/16 = 1",
+            "group": "hyperbola"
+          },
+          {
+            "text": "x² − y² = 1",
+            "group": "hyperbola"
+          }
+        ]
+      },
+      "explain": "**Added, equal denominators**: circle (x² + y² = 49 has 1 under both). **Added, unequal**: ellipse. **One term subtracted**: hyperbola, whichever term comes first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "For an ellipse the larger denominator sits under the *major* axis variable, so it tells you the orientation. The most common error is using *c² = a² + b²* for the ellipse: remember it is **minus** for the ellipse (foci inside) and **plus** for the hyperbola (foci outside the vertices). Always keep *e = c/a* — never *a/c*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Along which axis is the major axis of the ellipse **x²/16 + y²/49 = 1**?",
+      "options": [
+        "The x-axis, because x comes first",
+        "The y-axis, because 49 is the larger denominator",
+        "Neither: it is a circle"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The order of the terms does not matter. Look for the larger denominator.",
+        null,
+        "The denominators 16 and 49 are unequal, so it is an ellipse, not a circle."
+      ],
+      "explain": "The larger denominator, 49, sits under y², so the major axis is the **y-axis**: a = 7 along y, and b = 4 along x."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Check e against 1",
+      "body": "After working out e = c/a, sanity-check it. An ellipse must give **e < 1** and a hyperbola **e > 1**. If your ellipse comes out above 1, you probably used a/c or added in c²."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: what conic is **4x² + 25y² = 100**, and what is c?",
+      "options": [
+        "Ellipse, c = √21",
+        "Hyperbola, c = √29",
+        "Ellipse, c = √29",
+        "Circle, c = 0"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Both squared terms are added, so it is not a hyperbola.",
+        "It is an ellipse, so c² = a² − b², not a² + b².",
+        "After dividing by 100 the denominators are 25 and 4, which are unequal."
+      ],
+      "explain": "Divide by 100: x²/25 + y²/4 = 1. Added with unequal denominators, so an **ellipse**; c² = 25 − 4 = 21, so **c = √21**."
+    }
+  ]
+}

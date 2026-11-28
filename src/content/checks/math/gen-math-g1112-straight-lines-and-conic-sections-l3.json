@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Given two lines of slopes *m₁* and *m₂*, the **angle θ between them** satisfies\n\n`tan θ = |(m₁ − m₂)/(1 + m₁·m₂)|`\n\nThe absolute value returns the *acute* angle. Two special cases fall straight out:\n\n- **Parallel:** *m₁ = m₂*, so the numerator is 0 → θ = 0°.\n- **Perpendicular:** *1 + m₁·m₂ = 0*, i.e. *m₁·m₂ = −1* → tan θ undefined → θ = 90°."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Two lines have slopes **3** and **1/2**. What is the acute angle between them?",
+      "options": [
+        "90°",
+        "45°",
+        "60°",
+        "0°"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "90° needs m₁·m₂ = −1. Here 3 × 1/2 = 3/2, so the lines are not perpendicular.",
+        null,
+        "Work out tan θ first: |(3 − 1/2)/(1 + 3/2)|, then ask which angle has that tangent.",
+        "0° would need equal slopes. 3 and 1/2 are different."
+      ],
+      "explain": "tan θ = |(3 − 1/2)/(1 + 3 · 1/2)| = |(5/2)/(5/2)| = 1, and tan 45° = 1, so θ = **45°**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Lines with slopes 4 and −1/4 meet at a right angle.",
+      "answer": true,
+      "why": "4 × (−1/4) = −1, so 1 + m₁·m₂ = 0. The bottom of the tan θ fraction is zero, which means θ = 90°.",
+      "explain": "A product of slopes equal to −1 is the perpendicular case."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Top zero, bottom zero",
+      "body": "In tan θ = |(m₁ − m₂)/(1 + m₁·m₂)|: if the **top** is zero, the slopes are equal and the lines are **parallel** (0°). If the **bottom** is zero, the lines are **perpendicular** (90°)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **perpendicular distance** from a point *(x₀, y₀)* to the line *ax + by + c = 0* is\n\n`d = |a·x₀ + b·y₀ + c| / √(a² + b²)`\n\nThis is the *shortest* distance — measured along the perpendicular from the point to the line."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l3/distance-point-line.png",
+        "width": 960,
+        "height": 831,
+        "alt": "A point A above a slanted line labelled (d). A solid line drops from A to the point A_h on the line, meeting it at a right angle marked with a small square. Dashed lines run from A to two other points on the line, M₁ and M₂.",
+        "caption": "From A, the perpendicular to the line (solid) is shorter than any slanted path, like the dashed ones to M₁ and M₂.",
+        "credit": {
+          "title": "File:DistancePointDroite.svg",
+          "author": "HB",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DistancePointDroite.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Which path is the distance from point A to the line?",
+      "options": [
+        "A to M₂, the longest dashed line",
+        "A to M₁, the nearer dashed line",
+        "A to A_h, the line that meets it at a right angle"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is one of the longer, slanted paths. The distance to a line is its shortest path.",
+        "A to M₁ is shorter than A to M₂, but it still meets the line at a slant, so it is longer than the perpendicular.",
+        null
+      ],
+      "explain": "The distance from a point to a line is the **shortest** path, and that is always the **perpendicular**, A to A_h. Every slanted path is the long side of a right-angled triangle, so it is longer."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "iATjsfAX8yc",
+        "duration": 332,
+        "title": "Distance between a point and a line | Analytic geometry | Geometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "iATjsfAX8yc",
+          "title": "Distance between a point and a line | Analytic geometry | Geometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "why the distance from a point to a line is measured along the perpendicular, and how it is worked out with coordinates."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Like the video, measure from a point to a line: how far is the origin (0, 0) from the line **5x + 12y − 26 = 0**?",
+      "options": [
+        "26",
+        "2",
+        "26/17"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "26 is only the top, |a·x₀ + b·y₀ + c|. Divide by √(a² + b²).",
+        null,
+        "17 is 5 + 12. Underneath goes √(5² + 12²), not the plain sum."
+      ],
+      "explain": "d = |5·0 + 12·0 − 26| / √(25 + 144) = 26 / √169 = 26/13 = **2**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Mark the distance",
+      "instructions": "Work out the distance from the point (2, 1) to the line 3x − 4y + 8 = 0, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 5,
+        "divisions": 10,
+        "target": 4,
+        "format": "decimal"
+      },
+      "explain": "d = |3·2 − 4·1 + 8| / √(3² + 4²) = |6 − 4 + 8| / 5 = 10/5 = **2**. Forgetting to divide by √(a² + b²) = 5 would give 10, far off this line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Angle between a line of slope 1 and a line of slope 0.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Slopes m₁ = 1 and m₂ = 0. What's the next step?",
+      "options": [
+        "θ = 1 − 0 = 1°",
+        "tan θ = (1 + 0)/(1 − 0)",
+        "tan θ = |(1 − 0)/(1 + 1·0)|"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Subtracting the slopes does not give an angle. Put them into the tan θ formula.",
+        "The plus and minus are swapped. The difference of the slopes goes on top.",
+        null
+      ],
+      "reveal": "`tan θ = |(1 − 0)/(1 + 1·0)| = |1/1| = 1` → *θ = 45°*.",
+      "explain": "Difference of slopes on top, 1 plus their product underneath: tan θ = 1, so θ = **45°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Distance from (1, 2) to the line 4x − 3y + 1 = 0.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Point (1, 2), line 4x − 3y + 1 = 0. What's the next step?",
+      "options": [
+        "d = (4(1) − 3(2))/5",
+        "d = |4 − 3 + 1|/(4 + 3)",
+        "d = |4(1) − 3(2) + 1| / √(4² + (−3)²)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The + 1 has been dropped and so have the absolute-value bars. Put the whole point into the whole left-hand side.",
+        "That forgets to multiply by the point's coordinates, and adds a and b instead of using √(a² + b²).",
+        null
+      ],
+      "reveal": "`d = |4(1) − 3(2) + 1| / √(4² + (−3)²) = |4 − 6 + 1| / √25 = |−1|/5 = 0.2`.",
+      "explain": "Substitute x₀ = 1, y₀ = 2 into 4x − 3y + 1, take the size, and divide by √(16 + 9) = 5: d = 1/5 = **0.2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The point lies just 0.2 units from the line. Always substitute the point into the *left-hand side* with the equation set equal to zero, and keep the absolute value bars."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "The distance from (3, −1) to the line 6x + 8y − 5 = 0 is ___ units.",
+      "accepted": [
+        "0.5",
+        "1/2"
+      ],
+      "explain": "d = |6·3 + 8·(−1) − 5| / √(36 + 64) = |18 − 8 − 5| / 10 = 5/10 = **0.5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "When a mapping app finds the nearest point on a highway to reach you, it is computing a perpendicular distance — the shortest walk from your pin to the road line. Urban planners measure the angle at which two avenues intersect to design sightlines and traffic islands; a 90° crossing is safest, and the tangent formula quantifies awkward acute crossings."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A planner in Chandigarh wants a new road to cross an avenue at exactly **90°**. The avenue has slope **2/3**. What slope must the new road have?",
+      "options": [
+        "3/2",
+        "−3/2",
+        "−2/3",
+        "2/3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Flipping is half the job: (2/3) × (3/2) = 1, not −1. Change the sign too.",
+        null,
+        "Changing only the sign gives (2/3) × (−2/3) = −4/9, not −1. Flip the fraction too.",
+        "Equal slopes make parallel roads that never cross."
+      ],
+      "explain": "Perpendicular slopes multiply to −1: (2/3) × m = −1, so m = **−3/2**, the negative reciprocal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "In physics, the perpendicular distance from the line of action of a force to a pivot is the *moment arm* that determines torque — the very same formula, reused."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l3/torque-moment-arm.png",
+        "width": 960,
+        "height": 867,
+        "alt": "A grey bar pivoting about an axis at the top left. A force arrow F points straight up at the bar's far end, along a dashed vertical line of action. An arrow labelled moment arm runs from the axis straight across to the line of action, meeting it at a right angle.",
+        "caption": "The moment arm is the perpendicular distance from the pivot (axis) to the force's line of action.",
+        "credit": {
+          "title": "File:Torque lever arm w point of application and line of action.svg",
+          "author": "Guy vandegrift",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torque_lever_arm_w_point_of_application_and_line_of_action.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. Why is the moment arm drawn straight across from the axis, at right angles to the line of action, rather than along the bar?",
+      "options": [
+        "Because the moment arm is the perpendicular distance from the pivot to the line of action",
+        "Because the bar is always horizontal",
+        "Because the force always acts at the axis"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "In the picture the bar is slanted, yet the moment arm is still drawn at right angles to the line of action.",
+        "The force acts at the far end of the bar, not at the axis."
+      ],
+      "explain": "The moment arm is a **perpendicular distance**, from the pivot to the line of the force: the same shortest-path idea as the distance from a point to a line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "For two parallel lines in matched form *ax + by + c₁ = 0* and *ax + by + c₂ = 0*, the distance between them is\n\n`d = |c₁ − c₂| / √(a² + b²)`\n\nMake the *a* and *b* coefficients identical first, otherwise the formula fails."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "How far apart are the parallel lines **3x + 4y − 7 = 0** and **6x + 8y + 6 = 0**?",
+      "options": [
+        "13/5",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That uses c₂ = 6 without matching the coefficients first. Halve the second equation to 3x + 4y + 3 = 0.",
+        "Check the top: once both read 3x + 4y + …, it is |−7 − 3| = 10, not 5.",
+        null
+      ],
+      "explain": "Divide the second equation by 2: 3x + 4y + 3 = 0. Now d = |−7 − 3| / √(9 + 16) = 10/5 = **2**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Match before you measure",
+      "body": "Before using |c₁ − c₂| / √(a² + b²), check that the x and y numbers are the same in both equations. 2x + y + 1 = 0 and 4x + 2y + 9 = 0 are parallel, but first halve the second one: 2x + y + 4.5 = 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "To test parallelism of *a₁x + b₁y + c₁ = 0* and *a₂x + b₂y + c₂ = 0*, check `a₁/a₂ = b₁/b₂` (equal slopes). For perpendicularity, check `a₁a₂ + b₁b₂ = 0`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Parallel, perpendicular or neither?",
+      "instructions": "Test each pair of lines with a₁/a₂ = b₁/b₂ (parallel) or a₁a₂ + b₁b₂ = 0 (perpendicular).",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "par",
+            "label": "Parallel"
+          },
+          {
+            "id": "perp",
+            "label": "Perpendicular"
+          },
+          {
+            "id": "none",
+            "label": "Neither"
+          }
+        ],
+        "items": [
+          {
+            "text": "2x + 3y = 5 and 4x + 6y = 1",
+            "group": "par"
+          },
+          {
+            "text": "5x − y = 1 and 10x − 2y = 9",
+            "group": "par"
+          },
+          {
+            "text": "x − 2y = 3 and 2x + y = 7",
+            "group": "perp"
+          },
+          {
+            "text": "3x + y = 2 and x − 3y = 4",
+            "group": "perp"
+          },
+          {
+            "text": "x + y = 4 and 2x + y = 1",
+            "group": "none"
+          },
+          {
+            "text": "4x + y = 0 and x + 4y = 2",
+            "group": "none"
+          }
+        ]
+      },
+      "explain": "**Parallel**: 2/4 = 3/6 and 5/10 = −1/−2. **Perpendicular**: 1·2 + (−2)·1 = 0 and 3·1 + 1·(−3) = 0. **Neither**: 1/2 ≠ 1/1 and 1·2 + 1·1 = 3; 4/1 ≠ 1/4 and 4·1 + 1·4 = 8."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The lines 2x − 5y + 1 = 0 and 5x + 2y − 3 = 0 are perpendicular.",
+      "answer": true,
+      "why": "a₁a₂ + b₁b₂ = 2·5 + (−5)·2 = 10 − 10 = 0, which is the perpendicular test.",
+      "explain": "For general-form lines, a₁a₂ + b₁b₂ = 0 means perpendicular, with no need to work out the slopes."
+    }
+  ]
+}

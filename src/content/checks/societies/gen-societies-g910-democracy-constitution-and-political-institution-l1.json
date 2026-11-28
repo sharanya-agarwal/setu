@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The word **democracy** comes from the Greek *demos* (people) and *kratos* (rule). Abraham Lincoln's famous phrase — government *of* the people, *by* the people, *for* the people — is memorable, but it is not a test you can apply to a real country. Boards expect you to use a **four-part definition**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "0fivQUlC7-8",
+        "title": "What did democracy really mean in Athens? - Melissa Schwartzberg",
+        "channel": "TED-Ed",
+        "duration": 291,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "0fivQUlC7-8",
+          "title": "What did democracy really mean in Athens? - Melissa Schwartzberg",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "where the word democracy was born, and how Athens picked most of its officials by lottery instead of by election."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video goes back to ancient Athens, where the word was made. In *demo-kratos*, what does **kratos** mean?",
+      "options": [
+        "People",
+        "Rule",
+        "Vote",
+        "City"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Demos* is the people. *Kratos* is the other half of the word.",
+        null,
+        "Voting is how many democracies choose rulers, but it is not what the Greek word means.",
+        "A Greek city was a *polis*. *Kratos* is about power."
+      ],
+      "explain": "*Demos* = people and *kratos* = **rule**, so democracy means *rule by the people*. A nice phrase, but not yet a test you can apply to a real country, which is why the next card gives four."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A democracy is a form of government in which:\n- **Rulers are elected by the people.** The final decision-making power must rest with people the citizens actually chose, not with hereditary monarchs, generals or a party committee.\n- **Elections offer a real choice and a fair chance.** More than one party or candidate must be genuinely allowed to contest, campaign and win. An election with a pre-decided result is a ritual, not a democracy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the country of Varunia, citizens elect a parliament, but a council of army generals can cancel any law it passes. Which test does Varunia fail first?",
+      "options": [
+        "Rulers are elected by the people",
+        "Elections offer a real choice and a fair chance",
+        "One person, one vote, one value"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The election itself may be fair. The problem is what happens after it: who has the final say?",
+        "Every vote may count equally. The problem is that the people elected are not the ones in charge."
+      ],
+      "explain": "The final decision-making power sits with generals nobody elected, so **test 1** fails. Holding an election is not enough if the winners can be overruled."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **One person, one vote, one value.** Every adult citizen has one vote, and every vote carries equal weight — no extra weight for wealth, caste, race, gender or education.\n- **Rule of law and respect for rights.** The elected government must itself obey the constitution, respect citizens' fundamental rights, and accept limits set by courts and by law."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Four questions, four tests",
+      "body": "Ask four short questions about any country: **Who rules?** (elected) **What choice?** (real and fair) **Whose vote?** (everyone's, equal) **What limits?** (law and rights). One *no* is enough to fail."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In a country where university graduates get two votes and everyone else gets one, the third test still holds.",
+      "answer": false,
+      "why": "One person, one vote, one value means every vote carries equal weight, with no extra weight for education. Two votes for graduates breaks test 3.",
+      "explain": "Equal value matters as much as having a vote at all. Extra weight for wealth, caste, gender or education fails the test."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "All four must hold. Failing any one is enough to make a country non-democratic, however impressive the other three look.\n*Board note:* CBSE Class 9 Political Science treats these as the definition of democracy; Cambridge IGCSE and IB MYP usually frame the same content under the key concepts of **legitimacy**, **authority** and **governance**, and expect you to argue rather than list."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l1/queue-1952.jpg",
+        "width": 887,
+        "height": 604,
+        "alt": "A black-and-white photo of men in shawls and caps standing and sitting in a line outside a building at night, many holding papers.",
+        "caption": "Voters queue outside a polling station near the Jama Masjid in Delhi on 14 January 1952, during India's first general election.",
+        "credit": {
+          "title": "File:A large queue of Muslim voters at a polling station near Jama Masjid, Delhi on 14 January 1952.jpg",
+          "author": "Photo Division, Ministry of Information & Broadcasting, Government of India",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_large_queue_of_Muslim_voters_at_a_polling_station_near_Jama_Masjid%2C_Delhi_on_14_January_1952.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: rich and poor, young and old wait in the same queue, and each gets one vote. Which test is this about?",
+      "options": [
+        "Rule of law and respect for rights",
+        "Rulers are elected by the people",
+        "One person, one vote, one value",
+        "Elections offer a real choice"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Rule of law is about the government obeying the constitution and the courts, not about how votes are counted.",
+        "Elections are part of the story, but the picture is about every voter getting the same single vote.",
+        null,
+        "Choice is about how many parties may stand. The queue shows equal voters, not the candidates."
+      ],
+      "explain": "Every adult in that queue has **one vote of equal value**. In 1952 that included millions of poor and unlettered citizens, which many people abroad thought India could never manage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Case 1 — Pakistan, 2002.** General Pervez Musharraf, who had taken power in a military coup, held a referendum and then elections. But he had already declared himself President, and a legal order allowed him to dismiss the elected national and state assemblies. *Verdict:* not a democracy — final decision-making power did not rest with elected representatives (test 1 fails)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Pakistan held elections in 2002. Why does it still fail the first test?",
+      "options": [
+        "Too few people turned out to vote",
+        "An unelected President could dismiss the elected assemblies",
+        "Women were not allowed to vote",
+        "There were no elections at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The case says nothing about turnout. Look at who held the final power.",
+        null,
+        "The case is not about who could vote. It is about who could overrule the people they elected.",
+        "There were elections, which is exactly why the case is a good trap."
+      ],
+      "explain": "Musharraf had taken power in a coup and could **dismiss the elected assemblies**, so final power did not rest with elected representatives. Elections happened; democracy did not."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Case 2 — China's National People's Congress.** Elections are held, but every candidate must be approved by the Chinese Communist Party or its allies. Voters may choose between candidates, but not between political alternatives. *Verdict:* not a democracy — no genuine choice or fair chance (test 2 fails)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Case 3 — Mexico, 1930-2000.** Elections were held every six years and were never cancelled, but the PRI won every single one. Government employees had to attend PRI meetings, teachers pressured parents, and polling booths were sometimes shifted at the last minute. *Verdict:* not a democracy — the elections existed but were not free and fair (test 2 fails).\n**Method to copy in exams:** name the feature → give the specific evidence → state the verdict. Never write only \"they had elections, so it is a democracy.\""
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Elections are not the finish line",
+      "body": "Pakistan, China and Mexico all *held elections*. Each still failed. In an answer, never stop at \"they vote\". Ask: did the winners really rule, and could the other side really win?"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Which test fails?",
+      "instructions": "Six made-up countries. Tap each one into the test it fails, or into \"passes all four\".",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "t1",
+            "label": "Fails test 1: real power is not with elected rulers"
+          },
+          {
+            "id": "t2",
+            "label": "Fails test 2: no real choice or fair chance"
+          },
+          {
+            "id": "ok",
+            "label": "Passes all four tests"
+          }
+        ],
+        "items": [
+          {
+            "text": "A king appoints the prime minister; the elected parliament can only give advice.",
+            "group": "t1"
+          },
+          {
+            "text": "The army chief can sack the elected government whenever he likes.",
+            "group": "t1"
+          },
+          {
+            "text": "Only candidates approved by the ruling party may stand.",
+            "group": "t2"
+          },
+          {
+            "text": "Opposition leaders are jailed a month before polling day.",
+            "group": "t2"
+          },
+          {
+            "text": "Several parties campaign freely, every adult votes once, and a defeated government hands over power.",
+            "group": "ok"
+          },
+          {
+            "text": "Courts strike down a law from the elected parliament because it breaks the constitution.",
+            "group": "ok"
+          }
+        ]
+      },
+      "explain": "A king or army chief above the elected rulers breaks **test 1**. Approved-only candidates or jailed opponents break **test 2**, like China and Mexico. A court striking down a law is not a failure: it is **test 4**, the rule of law, working."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the three moves of a good case-study answer in order.",
+      "items": [
+        "Name the feature being tested",
+        "Give the specific evidence",
+        "State the verdict"
+      ],
+      "explain": "Feature → evidence → verdict. For Mexico: *free and fair elections* → *the PRI won every one, teachers pressured parents, booths moved* → *not a democracy*."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "In India's 2024 election, about **968 million** people were registered and about **642 million** voted. Roughly what share voted?",
+      "options": [
+        "About 45%",
+        "About 66%",
+        "About 90%"
+      ],
+      "answer": 1,
+      "reveal": "642 ÷ 968 × 100 ≈ **66%**: about two out of every three registered voters.",
+      "explain": "642 is a bit less than 2/3 of 968, so about 66%. The next cards show the formula."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "In India's 2024 general election roughly **968 million** citizens were registered to vote and about **642 million** actually voted — the largest single democratic exercise in human history, run across more than a million polling stations, with a rule that no voter should have to travel more than 2 km to reach one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Turnout is a number you can compute and interpret:\n- Turnout % = (votes cast ÷ registered electors) × 100 = 642 ÷ 968 × 100 ≈ **66%**.\n- In India, turnout among poor and rural voters is generally **higher** than among the rich and urban — the opposite of the United States and much of Europe. This is strong evidence that ordinary Indians see the vote as a real instrument of power."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l1/ink-mark-1952.jpg",
+        "width": 743,
+        "height": 721,
+        "alt": "A black-and-white photo of a woman in a white sari, holding a small child, stretching out her hand while a polling officer marks her finger.",
+        "caption": "A polling officer marks a voter's finger with ink that cannot be washed off before she votes in Delhi, January 1952. Indian voters still get this mark today.",
+        "credit": {
+          "title": "File:A Polling Officer affixes indelible ink mark on the fore-finger of a voter before allowing her to cast the vote at a polling station in Delhi on 14 January 1952.jpg",
+          "author": "Photo Division, Ministry of Information & Broadcasting, Government of India",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Polling_Officer_affixes_indelible_ink_mark_on_the_fore-finger_of_a_voter_before_allowing_her_to_cast_the_vote_at_a_polling_station_in_Delhi_on_14_January_1952.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the officer marks the voter's finger before she votes. What is the ink for?",
+      "options": [
+        "To count the turnout at the end of the day",
+        "So that nobody can vote a second time",
+        "To show which party she voted for"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Turnout is counted from the votes cast, not from fingers.",
+        null,
+        "The vote is secret. The mark is the same for everyone, whoever they choose."
+      ],
+      "explain": "The mark stops anyone voting twice, which protects **one person, one vote**. With 642 million voters, a simple mark that lasts for days is a clever safeguard."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Place the turnout",
+      "instructions": "Rampur village has 800 registered voters, and 600 of them vote. Work out the turnout, then put the marker on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 100,
+        "divisions": 20,
+        "target": 15,
+        "labelEvery": 4
+      },
+      "explain": "Turnout = 600 ÷ 800 × 100 = **75%**. Divide by the *registered* voters (800), not by the number who voted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "But high turnout alone does not prove democracy: some authoritarian states report turnout above 95% precisely because voting is compulsory and the outcome is fixed. Always read a turnout figure alongside the four tests."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A country that reports 98% turnout must be a strong democracy.",
+      "answer": false,
+      "why": "Some authoritarian states report turnout above 95% because voting is compulsory and the result is fixed. Turnout has to be read alongside the four tests.",
+      "explain": "A turnout number tells you how many voted, not whether their votes could change anything."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Valid arguments for democracy:**\n- It is **accountable and responsive** — rulers must face voters again.\n- It improves the **quality of decisions** through discussion and consultation.\n- It provides a **peaceful, legitimate method of settling conflict** in diverse societies.\n- It enhances the **dignity of the citizen** by treating everyone as a political equal.\n- Evidence: famines and mass starvation are far rarer in democracies, because a free press and elections force governments to respond."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "After a cyclone hits Odisha, newspapers report villages without food. Within days the government rushes supplies, because MPs know voters will judge them. Which argument for democracy does this show?",
+      "options": [
+        "It is accountable and responsive",
+        "It removes all inequality",
+        "It makes decisions faster",
+        "It keeps the same leaders for longer"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is one of the myths: democracy does not remove all inequality.",
+        "Democratic decisions are often slower, because many people are consulted.",
+        "Democracy does the opposite: leaders keep changing."
+      ],
+      "explain": "A free press reported the problem and rulers who must face voters again acted on it: **accountable and responsive**. It is the same reason famines are far rarer in democracies."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Valid criticisms:** decision-making is slower because many people must be consulted; leaders keep changing, which can reduce continuity; electoral competition can encourage corruption and populism; and democracy guarantees only *political* equality, not economic equality — inequality of income can persist and even grow.\n**Myths to reject:** \"democracies are always economically slower\" (evidence is mixed) and \"democracy removes all inequality\" (it does not)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these is a **valid criticism** of democracy, not a myth?",
+      "options": [
+        "Democracies are always economically slower",
+        "Democracy removes all inequality, so it changes nothing",
+        "Decisions can be slow because many people must be consulted"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "\"Always\" is the giveaway: the evidence on growth is mixed, so this is a myth.",
+        "Democracy gives political equality but does not remove economic inequality, so the first half is false.",
+        null
+      ],
+      "explain": "Slower decisions are a real cost of consultation. The other two are myths: growth evidence is mixed, and democracy guarantees only *political* equality."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "*Exam tip:* when a question says \"Democracy is better than any other form of government. Justify\", give **three developed reasons with an example each**, then a one-line concession — a balanced answer scores above a one-sided list in every board."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "The 3 + 1 answer",
+      "body": "For \"Justify\" questions: **3** reasons, each with an example (Odisha cyclone relief, a peaceful change of government, equal votes), then **1** honest line of concession, such as \"decisions can be slower\". Balanced beats one-sided."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Country Z holds elections every five years with three parties. The ruling party always wins because opposition rallies are banned. A student writes \"It holds elections, so it is a democracy.\" What is the best correction?",
+      "options": [
+        "Correct: regular elections prove democracy",
+        "Not a democracy: banned rallies mean no fair chance, so test 2 fails",
+        "Not a democracy: there are too few parties",
+        "Correct, as long as turnout is high"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Mexico held elections every six years too. Elections must also be free and fair.",
+        null,
+        "Three parties could be plenty. The problem is that only one of them is allowed to campaign properly.",
+        "High turnout alone never proves democracy."
+      ],
+      "explain": "Feature (a fair chance to win) → evidence (opposition rallies banned) → verdict (**not a democracy**). That is the method, and it never stops at \"they had elections\"."
+    }
+  ]
+}

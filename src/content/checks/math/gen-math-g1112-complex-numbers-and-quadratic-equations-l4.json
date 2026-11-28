@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For any positive real k,\n- `√-k = i√k`.\n\nSo √-9 = i√9 = 3i and √-5 = i√5. Every negative real number now has square roots, and they come in a ± pair: the solutions of z² = -k are z = ±i√k."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Simplify √-36 = ___ i",
+      "accepted": [
+        "6",
+        "6i"
+      ],
+      "explain": "√-36 = i√36 = **6i**. Take the root of the positive number 36, then attach i."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Solve **z² = -7**.",
+      "options": [
+        "z = ±√7",
+        "z = i√7 only",
+        "z = ±i√7",
+        "z = -7i"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "(√7)² = +7, not -7. A real number squared is never negative.",
+        "Square roots come in a ± pair: (-i√7)² = i² × 7 = -7 as well.",
+        null,
+        "(-7i)² = 49i² = -49, not -7."
+      ],
+      "explain": "z = ±i√7. Check: (i√7)² = i² × 7 = -7, and (-i√7)² = -7 too."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Simplify **√-50**.",
+      "options": [
+        "-5√2",
+        "5i√2",
+        "25i",
+        "5√2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The minus sign becomes i, not a minus sign in front: √-50 = i√50.",
+        null,
+        "√50 is not 25: 50 = 25 × 2, so √50 = 5√2.",
+        "That lost the i. √-50 is not a real number."
+      ],
+      "explain": "√-50 = i√50 = i√(25 × 2) = **5i√2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Crucial restriction:** the familiar identity √a·√b = √(ab) is valid **only when a and b are not both negative**. You must convert each negative root to `i` form *before* multiplying, otherwise you get a sign error."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "√-3 · √12 = √-36 = 6i is correct, because only one of the two numbers is negative.",
+      "answer": true,
+      "why": "Convert to check: √-3 · √12 = i√3 · √12 = i√36 = 6i, and √-36 = 6i too. The rule only breaks when **both** numbers are negative.",
+      "explain": "√a·√b = √(ab) is safe unless a and b are both negative. Converting to i first is always safe."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "s03qez-6JMA",
+        "duration": 244,
+        "title": "Imaginary roots of negative numbers | Imaginary and complex numbers | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "s03qez-6JMA",
+          "title": "Imaginary roots of negative numbers | Imaginary and complex numbers | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how Sal simplifies the square root of -52 to 2i√13, and his warning about when √a·√b = √(ab) may NOT be used."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, √-52 becomes 2i√13. Using the same method, what is **√-12**?",
+      "options": [
+        "-2√3",
+        "2i√3",
+        "2√3",
+        "4i√3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The negative sign inside the root becomes i, not a minus sign outside.",
+        null,
+        "That dropped the i: the square root of a negative is not real.",
+        "12 = 4 × 3, and √4 = 2, not 4."
+      ],
+      "explain": "√-12 = i√12 = i√(4 × 3) = **2i√3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Complex numbers also have square roots. To find √(3 + 4i), set (x + yi)² = 3 + 4i with x, y real:\n- Expand: x² - y² + 2xyi = 3 + 4i.\n- Compare real and imaginary parts: x² - y² = 3 and 2xy = 4."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We need x² - y² = 3 and 2xy = 4. What's a quick next step?",
+      "options": [
+        "Use moduli: |(x+yi)²| = |3 + 4i|, so x² + y² = 5",
+        "Guess x = 3 and y = 0",
+        "Add the right-hand sides: x² + y² = 3 + 4 = 7"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "y = 0 makes 2xy = 0, not 4. Guessing is slow; use a third equation.",
+        "3 and 4 are the real and imaginary parts, not a sum to add. Use the modulus √(3² + 4²)."
+      ],
+      "reveal": "- A quick route: |(x+yi)²| = |3 + 4i|, so x² + y² = √(9 + 16) = 5.",
+      "explain": "|(x + yi)²| = |x + yi|² = x² + y², and |3 + 4i| = √(9 + 16) = 5. So **x² + y² = 5**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now x² + y² = 5 and x² - y² = 3. What's the next step?",
+      "options": [
+        "Divide them: (x² + y²)/(x² - y²) = 5/3",
+        "Add them to get 2x² = 8, and subtract them to get 2y² = 2",
+        "Multiply them: x⁴ - y⁴ = 15"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That makes fourth powers, which is harder, not easier.",
+        "Dividing does not separate x from y.",
+        null
+      ],
+      "reveal": "- Combine x² + y² = 5 with x² - y² = 3: adding gives 2x² = 8 ⟹ x² = 4; subtracting gives 2y² = 2 ⟹ y² = 1.",
+      "explain": "Adding: 2x² = 8, so **x² = 4**. Subtracting: 2y² = 2, so **y² = 1**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- Since 2xy = 4 > 0, x and y have the same sign: (x, y) = (2, 1) or (-2, -1).\n\nSo **√(3 + 4i) = ±(2 + i)**. Every non-zero complex number has exactly two square roots, negatives of each other."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which of these is a square root of **5 - 12i**?",
+      "options": [
+        "3 - 2i",
+        "3 + 2i",
+        "2 - 3i",
+        "-3 - 2i"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "(3 + 2i)² = 9 + 12i - 4 = 5 + 12i. The imaginary part has the wrong sign.",
+        "(2 - 3i)² = 4 - 12i - 9 = -5 - 12i. The real part comes out wrong.",
+        "(-3 - 2i)² = 9 + 12i - 4 = 5 + 12i. The imaginary part has the wrong sign."
+      ],
+      "explain": "(3 - 2i)² = 9 - 12i + 4i² = 9 - 12i - 4 = **5 - 12i**. Its other square root is -3 + 2i."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "√(-5 + 12i) = ±(x + yi) with x > 0. Find x. x = ___",
+      "accepted": [
+        "2"
+      ],
+      "explain": "x² - y² = -5 and x² + y² = |-5 + 12i| = √(25 + 144) = 13. Adding gives 2x² = 8, so x² = 4 and **x = 2** (then y = 3, since 2xy = 12 > 0)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Read the sign of 2xy",
+      "body": "The imaginary part tells you the signs. Positive: x and y have the **same** sign. Negative: **opposite** signs. So the roots of 3 + 4i are ±(2 + i), and the roots of 3 - 4i are ±(2 - i)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "The two square roots of any non-zero complex number add up to 0.",
+      "answer": true,
+      "why": "The two roots are negatives of each other, like 2 + i and -2 - i, so they always add up to 0.",
+      "explain": "Every non-zero complex number has exactly two square roots, w and -w."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Watch this carefully:\n- **Correct:** √-2 · √-3 = (i√2)(i√3) = i²√6 = **-√6**.\n- **Wrong:** √-2 · √-3 = √((-2)(-3)) = √6.\n\nThe difference is a whole sign. The moment you see a square root of a negative, rewrite it with `i` *first*, then do ordinary algebra. Never combine two negative radicands under one root."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Work out **√-5 · √-20**.",
+      "options": [
+        "10",
+        "10i",
+        "-10i",
+        "-10"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is the trap: √((-5)(-20)) = √100 = 10 joins two negatives under one root.",
+        "i × i = i², which is -1, a real number. No i is left.",
+        "i × i = i² = -1, so the answer is real.",
+        null
+      ],
+      "explain": "Convert first: (i√5)(i√20) = i²√100 = -1 × 10 = **-10**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Right or wrong?",
+      "instructions": "Check each line by rewriting every root of a negative with i first. Then sort it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "right",
+            "label": "Right"
+          },
+          {
+            "id": "wrong",
+            "label": "Wrong"
+          }
+        ],
+        "items": [
+          {
+            "text": "√-25 = 5i",
+            "group": "right"
+          },
+          {
+            "text": "√-3 · √-3 = -3",
+            "group": "right"
+          },
+          {
+            "text": "√-8 = 2i√2",
+            "group": "right"
+          },
+          {
+            "text": "√9 · √-4 = 6i",
+            "group": "right"
+          },
+          {
+            "text": "√-4 · √-9 = 6",
+            "group": "wrong"
+          },
+          {
+            "text": "√-16 = -4",
+            "group": "wrong"
+          },
+          {
+            "text": "(3i)² = 9",
+            "group": "wrong"
+          },
+          {
+            "text": "√-1 · √-4 = 2",
+            "group": "wrong"
+          }
+        ]
+      },
+      "explain": "√-4 · √-9 = (2i)(3i) = 6i² = -6, and √-1 · √-4 = i · 2i = -2: both lines joined two negatives under one root. √-16 = 4i, not -4, and (3i)² = 9i² = -9. √9 · √-4 = 3 × 2i = 6i is fine, because only one number is negative."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "√-2 · √-8 = √16 = 4.",
+      "answer": false,
+      "why": "Both numbers are negative, so they may not go under one root. Convert first: (i√2)(i√8) = i²√16 = -4.",
+      "explain": "The true answer is **-4**: a whole sign away from the trap answer 4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Square roots of negatives are not a curiosity invented for fun — they force their way in when you solve real equations. The instant you apply the quadratic formula to something like x² + 1 = 0 or x² - 6x + 13 = 0, a negative appears under the root sign. Rather than declaring 'no solution', complex numbers let us finish the calculation and read off genuine roots. That is exactly the bridge to the final lesson: the discriminant tells you when this happens, and complex square roots tell you what the roots are."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l4/ars-magna.jpg",
+        "width": 500,
+        "height": 761,
+        "alt": "The title page of a 16th-century Latin book, Artis Magnae by Hieronymus Cardanus, with an oval engraved portrait of a bearded man in a cap and a block of Latin text below.",
+        "caption": "Title page of Gerolamo Cardano's Ars Magna (1545), one of the first books to calculate with square roots of negative numbers.",
+        "credit": {
+          "title": "File:ArsMagna.jpg",
+          "author": "JCSantos",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ArsMagna.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: in this book Cardano asked for two numbers that add to 10 and multiply to 40. That leads to x² - 10x + 40 = 0, with roots 5 ± √-15. Write √-15 using i.",
+      "options": [
+        "-√15",
+        "15i",
+        "√15",
+        "i√15"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The minus sign under the root becomes i, not a minus sign outside.",
+        "√-15 = i√15. The 15 stays under the root sign.",
+        "That loses the minus sign: √15 is real, √-15 is not.",
+        null
+      ],
+      "explain": "√-15 = **i√15**, so Cardano's roots are 5 + i√15 and 5 - i√15."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Check Cardano's roots multiply to 40: (5 + i√15)(5 - i√15) = 25 - (i√15)² = 25 + ___",
+      "accepted": [
+        "15"
+      ],
+      "explain": "(i√15)² = i² × 15 = -15, so 25 - (-15) = 25 + **15** = 40. The 'impossible' roots really do multiply to 40, as Cardano wanted."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Using the quadratic formula on x² + 2x + 10 = 0 puts a negative number under the root sign.",
+      "answer": true,
+      "why": "b² - 4ac = 2² - 4 × 1 × 10 = 4 - 40 = -36, which is negative. √-36 = 6i finishes the job: x = (-2 ± 6i)/2 = -1 ± 3i.",
+      "explain": "Whenever b² - 4ac is negative, square roots of negatives appear. The next lesson calls b² - 4ac the discriminant."
+    }
+  ]
+}

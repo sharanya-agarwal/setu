@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For a positive integer n,\n\n`(a + b)^n = nC0 a^n + nC1 a^(n-1) b + nC2 a^(n-2) b^2 + ... + nCn b^n`,\n\nwhich in sigma form is the sum of `nCr a^(n-r) b^r` for r = 0 to n. The coefficients `nC0, nC1, ..., nCn` are the **binomial coefficients**, and there are always `n + 1` terms."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "How many terms does the expansion of (p + q)^9 have?",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "18"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The terms run from r = 0 to r = 9. Counting from 0 gives one more than 9.",
+        null,
+        "Both end terms, p^9 and q^9, are included: r goes from 0 all the way to 9.",
+        "18 doubles n. There is one term for each value of r from 0 to 9."
+      ],
+      "explain": "r takes the values 0, 1, 2, …, 9: that is n + 1 = **10** terms."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "These coefficients are the rows of **Pascal's triangle**, where each entry is the sum of the two entries above it (that is Pascal's rule, `nCr + nC(r-1) = (n+1)Cr`):\n- 1\n- 1 1\n- 1 2 1\n- 1 3 3 1\n- 1 4 6 4 1\n\nNotice each row also reads the same forwards and backwards, because `nCr = nC(n-r)`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l5/yang-hui-triangle.png",
+        "width": 475,
+        "height": 753,
+        "alt": "A page from an old Chinese book: a triangle of circles joined by lines, with a 1 in the top circle and numbers written in Chinese rod numerals in the circles below, nine rows deep.",
+        "caption": "The same triangle printed in a Chinese mathematics book centuries before Pascal, with its numbers written as rod numerals.",
+        "credit": {
+          "title": "File:Yanghui triangle.PNG",
+          "author": "Yáng Huī (楊輝), ca. 1238–1298)",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yanghui_triangle.PNG"
+        }
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: every row starts and ends with 1, and each number inside is the sum of the two above it. The row after 1 4 6 4 1 is 1 5 ___ 10 5 1. Fill in the gap.",
+      "accepted": [
+        "10",
+        "ten"
+      ],
+      "explain": "Add neighbours in 1 4 6 4 1: 1+4 = 5, 4+6 = **10**, 6+4 = 10, 4+1 = 5. Row 5 is 1 5 10 10 5 1, and it reads the same both ways, as every row must."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "v9Evg2tBdRk",
+        "end": 480,
+        "duration": 500,
+        "title": "Pascal's triangle for binomial expansion | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "v9Evg2tBdRk",
+          "title": "Pascal's triangle for binomial expansion | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the triangle built row by row, then row 1 4 6 4 1 used to expand (a + b)^4, with the power of a falling as the power of b rises."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, (a + b)^4 is expanded with the row 1 4 6 4 1. What is the term with the coefficient **6**?",
+      "options": [
+        "6a^4",
+        "6a^2b^2",
+        "6a^3b",
+        "6ab^3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "a^4 is the first term, with coefficient 1. In every term the powers of a and b add up to 4.",
+        null,
+        "a^3b is the second term, with coefficient 4.",
+        "ab^3 is the fourth term, with coefficient 4."
+      ],
+      "explain": "The terms are a^4, 4a^3b, **6a^2b^2**, 4ab^3, b^4. The middle coefficient 6 = 4C2 goes with equal powers of a and b."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The see-saw of powers",
+      "body": "Picture a see-saw with n on it. As you move along the expansion, the power of a goes down by one and the power of b goes up by one, but they always add to n. For (a + b)^6 the third term has a^4 b^2, since 4 + 2 = 6."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Expand (x + 2)^4.* Row 4 of Pascal's triangle is 1, 4, 6, 4, 1, and here a = x, b = 2:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Expand (x + 2)^4 with the row 1, 4, 6, 4, 1. What's the next step?",
+      "options": [
+        "Write x^4 + 4x^3 + 6x^2 + 4x + 1",
+        "Pair each coefficient with a falling power of x and a rising power of 2",
+        "Write x^4 + 2^4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That leaves out the 2s. Every term has a power of b = 2 in it, from 2^0 up to 2^4.",
+        null,
+        "(x + 2)^4 is not x^4 + 2^4: the three middle terms are missing."
+      ],
+      "reveal": "`(x + 2)^4 = x^4 + 4x^3(2) + 6x^2(2^2) + 4x(2^3) + 2^4`",
+      "explain": "Coefficient × x to a falling power × 2 to a rising power, for every term."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now simplify x^4 + 4x^3(2) + 6x^2(2^2) + 4x(2^3) + 2^4. What's the next step?",
+      "options": [
+        "Work out each number: 4 × 2, 6 × 4, 4 × 8 and 2^4",
+        "Add all the coefficients: 1 + 4 + 6 + 4 + 1",
+        "Multiply 6 by 2 to get 12x^2"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Each term keeps its own power of x, so they can't be added together.",
+        "2^2 = 4, not 2, so the x^2 term is 6 × 4 = 24x^2."
+      ],
+      "reveal": "`= x^4 + 8x^3 + 24x^2 + 32x + 16`.",
+      "explain": "4 × 2 = 8, 6 × 4 = 24, 4 × 8 = 32 and 2^4 = 16, which gives **x^4 + 8x^3 + 24x^2 + 32x + 16**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Each power of the second term b climbs 0, 1, 2, 3, 4 while the power of a falls 4, 3, 2, 1, 0 - the two exponents always sum to n."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Expand (y + 3)^3 using the row 1, 3, 3, 1.",
+      "options": [
+        "y^3 + 3y^2 + 3y + 1",
+        "y^3 + 9y^2 + 27y + 27",
+        "y^3 + 27",
+        "y^3 + 9y^2 + 9y + 27"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is (y + 1)^3. The 3s must go in: 3^0, 3^1, 3^2, 3^3.",
+        null,
+        "The middle terms don't vanish: (y + 3)^3 has 4 terms.",
+        "The third term is 3 × y × 3^2 = 27y, not 9y. The power of 3 rises each time."
+      ],
+      "explain": "1·y^3 + 3·y^2·3 + 3·y·3^2 + 3^3 = **y^3 + 9y^2 + 27y + 27**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The **general term** - the (r+1)th term - of (a + b)^n is\n\n`T(r+1) = nCr a^(n-r) b^r`.\n\nThis single formula answers almost every binomial question:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Find the coefficient of x^3 in (x + 2)^5. The general term is 5Cr x^(5−r) 2^r. What's the next step?",
+      "options": [
+        "Set r = 3, because we want x^3",
+        "Set 5 − r = 3, so r = 2",
+        "Set r = 5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "r is the power of the 2, not of x. The power of x is 5 − r.",
+        null,
+        "r = 5 gives the last term, 2^5, which has no x at all."
+      ],
+      "reveal": "- **A specific coefficient:** set the power of the variable equal to the target power to find r, then evaluate `nCr` with the constants.",
+      "explain": "x carries the power 5 − r, so 5 − r = 3 gives r = 2. Then the coefficient is 5C2 × 2^2 = 10 × 4 = **40**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Place the coefficient",
+      "instructions": "Find the coefficient of x^2 in (x + 2)^4 (the expansion from the worked example), then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 40,
+        "divisions": 20,
+        "target": 12,
+        "format": "integer"
+      },
+      "explain": "4 − r = 2 gives r = 2, so the coefficient is 4C2 × 2^2 = 6 × 4 = **24**, matching 24x^2 in the worked example. A dot at 6 forgets the 2^2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Middle term:** if n is even there is one middle term, the `(n/2 + 1)`th; if n is odd there are two, the `((n+1)/2)`th and `((n+3)/2)`th.\n- **Term independent of x:** find r that makes the net power of x equal to 0, then evaluate that term.\n- **Sum of all coefficients:** substitute the variable = 1 into `(a + b)^n`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which term is the middle term of (x + 1)^8?",
+      "options": [
+        "The 4th",
+        "The 5th",
+        "The 4th and 5th",
+        "The 9th"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There are 9 terms, so the middle one has 4 terms on each side: that is the 5th.",
+        null,
+        "Two middle terms happen only when n is odd. Here n = 8 is even.",
+        "The 9th is the last term."
+      ],
+      "explain": "n = 8 is even, so there is one middle term, the (8/2 + 1)th = **5th**: 4 terms before it and 4 after."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Find the term independent of x in (x + 1/x)^4. ___",
+      "accepted": [
+        "6",
+        "six"
+      ],
+      "explain": "The general term is 4Cr x^(4−r) (1/x)^r = 4Cr x^(4−2r). Net power 0 means 4 − 2r = 0, so r = 2, and the term is 4C2 = **6**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Put 1 in for x",
+      "body": "Want the sum of all the coefficients? Don't expand at all. Every power of x becomes 1, so only the coefficients are left to add up. For (x + 2)^3: (1 + 2)^3 = 27, and indeed 1 + 6 + 12 + 8 = 27."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The coefficients of (x + 1)^7 add up to 2^7 = 128.",
+      "answer": true,
+      "why": "Put x = 1: (1 + 1)^7 = 2^7 = 128. That is also the sum of row 7 of Pascal's triangle.",
+      "explain": "Substituting x = 1 turns every term into just its coefficient, so the whole expansion becomes their sum."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The binomial expansion powers fast numerical estimates: `(1.02)^5 ≈ 1 + 5(0.02) + 10(0.02)^2 = 1.104` (to 3 d.p.), close to the true 1.1041. It also connects directly back to counting - the coefficients nCr are exactly the numbers of combinations from earlier lessons."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Estimate (1.01)^6 with the first three terms of the expansion.",
+      "options": [
+        "1.06",
+        "1.0615",
+        "1.6",
+        "1.0006"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That uses only the first two terms, 1 + 6(0.01). Add the third: 15(0.01)^2.",
+        null,
+        "6 × 0.01 is 0.06, not 0.6.",
+        "The second term, 6(0.01) = 0.06, is the biggest correction. Don't leave it out."
+      ],
+      "explain": "1 + 6(0.01) + 6C2(0.01)^2 = 1 + 0.06 + 15 × 0.0001 = **1.0615**. The later terms are tiny, which is why the estimate works."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "In statistics, the **binomial distribution** `nCr p^r (1-p)^(n-r)` uses these very terms to model the probability of r successes in n independent trials, which is why this chapter underpins later probability work."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l5/galton-board.png",
+        "width": 322,
+        "height": 520,
+        "alt": "A Galton board: red balls fall from a funnel through a triangle of pegs into a row of tubes. The middle tubes hold the most balls and the end tubes the fewest.",
+        "caption": "A Galton board: at every peg a ball bounces left or right, so the middle tubes fill up most, in the pattern of a row of Pascal's triangle.",
+        "credit": {
+          "title": "File:Galton board.png",
+          "author": "Svjo",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galton_board.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. Imagine a smaller board with only **4 rows** of pegs. A ball reaches the middle tube if it bounces right exactly 2 times out of 4. How many paths lead there?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "16"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "2 is how many right bounces there are. The question is which 2 of the 4 rows they happen at.",
+        "4 is the number of rows. Choose which 2 of the 4 rows give a right bounce.",
+        null,
+        "16 = 2^4 is every path through the board, to any tube."
+      ],
+      "explain": "Choosing the 2 rows where the ball goes right is 4C2 = **6**, the middle of row 1 4 6 4 1. The end tubes have just 1 path each, which is why they stay nearly empty."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: what is the coefficient of x^2 in (1 + 2x)^5?",
+      "options": [
+        "10",
+        "40",
+        "20",
+        "80"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "10 = 5C2 forgets that b = 2x, so the 2 is squared too.",
+        null,
+        "20 = 5C2 × 2 uses 2 instead of 2^2.",
+        "80 = 5C3 × 2^3 is the coefficient of x^3."
+      ],
+      "explain": "Here a = 1 and b = 2x, so the term with x^2 has r = 2: 5C2 × (2x)^2 = 10 × 4x^2 = **40x^2**."
+    }
+  ]
+}

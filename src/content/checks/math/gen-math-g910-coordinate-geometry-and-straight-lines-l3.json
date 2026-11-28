@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A point `P` divides the segment from `A(x1, y1)` to `B(x2, y2)` **internally** in the ratio `m : n` (with AP : PB = m : n) when\n\n`P = ( (m*x2 + n*x1)/(m + n),  (m*y2 + n*y1)/(m + n) )`.\n\nRead it as a *weighted average*: the endpoint that is nearer gets the larger weight. The weight `m` (measuring the part next to A) multiplies the **far** point B — a spot students must memorise."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Split a segment",
+      "instructions": "A segment AB is 10 units long and P splits it so that AP : PB = 2 : 3. Drag the sliders to try other ratios, then set it back to 2 : 3.",
+      "widget": {
+        "type": "ratio-bar",
+        "a": 2,
+        "b": 3,
+        "total": 10,
+        "labels": [
+          "AP",
+          "PB"
+        ]
+      },
+      "challenge": {
+        "scenario": "A straight fence runs 21 m from pole A to pole B. The gardener puts a gate at point P so that AP : PB = 3 : 4.",
+        "target": {
+          "a": 3,
+          "b": 4,
+          "total": 21
+        },
+        "ask": {
+          "prompt": "Set the ratio to 3 : 4 and the total to 21. How far is the gate from pole A?",
+          "answer": 9,
+          "unit": "m",
+          "reads": "share:a"
+        },
+        "hints": [
+          "Set the AP slider to 3, the PB slider to 4 and the Total to 21, then read the AP part.",
+          "3 + 4 = 7 equal parts, so each part is 21 ÷ 7 m. AP is 3 of those parts."
+        ],
+        "explain": "There are 3 + 4 = 7 equal parts, each 21 ÷ 7 = 3 m long. AP is 3 parts: 3 × 3 = **9 m**, and PB is 12 m. P is nearer to A.",
+        "hi": {
+          "scenario": "एक सीधी बाड़ खंभे A से खंभे B तक 21 m लंबी है। माली बिंदु P पर एक फाटक ऐसे लगाते हैं कि AP : PB = 3 : 4 हो।",
+          "prompt": "अनुपात 3 : 4 और कुल 21 रखिए। फाटक खंभे A से कितनी दूर है?",
+          "unit": "m",
+          "hints": [
+            "AP स्लाइडर को 3 पर, PB स्लाइडर को 4 पर और Total को 21 पर रखिए, फिर AP वाला हिस्सा पढ़िए।",
+            "3 + 4 = 7 बराबर हिस्से, तो हर हिस्सा 21 ÷ 7 m है। AP उनमें से 3 हिस्से है।"
+          ],
+          "explain": "कुल 3 + 4 = 7 बराबर हिस्से हैं, हर एक 21 ÷ 7 = 3 m लंबा। AP 3 हिस्से है: 3 × 3 = **9 m**, और PB 12 m है। P, A के ज़्यादा पास है।"
+        }
+      },
+      "question": {
+        "prompt": "With AP : PB = 2 : 3 on a 10-unit segment, which end is P nearer to, and how far is it from A?",
+        "options": [
+          "Nearer A, 4 units from A",
+          "Nearer B, 6 units from A",
+          "Exactly in the middle, 5 units from A"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "6 units is PB, the part next to B. AP is the smaller part, 2 boxes of 2 units.",
+          "The middle needs the ratio 1 : 1. With 2 : 3 the parts are unequal."
+        ],
+        "explain": "5 boxes share 10 units, so each box is 2 units: AP = 2 × 2 = **4** and PB = 6. P is nearer **A**, which is why A gets the larger weight (3) in the formula."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "P divides AB so that AP : PB = **2 : 3**. In the section formula, whose coordinates are multiplied by **2**?",
+      "options": [
+        "A's, because 2 belongs to AP",
+        "B's, the far point",
+        "Both A's and B's"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is the trap the lesson warns about. m sits next to A in the ratio, but it multiplies the FAR point, B.",
+        null,
+        "Each endpoint gets its own weight: one is multiplied by 2, the other by 3."
+      ],
+      "explain": "m = 2 multiplies **B's** coordinates and n = 3 multiplies A's. The nearer endpoint, A, ends up with the bigger weight."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Reach across",
+      "body": "Write A and B in a row with the ratio m : n under the gap. Each number **reaches across** to the far point: m multiplies B, n multiplies A. Add the two products, then divide by m + n."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Place the dividing point",
+      "instructions": "On a number line, A is at 0 and B is at 12. P divides AB so that AP : PB = 1 : 3. Work out where P is, then put the dot there.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 3
+      },
+      "explain": "P = (1 × 12 + 3 × 0)/(1 + 3) = 12/4 = **3**. Check: AP = 3 and PB = 9, and 3 : 9 = 1 : 3. A dot at 9 would swap the weights, putting m on A instead of B."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Midpoint** is the case `m = n = 1`:\n`M = ( (x1 + x2)/2,  (y1 + y2)/2 )` — just average each coordinate."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the midpoint of **(3, −2)** and **(9, 6)**. Its x-coordinate is ___",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Average the x's: (3 + 9)/2 = **6**. The y's give (−2 + 6)/2 = 2, so the midpoint is (6, 2)."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "Ez_-RwV9WVo",
+        "duration": 401,
+        "title": "Midpoint formula | Analytic geometry | Geometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "Ez_-RwV9WVo",
+          "title": "Midpoint formula | Analytic geometry | Geometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the midpoint of a segment comes from averaging the two x-coordinates and averaging the two y-coordinates."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video averages coordinates to find a midpoint. What is the midpoint of **(−4, 10)** and **(8, −2)**?",
+      "options": [
+        "(6, 6)",
+        "(2, 4)",
+        "(4, 8)",
+        "(−6, 6)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That halves the differences, (8 − (−4))/2 and (10 − (−2))/2. A midpoint ADDS the coordinates, then halves.",
+        null,
+        "4 and 8 are the sums. Halve them to get the average.",
+        "Add x to x: −4 + 8 = 4, then halve it. The x-coordinate is positive."
+      ],
+      "explain": "x: (−4 + 8)/2 = 2. y: (10 + (−2))/2 = 4. The midpoint is **(2, 4)**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Centroid** of a triangle with vertices `A, B, C` (where the medians meet) is\n`G = ( (x1 + x2 + x3)/3,  (y1 + y2 + y3)/3 )` — the average of all three vertices."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l3/triangle-centroid.png",
+        "width": 960,
+        "height": 777,
+        "alt": "A triangle with its three medians drawn in red. Each median runs from a corner to the midpoint of the opposite side, and tick marks show that each side is cut into two equal halves. The three medians cross at a single point in the middle.",
+        "caption": "The three medians of a triangle, in red, meet at one point: the centroid. The tick marks show each median ends at the midpoint of a side.",
+        "credit": {
+          "title": "File:Triangle.Centroid.svg",
+          "author": "Limaner",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triangle.Centroid.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the medians meet at the centroid. A triangle has vertices **(0, 0)**, **(9, 3)** and **(3, 6)**. Where do its medians meet?",
+      "options": [
+        "(6, 4.5)",
+        "(12, 9)",
+        "(4, 3)",
+        "(3, 3)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That divides by 2. A triangle has THREE vertices, so divide the sums by 3.",
+        "12 and 9 are the sums of the coordinates. Divide each by 3.",
+        null,
+        "Check the x's: 0 + 9 + 3 = 12, and 12 ÷ 3 = 4."
+      ],
+      "explain": "G = ((0 + 9 + 3)/3, (0 + 3 + 6)/3) = (12/3, 9/3) = **(4, 3)**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a) Point dividing A(-1, 3) and B(4, -7) in ratio 2 : 3.**\n`x = (2*4 + 3*(-1))/(2+3) = (8 - 3)/5 = 1`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "x = 1 is done. What's the next step, for the y-coordinate?",
+      "options": [
+        "y = (2*3 + 3*(-7))/5",
+        "y = (2*(-7) + 3*3)/5",
+        "y = (-7 + 3)/2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That swaps the weights: 2 must multiply B's y (−7), and 3 multiplies A's y (3).",
+        null,
+        "That is the midpoint. Here the ratio is 2 : 3, not 1 : 1."
+      ],
+      "reveal": "`y = (2*(-7) + 3*3)/(2+3) = (-14 + 9)/5 = -1`\nThe point is `(1, -1)`.",
+      "explain": "The y-coordinate uses the same weights as x: 2 on B's y and 3 on A's y, divided by 2 + 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(b) M(4, 5) is the midpoint of AB, and A = (1, 2). Find B.**\nMidpoint x: `(1 + x_B)/2 = 4 → x_B = 7`. Midpoint y: `(2 + y_B)/2 = 5 → y_B = 8`. So `B = (7, 8)`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Is there a faster way to get B from the midpoint M(4, 5) and A(1, 2)?",
+      "options": [
+        "Double the midpoint, then subtract A",
+        "Halve the midpoint, then add A",
+        "Subtract A from the midpoint, then halve"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Halving undoes nothing here. M is already the average, so DOUBLE it to get the total A + B.",
+        "That gives half the gap between A and M. B is a whole gap further on."
+      ],
+      "reveal": "The trick: **double the midpoint and subtract the known endpoint**, `B = (2*4 - 1, 2*5 - 2) = (7, 8)`.",
+      "explain": "M is the average of A and B, so 2M = A + B, and B = 2M − A."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "M(2, −1) is the midpoint of AB, and A = (−3, 4). What is the y-coordinate of B? ___",
+      "accepted": [
+        "-6",
+        "−6"
+      ],
+      "explain": "Double and subtract: y_B = 2 × (−1) − 4 = −2 − 4 = **−6**. (The x-coordinate is 2 × 2 − (−3) = 7, so B = (7, −6).)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Section-formula thinking is *linear interpolation*: to find the value one-third of the way from A to B, take a 1 : 2 weighted average — the same maths a graphics chip uses to shade a gradient between two colours, or an animator uses to place a character part-way along a path. The **centroid** is the balance point of a flat triangular plate: cut a triangle out of card and it balances on a pin placed at G."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A colour gradient runs from brightness **30** at A to **90** at B. Using a 1 : 2 weighted average, what is the brightness one-third of the way from A to B?",
+      "options": [
+        "60",
+        "70",
+        "50",
+        "40"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "60 is halfway, the midpoint. One-third of the way is closer to A.",
+        "70 is two-thirds of the way, closer to B. Put the weight 1 on B and 2 on A.",
+        null,
+        "Check the weights: (1 × 90 + 2 × 30)/3."
+      ],
+      "explain": "(1 × 90 + 2 × 30)/(1 + 2) = 150/3 = **50**. It is 20 along a 60-step gap, which is one-third."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A card triangle with corners at **(0, 0)**, **(12, 0)** and **(3, 9)** balances on a pin at **(5, 3)**.",
+      "answer": true,
+      "why": "The balance point is the centroid: ((0 + 12 + 3)/3, (0 + 0 + 9)/3) = (15/3, 9/3) = (5, 3).",
+      "explain": "Average the three vertices and you have the point where a flat triangular plate balances."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- To find the ratio in which the **x-axis** cuts a segment, set the section-formula **y-coordinate to 0** and solve for the ratio. For the **y-axis**, set the x-coordinate to 0.\n- If a ratio comes out **negative**, the division is *external* (outside the segment). This unit uses internal division; a negative answer usually signals an arithmetic slip."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In what ratio does the **y-axis** cut the segment from A(−2, 5) to B(4, 1)?",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "1 : 3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the ratio flipped. A is 2 units from the y-axis and B is 4, so the part next to A is the smaller one.",
+        null,
+        "1 : 1 would put the axis at the midpoint, x = 1. The y-axis is at x = 0.",
+        "Set the x-coordinate to zero: (4m − 2n)/(m + n) = 0."
+      ],
+      "explain": "On the y-axis x = 0, so (m × 4 + n × (−2))/(m + n) = 0, giving 4m = 2n and m : n = **1 : 2**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Opposite letters",
+      "body": "Crossing the **x-axis** means **y = 0**, so you set the y-part of the formula to zero. Crossing the **y-axis** means x = 0. The axis named and the coordinate you zero are always opposite letters."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Board note: ICSE/ISC and IGCSE examine the full section formula and 'find the ratio' questions; CBSE Class 10 covers section formula and midpoint prominently. Centroid appears across boards. Keep `m` attached to B and `n` attached to A consistently."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Final check: the centroid of triangle ABC is **G(3, 2)**. A = (1, 0) and B = (5, 1). Where is C?",
+      "options": [
+        "(9, 6)",
+        "(3, 1)",
+        "(1, 1.5)",
+        "(3, 5)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "(9, 6) is 3 × G, the total of all three vertices. Take away A and B.",
+        "Check the y's: the total must be 3 × 2 = 6, and 6 − 0 − 1 = 5.",
+        "That averages only two points. A centroid uses all three vertices.",
+        null
+      ],
+      "explain": "The three vertices add up to 3 × G = (9, 6). So C = (9 − 1 − 5, 6 − 0 − 1) = **(3, 5)**. It is the midpoint trick again: multiply up, then subtract what you know."
+    }
+  ]
+}

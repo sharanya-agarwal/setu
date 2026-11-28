@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Open a Spanish dictionary and you find **hablar**, **comer** and **vivir**. What do you think these three headwords have in common?",
+      "options": [
+        "They all end in -ar, -er or -ir",
+        "They are all names of things",
+        "They all mean *to be*"
+      ],
+      "answer": 0,
+      "reveal": "They are all verbs in their dictionary form, and each ends in **-ar**, **-er** or **-ir**. That form has a special name.",
+      "explain": "Every Spanish verb is listed in the dictionary with one of just three endings."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A verb fresh out of the dictionary is an **infinitive** — the *to…* form. Every Spanish infinitive ends one of three ways: **-ar** (hablar, *to speak*), **-er** (comer, *to eat*) or **-ir** (vivir, *to live*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these words is an **infinitive**, the dictionary *to…* form?",
+      "options": [
+        "bailas",
+        "estudio",
+        "comer",
+        "vive"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Bailas ends in -s, so its ending has already been changed. The infinitive is bailar.",
+        "Estudio ends in -o, so it has already been changed. The infinitive is estudiar.",
+        null,
+        "Vive ends in -e, so it has already been changed. The infinitive is vivir."
+      ],
+      "explain": "**Comer** (*to eat*) ends in **-er**, one of the three infinitive endings. The others have already swapped their endings."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Three verb families",
+      "instructions": "Every infinitive belongs to one family. Look at the last two letters and tap each verb into its family.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "ar", "label": "-ar verbs" },
+          { "id": "er", "label": "-er verbs" },
+          { "id": "ir", "label": "-ir verbs" }
+        ],
+        "items": [
+          { "text": "bailar (to dance)", "group": "ar" },
+          { "text": "estudiar (to study)", "group": "ar" },
+          { "text": "escuchar (to listen)", "group": "ar" },
+          { "text": "beber (to drink)", "group": "er" },
+          { "text": "leer (to read)", "group": "er" },
+          { "text": "aprender (to learn)", "group": "er" },
+          { "text": "escribir (to write)", "group": "ir" },
+          { "text": "abrir (to open)", "group": "ir" },
+          { "text": "vivir (to live)", "group": "ir" }
+        ]
+      },
+      "explain": "Only the last two letters matter: **-ar**, **-er** or **-ir**. The family tells you which set of endings the verb will use."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "To use a verb, you swap that ending for one that matches the subject — this is **conjugation**. The pay-off is huge: because the ending shows who is acting, Spanish often drops the pronoun entirely. **Hablo** on its own means *I speak* — the **-o** is doing the work of the word 'I'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What is **conjugation**?",
+      "options": [
+        "Looking a verb up in the dictionary",
+        "Swapping the infinitive ending for one that matches who is acting",
+        "Putting the word for *I* in front of every verb",
+        "Adding -ar to the end of a verb"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The dictionary gives you the infinitive. Conjugation is what you do with it next.",
+        null,
+        "Spanish often drops the word for *I*: the ending already shows who is acting.",
+        "It's the other way round: you take the -ar off and put a new ending on."
+      ],
+      "explain": "Conjugating means swapping the **-ar / -er / -ir** ending for one that matches the subject, so **hablar** becomes **hablo** for *I speak*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "*Hablo hindi.* is a complete Spanish sentence meaning *I speak Hindi*, even without a separate word for *I*.",
+      "answer": true,
+      "why": "The **-o** ending on hablo already means *I*, so Spanish usually leaves the pronoun out.",
+      "explain": "The ending does the work of the word *I*: **hablo** = *I speak*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "An -r means nobody is doing it yet",
+      "body": "Every infinitive ends in **r**. If a verb still ends in -r, it hasn't been given a subject yet. As soon as someone does the action, the -r ending comes off."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Most Spanish verbs end in **-ar**, so master this pattern first. Take **hablar** (*to speak*): chop off *-ar*, keep the stem *habl-*, and add the endings:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Start from the stem *habl-*. Which endings give *I speak*, *you speak* and *he/she speaks*?",
+      "options": [
+        "habla, hablas, hablo",
+        "hablo, hablas, habla",
+        "hablar, hablas, hablan"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The right endings, but the wrong way round: *I* is the one ending in -o.",
+        null,
+        "Hablar is the infinitive, and hablan means *they speak*."
+      ],
+      "reveal": "**hablo** (*I speak*), **hablas** (*you speak*), **habla** (*he/she speaks*),",
+      "explain": "Stem *habl-* plus **-o** (I), **-as** (you), **-a** (he/she)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now the plural forms: *we speak*, *you all speak*, *they speak*.",
+      "options": [
+        "hablan, habláis, hablamos",
+        "hablemos, hablís, hablen",
+        "hablamos, habláis, hablan"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The right three forms in the wrong order: *we* is the one ending in -amos.",
+        "These endings belong to other verb families or don't exist. -ar verbs keep the **a**.",
+        null
+      ],
+      "reveal": "**hablamos** (*we speak*), **habláis** (*you all speak*), **hablan** (*they speak*).",
+      "explain": "**-amos** (we), **-áis** (you all), **-an** (they): every -ar ending keeps the letter **a**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The same six endings fit every regular -ar verb: **estudiar** (*to study*), **escuchar** (*to listen*), **bailar** (*to dance*). Learn one and you've learned hundreds."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Use **estudiar**: *Nosotros ___ matemáticas por la tarde.* (We study maths in the afternoon.)",
+      "accepted": [
+        "estudiamos"
+      ],
+      "explain": "*Nosotros* is *we*, so take the stem *estudi-* and add **-amos**: **estudiamos**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Use **bailar**: *Priya y Rohan ___ bhangra en la boda.* (Priya and Rohan dance bhangra at the wedding.)",
+      "accepted": [
+        "bailan"
+      ],
+      "explain": "Priya and Rohan are *they*, so the stem *bail-* takes **-an**: **bailan**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/present-tense-verbs/se-habla-espanol-sign.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "A smiling park ranger in a green jacket and a straw hat sits behind a visitor-centre desk. A printed sign on the desk reads 'SE Habla Español'.",
+        "caption": "A sign at a national park visitor centre in the USA: **Se habla español**, *Spanish is spoken here*. Spot the verb: **habla** is hablar wearing the -a ending.",
+        "credit": {
+          "title": "File:Spanish speakers (54609914245).jpg",
+          "author": "Joshua Tree National Park",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_speakers_(54609914245).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. The sign uses the verb form **habla**. Which infinitive does it come from, and which ending has it taken?",
+      "options": [
+        "Habla is already the infinitive",
+        "hablar, with the *you* (tú) ending -as",
+        "hablar, with the *they* ending -an",
+        "hablar, with the *he/she* ending -a"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Infinitives end in -ar, -er or -ir. Habla ends in -a, so it has been conjugated.",
+        "The you form would be habl**as**, with an -s.",
+        "The they form would be habl**an**, with an -n.",
+        null
+      ],
+      "explain": "**Habla** = stem *habl-* + **-a**, the he/she (and *it*) ending of **hablar**. On the sign it means *Spanish is spoken*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Don't leave the -ar on",
+      "body": "*Yo hablar español* is a classic slip: an infinitive can't do the action by itself. Chop off -ar and add the ending: **yo hablo español**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Choose the right form of **escuchar**: *Mi abuelo ___ la radio cada mañana.* (My grandfather listens to the radio every morning.)",
+      "options": [
+        "escuchas",
+        "escucha",
+        "escucho",
+        "escuchar"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Escuchas ends in -s, so it means *you* listen. Your grandfather is a *he*.",
+        null,
+        "Escucho ends in -o, which means *I* listen.",
+        "Escuchar is the infinitive: it hasn't been conjugated yet."
+      ],
+      "explain": "*Mi abuelo* is a *he*, so the -ar verb takes **-a**: **escucha**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Comer** (*to eat*) shows the -er pattern: **como, comes, come, comemos, coméis, comen**. **Vivir** (*to live*) shows -ir: **vivo, vives, vive, vivimos, vivís, viven**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Ananya is writing about herself: *Yo ___ en Pune.* (I live in Pune.) Which form of **vivir** does she need?",
+      "options": [
+        "vive",
+        "vivimos",
+        "vivir",
+        "vivo"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Vive means *he/she lives*. Ananya is talking about herself.",
+        "Vivimos means *we live*. Ananya is only talking about herself.",
+        "Vivir is the infinitive, *to live*. It needs an ending.",
+        null
+      ],
+      "explain": "The *I* form ends in **-o** in every family: **vivo**, just like hablo and como."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the forms of **comer** in the usual order: I, you, he/she, we, you all, they.",
+      "items": [
+        "como",
+        "comes",
+        "come",
+        "comemos",
+        "coméis",
+        "comen"
+      ],
+      "explain": "**como** (I), **comes** (you), **come** (he/she), **comemos** (we), **coméis** (you all), **comen** (they)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Look closely — the -er and -ir patterns are almost twins. They differ only in the *we* and *you all* forms (comemos/vivimos, coméis/vivís). So really you're learning about two and a half patterns, not three."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which pair shows one of the places where the -er and -ir patterns are **different**?",
+      "options": [
+        "come / vive",
+        "comemos / vivimos",
+        "comen / viven",
+        "como / vivo"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both end in -e: the he/she forms are twins.",
+        null,
+        "Both end in -en: the they forms are twins.",
+        "Both end in -o: the I forms are twins."
+      ],
+      "explain": "The *we* form is one of only two differences: -er verbs take **-emos** (comemos), -ir verbs take **-imos** (vivimos)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "**Escribir** (*to write*) is an -ir verb. Complete: *Nosotros ___ cartas a nuestros abuelos.* (We write letters to our grandparents.)",
+      "accepted": [
+        "escribimos"
+      ],
+      "explain": "*We* + an -ir verb = **-imos**: stem *escrib-* + imos = **escribimos**. (An -er verb would take -emos.)"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Keep your own vowel",
+      "body": "In the *we* and *you all* forms, each family keeps its own vowel: -**e**r gives com**e**mos, com**é**is; -**i**r gives viv**i**mos, viv**í**s. Everywhere else, -er and -ir match."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "For every regular verb, the *I* form ends in **-o** and the *you* (tú) form ends in **-s**. That means you can identify the subject from the ending alone: **bailas** must mean *you dance*, and **estudio** must mean *I study* — no pronoun needed."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Who is doing it?",
+      "instructions": "There are no pronouns here, only endings. Tap each verb to the person doing the action.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "yo", "label": "yo (I)" },
+          { "id": "tu", "label": "tú (you)" },
+          { "id": "ellos", "label": "ellos / ellas (they)" }
+        ],
+        "items": [
+          { "text": "bailo", "group": "yo" },
+          { "text": "escribo", "group": "yo" },
+          { "text": "leo", "group": "yo" },
+          { "text": "comes", "group": "tu" },
+          { "text": "vives", "group": "tu" },
+          { "text": "escuchas", "group": "tu" },
+          { "text": "estudian", "group": "ellos" },
+          { "text": "beben", "group": "ellos" },
+          { "text": "abren", "group": "ellos" }
+        ]
+      },
+      "explain": "Read only the last letter: **-o** is *I*, **-s** is *you*, and **-n** (from -an or -en) is *they*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "When you meet an unknown verb in a reading, work backwards: strip the ending to find the stem, then translate. *Escuchan* → ending **-an** (they) + stem *escuch-* (listen) → *they listen*. It's code-breaking, and you hold the key."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Code-breaking: you read *Mis primos nadan en el mar.* You're told the stem *nad-* means *swim*. What does **nadan** mean?",
+      "options": [
+        "I swim",
+        "you swim",
+        "they swim",
+        "we swim"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*I* would end in -o: nado.",
+        "*You* would end in -s: nadas.",
+        null,
+        "*We* would end in -amos: nadamos."
+      ],
+      "explain": "Strip the ending: **-an** means *they*, and *nad-* means swim, so **nadan** = *they swim*. *Mis primos* (my cousins) swim in the sea."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Read the tail first",
+      "body": "Before translating a verb, glance at its last letters: **-o** = I, **-s** = you, **-mos** = we, **-n** = they. You'll know who is acting before you know what they're doing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which sentence is conjugated correctly? (*Mis padres* = my parents.)",
+      "options": [
+        "Mis padres viven en Kochi y hablan malayalam.",
+        "Mis padres vive en Kochi y habla malayalam.",
+        "Mis padres vivir en Kochi y hablar malayalam.",
+        "Mis padres vivimos en Kochi y hablamos malayalam."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Vive and habla are the he/she forms, but *mis padres* is two people: *they*.",
+        "Vivir and hablar are infinitives: they still need their endings.",
+        "Vivimos and hablamos mean *we*. The sentence is about *they*."
+      ],
+      "explain": "*Mis padres* is *they*, so both verbs need the they-endings: **viven** (-ir, -en) and **hablan** (-ar, -an)."
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Isomers** share a molecular formula but differ in structure. Two great branches:\n\n**Structural (constitutional) isomerism** — different connectivity:\n- *Chain isomerism*: different carbon skeletons (butane vs 2-methylpropane).\n- *Position isomerism*: same skeleton, functional group/branch in a different place (propan-1-ol vs propan-2-ol).\n- *Functional group isomerism*: same formula, different functional group (ethanol `C2H6O` vs dimethyl ether `C2H6O`).\n- *Metamerism*: different alkyl groups on either side of a functional group (e.g. diethyl ether vs methyl propyl ether)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Name the isomer type",
+      "instructions": "Each pair shares one molecular formula. Tap each pair into the kind of structural isomerism it shows.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "chain",
+            "label": "Chain isomers"
+          },
+          {
+            "id": "position",
+            "label": "Position isomers"
+          },
+          {
+            "id": "fg",
+            "label": "Functional group isomers"
+          }
+        ],
+        "items": [
+          {
+            "text": "Pentane and 2-methylbutane",
+            "group": "chain"
+          },
+          {
+            "text": "Hexane and 2,2-dimethylbutane",
+            "group": "chain"
+          },
+          {
+            "text": "Butan-1-ol and butan-2-ol",
+            "group": "position"
+          },
+          {
+            "text": "1-chloropropane and 2-chloropropane",
+            "group": "position"
+          },
+          {
+            "text": "But-1-ene and but-2-ene",
+            "group": "position"
+          },
+          {
+            "text": "Propanal and propanone (both C3H6O)",
+            "group": "fg"
+          },
+          {
+            "text": "Ethanoic acid and methyl methanoate (both C2H4O2)",
+            "group": "fg"
+          }
+        ]
+      },
+      "explain": "A different **skeleton** (straight vs branched) is chain isomerism. The same skeleton with the group or double bond **moved** is position isomerism. A different **family** altogether, like aldehyde vs ketone or acid vs ester, is functional group isomerism."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "One question first",
+      "body": "Ask: are the atoms joined in the same order? **No** → structural isomers. **Yes**, but arranged differently in space → stereoisomers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Stereoisomerism** — same connectivity, different spatial arrangement:\n- *Geometrical (cis–trans / E–Z)*: arises from restricted rotation.\n- *Optical*: arises from chirality.\n\nCBSE/ISC syllabi name all four structural sub-types explicitly; IB and A-Level focus on E/Z and optical isomerism with CIP rules."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Cis-but-2-ene and trans-but-2-ene are structural isomers, because their shapes are different.",
+      "answer": false,
+      "why": "Their atoms are joined in exactly the same order: only the arrangement in space differs. That makes them stereoisomers (geometrical isomers).",
+      "explain": "Different connectivity → structural. Same connectivity, different 3D arrangement → **stereoisomerism**, and here it comes from restricted rotation about the C=C."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Geometrical isomerism needs **two conditions**:\n1. Restricted rotation — a C=C double bond (or a ring).\n2. Each of the two doubly bonded carbons carries **two different groups**.\n\nThus but-2-ene (`CH3-CH=CH-CH3`) shows it, but but-1-ene (`CH2=CH-CH2CH3`) does not — the `=CH2` carbon bears two identical H atoms."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l2/but-2-ene-models.jpg",
+        "width": 500,
+        "height": 702,
+        "alt": "Two ball-and-stick models of but-2-ene on a grey table. In the top model both CH3 groups point the same way, above the double bond. In the bottom model one CH3 points up on the left and the other points down on the right.",
+        "caption": "Two molecular models of but-2-ene: same atoms, same bonds, different arrangement around the C=C.",
+        "credit": {
+          "title": "File:Cis 2 butene AND trans 2 butene 8199.JPG",
+          "author": "Bin im Garten",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cis_2_butene_AND_trans_2_butene_8199.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: in the top model, both CH3 groups are on the **same side** of the C=C. Which isomer is it?",
+      "options": [
+        "Trans-but-2-ene",
+        "Cis-but-2-ene",
+        "But-1-ene",
+        "2-methylpropene"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Trans means the two CH3 groups are on opposite sides, like the bottom model.",
+        null,
+        "But-1-ene has its C=C at the end of the chain. Both models have the C=C in the middle.",
+        "2-methylpropene has a branched skeleton. Both models are straight 4-carbon chains."
+      ],
+      "explain": "Same side = **cis**. The bottom model, with the CH3 groups on opposite sides, is trans-but-2-ene. They cannot turn into each other because the C=C cannot rotate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which alkene shows geometrical (cis-trans) isomerism?",
+      "options": [
+        "Propene, CH3-CH=CH2",
+        "2-methylbut-2-ene, (CH3)2C=CH-CH3",
+        "Pent-2-ene, CH3-CH=CH-CH2-CH3",
+        "Pent-1-ene, CH2=CH-CH2-CH2-CH3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The =CH2 carbon carries two identical H atoms, so swapping sides changes nothing.",
+        "The left alkene carbon carries two identical CH3 groups, so there is no second isomer.",
+        null,
+        "The =CH2 end carries two identical H atoms."
+      ],
+      "explain": "In pent-2-ene one alkene carbon has H and CH3, the other has H and C2H5: **two different groups on each carbon**, plus restricted rotation, so it has cis and trans forms."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "One twin spoils it",
+      "body": "Check **both** carbons of the C=C. If either one carries two identical groups (like =CH2, or two CH3), there are no geometrical isomers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The old *cis/trans* labels only work cleanly with two identical reference groups. The general **E/Z system** uses **Cahn–Ingold–Prelog (CIP) priority**: on each carbon, rank the two groups by the atomic number of the first point of difference (higher = higher priority)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- **Z** (*zusammen*, together): the two higher-priority groups are on the **same** side.\n- **E** (*entgegen*, opposite): they are on **opposite** sides.\n\nCIP priority for common atoms: `I > Br > Cl > O > N > C > H`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In BrCH=CHCl, the Br and the Cl are on **opposite** sides of the C=C. Is it E or Z?",
+      "options": [
+        "Z",
+        "E",
+        "Neither: E/Z needs identical groups",
+        "Cannot tell without the cis/trans label"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Z means the two higher-priority groups are on the same side. Here they are on opposite sides.",
+        null,
+        "E/Z works with any groups: that is exactly why it replaced cis/trans.",
+        "E/Z is decided from priorities alone, not from cis/trans."
+      ],
+      "explain": "On one carbon Br beats H; on the other Cl beats H. The two winners, Br and Cl, are on opposite sides, so it is **E** (*entgegen*)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Z for 'ze zame zide'",
+      "body": "Z (*zusammen*): say it as **ze zame zide**. E (*entgegen*): **e**nemies stand on **e**ach side, opposite one another."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A carbon bonded to **four different groups** is a **chiral centre** (stereocentre). A chiral molecule is not superimposable on its mirror image; the two mirror-image forms are **enantiomers**. Enantiomers are identical in ordinary physical properties but rotate the plane of plane-polarised light by equal amounts in opposite directions (one *dextro* +, one *laevo* −)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l2/hands-chirality.png",
+        "width": 500,
+        "height": 340,
+        "alt": "A left hand and a right hand, each holding a model of an amino acid: a central black carbon joined to H, COOH, NH2 and R. The two models are mirror images of each other.",
+        "caption": "Mirror-image molecules are like your two hands: alike in every part, but they cannot be stacked exactly on top of each other.",
+        "credit": {
+          "title": "File:Chirality with hands.svg",
+          "author": "Original: Unknown Vector: -- πϵρήλιο",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chirality_with_hands.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: each central carbon is bonded to H, COOH, NH2 and R. Why are these two molecules a non-superimposable pair?",
+      "options": [
+        "The carbon has a double bond, so it cannot rotate",
+        "The carbon carries four different groups",
+        "Both molecules contain nitrogen",
+        "The carbon carries two identical groups"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There is no C=C here. Restricted rotation is the cause of geometrical isomerism, not optical isomerism.",
+        null,
+        "Nitrogen has nothing to do with it: any atoms will do, as long as all four groups differ.",
+        "Two identical groups would make the molecule achiral: its mirror image would fit on top of it."
+      ],
+      "explain": "A carbon bonded to **four different groups** is a chiral centre. Its mirror image cannot be laid exactly on top of it, so the two forms are **enantiomers**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "Bw_cetheReo",
+        "start": 179,
+        "end": 493,
+        "duration": 875,
+        "title": "Stereochemistry: Crash Course Organic Chemistry #8",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "Bw_cetheReo",
+          "title": "Stereochemistry: Crash Course Organic Chemistry #8",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how your hands show chirality, why a carbon with four different groups is a chiral centre, and why a molecule's reflection cannot be superimposed on it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video says the simplest chiral molecule has a carbon with four different groups. Which carbon of butan-2-ol, CH3-CH(OH)-CH2-CH3, is its chiral centre?",
+      "options": [
+        "C1, the first CH3",
+        "C3, the CH2",
+        "C2, the carbon carrying the OH",
+        "There is no chiral centre"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "C1 carries three identical H atoms.",
+        "C3 carries two identical H atoms.",
+        null,
+        "Look at C2: its four groups are all different."
+      ],
+      "explain": "C2 carries **H, OH, CH3 and C2H5**: four different groups, so it is a chiral centre and butan-2-ol has two enantiomers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- A 1:1 mixture of enantiomers is a **racemic mixture** (racemate) and is optically inactive by external compensation.\n- For **n** chiral centres, the maximum number of stereoisomers is **2^n**. Internal symmetry can reduce this by producing a **meso compound** (achiral despite having stereocentres)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A molecule has 3 chiral centres and no internal symmetry. The maximum number of stereoisomers is ___.",
+      "accepted": [
+        "8",
+        "eight"
+      ],
+      "explain": "Maximum stereoisomers = 2^n = 2^3 = **8**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A racemic mixture rotates plane-polarised light, because every molecule in it is chiral.",
+      "answer": false,
+      "why": "The two enantiomers are present 1:1 and rotate the light by equal amounts in opposite directions, so their effects cancel.",
+      "explain": "A racemate is optically **inactive** by external compensation, even though each molecule in it is chiral."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Example: 2-chlorobutane, `CH3-CHCl-CH2-CH3`, has one chiral carbon (bonded to H, Cl, CH3 and C2H5 — all different) → 2 enantiomers."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these alkanes has a chiral carbon?",
+      "options": [
+        "3-methylpentane",
+        "3-methylhexane",
+        "2-methylpropane",
+        "Propane"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Its C3 carries two identical ethyl groups (one on each side), so it is not a chiral centre.",
+        null,
+        "Its central carbon carries three identical CH3 groups.",
+        "No carbon in propane has four different groups."
+      ],
+      "explain": "In 3-methylhexane, C3 carries **H, CH3, C2H5 and C3H7**: four different groups, so it is chiral. In 3-methylpentane both sides are C2H5, so it is not."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**(a) Does but-2-ene show geometrical isomerism?** Both alkene carbons carry one H and one CH3 — two *different* groups each, and rotation is restricted → **yes**. The isomers are cis-but-2-ene (both CH3 same side) and trans-but-2-ene."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**(b) Assign E/Z to 1,2-dichloroethene with both Cl on the same side.** On each carbon the groups are Cl and H; Cl has higher CIP priority."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Cl outranks H on both carbons of 1,2-dichloroethene. What's the next step?",
+      "options": [
+        "Count the carbon atoms in the chain",
+        "Compare the positions of the two H atoms only",
+        "See whether the two Cl atoms are on the same side or opposite sides"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The chain length does not decide E or Z.",
+        "E/Z is read from the higher-priority groups, which are the Cl atoms.",
+        null
+      ],
+      "reveal": "Both higher-priority groups (Cl) are on the same side → **Z**.",
+      "explain": "Find the higher-priority group on each carbon, then compare their sides. Same side → **Z**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**(c) Is 2-chloropropane chiral?** `CH3-CHCl-CH3` — the central carbon carries two identical CH3 groups, so it is **not** a chiral centre; the molecule is achiral."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these compounds exists as a pair of enantiomers?",
+      "options": [
+        "2-bromopropane",
+        "1-bromobutane",
+        "2-bromo-2-methylpropane",
+        "2-bromobutane"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Its middle carbon carries two identical CH3 groups, just like 2-chloropropane.",
+        "No carbon carries four different groups: C1 has two H atoms.",
+        "The carbon bearing Br carries three identical CH3 groups.",
+        null
+      ],
+      "explain": "In 2-bromobutane, C2 carries **H, Br, CH3 and C2H5**: four different groups, so it has two enantiomers."
+    }
+  ]
+}

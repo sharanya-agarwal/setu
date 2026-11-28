@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The same grammar knowledge is tested through three different packagings. Recognising the format tells you what to write in the answer script.\n\n**1. Editing (error correction).** A passage is printed with **one error in each line**. You copy the **incorrect word** and write the **correction** beside it, usually in two columns headed *Error* and *Correction*. Only the word that is wrong is copied — not the whole line. CBSE has used this in Class IX-X language papers for years; ICSE sets a close variant."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "An editing line reads: *My sister have been learning Kathak since she was six.* What do you write in the answer script?",
+      "options": [
+        "My sister has been learning Kathak since she was six.",
+        "have — has",
+        "has",
+        "My sister have been learning — My sister has been learning"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That copies the whole line. You only copy the incorrect word and its correction.",
+        null,
+        "The correction alone is not enough: the format asks for the incorrect word **and** the correction, side by side.",
+        "Still too much. Copy only the word that is wrong."
+      ],
+      "explain": "Editing = **incorrect word** and **correction**, in two columns: *have — has*. *My sister* is singular, so *has been learning*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**2. Omission (gap filling).** A passage is printed with **one word missing per line**, often marked by a caret or an underscore. You write the **word before the blank, the missing word, and the word after** it, in the order the marking scheme specifies. The missing word is almost always a **function word**: an article, preposition, auxiliary, conjunction, relative pronoun or *to*."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Omission line: *Kabir is very fond ^ cricket and plays every evening.* The missing function word is ___.",
+      "accepted": [
+        "of"
+      ],
+      "explain": "*fond* is always followed by **of**: *fond of cricket*. In the answer script you would write *fond — of — cricket*: the word before, the missing word, the word after."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**3. Gap filling with a choice or a cue.** A blank is followed either by a verb in brackets (*She _____ (work) since 2019*) or by four options. This is the format used in CBSE sample papers, IGCSE Paper 1 Section B and most MYP language-acquisition tests."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Cue format: *The corner shop ___ (be) closed since Monday.*",
+      "options": [
+        "was",
+        "is",
+        "has been",
+        "had been"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*since Monday* runs up to now, which needs the present perfect, not the simple past.",
+        "*is ... since* is a common error. *since* needs the present perfect.",
+        null,
+        "*had been* needs a later past moment to look back from. Here the time runs up to now."
+      ],
+      "explain": "*since* + a starting point → present perfect: *has been closed since Monday*. Cue items like this test the tense rules from earlier lessons."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Across all three, examiners draw from a short, predictable list of error types:\n- verb form and tense consistency\n- subject-verb agreement\n- article and determiner\n- preposition\n- connector (including the double-connector error)\n- pronoun reference and case\n- word order (especially adverb placement and indirect questions)\n- countability and singular/plural forms"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Name the error type",
+      "instructions": "Every sentence has one error. Decide which type it is.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "agree",
+            "label": "Subject-verb agreement"
+          },
+          {
+            "id": "art",
+            "label": "Article"
+          },
+          {
+            "id": "prep",
+            "label": "Preposition"
+          }
+        ],
+        "items": [
+          {
+            "text": "She don't like bitter gourd.",
+            "group": "agree"
+          },
+          {
+            "text": "Each of the players have a new bat.",
+            "group": "agree"
+          },
+          {
+            "text": "The news are surprising.",
+            "group": "agree"
+          },
+          {
+            "text": "He is an university student.",
+            "group": "art"
+          },
+          {
+            "text": "I saw a owl in the garden.",
+            "group": "art"
+          },
+          {
+            "text": "The honesty is the best policy.",
+            "group": "art"
+          },
+          {
+            "text": "She is good in maths.",
+            "group": "prep"
+          },
+          {
+            "text": "We discussed about the trip.",
+            "group": "prep"
+          },
+          {
+            "text": "He is married with a doctor.",
+            "group": "prep"
+          }
+        ]
+      },
+      "explain": "Agreement: *She **doesn't***, *Each ... **has***, *The news **is***. Article: ***a** university* (a *yoo* sound), ***an** owl*, *Honesty is...* (no article for an abstract idea in general). Preposition: *good **at** maths*, *discussed the trip* (no *about*), *married **to** a doctor*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Round up the usual suspects",
+      "body": "Stuck on a line? Test the commonest suspects in order: the **verb** (tense, agreement), then the **little words** (*a, an, the, in, on, at, of*), then the **connector**. Most editing lines give themselves away by the second check."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Each numbered line has exactly one error.\n\n1. *The school library will be closed on Monday for the annual stock-taking.*\n2. *All the books issue last week must be returned by Saturday morning.*\n3. *Students who fails to return them will have to pay a fine.*\n4. *We regret the inconvenience cause to readers during this period.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Line 1 looks clean. Line 2: *All the books issue last week must be returned by Saturday morning.* Which is the error and correction?",
+      "options": [
+        "issue → issued",
+        "returned → return",
+        "must → should"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*must be returned* is a correct passive (*be* + past participle). Look earlier in the line.",
+        "*must* is fine: returning the books is a rule. Look at the verb right after *books*."
+      ],
+      "reveal": "**Working:**\n- Line 1: no error. (A well-set passage always contains one error per line, but a printed passage may include a clean line — check, do not assume.)\n- Line 2: *books **issue** last week* — the books were issued, so a **past participle** is needed after the noun. Error: **issue** → Correction: **issued**.",
+      "explain": "The books *were issued*, so a **past participle** is needed after the noun: *books **issued** last week*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Line 3: *Students who fails to return them will have to pay a fine.* Which is the error and correction?",
+      "options": [
+        "Students → Student",
+        "fails → fail",
+        "have → has"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Changing the subject breaks *will have to pay a fine* for all students. The verb after *who* is the problem.",
+        null,
+        "*will have to* is right: after *will* comes the bare verb *have*."
+      ],
+      "reveal": "- Line 3: *Students who **fails*** — the relative pronoun *who* refers to *Students* (plural). Error: **fails** → Correction: **fail**.",
+      "explain": "*who* refers back to *Students* (plural), so the verb is plural: *who **fail***."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Line 4: *We regret the inconvenience cause to readers during this period.* Which is the error and correction?",
+      "options": [
+        "regret → regrets",
+        "inconvenience → inconveniences",
+        "cause → caused"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*We regret* is correct: *We* takes *regret*.",
+        "*inconvenience* is used as an uncountable noun here. The problem is the verb after it.",
+        null
+      ],
+      "reveal": "- Line 4: *the inconvenience **cause** to readers* — again a reduced relative clause needing a past participle. Error: **cause** → Correction: **caused**.",
+      "explain": "The inconvenience *was caused* to readers, so a past participle: *the inconvenience **caused** to readers*. Same pattern as line 2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Presentation matters.** Write only the two words, aligned in columns:\n- issue — issued\n- fails — fail\n- cause — caused\n\nWriting out the whole corrected line wastes time and, in some marking schemes, earns nothing."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Editing line: *The children was playing kabaddi in the school ground.* Error: *was*. Correction: ___",
+      "accepted": [
+        "were"
+      ],
+      "explain": "*children* is plural, so **were**: *was — were*. Write just the two words in the two columns."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Under exam pressure, resist the urge to read once and hope. Run five quick, narrow passes; each pass looks for one thing only, which is far more reliable than looking for everything at once."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Pass 1 — Verbs.** Circle every finite verb. Is the tense consistent with the paragraph's time frame? Does each verb agree with its real subject? Are participles complete (*was issue* → *was issued*)?\n- **Pass 2 — Little words.** Scan for missing or wrong **articles, prepositions and auxiliaries**. These carry most omission marks and are the easiest to overlook because the eye reads past them.",
+      "hi": "- **Pass 1 — Verbs (क्रियाएँ)।** हर finite verb पर घेरा बनाइए। क्या tense पूरे अनुच्छेद के समय-ढाँचे से मेल खाता है? क्या हर क्रिया अपने असली कर्ता से agree करती है? क्या participle पूरे हैं (*was issue* → *was issued*)?\n- **Pass 2 — छोटे शब्द।** गायब या गलत **articles, prepositions और auxiliaries** ढूँढ़िए। omission के अधिकांश अंक इन्हीं पर टिके होते हैं और आँख इन्हें सबसे आसानी से लाँघ जाती है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Pass 2 (little words): what is missing in *I have been waiting ^ the bus for an hour.*?",
+      "options": [
+        "to",
+        "on",
+        "for",
+        "at"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*wait to* is followed by a verb (*wait to board*), not by a noun like *the bus*.",
+        "*wait on* means to serve someone, as a waiter does.",
+        null,
+        "*wait at* gives a place (*at the bus stop*). *the bus* is what you are waiting for."
+      ],
+      "explain": "*wait* + **for** + what you expect: *waiting **for** the bus*. Missing prepositions like this are exactly what Pass 2 catches."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "TSd0uByBoTo",
+        "duration": 254,
+        "title": "Definite and indefinite articles | The parts of speech | Grammar | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "TSd0uByBoTo",
+          "title": "Definite and indefinite articles | The parts of speech | Grammar | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the articles *a*, *an* and *the* work, the little words that Pass 2 hunts for."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video is all about *a*, *an* and *the*. Why does the routine give these little words a whole pass of their own?",
+      "options": [
+        "They carry no marks, so they can be skipped.",
+        "The eye reads past them, and they carry most omission marks.",
+        "They only matter in creative writing."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The opposite: articles, prepositions and auxiliaries carry most omission marks.",
+        null,
+        "They matter everywhere, and editing and omission items test them constantly."
+      ],
+      "explain": "Articles, prepositions and auxiliaries carry most omission marks, and they are the easiest to overlook because **the eye reads past them**. A narrow pass forces you to look."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- **Pass 3 — Joins.** Check every connector. Is there exactly one per join? Does *although* have a stray *but* after it? Does *despite* have a clause where it needs a noun?\n- **Pass 4 — Reference.** Does every pronoun have a clear, correctly numbered antecedent? *Each student must bring **their** book* becomes *his or her book* in strict formal exam English.\n- **Pass 5 — Read aloud in your head.** Rhythm exposes word-order errors, dangling modifiers and redundancies (*return back, repeat again, revert back, more better, discuss about, cope up with*) that the earlier passes miss.",
+      "hi": "- **Pass 3 — जोड़।** हर connector जाँचिए। क्या हर जोड़ पर ठीक एक ही connector है? क्या *although* के बाद कोई फ़ालतू *but* तो नहीं? क्या *despite* के आगे clause है, जबकि उसे संज्ञा चाहिए?\n- **Pass 4 — संदर्भ।** क्या हर pronoun का पूर्ववर्ती शब्द स्पष्ट है और वचन में सही है? कड़ी औपचारिक परीक्षा-अंग्रेज़ी में *Each student must bring **their** book* बन जाता है *his or her book*।\n- **Pass 5 — मन-ही-मन पढ़िए।** लय से word order की गलतियाँ, dangling modifiers और पुनरुक्तियाँ (*return back, repeat again, revert back, more better, discuss about, cope up with*) पकड़ में आ जाती हैं, जो पहले के चरणों से छूट जाती हैं।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Pass 5 catches redundancies. Which sentence has one?",
+      "options": [
+        "Please send the form by Friday.",
+        "We postponed the meeting to Monday.",
+        "Kindly reply back by Friday.",
+        "She returned the library book."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nothing repeats here: each word does a job.",
+        "*postponed* already means *put off*, and nothing repeats it.",
+        null,
+        "*returned* on its own is right. *returned back* would be the redundancy."
+      ],
+      "explain": "*reply* already means *answer back*, so **reply back** says *back* twice, like *return back* and *repeat again*. Write *Kindly reply by Friday.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Timing guide: for an eight-line editing item worth four to six marks, budget about five minutes — roughly thirty seconds a line plus a final check. Never leave a line blank; an intelligent guess at the likely error type costs nothing."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-grammar-editing-and-language-use-l5/dont-touch-sign.jpg",
+        "width": 500,
+        "height": 373,
+        "alt": "A small hand-painted wooden sign hanging on a white wall. Red letters say: Don't touch any where Please. Photography Strictly Prohibited. Below is the same message in Kannada.",
+        "caption": "A hand-painted sign at Kapu beach, Karnataka. Real notices need proofreading too.",
+        "credit": {
+          "title": "File:Photography prohibited signboard, Kapu beach, Karnataka.jpg",
+          "author": "Subhashish Panigrahi",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photography_prohibited_signboard%2C_Kapu_beach%2C_Karnataka.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. The sign says *Don't touch any where Please.* As the editor, which correction comes first?",
+      "options": [
+        "any where → anywhere",
+        "touch → touching",
+        "Don't → Doesn't"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "After *Don't* comes the bare verb: *Don't touch* is correct.",
+        "*Doesn't* is for *he / she / it*. A notice speaking to everyone uses *Don't*."
+      ],
+      "explain": "*anywhere* is one word. A tidy version would be *Please don't touch anything.* The capital *P* in the middle of the sentence would go too."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Five passes: V, L, J, R, A",
+      "body": "**V**erbs, **L**ittle words, **J**oins, **R**eference, **A**loud. Say it as *Very Little Jam, Really Awful*. One narrow job per pass, and you will catch errors that a single quick read misses."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every application form, college essay, internship email and school-magazine article you write will be judged partly on surface accuracy. Admissions officers and recruiters read hundreds of documents; errors of agreement and article use are what make a text feel careless.\n\nProfessional editors use exactly the routine above, formalised as *levels of edit*: a structural pass, a line-by-line language pass, then a proofreading pass for typography. Newspapers keep a **style sheet** so that spelling and usage stay consistent across a whole issue, which is why *organise* and *organize* never appear on the same page."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An internship email reads: *I am writing to apply for the summer internship. I has attached my CV and a sample of my work.* Which error makes it feel careless?",
+      "options": [
+        "*am writing* should be *write*",
+        "*has attached* should be *have attached*",
+        "*the* should be *a*"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*I am writing to apply* is a standard, correct opening for a formal email.",
+        null,
+        "*the summer internship* is fine: it is a particular internship the reader knows about."
+      ],
+      "explain": "*I* takes **have**: *I have attached my CV*. A single agreement error like this is exactly what a reader notices first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A useful habit: keep a personal error log. After every test, write down the errors you actually made, grouped by type. Most students discover that four or five recurring habits account for the majority of their lost marks — usually articles, prepositions, agreement after *one of the*, and the *although ... but* double connector. Fixing four habits is far more efficient than revising the whole of English grammar."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check. Aditya's error log after three tests: *although ... but* (4 times), *one of the student is* (3 times), missing *the* (5 times). What is the most efficient plan?",
+      "options": [
+        "Revise the whole grammar book from chapter one.",
+        "Fix these three habits first: one connector per join, plural noun after *one of the*, and articles.",
+        "Ignore the log; mistakes are random."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That spends hours on rules he already gets right. The log shows exactly where the marks are going.",
+        null,
+        "The log shows the opposite: the same few habits keep coming back."
+      ],
+      "explain": "A few recurring habits cause most lost marks. Fixing **those habits** (*Although he tried, he failed*; *one of the **students** is*; the missing *the*) is far more efficient than revising everything."
+    }
+  ]
+}

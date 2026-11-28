@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Modal auxiliaries (*can, could, may, might, will, would, shall, should, must, ought to*) add attitude to a verb. They never take *-s*, never take *to* (except *ought to*), and are always followed by the **bare infinitive**: *She must **go***, not *must to go*, not *musts*.\n\nEnglish uses the same set of words for two different jobs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence uses the modal correctly?",
+      "options": [
+        "Meera can to swim across the pool.",
+        "Meera cans swim across the pool.",
+        "Meera can swim across the pool.",
+        "Meera can swims across the pool."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Modals never take *to* (only *ought to* does). Drop the *to*.",
+        "Modals never take *-s*, even with *she* or a name.",
+        null,
+        "After a modal comes the **bare infinitive**: *swim*, not *swims*."
+      ],
+      "explain": "Modal + **bare infinitive**, with no *-s* and no *to*: *Meera **can swim***."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Deontic modality — obligation, permission, prohibition:**\n- strongest obligation: **must** (speaker's own authority) / **have to** (external rule). *You must submit it today* vs *We have to wear ID cards.*\n- advice or moral duty: **should**, **ought to**\n- permission: **may** (formal), **can** (neutral), **could** (tentative)\n- prohibition: **must not** (forbidden) vs **need not** (not necessary) — the opposite of *must* is *need not*, not *must not*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Tomorrow is a school holiday for Diwali, so you ___ bring your books. (It is not necessary.)",
+      "options": [
+        "must not",
+        "need not",
+        "must",
+        "should"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*must not* means it is **forbidden** to bring them. Bringing books is not forbidden, just not necessary.",
+        null,
+        "*must* is the strongest obligation, the opposite of what the holiday means.",
+        "*should* gives advice to bring them. The point is that there is no need."
+      ],
+      "explain": "*need not* = **not necessary**. *must not* = **forbidden**. The opposite of *must* is *need not*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Red light or green light?",
+      "body": "*mustn't* is a **red light**: you are not allowed. *needn't* is a **green light** with no pressure: you may, but you don't have to. *You mustn't use your phone in the exam* vs *You needn't bring a calculator; one will be given.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Epistemic modality — how sure the speaker is:**\n- near certainty (positive deduction): **must** — *The lights are off; they must have left.*\n- near certainty (negative deduction): **cannot / can't** — *She can't be serious.*\n- possibility: **may**, **might**, **could**\n- expectation: **should** — *The parcel should arrive by Friday.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The lights in Arjun's flat are off, the door is locked and the car is gone. The family ___ be out.",
+      "options": [
+        "must",
+        "can't",
+        "need",
+        "ought to"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*can't be* is a **negative** deduction (nearly sure it is not true). All the clues say the family is out.",
+        "*need* is about necessity, not about how sure you are.",
+        "*ought to* gives advice or a moral duty. Here you are guessing from evidence."
+      ],
+      "explain": "The speaker is **nearly certain** from the evidence: a positive deduction uses **must**: *They must be out.*"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "hp9T-7on2Ow",
+        "duration": 292,
+        "title": "Modal verbs | The parts of speech | Grammar | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "hp9T-7on2Ow",
+          "title": "Modal verbs | The parts of speech | Grammar | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how modal verbs are used to give advice, to say how necessary or likely something is, and to make requests."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video says modals can show how likely something is. Which sentence shows the speaker is nearly sure something is **not** true?",
+      "options": [
+        "She might be at the library.",
+        "She should be at the library by now.",
+        "She must be at the library.",
+        "She can't be at the library; it's closed on Sundays."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*might* shows only a possibility, not near certainty.",
+        "*should* shows expectation: the speaker thinks she probably is there.",
+        "*must* is near certainty that it **is** true, the opposite of what is asked.",
+        null
+      ],
+      "explain": "**can't** is the negative deduction: the speaker is nearly sure it is not true, and gives the reason (*it's closed*)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Past forms** use modal + **have** + past participle: *must have left* (deduction), *should have told* (regret or criticism), *needn't have paid* (did it unnecessarily), *couldn't have known* (impossibility).\n\n**Semi-modals** — *have to, be able to, be allowed to, used to, be going to* — supply the tense forms that true modals lack: *I must go* has no past, so we say *I had to go*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*Rohan, you ___ me about the class test! I would have revised.* (You are complaining that he didn't.)",
+      "options": [
+        "must have told",
+        "should have told",
+        "needn't have told",
+        "can't have told"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*must have told* is a deduction that he did tell you. You are complaining that he didn't.",
+        null,
+        "*needn't have told* means he told you but it was unnecessary.",
+        "*can't have told* is a deduction that it was impossible for him to tell you."
+      ],
+      "explain": "Regret or criticism about the past = **should have** + past participle: *you **should have told** me*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Rules or how sure?",
+      "instructions": "The same modal can do two jobs. Sort each sentence: is it about rules, duty or permission, or about how sure the speaker is?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "deontic",
+            "label": "Rules, duty, permission"
+          },
+          {
+            "id": "epistemic",
+            "label": "How sure the speaker is"
+          }
+        ],
+        "items": [
+          {
+            "text": "You must wear a helmet on a scooter.",
+            "group": "deontic"
+          },
+          {
+            "text": "The road is wet; it must have rained.",
+            "group": "epistemic"
+          },
+          {
+            "text": "May I leave ten minutes early?",
+            "group": "deontic"
+          },
+          {
+            "text": "It may rain during the match.",
+            "group": "epistemic"
+          },
+          {
+            "text": "You should apologise to your sister.",
+            "group": "deontic"
+          },
+          {
+            "text": "The parcel should reach Lucknow by Friday.",
+            "group": "epistemic"
+          },
+          {
+            "text": "Students must not run in the corridor.",
+            "group": "deontic"
+          },
+          {
+            "text": "She must be tired after the trek.",
+            "group": "epistemic"
+          }
+        ]
+      },
+      "explain": "*must, may, should* each do both jobs. Helmet rules, asking to leave, advice to apologise and *must not run* are about rules or duty (deontic). Wet roads, rain, the parcel and the tired trekker are guesses about how likely something is (epistemic)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Active:** *The committee will announce the results tomorrow.*\n\n- **Step 1 — find object, verb, subject.** Object = *the results*; verb = *will announce*; subject = *the committee*.\n- **Step 2 — move the object to the front.** *The results ...*",
+      "hi": "**Active:** *The committee will announce the results tomorrow.*\n\n- **चरण 1 — कर्म, क्रिया और कर्ता पहचानिए।** कर्म = *the results*; क्रिया = *will announce*; कर्ता = *the committee*।\n- **चरण 2 — कर्म को वाक्य के आरंभ में लाइए।** *The results ...*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Working so far: *The results ...* The active verb is *will announce* (future simple). What's the next step?",
+      "options": [
+        "Write *will be announced*",
+        "Write *will announced*",
+        "Write *will be announcing*"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The passive needs a form of **be** before the past participle. *will announced* has no *be*.",
+        "*announcing* is the *-ing* form. The passive needs the **past participle**: *announced*."
+      ],
+      "reveal": "- **Step 3 — build the passive verb:** correct form of **be** in the same tense + **past participle**. Future simple gives *will be announced*.",
+      "explain": "Passive verb = **be** (in the same tense) + **past participle**. Future simple *will announce* becomes *will be announced*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Step 4 — add the agent with *by*, only if it carries information.** *The results will be announced tomorrow (by the committee).*\n\nThe *be* form for each tense:\n- simple present: *is / are written*\n- simple past: *was / were written*\n- present continuous: *is being written*\n- past continuous: *was being written*\n- present perfect: *has / have been written*\n- past perfect: *had been written*\n- future / modal: *will be written, must be written, can be written, should have been written*",
+      "hi": "- **चरण 4 — *by* के साथ कर्ता तभी जोड़िए जब वह कोई जानकारी देता हो।** *The results will be announced tomorrow (by the committee).*\n\nहर काल में *be* का रूप:\n- simple present: *is / are written*\n- simple past: *was / were written*\n- present continuous: *is being written*\n- past continuous: *was being written*\n- present perfect: *has / have been written*\n- past perfect: *had been written*\n- future / modal: *will be written, must be written, can be written, should have been written*"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Change to the passive: *The workers are painting the school gate.* → *The school gate ___ by the workers.*",
+      "accepted": [
+        "is being painted"
+      ],
+      "explain": "*are painting* is present continuous, so the passive is **is being** + past participle: *The school gate **is being painted***. *is* because *gate* is singular."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Special structures:**\n- Two objects: *They gave her a prize* → *She was given a prize* (preferred) or *A prize was given to her.*\n- Imperatives: *Shut the door* → *Let the door be shut.*\n- Impersonal reporting: *People believe that he has resigned* → *It is believed that he has resigned* / *He is believed to have resigned.*\n- Questions: *Who wrote this?* → *By whom was this written?*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Change to the passive, using the preferred form: *The trust offered Kabir a scholarship.*",
+      "options": [
+        "A scholarship was offered Kabir by the trust.",
+        "Kabir is offered a scholarship by the trust.",
+        "Kabir was offered a scholarship by the trust.",
+        "Kabir was offering a scholarship by the trust."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "With the thing as subject you need *to*: *A scholarship was offered **to** Kabir*. The person as subject is preferred anyway.",
+        "*is offered* is present. The active *offered* is simple past, so the passive is *was offered*.",
+        null,
+        "*was offering* is active past continuous, and it changes the meaning: Kabir is not the one offering."
+      ],
+      "explain": "Two objects (*Kabir*, *a scholarship*): the person usually becomes the subject. Simple past → **was** + past participle: *Kabir **was offered** a scholarship*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Only **transitive** verbs (verbs with an object) can be made passive. *The child slept peacefully*, *The accident happened at noon*, *She arrived late* have no objects and therefore no passive form. Asking 'What was slept?' shows why."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Can it go passive?",
+      "instructions": "Only verbs with an object can be made passive. Sort each sentence.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yes",
+            "label": "Has an object: can be passive"
+          },
+          {
+            "id": "no",
+            "label": "No object: no passive"
+          }
+        ],
+        "items": [
+          {
+            "text": "The dog chased the postman.",
+            "group": "yes"
+          },
+          {
+            "text": "Meera wrote a poem.",
+            "group": "yes"
+          },
+          {
+            "text": "The storm damaged the roof.",
+            "group": "yes"
+          },
+          {
+            "text": "Papa fixed the tap.",
+            "group": "yes"
+          },
+          {
+            "text": "The baby slept all afternoon.",
+            "group": "no"
+          },
+          {
+            "text": "The train arrived late.",
+            "group": "no"
+          },
+          {
+            "text": "The children laughed loudly.",
+            "group": "no"
+          },
+          {
+            "text": "The guests stayed till midnight.",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "*chased the postman*, *wrote a poem*, *damaged the roof*, *fixed the tap* all have objects, so: *The postman was chased by the dog*, and so on. *slept, arrived, laughed, stayed* have no object, so there is nothing to move to the front."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Use the passive deliberately when:\n- the **doer is unknown or irrelevant**: *My bicycle has been stolen.*\n- the **process matters more than the person**: *The mixture was heated to 80 degrees Celsius.*\n- you want the **object as the topic**: *The Taj Mahal was built in the seventeenth century.*\n- you are writing **formal notices and rules**: *Visitors are requested not to touch the exhibits.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-grammar-editing-and-language-use-l3/photography-prohibited.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A white notice in English and Hindi: Government of India, Marine Aquarium, Time 10 am to 6 pm, Closed day Tuesday, Entry free, Photography prohibited.",
+        "caption": "A notice at the Marine Aquarium in Digha, West Bengal. Notices often use a shortened passive.",
+        "credit": {
+          "title": "File:Digha Marine Aquarium - Photography Prohibited.jpg",
+          "author": "Wikipedia:User:Ne0Freedom",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digha_Marine_Aquarium_-_Photography_Prohibited.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the notice ends *PHOTOGRAPHY PROHIBITED*. Written out as a full sentence, which is it?",
+      "options": [
+        "We prohibit photography.",
+        "Photography prohibits.",
+        "Photography is prohibited.",
+        "Photography is prohibiting."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the active, with *we* as the doer. The notice leaves the doer out.",
+        "That says photography is doing the prohibiting, which makes no sense.",
+        null,
+        "*is prohibiting* is active continuous. The passive needs the past participle *prohibited*."
+      ],
+      "explain": "The full form is the passive **Photography is prohibited** (*be* + past participle), with no agent. Notices drop the *is* to save space, and the passive keeps them impersonal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Avoid the passive when it hides responsibility or bloats the sentence. *Mistakes were made* is famous precisely because it deletes the person who made them. Examiners marking IGCSE and MYP writing reward passives used for these purposes and penalise a passive habit that makes prose limp: *It was decided by the committee that a decision would be taken* should be *The committee decided*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Make it less limp: *It was decided by the class that a picnic would be organised.*",
+      "options": [
+        "The class decided to organise a picnic.",
+        "A picnic was decided to be organised by the class.",
+        "It was decided that a picnic would be organised."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This piles up two passives and is even harder to read.",
+        "This just deletes the class. It is shorter, but now nobody is responsible for the decision."
+      ],
+      "explain": "Put the doer back as the subject and use the active: **The class decided to organise a picnic.** Same meaning, half the words."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Board note: CBSE and ICSE set direct transformation items ('Change the voice'), so mechanical accuracy matters most there. IGCSE and IB assess whether the passive is *appropriate* in your own writing."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Two parts or it isn't passive",
+      "body": "A passive always has **be + past participle**: *was written*, *is being built*, *has been sent*. *was writing* is active (it has *-ing*). *She was tired* is just *be* + an adjective. Check for both parts before you call it passive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Read any lab report and you will find the passive doing real work: *The solution was titrated against 0.1 M NaOH.* Who titrated it is irrelevant — the method must be reproducible by anyone, so the agent disappears. IB Sciences, IGCSE Coursework and CBSE practical files all follow this convention."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-english-g910-grammar-editing-and-language-use-l3/titration-1895.png",
+        "width": 960,
+        "height": 888,
+        "alt": "An old engraving: a hand tilts a long marked glass tube, a burette, so that drops fall into a cone-shaped glass with a stirring rod in it.",
+        "caption": "A titration drawn in 1895: drops run from a burette into a glass while the liquid is stirred.",
+        "credit": {
+          "title": "File:Use of an english-style burette, cold titration (Alessandri 1895.17).png",
+          "author": "valeg96",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Use_of_an_english-style_burette,_cold_titration_(Alessandri_1895.17).png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. Which sentence would suit the **method** section of a lab report about it?",
+      "options": [
+        "I added the acid drop by drop and my partner stirred.",
+        "The acid was added drop by drop while the solution was stirred.",
+        "The acid is added by me drop by drop.",
+        "Somebody adds acid and somebody stirs it."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Who did it doesn't matter in a method; anyone must be able to repeat it. The agent disappears.",
+        null,
+        "*by me* keeps a pointless agent, and a method is written in the past.",
+        "*Somebody* is an empty agent. The agentless passive says the same thing cleanly."
+      ],
+      "explain": "Lab methods use the **agentless passive** in the past: *was added*, *was stirred*. Who did it is irrelevant; the method must work for anyone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Newspapers use the passive to report before the agent is known: *Three coaches were derailed near Kharagpur early on Tuesday.* As the investigation proceeds, the active returns with a named subject.\n\nPublic notices choose the passive for impersonal authority: *Candidates are advised to reach the centre by 9 a.m.* and *Photography is strictly prohibited.* Compare the blunt active *We forbid photography* to feel the difference in register."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Write the railway notice in the impersonal passive: *Passengers ___ (request) not to lean out of the doors of a moving train.*",
+      "accepted": [
+        "are requested"
+      ],
+      "explain": "Plural subject *Passengers*, present simple passive: **are requested**. The railway (the agent) is left out, which gives the notice its impersonal authority."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The same tool can be used to evade. When a press statement says *Charges have been levied on customers*, ask who levied them. Learning to reinstate the missing agent is a genuine critical-reading skill, and IGCSE and MYP reading papers frequently ask about the *effect* of such a choice."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A circular says: *The bus fees have been increased from next term.* What question does a careful reader ask?",
+      "options": [
+        "Who increased them?",
+        "Were they increased by the students?",
+        "Is *increased* the right spelling?"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The students are very unlikely to be the agent. The circular leaves the real decision-maker out.",
+        "The spelling is fine. The interesting thing is what the sentence leaves out."
+      ],
+      "explain": "The agentless passive hides the doer. Putting the agent back (*The school management has increased the fees*) shows who is responsible."
+    }
+  ]
+}

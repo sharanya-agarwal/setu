@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The single most important shift at Grade 9-10 level is this: stop writing about characters as if they were people you met, and start writing about the **methods** by which a writer produced the impression of a person.\n\n**Direct characterisation** is the narrator simply telling you: *He was a mean, suspicious man.* It is quick, but it is also a claim you can question — especially if the narrator is unreliable."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence is **direct** characterisation?",
+      "options": [
+        "Meena slipped an extra roti onto the new boy's plate without a word.",
+        "\"Keep the change,\" Meena said, before the auto driver could count it.",
+        "Meena was the most generous woman in the colony.",
+        "Whenever Meena visited, the children ran to the gate."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This *shows* an action and lets you infer generosity. That is indirect.",
+        "This is speech, and you infer the trait yourself. That is indirect.",
+        null,
+        "This shows the effect on others; you have to work out why. That is indirect."
+      ],
+      "explain": "\"The most generous woman in the colony\" simply *tells* you the trait. That is direct characterisation: quick, but a claim you can question."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Indirect characterisation** shows, and the reader infers. Five channels are worth memorising (some schools teach them as **STEAL**):\n- **S**peech — what the character says, and *how*: register, hesitation, interruption, silence.\n- **T**houghts — what we are given of their inner life.\n- **E**ffect on others — how other characters behave around them.\n- **A**ctions — including tiny involuntary ones: the twice-straightened bag strap.\n- **L**ooks — appearance, clothing, and above all the *objects* a character keeps."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Telling or showing?",
+      "instructions": "Sort each line: does the narrator tell you the trait, or show it so you infer it?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "direct",
+            "label": "Direct (told)"
+          },
+          {
+            "id": "indirect",
+            "label": "Indirect (shown)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Mr Bose was a proud man.",
+            "group": "direct"
+          },
+          {
+            "text": "Sana was clever but lazy.",
+            "group": "direct"
+          },
+          {
+            "text": "Everyone knew Dadi was fearless.",
+            "group": "direct"
+          },
+          {
+            "text": "Mr Bose ironed his only shirt every morning, even on Sundays.",
+            "group": "indirect"
+          },
+          {
+            "text": "\"I'll finish it later,\" Sana said, for the third time that week.",
+            "group": "indirect"
+          },
+          {
+            "text": "When Dadi walked in, the shopkeeper quietly lowered his prices.",
+            "group": "indirect"
+          }
+        ]
+      },
+      "explain": "Adjectives like *proud*, *clever but lazy*, *fearless* are **told**. The ironed shirt (action, looks), the repeated excuse (speech) and the shopkeeper's reaction (effect on others) are **shown**: you infer the trait yourself."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Point to the letter",
+      "body": "For every trait you claim, point to the STEAL letter that gave it to you: Speech, Thoughts, Effect on others, Actions or Looks. If you can't point to one, you are either repeating the narrator or guessing."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l2/ticket-queue.jpg",
+        "width": 960,
+        "height": 639,
+        "alt": "People queueing at a ticket counter at Bharatpur Junction railway station. An elderly man in a dark coat and dhoti stands in the middle of the line holding a cloth bag, while young men crowd at the counter.",
+        "caption": "A ticket queue at Bharatpur Junction. Every person in it is carrying, wearing and doing things a writer could use.",
+        "credit": {
+          "title": "File:Ticket Queue - Bharatpur Junction Railway Station - India (4609964299).jpg",
+          "author": "David Brossard",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ticket_Queue_-_Bharatpur_Junction_Railway_Station_-_India_(4609964299).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo: an elderly man waits in the queue in a dark coat and dhoti, holding a cloth bag. If a writer used his clothes and the bag he carries to suggest who he is, which STEAL channel is that?",
+      "options": [
+        "Speech",
+        "Thoughts",
+        "Effect on others",
+        "Looks"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "He isn't saying anything. Clothes and objects belong to another channel.",
+        "We are given nothing of his inner life, only what he wears and carries.",
+        "That would be how other people behave around him.",
+        null
+      ],
+      "explain": "**L**ooks covers appearance, clothing, and above all the *objects* a character keeps or carries."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "tW9TG22U3Go",
+        "duration": 241,
+        "title": "Character actions in stories | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "tW9TG22U3Go",
+          "title": "Character actions in stories | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the way characters behave, towards themselves, towards others and towards objects, gives you clues about who they are."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video is about what characters *do*. Before her interview, Farah checks three times that her phone is switched off. Which STEAL channel is the writer using?",
+      "options": [
+        "Actions",
+        "Speech",
+        "Looks",
+        "Effect on others"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Farah says nothing here. Look at what she does.",
+        "Her appearance isn't described. The repeated checking is something she does.",
+        "No other character reacts to her in this moment."
+      ],
+      "explain": "Checking three times is an **action**, the kind of small, repeated, almost involuntary gesture that reveals nerves without the writer ever saying *nervous*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Then classify:\n- **Round** character: complex, contradictory, capable of surprising us convincingly.\n- **Flat** character: built around a single dominant trait. Flatness is not a fault — flat characters give the plot momentum and set off the protagonist.\n- **Dynamic** character: changes in some essential way across the narrative.\n- **Static** character: does not change — often the point, especially in stories about social entrapment.\n- **Foil**: a character whose contrasting qualities throw the protagonist's into relief. A foil need not be an enemy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a story about a village that never lets anyone change, the grandfather is exactly as stubborn on the last page as on the first, and that is the point. What kind of character is he?",
+      "options": [
+        "Dynamic",
+        "Static",
+        "Round",
+        "A foil"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A dynamic character changes in some essential way. He doesn't.",
+        null,
+        "Round means complex and capable of surprising us. Nothing here says he surprises us; the key fact is that he does not change.",
+        "A foil throws another character's qualities into relief. We are only told about his own lack of change."
+      ],
+      "explain": "A **static** character does not change, and that is often the point, especially in stories about social entrapment like this village."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A flat character is a sign that the writer has done a weak job.",
+      "answer": false,
+      "why": "Flatness is not a fault: flat characters give the plot momentum and set off the protagonist.",
+      "explain": "Flat means built around a single dominant trait. Writers use flat characters on purpose."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Finally, always ask about **motivation** (what the character wants) and the gap between **stated** and **actual** motive. That gap is where most of the marks live."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*(1) Kabir arrived eleven minutes early and stood exactly where the queue would form.*\n*(2) He straightened the strap of his bag twice.*\n*(3) \"You can go ahead of me,\" he said to the woman with the child. \"I'm not in a hurry.\"*\n*(4) His fingers, though, kept turning the folded letter over and over.*\n*(5) The clerk called his name, and he did not move.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "First question for any character: what does the narrator directly tell us about Kabir?",
+      "options": [
+        "That he is a nervous man",
+        "That he is kind to the woman with the child",
+        "Almost nothing: there is no adjective of character at all"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The word *nervous* never appears. You may infer it, but that is not being told.",
+        "The narrator never calls him kind. That is his own speech, which we have to judge.",
+        null
+      ],
+      "reveal": "**What is directly told?** Almost nothing. There is no adjective of character anywhere in the passage — the writer refuses to summarise Kabir.",
+      "explain": "The writer refuses to summarise Kabir, so everything we learn must be inferred."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Kabir says, \"I'm not in a hurry.\" Should the reader believe him?",
+      "options": [
+        "Yes: he lets the woman go ahead, so he must be relaxed",
+        "No: arriving eleven minutes early and turning the letter over and over contradict it",
+        "We can't tell: the passage gives no clues either way"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Letting her go first is what he *says* and does politely. His hands tell a different story.",
+        null,
+        "There are plenty of clues: the timing, the strap, the letter. Look at what his body does."
+      ],
+      "reveal": "**What is indirectly shown?**\n- *Action*: \"eleven minutes early\", \"exactly where the queue would form\" — the precision of \"eleven\" and \"exactly\" suggests a man managing anxiety through control.\n- *Action, involuntary*: straightening the strap **twice**; the letter turned \"over and over\". Repetition of gesture signals repetition of thought.\n- *Speech*: \"I'm not in a hurry\" is a **lie the reader can detect**, because sentences 1 and 4 have already contradicted it. The gap between what he says and what his hands do is the whole characterisation.",
+      "explain": "The gap between what he says and what his hands do *is* the characterisation: the reader detects the lie."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Finally the clerk calls his name and \"he did not move.\" What does this ending show about his courtesy?",
+      "options": [
+        "It was real generosity all along",
+        "He did not hear the clerk",
+        "It was a way of putting off what he dreaded"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "If he were simply generous, he would step forward when his own turn came.",
+        "Nothing suggests he didn't hear. The writer chooses \"did not move\", not \"did not hear\".",
+        null
+      ],
+      "reveal": "- *Object*: the folded letter — a thing carried, therefore a thing feared.\n- *Final action*: \"he did not move.\" Courtesy was never generosity; it was **deferral**.",
+      "explain": "The letter he carries is feared, and his politeness was **deferral**: letting others go first postponed his own turn."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Model analytical sentences:**\n*The writer characterises Kabir almost entirely through his hands. While his speech offers an easy courtesy — \"I'm not in a hurry\" — his fingers, \"turning the folded letter over and over\", betray the dread that the sentence is designed to conceal; by the time he \"did not move\", the reader understands that letting others go first was never kindness but postponement.*\n\nNote the technique: quote **short**, embed the quotation **inside** your sentence, and always end on the inference."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which sentence uses the technique the lesson recommends: short quotation, embedded, ending on the inference?",
+      "options": [
+        "The writer says, \"His fingers, though, kept turning the folded letter over and over,\" which shows he was nervous.",
+        "Kabir's fingers, \"turning the folded letter over and over\", betray a dread his polite words try to hide.",
+        "Kabir was nervous. Quote: \"He straightened the strap of his bag twice.\"",
+        "Kabir is a very nervous and worried person in this passage."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The quotation is long and bolted on with *The writer says*, and it ends on a flat label.",
+        null,
+        "The quotation is dropped in on its own, not woven into your sentence, and the inference comes first.",
+        "There is no evidence here at all, and *nervous and worried* describes a person, not the writer's method."
+      ],
+      "explain": "Quote **short**, embed it **inside** your own sentence, and end on the **inference** (the dread being hidden)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Weak character writing sounds like a school report: *He is a nice, kind person who cares about others.* Strong character writing sounds like evidence.\n\nUpgrade your vocabulary. Instead of *nice*, choose the accurate word: **deferential, ingratiating, dutiful, conciliatory, self-effacing, sycophantic**. Instead of *bad*: **callous, expedient, vindictive, indifferent, morally evasive**. Each of these makes a *claim* you must then prove — which is exactly what examiners reward."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In a story, Mr Kulkarni laughs loudly at every joke his boss makes and praises each idea, hoping for a promotion. Which word is most precise?",
+      "options": [
+        "Nice",
+        "Ingratiating",
+        "Callous",
+        "Indifferent"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Nice* is the school-report word the lesson warns against. It doesn't capture *why* he praises.",
+        null,
+        "Callous means cruelly unfeeling. He is trying hard to please, not hurting anyone.",
+        "Indifferent means not caring. He cares very much what his boss thinks."
+      ],
+      "explain": "**Ingratiating** means trying to win favour by flattery, and it is a claim you can now prove from his laughter and praise."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Ban the report-card words",
+      "body": "Before you hand in, search your answer for *nice*, *good*, *bad*, *kind* and *mean*. Swap each one for a precise word (*deferential*, *callous*, *self-effacing*) and make sure a quotation proves it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Three habits that raise a grade:\n- **Comment on method, not just trait.** \"The writer withholds Kabir's thoughts and lets his hands speak instead\" beats \"Kabir is nervous.\"\n- **Track change.** If the character is dynamic, locate the exact sentence where the change turns.\n- **Hedge honestly.** Use *suggests, implies, hints, invites the reader to infer*. Overconfident readings of ambiguous characters lose marks; controlled tentativeness gains them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kabir's silence at the end could mean several things. Which sentence hedges honestly?",
+      "options": [
+        "Kabir is definitely terrified of the letter.",
+        "Kabir's stillness suggests that he dreads what the letter will bring.",
+        "Kabir is nervous.",
+        "It is impossible to say anything about Kabir."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "\"Definitely\" is overconfident about an ambiguous character, which loses marks.",
+        null,
+        "This names a trait but says nothing about method, and gives no evidence.",
+        "Too timid: the text gives plenty of evidence. Hedge, but still make a claim."
+      ],
+      "explain": "*Suggests* makes a clear claim while admitting it is an inference: controlled tentativeness gains marks."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Board note: ICSE and CBSE character questions often ask you to 'justify' a trait — the mark scheme wants **trait + textual evidence + brief explanation**, usually three times over. IGCSE and MYP reward the extra step of commenting on the *writer's* choices."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "An exam question asks you to justify that Ravi is self-effacing. Put the parts of one strong answer in order.",
+      "items": [
+        "Ravi is self-effacing.",
+        "When praised for the project, he mutters, \"Oh, it was nothing, really.\"",
+        "Brushing the praise aside shows he is uncomfortable taking credit for himself."
+      ],
+      "explain": "**Trait + textual evidence + brief explanation**: the shape the mark scheme wants, usually three times over."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A casting director watching sixty audition tapes is doing exactly this. Nobody says \"I am anxious\"; the director reads it from where the hands go.\n\nSo does a job interviewer who notices that a candidate says \"we\" for successes and \"I\" for decisions. So does a doctor who watches how a patient describes pain. So do you, in about four seconds, when you decide from a stranger's profile photo, bio and three posts what kind of person they are — and, importantly, when you are *wrong*, it is usually because you accepted the direct characterisation (the bio) instead of the indirect (the posts)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A classmate's profile bio says *always calm, never stressed*, but most of their posts are angry rants about traffic. Which should you trust more, and why?",
+      "options": [
+        "The bio, because it is what they say about themselves",
+        "Neither, because online profiles tell you nothing",
+        "The posts, because behaviour is indirect evidence the bio's claim can't hide",
+        "The bio, because it is shorter and clearer"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The bio is direct characterisation: a claim. The lesson says that is where we usually go wrong.",
+        "They tell you quite a lot, as long as you read the behaviour, not just the claim.",
+        null,
+        "Being short and clear doesn't make a claim true."
+      ],
+      "explain": "The bio is **direct** characterisation; the posts are **indirect**. When the two clash, the behaviour is usually the better evidence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "That is a literary skill with a real cost attached: the ability to notice the gap between what someone claims about themselves and what their behaviour shows. Prose fiction is a training ground for it, because the writer has planted the evidence deliberately and you can check your reading against the text."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: *\"Take your time, beta,\" said the shopkeeper, already pulling down the shutter.* What does the writer's technique reveal?",
+      "options": [
+        "The shopkeeper is patient and kind",
+        "The shopkeeper is talking to his own child",
+        "The shutter is broken",
+        "A gap between his stated patience and his actual hurry"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That's only what he *says*. His action says the opposite.",
+        "*Beta* is a friendly address that adults use for many young people; it doesn't change what the action reveals.",
+        "Nothing suggests the shutter is broken. He is choosing to close it.",
+        null
+      ],
+      "explain": "His words claim patience; his action (*already pulling down the shutter*) shows he wants to close. The gap between stated and actual motive is where the marks live."
+    }
+  ]
+}

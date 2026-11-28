@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Development** is not a single destination. What counts as 'progress' depends on who you ask.\n\n- A *landless rural labourer* wants more days of work and a fair wage.\n- A *prosperous farmer from Punjab* wants a higher support price for crops and cheap labourers.\n- A *girl from a well-off urban family* may want the same freedom to study and choose a career that her brother has.\n- An *industrialist* wants better roads, assured power and easier credit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Meena has no land of her own and works on other people's fields near Gaya, in Bihar. Which goal is most likely at the top of her list?",
+      "options": [
+        "A higher support price for the wheat she grows",
+        "More days of work in the year and a fair daily wage",
+        "Easier bank credit to expand a factory",
+        "Better highways for her trucks"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the goal of a farmer who owns land and sells crops. Meena has no land, so she sells her labour, not wheat.",
+        null,
+        "That is an industrialist's goal. Meena does not own a business.",
+        "Better roads matter most to someone moving goods by truck, like an industrialist. Think about what a labourer without land needs."
+      ],
+      "explain": "A **landless labourer** earns only when someone hires her, so more days of work and a fair wage come first. Each person's goals come from their own situation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Two things follow. First, **different persons can have different developmental goals** — the same policy (say, building a dam) is development for one group and destruction for another. Second, what may be development for one may be **destructive** for another. This is the classic 'conflicting goals' argument that CBSE, ICSE and IB MYP all open the topic with."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l1/sardar-sarovar-dam.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "The huge concrete wall of the Sardar Sarovar Dam, with a row of curved spillways stained by water, and hills behind it.",
+        "caption": "The Sardar Sarovar Dam on the Narmada river in Gujarat brings water and electricity to millions, but its reservoir also flooded villages upstream.",
+        "credit": {
+          "title": "File:Sardar Sarovar Dam 2006, India.jpg",
+          "author": "AceFighter19",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sardar_Sarovar_Dam_2006%2C_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of the dam. For which group could this dam feel like **destruction** rather than development?",
+      "options": [
+        "Farmers far downstream who now get canal water",
+        "Factories in cities that get more electricity",
+        "Families whose village and fields went under the reservoir",
+        "Towns that get piped drinking water"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Canal water helps these farmers grow more, so for them the dam is development.",
+        "More power helps factories run, so for them the dam is development.",
+        null,
+        "Piped water is a gain for these towns, so for them the dam is development."
+      ],
+      "explain": "The same project can be **development for one group and destruction for another**. Families who lose their homes and land pay the price while others gain water and power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Equally important: people want *more than* income. Alongside a higher income they want **equal treatment, freedom, security and respect** — what economists call **non-material goals**. A job may pay well but be far from family or offer no security; most people weigh a *mix* of goals, not money alone. Cambridge IGCSE frames the same idea as the difference between **economic growth** (a rise in real output) and **economic development** (a rise in living standards and welfare)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Growth is more, development is better",
+      "body": "**Growth** = *more* is produced (a bigger pile of goods and money). **Development** = people's lives get *better* (health, schooling, freedom, safety, respect). A country can have growth without much development if the extra money never reaches people's lives."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Material or non-material?",
+      "instructions": "Sort each goal: is it about money and things, or about how people are treated and how they feel?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mat",
+            "label": "Material (income and things)"
+          },
+          {
+            "id": "non",
+            "label": "Non-material"
+          }
+        ],
+        "items": [
+          {
+            "text": "A pay rise of ₹2,000 a month",
+            "group": "mat"
+          },
+          {
+            "text": "Buying a scooter",
+            "group": "mat"
+          },
+          {
+            "text": "More days of paid work",
+            "group": "mat"
+          },
+          {
+            "text": "Being treated as an equal at work",
+            "group": "non"
+          },
+          {
+            "text": "Feeling safe walking home at night",
+            "group": "non"
+          },
+          {
+            "text": "Freedom to choose your own career",
+            "group": "non"
+          },
+          {
+            "text": "A job you cannot lose without reason",
+            "group": "non"
+          }
+        ]
+      },
+      "explain": "Pay, goods and more paid days are **material** goals. Equal treatment, safety, freedom and job security are **non-material** goals: money alone cannot buy them, yet people weigh them alongside income."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Arjun is offered ₹40,000 a month in a far-off city with no job security, or ₹32,000 a month in a permanent job near his family. Since the first pays more, every sensible person would take it.",
+      "answer": false,
+      "why": "People weigh a **mix** of goals. Security, being near family and respect are non-material goals that can matter more than the extra ₹8,000.",
+      "explain": "Income is only one goal. Many people would choose the lower-paid permanent job because it also gives security and time with family."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "To compare countries we need one common measure. The **World Development Report** of the World Bank uses **average income**, also called **per capita income**.\n\n`Per capita income = National income ÷ Total population`\n\nNational income here is usually **Gross National Income (GNI)** measured in US dollars so countries can be compared. In the World Bank's classification, high-income (rich) countries are those with very high per capita income and low-income countries those with very low per capita income; India sits in the **middle-income** group."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A small country has a national income of ₹900 crore and a population of 3 crore. Its per capita income is ₹___",
+      "accepted": [
+        "300"
+      ],
+      "explain": "Per capita income = national income ÷ population = 900 ÷ 3 = **₹300** per person."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Worked example.* Two countries each have 5 residents and each has a total income of ₹50,000 per month.\n\n- Country A: 9,000 + 9,500 + 10,000 + 10,500 + 11,000 = 50,000 → per capita = **₹10,000**"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now Country B: its five residents earn ₹500, ₹500, ₹500, ₹500 and ₹48,000. What's the next step to find its per capita income?",
+      "options": [
+        "Divide only the biggest income, 48,000, by 5",
+        "Add all five incomes, then divide by the 5 residents",
+        "Take the most common income, ₹500"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That leaves out the other four people's incomes. The average uses everyone's income.",
+        null,
+        "The most common value is not the average. Per capita income is the total income shared equally among everyone."
+      ],
+      "reveal": "- Country B: 500 + 500 + 500 + 500 + 48,000 = 50,000 → per capita = **₹10,000**",
+      "explain": "Add every income to get the total (₹50,000), then divide by the number of people (5): **₹10,000**, exactly the same as Country A."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The averages are *identical*, yet in Country B four out of five people are desperately poor. **Average income tells us nothing about distribution.** This is why we supplement it with measures of poverty and inequality, and why two states with similar per capita income can have very different living conditions."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "One rich person, one average",
+      "instructions": "This is Country B. Drag the slider to change only the richest person's income, and watch the average and the other four people.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Richest person's income (₹ thousand)",
+          "min": 1,
+          "max": 60,
+          "start": 48
+        },
+        "bars": [
+          {
+            "label": "Richest person (₹)",
+            "per": 1000
+          },
+          {
+            "label": "Average income (₹)",
+            "per": 200,
+            "plus": 400
+          },
+          {
+            "label": "Each of the other four (₹)",
+            "per": 0,
+            "plus": 500
+          }
+        ],
+        "readout": "The richest person earns ₹{0}. The average is ₹{1}, but each of the other four still earns ₹{2}."
+      },
+      "challenge": {
+        "scenario": "A news report says Country B's average income is ₹6400 a month. The other four people still earn ₹500 each, so the average depends on the richest person.",
+        "target": {
+          "x": 30
+        },
+        "ask": {
+          "prompt": "Use the slider to make the average ₹6400. How much does the richest person earn?",
+          "answer": 30000,
+          "unit": "rupees",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the slider and watch the Average income bar. Stop when it shows ₹6400.",
+          "The total is 5 × ₹6400 = ₹32,000, and the other four earn ₹2,000 between them. Read the Richest person bar to check."
+        ],
+        "explain": "An average of ₹6400 for 5 people is a total of ₹32,000. The other four earn 4 × ₹500 = ₹2,000, so the richest earns ₹32,000 − ₹2,000 = **₹30,000**. The average looks healthy, yet four out of five people earn only ₹500.",
+        "hi": {
+          "scenario": "एक समाचार में बताया गया है कि देश B की औसत आय ₹6400 महीना है। बाकी चार लोग अब भी ₹500-₹500 कमाते हैं, तो औसत सबसे अमीर व्यक्ति पर टिका है।",
+          "prompt": "स्लाइडर से औसत ₹6400 कीजिए। सबसे अमीर व्यक्ति कितना कमाता है?",
+          "unit": "रुपये",
+          "hints": [
+            "स्लाइडर खींचिए और Average income वाली पट्टी देखिए। जब वह ₹6400 दिखाए, तब रुकिए।",
+            "कुल = 5 × ₹6400 = ₹32,000, और बाकी चार मिलकर ₹2,000 कमाते हैं। जाँचने के लिए Richest person वाली पट्टी पढ़िए।"
+          ],
+          "explain": "5 लोगों का औसत ₹6400 यानी कुल ₹32,000। बाकी चार 4 × ₹500 = ₹2,000 कमाते हैं, तो सबसे अमीर ₹32,000 − ₹2,000 = **₹30,000** कमाता है। औसत अच्छा दिखता है, फिर भी पाँच में से चार लोग सिर्फ़ ₹500 कमाते हैं।"
+        }
+      },
+      "question": {
+        "prompt": "Push the richest person's income up from ₹48,000 to ₹60,000. What happens?",
+        "options": [
+          "Everyone's income goes up a little",
+          "The average rises to ₹12,400, but the other four still earn ₹500 each",
+          "The average stays at ₹10,000"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "Only one person's income changed. The bar for the other four does not move at all.",
+          null,
+          "The average uses the total, and the total grew by ₹12,000, so the average must rise."
+        ],
+        "explain": "The total rises by ₹12,000, so the average rises by 12,000 ÷ 5 = ₹2,400 to **₹12,400**. The four poorest are no better off. An average can rise while most people gain nothing."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "An average hides the spread",
+      "body": "A high average does not mean most people are well off. Before trusting an average, ask: *who actually earns it?* One very rich family can lift the average of a whole village while everyone else stays poor."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "A second limitation: per capita income ignores things money cannot buy — clean air, a disease-free environment, peace, or an unpolluted river."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A town's per capita income doubles in ten years after a chemical factory opens. Which change would per capita income completely miss?",
+      "options": [
+        "The wages paid to factory workers",
+        "The factory's profits",
+        "The river beside the town becoming polluted",
+        "Extra money spent in local shops"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Wages are income, so they are counted.",
+        "Profits are income too, so they are counted.",
+        null,
+        "Shop sales are counted as income for the shopkeepers."
+      ],
+      "explain": "Per capita income counts only money. A clean river, clean air or peace cannot be bought with money, so their loss **does not show up** in the average."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Because money is a poor proxy for well-being, we use **non-income indicators**. The ones named in the Class X syllabus are:\n\n- **Infant Mortality Rate (IMR)** — the number of children who die before the age of one year, per **1,000 live births** in a given year. A sensitive measure of nutrition, sanitation and health services.\n- **Literacy Rate** — the proportion of the **literate population in the 7-and-above age group**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "In one district, 20,000 babies were born alive in a year and 500 of them died before their first birthday. The Infant Mortality Rate is ___ per 1,000 live births.",
+      "accepted": [
+        "25"
+      ],
+      "explain": "IMR = deaths before age one per 1,000 live births. 500 ÷ 20,000 × 1,000 = **25**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Net Attendance Ratio (NAR)** — the number of children of a given age group *actually attending* school as a percentage of the total children in that age group (Class 1-8 corresponds to age 6-14).\n- **Body Mass Index (BMI)** — `weight (kg) ÷ height (m)²`; below 18.5 suggests undernourishment, above 25 suggests overweight. Used to judge whether people are *adequately nourished*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Ravi weighs 45 kg and is 1.5 m tall. Work out his BMI. What does it suggest?",
+      "options": [
+        "BMI 30: overweight",
+        "BMI 20: adequately nourished",
+        "BMI 20: undernourished",
+        "BMI 30: undernourished"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "45 ÷ 1.5 = 30 forgets to square the height. Height must be squared first: 1.5 × 1.5 = 2.25.",
+        null,
+        "20 is right, but undernourishment means a BMI below 18.5. 20 is between 18.5 and 25.",
+        "45 ÷ 1.5 forgets to square the height, and 30 would not mean undernourished anyway."
+      ],
+      "explain": "BMI = weight ÷ height² = 45 ÷ (1.5 × 1.5) = 45 ÷ 2.25 = **20**. That lies between 18.5 and 25, so Ravi is adequately nourished."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The UNDP's **Human Development Report** ranks countries by the **Human Development Index (HDI)**, which combines three dimensions:\n\n- **Health** — life expectancy at birth\n- **Education** — mean years and expected years of schooling\n- **Standard of living** — GNI per capita at purchasing power parity\n\nBecause HDI is broader than income, a country can rank far higher on HDI than on per capita income (Sri Lanka has historically done so relative to India), or far lower (several oil-rich states)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "HDI is three Ls",
+      "body": "**L**ong life (life expectancy), **L**earning (years of schooling) and **L**iving standard (GNI per capita). If an answer about HDI mentions only income, it has missed two of the three Ls."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "EqJcNnijmdQ",
+        "title": "What’s the best country to live in?",
+        "channel": "TED-Ed",
+        "duration": 242,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "EqJcNnijmdQ",
+          "title": "What’s the best country to live in?",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "why GDP alone is a poor way to judge how well people live, and why experts prefer a set of several measures."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video argues that one money figure is not enough to judge how well people live. Which measure from this lesson combines life expectancy, schooling and income into one ranking?",
+      "options": [
+        "Per capita income",
+        "Infant Mortality Rate",
+        "Human Development Index",
+        "Body Mass Index"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Per capita income is money only. It is just one of the three parts of the index you need.",
+        "IMR measures child deaths only, one part of health.",
+        null,
+        "BMI checks whether a person is adequately nourished. It does not rank countries."
+      ],
+      "explain": "The UNDP's **Human Development Index** joins health (life expectancy), education (schooling) and standard of living (GNI per capita), so a country can rank higher or lower on it than on income alone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In the NCERT data set, **Haryana has a higher per capita income than Kerala, yet Kerala has a much lower Infant Mortality Rate and higher literacy and school attendance.** Why? Because Kerala has a dense network of functioning **primary health centres, schools and a wide public distribution system (PDS)**. Money in your pocket cannot buy a hospital that does not exist in your district. This single comparison is the most-asked application question on this chapter in CBSE boards."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l1/kerala-health-centre.jpg",
+        "width": 960,
+        "height": 501,
+        "alt": "A two-storey cream building with red window frames among trees, with notices and a banner in Malayalam on its front wall: a primary health centre in Kerala.",
+        "caption": "A primary health centre at Peruva in Kannur district, Kerala. A dense network of centres like this is one reason Kerala's infant mortality is low.",
+        "credit": {
+          "title": "File:Primary Health Centre, Peruva, Kalayad, Kannur.JPG",
+          "author": "Vinayaraj",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Primary_Health_Centre%2C_Peruva%2C_Kalayad%2C_Kannur.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the health centre. District X has a higher per capita income than District Y, but only District Y has centres like this in every block. Which is most likely?",
+      "options": [
+        "District X has the lower infant mortality, because its families have more money",
+        "District Y has the lower infant mortality, because care is close by for everyone",
+        "Both have the same infant mortality, because income decides health",
+        "We cannot say anything without knowing BMI"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Money in a pocket cannot buy a hospital that does not exist nearby. That is exactly the Kerala and Haryana lesson.",
+        null,
+        "Kerala has a lower income than Haryana but much lower infant mortality, so income does not decide health on its own.",
+        "BMI is useful, but the key clue here is whether health services exist close by."
+      ],
+      "explain": "Like Kerala, **District Y** can save more babies because public health centres, schools and the PDS reach everyone. Public facilities can matter more than average income."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The second frontier is **sustainability**. Development is sustainable only if the resource base is not destroyed for the next generation.\n\n- **Groundwater** is a *renewable* resource, but in large parts of Punjab, Haryana, western Uttar Pradesh and Rajasthan the rate of extraction exceeds the rate of recharge — an **over-use** crisis affecting agriculture and drinking water.\n- **Crude oil** is *non-renewable* and finite; known reserves will last only a few more decades at current rates of use."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Groundwater is a renewable resource, so a state can never run short of it however much it pumps.",
+      "answer": false,
+      "why": "Renewable means it can be refilled, not that it is endless. In Punjab, Haryana, western Uttar Pradesh and Rajasthan water is pumped out faster than rain refills it.",
+      "explain": "A renewable resource is still **over-used** when extraction is faster than recharge. That is why groundwater levels are falling in parts of north India."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "So the question is no longer only 'How much have we grown?' but 'Can this growth be maintained?' IB MYP students should note this connects directly to the Sustainable Development Goals; IGCSE candidates meet it as the **environmental cost of growth**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a state's farm income jumps 10% in a year because farmers pump groundwater twice as fast as the rain refills it. What is the best verdict?",
+      "options": [
+        "Good development, because income went up",
+        "Not growth at all, because water is free",
+        "Sustainable, because groundwater is renewable",
+        "Growth today, but not sustainable: the water will not last for the next generation"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Income rose, but development must also last. Ask: can this growth be maintained?",
+        "Farm income did rise, so there was growth. The problem is whether it can continue.",
+        "Renewable resources can still be over-used. Here extraction is double the recharge.",
+        null
+      ],
+      "explain": "The question is not only *how much have we grown?* but *can this growth be maintained?* Using up groundwater faster than it refills **destroys the resource base** for the next generation."
+    }
+  ]
+}

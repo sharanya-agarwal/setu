@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "As free electrons drift through a conductor they repeatedly collide with the vibrating positive ions of the lattice. This opposition to the flow of charge is **resistance**, symbol *R*, defined as\n\n`R = V / I`\n\nThe SI unit is the **ohm (Ω)**: a conductor has a resistance of 1 Ω if a pd of 1 V across it drives a current of 1 A. So 1 Ω = 1 V/A."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A pd of 6 V across a torch bulb drives a current of 0.3 A. Its resistance is ___ Ω.",
+      "accepted": [
+        "20"
+      ],
+      "explain": "R = V / I = 6 ÷ 0.3 = **20 Ω**. Check the units: volts ÷ amps = ohms."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Ohm's law (Georg Simon Ohm, 1827):** *the current flowing through a conductor is directly proportional to the potential difference across its ends, provided the physical conditions — especially temperature — remain constant.*\n\n`V ∝ I`  hence  `V = I R`\n\nRead the conditions carefully — they are worth marks. Ohm's law is **not** a universal law; it is obeyed only by **ohmic conductors** (metals and alloys at constant temperature). Devices that disobey it are **non-ohmic**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Ohm's law works for every conductor, whatever its temperature.",
+      "answer": false,
+      "why": "Ohm's law holds only while the physical conditions, especially temperature, stay constant, and only for ohmic conductors such as metals and alloys. Devices that disobey it are non-ohmic.",
+      "explain": "The conditions are part of the law: *current is proportional to pd, provided the temperature stays constant*. Leave them out and you lose marks."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**V-I graphs (described):**\n- *Ohmic conductor (e.g. nichrome wire at constant temperature):* plotting V on the y-axis against I on the x-axis gives a **straight line passing through the origin**. Its **slope = V/I = R**. A steeper line means a larger resistance.\n- *Filament lamp:* the V-I graph **curves away from the I-axis** (the line bends upwards). As current increases the filament heats to about 2500 °C, the lattice ions vibrate more, collisions increase and **resistance rises**. Non-ohmic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Two wires P and Q are tested at constant temperature. On a graph of V (up) against I (along), both give straight lines through the origin, but **P's line is steeper**. Which wire has the larger resistance?",
+      "options": [
+        "Q, because its line is flatter",
+        "They are equal, because both lines pass through the origin",
+        "P, because slope = V/I = R",
+        "You cannot tell without numbers"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A flatter line means less V for each amp, so a smaller resistance.",
+        "Passing through the origin shows both are ohmic. The slope tells you how big R is.",
+        null,
+        "The slope itself is V/I, which is R. A steeper line already tells you R is bigger."
+      ],
+      "explain": "On a V-I graph the **slope = V/I = R**. A steeper line means more volts are needed for each amp, so **P** has the larger resistance."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "5-8R7xITXrY",
+        "duration": 508,
+        "title": "Ohm's law graph (verifying Ohm's law)",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "5-8R7xITXrY",
+          "title": "Ohm's law graph (verifying Ohm's law)",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how readings of V and I are plotted to check Ohm's law, why a straight line through the origin matters, and the difference between ohmic and non-ohmic devices."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, a graph is used to test whether a device obeys Ohm's law. Which V-I graph shows an **ohmic** conductor?",
+      "options": [
+        "A straight line through the origin",
+        "A line that bends upwards as the current grows",
+        "A flat line: V stays the same for every current",
+        "Any line that starts above zero"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is the filament lamp: its resistance rises as it heats, so it is non-ohmic.",
+        "Then V would not be proportional to I at all.",
+        "V ∝ I means zero current at zero pd, so the line must pass through the origin."
+      ],
+      "explain": "V ∝ I gives a **straight line through the origin**, with slope R. Any curve, like the filament lamp's, means the resistance is changing, so the device is non-ohmic."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- *Semiconductor diode:* conducts freely one way above about 0.7 V and blocks the other way — strongly non-ohmic.\n- *Thermistor (NTC):* resistance **falls** sharply as temperature rises.\n\n**Effect of temperature:** for metals, resistance **increases** with temperature. For semiconductors and electrolytes it **decreases**. Alloys such as manganin and constantan have very small temperature coefficients, which is why they are used for standard resistance coils."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Ohmic or non-ohmic?",
+      "instructions": "Tap each device into the right group. Ask: does its resistance stay the same as the current changes?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "o",
+            "label": "Ohmic"
+          },
+          {
+            "id": "n",
+            "label": "Non-ohmic"
+          }
+        ],
+        "items": [
+          {
+            "text": "Nichrome wire at constant temperature",
+            "group": "o"
+          },
+          {
+            "text": "Manganin coil in a resistance box",
+            "group": "o"
+          },
+          {
+            "text": "Copper wire kept cool",
+            "group": "o"
+          },
+          {
+            "text": "Filament lamp",
+            "group": "n"
+          },
+          {
+            "text": "Semiconductor diode",
+            "group": "n"
+          },
+          {
+            "text": "NTC thermistor",
+            "group": "n"
+          }
+        ]
+      },
+      "explain": "Metals and alloys at constant temperature are **ohmic**: straight line through the origin. A **filament lamp** heats up so its resistance rises, a **diode** conducts only one way, and a **thermistor's** resistance falls as it warms. All three are **non-ohmic**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Metals up, semiconductors down",
+      "body": "Heat a **metal** and its ions jiggle more, so resistance goes **up** (the filament lamp). Heat a **semiconductor** or thermistor and resistance goes **down**. Alloys like manganin barely change, which is why lab resistance coils use them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Experiment shows that the resistance of a uniform wire depends on:\n\n- **Length (l):** R ∝ l — a longer wire means more collisions, more resistance.\n- **Area of cross-section (A):** R ∝ 1/A — a thicker wire gives the electrons more parallel paths, so less resistance.\n- **Nature of the material:** copper conducts far better than nichrome of the same dimensions.\n- **Temperature:** rising temperature raises resistance in metals."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kabir's 1 m piece of wire has a resistance of 2 Ω. He swaps it for **3 m of the same wire**. What is the new resistance?",
+      "options": [
+        "2/3 Ω",
+        "6 Ω",
+        "2 Ω",
+        "18 Ω"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A longer wire means more collisions, so more resistance, not less.",
+        null,
+        "Same wire, but longer. Resistance depends on length: R ∝ l.",
+        "That squares the 3. Only *stretching* a wire (which also thins it) gives a square. Here the thickness is unchanged."
+      ],
+      "explain": "R ∝ l, so 3 times the length gives 3 times the resistance: 3 x 2 = **6 Ω**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Combining the first three:\n\n`R = ρ l / A`   and so   `ρ = R A / l`\n\nHere **ρ (rho) is the resistivity** (also called specific resistance) of the material. Rearranging, ρ has units of **Ω m** (ohm metre), *not* Ω/m — a very common slip in exams."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In ρ = R A / l, R is in Ω, A in m² and l in m. What is the unit of resistivity?",
+      "options": [
+        "Ω / m",
+        "Ω m²",
+        "Ω",
+        "Ω m"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This is the classic exam slip. Work it through: Ω x m² ÷ m.",
+        "One of the metres cancels: m² ÷ m = m.",
+        "The m² and the m do not cancel completely.",
+        null
+      ],
+      "explain": "Ω x m² ÷ m = **Ω m** (ohm metre), *not* Ω/m."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Definition:** resistivity is the resistance of a conductor of that material of unit length and unit area of cross-section (1 m long, 1 m² in area) at a given temperature.\n\nResistivity is a **property of the material** only. It does *not* depend on the length or thickness of the sample — stretch a wire and its resistance changes, but its resistivity does not."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Sneha cuts a copper wire in half. Each half has half the resistance, and also half the resistivity.",
+      "answer": false,
+      "why": "Each half does have half the resistance (R ∝ l), but resistivity is a property of the material only. It is still copper, so ρ is unchanged.",
+      "explain": "Resistance depends on the size and shape of the sample; **resistivity** depends only on the **material** (and temperature)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Typical values at 20 °C (approximate):**\n- Silver 1.60 x 10^-8 Ω m — the best conductor\n- Copper 1.62 x 10^-8 Ω m\n- Aluminium 2.63 x 10^-8 Ω m\n- Nichrome 1.0 x 10^-6 Ω m — about 60 times that of copper\n- Rubber / glass 10^12 to 10^17 Ω m — insulators\n\nMetals: 10^-8 to 10^-6 Ω m. Insulators: 10^12 to 10^17 Ω m. Alloys generally have higher resistivity than their constituent metals, and do not oxidise readily at high temperature — which is exactly what a heating element needs."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Copper or nichrome?",
+      "instructions": "Two wires have the same thickness, 1 mm². One is copper, one is nichrome. Drag to make both wires longer and compare their resistances.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Length of each wire (m)",
+          "min": 1,
+          "max": 10,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Nichrome",
+            "per": 1
+          },
+          {
+            "label": "Copper",
+            "per": 0.0162
+          }
+        ],
+        "unit": "Ω",
+        "readout": "{x} m of wire: nichrome is {0} Ω but copper is only {1} Ω."
+      },
+      "challenge": {
+        "scenario": "An electric iron's heating element needs 7 Ω, made from nichrome wire 1 mm² thick. A curious student wonders what a copper wire of the same length and thickness would give instead.",
+        "target": {
+          "x": 7
+        },
+        "ask": {
+          "prompt": "Use the slider to make the nichrome 7 Ω. What would the copper wire of that length be, in ohms?",
+          "answer": 0.11,
+          "unit": "Ω",
+          "tolerance": 0.01,
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the Length slider and watch the Nichrome bar. Stop when it shows 7 Ω, then read the Copper bar.",
+          "Each metre of copper adds only 0.0162 Ω. Multiply that by the length you found."
+        ],
+        "explain": "Nichrome gives 1 Ω per metre here, so the element is 7 m long. The same 7 m of copper gives 7 × 0.0162 ≈ **0.11 Ω**, far too little to heat up, which is why heating elements use nichrome.",
+        "hi": {
+          "scenario": "बिजली की इस्त्री के तापन-तत्व को 7 Ω चाहिए, जो 1 mm² मोटे नाइक्रोम तार से बनता है। एक जिज्ञासु विद्यार्थी सोचता है कि उतनी ही लंबाई और मोटाई का ताँबे का तार कितना देता।",
+          "prompt": "स्लाइडर से नाइक्रोम को 7 Ω बनाइए। उतनी लंबाई का ताँबे का तार कितने ओम का होगा?",
+          "unit": "Ω",
+          "hints": [
+            "Length स्लाइडर को खिसकाइए और Nichrome वाली पट्टी देखिए। जब वह 7 Ω दिखाए, तब रुकिए और Copper वाली पट्टी पढ़िए।",
+            "ताँबे का हर मीटर सिर्फ़ 0.0162 Ω जोड़ता है। उसे मिली हुई लंबाई से गुणा कीजिए।"
+          ],
+          "explain": "यहाँ नाइक्रोम हर मीटर 1 Ω देता है, तो तत्व 7 m लंबा है। उतना ही 7 m ताँबा 7 × 0.0162 ≈ **0.11 Ω** देता है, जो गर्म होने के लिए बहुत कम है; इसीलिए तापन-तत्व नाइक्रोम के बनते हैं।"
+        }
+      },
+      "question": {
+        "prompt": "At any length, the nichrome wire's resistance is about how many times the copper wire's?",
+        "options": [
+          "About 2 times",
+          "About 60 times",
+          "About 1000 times"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "Look again at the bars: copper barely shows. Compare 1.0 with 0.0162.",
+          null,
+          "Nichrome is far higher, but 1.0 ÷ 0.0162 is closer to 60."
+        ],
+        "explain": "Same length and thickness, so the ratio is just the ratio of resistivities: 1.0 x 10^-6 ÷ 1.62 x 10^-8 ≈ **60**. Doubling the length doubles both, but the ratio stays the same."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Resistance is the wire, resistivity is the stuff",
+      "body": "**Resistance** changes when you change the wire: longer, thinner, hotter. **Resistivity** belongs to the *stuff* it is made of. Cut it, stretch it, coil it: copper is still 1.62 x 10^-8 Ω m."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1 — basic Ohm's law.** A pd of 20 V drives 4 A through a conductor. What current flows if the pd is raised to 35 V (temperature constant)?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "20 V drives 4 A; what current at 35 V? What's the first step?",
+      "options": [
+        "Find the resistance: R = V/I = 20/4",
+        "Add 15 V to the current: 4 + 15",
+        "Multiply 35 by 4"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Volts and amps can't be added: they measure different things.",
+        "That gives 140, which isn't a current. Use the resistance, which stays the same."
+      ],
+      "explain": "At constant temperature the resistance stays the same, so find it first: R = 20 / 4 = 5 Ω.",
+      "reveal": "- R = V/I = 20/4 = 5 Ω"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "R = 5 Ω. What's the next step?",
+      "options": [
+        "I = R / V = 5 / 35",
+        "I = V x R = 35 x 5",
+        "I = V / R = 35 / 5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is upside down: it gives a tiny current. I = V / R.",
+        "Multiplying gives 175, far too large. Rearrange V = I R for I.",
+        null
+      ],
+      "explain": "The same 5 Ω with 35 V across it: I = V / R = 35 / 5 = 7 A.",
+      "reveal": "- I = V/R = 35/5 = **7 A**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Example 2 — resistivity.** A wire 2.0 m long with cross-sectional area 0.5 mm² has resistance 4.0 Ω. Find its resistivity.\n\n- Convert the area: 0.5 mm² = 0.5 x 10^-6 m² = 5 x 10^-7 m²\n- ρ = R A / l = (4.0 x 5 x 10^-7) / 2.0\n- ρ = 2 x 10^-6 / 2 = **1.0 x 10^-6 Ω m** (this is nichrome)\n\n*Watch the area conversion:* 1 mm² = 10^-6 m², since (10^-3 m)² = 10^-6 m²."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A wire has a cross-sectional area of **0.2 mm²**. What is that in m²?",
+      "options": [
+        "2 x 10^-4 m²",
+        "2 x 10^-7 m²",
+        "0.0002 m²",
+        "2 x 10^-5 m²"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That divides by 1000, as if mm² were like mm. 1 mm² = 10^-6 m², because (10^-3)² = 10^-6.",
+        null,
+        "0.0002 is 2 x 10^-4: this divides by 1000, not by a million.",
+        "Close, but 0.2 x 10^-6 = 2 x 10^-7, not 10^-5."
+      ],
+      "explain": "1 mm² = 10^-6 m², so 0.2 mm² = 0.2 x 10^-6 = **2 x 10^-7 m²**. Square the conversion, not just the number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Example 3 — a stretched wire (a favourite board question).** A wire of resistance 5 Ω is stretched uniformly until its length is doubled. Find its new resistance."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "A 5 Ω wire is stretched to double its length. What's the first step?",
+      "options": [
+        "The length doubles, so R doubles to 10 Ω",
+        "The volume stays the same, so when the length doubles the area halves",
+        "Stretching doesn't change resistance"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That forgets that the wire also gets thinner when you stretch it.",
+        null,
+        "Both l and A change when you stretch a wire, so R changes."
+      ],
+      "explain": "No material is added, so the volume l x A stays fixed: double the length, half the area.",
+      "reveal": "- Stretching does not change the **volume**, so if l → 2l then A → A/2."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now l → 2l and A → A/2. What's the next step?",
+      "options": [
+        "R' = ρ (2l) / (A/2), which is 4 times ρ l / A",
+        "R' = ρ (2l) / (2A), which is the same as R",
+        "R' = ρ (l/2) / (A/2), which is the same as R"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The area halves, it doesn't double.",
+        "The length doubles, it doesn't halve."
+      ],
+      "explain": "Twice the length and half the area: each doubles R, so together R becomes 4R = 20 Ω.",
+      "reveal": "- R' = ρ (2l) / (A/2) = 4 x (ρ l / A) = 4R\n- R' = 4 x 5 = **20 Ω**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "The general rule: if the length becomes *n* times, the resistance becomes **n²** times.\n\n**Example 4 — folding.** The same 5 Ω wire is instead cut in half and the two halves joined side by side (in parallel). New resistance?\n\n- Each half has 2.5 Ω; two 2.5 Ω in parallel give 1.25 Ω — i.e. **R/4**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A 2 Ω wire is stretched uniformly until it is 3 times as long. Its new resistance is ___ Ω.",
+      "accepted": [
+        "18"
+      ],
+      "explain": "Length 3 times, so resistance n² = 3² = 9 times: 9 x 2 = **18 Ω**. The length triples *and* the area falls to a third."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Stretch: square it",
+      "body": "Stretch a wire to **n** times its length and its resistance becomes **n²** times. Fold or cut it into **n** equal pieces joined side by side and it becomes **R/n²**. Same idea, opposite direction."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Take apart an electric toaster and you find two very different metals doing two very different jobs.\n\nThe **connecting flex** is copper: resistivity 1.62 x 10^-8 Ω m, and made thick. Its resistance is a small fraction of an ohm, so almost no energy is wasted heating your walls, and the flex stays cool."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l2/toaster-glowing.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A white pop-up toaster seen from above. Inside its two slots, thin wires zig-zag across the walls and glow bright orange-red.",
+        "caption": "A toaster switched on: the thin heating wires glow red hot, while the cable to the plug stays cool.",
+        "credit": {
+          "title": "File:Toaster with filament glowing.JPG",
+          "author": "Meganbeckett27",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toaster_with_filament_glowing.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the same current flows through the glowing wires and through the toaster's cable. Why does only the element glow?",
+      "options": [
+        "The cable carries less current",
+        "The cable is copper and thick, so its resistance is tiny and it wastes almost no energy",
+        "The element is closer to the bread",
+        "Copper cannot get hot"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "They are in series, so they carry the same current.",
+        null,
+        "Being near the bread doesn't make a wire hot. Its resistance does.",
+        "Copper can get hot, but a thick copper flex has so little resistance that almost no energy is turned to heat in it."
+      ],
+      "explain": "The flex is thick **copper** with a resistance of a small fraction of an ohm, so it stays cool. The element has a much larger resistance, so nearly all the energy is turned into heat there."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The **element** is nichrome (nickel-chromium alloy): resistivity about 1.0 x 10^-6 Ω m — around 60 times higher — drawn into a long thin coil to push R = ρl/A higher still. Being the largest resistance in the series path, it dissipates nearly all the energy and glows orange. Nichrome is chosen over, say, iron because it has a **high melting point** and, crucially, does **not oxidise (burn) readily** even when red hot."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A designer wonders why not use cheaper **iron** wire for a heater element. What is nichrome's key advantage?",
+      "options": [
+        "It is magnetic",
+        "It has a lower resistivity than iron",
+        "It does not oxidise (burn) readily even when red hot, and has a high melting point",
+        "It is a better conductor than copper"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Magnetism has nothing to do with a heating element.",
+        "A heating element wants a *high* resistivity, and nichrome's is high.",
+        null,
+        "Nichrome is a much worse conductor than copper. That is exactly why it heats up."
+      ],
+      "explain": "Nichrome has a high resistivity, a **high melting point**, and it does **not oxidise readily** even when red hot, so the element doesn't burn away."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The same reasoning explains high-voltage transmission lines: they use thick **aluminium** (cheaper and lighter than copper, with a steel core for strength) and are run at 220 kV or 400 kV precisely so the *current* is small — because power wasted as heat is I²R, and halving the current quarters the loss."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l2/transmission-lines.jpg",
+        "width": 500,
+        "height": 750,
+        "alt": "A tall steel lattice tower standing on concrete pillars in a river, carrying several high-tension power cables across the water, with green hills behind.",
+        "caption": "High-tension lines crossing the Godavari river at Pattiseema, Andhra Pradesh. They carry a small current at a very high voltage.",
+        "credit": {
+          "title": "File:Power transmission lines (High Tension) at Pattiseema.jpg",
+          "author": "vijay chennupati",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_transmission_lines_(High_Tension)_at_Pattiseema.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the high-tension lines. Engineers cut the current in a line to **one third** while sending the same power. What happens to the energy lost as heat (I²R)?",
+      "options": [
+        "It falls to one third",
+        "It stays the same",
+        "It falls to one sixth",
+        "It falls to one ninth"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The loss depends on I², not I.",
+        "The loss depends on the current, and the current fell.",
+        "Square the fraction, don't double it: (1/3)² = 1/9.",
+        null
+      ],
+      "explain": "Loss = I²R, so a third of the current gives (1/3)² = **1/9** of the loss. That is why lines run at 220 kV or 400 kV: high voltage lets the current be small."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "And standard resistance boxes in your school lab use **manganin** or **constantan**, alloys whose resistance barely changes with temperature, so the marked value stays true as current warms the coil."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A lab resistance box wound with plain copper wire would keep its marked value just as well as one wound with manganin.",
+      "answer": false,
+      "why": "Copper's resistance rises as the coil warms up. Manganin and constantan barely change with temperature, so their marked value stays true.",
+      "explain": "Standard resistance coils use **manganin** or **constantan** because their resistance hardly changes as current warms them."
+    }
+  ]
+}

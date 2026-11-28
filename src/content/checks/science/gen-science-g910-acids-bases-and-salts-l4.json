@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Sodium chloride, NaCl** — table salt — is the only rock that humans eat. It is mined as **rock salt** (deposits left by ancient dried-up seas, as at Khewra in the Salt Range) and obtained by solar evaporation of seawater in the salt pans of Gujarat and Tamil Nadu. Seawater is roughly 3.5% salt by mass, of which about 2.7% is NaCl."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l4/salt-pans-marakkanam.jpg",
+        "width": 960,
+        "height": 638,
+        "alt": "A worker with a long wooden rake pulls salt across a shallow, flat pan of seawater. Rows of pans stretch to the horizon, dotted with white heaps of salt.",
+        "caption": "Salt pans at Marakkanam, Tamil Nadu: seawater is left in shallow pans for the sun to evaporate, and the salt is raked into heaps.",
+        "credit": {
+          "title": "File:Salt Pans of Marakkanam.jpg",
+          "author": "Dey.sandip",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_Pans_of_Marakkanam.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of the salt pans. Why are the pans so wide and so shallow?",
+      "options": [
+        "So the sun and wind can evaporate the water quickly, leaving the salt behind",
+        "So the salt can be mined from deep rock underneath",
+        "So the seawater can be boiled more easily",
+        "So that rain can wash the salt clean"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Mining is how **rock salt** is obtained, as at Khewra. These pans work from seawater.",
+        "No fuel is used: this is **solar** evaporation.",
+        "Rain would dilute the brine and slow the process down."
+      ],
+      "explain": "In Gujarat and Tamil Nadu salt is obtained by **solar evaporation of seawater**: a large, shallow surface lets the water evaporate fast, leaving the salt."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Seawater is about 2.7% NaCl by mass. Evaporating 1000 g of seawater leaves about ___ g of sodium chloride.",
+      "accepted": [
+        "27"
+      ],
+      "tolerance": 0.5,
+      "explain": "2.7% of 1000 g = 2.7/100 × 1000 = **27 g** of NaCl (the full 3.5% of salts would be 35 g)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "It is neutral in solution (pH 7) because it is the salt of a **strong acid, HCl**, and a **strong base, NaOH**. Beyond flavouring and food preservation, its physiological role is to maintain electrolyte balance and nerve transmission — which is why oral rehydration solution is essentially salt and sugar in clean water."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "But its industrial role is bigger. Almost every important sodium compound in your syllabus traces back to NaCl:\n- **NaOH** — soap, detergent, paper, artificial fibres\n- **Cl₂** — water treatment, PVC, disinfectants\n- **NaHCO₃** — baking soda, antacids, fire extinguishers\n- **Na₂CO₃·10H₂O** — washing soda, glass, water softening\n- **CaOCl₂** — bleaching powder"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A municipal water-treatment plant in Pune needs a chemical to disinfect drinking water. Which product of common salt does it use?",
+      "options": [
+        "Chlorine, Cl₂",
+        "Washing soda, Na₂CO₃·10H₂O",
+        "Baking soda, NaHCO₃",
+        "Caustic soda, NaOH"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Washing soda softens hard water, but it does not kill germs.",
+        "Baking soda is used in cooking, antacids and fire extinguishers.",
+        "NaOH is used for soap, paper and fibres; it is far too corrosive to drink."
+      ],
+      "explain": "**Chlorine**, made from salt, is used for water treatment (and for PVC and disinfectants). Bleaching powder, also from salt, disinfects water too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "That one raw material feeds all of them is why Gandhi's 1930 Dandi march, breaking the colonial salt monopoly, was aimed at a *chemical* as much as a symbol."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l4/gandhi-at-dandi.jpg",
+        "width": 500,
+        "height": 699,
+        "alt": "Black-and-white photograph: Gandhi, dressed in white, bends down to pick something up from the ground, watched by a group of people standing behind him.",
+        "caption": "Gandhi at Dandi in April 1930, at the end of the Salt March, bending to pick up salt from the shore.",
+        "credit": {
+          "title": "File:Gandhi at Dandi 5 April 1930.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: in 1930 Gandhi picked up a lump of natural salt at Dandi. What law was he breaking?",
+      "options": [
+        "The colonial government's monopoly on making and selling salt",
+        "A ban on walking to the sea",
+        "A law against mining rock salt at Khewra",
+        "A rule that only chemists could handle sodium chloride"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The march itself was the protest; the law he broke was about salt.",
+        "Khewra rock salt is mentioned in the lesson as a source of salt, but that is not what the Dandi march was about.",
+        "No such rule existed: salt is something everyone eats."
+      ],
+      "explain": "The Dandi march broke the **colonial salt monopoly**. Salt was a powerful choice: everyone needs it, and almost every important sodium compound is made from it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "When a **concentrated aqueous solution of sodium chloride (brine)** is electrolysed, three useful products are formed at once. The industry is called **chlor-alkali** because *chlor*ine and the *alkali* NaOH are produced together.\n\n`2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g)`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**At the anode (positive electrode):** chloride ions are discharged.\n- `2Cl⁻(aq) - 2e⁻ → Cl₂(g)` — a pale green, choking gas\n\n**At the cathode (negative electrode):** hydrogen is discharged in preference to sodium, because sodium is far too reactive to be deposited from aqueous solution.\n- `2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)`\n\n**In the solution near the cathode:** Na⁺ ions and the OH⁻ ions left behind accumulate as **sodium hydroxide**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "No sodium metal here",
+      "body": "In **brine**, the cathode gives **hydrogen**, never sodium: sodium is far too reactive to be deposited from water. The Na⁺ ions stay in solution and end up as NaOH."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Where does it happen?",
+      "instructions": "Sort each product or change into where it happens in the brine cell.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "anode",
+            "label": "At the anode (+)"
+          },
+          {
+            "id": "cathode",
+            "label": "At the cathode (-)"
+          },
+          {
+            "id": "sol",
+            "label": "In the solution near the cathode"
+          }
+        ],
+        "items": [
+          {
+            "text": "Chloride ions lose electrons",
+            "group": "anode"
+          },
+          {
+            "text": "A pale green, choking gas forms",
+            "group": "anode"
+          },
+          {
+            "text": "Water molecules gain electrons",
+            "group": "cathode"
+          },
+          {
+            "text": "Hydrogen gas bubbles off",
+            "group": "cathode"
+          },
+          {
+            "text": "Na⁺ and OH⁻ ions build up",
+            "group": "sol"
+          },
+          {
+            "text": "Sodium hydroxide is collected",
+            "group": "sol"
+          }
+        ]
+      },
+      "explain": "Anode (+): `2Cl⁻ - 2e⁻ → Cl₂`, the pale green gas. Cathode (-): `2H₂O + 2e⁻ → H₂ + 2OH⁻`. The Na⁺ and the OH⁻ left behind make **sodium hydroxide** in the solution."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Memory aid:** the products go 'down, up, in' — Cl₂ from the anode, H₂ from the cathode, NaOH in the solution. Remember the mole relationship too: for every **1 mol Cl₂** you get **1 mol H₂** and **2 mol NaOH**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A chlor-alkali plant produces 50 mol of chlorine in an hour. In the same hour it also produces ___ mol of sodium hydroxide.",
+      "accepted": [
+        "100"
+      ],
+      "explain": "For every **1 mol Cl₂** you get 1 mol H₂ and **2 mol NaOH**, so 50 mol Cl₂ comes with 50 mol H₂ and **100 mol NaOH**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Uses of each product:**\n- **Chlorine** — sterilising drinking water and swimming pools, making PVC, CFCs, pesticides, bleaches\n- **Hydrogen** — hydrogenation of vegetable oil to vanaspati, ammonia manufacture, fuel and fuel cells\n- **Sodium hydroxide** — de-greasing metals, soaps and detergents, paper making, artificial fibres such as rayon"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A factory turns liquid vegetable oil into solid vanaspati ghee. Which chlor-alkali product does it need?",
+      "options": [
+        "Hydrogen",
+        "Chlorine",
+        "Sodium hydroxide",
+        "Bleaching powder"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Chlorine is for water treatment, PVC, pesticides and bleaches, not for hardening oil.",
+        "NaOH is used to turn oils into **soap**, not into vanaspati.",
+        "Bleaching powder bleaches and disinfects; it does not harden oil."
+      ],
+      "explain": "**Hydrogen** is used to hydrogenate vegetable oil into vanaspati, as well as for making ammonia and as a fuel."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "An important downstream product: chlorine passed over **dry slaked lime** gives **bleaching powder**:\n- `Ca(OH)₂(s) + Cl₂(g) → CaOCl₂(s) + H₂O(l)`\n\nBleaching powder — chemically **calcium oxychloride**, CaOCl₂ — is used for bleaching cotton, linen and wood pulp, for disinfecting drinking water, and as an oxidising agent in industry."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Bleaching powder is made by bubbling chlorine through sodium hydroxide solution.",
+      "answer": false,
+      "why": "Bleaching powder is made by passing chlorine over **dry slaked lime**, Ca(OH)₂, giving calcium oxychloride, CaOCl₂.",
+      "explain": "`Ca(OH)₂(s) + Cl₂(g) → CaOCl₂(s) + H₂O(l)`. The calcium in its formula comes from the slaked lime."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Sodium hydrogencarbonate (baking soda), NaHCO₃**, is made by the Solvay (ammonia-soda) route:\n- `NaCl(aq) + H₂O(l) + CO₂(g) + NH₃(g) → NH₄Cl(aq) + NaHCO₃(s)`\n\nIt is only sparingly soluble, so it crystallises out and can be filtered off."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Its key reactions:**\n- With acid: `NaHCO₃ + HCl → NaCl + H₂O + CO₂` — the antacid and fire-extinguisher reaction\n- On heating (above about 373 K): `2NaHCO₃(s) → Na₂CO₃(s) + H₂O(g) + CO₂(g)`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Amma heats some baking soda in a dry pan. Which gas comes off and makes limewater milky?",
+      "options": [
+        "Carbon dioxide",
+        "Hydrogen",
+        "Chlorine",
+        "Oxygen"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Hydrogen comes from acids reacting with metals, not from heating NaHCO₃.",
+        "There is no chlorine in NaHCO₃.",
+        "Heating NaHCO₃ releases water and carbon dioxide, not oxygen."
+      ],
+      "explain": "`2NaHCO₃ → Na₂CO₃ + H₂O + CO₂`: the **carbon dioxide** turns limewater milky, and sodium carbonate is left in the pan."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Uses.** It is a mild, non-corrosive base (solution pH ≈ 8.3), so it is used as an **antacid** to neutralise excess stomach acid. In a **soda-acid fire extinguisher**, NaHCO₃ solution and sulfuric acid are mixed when the knob is struck, generating CO₂ that both propels the water and smothers the flame. In **baking powder** it is mixed with a mild edible acid — usually **tartaric acid**:\n- `NaHCO₃ + H⁺ → Na⁺ + H₂O + CO₂`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "The CO₂ raises the dough. The tartaric acid is essential: without it the NaHCO₃ would simply decompose on heating to **sodium carbonate**, which tastes **bitter** and would spoil the cake."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "UHRIptTczTI",
+        "duration": 465,
+        "title": "Baking soda | Acids, bases, and salts | Chemistry | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "UHRIptTczTI",
+          "title": "Baking soda | Acids, bases, and salts | Chemistry | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how baking soda is made, what happens when it is heated, and why baking powder also contains an acid."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video shows what heat does to baking soda. Meena bakes a cake using plain baking soda with no acid in the mix. Why does it taste bitter?",
+      "options": [
+        "The baking soda decomposed on heating to sodium carbonate, which tastes bitter",
+        "The baking soda turned into salt, NaCl",
+        "Too much carbon dioxide stayed in the cake",
+        "The baking soda reacted with the flour to make an acid"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "NaCl only forms when NaHCO₃ reacts with hydrochloric acid, which is not in a cake.",
+        "Carbon dioxide just makes the cake rise; it is not bitter.",
+        "Flour does not turn baking soda into an acid."
+      ],
+      "explain": "Without tartaric acid, NaHCO₃ simply decomposes on heating to **sodium carbonate**, which is bitter. Baking powder includes the acid to neutralise it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Sodium carbonate decahydrate (washing soda), Na₂CO₃·10H₂O**, is made by heating baking soda and then recrystallising:\n- `2NaHCO₃ →(heat) Na₂CO₃ + H₂O + CO₂`\n- `Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 5,
+      "body": "*Worked example.* 16.8 g of NaHCO₃ (M = 84 g/mol) is heated strongly. What mass of Na₂CO₃ (M = 106 g/mol) is formed?\n- n(NaHCO₃) = 16.8 ÷ 84 = 0.200 mol"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "n(NaHCO₃) = 0.200 mol, and the equation is `2NaHCO₃ → Na₂CO₃ + H₂O + CO₂`. What's the next step?",
+      "options": [
+        "n(Na₂CO₃) = 0.200 mol",
+        "n(Na₂CO₃) = 0.200 ÷ 2 = 0.100 mol",
+        "n(Na₂CO₃) = 0.200 × 2 = 0.400 mol"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That reads the ratio as 1 : 1. Two NaHCO₃ make one Na₂CO₃.",
+        null,
+        "The ratio runs the other way: you get *fewer* moles of Na₂CO₃, not more."
+      ],
+      "reveal": "- ratio 2 NaHCO₃ : 1 Na₂CO₃, so n(Na₂CO₃) = 0.100 mol",
+      "explain": "Two moles of NaHCO₃ give one mole of Na₂CO₃, so n(Na₂CO₃) = 0.200 ÷ 2 = **0.100 mol**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "n(Na₂CO₃) = 0.100 mol and M(Na₂CO₃) = 106 g/mol. What's the next step?",
+      "options": [
+        "m = 0.100 × 84 = 8.4 g",
+        "m = 0.100 ÷ 106 = 0.00094 g",
+        "m = 0.100 × 106 = 10.6 g"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "84 g/mol is the molar mass of NaHCO₃. Use the molar mass of the product, Na₂CO₃.",
+        "Mass = moles × molar mass, not moles ÷ molar mass.",
+        null
+      ],
+      "reveal": "- m = 0.100 × 106 = **10.6 g**",
+      "explain": "m = n × M = 0.100 × 106 = **10.6 g** of sodium carbonate."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Now you: 8.4 g of NaHCO₃ (M = 84 g/mol) is heated strongly until it has all decomposed. The mass of Na₂CO₃ (M = 106 g/mol) formed is ___ g.",
+      "accepted": [
+        "5.3"
+      ],
+      "tolerance": 0.05,
+      "explain": "n(NaHCO₃) = 8.4 ÷ 84 = 0.100 mol; ratio 2 : 1 gives n(Na₂CO₃) = 0.0500 mol; m = 0.0500 × 106 = **5.3 g**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 6,
+      "body": "**Uses of washing soda:** softening hard water (it precipitates Ca²⁺ and Mg²⁺ as carbonates), manufacture of glass, soap and paper, and as a general cleaning agent. Its solution is **strongly basic, pH ≈ 11**, because it is the salt of a strong base (NaOH) with a weak acid (H₂CO₃)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Well water in a Rajasthan village is hard and soap will not lather in it. How does adding washing soda help?",
+      "options": [
+        "It precipitates the Ca²⁺ and Mg²⁺ ions as insoluble carbonates",
+        "It makes the water acidic, which dissolves the soap",
+        "It adds chlorine, which kills the hardness",
+        "It boils the water"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Washing soda solution is strongly **basic**, about pH 11, not acidic.",
+        "Washing soda contains no chlorine; that is bleaching powder.",
+        "Adding a salt does not boil water."
+      ],
+      "explain": "Washing soda removes hardness by **precipitating Ca²⁺ and Mg²⁺ as carbonates**, so they can no longer react with the soap."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "This topic is almost entirely **recall plus one calculation**, so make the recall airtight.\n\n**The five formulae you cannot afford to confuse:**\n- Baking soda — `NaHCO₃` (sodium hydrogencarbonate / bicarbonate of soda)\n- Washing soda — `Na₂CO₃·10H₂O` (sodium carbonate decahydrate)\n- Bleaching powder — `CaOCl₂` (calcium oxychloride)\n- Slaked lime — `Ca(OH)₂`; Quicklime — `CaO`; Limestone — `CaCO₃`\n- Caustic soda — `NaOH`"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Sodium or calcium?",
+      "instructions": "Without looking back, sort each common name by the metal in its formula.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "na",
+            "label": "A sodium compound"
+          },
+          {
+            "id": "ca",
+            "label": "A calcium compound"
+          }
+        ],
+        "items": [
+          {
+            "text": "Baking soda",
+            "group": "na"
+          },
+          {
+            "text": "Washing soda",
+            "group": "na"
+          },
+          {
+            "text": "Caustic soda",
+            "group": "na"
+          },
+          {
+            "text": "Bleaching powder",
+            "group": "ca"
+          },
+          {
+            "text": "Slaked lime",
+            "group": "ca"
+          },
+          {
+            "text": "Quicklime",
+            "group": "ca"
+          },
+          {
+            "text": "Limestone",
+            "group": "ca"
+          }
+        ]
+      },
+      "explain": "Every '**soda**' is sodium: NaHCO₃, Na₂CO₃·10H₂O and NaOH. Bleaching powder (CaOCl₂), slaked lime (Ca(OH)₂), quicklime (CaO) and limestone (CaCO₃) are all **calcium** compounds."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Every 'soda' is sodium",
+      "body": "If its everyday name says **soda**, its formula starts with **Na**. If it says **lime** (or bleaching powder), it starts with **Ca**. Then: *baking* is the gentle one (NaHCO₃), *washing* carries ten waters, *caustic* is the corrosive one (NaOH)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Three questions that repeat year after year:**\n- *Why does baking powder contain tartaric acid?* To neutralise the sodium carbonate produced, preventing a bitter taste.\n- *Why is bleaching powder stored in airtight containers?* It reacts slowly with atmospheric CO₂, losing chlorine and its bleaching power: `CaOCl₂ + CO₂ → CaCO₃ + Cl₂`.\n- *Name the compound X: on heating it gives a gas that turns limewater milky and a residue used in glass manufacture.* X is NaHCO₃; the gas is CO₂; the residue is Na₂CO₃."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A shopkeeper can keep bleaching powder in an open sack for months without it losing any of its bleaching power.",
+      "answer": false,
+      "why": "Bleaching powder reacts slowly with carbon dioxide in the air (`CaOCl₂ + CO₂ → CaCO₃ + Cl₂`), losing chlorine and its bleaching power.",
+      "explain": "That is why bleaching powder is stored in **airtight containers**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**One diagram to be able to describe:** the electrolysis cell. A rectangular tank of brine with a **graphite anode** on the right and a **steel/mercury cathode** on the left, gas-collecting hoods over each electrode, an inert **diaphragm or ion-exchange membrane** separating the compartments (so the NaOH does not mix with the Cl₂ and form bleach), brine flowing in at the top and NaOH solution drawn off at the bottom of the cathode side."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why does the brine cell have a diaphragm or membrane between the anode and cathode compartments?",
+      "options": [
+        "To stop the NaOH mixing with the chlorine and forming bleach",
+        "To stop the brine from conducting electricity",
+        "To let sodium metal collect at the cathode",
+        "To keep the hydrogen and oxygen apart"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The brine must conduct, or no electrolysis happens at all.",
+        "No sodium metal forms from aqueous brine: hydrogen is discharged instead.",
+        "The gases made are chlorine and hydrogen, not oxygen."
+      ],
+      "explain": "The inert **diaphragm or ion-exchange membrane** keeps the sodium hydroxide from mixing with the chlorine, which would otherwise react to form bleach."
+    }
+  ]
+}

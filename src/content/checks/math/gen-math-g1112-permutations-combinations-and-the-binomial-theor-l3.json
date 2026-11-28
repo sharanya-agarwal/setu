@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **combination** is a selection of objects in which order does not matter: the set {A, B, C} is the *same* combination as {C, B, A}. The number of combinations of n distinct objects taken r at a time is\n\n`nCr = n! / (r! (n-r)!)`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l3/fruit-salad.jpg",
+        "width": 960,
+        "height": 579,
+        "alt": "Two bowls of fruit salad on a white table: green and black grapes, pomegranate seeds, mango, apple, guava and banana pieces.",
+        "caption": "A fruit salad is a selection: mango, apple and grapes make the same salad whichever goes into the bowl first.",
+        "credit": {
+          "title": "File:Fruit Salad Or Fruit Bowl.jpg",
+          "author": "Manjeshwari poet mysore",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_Salad_Or_Fruit_Bowl.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Suppose a fruit seller has **5** kinds of fruit and you choose **3** of them for a salad. How many different salads can you make?",
+      "options": [
+        "60",
+        "10",
+        "15",
+        "125"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "60 = 5P3 counts mango-apple-grape and grape-apple-mango as different. In a salad the order doesn't matter.",
+        null,
+        "15 is 5 × 3. Use the formula: 5!/(3! × 2!).",
+        "125 = 5^3 lets you choose the same fruit three times. Each fruit can be chosen once."
+      ],
+      "explain": "5C3 = 5!/(3! × 2!) = 120/(6 × 2) = **10**. The 60 ordered lists of 3 fruits collapse 6 at a time into one salad, and 60 ÷ 6 = 10."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because every unordered selection of r objects can be arranged internally in r! ordered ways, permutations and combinations are linked by\n\n`nPr = nCr x r!`.\n\nSo a permutation is 'a combination that has then been ordered'."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "iKy-d5_erhI",
+        "duration": 377,
+        "title": "Introduction to combinations | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "iKy-d5_erhI",
+          "title": "Introduction to combinations | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "120 ways to seat 6 people in 3 chairs, and why dividing by the 6 ways to arrange each group of three leaves 20 groups."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, there are **120** ordered seatings of 3 people from 6, but only **20** groups. What is the 120 divided by?",
+      "options": [
+        "3, the number of chairs",
+        "6 = 3!, the ways to order one group of three",
+        "6, the number of people",
+        "2, because each group appears twice"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Dividing by 3 gives 40. Each group of three can sit in 3 × 2 × 1 = 6 orders, not 3.",
+        null,
+        "It is 6, but not because there are 6 people. With 7 people choosing 3 you would still divide by 3! = 6.",
+        "Each group appears more than twice: ABC, ACB, BAC, BCA, CAB, CBA."
+      ],
+      "explain": "nPr = nCr × r!, so 6C3 = 6P3 ÷ 3! = 120 ÷ **6** = 20. The 6 is r! = 3!, the orders of one chosen group."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Count down, then divide",
+      "body": "For nCr, write r numbers counting down from n on top, and r! underneath. 8C3 = (8 × 7 × 6)/(3 × 2 × 1) = 336/6 = 56. Cancel before multiplying: 6 on top with 3 × 2 below leaves 8 × 7 = 56."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A school must send 2 of its 7 debaters to an inter-school contest in Pune. How many different pairs could it send? ___",
+      "accepted": [
+        "21",
+        "twenty-one"
+      ],
+      "explain": "Order does not matter in a pair: 7C2 = (7 × 6)/(2 × 1) = 42/2 = **21**. 7P2 = 42 would count Kabir-and-Sara and Sara-and-Kabir as two pairs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*A committee of 3 is to be chosen from 10 students.* The order in which members are picked is irrelevant, so this is a combination:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Choose a committee of 3 from 10 students. What's the next step?",
+      "options": [
+        "Work out 10 × 9 × 8 = 720 and stop",
+        "Work out (10 × 9 × 8)/(3 × 2 × 1)",
+        "Work out 10!/3!"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "720 is 10P3: it counts each committee once for every order its members could be picked in.",
+        null,
+        "10!/3! leaves out the 7! that should also be underneath: 10!/(3! × 7!)."
+      ],
+      "reveal": "`10C3 = 10!/(3! 7!) = (10 x 9 x 8)/(3 x 2 x 1) = 720/6 = 120`.",
+      "explain": "Count down 3 numbers from 10, then divide by 3! because the order of members doesn't matter: 720/6 = **120**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Contrast this with electing a *President, Secretary and Treasurer* from 10 students, where the roles make order matter: that would be `10P3 = 720`, exactly `10C3 x 3!`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A class of 8 chooses **a captain and a vice-captain**. Another class of 8 chooses **2 students to carry the flag together**. How many ways for each?",
+      "options": [
+        "56 for both",
+        "28 for captain and vice-captain, 56 for the flag",
+        "56 for captain and vice-captain, 28 for the flag",
+        "28 for both"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The flag carriers have no separate roles, so swapping them changes nothing. Divide that one by 2!.",
+        "That's the wrong way round: the jobs (captain, vice) are what make order matter.",
+        null,
+        "Captain and vice-captain are different jobs, so swapping the two people gives a new outcome."
+      ],
+      "explain": "Different roles: 8P2 = 8 × 7 = **56**. Same role: 8C2 = 56 ÷ 2! = **28**. Once again nPr = nCr × r!."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "These identities let you avoid heavy arithmetic:\n- `nCr = nC(n-r)` - choosing the r to include is the same as choosing the n-r to leave out. So `50C48 = 50C2 = 1225`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A teacher picks 18 of her 20 students for a trip, leaving 2 behind. Work out 20C18. ___",
+      "accepted": [
+        "190"
+      ],
+      "explain": "Choosing the 18 who go is the same as choosing the 2 who stay: 20C18 = 20C2 = (20 × 19)/2 = **190**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- `nC0 = nCn = 1` and `nC1 = n`.\n- **Pascal's rule:** `nCr + nC(r-1) = (n+1)Cr`. This is the rule that builds Pascal's triangle and reappears in the binomial theorem."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Use Pascal's rule: 7C3 + 7C2 = ?",
+      "options": [
+        "7C5",
+        "8C3",
+        "14C5",
+        "8C5 + 1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "7C5 = 7C2, just one of the two terms. Adding the neighbours moves you down a row, to n + 1.",
+        null,
+        "Combinations don't add top-and-bottom like fractions. Pascal's rule: nCr + nC(r−1) = (n+1)Cr.",
+        "8C5 = 8C3, so adding 1 makes it too big by 1."
+      ],
+      "explain": "Here n = 7 and r = 3: 7C3 + 7C2 = **8C3**. Check: 35 + 21 = 56 = 8C3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Always rewrite nCr with the *smaller* of r and n-r on the bottom to keep the numbers small."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't count down 48 numbers",
+      "body": "Faced with 50C48, don't start 50 × 49 × 48 × … for 48 factors. Swap it first: 50C48 = 50C2, which needs just two factors on top. Always flip to whichever of r or n − r is smaller."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Place 9C7",
+      "instructions": "Work out 9C7 with the shortcut, then put the dot on its value.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 40,
+        "divisions": 20,
+        "target": 18
+      },
+      "explain": "9C7 = 9C2 = (9 × 8)/2 = **36**. A dot at 7 or at 9 confuses nCr with r or n; 9C7 counts the ways to choose 7 things from 9."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Ask one decisive question: *if I swap the order of the chosen objects, is it a different outcome?*\n- **Yes** (podium finishes, ranked lists, PINs, seatings, arrangements) -> **permutation**.\n- **No** (committees, teams, handshakes, choosing a subset of questions) -> **combination**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Does order matter?",
+      "instructions": "Tap each situation into permutation or combination.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "perm",
+            "label": "Permutation (order matters)"
+          },
+          {
+            "id": "comb",
+            "label": "Combination (order doesn't matter)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Gold, silver and bronze in a 100 m race",
+            "group": "perm"
+          },
+          {
+            "text": "A 4-digit ATM PIN with no repeated digit",
+            "group": "perm"
+          },
+          {
+            "text": "Batting order for the first 3 batters",
+            "group": "perm"
+          },
+          {
+            "text": "Picking 11 players for the school team",
+            "group": "comb"
+          },
+          {
+            "text": "Answering any 5 of 8 exam questions",
+            "group": "comb"
+          },
+          {
+            "text": "Handshakes between guests at a wedding",
+            "group": "comb"
+          }
+        ]
+      },
+      "explain": "Medals, a PIN and a batting order change if you swap the order: **permutations**. A team, a set of questions to answer and a handshake stay the same: **combinations**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Words like 'arrange', 'order', 'rank' signal permutations; words like 'select', 'choose', 'group' signal combinations."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "At a party, each of 6 friends shakes hands once with every other friend. How many handshakes happen? ___",
+      "accepted": [
+        "15",
+        "fifteen"
+      ],
+      "explain": "A handshake is a pair, and Priya-with-Aman is the same handshake as Aman-with-Priya: 6C2 = (6 × 5)/2 = **15**. 6P2 = 30 counts every handshake twice."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "For the same n and r, nCr is never bigger than nPr.",
+      "answer": true,
+      "why": "nPr = nCr × r!, and r! is at least 1. So nPr is always at least as big as nCr (they are equal only when r is 0 or 1).",
+      "explain": "Ordering a selection can only make more outcomes, never fewer: each combination turns into r! permutations."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a quiz team of 4 is chosen from 9 students, then the 4 decide who answers first, second, third and fourth. How many ways is that altogether?",
+      "options": [
+        "126",
+        "3024",
+        "24",
+        "6561"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "126 = 9C4 chooses the team but forgets the answering order the 4 then decide.",
+        null,
+        "24 = 4! is only the ordering of one team. There are 126 possible teams to order.",
+        "6561 = 9^4 lets one student fill several places. Each student answers once."
+      ],
+      "explain": "Choose the team, then order it: 9C4 × 4! = 126 × 24 = **3024**, which is exactly 9P4 = 9 × 8 × 7 × 6."
+    }
+  ]
+}

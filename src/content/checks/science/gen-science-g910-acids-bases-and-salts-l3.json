@@ -1,0 +1,567 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Neutralisation** is the reaction of an acid with a base to form a **salt and water only**.\n\n`Acid + Base → Salt + Water`\n- `HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)`\n- `H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l)`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a **neutralisation**: an acid and a base giving a salt and water only?",
+      "options": [
+        "Zinc + hydrochloric acid → zinc chloride + hydrogen",
+        "Nitric acid + potassium hydroxide → potassium nitrate + water",
+        "Sodium chloride dissolving in water",
+        "Burning magnesium in air"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Zinc is a metal, not a base, and the products include hydrogen, not water.",
+        null,
+        "Dissolving a salt makes no new substance: nothing is neutralised.",
+        "That is combustion: magnesium + oxygen → magnesium oxide. No acid is involved."
+      ],
+      "explain": "HNO₃ is an acid, KOH is a base, and the products are a salt (KNO₃) and water **only**. That is exactly the definition of neutralisation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Strip out the **spectator ions** (Na⁺ and Cl⁻ appear unchanged on both sides) and every strong-acid/strong-base neutralisation reduces to the same **ionic equation**:\n\n`H⁺(aq) + OH⁻(aq) → H₂O(l)`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In `HNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l)`, which ions are the **spectators**?",
+      "options": [
+        "H⁺ and OH⁻",
+        "K⁺ and NO₃⁻",
+        "K⁺ and OH⁻",
+        "H⁺ and NO₃⁻"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "H⁺ and OH⁻ are the ions that actually react: they join to make water.",
+        null,
+        "OH⁻ does not stay unchanged: it combines with H⁺ to form water.",
+        "H⁺ is used up, forming water with OH⁻."
+      ],
+      "explain": "K⁺ and NO₃⁻ are in solution before and after, unchanged, so they are spectators. Take them out and the reaction is just `H⁺(aq) + OH⁻(aq) → H₂O(l)`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "This is why the **enthalpy of neutralisation** is essentially constant at about **-57.1 kJ/mol** for any strong acid with any strong base — the same bond is being made every time. The reaction is **exothermic**; in the lab you can feel the beaker warm up, and a thermometer in the flask shows a temperature rise that peaks at the equivalence point. (With a *weak* acid the value is slightly less negative, because some energy is absorbed to complete the ionisation.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**A salt** is the compound formed when the replaceable hydrogen of an acid is replaced by a metal ion or the ammonium ion. The **cation comes from the base**, the **anion comes from the acid**:\n- From HCl → chlorides; from H₂SO₄ → sulfates; from HNO₃ → nitrates; from H₂CO₃ → carbonates."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "First name, surname",
+      "body": "A salt's **first name comes from the base** and its **surname from the acid**. Calcium hydroxide + nitric acid → *calcium nitrate*. Sodium hydroxide + sulfuric acid → *sodium sulfate*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Magnesium hydroxide (milk of magnesia) neutralises excess **hydrochloric acid** in the stomach. Which salt forms?",
+      "options": [
+        "Magnesium sulfate",
+        "Magnesium chloride",
+        "Sodium chloride",
+        "Magnesium carbonate"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Sulfates come from sulfuric acid; stomach acid is HCl.",
+        null,
+        "There is no sodium in either reactant: the cation comes from the base, magnesium hydroxide.",
+        "Carbonates come from carbonic acid, not hydrochloric acid."
+      ],
+      "explain": "The cation comes from the base (Mg²⁺) and the anion from the acid (Cl⁻ from HCl): **magnesium chloride**, MgCl₂."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "Other routes to a salt, all of which you should be able to write:\n- acid + metal → salt + hydrogen\n- acid + metal oxide → salt + water\n- acid + metal carbonate → salt + water + carbon dioxide\n- acid + alkali → salt + water\n- ammonium salt + alkali (heated) → salt + water + **ammonia**: `NH₄Cl(s) + NaOH(aq) → NaCl(aq) + H₂O(l) + NH₃(g)`"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which reactions give off a gas?",
+      "instructions": "Sort each reaction: does it give off a gas, or only a salt and water?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "gas",
+            "label": "Gives off a gas"
+          },
+          {
+            "id": "none",
+            "label": "Salt and water only"
+          }
+        ],
+        "items": [
+          {
+            "text": "Zinc granules + dilute sulfuric acid",
+            "group": "gas"
+          },
+          {
+            "text": "Marble chips (CaCO₃) + dilute hydrochloric acid",
+            "group": "gas"
+          },
+          {
+            "text": "Ammonium sulfate + sodium hydroxide, heated",
+            "group": "gas"
+          },
+          {
+            "text": "Copper(II) oxide + dilute sulfuric acid",
+            "group": "none"
+          },
+          {
+            "text": "Magnesium oxide + dilute hydrochloric acid",
+            "group": "none"
+          },
+          {
+            "text": "Potassium hydroxide + dilute nitric acid",
+            "group": "none"
+          }
+        ]
+      },
+      "explain": "A **metal** gives hydrogen, a **carbonate** gives carbon dioxide, and an **ammonium salt heated with an alkali** gives ammonia. Metal oxides and alkalis give just a salt and water."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**The apparatus, described.** A **burette** (graduated 0-50 cm³, reading to 0.05 cm³) is clamped vertically and filled with the solution of *known* concentration — the **standard solution**. A **pipette** delivers an exact 25.0 cm³ (or 20.0 cm³) portion of the unknown into a **conical flask**, which is swirled on a white tile so the colour change is easy to see."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Two or three drops of indicator are added. The burette tap is opened until the indicator changes colour permanently on a single drop — the **end point**. Readings are repeated until two **concordant** titres agree within 0.10 cm³, and the mean of the concordant titres is used."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l3/titration-end-point.jpg",
+        "width": 774,
+        "height": 1032,
+        "alt": "A glass conical flask standing on a white surface. The liquid inside is pink on one side, where the colour is spreading through the clear solution.",
+        "caption": "A titration flask with phenolphthalein: a pink colour is spreading through the solution, seen easily against the white surface.",
+        "credit": {
+          "title": "File:Pink colour in a titration conical flask.jpg",
+          "author": "آية تاج الدين",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink_colour_in_a_titration_conical_flask.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. Pink appears where the drop from the burette lands, but it fades again when the flask is swirled. What should you do?",
+      "options": [
+        "Stop: this is the end point",
+        "Keep adding drop by drop, swirling, until one drop makes the colour change permanently",
+        "Add another 5 cm³ in one go to speed things up",
+        "Add more indicator until it stays pink"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The end point is when the colour change is **permanent**. A colour that swirls away means there is still unreacted acid.",
+        null,
+        "Adding a big volume would overshoot the end point and give a titre that is too large.",
+        "Indicator only shows the colour; adding more does not neutralise anything and is not how you reach the end point."
+      ],
+      "explain": "The **end point** is reached when a single drop changes the indicator colour **permanently**. The white tile under the flask makes that change easy to see."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the titration steps in order.",
+      "items": [
+        "Fill the burette with the standard solution",
+        "Pipette exactly 25.0 cm³ of the unknown into a conical flask",
+        "Add two or three drops of indicator",
+        "Run in solution from the burette, swirling, until one drop changes the colour permanently",
+        "Repeat until two titres agree within 0.10 cm³"
+      ],
+      "explain": "Burette filled, a measured portion pipetted into the flask, indicator added, then titrate to the **end point**, and repeat until two **concordant** titres agree within 0.10 cm³."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**The master method (three steps, every time):**\n1. Find the moles of the substance you know: `n = c × V/1000` (c in mol/dm³, V in cm³)\n2. Use the balanced equation's mole ratio to get the moles of the unknown\n3. Convert back: `c = n × 1000/V` or `V = n × 1000/c`"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Know, ratio, back",
+      "body": "Every titration sum is three moves: **know** (moles of what you were given, c × V/1000), **ratio** (use the balanced equation), **back** (turn moles into the concentration or volume asked for)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "*Worked example 1.* 20.0 cm³ of sodium hydroxide solution needs 25.0 cm³ of 0.100 mol/dm³ HCl for neutralisation. Find the concentration of the NaOH.\n- `HCl + NaOH → NaCl + H₂O`, ratio 1 : 1\n- n(HCl) = 0.100 × 25.0/1000 = 2.50 × 10⁻³ mol"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "n(HCl) = 2.50 × 10⁻³ mol, and the ratio HCl : NaOH is 1 : 1. What's the next step?",
+      "options": [
+        "n(NaOH) = 2.50 × 10⁻³ mol",
+        "n(NaOH) = 2 × 2.50 × 10⁻³ = 5.00 × 10⁻³ mol",
+        "c(NaOH) = 0.100 mol/dm³, the same as the acid"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Doubling is only for a 1 : 2 ratio, like H₂SO₄ with NaOH. Here it is 1 : 1.",
+        "Equal moles does not mean equal concentrations: the volumes are different (20.0 cm³ and 25.0 cm³)."
+      ],
+      "reveal": "- n(NaOH) = 2.50 × 10⁻³ mol",
+      "explain": "With a 1 : 1 ratio, the moles of NaOH equal the moles of HCl: **2.50 × 10⁻³ mol**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "n(NaOH) = 2.50 × 10⁻³ mol in 20.0 cm³. What's the next step?",
+      "options": [
+        "c = 2.50 × 10⁻³ × 20.0/1000 = 5.00 × 10⁻⁵ mol/dm³",
+        "c = 2.50 × 10⁻³ × 1000/25.0 = 0.100 mol/dm³",
+        "c = 2.50 × 10⁻³ × 1000/20.0 = 0.125 mol/dm³"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "To get concentration you divide moles by volume: c = n × 1000/V, not n × V/1000.",
+        "25.0 cm³ is the volume of the acid. Use the volume of the NaOH, 20.0 cm³.",
+        null
+      ],
+      "reveal": "- c(NaOH) = 2.50 × 10⁻³ × 1000/20.0 = **0.125 mol/dm³**",
+      "explain": "c = n × 1000/V = 2.50 × 10⁻³ × 1000/20.0 = **0.125 mol/dm³**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "*Worked example 2.* What volume of 0.200 mol/dm³ NaOH neutralises 25.0 cm³ of 0.100 mol/dm³ H₂SO₄?\n- `H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O`, ratio 1 : 2\n- n(H₂SO₄) = 0.100 × 25.0/1000 = 2.50 × 10⁻³ mol"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "n(H₂SO₄) = 2.50 × 10⁻³ mol, and the equation is `H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O`. What's the next step?",
+      "options": [
+        "n(NaOH) = 2.50 × 10⁻³ mol",
+        "n(NaOH) = 2 × 2.50 × 10⁻³ = 5.00 × 10⁻³ mol",
+        "n(NaOH) = 2.50 × 10⁻³ ÷ 2 = 1.25 × 10⁻³ mol"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That treats the ratio as 1 : 1, the classic mistake. Each H₂SO₄ needs two NaOH.",
+        null,
+        "The ratio is upside down: there are twice as many NaOH as H₂SO₄, not half."
+      ],
+      "reveal": "- n(NaOH) = 2 × 2.50 × 10⁻³ = 5.00 × 10⁻³ mol",
+      "explain": "The ratio is 1 : 2, so n(NaOH) = 2 × 2.50 × 10⁻³ = **5.00 × 10⁻³ mol**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 5,
+      "body": "- V = 5.00 × 10⁻³ × 1000/0.200 = **25.0 cm³**\n\nSulfuric acid is **dibasic** (diprotic) — it supplies two H⁺ per molecule. Missing that factor of 2 is the most common titration error in board papers."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "20.0 cm³ of 0.100 mol/dm³ NaOH exactly neutralises 25.0 cm³ of hydrochloric acid. The concentration of the HCl is ___ mol/dm³.",
+      "accepted": [
+        "0.08",
+        "0.080"
+      ],
+      "tolerance": 0.001,
+      "explain": "n(NaOH) = 0.100 × 20.0/1000 = 2.00 × 10⁻³ mol = n(HCl) (ratio 1 : 1). c(HCl) = 2.00 × 10⁻³ × 1000/25.0 = **0.080 mol/dm³**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Guess first: you dissolve washing soda (sodium carbonate) in water and test it with universal indicator. What will the pH be?",
+      "options": [
+        "Exactly 7: all salts are neutral",
+        "Below 7: acidic",
+        "Above 7: alkaline"
+      ],
+      "answer": 2,
+      "reveal": "Washing soda solution is **alkaline**, about pH 11. A salt's pH depends on the acid and base it came from.",
+      "explain": "Na₂CO₃ comes from a strong base (NaOH) and a weak acid (H₂CO₃), so its solution is basic."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Dissolve a salt in water and the solution is *not* automatically pH 7. The pH depends on the **strength of the acid and base that formed it** — a process called **salt hydrolysis**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Strong acid + strong base → neutral salt, pH = 7.** Example: NaCl (HCl + NaOH), KNO₃, Na₂SO₄. Neither ion reacts with water.\n- **Strong base + weak acid → basic salt, pH > 7.** Example: **Na₂CO₃** (NaOH + H₂CO₃), pH ≈ 11; also CH₃COONa and NaHCO₃ (pH ≈ 8.3). The anion pulls H⁺ off water, leaving OH⁻ behind."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- **Strong acid + weak base → acidic salt, pH < 7.** Example: **NH₄Cl** (HCl + NH₄OH), pH ≈ 5; also (NH₄)₂SO₄, CuSO₄, FeCl₃. The cation releases H⁺ into solution.\n- **Weak acid + weak base → close to neutral**, exact value depending on relative strengths. Example: CH₃COONH₄."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "Rm3ueYJpVNk",
+        "duration": 514,
+        "title": "Identify salts as neutral, acidic, or basic | Chemistry | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "Rm3ueYJpVNk",
+          "title": "Identify salts as neutral, acidic, or basic | Chemistry | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how to find a salt's 'parent' acid and base, and how their strengths decide whether the solution is acidic, basic or neutral."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Using the video's method: potassium ethanoate (CH₃COOK) is made from KOH and ethanoic acid. What is the pH of its solution?",
+      "options": [
+        "Exactly 7",
+        "Above 7",
+        "Below 7",
+        "It cannot be predicted"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Only a salt of a strong acid **and** a strong base is neutral. Ethanoic acid is weak.",
+        null,
+        "An acidic salt comes from a strong acid and a weak base. Here the base is the strong one.",
+        "It can: write the parents, KOH (strong) and CH₃COOH (weak)."
+      ],
+      "explain": "KOH is a strong base and ethanoic acid is weak, so the strong parent wins: the solution is **basic, pH > 7**, just like sodium ethanoate."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Exam technique:** write the salt's 'parents' underneath it. Na₂CO₃ → NaOH (strong) and H₂CO₃ (weak); the strong parent wins, so the solution is **alkaline**. This one trick answers a whole family of questions and explains why washing soda solution feels soapy and why ammonium fertilisers acidify soil over time."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Acidic, neutral or basic?",
+      "instructions": "Write each salt's parents in your head, then sort it by the pH of its solution in water.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "acidic",
+            "label": "Acidic, pH < 7"
+          },
+          {
+            "id": "neutral",
+            "label": "Neutral, pH 7"
+          },
+          {
+            "id": "basic",
+            "label": "Basic, pH > 7"
+          }
+        ],
+        "items": [
+          {
+            "text": "Ammonium nitrate, NH₄NO₃",
+            "group": "acidic"
+          },
+          {
+            "text": "Ammonium sulfate, (NH₄)₂SO₄",
+            "group": "acidic"
+          },
+          {
+            "text": "Potassium chloride, KCl",
+            "group": "neutral"
+          },
+          {
+            "text": "Sodium nitrate, NaNO₃",
+            "group": "neutral"
+          },
+          {
+            "text": "Potassium carbonate, K₂CO₃",
+            "group": "basic"
+          },
+          {
+            "text": "Baking soda, NaHCO₃",
+            "group": "basic"
+          }
+        ]
+      },
+      "explain": "Ammonium salts come from weak NH₄OH with a strong acid: **acidic**. KCl and NaNO₃ have two strong parents: **neutral**. K₂CO₃ and NaHCO₃ come from a strong base and weak carbonic acid: **basic**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A farmer in Punjab uses ammonium sulfate fertiliser on the same field year after year. What slowly happens to the soil?",
+      "options": [
+        "It becomes more acidic",
+        "It becomes more alkaline",
+        "Nothing: all salts are neutral",
+        "It turns into washing soda"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "An alkaline salt needs a strong base parent. Ammonium sulfate's base, NH₄OH, is weak.",
+        "Salts are not automatically neutral: it depends on their parents.",
+        "Washing soda is sodium carbonate; there is no sodium or carbonate here."
+      ],
+      "explain": "(NH₄)₂SO₄ comes from a strong acid (H₂SO₄) and a weak base (NH₄OH), so it is an **acidic salt**, and it acidifies the soil over time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Which method you use depends on the **solubility** of the salt and of the reactants.\n\n**Route 1 — Titration (soluble salt from a soluble base/alkali).** Used when both reactants are in solution and you cannot see when to stop. Titrate to find the exact volume needed, repeat *without* indicator using that volume, then crystallise. Used for **NaCl, KNO₃, Na₂SO₄**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Route 2 — Excess insoluble reactant.** Warm the dilute acid and add the insoluble metal, metal oxide or carbonate **in excess** until no more reacts (fizzing stops, or solid remains undissolved). **Filter** off the excess, then **evaporate the filtrate to the point of crystallisation**, cool to let crystals form, and dry between filter papers. Used for **CuSO₄, ZnSO₄, MgSO₄**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Route 3 — Precipitation (insoluble salt).** Mix two solutions containing the required ions; the insoluble salt drops out. Filter, wash with distilled water, dry.\n- `Pb(NO₃)₂(aq) + Na₂SO₄(aq) → PbSO₄(s) + 2NaNO₃(aq)`\n- `AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)`"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l3/silver-chloride.jpg",
+        "width": 800,
+        "height": 832,
+        "alt": "A test tube of clear liquid against a dark background, with thick white cloudy streaks swirling down through it.",
+        "caption": "A white precipitate of silver chloride forming as two clear solutions mix in a test tube.",
+        "credit": {
+          "title": "File:Silver chloride (AgCl).jpg",
+          "author": "Luisbrudna",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_chloride_(AgCl).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: white solid appears the moment silver nitrate solution meets salt solution. What should you do next to collect pure silver chloride?",
+      "options": [
+        "Filter, wash with distilled water and dry",
+        "Evaporate the whole mixture to dryness",
+        "Add excess acid and crystallise",
+        "Titrate it with an indicator"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That would leave the soluble sodium nitrate mixed in with the silver chloride.",
+        "That is Route 2, for a soluble salt made from an insoluble base.",
+        "Titration (Route 1) is for soluble salts made from two solutions."
+      ],
+      "explain": "AgCl is **insoluble**, so it is made by **precipitation**: filter it off, wash away the soluble NaNO₃ with distilled water, then dry it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Solubility rules to memorise:** all nitrates and all sodium/potassium/ammonium salts are **soluble**. Most sulfates are soluble **except** BaSO₄, PbSO₄ and CaSO₄ (slightly). Most chlorides are soluble **except** AgCl and PbCl₂. Most carbonates are **insoluble except** those of Na, K and NH₄.\n\n**Never** evaporate a solution to complete dryness if the salt is hydrated — you will drive off the water of crystallisation and ruin the crystals."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Pick the route",
+      "instructions": "Use the solubility rules to sort each salt into the way you would make it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "t",
+            "label": "Titration (two solutions)"
+          },
+          {
+            "id": "x",
+            "label": "Excess insoluble solid + acid"
+          },
+          {
+            "id": "p",
+            "label": "Precipitation"
+          }
+        ],
+        "items": [
+          {
+            "text": "Potassium nitrate, from KOH and nitric acid",
+            "group": "t"
+          },
+          {
+            "text": "Sodium sulfate, from NaOH and sulfuric acid",
+            "group": "t"
+          },
+          {
+            "text": "Zinc sulfate, from zinc oxide",
+            "group": "x"
+          },
+          {
+            "text": "Magnesium sulfate, from magnesium carbonate",
+            "group": "x"
+          },
+          {
+            "text": "Barium sulfate",
+            "group": "p"
+          },
+          {
+            "text": "Lead(II) chloride",
+            "group": "p"
+          }
+        ]
+      },
+      "explain": "Soluble sodium/potassium salts from an alkali: **titration**. Soluble salts from an insoluble oxide or carbonate: **excess solid, filter, crystallise**. BaSO₄ and PbCl₂ are insoluble: **precipitation**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "To make blue copper(II) sulfate crystals quickly, you should boil the solution until only a dry powder is left.",
+      "answer": false,
+      "why": "Copper sulfate crystals are hydrated. Heating to dryness drives off the water of crystallisation, leaving a white powder instead of blue crystals.",
+      "explain": "Evaporate only to the **point of crystallisation**, then let it cool so crystals form, and dry them between filter papers."
+    }
+  ]
+}

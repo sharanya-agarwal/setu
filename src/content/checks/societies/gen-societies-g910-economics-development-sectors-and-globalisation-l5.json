@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "In the marketplace the seller usually knows more than the buyer, and buyers acting alone are weak. Rules are needed because **producers can and do exploit consumers**. The commonest forms:\n\n- **Underweight and under-measure** — a shopkeeper's weights are tampered so 1 kg reads as 900 g\n- **Adulteration** — stones in grain, water in milk, harmful colouring in spices\n- **Charging above MRP** — the **maximum retail price** printed on a pack is a ceiling, not a suggestion"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l5/weighing-tomatoes.jpg",
+        "width": 500,
+        "height": 582,
+        "alt": "A vendor holds up a hand-held balance with two metal pans over a big heap of red, orange and green tomatoes at a market.",
+        "caption": "Weighing tomatoes on a hand-held balance (tharasu) in Madurai. If the scale or weights were tampered with, every buyer would be cheated.",
+        "credit": {
+          "title": "File:A man weighing tomatoes using his Tharasu in Madurai.jpg",
+          "author": "எஸ்ஸார்",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_weighing_tomatoes_using_his_Tharasu_in_Madurai.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of the scale. Suppose a vendor's weights are tampered so that '1 kg' is really only 800 g. You pay for 3 kg of tomatoes at ₹40 a kg. How much are you cheated of?",
+      "options": [
+        "₹24",
+        "₹8",
+        "₹120",
+        "₹12"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "₹8 is the loss on just one 'kilo'. You paid for three.",
+        "₹120 is the whole bill. You did receive most of the tomatoes.",
+        "Check the missing weight: 200 g short for each of 3 kg is 600 g, not 300 g."
+      ],
+      "explain": "You receive 3 × 800 g = 2.4 kg instead of 3 kg, so 0.6 kg is missing. 0.6 × ₹40 = **₹24** lost. That is **underweight**, one of the commonest ways consumers are exploited."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Sale of defective, expired or unsafe goods** — expired medicines, faulty electrical appliances, unbranded and unsafe pressure cookers\n- **Misleading advertisements** — false claims about a product's benefits\n- **Unfair trade practices and poor after-sales service** — forcing a buyer to purchase an unwanted item along with the one wanted"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A gas agency tells Anjali she can get a new cooking-gas connection only if she also buys its ₹1,800 stove. Which kind of exploitation is this?",
+      "options": [
+        "Adulteration",
+        "Underweight",
+        "An unfair trade practice",
+        "Charging above MRP"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adulteration means mixing something into a product, like water in milk.",
+        "Nothing is being weighed or measured short here.",
+        null,
+        "The stove may well be sold at its MRP. The problem is being forced to buy it."
+      ],
+      "explain": "Forcing a buyer to purchase an unwanted item along with the one she wants is an **unfair trade practice**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "An individual consumer is at a disadvantage against a large seller: less information, less money and no time to fight. That is why consumer protection has to be **collective** — through law, organised consumer groups, and government machinery."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "One consumer can usually fight a large company alone just as well as an organised consumer group can.",
+      "answer": false,
+      "why": "A lone consumer has less information, less money and no time to fight, which is why protection has to be collective.",
+      "explain": "Consumer protection works **collectively**: through law, organised consumer groups and government machinery."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "A note on scale: markets today are far larger and more anonymous than in a village *mandi*. Buying online from a seller you will never meet, in a city you will never visit, makes verification harder — which is why India's e-commerce rules under the 2019 Act require online platforms to display the seller's identity, country of origin and return policy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Dev buys earphones on an online marketplace from a seller he will never meet. Under the 2019 Act's e-commerce rules, what must the platform show him?",
+      "options": [
+        "The seller's identity, the country of origin and the return policy",
+        "How much profit the seller makes",
+        "The names of other buyers",
+        "Nothing, because online sales are not covered"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Profit is not one of the required details. Think about what Dev needs to check the seller and send things back.",
+        "Other buyers' names are private and do not help Dev verify the seller.",
+        "The 2019 Act covers e-commerce, precisely because online buying is harder to verify."
+      ],
+      "explain": "Buying from a stranger far away makes verification hard, so platforms must display the **seller's identity, country of origin and return policy**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "India's consumer movement grew out of **dissatisfaction with sellers' unfair practices**, when there was no legal system to protect buyers. It began as **social force** — consumer groups writing articles, holding exhibitions and campaigning against food shortages, hoarding, black marketing and adulteration in the 1960s and 70s."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The landmark:\n\n- **COPRA 1986** — the **Consumer Protection Act, 1986**, which for the first time gave consumers legally enforceable rights and set up a **three-tier quasi-judicial machinery** to hear complaints cheaply and quickly.\n- **Consumer Protection Act, 2019** replaced COPRA. It added a **Central Consumer Protection Authority (CCPA)** with power to act against misleading advertisements, introduced **product liability**, provided for **e-filing of complaints** and covered **e-commerce**. The consumer courts are now called **District, State and National Consumer Disputes Redressal Commissions**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A TV advert claims a health drink makes children 'grow taller in 30 days', with no proof. Which body set up by the 2019 Act has power to act against it?",
+      "options": [
+        "The Reserve Bank of India",
+        "The Central Consumer Protection Authority (CCPA)",
+        "The District Commission only, and only if a child is harmed",
+        "No one, because adverts are free speech"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The RBI supervises banks and issues currency, not adverts.",
+        null,
+        "A consumer can complain to a commission, but the 2019 Act also created an authority that can act against misleading adverts directly.",
+        "Misleading advertisements are a form of consumer exploitation the law covers."
+      ],
+      "explain": "The 2019 Act added the **Central Consumer Protection Authority (CCPA)**, with power to act against **misleading advertisements**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The **three-tier redressal machinery**:\n\n- **District Commission** — claims up to ₹50 lakh\n- **State Commission** — claims above ₹50 lakh and up to ₹2 crore; also hears **appeals** from the District Commission\n- **National Commission** — claims above ₹2 crore; also hears **appeals** from the State Commission"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Which commission hears it?",
+      "instructions": "Use the current limits (₹50 lakh and ₹2 crore). Sort each case to the commission where it is filed or heard.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "d",
+            "label": "District Commission"
+          },
+          {
+            "id": "s",
+            "label": "State Commission"
+          },
+          {
+            "id": "n",
+            "label": "National Commission"
+          }
+        ],
+        "items": [
+          {
+            "text": "A ₹40,000 claim for a faulty fridge",
+            "group": "d"
+          },
+          {
+            "text": "A ₹30 lakh claim against a builder",
+            "group": "d"
+          },
+          {
+            "text": "A ₹1.5 crore claim against a hospital",
+            "group": "s"
+          },
+          {
+            "text": "An appeal against a District Commission order",
+            "group": "s"
+          },
+          {
+            "text": "A ₹5 crore claim against an airline",
+            "group": "n"
+          },
+          {
+            "text": "An appeal against a State Commission order",
+            "group": "n"
+          }
+        ]
+      },
+      "explain": "Up to ₹50 lakh goes to the **District** Commission; above ₹50 lakh and up to ₹2 crore to the **State** Commission; above ₹2 crore to the **National** Commission. Appeals go one step up."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "A ladder with two rungs",
+      "body": "Picture a ladder: **District → State → National**. Two numbers mark the rungs: **₹50 lakh** and **₹2 crore**. A bigger claim starts higher up the ladder, and an appeal always climbs one rung."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "(Pecuniary limits were revised by rules in 2021; the earlier COPRA 1986 figures were ₹20 lakh / ₹1 crore. Boards accept either the current limits or the textbook's, if you state which you are using.) A consumer may appeal upward at each stage, and does **not need a lawyer** — filing is intended to be simple and inexpensive."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kavita's ₹1 crore complaint against a car dealer is dismissed by the State Commission. What can she do next?",
+      "options": [
+        "Go back to the District Commission",
+        "Nothing: the State Commission's decision is final",
+        "File the same complaint at the State Commission again",
+        "Appeal to the National Commission"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Appeals go up the ladder, not down.",
+        "A consumer may appeal upward at each stage.",
+        "Re-filing the same case at the same level is not an appeal. Go one level up.",
+        null
+      ],
+      "explain": "The **National Commission** hears appeals from the State Commission. Kavita still does not need a lawyer: filing is meant to be simple and inexpensive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**The six consumer rights** — memorise them with a one-line trigger each:\n\n- **Right to Safety** — protection against goods and services *hazardous to life and property*: an unbranded pressure cooker that bursts, a hospital that operates negligently.\n- **Right to be Informed** — the right to know **ingredients, price, quantity, batch number, date of manufacture, expiry date, address of the manufacturer** and directions for safe use. Legally required on every packet. It also underpins the **Right to Information (RTI) Act, 2005**, which extends the principle to information about government departments."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The cable of a new hair dryer melts in its first week and burns Neha's hand. Which consumer right was broken first?",
+      "options": [
+        "Right to Choose",
+        "Right to Safety",
+        "Right to Represent",
+        "Right to Consumer Education"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "No one forced Neha to buy this brand. The problem is the danger the product caused.",
+        null,
+        "Representation is about consumers being heard in decision-making bodies.",
+        "Education is about learning to be an informed consumer. The dryer itself was unsafe."
+      ],
+      "explain": "Goods **hazardous to life and property** break the **Right to Safety**. Neha can now also use her Right to Seek Redressal for a refund or compensation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Right to Choose** — no seller may force a consumer to buy a product or brand she does not want (for example, a cable operator insisting you also buy an unwanted package).\n- **Right to Seek Redressal** — the right to a remedy against unfair trade practices and exploitation: repair, replacement, refund or compensation.\n- **Right to Represent** — the right to be heard and to have consumer interests represented in decision-making bodies.\n- **Right to Consumer Education** — the right to acquire knowledge and skill to be an informed consumer."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Name the right",
+      "instructions": "Sort each situation under the consumer right it is about.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "c",
+            "label": "Right to Choose"
+          },
+          {
+            "id": "r",
+            "label": "Right to Seek Redressal"
+          },
+          {
+            "id": "i",
+            "label": "Right to be Informed"
+          }
+        ],
+        "items": [
+          {
+            "text": "A cable operator insists you buy an extra sports pack",
+            "group": "c"
+          },
+          {
+            "text": "A shop says you must buy its own brand of rice, no other",
+            "group": "c"
+          },
+          {
+            "text": "Asking for a refund for a phone that died in a week",
+            "group": "r"
+          },
+          {
+            "text": "Getting a replacement for new shoes that tore on day one",
+            "group": "r"
+          },
+          {
+            "text": "Checking the batch number and expiry date on a medicine strip",
+            "group": "i"
+          },
+          {
+            "text": "Wanting to know the ingredients in a packet of namkeen",
+            "group": "i"
+          }
+        ]
+      },
+      "explain": "Being forced into a product or brand breaks the **Right to Choose**. Repair, replacement, refund or compensation is **redressal**. Ingredients, batch number and expiry date are what the **Right to be Informed** guarantees."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Six rights in one sentence",
+      "body": "*Sita Is Choosing Red Roses Early*: **S**afety, **I**nformed, **C**hoose, **R**edressal, **R**epresent, **E**ducation. Say the sentence, then name each right from its first letter."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Standardisation marks** certify quality:\n\n- **ISI** — industrial and electrical goods (BIS mark)\n- **Agmark** — agricultural products such as honey, spices, ghee\n- **Hallmark** — the purity of gold and silver jewellery\n- **FSSAI** — packaged food safety\n\nStandardisation is **voluntary for most products, but mandatory** where health and safety are involved — LPG cylinders, packaged drinking water, cement, electrical appliances."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "You are buying an electric iron. Which standardisation mark should you look for on it?",
+      "options": [
+        "Agmark",
+        "Hallmark",
+        "FSSAI",
+        "ISI"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Agmark is for agricultural products such as honey, spices and ghee.",
+        "Hallmark certifies the purity of gold and silver jewellery.",
+        "FSSAI is for packaged food safety.",
+        null
+      ],
+      "explain": "An iron is an electrical good, so it needs the **ISI** mark. For electrical appliances the mark is **mandatory**, because health and safety are involved."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Standardisation is voluntary for every product, so an LPG cylinder does not need to meet any quality standard.",
+      "answer": false,
+      "why": "Standardisation is voluntary for most products but mandatory where health and safety are involved, including LPG cylinders, packaged drinking water, cement and electrical appliances.",
+      "explain": "When a faulty product could hurt people, meeting the standard is **compulsory**, not a choice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Rights are only as strong as the evidence behind them. Practical habits that matter more than memorised lists:\n\n- **Always ask for a cash memo or bill.** A bill is proof of purchase, and without it a complaint is very hard to sustain. Sellers have a legal duty to give one.\n- **Read the label** — expiry date, MRP, net quantity, ingredients, manufacturer's address. A price above MRP is illegal, no matter what the shopkeeper says about 'cooling charges'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A chemist charges ₹130 for a cough syrup whose label shows MRP ₹110, saying it is for 'transport costs'. What is right?",
+      "options": [
+        "He may charge extra, because transport really does cost money",
+        "You should pay ₹130 but ask for a discount next time",
+        "Charging above the MRP is illegal; pay no more than ₹110 and keep the bill if you complain",
+        "MRP is only a suggested price"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The MRP already includes such costs. It is a ceiling, whatever reason the seller gives.",
+        "There is no need to pay above the MRP at all.",
+        null,
+        "The maximum retail price is a ceiling, not a suggestion."
+      ],
+      "explain": "A price above MRP is **illegal**, no matter what the seller says. Reading the label and asking for a **bill** give you the evidence to complain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Keep the warranty or guarantee card** and the packaging until the return period lapses.\n- **Complain in writing**, in a simple application, to the District Commission — **no lawyer is required** and the filing fee is small.\n- Approach a **consumer organisation**; many guide consumers through the process, and they receive government support for creating awareness."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Rahul's new mixer-grinder stops working in a month and the shop refuses to repair it. Put his steps in a sensible order.",
+      "items": [
+        "Find the bill and the warranty card he kept",
+        "Write a simple complaint explaining what went wrong",
+        "File the complaint at the District Commission, without a lawyer",
+        "Appeal to the State Commission if he is unhappy with the decision"
+      ],
+      "explain": "Evidence first (**bill and warranty card**), then a **written complaint** to the **District Commission**, and only then an appeal one level up. A consumer organisation can guide him at any stage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**National Consumers' Day** is observed in India on **24 December**, the date COPRA received presidential assent in 1986. **World Consumer Rights Day** is 15 March, marking US President Kennedy's 1962 declaration of consumer rights.\n\nThe honest assessment expected in board answers: India has more than 700 consumer groups and a functioning legal framework, but **enforcement remains weak, cases drag on, and consumer awareness is still limited**, especially in rural areas and in unorganised-sector markets. The Consumer Protection Act 2019 tightened rules for e-commerce and misleading advertisements, but the movement's own slogan still applies — **'Jago Grahak Jago'**: the law can protect only the consumer who acts."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: India has strong consumer laws and hundreds of consumer groups. Why is the slogan *Jago Grahak Jago* still needed?",
+      "options": [
+        "Because there are no consumer courts in India",
+        "Because consumers no longer have any rights",
+        "Because only lawyers can file complaints",
+        "Because enforcement is weak and awareness is limited, so the law helps only consumers who act"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "There is a three-tier system of District, State and National Commissions.",
+        "The six consumer rights still stand. The problem is using them.",
+        "No lawyer is required to file a complaint.",
+        null
+      ],
+      "explain": "**Enforcement remains weak, cases drag on and awareness is limited**, especially in rural and unorganised markets. The law can protect only the consumer who acts."
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A carbon atom has 4 electrons in its outer shell, and a full shell holds 8. How do you think it gets a stable, full shell?",
+      "options": [
+        "It gains 4 more electrons",
+        "It loses its 4 outer electrons",
+        "It shares electrons with other atoms"
+      ],
+      "answer": 2,
+      "reveal": "Carbon **shares**. Gaining or losing 4 electrons would take too much energy, so instead it shares electrons with its neighbours, forming covalent bonds.",
+      "explain": "Sharing electrons is cheaper in energy than gaining or losing four of them. That one fact is the root of all of carbon's chemistry."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Carbon** has atomic number 6, so its electron arrangement is 2, 4 — it has **four electrons in its outer shell**. To reach a stable full shell it would need to gain or lose 4 electrons, which takes too much energy, so instead it **shares** electrons. Sharing electrons forms a **covalent bond**, and carbon forms **four** of them. This is its **valency of 4**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Silicon sits just below carbon in the periodic table. Its electron arrangement is 2, 8, 4. Like carbon, how many covalent bonds would you expect it to form?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "14"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Only the outer shell matters, and silicon has 4 electrons there, not 2.",
+        null,
+        "8 is the number of electrons in the full shell silicon is aiming for, not the number of bonds it forms.",
+        "14 is silicon's total number of electrons. Only the 4 outer ones take part in bonding."
+      ],
+      "explain": "Silicon also has **4** outer electrons, so, like carbon, it reaches a full shell by sharing four pairs: a valency of 4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because it can bond four times, carbon builds an astonishing variety of molecules. Over ten million carbon compounds are known — more than for all other elements combined. This is the whole reason 'organic chemistry' is its own huge branch of the subject.\n\nCarbon almost never forms ions; its chemistry is the chemistry of shared electron pairs."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Carbon shares, it doesn't swap",
+      "body": "Think of carbon as the friend who always **shares** their tiffin but never gives it all away or takes yours. Four outer electrons, four shared pairs, four bonds: **valency 4**, and almost never an ion."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Carbon usually forms ions, like sodium does in table salt.",
+      "answer": false,
+      "why": "Carbon almost never forms ions. Its chemistry is the chemistry of shared electron pairs: covalent bonds.",
+      "explain": "Losing or gaining 4 electrons costs too much energy, so carbon shares instead."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Carbon's superpower is **catenation** — its ability to bond to *other carbon atoms* to form long chains, branched chains and rings. Silicon can do this a little, but carbon does it far better because its carbon–carbon bonds are strong and stable."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A plastic carry bag is made of molecules with thousands of carbon atoms joined one after another in a long chain. Which property of carbon makes that possible?",
+      "options": [
+        "Catenation",
+        "Forming ions",
+        "Having atomic number 6 only",
+        "Being a metal"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Carbon almost never forms ions. The chain is held together by carbon bonding to other carbon atoms.",
+        "Atomic number 6 explains its four outer electrons, but the long chain needs carbon atoms bonding to each other.",
+        "Carbon is not a metal. Its chains come from strong carbon–carbon bonds."
+      ],
+      "explain": "**Catenation** is carbon's ability to bond to other carbon atoms, making long chains, branches and rings. A plastic bag is one huge example."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Carbon can share more than one pair of electrons with a neighbour. A **single bond** shares one pair, a **double bond** two pairs, and a **triple bond** three pairs. A compound with only single bonds between carbons is **saturated** (the alkanes, like methane and ethane). A compound with at least one double or triple bond is **unsaturated** (alkenes and alkynes), and these are more reactive."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Saturated = full up",
+      "body": "Think of a **saturated** compound as *full up* with hydrogen: every carbon–carbon bond is single, so no more hydrogen can squeeze on. A double or triple bond leaves room for more, so the compound is **unsaturated**, and it is more reactive."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Ethene has one double bond between its two carbon atoms, so it is a saturated compound.",
+      "answer": false,
+      "why": "A compound with at least one double or triple bond is unsaturated. Saturated compounds have only single bonds between carbons.",
+      "explain": "Ethene is an **alkene**, so it is unsaturated (and more reactive than ethane, which has only a single bond)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Methane, `CH₄`, is the simplest example: one carbon shares a pair with each of four hydrogens, making **four single covalent bonds**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/carbon-and-its-compounds/methane-model.png",
+        "width": 960,
+        "height": 968,
+        "alt": "A ball-and-stick model of a methane molecule: one black ball in the middle joined by four sticks to four white balls pointing in different directions.",
+        "caption": "A ball-and-stick model of methane, CH₄: one carbon (black) joined to four hydrogens (white). Each stick is one shared pair of electrons.",
+        "credit": {
+          "title": "File:Methane-3D-balls.png",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Methane-3D-balls.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: each stick is a single bond. So is methane saturated or unsaturated, and why?",
+      "options": [
+        "Unsaturated, because it has four bonds",
+        "Saturated, because it has only single bonds",
+        "Unsaturated, because it has only one carbon",
+        "Saturated, because it has a double bond"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Every carbon makes four bonds, so that can't be what decides it. What matters is whether any bond is double or triple.",
+        null,
+        "The number of carbons doesn't decide it. Look at the kind of bond: all four are single.",
+        "There is no double bond in methane, and a double bond would make it unsaturated anyway."
+      ],
+      "explain": "All four of methane's bonds are **single** covalent bonds, so it is **saturated**. It is the first of the alkanes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Carbon compounds fall into families called **homologous series**, where each member differs from the next by a **–CH₂– unit** (a mass difference of 14). Members of a series share similar chemical properties and show a gradual trend in physical properties. The alkanes — methane (CH₄), ethane (C₂H₆), propane (C₃H₈), butane (C₄H₁₀) — are one such series."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "-mgfmvhp6WE",
+        "duration": 430,
+        "title": "Homologous series | Carbon and its compounds | Chemistry Class 10 | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "-mgfmvhp6WE",
+          "title": "Homologous series | Carbon and its compounds | Chemistry Class 10 | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what makes a family of compounds a homologous series, and how each alkane grows from the one before it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, the alkanes line up as a family. What does each member add to the member before it?",
+      "options": [
+        "One –OH group",
+        "One carbon atom and nothing else",
+        "One –CH₂– unit",
+        "Two hydrogen atoms only"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "–OH is a functional group that makes alcohols. Members of one series differ by a different unit.",
+        "Adding a carbon also brings two extra hydrogens: compare CH₄ with C₂H₆.",
+        null,
+        "Two hydrogens come along, but so does a carbon: compare CH₄ with C₂H₆."
+      ],
+      "explain": "Each member differs from the next by a **–CH₂– unit**: CH₄ → C₂H₆ → C₃H₈ → C₄H₁₀."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Grow the alkane chain",
+      "instructions": "Drag the slider to add carbons, one –CH₂– at a time, and watch the hydrogens and the mass (C = 12, H = 1) grow.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Carbon atoms",
+          "min": 1,
+          "max": 4,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Hydrogen atoms",
+            "per": 2,
+            "plus": 2
+          },
+          {
+            "label": "Mass (u)",
+            "per": 14,
+            "plus": 2
+          }
+        ],
+        "readout": "{x} carbon(s): the formula is C{x}H{0}, with a mass of {1} u. Each extra carbon adds 2 H and 14 u."
+      },
+      "challenge": {
+        "scenario": "The LPG in a kitchen gas cylinder is mostly two alkanes. One of them has a molecular mass of 44 u (C = 12, H = 1).",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to find the alkane with a mass of 44 u. How many hydrogen atoms does one molecule have?",
+          "answer": 8,
+          "unit": "atoms",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Carbon atoms slider and watch the Mass (u) bar. Stop when it shows 44 u, then read the Hydrogen atoms bar.",
+          "Each carbon adds 14 u on top of 2 u. Take 2 from 44 and divide by 14 to get the carbons; alkanes have 2n + 2 hydrogens."
+        ],
+        "explain": "Mass = 14n + 2 = 44 gives n = 3 carbons. Hydrogens = 2 × 3 + 2 = **8**, so the gas is propane, C₃H₈.",
+        "hi": {
+          "scenario": "रसोई गैस के सिलिंडर की LPG में ज़्यादातर दो ऐल्केन होते हैं। उनमें से एक का अणु द्रव्यमान 44 u है (C = 12, H = 1)।",
+          "prompt": "स्लाइडर से 44 u द्रव्यमान वाला ऐल्केन ढूँढिए। उसके एक अणु में हाइड्रोजन के कितने परमाणु हैं?",
+          "unit": "परमाणु",
+          "hints": [
+            "Carbon atoms स्लाइडर को खिसकाइए और Mass (u) वाली पट्टी देखिए। जब वह 44 u दिखाए, तब रुकिए और Hydrogen atoms वाली पट्टी पढ़िए।",
+            "हर कार्बन 2 u के ऊपर 14 u जोड़ता है। 44 में से 2 घटाकर 14 से भाग दीजिए, कार्बन मिल जाएँगे; ऐल्केन में 2n + 2 हाइड्रोजन होते हैं।"
+          ],
+          "explain": "द्रव्यमान = 14n + 2 = 44 से n = 3 कार्बन। हाइड्रोजन = 2 × 3 + 2 = **8**, तो यह गैस प्रोपेन, C₃H₈ है।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at butane, C₄H₁₀. How many hydrogen atoms does the **next** alkane, with 5 carbons, have?",
+        "options": [
+          "11",
+          "10",
+          "14",
+          "12"
+        ],
+        "answer": 3,
+        "perOptionFeedback": [
+          "Each step adds a whole –CH₂– unit, which brings two hydrogens, not one.",
+          "10 is butane's number. The next member adds a –CH₂– unit.",
+          "14 is the mass that each –CH₂– adds, not the number of hydrogens.",
+          null
+        ],
+        "explain": "Add one –CH₂– to C₄H₁₀: that gives C₅H₁₂, so **12** hydrogens."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Within these molecules, a **functional group** is the reactive part that gives a compound its characteristic behaviour. Two you must know: the **–OH** group makes **alcohols** (like ethanol, C₂H₅OH, in drinks and sanitiser), and the **–COOH** group makes **carboxylic acids** (like ethanoic acid, CH₃COOH, which is vinegar)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/carbon-and-its-compounds/alcohol-chain-model.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A plastic molecular model on a carpet: a long zigzag chain of black balls, each with white balls attached, ending in one red ball with a small white ball on it.",
+        "caption": "A model of a long molecule: a chain of black carbon atoms with white hydrogens, ending in a red oxygen joined to a hydrogen.",
+        "credit": {
+          "title": "File:1-Undecanol molecular model.jpg",
+          "author": "RandomKatze",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1-Undecanol_molecular_model.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the chain ends in an oxygen joined to a hydrogen, an **–OH** group. Which family does this molecule belong to?",
+      "options": [
+        "Carboxylic acids",
+        "Alkanes",
+        "Alcohols",
+        "Alkenes"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Carboxylic acids have the –COOH group, with an extra oxygen on the end carbon.",
+        "Alkanes contain only carbon and hydrogen, with no oxygen at all.",
+        null,
+        "Alkenes have a carbon–carbon double bond and no oxygen."
+      ],
+      "explain": "The **–OH** functional group makes a compound an **alcohol**, like ethanol. However long the chain is, the –OH decides how it reacts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The functional group, not the length of the carbon chain, decides how a compound reacts."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Ethane (C₂H₆) and ethanol (C₂H₅OH) both have a chain of 2 carbons, yet they behave very differently. Why?",
+      "options": [
+        "Ethanol has a longer carbon chain",
+        "Ethanol has the –OH functional group",
+        "Ethane has a double bond",
+        "They are in the same homologous series"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both chains have exactly 2 carbons, so chain length can't explain the difference.",
+        null,
+        "Ethane has only single bonds; it is a saturated alkane.",
+        "If they were in the same series they would have similar chemical properties. They aren't, because one has a functional group."
+      ],
+      "explain": "The functional group, not the length of the chain, decides how a compound reacts. Ethanol's **–OH** makes it an alcohol; ethane is a plain alkane."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Organic names carry a code. The **prefix** tells you the number of carbon atoms, and the **suffix** tells you the family:\n\n• meth- = 1 carbon, eth- = 2, prop- = 3, but- = 4.\n• -ane = alkane (saturated), -ene = alkene (a double bond), -ol = alcohol."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Meth, eth, prop, but",
+      "body": "**M**onkeys **E**at **P**eeled **B**ananas: **M**eth = 1, **E**th = 2, **P**rop = 3, **B**ut = 4 carbons. The prefix counts the carbons; the ending names the family."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "So 'butane' has **4** carbons and only single bonds, while 'ethanol' has **2** carbons and an –OH group. Reading a name this way lets you work out the structure without memorising every compound — a reliable way to pick up exam marks."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "How many carbon atoms are in a molecule of propanol? ___",
+      "accepted": [
+        "3",
+        "three"
+      ],
+      "explain": "**Prop-** means 3 carbons, and the ending **-ol** tells you it is an alcohol, with an –OH group."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Read the name",
+      "instructions": "Use each name's ending to tap it into its family.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ane",
+            "label": "Alkane (only single bonds)"
+          },
+          {
+            "id": "ene",
+            "label": "Alkene (a double bond)"
+          },
+          {
+            "id": "ol",
+            "label": "Alcohol (–OH group)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Propane",
+            "group": "ane"
+          },
+          {
+            "text": "Methane",
+            "group": "ane"
+          },
+          {
+            "text": "Butane",
+            "group": "ane"
+          },
+          {
+            "text": "Ethene",
+            "group": "ene"
+          },
+          {
+            "text": "Propene",
+            "group": "ene"
+          },
+          {
+            "text": "Butene",
+            "group": "ene"
+          },
+          {
+            "text": "Methanol",
+            "group": "ol"
+          },
+          {
+            "text": "Ethanol",
+            "group": "ol"
+          },
+          {
+            "text": "Propanol",
+            "group": "ol"
+          }
+        ]
+      },
+      "explain": "Only the ending matters for the family: **-ane** = alkane, **-ene** = alkene, **-ol** = alcohol. The start of the name (meth-, eth-, prop-, but-) just counts the carbons."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Carbon chemistry runs modern life. The **fuels** we burn — natural gas (methane), petrol, diesel, LPG — are carbon compounds, and combustion is their reaction with oxygen. Every **plastic**, from bottles to phone cases, is a long carbon chain (a polymer). **Ethanol** cleans wounds and sanitises hands; **ethanoic acid** is the vinegar in your kitchen."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/carbon-and-its-compounds/lpg-cylinder.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A red LPG cooking gas cylinder marked 'Nett Wt. 14.2 kg' standing in a kitchen cupboard, with an orange pipe leading to the stove.",
+        "caption": "A 14.2 kg LPG cylinder in an Indian kitchen. The gas inside is mostly propane and butane, both carbon compounds.",
+        "credit": {
+          "title": "File:Kitchen-LPG cooking gas cylinder.JPG",
+          "author": "Palagiri",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen-LPG_cooking_gas_cylinder.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the gas in this cylinder is mostly propane and butane. What does the name **butane** tell you about its molecule?",
+      "options": [
+        "2 carbons and an –OH group",
+        "4 carbons and a double bond",
+        "4 carbons and only single bonds",
+        "3 carbons and only single bonds"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would be ethanol: eth- = 2 carbons, -ol = alcohol.",
+        "But- is right for 4 carbons, but a double bond would make it butene. The ending -ane means only single bonds.",
+        null,
+        "3 carbons is prop-, as in propane. But- means 4."
+      ],
+      "explain": "**But-** = 4 carbons and **-ane** = an alkane with only single bonds, so butane is a saturated chain of 4 carbons. When the stove is lit, it burns in oxygen: combustion."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Your own body is built from carbon compounds too: carbohydrates, fats, proteins and DNA are all organic molecules. Understanding functional groups is exactly how chemists design medicines, dyes and materials — change the reactive group and you change what the molecule does."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Chemists can change what a molecule does by swapping its functional group.",
+      "answer": true,
+      "why": "The functional group is the reactive part of a molecule. Change it, and the molecule behaves differently: that is how medicines, dyes and materials are designed.",
+      "explain": "Same chain, new group, new behaviour: ethane is a fuel gas, but add –OH and you get ethanol, the sanitiser."
+    }
+  ]
+}

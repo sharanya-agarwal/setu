@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **quadratic equation** is one where the highest power of the unknown is 2. Its **standard form** is `ax² + bx + c = 0`, where a, b and c are numbers and — crucially — **a ≠ 0** (if a were 0 the x² term would vanish and it would only be linear)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a **quadratic** equation?",
+      "options": [
+        "5x − 3 = 0",
+        "x³ − x = 0",
+        "5x² − 3x = 0",
+        "0x² + 4x + 1 = 0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The highest power of x here is 1, so this is linear, not quadratic.",
+        "The highest power here is 3 (x³), so this is a cubic. A quadratic stops at x².",
+        null,
+        "With a = 0 the x² term vanishes, leaving 4x + 1 = 0, which is only linear. A quadratic needs a ≠ 0."
+      ],
+      "explain": "In **5x² − 3x = 0** the highest power of x is 2 and a = 5, which is not 0, so it is quadratic. It has no constant term, which is fine: c = 0 is allowed. Only a must not be 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Here `a` is the **coefficient** of x², `b` the coefficient of x, and `c` the **constant term**. So in `2x² − 7x + 3 = 0` we have a = 2, b = −7, c = 3. Before solving *anything*, rearrange the equation so one side is 0 — every method below assumes the equation is already in standard form."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Rearrange 3x² + 5 − 4x = 0 into standard form ax² + bx + c = 0. What is b? b = ___",
+      "accepted": [
+        "-4",
+        "−4"
+      ],
+      "explain": "In standard form it is 3x² − 4x + 5 = 0, so a = 3, **b = −4** and c = 5. The sign belongs to the number: the x term is −4x, so b is −4, not 4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "A quadratic usually has **two solutions** (called **roots**), because a parabola can cross the x-axis in two places. Sometimes the two roots are equal, and sometimes there are no real roots at all — the discriminant will tell us which."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/quadratic-equations/water-arc.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Two thin jets of water in a garden fountain. Each jet shoots up from a brass nozzle at the edge of a green pool, curves over in a smooth arch and falls back into the water.",
+        "caption": "Each jet of water rises, curves over and falls in an arch called a parabola, the shape of a quadratic's graph.",
+        "credit": {
+          "title": "File:ParabolicWaterTrajectory.jpg",
+          "author": "GuidoB",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ParabolicWaterTrajectory.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo: each jet leaves the water level at one point and comes back down to it at another. If the water level is the x-axis, how many **roots** does the arc's quadratic have?",
+      "options": [
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One root would mean the arc only just touches the x-axis at a single point. This arc leaves it at one place and lands at another.",
+        null,
+        "No roots would mean the arc never meets the x-axis. This one starts on it and lands back on it."
+      ],
+      "explain": "The roots are where the parabola meets the x-axis. The arc meets the water level in **two** places, where it leaves and where it lands, so its quadratic has two roots."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Make it = 0 first",
+      "body": "x² = 5x − 6 is a quadratic, but not in standard form yet. Move everything to one side first: x² − 5x + 6 = 0. Now a = 1, b = −5 and c = 6. Reading b as +5 straight from the first version is the classic slip."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "When a quadratic factorises neatly, splitting it into two brackets is the fastest route. To solve `x² − 5x + 6 = 0`, look for two numbers that **multiply to +6** (the constant) and **add to −5** (the middle coefficient)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We are solving x² − 5x + 6 = 0. Which two numbers **multiply to +6** and **add to −5**?",
+      "options": [
+        "2 and 3",
+        "−1 and −6",
+        "−2 and −3",
+        "−6 and 1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "2 × 3 = 6, but 2 + 3 = +5, not −5. Both numbers need to be negative.",
+        "−1 × −6 = 6, but −1 + (−6) = −7, not −5.",
+        null,
+        "−6 × 1 = −6, but we need +6."
+      ],
+      "reveal": "Those numbers are −2 and −3.",
+      "explain": "−2 × −3 = +6 and −2 + (−3) = −5, so the numbers are −2 and −3. Two negatives multiply to a positive, which is why both signs are minus."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "So `x² − 5x + 6 = (x − 2)(x − 3) = 0`. Now use the **zero-product rule**: if two things multiply to give 0, at least one of them must be 0."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have (x − 2)(x − 3) = 0. What's the next step?",
+      "options": [
+        "Set each bracket equal to 0",
+        "Multiply the brackets out again",
+        "Divide both sides by (x − 2)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Multiplying out just takes you back to x² − 5x + 6 = 0. The brackets are there so you can use the zero-product rule.",
+        "Dividing by (x − 2) throws away the root x = 2, and you can't divide by something that might be 0."
+      ],
+      "reveal": "Therefore `x − 2 = 0` or `x − 3 = 0`, giving **x = 2 or x = 3**.",
+      "explain": "Two brackets multiply to 0, so one of them must be 0. Setting each one to 0 gives **x = 2 or x = 3**: both roots, one from each bracket."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Always check by substituting back: 2² − 5(2) + 6 = 4 − 10 + 6 = 0 ✓. The two roots are the x-values where the parabola meets the x-axis."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Solve x² − 9x + 14 = 0 by factorising. Give the larger root. x = ___",
+      "accepted": [
+        "7"
+      ],
+      "explain": "Find two numbers that multiply to +14 and add to −9: −2 and −7. So (x − 2)(x − 7) = 0, giving x = 2 or **x = 7**. Check: 49 − 63 + 14 = 0."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Let c pick the signs",
+      "body": "Look at the sign of c first. If c is positive, both numbers share the sign of b. If c is negative, one number is positive and one negative. For x² + 2x − 15 = 0, c is negative, so try 5 and −3: they multiply to −15 and add to 2."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the root",
+      "instructions": "Solve x² + x − 12 = 0 by factorising, then put the dot on its positive root.",
+      "widget": {
+        "type": "number-line",
+        "min": -5,
+        "max": 5,
+        "divisions": 10,
+        "target": 8,
+        "format": "integer"
+      },
+      "explain": "Two numbers that multiply to −12 and add to +1 are 4 and −3, so (x + 4)(x − 3) = 0 and x = −4 or **x = 3**. The positive root is 3. Check: 9 + 3 − 12 = 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Not every quadratic factorises with whole numbers. The **quadratic formula** solves *any* quadratic in standard form:\n\n`x = ( −b ± √(b² − 4ac) ) / 2a`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Read it carefully: it is **−b**, then **plus-or-minus** the square root, all **divided by 2a**. The ± is what produces the two roots. For `x² − 4x + 1 = 0` we have a = 1, b = −4, c = 1, so `x = (4 ± √(16 − 4)) / 2 = (4 ± √12) / 2 = 2 ± √3`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "For 2x² + 3x − 5 = 0, what is **b² − 4ac**, the part under the square root?",
+      "options": [
+        "−31",
+        "49",
+        "19",
+        "1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "−31 is 9 − 40: that forgets c is negative. 4 × 2 × (−5) = −40, and taking away −40 adds 40.",
+        null,
+        "19 is 9 + 10: it leaves out the 4. Work out 4 × a × c = 4 × 2 × (−5) first.",
+        "1 is 9 − 8: it uses 4a but leaves out c altogether."
+      ],
+      "explain": "Here a = 2, b = 3, c = −5. b² = 9 and 4ac = 4 × 2 × (−5) = −40, so b² − 4ac = 9 − (−40) = **49**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Finish it: x = (−3 ± √49) / 4. What are the two roots of 2x² + 3x − 5 = 0?",
+      "options": [
+        "2.5 and −1",
+        "4 and −10",
+        "1 and −2.5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "These come from +3 instead of −3 at the front. The formula starts with −b, and b = 3, so it starts with −3.",
+        "4 and −10 are the tops, −3 + 7 and −3 − 7. Don't forget to divide them by 2a = 4.",
+        null
+      ],
+      "explain": "√49 = 7. Plus: (−3 + 7) / 4 = 4/4 = **1**. Minus: (−3 − 7) / 4 = −10/4 = **−2.5**. Check x = 1: 2 + 3 − 5 = 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The formula never fails, but factorising is quicker when it works — so try factorising first, and reach for the formula when the numbers are awkward."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Say it as a sentence",
+      "body": "Learn the formula as one sentence and say it aloud while you write: *negative b, plus or minus the square root of b squared minus four a c, all over two a.* The words *all over* remind you that 2a divides the whole top, not just the square root."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "x² − 9x + 20 = 0 should be solved with the quadratic formula, because the formula works for every quadratic.",
+      "answer": false,
+      "why": "The formula would work, but this one factorises neatly: −4 and −5 multiply to 20 and add to −9, so (x − 4)(x − 5) = 0 and x = 4 or 5. Try factorising first.",
+      "explain": "The formula never fails, but it is slower. Look for two numbers first; reach for the formula only when the numbers are awkward."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The part under the square root, **b² − 4ac**, is called the **discriminant**, written D or Δ. It tells you the *nature* of the roots before you finish solving:\n\n• If **D > 0**: two distinct real roots (parabola crosses the x-axis twice).\n• If **D = 0**: two equal real roots — one repeated root (parabola just touches the x-axis).\n• If **D < 0**: no real roots (parabola never meets the x-axis)."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "1213qW5k55I",
+        "title": "Discriminant for types of solutions for a quadratic | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 276,
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "1213qW5k55I",
+          "title": "Discriminant for types of solutions for a quadratic | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the sign of b² − 4ac tells you how many real solutions a quadratic has, before you solve it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, the sign of b² − 4ac decides the solutions. If the discriminant is **negative**, how many times does the parabola meet the x-axis?",
+      "options": [
+        "Twice",
+        "Once",
+        "Never"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Twice is for D > 0, a positive discriminant.",
+        "Once, just touching, is for D = 0.",
+        null
+      ],
+      "explain": "D < 0 means the square root has nothing real to give, so there are **no real roots**: the parabola never meets the x-axis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Example: `x² − 4x + 4 = 0` has D = (−4)² − 4(1)(4) = 16 − 16 = 0, so it has **equal roots** (in fact x = 2 twice). Checking the discriminant is a common exam question worth easy marks."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Sort by the discriminant",
+      "instructions": "Work out b² − 4ac for each equation, then sort it by the kind of roots it has.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "two",
+            "label": "Two distinct roots (D > 0)"
+          },
+          {
+            "id": "equal",
+            "label": "Equal roots (D = 0)"
+          },
+          {
+            "id": "none",
+            "label": "No real roots (D < 0)"
+          }
+        ],
+        "items": [
+          {
+            "text": "x² − 6x + 9 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "x² + 2x + 5 = 0",
+            "group": "none"
+          },
+          {
+            "text": "x² − 5x + 4 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x² + 4x + 4 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "2x² + x + 1 = 0",
+            "group": "none"
+          },
+          {
+            "text": "x² − 3 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x² + 1 = 0",
+            "group": "none"
+          }
+        ]
+      },
+      "explain": "x² − 6x + 9: 36 − 36 = 0 and x² + 4x + 4: 16 − 16 = 0, so equal roots. x² − 5x + 4: 25 − 16 = 9 and x² − 3: 0 + 12 = 12, so two roots. x² + 2x + 5: 4 − 20 = −16, 2x² + x + 1: 1 − 8 = −7 and x² + 1: 0 − 4 = −4, so no real roots."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Opposite signs? Two roots",
+      "body": "If a and c have opposite signs, then −4ac is positive, and b² is never negative. So D > 0 for certain: two real roots, no working needed. 3x² + x − 7 = 0 has a = 3 and c = −7, so it must have two roots."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Quadratics describe anything that speeds up or slows down evenly. The **path of a thrown ball** or a fountain's water arc is a parabola, so the height is a quadratic in time — and solving `height = 0` tells you *when it lands*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/quadratic-equations/bouncing-ball.jpg",
+        "width": 960,
+        "height": 618,
+        "alt": "A strobe photograph of one yellow basketball bouncing from left to right on a black background. The ball appears many times, tracing a tall arch and then a lower arch.",
+        "caption": "A strobe photo catches one bouncing ball many times a second. Between bounces its path is a parabola.",
+        "credit": {
+          "title": "File:Bouncing ball strobe edit.jpg",
+          "author": "MichaelMaggs Edit by Richard Bartz",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the bouncing ball. Suppose its height in metres, t seconds after a bounce, is h = 5t − 5t². Solve h = 0: when does it land again?",
+      "options": [
+        "After 5 seconds",
+        "After 0.5 seconds",
+        "It never lands",
+        "After 1 second"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "5 is the coefficient of t, not a root. Factorise: 5t − 5t² = 5t(1 − t).",
+        "At 0.5 seconds the ball is at its highest point, halfway between the two roots, not on the ground.",
+        "Every arch in the photo comes back down. Factorise 5t(1 − t) = 0 to find when h is 0.",
+        null
+      ],
+      "explain": "5t − 5t² = 5t(1 − t) = 0, so t = 0 (the bounce it starts from) or **t = 1** (when it lands). The roots are the moments the height is zero."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Engineers use quadratics to work out braking distances, designers to shape satellite dishes and car headlights (both parabolic so they focus signals to a point), and businesses to find the price that maximises profit. The **roots** — the moments a quantity hits zero — are usually the interesting answer, which is exactly why solving quadratics is such a core skill."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A satellite dish is made parabolic so that it spreads incoming signals out in every direction.",
+      "answer": false,
+      "why": "It is the opposite: the parabolic shape focuses the signals to a single point, where the receiver sits. Car headlights use the same shape.",
+      "explain": "Satellite dishes and headlights are parabolic so they focus signals to a point."
+    }
+  ]
+}

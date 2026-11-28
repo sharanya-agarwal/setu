@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Life processes** are the basic jobs every living thing must do to stay alive — **nutrition** (getting food), **respiration** (releasing energy from it), **transport** (moving materials around the body) and **excretion** (removing waste). Together they keep an organism's cells supplied and working."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A tulsi plant on a balcony in Pune draws water from the soil all the way up to its leaves. Which life process is that?",
+      "options": [
+        "Nutrition",
+        "Excretion",
+        "Transport",
+        "Respiration"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nutrition is getting food. Here nothing is being made or eaten: water is being moved from one part of the plant to another.",
+        "Excretion is removing waste. Water travelling up to the leaves is being delivered, not thrown out.",
+        null,
+        "Respiration releases energy from food inside cells. Carrying water from the roots to the leaves is a different job."
+      ],
+      "explain": "Moving materials around the body is **transport**. The water is carried from the roots to the leaves, where the plant needs it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Energy is the thread running through all of them. Even an organism doing nothing visible is still repairing cells and pumping molecules across membranes, all of which needs a steady supply of energy. That energy ultimately comes from food, and food — directly or indirectly — comes from the Sun.\n\nThat is why we group nutrition and respiration together: one captures energy into food, the other unlocks it again inside the cell."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Four jobs: N, R, T, E",
+      "body": "Remember the four jobs as **N-R-T-E**: *Never Rest, Tiny Engine*. Every cell is a tiny engine that never rests: **N**utrition brings the fuel, **R**espiration releases its energy, **T**ransport delivers materials, **E**xcretion takes out the waste."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A cat sleeping in the sun is doing nothing visible, so its cells are not using any energy.",
+      "answer": false,
+      "why": "Even at rest, cells keep repairing themselves and pumping molecules across their membranes, and all of that needs a steady supply of energy.",
+      "explain": "Life processes never switch off. That is why the cat still needs food, and respiration keeps unlocking its energy even while it sleeps."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Organisms feed in two broad ways. **Autotrophs** ('self-feeders') make their own food — green **plants** and algae do this by **photosynthesis**. **Heterotrophs** ('other-feeders') cannot make food and must take it in — that includes all **animals**, fungi and most bacteria."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Self-feeders or other-feeders?",
+      "instructions": "Tap each living thing into the right group: does it make its own food, or take food in?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "auto",
+            "label": "Autotroph (makes its own food)"
+          },
+          {
+            "id": "hetero",
+            "label": "Heterotroph (takes food in)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Neem tree",
+            "group": "auto"
+          },
+          {
+            "text": "Green algae in a village pond",
+            "group": "auto"
+          },
+          {
+            "text": "Grass on a cricket field",
+            "group": "auto"
+          },
+          {
+            "text": "Cow",
+            "group": "hetero"
+          },
+          {
+            "text": "Mushroom",
+            "group": "hetero"
+          },
+          {
+            "text": "Tiger",
+            "group": "hetero"
+          },
+          {
+            "text": "You",
+            "group": "hetero"
+          }
+        ]
+      },
+      "explain": "Green plants and algae make their own food by photosynthesis, so they are **autotrophs**. Animals (including you) and fungi such as mushrooms cannot, so they are **heterotrophs**. A mushroom is not a plant: it has no chlorophyll, so it must take its food in."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "In photosynthesis, the green pigment **chlorophyll** (held in **chloroplasts**) captures sunlight and uses it to turn carbon dioxide and water into **glucose**, releasing oxygen. The word equation is: carbon dioxide + water → (light, chlorophyll) → glucose + oxygen. The balanced symbol equation is `6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/life-processes/chloroplasts-cells.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Plant cells seen through a microscope: rows of long, clear cells, each packed with many tiny round green bodies.",
+        "caption": "Plant cells under a microscope. The tiny green beads crowding each cell are chloroplasts, full of chlorophyll.",
+        "credit": {
+          "title": "File:Clorofila 3.jpg",
+          "author": "Wilfredor",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clorofila_3.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the cells are green because of the tiny beads inside them. Why are those beads green?",
+      "options": [
+        "They are full of glucose the plant has made",
+        "They are mitochondria releasing energy",
+        "They contain oxygen gas waiting to escape",
+        "They are chloroplasts holding the green pigment chlorophyll"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Glucose is the product of photosynthesis, but it is not green. The colour comes from the pigment that captures sunlight.",
+        "Mitochondria release energy in respiration, and they are not what makes a leaf green.",
+        "Oxygen is a colourless gas. The green comes from the pigment that traps light.",
+        null
+      ],
+      "explain": "The beads are **chloroplasts**, and the green comes from the pigment **chlorophyll** inside them. Chlorophyll captures the sunlight that photosynthesis runs on."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Six in, six out",
+      "body": "In `6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂` every big number is a **6**, and glucose has **6** carbons. Remember *six in, six out* and you can rebuild the whole equation in an exam, then check it: 6 carbons on each side."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Make some glucose",
+      "instructions": "Drag the slider to make more glucose, and watch how much carbon dioxide and water the leaf uses and how much oxygen it gives out.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Glucose molecules made",
+          "min": 1,
+          "max": 5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Carbon dioxide used",
+            "per": 6
+          },
+          {
+            "label": "Water used",
+            "per": 6
+          },
+          {
+            "label": "Oxygen released",
+            "per": 6
+          }
+        ],
+        "unit": "molecules",
+        "readout": "{x} glucose: the leaf uses {0} CO₂ and {1} H₂O, and gives out {2} O₂."
+      },
+      "challenge": {
+        "scenario": "In a lab experiment, an oxygen sensor shows that a leaf has given out 24 molecules of oxygen by photosynthesis.",
+        "target": {
+          "x": 4
+        },
+        "ask": {
+          "prompt": "Use the slider to match 24 oxygen molecules. How many glucose molecules has the leaf made?",
+          "answer": 4,
+          "unit": "molecules",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Glucose molecules made slider and watch the Oxygen released bar. Stop when it shows 24.",
+          "The equation 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ releases 6 oxygen molecules for each glucose made."
+        ],
+        "explain": "Each glucose comes with 6 O₂ molecules, so 24 ÷ 6 = **4** glucose molecules. The leaf also used 24 CO₂ and 24 H₂O.",
+        "hi": {
+          "scenario": "एक प्रयोग में ऑक्सीजन सेंसर दिखाता है कि एक पत्ती ने प्रकाश-संश्लेषण से ऑक्सीजन के 24 अणु छोड़े हैं।",
+          "prompt": "स्लाइडर से 24 ऑक्सीजन अणुओं तक पहुँचिए। पत्ती ने ग्लूकोज़ के कितने अणु बनाए?",
+          "unit": "अणु",
+          "hints": [
+            "Glucose molecules made स्लाइडर को खिसकाइए और Oxygen released वाली पट्टी देखिए। जब वह 24 दिखाए, तब रुकिए।",
+            "समीकरण 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ में हर ग्लूकोज़ के साथ 6 ऑक्सीजन अणु निकलते हैं।"
+          ],
+          "explain": "हर ग्लूकोज़ के साथ 6 O₂ अणु निकलते हैं, तो 24 ÷ 6 = **4** ग्लूकोज़ अणु। पत्ती ने 24 CO₂ और 24 H₂O भी इस्तेमाल किए।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at 5. A leaf makes **10** glucose molecules. How many oxygen molecules does it release?",
+        "options": [
+          "10",
+          "16",
+          "60",
+          "6"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "That is one oxygen per glucose. The equation gives out 6O₂ for every one glucose.",
+          "The amounts multiply, they don't add: 10 + 6 is not how the equation scales.",
+          null,
+          "6 oxygen go with just one glucose. Ten glucose means ten times as much."
+        ],
+        "explain": "Each glucose comes with **6** oxygen molecules, so 10 glucose release 10 × 6 = **60** O₂ (and use 60 CO₂ and 60 H₂O)."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "So plants sit at the base of almost every food chain: they are the autotrophs that trap the Sun's energy for everything else."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "A lion eats only deer and never eats plants, so none of its energy comes from the Sun.",
+      "answer": false,
+      "why": "The deer ate grass, and the grass trapped the Sun's energy by photosynthesis. The lion gets that energy indirectly.",
+      "explain": "Plants sit at the base of almost every food chain: food comes from the Sun directly (for plants) or indirectly (for animals like the lion)."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Mitali says *respiration* is just another word for breathing. What do you think?",
+      "options": [
+        "She is right: both mean taking in air",
+        "Respiration is different: it happens inside cells and releases energy from glucose",
+        "Respiration is different: only plants do it"
+      ],
+      "answer": 1,
+      "reveal": "Respiration is not breathing. Breathing moves air in and out of the lungs; **respiration** is the process inside cells that breaks glucose down to release energy, and the cells of plants and animals both do it.",
+      "explain": "Breathing only supplies the oxygen. The energy is released by respiration, mostly inside the mitochondria."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Respiration** is the process that breaks glucose down to release energy for the cell — it is not the same as breathing. It mostly happens in the **mitochondria**, nicknamed the *powerhouse of the cell*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "With plenty of oxygen, cells carry out **aerobic respiration**: `glucose + oxygen → carbon dioxide + water + energy`. This releases a *large* amount of energy. When oxygen runs short — like muscles during hard exercise — cells switch to **anaerobic respiration**, which releases *much less* energy. In human muscle the glucose becomes **lactic acid** (the cause of muscle ache); in yeast it becomes **ethanol + carbon dioxide**, the basis of baking and brewing."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "LGw-FQ5uZhE",
+        "duration": 363,
+        "title": "Fermentation | Respiration | Class 10 | Life Science | Telangana | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "LGw-FQ5uZhE",
+          "title": "Fermentation | Respiration | Class 10 | Life Science | Telangana | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what a cell does when its oxygen runs out, and why the same process makes your muscles sore after a workout and makes dosa batter rise."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, dosa batter rises because yeast respires without oxygen. What does the yeast make from glucose?",
+      "options": [
+        "Lactic acid",
+        "Ethanol and carbon dioxide",
+        "Water and oxygen",
+        "More glucose"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Lactic acid is what human muscle makes without oxygen. Yeast makes something different.",
+        null,
+        "Water comes from aerobic respiration, and oxygen is not made by respiration at all.",
+        "Respiration breaks glucose down; it does not make more of it."
+      ],
+      "explain": "Without oxygen, yeast turns glucose into **ethanol and carbon dioxide**. That gas is what makes bread rise."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The key contrast to remember: aerobic respiration needs oxygen and releases far more energy than anaerobic respiration."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Muscles: lactic acid. Yeast: ethanol",
+      "body": "Don't swap the two anaerobic products. **L**actic acid goes with **L**egs and other muscles (that ache after a sprint). **Ethanol + CO₂** goes with yeast in the kitchen. Muscles never make alcohol, and yeast never gets cramp."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the last 100 m of the Sports Day race, Arjun's leg muscles cannot get enough oxygen. What happens in them?",
+      "options": [
+        "They stop respiring until the race is over",
+        "They switch to aerobic respiration to release more energy",
+        "They respire anaerobically, releasing less energy and making lactic acid",
+        "They make ethanol and carbon dioxide, like yeast"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Working muscles can't stop releasing energy. They switch to a different kind of respiration.",
+        "Aerobic respiration needs oxygen, which is exactly what is running short.",
+        null,
+        "That is yeast's product. In human muscle the glucose becomes lactic acid."
+      ],
+      "explain": "Short of oxygen, muscle cells switch to **anaerobic respiration**: it releases much less energy, and the glucose becomes **lactic acid**, the cause of the ache."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Plants move materials through two different tissues, and mixing them up is a classic exam slip:\n\n• **Xylem** carries **water and dissolved minerals** *upward* from the roots to the leaves. It is a one-way flow, driven mainly by water evaporating from the leaves (transpiration).\n• **Phloem** carries **food (sugars like sucrose)** made in the leaves to wherever the plant needs it — up *and* down. This movement is called **translocation** and it needs energy."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/life-processes/stem-cross-section.jpg",
+        "width": 500,
+        "height": 376,
+        "alt": "A stained slice through a plant stem under a microscope: pale green cells fill the centre, and near the outer edge sit four clusters of round red tubes, each with a darker patch just outside it.",
+        "caption": "A thin, stained slice of a garlic mustard stem. The clusters of red tubes near the edge are xylem vessels; the darker patches just outside them are phloem.",
+        "credit": {
+          "title": "File:Alliaria petiolata, stalk, cross section, Etzold green.jpg",
+          "author": "User:Micropix",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alliaria_petiolata%2C_stalk%2C_cross_section%2C_Etzold_green.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the wide red tubes are xylem. What do they carry, and which way?",
+      "options": [
+        "Sugars, from the leaves down to the roots",
+        "Water and minerals, upward from the roots to the leaves",
+        "Sugars and water together, in both directions",
+        "Oxygen, from the leaves to every cell"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Sugars from the leaves travel in the phloem, the darker patch beside the xylem.",
+        null,
+        "That mixes the two pipes. Xylem is a one-way, upward flow of water and minerals; phloem carries sugar both ways.",
+        "Xylem's job is water and dissolved minerals, not oxygen."
+      ],
+      "explain": "**Xylem** carries water and dissolved minerals one way only: **up** from the roots to the leaves, pulled mainly by water evaporating from the leaves (transpiration)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A simple memory hook: **xylem = water** (both have an 'e' sound of *up*), **phloem = food** (both start with an 'f'/'ph' sound). In humans, the equivalent transport system is blood carried by the heart and vessels."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which pipe?",
+      "instructions": "Tap each job into the tissue that does it: xylem or phloem.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "x",
+            "label": "Xylem"
+          },
+          {
+            "id": "p",
+            "label": "Phloem"
+          }
+        ],
+        "items": [
+          {
+            "text": "Water from the roots to the leaves",
+            "group": "x"
+          },
+          {
+            "text": "Dissolved minerals from the soil",
+            "group": "x"
+          },
+          {
+            "text": "A one-way flow, upward only",
+            "group": "x"
+          },
+          {
+            "text": "Driven by transpiration from the leaves",
+            "group": "x"
+          },
+          {
+            "text": "Sucrose from a leaf to a ripening mango",
+            "group": "p"
+          },
+          {
+            "text": "Sugar sent down to a carrot's root for storage",
+            "group": "p"
+          },
+          {
+            "text": "Translocation, which needs energy",
+            "group": "p"
+          }
+        ]
+      },
+      "explain": "**Xylem = water** (and minerals), one way up, driven by transpiration. **Phloem = food**: sugars like sucrose go wherever they are needed, up to a mango or down to a carrot root, by translocation, which uses energy."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Which way is it going?",
+      "body": "Xylem is a one-way street: **up only**. Phloem is a two-way street. So if a question has something moving **down** the plant, like sugar to a root, the answer is phloem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Understanding life processes underpins medicine and agriculture. Knowing that muscles produce **lactic acid** under low oxygen explains why athletes train to raise their oxygen delivery and why cramp sets in. Understanding **photosynthesis** lets farmers boost crop yields with the right light, CO₂ and water — and helps scientists design ways to capture carbon."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Anaerobic respiration in **yeast** is a multi-billion-dollar industry: the same ethanol-and-CO₂ reaction leavens bread and ferments every beer and wine. And because green plants are the planet's autotrophs, protecting them protects the oxygen supply and the base of nearly every food chain on Earth."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A baker in Kolkata mixes yeast into dough and leaves it somewhere warm. An hour later the dough has puffed up. Why?",
+      "options": [
+        "The yeast photosynthesised and released oxygen",
+        "The yeast made lactic acid, which swells the dough",
+        "The dough soaked up water from the air",
+        "The yeast respired anaerobically and made carbon dioxide gas"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Yeast is a fungus with no chlorophyll, so it cannot photosynthesise. It respires.",
+        "Lactic acid is the product in human muscle. Yeast makes something else, including a gas.",
+        "The rise comes from gas made inside the dough, not water from the air.",
+        null
+      ],
+      "explain": "Yeast's anaerobic respiration turns glucose into **ethanol and carbon dioxide**. The CO₂ bubbles are trapped in the dough and make it rise."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Cutting down a forest only harms the animals that live in it.",
+      "answer": false,
+      "why": "Green plants are the planet's autotrophs: they help supply oxygen and form the base of nearly every food chain, so losing them affects far more than one forest's animals.",
+      "explain": "Protecting green plants protects the oxygen supply and the food chains that everything, including us, depends on."
+    }
+  ]
+}

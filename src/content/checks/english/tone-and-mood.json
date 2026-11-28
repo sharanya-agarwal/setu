@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Tone** is the writer's or speaker's attitude towards the subject — sarcastic, affectionate, formal, mocking, urgent. **Mood** (sometimes called atmosphere) is the feeling the text creates in the **reader** — tense, cosy, eerie, joyful."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A food blogger writes: *Honestly, the 'famous' samosas were a soggy disappointment.* Which word best describes the blogger's **tone**?",
+      "options": [
+        "Cosy",
+        "Mocking",
+        "Eerie",
+        "Celebratory"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Cosy* describes a feeling a text creates in a reader, which is mood. And nothing here is warm or snug.",
+        null,
+        "*Eerie* is a mood word for something strange and frightening. A soggy samosa is not spooky.",
+        "The blogger is not celebrating: *soggy disappointment* is a complaint."
+      ],
+      "explain": "The quote marks around *famous* and the phrase *soggy disappointment* show the writer's attitude: they are poking fun at the samosas' reputation. That attitude is the **tone**, and it is **mocking**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "An easy way to keep them apart: tone belongs to the *voice*, mood belongs to the *room*. A comedian can use a cheerful tone to describe a disaster, and the mood the audience feels might be nervous laughter — tone and mood are related, but they are not the same thing."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "T for Talker, M for Me",
+      "body": "**T**one is the **T**alker's attitude: ask *how does the writer sound?* **M**ood is what **M**e, the reader, feels: ask *how do I feel reading this?* Two different questions, two different answers."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Tone or mood?",
+      "instructions": "Is each sentence about the writer's attitude (tone) or the reader's feeling (mood)? Tap each one into a group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "tone",
+            "label": "Tone (the writer's attitude)"
+          },
+          {
+            "id": "mood",
+            "label": "Mood (the reader's feeling)"
+          }
+        ],
+        "items": [
+          {
+            "text": "The narrator sounds bitter about the new school rules.",
+            "group": "tone"
+          },
+          {
+            "text": "The ghost story left me feeling uneasy.",
+            "group": "mood"
+          },
+          {
+            "text": "The principal's speech is formal and respectful.",
+            "group": "tone"
+          },
+          {
+            "text": "The Holi scene feels joyful and lively.",
+            "group": "mood"
+          },
+          {
+            "text": "The writer mocks the cricket team's excuses.",
+            "group": "tone"
+          },
+          {
+            "text": "The empty railway platform at midnight feels eerie.",
+            "group": "mood"
+          }
+        ]
+      },
+      "explain": "Sentences about how the writer **sounds**, bitter, formal, mocking, describe **tone** (the voice). Sentences about how the reader **feels**, uneasy, joyful, spooked, describe **mood** (the room)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Mood is built word by word through **diction** — the writer's word choices — and especially through **connotation**, the emotional charge a word carries beyond its dictionary meaning. *Stroll*, *march*, *creep* and *swarm* all mean 'move', but each drags a different feeling behind it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "*The cat ___ towards the bowl of milk.* Which verb makes the cat seem **sneaky**?",
+      "options": [
+        "walked",
+        "moved",
+        "crept",
+        "went"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Walked* is neutral: it carries almost no feeling.",
+        "*Moved* only gives the dictionary meaning, with no emotional charge.",
+        null,
+        "*Went* is the plainest choice of all. Which word drags a feeling of secrecy behind it?"
+      ],
+      "explain": "All four verbs mean 'move', but **crept** carries the **connotation** of slowness and secrecy, so the cat seems to be sneaking up on something it should not have."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Two words can have the same dictionary meaning but create completely different moods.",
+      "answer": true,
+      "why": "*Drifted* and *swarmed* both describe a crowd moving, but *drifted* feels calm and *swarmed* feels menacing. The difference is in their **connotation**, not their dictionary meaning.",
+      "explain": "That is why diction is called the mood machine: the writer chooses between words that mean the same thing for the feeling each one brings."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Compare *the crowd drifted towards the gates* with *the crowd swarmed towards the gates*. Same event; completely different mood. *Drifted* is calm and aimless, while *swarmed* borrows the menace of insects."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "l3yWmXbC36s",
+        "duration": 304,
+        "title": "Analyzing tone through word choice | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "l3yWmXbC36s",
+          "title": "Analyzing tone through word choice | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how good readers pick up on a writer's tone from clues left in the words the writer chooses."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video asks how good readers pick up on tone. Where are the clues found?",
+      "options": [
+        "In how long the book is",
+        "In the picture on the cover",
+        "In the words the writer chooses (diction)",
+        "In the title of the chapter only"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A long book and a short book can have any tone. Look at the words themselves.",
+        "A cover is designed by someone else. Tone lives in the writing.",
+        null,
+        "A title can help, but tone and mood are built word by word through the whole passage."
+      ],
+      "explain": "Tone and mood are built **word by word** through diction. Each word's connotation is a clue: *swarmed* instead of *drifted*, *crept* instead of *walked*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Version one: *The cottage nestled snugly between the hills, its windows glowing amber in the dusk.* Version two: *The cottage crouched between the hills, its windows glaring yellow through the gloom.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/tone-and-mood/cottage-at-dusk.jpg",
+        "width": 960,
+        "height": 671,
+        "alt": "A white cottage with a thick thatched roof at dusk, its small windows lit warm orange from inside, with a lawn in front and dark trees around it.",
+        "caption": "A thatched cottage at dusk. The same photo could be written up as welcoming or as threatening: the words decide.",
+        "credit": {
+          "title": "File:Honey Hill Cottage at dusk, Pettitt's Lane - geograph.org.uk - 7023485.jpg",
+          "author": "Martin Tester",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honey_Hill_Cottage_at_dusk%2C_Pettitt's_Lane_-_geograph.org.uk_-_7023485.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the cottage at dusk. Which sentence builds a **safe, welcoming** mood?",
+      "options": [
+        "The cottage glared at the lane with hard yellow eyes.",
+        "The cottage huddled warmly under its thatch, lamps glowing in its windows.",
+        "The cottage crouched in the dark, as if waiting.",
+        "The cottage is a white building with a thatched roof."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Glared* and *hard* make the windows feel hostile, like angry eyes. That mood is threatening.",
+        null,
+        "*Crouched* and *waiting* make the cottage seem ready to pounce. That builds menace.",
+        "This is flat and factual. It creates almost no mood at all."
+      ],
+      "explain": "*Huddled warmly* and *glowing* carry connotations of comfort and safety, so the mood is welcoming. Same building, same light: the diction changes everything."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Nothing about the cottage has changed — only the diction. *Nestled snugly* and *glowing amber* build a safe, welcoming mood; *crouched* and *glaring* make the same building feel like something waiting to pounce. When you analyse mood, point at the exact words doing the work."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Compare: *The path wound gently past the fields.* and *The path twisted through the fields.* Which word makes the second one feel uneasy?",
+      "options": [
+        "path",
+        "fields",
+        "through",
+        "twisted"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Path* is in both versions, so it cannot be what changes the mood.",
+        "*Fields* appears in both sentences too. Look for the word that was swapped.",
+        "*Through* is a small linking word with little feeling. Which word carries a strong connotation?",
+        null
+      ],
+      "explain": "*Wound gently* sounds calm and relaxed; **twisted** suggests something bent out of shape, even tricky or dangerous. When you analyse mood, point at the exact word doing the work."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The swap test",
+      "body": "To find the word doing the work, swap it for a plain one: *crouched* becomes *stood*, *twisted* becomes *went*. If the mood drains away, you've found your mood word. Quote that word in your answer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "'Happy' and 'sad' will only take you so far. Collect precise tone and mood words: *wistful, menacing, playful, bitter, reverent, detached, tense, celebratory, ominous, tender*. Keep the list somewhere visible and add to it whenever you meet a new one in your reading."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/tone-and-mood/foggy-morning.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "An almost empty road lined with trees on a foggy morning. The far end of the road fades into grey mist, and a lone person stands on the pavement to the right.",
+        "caption": "A tree-lined road on a foggy winter morning. What mood could a writer build from it?",
+        "credit": {
+          "title": "File:Foggy Morning in IIT.jpg",
+          "author": "Ramesh Lalwani",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foggy_Morning_in_IIT.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the foggy road. A writer describes it: *The fog swallowed the road; somewhere ahead, a lone figure waited.* Which word from the word bank best names the mood?",
+      "options": [
+        "Celebratory",
+        "Ominous",
+        "Playful",
+        "Tender"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing is being celebrated: there is no noise, colour or crowd.",
+        null,
+        "*Playful* suggests fun and teasing. *Swallowed* and *waited* are not playful words.",
+        "*Tender* suggests gentle love and care. This sentence feels threatening instead."
+      ],
+      "explain": "*Swallowed* makes the fog feel like it is eating the road, and a *lone figure* who *waited* hints that something is about to happen. The precise word is **ominous**: a feeling that something bad is coming."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "In assessments, a precise word plus evidence (*the tone is bitter, shown by...*) scores far better than a vague one, because precision proves you actually felt the difference."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In a test, *the tone is sad* scores just as well as *the tone is wistful, shown by...*",
+      "answer": false,
+      "why": "A precise word with evidence scores far better than a vague one, because precision proves you actually felt the difference.",
+      "explain": "*Wistful* means a gentle sadness for something missed or lost, which says much more than *sad*. Add it to your tone-word bank."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Tone misfires cause real friction online, because messages carry words without facial expressions. *Fine.* reads very differently from *Fine!* — and both differ from *That works well, thanks!* Before sending anything important, reread it as if you were the receiver and ask what tone the words alone carry."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "You cancel a cinema plan and your friend replies only: *Fine.* What tone do the words alone most likely carry?",
+      "options": [
+        "Excited",
+        "Grateful",
+        "Cheerful",
+        "Annoyed or cold"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Excitement usually shows with exclamation marks and extra words. A single *Fine.* is the opposite.",
+        "There is no thanks here at all.",
+        "Cheerful messages are usually warmer and longer. Read it as the receiver would.",
+        null
+      ],
+      "explain": "A one-word *Fine.* with a full stop sounds short and cold, because there is no face or voice to soften it. *That works well, thanks!* would carry a much warmer tone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Professional writers do a 'tone pass' on emails, adverts and speeches for exactly this reason: the words must do all the emotional work on their own."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Put the steps of a 'tone pass' on an important message in order.",
+      "items": [
+        "Write the message",
+        "Reread it as if you were the receiver",
+        "Ask what tone the words alone carry",
+        "Change any words that sound colder or ruder than you mean"
+      ],
+      "explain": "Write, then **reread as the receiver**, then ask what tone the words alone carry, then fix the words. The words must do all the emotional work on their own."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: *The temple bells rang out, children raced between the stalls, and the air smelled of hot jalebis.* What is the **mood**?",
+      "options": [
+        "Ominous",
+        "Bitter",
+        "Celebratory",
+        "Detached"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nothing here hints at danger. *Bells rang out* and *raced* are bright, busy words.",
+        "*Bitter* is a tone of resentment. There is no complaint in this sentence.",
+        null,
+        "*Detached* means cool and uninvolved, but this sentence is full of sound, movement and smell."
+      ],
+      "explain": "*Rang out*, *raced* and *hot jalebis* all carry happy, busy connotations, so the reader feels a **celebratory** mood, like a festival or a mela."
+    }
+  ]
+}

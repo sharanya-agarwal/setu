@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every convincing drawing starts with one decision: **where is the light coming from?** The **light source** — a window, a lamp, the sun — dictates where every bright spot and every shadow must fall. Skilled artists commit to it before shading anything, and they mark the **highlight** first: the brightest point, where light strikes the surface most directly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Priya is drawing a mango on her desk. The only window is on her left. She has decided where the light comes from. What should she mark first?",
+      "options": [
+        "The darkest shadow, on the left side of the mango",
+        "The highlight, on the side of the mango facing the window",
+        "A heavy outline all the way round the mango",
+        "The highlight, in the exact centre of the mango"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The left side faces the window, so it gets the most light, not the darkest shadow.",
+        null,
+        "An outline doesn't say anything about the light. After choosing the light source, artists mark the brightest point first.",
+        "The highlight is where the light strikes most directly. With the window on the left, that is the left side, not the middle."
+      ],
+      "explain": "After choosing the light source, mark the **highlight**: the brightest point, where light strikes most directly. The window is on her left, so the highlight goes on the mango's left side, facing the window."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Shade with one consistent light source and the drawing snaps together. Let each object invent its own lighting and the picture quietly falls apart — even viewers who cannot say why will feel that something is wrong."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In a still life of a jug, a lemon and a cup, each object can be lit from a different side, as long as each one is shaded nicely.",
+      "answer": false,
+      "why": "One scene needs one consistent light source. If the jug is lit from the left and the lemon from the right, the picture falls apart, even if every object is shaded well on its own.",
+      "explain": "Choose one light source for the whole scene and shade every object from it. Viewers feel that something is wrong when objects invent their own lighting, even if they can't say why."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Draw the arrow first",
+      "body": "Before you shade, draw a tiny arrow in the corner of the page pointing the way the light travels. Check every highlight and every shadow against that one arrow as you go."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "A cricket ball sits on a table under a lamp. Before you read on, guess: how many different kinds of shadow does it make?",
+      "options": [
+        "One: the dark patch on the table",
+        "Two: one on the ball itself and one thrown onto the table",
+        "None: a round ball has no shadow"
+      ],
+      "answer": 1,
+      "reveal": "There are **two**: the **form shadow** on the ball's own dark side, and the **cast shadow** it throws onto the table. The next card names them.",
+      "explain": "Mixing up these two shadows is the most common shading mistake, so it is worth learning them as a pair."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two different shadows appear in every drawing, and mixing them up is the most common shading mistake. The **form shadow** sits *on the object itself* — the side turned away from the light — with its darkest band, the **core shadow**, just past the curve. The **cast shadow** is the shape the object throws *onto other surfaces*, stretching away on the opposite side from the light source."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/light-shadow/sphere-shadow.jpg",
+        "width": 876,
+        "height": 607,
+        "alt": "A dark grey ball on a plain white surface, lit from the upper right and behind: only a thin crescent at its upper right edge is lit. A long shadow stretches from under the ball towards the lower left, very dark close to the ball and fading to soft grey far away.",
+        "caption": "A computer-rendered ball lit from the upper right. Its shadow stretches the opposite way, to the lower left.",
+        "credit": {
+          "title": "File:Sphere with soft shadow.jpg",
+          "author": "Martin Kraus",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sphere_with_soft_shadow.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the light comes from the upper right. What is the long dark shape stretching across the white surface to the lower left?",
+      "options": [
+        "The form shadow",
+        "The core shadow",
+        "The highlight",
+        "The cast shadow"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The form shadow sits on the ball itself. This shape lies on another surface.",
+        "The core shadow is the darkest band on the ball itself, just past the curve. This shape is on the ground.",
+        "The highlight is the brightest spot, not a dark one. Here it is the lit edge at the upper right.",
+        null
+      ],
+      "explain": "A shape the object throws *onto another surface* is a **cast shadow**. It stretches away on the opposite side from the light: light from the upper right, shadow to the lower left."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Label the light and shadow",
+      "instructions": "Put each label on the numbered spot where it belongs on the picture of the ball.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/light-shadow/sphere-shadow.jpg",
+          "width": 876,
+          "height": 607,
+          "alt": "The dark ball and its long shadow. Marker 1 is on the thin lit crescent at the ball's upper right edge. Marker 2 is on the dark front of the ball. Marker 3 is on the shadow on the ground right next to the ball. Marker 4 is on the pale end of the shadow, far away at the lower left.",
+          "caption": "A ball lit from the upper right.",
+          "credit": {
+            "title": "File:Sphere with soft shadow.jpg",
+            "author": "Martin Kraus",
+            "licence": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sphere_with_soft_shadow.jpg"
+          }
+        },
+        "hotspots": [
+          { "x": 80, "y": 16.5, "label": "Lit side, facing the light" },
+          { "x": 67, "y": 28, "label": "Form shadow" },
+          { "x": 61.5, "y": 46, "label": "Cast shadow: darkest part" },
+          { "x": 23, "y": 77, "label": "Cast shadow: softest part" }
+        ],
+        "distractors": ["Light source"]
+      },
+      "explain": "The thin crescent at the upper right faces the light (1). The dark front of the ball is the **form shadow**, on the object itself (2). The shadow on the ground is the **cast shadow**: darkest where it tucks under the ball (3) and softest far away (4). The light source is outside the picture, somewhere to the upper right."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Look closely at a real form shadow and it is rarely pitch black. Light bounces off tables, walls and floors back into the dark side — this **reflected light** gently lifts the shadow's edge, and it is the secret ingredient that makes drawings look truly three-dimensional."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You draw two oranges lit from the same side. One sits on a white plate, the other on a black cloth. Which orange gets more reflected light along the bottom of its shadow side?",
+      "options": [
+        "The one on the white plate",
+        "The one on the black cloth",
+        "Both get the same",
+        "Neither: shadows are always pitch black"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Black cloth soaks up light, so very little bounces back. Think about which surface throws more light back up.",
+        "Reflected light comes from the surface underneath, so a different surface changes it.",
+        "Real form shadows are rarely pitch black: light bounces back into them from nearby surfaces."
+      ],
+      "explain": "Reflected light is light **bounced off nearby surfaces** into the dark side. A white plate bounces back far more light than a black cloth, so the orange on the plate has a brighter rim of reflected light."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "The names say where they live",
+      "body": "A **form** shadow lives *on the form*, the object itself. A **cast** shadow has been *cast*, thrown like a fishing net, onto something else: the table, the floor, the wall."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The classic exercise: draw a circle and decide the light comes from the upper left."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The circle is drawn and the light comes from the upper left. What's the next step?",
+      "options": [
+        "Shade the whole circle one even grey",
+        "Place the highlight at the upper left",
+        "Put the darkest shadow at the upper left"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One even grey makes a flat disc. The values must change as the surface turns away from the light.",
+        null,
+        "The upper left faces the light, so it is the brightest part, not the darkest."
+      ],
+      "reveal": "Place the **highlight** at the upper left, then let mid-tones spread as the surface curves away.",
+      "explain": "The highlight goes where the light strikes most directly: the **upper left**, facing the light. Mid-tones then spread as the surface curves away from it."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Highlight and mid-tones are in. Where does the core shadow go?",
+      "options": [
+        "A dark band at the lower right, just inside the edge, leaving a thin lighter sliver along the bottom",
+        "Right on the outline at the lower right, as dark as possible all the way to the edge",
+        "In the middle of the circle"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Dark all the way to the edge leaves no room for reflected light, and the ball looks flat. The core shadow sits just inside the edge.",
+        "The middle is turned partly towards the light, so it stays a mid-tone. The darkest band is on the side away from the light."
+      ],
+      "reveal": "The **core shadow** forms a dark band at the lower right, just *inside* the edge — then leave a thin sliver of **reflected light** along the very bottom, bounced up from the table.",
+      "explain": "The **core shadow** sits on the side away from the light, just *inside* the edge, because the very edge picks up **reflected light** bounced up from the table."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Finally, add the **cast shadow** on the table to the lower right: darkest where it tucks under the sphere, softer and lighter as it stretches away. Check your value range — if the highlight is nearly white and the core shadow nearly black, the sphere will look solid enough to pick up."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the steps for shading a ball in order.",
+      "items": [
+        "Draw the circle and decide where the light comes from",
+        "Place the highlight on the side facing the light",
+        "Let mid-tones spread as the surface curves away",
+        "Add the core shadow just inside the far edge, leaving reflected light",
+        "Add the cast shadow on the table, darkest under the ball"
+      ],
+      "explain": "Light first, then highlight, mid-tones, core shadow with its sliver of reflected light, and finally the cast shadow. Each step depends on knowing where the light is."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "This time the light comes from the upper right, like the ball in the picture. Where should the core shadow and the cast shadow go?",
+      "options": [
+        "Core shadow at the upper right, cast shadow to the lower right",
+        "Core shadow at the lower right, cast shadow to the upper left",
+        "Core shadow at the lower left, cast shadow to the lower left",
+        "Both directly under the ball"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The upper right faces the light, so that is where the highlight goes, not the core shadow.",
+        "That copies the lesson's upper-left example. Flip it: the shadows go opposite the light.",
+        null,
+        "Shadows stretch away from the light, so with light from the upper right they go to the lower left, not straight down."
+      ],
+      "explain": "Everything flips with the light. Light from the **upper right** puts the highlight at the upper right, the core shadow at the **lower left**, and the cast shadow stretching away to the **lower left**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The squint test",
+      "body": "Step back and squint at your sphere. Squinting hides the small details and shows only light and dark. If you can't see a near-white highlight and a near-black core shadow, push your darks darker."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Hatching** builds tone with parallel lines — the closer the lines, the darker the area. **Cross-hatching** layers sets of lines in different directions for richer, deeper darks. **Blending** smooths graphite into seamless gradients with a finger, tissue or blending stump. **Stippling** builds tone entirely from dots: the denser the dots, the darker the value."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which way to shade?",
+      "instructions": "Sort each description into the way it builds up tone.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "lines", "label": "Built from lines" },
+          { "id": "dots", "label": "Built from dots" },
+          { "id": "smooth", "label": "Smoothed graphite" }
+        ],
+        "items": [
+          { "text": "Parallel lines packed closer together in the shadows", "group": "lines" },
+          { "text": "A second set of lines laid across the first for the deepest darks", "group": "lines" },
+          { "text": "Hundreds of tiny pen dots, crowded together where it is dark", "group": "dots" },
+          { "text": "Sparse dots spread far apart for a pale area", "group": "dots" },
+          { "text": "Pencil rubbed with a tissue into a soft, seamless gradient", "group": "smooth" },
+          { "text": "A blending stump softening the edge of a shadow", "group": "smooth" }
+        ]
+      },
+      "explain": "Parallel lines are **hatching**, and lines laid across them are **cross-hatching**. Dots, dense or sparse, are **stippling**. Graphite smoothed with a tissue or stump is **blending**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/light-shadow/durer-rhinoceros.jpg",
+        "width": 500,
+        "height": 395,
+        "alt": "Albrecht Dürer's 1515 black-and-white woodcut of a rhinoceros, standing side-on. Its body is covered in armour-like plates, scales and spots, and it is shaded entirely with lines: dense lines under the belly and between the legs, fewer lines on top.",
+        "caption": "Dürer's Rhinoceros (1515), a print shaded only with lines. It shows an Indian rhinoceros that had been shipped from India to Lisbon that year.",
+        "credit": {
+          "title": "File:Albrecht Dürer - The Rhinoceros (NGA 1964.8.697).jpg",
+          "author": "Albrecht Dürer",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_The_Rhinoceros_(NGA_1964.8.697).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: Dürer's rhinoceros is a print made only of black lines on paper. How does it show that the belly and the space between the legs are darker?",
+      "options": [
+        "Stippling: the dots there are denser",
+        "Blending: the ink there was smoothed with a finger",
+        "Hatching: the lines there are packed closer together",
+        "The lines there are drawn further apart"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The print is made of lines, not dots. Look at what the dark areas are made from.",
+        "A print made of black lines can't be smudged into a gradient. The darkness has to come from the lines themselves.",
+        null,
+        "Lines further apart look lighter, not darker. In hatching, closer lines mean a darker area."
+      ],
+      "explain": "In **hatching**, the closer the lines, the darker the area. Dürer packs the lines tightly under the belly and spreads them out on top, so the body looks round and heavy without a single smudge."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Each technique suits different tools and moods. Pen favours hatching and stippling, because ink cannot smudge; soft pencil loves blending. Most artists mix techniques freely — crisp hatching for machinery, soft blending for skin and sky."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Arjun is drawing with a ballpoint pen in his sketchbook. Which technique will NOT work well for him?",
+      "options": [
+        "Hatching",
+        "Stippling",
+        "Cross-hatching",
+        "Blending"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Hatching is made of lines, which a pen draws crisply. Pen favours hatching.",
+        "Stippling is made of dots, which a pen makes easily. Pen favours stippling.",
+        "Cross-hatching is just layers of lines, perfect for a pen.",
+        null
+      ],
+      "explain": "Ink cannot smudge, so **blending** doesn't work with a pen. Pen favours hatching, cross-hatching and stippling; soft pencil is the tool for blending."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Let lines follow the form",
+      "body": "When you hatch a round object, curve your lines around it, the way Dürer's lines wrap round the rhino's body. Straight lines across a curved surface make it look flat."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The Italian word **chiaroscuro** ('light-dark') describes artwork built on bold contrast between light and shadow. **Caravaggio** (1571–1610) lit his figures like actors in a spotlight against near-black darkness, and **Rembrandt** used the same drama in his portraits — a technique so striking that photographers still call a single side-light a *Rembrandt light*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/light-shadow/caravaggio-calling.jpg",
+        "width": 920,
+        "height": 882,
+        "alt": "Caravaggio's painting The Calling of Saint Matthew: a group of men at a table in a dark room, their faces and bright clothes caught in a beam of light that comes from high on the right and crosses the wall diagonally. Two figures on the right stand mostly in shadow, one pointing.",
+        "caption": "Caravaggio's The Calling of Saint Matthew (1599–1600). One beam of light picks the faces out of the darkness.",
+        "credit": {
+          "title": "File:The Calling of Saint Matthew by Carvaggio.jpg",
+          "author": "Caravaggio",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Calling_of_Saint_Matthew_by_Carvaggio.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: bright faces stand out against a room that is almost black. What is this bold contrast of light and dark called?",
+      "options": [
+        "Stippling",
+        "Chiaroscuro",
+        "Perspective",
+        "Reflected light"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Stippling is shading with dots. The word for bold light-against-dark contrast is Italian for 'light-dark'.",
+        null,
+        "Perspective creates depth with converging lines. This is about contrast between light and shadow.",
+        "Reflected light is the soft bounce inside a shadow. This painting is about bold, dramatic contrast."
+      ],
+      "explain": "**Chiaroscuro** means 'light-dark': bold contrast between light and shadow. Caravaggio lit his figures like actors in a spotlight against near-black darkness."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Film-makers borrow it constantly: superhero posters, film noir, moody game cinematics. When you push your darkest darks against your brightest lights, you are joining a four-hundred-year-old tradition."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "To use chiaroscuro in your drawing, you should keep every shadow a soft, gentle grey so nothing looks too dark.",
+      "answer": false,
+      "why": "Chiaroscuro is the opposite: push your darkest darks right up against your brightest lights for bold, dramatic contrast.",
+      "explain": "Soft greys everywhere give a calm, flat look. Chiaroscuro needs a strong single light and deep darks, like Caravaggio's spotlight."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Final check: in your still life a table lamp shines from the right. Where does the cast shadow of a steel tumbler fall, and where is it darkest?",
+      "options": [
+        "To the right, darkest at its far end",
+        "To the left, darkest at its far end",
+        "Straight towards the lamp, the same darkness all over",
+        "To the left, darkest where it tucks under the tumbler"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Cast shadows stretch away from the light, so with the lamp on the right the shadow goes left.",
+        "The direction is right, but cast shadows are darkest close to the object and get softer as they stretch away.",
+        "A shadow never points towards the light, and it fades as it stretches away.",
+        null
+      ],
+      "explain": "A cast shadow stretches **away** from the light, so a lamp on the right throws it to the **left**. It is darkest where it tucks under the tumbler and softer and lighter as it stretches away."
+    }
+  ]
+}

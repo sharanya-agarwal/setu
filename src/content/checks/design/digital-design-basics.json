@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "You are designing a school bag for Class 3 children. Who should you study first?",
+      "options": [
+        "Yourself: what you would like in a bag",
+        "Class 3 children: what they carry and how they carry it",
+        "The shop with the cheapest bags"
+      ],
+      "answer": 1,
+      "reveal": "Start with the children who will carry it. Their books, their height and their walk to school decide what a good bag is, not the designer's own taste.",
+      "explain": "Designing around the people who will use the product has a name, which the next card explains."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Good design starts with the **user**, not the designer. **User-centred design** means researching who will use the product, what they need, and testing ideas with them — so the solution fits real people."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A team is designing a new ticket machine for local train stations in Mumbai. Which plan is the most user-centred?",
+      "options": [
+        "Build the design the team leader likes best",
+        "Copy a machine from another country without changes",
+        "Watch commuters buy tickets in the rush hour, then test a mock-up with them",
+        "Add as many buttons as possible, so every option is there"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That puts the designer's taste first. User-centred design starts with the people who will use it.",
+        "Commuters in Mumbai may have different needs, languages and rush-hour crowds. Research the real users here.",
+        null,
+        "More buttons can make a machine harder to use. Only testing with real users shows what they need."
+      ],
+      "explain": "User-centred design means **researching** the real users (rush-hour commuters), finding out what they need, and **testing** ideas with them."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Swap \"I\" for \"they\"",
+      "body": "Catch yourself saying \"I like…\" or \"I think people want…\"? Swap it for a question about them: \"What do *they* need, and how do I know?\" If you can't answer the second part, go and ask a real user."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Research or guesswork?",
+      "instructions": "Sort each piece of design work: does it find out from real users, or is it the designer guessing?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "users",
+            "label": "Finds out from users"
+          },
+          {
+            "id": "guess",
+            "label": "Designer guessing"
+          }
+        ],
+        "items": [
+          {
+            "text": "Asking five classmates what annoys them about their lunchbox",
+            "group": "users"
+          },
+          {
+            "text": "Watching grandparents try to use a TV remote",
+            "group": "users"
+          },
+          {
+            "text": "Testing a cardboard model with younger students",
+            "group": "users"
+          },
+          {
+            "text": "Timing how long users take to find the Save button",
+            "group": "users"
+          },
+          {
+            "text": "Choosing purple because it's the designer's favourite",
+            "group": "guess"
+          },
+          {
+            "text": "Assuming everyone uses the app on a big screen",
+            "group": "guess"
+          },
+          {
+            "text": "Deciding what Class 1 children find hard without meeting any",
+            "group": "guess"
+          }
+        ]
+      },
+      "explain": "Asking, watching, testing and timing all collect evidence from real users. A favourite colour, an assumption about screens, and deciding for Class 1 without meeting them are guesses: they may be right, but nobody has checked."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A user need is often written as: *[User] needs [need] because [reason]*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We're writing a user need for someone who cycles to work. The pattern is *[User] needs [need] because [reason]*. We've named the user: a commuter. What's the next step?",
+      "options": [
+        "Choose the colour of the product",
+        "Say what the commuter needs, then give the reason",
+        "Write the reason first and leave out the need"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A colour is a design decision, not a need. Work out what the user requires first.",
+        null,
+        "The pattern has all three parts in order: user, need, reason. Without the need there's nothing to design."
+      ],
+      "reveal": "Example: *A commuter needs a water bottle that fits a bike frame because they cycle to work daily.* This keeps the design focused.",
+      "explain": "After the user comes the **need** (a bottle that fits a bike frame), then the **reason** (they cycle to work daily). With all three parts the designer knows who, what and why."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/digital-design-basics/bottle-cage.jpg",
+        "width": 960,
+        "height": 1031,
+        "alt": "A close-up of a white plastic drinks bottle with a black sports cap, held in a black holder fixed to the frame of a racing bicycle.",
+        "caption": "A bottle and holder made to fit a bike frame: one designer's answer to a cyclist's need.",
+        "credit": {
+          "title": "File:Aero bottle cage and bottle.JPG",
+          "author": "AndrewDressel (talk)",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aero_bottle_cage_and_bottle.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the bottle sits in a holder fixed to the bike frame. Which user need statement would lead a designer to this product?",
+      "options": [
+        "A cyclist needs a bottle that clips onto the bike frame because they can't hold a bottle while pedalling",
+        "A cyclist needs a white bottle",
+        "Everyone needs to drink water",
+        "A bottle needs a holder because bikes have frames"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This names a colour, which is a design choice, and gives no reason. It wouldn't lead to a holder on the frame.",
+        "True, but far too vague: there's no particular user and nothing to design.",
+        "The user here is a bottle! A need statement starts with a person."
+      ],
+      "explain": "The right statement has all three parts: a **user** (a cyclist), a **need** (a bottle that clips onto the frame) and a **reason** (they can't hold a bottle while pedalling). The holder in the picture answers exactly that need."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Build a user need statement: put the three parts in order.",
+      "items": [
+        "A Class 6 student on crutches",
+        "needs a pencil box she can open with one hand",
+        "because her other hand is holding a crutch"
+      ],
+      "explain": "User first, then the need, then the reason: *[User] needs [need] because [reason]*. The reason is what tells the designer why one-handed opening matters."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "A need is not a solution",
+      "body": "\"Ravi needs a red bag\" names a solution, not a need. \"Ravi needs to spot his bag quickly in a pile because they all look alike\" is a need, and a red bag is just one possible answer. Keep solutions for developing ideas."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "\"A school watchman needs a torch that lasts all night.\" Which part of the user need pattern is missing?",
+      "options": [
+        "The user",
+        "The need",
+        "The reason, the part that starts with *because*",
+        "Nothing: it is complete"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The user is there: a school watchman.",
+        "The need is there: a torch that lasts all night.",
+        null,
+        "Look for the *because* part. Without it, the designer doesn't know why the torch must last all night."
+      ],
+      "explain": "It has a user and a need but no **reason**. Something like *because he patrols the grounds from 8 pm to 6 am* would tell the designer how long \"all night\" really is."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Showing a **prototype** to real users reveals problems you can't see yourself. Acting on honest feedback — even when it stings — is what separates a good designer from a stubborn one."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/digital-design-basics/testing-paper-prototype.jpg",
+        "width": 800,
+        "height": 600,
+        "alt": "A screen for an app drawn by hand on paper, with boxes labelled Titel and Beschreibung (German for title and description). One person's fingers rest on the paper while another hand writes in the title box with a pen.",
+        "caption": "Testing a paper prototype of an app screen: a user fills in a hand-drawn form, and the designer watches what happens.",
+        "credit": {
+          "title": "File:TestingPaperPrototype.jpg",
+          "author": "d_jan",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TestingPaperPrototype.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the app screen is just drawn on paper. Why test a paper version before building the real app?",
+      "options": [
+        "Paper looks more professional than a screen",
+        "Users can't give feedback on real apps",
+        "Paper prototypes never have any problems",
+        "Problems found on paper take minutes to fix, not weeks of reprogramming"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "It looks rough on purpose. The point is speed, not looks.",
+        "Users can give feedback on real apps too, but by then changes cost far more.",
+        "Finding problems is the whole point of testing. A paper version just makes them cheap to fix.",
+        null
+      ],
+      "explain": "A prototype lets real users show you problems you can't see yourself. On paper, a confusing box can be redrawn in a minute; in a finished app it could take weeks to change."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "TcUX6eNT2j4",
+        "duration": 245,
+        "title": "Succeed by Failing: Crash Course Kids #42.1",
+        "channel": "Crash Course Kids",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "TcUX6eNT2j4",
+          "title": "Succeed by Failing: Crash Course Kids #42.1",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "why engineers actually *want* to find the points where their designs fail, and how each failure shows them what to improve."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, failing a test helps engineers improve. Ananya tests her paper app with 5 classmates, and 3 of them can't find the Submit button. What should she do?",
+      "options": [
+        "Tell the testers to look harder",
+        "Treat it as a failure point: make the button easier to find and test again",
+        "Ignore it, because 2 classmates did find it",
+        "Throw the whole app away"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Blaming the users is what a stubborn designer does. If 3 out of 5 struggle, the design is the problem.",
+        null,
+        "3 out of 5 is most of the testers. That's strong evidence the button needs fixing.",
+        "One failure point doesn't make the whole app bad. Fix that part and test again."
+      ],
+      "explain": "Acting on honest feedback is what separates a good designer from a stubborn one. Ananya should move or enlarge the button, then test with users again to check the fix worked."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Who will give the most useful feedback on a water bottle designed for Class 1 children?",
+      "options": [
+        "Class 1 children trying to open and carry it",
+        "The designer, who knows the bottle best",
+        "The designer's best friend, who always says everything is great",
+        "A Class 10 student who doesn't use bottles like it"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The designer is the one person who *can't* see the problems, as the lesson says.",
+        "Praise feels nice but finds no problems. Honest feedback from real users is what helps.",
+        "A Class 10 student has bigger, stronger hands. Test with the people the bottle is for."
+      ],
+      "explain": "Real users, the Class 1 children themselves, show problems the designer can't see: a lid too tight for small hands, a bottle too heavy for a little bag."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "If feedback on your prototype hurts your feelings, the best thing is to ignore it and keep your design.",
+      "answer": false,
+      "why": "Acting on honest feedback, even when it stings, is what separates a good designer from a stubborn one. The feedback that stings often points at the biggest problem.",
+      "explain": "Feedback is about the product, not about you. Use it to make the next version better."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Ask, don't defend",
+      "body": "When a tester gets stuck, don't explain how it was *meant* to work. Say \"Show me what you tried\" and watch. Every \"But it's supposed to…\" is a problem the next version should fix."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Lots of glass doors have a sign stuck on them saying PUSH or PULL. Why do you think the sign is needed?",
+      "options": [
+        "The door's handle suggests the wrong action, so people keep getting it wrong",
+        "Signs are needed on every door by law",
+        "People can't tell where the door is"
+      ],
+      "answer": 0,
+      "reveal": "Usually the handle *looks* like something to pull, even on a door that only pushes. People keep getting it wrong, so someone sticks a sign on. The sign is a patch for a design that forgot the user.",
+      "explain": "A well-designed door shows you how to use it without any sign at all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Design history is full of products that pleased their designers and baffled everyone else — doors you push when the handle says pull, video recorders nobody could program, apps with settings buried five menus deep. The designers were not careless; they simply knew their product so well that they could no longer see it with fresh eyes. Researchers call this the **curse of knowledge**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Dev made a quiz app. To him it's obvious that you swipe left to see your score, but none of his classmates can find their score. Why couldn't Dev see the problem?",
+      "options": [
+        "He was careless when he made it",
+        "His classmates aren't good with phones",
+        "He knows the app so well that he can't see it with fresh eyes",
+        "Swiping is always a bad idea in apps"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Designers who fall into this trap usually aren't careless. The lesson gives another reason.",
+        "When every classmate has the same trouble, the design is the problem, not the users.",
+        null,
+        "Swiping can work well. The problem is that users don't know it's there."
+      ],
+      "explain": "This is the **curse of knowledge**: Dev made the app, so he already knows where everything is. His classmates are seeing it for the first time, which is exactly why testing with them shows the problem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The cure is contact with real users. When a designer watches someone struggle with their product — pressing the wrong button, missing the obvious feature — the problem stops being a matter of opinion and becomes a fact to fix. That is why professional teams test with users early and often: it is far cheaper to be embarrassed by a cardboard prototype than by a product recall."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A team is designing a new lunchbox. Which plan tests with users *early and often*?",
+      "options": [
+        "Test once, after 5,000 lunchboxes have been made",
+        "Test only with the design team, who know it best",
+        "Skip testing, because the designers are experts",
+        "Show students paper sketches in week 1, a cardboard model in week 3 and a working box in week 6"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is late and only once. If students can't open the lid, all 5,000 boxes have the problem.",
+        "The design team suffer from the curse of knowledge. Real users see what the team can't.",
+        "Even experts can't see their own product with fresh eyes. That's the curse of knowledge.",
+        null
+      ],
+      "explain": "Testing at every stage, from paper to cardboard to a working box, catches problems while they're still cheap to fix. Being embarrassed by a cardboard model costs far less than a product recall."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Watching one user press the wrong button teaches a designer less than arguing with the team about whether the button is clear.",
+      "answer": false,
+      "why": "Watching a real user struggle turns the problem from a matter of opinion into a fact to fix. Arguing only swaps opinions.",
+      "explain": "Evidence from real users beats opinions, even the designer's own. That's why professional teams test early and often."
+    }
+  ]
+}

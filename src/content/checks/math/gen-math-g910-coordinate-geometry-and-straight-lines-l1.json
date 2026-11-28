@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every time your phone drops a blue dot on a map, it is doing coordinate geometry. A single number can place you along one road, but to fix a point *anywhere* on a flat surface you need **two** numbers — how far across and how far up. Chess players call it 'e4', spreadsheet users call it 'cell C7', and a screen calls it 'pixel (1280, 720)'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "On a chessboard, **e4** names exactly one square. How many separate pieces of information does the name e4 hold?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "64"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "e4 has a letter AND a number. The letter alone (e) gives a whole column of 8 squares, so one piece is not enough.",
+        null,
+        "4 is just the row number. Count the parts of the name instead: a letter and a number.",
+        "64 is how many squares the board has. The name of one square has only a letter and a number."
+      ],
+      "explain": "The letter **e** says how far across, the number **4** says how far up: **2** pieces, just like the two coordinates of a point on a flat surface."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "René Descartes (1596-1650) turned this everyday idea into mathematics: lay down two number lines at right angles, and every point in the plane gets a unique address. That address is what lets algebra and geometry talk to each other — the whole of this unit rests on it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l1/descartes-portrait.jpg",
+        "width": 817,
+        "height": 1000,
+        "alt": "A painted portrait of René Descartes: a man with long dark hair and a small moustache, wearing a black cloak with a wide white collar.",
+        "caption": "René Descartes (1596-1650). The Cartesian plane, made from two number lines at right angles, is named after him.",
+        "credit": {
+          "title": "File:Frans Hals - Portret van René Descartes.jpg",
+          "author": "After Frans Hals",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Look at the picture of René Descartes. The plane named after him is built from two number lines that run side by side, never meeting.",
+      "answer": false,
+      "why": "Lines that never meet cannot give every point an address. Descartes' two number lines cross **at right angles**: one measures across, the other measures up.",
+      "explain": "Two perpendicular number lines give every point a unique pair of numbers. That is the whole idea behind the coordinate plane."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Draw two perpendicular number lines. The horizontal one is the **x-axis**, the vertical one is the **y-axis**, and they cross at the **origin** `O = (0, 0)`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A point is written as an **ordered pair** `(x, y)`:\n- the **x-coordinate** (or *abscissa*) is the horizontal distance from the y-axis — positive to the right, negative to the left;\n- the **y-coordinate** (or *ordinate*) is the vertical distance from the x-axis — positive up, negative down.\n\n*Ordered* matters: `(3, 5)` and `(5, 3)` are different points. Always read x first, then y."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Along the corridor, then up the stairs",
+      "body": "To plot (x, y), walk **along the corridor** first (x), then go **up or down the stairs** (y). You can't climb the stairs before you reach them. So (3, 5) is 3 across then 5 up, and (5, 3) is a different room."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l1/cartesian-plane.png",
+        "width": 960,
+        "height": 950,
+        "alt": "A coordinate grid with the x-axis and y-axis marked from -3 to 3. Four points are plotted: (2, 3) top right in green, (-3, 1) top left in red, (-1.5, -2.5) bottom left in blue, and the origin (0, 0) in purple. Dashed lines run from each point to the axes.",
+        "caption": "Four points on a Cartesian plane. The dashed lines show how far across and how far up or down each point is from the origin.",
+        "credit": {
+          "title": "File:Cartesian-coordinate-system.svg",
+          "author": "K. Bolino",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartesian-coordinate-system.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the red point is **(−3, 1)**. Starting at the origin, how do you reach it?",
+      "options": [
+        "3 right, then 1 up",
+        "3 left, then 1 up",
+        "1 left, then 3 up",
+        "3 left, then 1 down"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The x-coordinate is −3. A negative x means LEFT of the y-axis, not right.",
+        null,
+        "That reads the pair the wrong way round. x comes first: −3 across, then 1 up.",
+        "The y-coordinate is +1, so you go UP 1. Down would need a negative y."
+      ],
+      "explain": "x = −3 means **3 to the left**, and y = 1 means **1 up**. Across first, then up or down."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Asha marks a point 6 units to the right of the y-axis and 2 units below the x-axis. What is its y-coordinate? ___",
+      "accepted": [
+        "-2",
+        "−2"
+      ],
+      "explain": "Below the x-axis means a negative y, so the y-coordinate is **−2**. The point is (6, −2): across first, then down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The axes cut the plane into four **quadrants**, numbered anticlockwise from the top right:\n- Quadrant I: `(+, +)`\n- Quadrant II: `(-, +)`\n- Quadrant III: `(-, -)`\n- Quadrant IV: `(+, -)`\n\nPoints on an axis belong to *no* quadrant. On the **x-axis** the y-coordinate is 0, e.g. `(4, 0)`. On the **y-axis** the x-coordinate is 0, e.g. `(0, -2)`."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Write a capital C",
+      "body": "Start in the top-right quadrant (I) and move the way your pen goes when you write a capital **C**: top left is II, bottom left is III, bottom right is IV. That is anticlockwise, the opposite way to a clock's hands."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "QS9qP1QyrXY",
+        "duration": 291,
+        "title": "Signs of the coordinates and the quadrant of a point|Co-Ordinate Geometry| TG 9|Math|Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "QS9qP1QyrXY",
+          "title": "Signs of the coordinates and the quadrant of a point|Co-Ordinate Geometry| TG 9|Math|Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how the signs of x and y alone tell you which quadrant a point is in, without drawing a graph."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video reads the quadrant from the signs alone. Which quadrant holds the point **(−7, −2)**?",
+      "options": [
+        "Quadrant I",
+        "Quadrant II",
+        "Quadrant III",
+        "Quadrant IV"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Quadrant I is (+, +). Both of these coordinates are negative.",
+        "Quadrant II is (−, +): left and UP. Here y is negative, so the point is below the x-axis.",
+        null,
+        "Quadrant IV is (+, −): right and down. Here x is negative, so the point is to the left."
+      ],
+      "explain": "Both signs are negative, (−, −): left and down. That is **Quadrant III**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Sort the points",
+      "instructions": "Look only at the signs, and at any zero. Put each point in its quadrant, or on an axis if it is in no quadrant.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "q2",
+            "label": "Quadrant II (−, +)"
+          },
+          {
+            "id": "q4",
+            "label": "Quadrant IV (+, −)"
+          },
+          {
+            "id": "axis",
+            "label": "On an axis"
+          }
+        ],
+        "items": [
+          {
+            "text": "(−5, 8)",
+            "group": "q2"
+          },
+          {
+            "text": "(6, −4)",
+            "group": "q4"
+          },
+          {
+            "text": "(0, 7)",
+            "group": "axis"
+          },
+          {
+            "text": "(−1, 3)",
+            "group": "q2"
+          },
+          {
+            "text": "(2, −9)",
+            "group": "q4"
+          },
+          {
+            "text": "(−3, 0)",
+            "group": "axis"
+          },
+          {
+            "text": "(9, −1)",
+            "group": "q4"
+          },
+          {
+            "text": "(−6, 2)",
+            "group": "q2"
+          }
+        ]
+      },
+      "explain": "(−, +) is Quadrant II and (+, −) is Quadrant IV. A point with a 0 in it, like (0, 7) or (−3, 0), sits on an axis and belongs to no quadrant."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Plot and describe A(-3, 5), B(0, -4), C(2, -6).**\n\n*A(-3, 5):* x is negative (left), y is positive (up) → sign pattern `(-, +)` → **Quadrant II**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Next is **B(0, −4)**. Its x-coordinate is 0. Where does B sit?",
+      "options": [
+        "In Quadrant IV, because y is negative",
+        "On the y-axis, in no quadrant",
+        "On the x-axis, 4 units to the left"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Quadrant IV needs a positive x. Here x is 0, so B has not moved left or right at all.",
+        null,
+        "−4 is the y-coordinate, so it means 4 DOWN, not 4 left. And x = 0 puts B on the y-axis."
+      ],
+      "reveal": "*B(0, -4):* the x-coordinate is 0, so B sits **on the y-axis**, 4 units below the origin. It is in no quadrant.",
+      "explain": "x = 0 means zero steps across, so B is on the **y-axis**, 4 units below the origin. Points on an axis are in no quadrant."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Last point: **C(2, −6)**. What is its sign pattern, and which quadrant is it in?",
+      "options": [
+        "(+, −), Quadrant IV",
+        "(−, +), Quadrant II",
+        "(+, −), Quadrant II",
+        "(−, −), Quadrant III"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That swaps the signs. x = 2 is positive and y = −6 is negative.",
+        "The sign pattern is right, but Quadrant II is top left. (+, −) is right and down.",
+        "x = 2 is positive, so C is to the right of the y-axis."
+      ],
+      "reveal": "*C(2, -6):* pattern `(+, -)` → **Quadrant IV**.",
+      "explain": "Right (+) and down (−) gives **(+, −)**, which is **Quadrant IV**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Reflection:** the mirror image of C(2, -6) in the **x-axis** keeps x and flips the sign of y → `(2, 6)`. Reflecting in the **y-axis** instead flips x → `(-2, -6)`. Rule: reflection in the x-axis negates y; reflection in the y-axis negates x."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Reflect **P(−5, 3)** in the **y-axis**. Where does its image land?",
+      "options": [
+        "(5, 3)",
+        "(−5, −3)",
+        "(5, −3)",
+        "(3, −5)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is the reflection in the x-axis (it flips y). The y-axis is the mirror here, so x flips.",
+        "That flips both signs, which is two reflections. One mirror flips only one coordinate.",
+        "Reflecting never swaps the two coordinates round. It only changes one sign."
+      ],
+      "explain": "Reflection in the y-axis negates x and keeps y: (−5, 3) becomes **(5, 3)**. The point jumps from Quadrant II to Quadrant I."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Name the place",
+      "instructions": "Each number sits on one of the plotted points. Tap the right label onto each: its quadrant, or no quadrant at all.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l1/cartesian-plane.png",
+          "width": 960,
+          "height": 950,
+          "alt": "The same coordinate grid with four plotted points: (2, 3) top right, (-3, 1) top left, (-1.5, -2.5) bottom left and the origin (0, 0). A numbered marker sits on each point.",
+          "caption": "Where is each plotted point?",
+          "credit": {
+            "title": "File:Cartesian-coordinate-system.svg",
+            "author": "K. Bolino",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartesian-coordinate-system.svg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 72.6,
+            "y": 15,
+            "label": "Quadrant I"
+          },
+          {
+            "x": 15.4,
+            "y": 38.1,
+            "label": "Quadrant II"
+          },
+          {
+            "x": 32.6,
+            "y": 78.4,
+            "label": "Quadrant III"
+          },
+          {
+            "x": 49.7,
+            "y": 49.5,
+            "label": "No quadrant (origin)"
+          }
+        ],
+        "distractors": [
+          "Quadrant IV"
+        ]
+      },
+      "explain": "(2, 3) is (+, +): **Quadrant I**. (−3, 1) is (−, +): **Quadrant II**. (−1.5, −2.5) is (−, −): **Quadrant III**. The origin (0, 0) lies on both axes, so it is in **no quadrant**. No point here is (+, −), so Quadrant IV is left over."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- Read the pair **left-to-right = across-then-up**. Writing (up, across) is the most common plotting error.\n- A point with a **0** in it is on an axis, never in a quadrant. 'On the x-axis' means the *y* value is 0 (you have travelled zero *up*), which students often get backwards."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The point **(0, −8)** lies on the x-axis.",
+      "answer": false,
+      "why": "The x-coordinate is 0, so you travel zero across: the point is straight below the origin, on the **y-axis**. Points on the x-axis have y = 0.",
+      "explain": "The zero tells you which axis: x = 0 means the y-axis; y = 0 means the x-axis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Board note: CBSE Class 9 introduces this chapter; IGCSE and MYP fold plotting into graphs and transformations. The *sign-to-quadrant* rule is examined in all of them, so memorise the anticlockwise `I(+,+), II(-,+), III(-,-), IV(+,-)` cycle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Kabir reflects **Q(−2, 6)** in the x-axis, and then reflects that image in the y-axis. Where does Q end up, and in which quadrant?",
+      "options": [
+        "(−2, −6), Quadrant III",
+        "(2, 6), Quadrant I",
+        "(6, −2), Quadrant IV",
+        "(2, −6), Quadrant IV"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is only the first reflection. The y-axis mirror then flips x as well.",
+        "That flips x but not y. The x-axis reflection flips y first.",
+        "Reflections never swap the two coordinates round; they only change signs.",
+        null
+      ],
+      "explain": "In the x-axis: (−2, 6) becomes (−2, −6). Then in the y-axis: (−2, −6) becomes **(2, −6)**, pattern (+, −), so **Quadrant IV**."
+    }
+  ]
+}

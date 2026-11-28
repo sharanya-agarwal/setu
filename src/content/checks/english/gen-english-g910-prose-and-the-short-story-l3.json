@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Setting** is never just scenery. Analyse it under three headings:\n- **Physical**: place, weather, light, objects, enclosure or openness.\n- **Temporal**: the historical period, the season, the time of day — and the *pace* of the world (a village afternoon and a trading floor are different kinds of time).\n- **Social**: class, caste, gender expectation, money, institutional power. This is usually where the conflict actually comes from, and it is the layer weaker answers ignore entirely."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Three layers of setting",
+      "instructions": "Each detail comes from a story set in a Mumbai mill district. Sort it into the layer of setting it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "phys",
+            "label": "Physical"
+          },
+          {
+            "id": "temp",
+            "label": "Temporal"
+          },
+          {
+            "id": "soc",
+            "label": "Social"
+          }
+        ],
+        "items": [
+          {
+            "text": "A one-room chawl flat with a single barred window",
+            "group": "phys"
+          },
+          {
+            "text": "The smell of wet cotton dust in the lane",
+            "group": "phys"
+          },
+          {
+            "text": "The 1980s, the year the mills went on strike",
+            "group": "temp"
+          },
+          {
+            "text": "The slow, hot hours before the night shift",
+            "group": "temp"
+          },
+          {
+            "text": "The workers all owe money to the mill owner's moneylender",
+            "group": "soc"
+          },
+          {
+            "text": "Only the eldest son is allowed to stay in school",
+            "group": "soc"
+          }
+        ]
+      },
+      "explain": "Rooms, windows and smells are **physical**. The period and the pace of the hours are **temporal**. Debt, money and who may study are **social**: the layer where the conflict usually comes from, and the one weaker answers ignore."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Setting can function as **atmosphere-generator**, as **symbol** (a house with a locked upper floor), as **antagonist** (a river, a famine, a hostel), and as **characterisation** (what a room contains tells you who lives in it)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a story, the flooded Brahmaputra cuts a village off, and every plan the family makes fails against the rising water. Which job is the setting doing?",
+      "options": [
+        "Symbol",
+        "Antagonist",
+        "Characterisation",
+        "Scenery only"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A symbol stands for something larger. Here the river actively blocks the family, like an enemy.",
+        null,
+        "Characterisation would tell us who someone is, like what a room contains. The river is working against them.",
+        "Setting is never just scenery: here it drives the conflict."
+      ],
+      "explain": "When a place or force of nature works against the characters, as a river, famine or hostel can, the setting is functioning as an **antagonist**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Now the distinction that costs the most marks:\n- **Atmosphere (mood)** is the emotional effect the reader experiences: oppressive, uneasy, festive, desolate.\n- **Tone** is the attitude conveyed by the writer or narrator *towards* the subject: wry, elegiac, indignant, tender, detached, mocking, reverent.\n\nA passage can have a menacing atmosphere and a coolly detached tone — and the mismatch is often the most interesting thing in it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Mood or tone?",
+      "instructions": "Sort each comment: is it about what the reader feels (atmosphere), or the narrator's attitude to the subject (tone)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mood",
+            "label": "Atmosphere (mood)"
+          },
+          {
+            "id": "tone",
+            "label": "Tone"
+          }
+        ],
+        "items": [
+          {
+            "text": "The reader feels trapped and short of breath in the tiny room.",
+            "group": "mood"
+          },
+          {
+            "text": "The wedding scene leaves the reader feeling festive and light.",
+            "group": "mood"
+          },
+          {
+            "text": "The empty village feels desolate.",
+            "group": "mood"
+          },
+          {
+            "text": "The narrator gently mocks the officials' long speeches.",
+            "group": "tone"
+          },
+          {
+            "text": "The narrator writes about her late grandmother with tenderness.",
+            "group": "tone"
+          },
+          {
+            "text": "The narrator reports the accident in a cool, detached way.",
+            "group": "tone"
+          }
+        ]
+      },
+      "explain": "**Atmosphere** is the emotional effect on the *reader* (trapped, festive, desolate). **Tone** is the attitude of the writer or narrator *towards* the subject (mocking, tender, detached)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Mood is in me, tone is in the teller",
+      "body": "**M**ood is what **m**e, the reader, feels. **T**one is the **t**eller's attitude. Ask two separate questions: *How do I feel reading this?* and *How does the narrator feel about it?*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The tools that build both:\n- **Semantic (lexical) field** — a cluster of words drawn from the same area of meaning (decay, warfare, commerce, religion) running through a passage.\n- **Sensory imagery** — and note that smell and sound are far more atmospheric than sight; weak answers only look.\n- **Pathetic fallacy** — nature or weather made to reflect human emotion (specifically the *emotional* kind of personification).\n- **Juxtaposition** — placing contrasting details side by side so each sharpens the other.\n- **Sentence rhythm** — long accumulating sentences slow and thicken atmosphere; short ones puncture it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "\"It rained all day in Cherrapunji\" is an example of pathetic fallacy.",
+      "answer": false,
+      "why": "Pathetic fallacy makes nature or weather reflect a human emotion. Simply reporting rain gives it no feeling at all.",
+      "explain": "Compare *\"the sky wept for the drowned fishermen\"*: now the weather mirrors grief. That is pathetic fallacy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*\"By four o'clock the light in the ward had gone the colour of weak tea. Somewhere a trolley squealed, stopped, squealed again. The window gave onto a courtyard where a single gulmohar was flowering with an extravagance nobody had asked for, and the smell of phenyl came up the corridor like an argument you could not win.\"*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l3/gulmohar.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Close-up of a gulmohar tree's branches covered in bright scarlet-orange flowers with long red stamens, against a pale sky.",
+        "caption": "Gulmohar flowers in Delhi. In the extract, a tree like this blooms outside a hospital window.",
+        "credit": {
+          "title": "File:Delonix regia flowers delhi.jpg",
+          "author": "Saad Akhtar from New Delhi, India",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_flowers_delhi.jpg"
+        }
+      }
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Start with the setting. Where and when are we, and what kind of world is it?",
+      "options": [
+        "A garden in the early morning, private and peaceful",
+        "A hospital ward in the late afternoon: enclosed and institutional",
+        "A school corridor at night, crowded and noisy"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The gulmohar is only seen *through the window*. We are inside, and \"four o'clock\" is afternoon.",
+        null,
+        "There is a corridor, but the ward, trolley and phenyl point to a hospital, and it is four o'clock."
+      ],
+      "reveal": "**Physical setting**: a hospital ward, late afternoon, enclosed. **Social setting**: an institution — impersonal, procedural.",
+      "explain": "Physical setting: a ward, late afternoon, enclosed. Social setting: an impersonal institution."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Which group of words forms the passage's semantic field?",
+      "options": [
+        "*weak, squealed, phenyl, corridor*",
+        "*gulmohar, flowering, extravagance*",
+        "*four o'clock, light, colour*"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "These words belong to the tree outside, which is set *against* the ward. The field running through the passage is about the ward itself.",
+        "These are scattered details of time and light, not a cluster sharing one area of meaning."
+      ],
+      "reveal": "**Semantic field**: *weak, squealed, phenyl, corridor* — a field of institutional wear and low-grade distress. Note the writer chooses **phenyl**, not 'disinfectant': the specific Indian brand-word makes the ward instantly real and locally placed.",
+      "explain": "The cluster *weak, squealed, phenyl, corridor* makes a field of institutional wear and low-grade distress, placed locally by the brand-word *phenyl*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "How many senses does the writer use?",
+      "options": [
+        "Only sight",
+        "Sound and touch",
+        "Sight, sound and smell"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The light is seen, but the trolley is *heard* and the phenyl is *smelled*.",
+        "Nothing is touched in the passage. Check the light, the trolley and the phenyl.",
+        null
+      ],
+      "reveal": "**Sensory range**: sight (\"the colour of weak tea\"), sound (\"squealed, stopped, squealed again\"), smell (phenyl). The repetition of *squealed* imitates the intermittent, unresolvable irritation of institutional waiting.",
+      "explain": "Sight, sound and smell. Weak answers only look; smell and sound are far more atmospheric."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: a gulmohar in full, flaming bloom. The writer sets it, \"flowering with an extravagance nobody had asked for\", beside the drained ward. Which technique is this?",
+      "options": [
+        "Semantic field",
+        "Pathetic fallacy",
+        "Juxtaposition"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A semantic field is a cluster of related words. Here two contrasting things are placed side by side.",
+        "Pathetic fallacy would make nature *share* the human feeling. This tree does the opposite: it blooms while the ward is drained.",
+        null
+      ],
+      "reveal": "**Juxtaposition**: the gulmohar \"flowering with an extravagance nobody had asked for\" is set against the drained interior. Nature is generous; the institution is not. The clause \"nobody had asked for\" is the giveaway — the sentence resents beauty, which tells us we are close to a mind in grief.",
+      "explain": "Placing contrasting details side by side so each sharpens the other is **juxtaposition**: generous nature against an ungenerous institution."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "In which phrase does the setting turn into theme?",
+      "options": [
+        "\"the colour of weak tea\"",
+        "\"squealed, stopped, squealed again\"",
+        "\"like an argument you could not win\""
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This describes the light. It builds atmosphere but does not reach a bigger idea.",
+        "This imitates an irritating sound. It builds atmosphere, not theme.",
+        null
+      ],
+      "reveal": "**Simile**: \"like an argument you could not win\" converts a smell into a power relation. That is the sentence where **setting becomes theme**.",
+      "explain": "The simile turns a smell into a power relation: the institution always wins."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now name both: the atmosphere, and the narrator's tone.",
+      "options": [
+        "Atmosphere festive; tone tender",
+        "Atmosphere enervated and hopeless; tone wry and controlled",
+        "Atmosphere and tone are both openly grief-stricken"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing in the ward is festive. Even the flowering tree is resented.",
+        null,
+        "The narrator never names the grief or weeps. The tone stays dry, even though the mood is heavy."
+      ],
+      "reveal": "**Atmosphere**: enervated, quietly hopeless.\n**Tone**: wry and controlled — the narrator will not weep, and turns instead to dry comparison.",
+      "explain": "This is the mismatch the lesson promised: an oppressive atmosphere, told in a dry, controlled tone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Model sentence:** *The writer keeps the tone dry — the smell of phenyl is only \"like an argument you could not win\" — but the very refusal to name the grief directly makes the ward's atmosphere of enervation more oppressive, and the gulmohar's unwanted \"extravagance\" measures how far the watcher has moved from being able to receive beauty.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Never write \"the tone is negative\" or \"the tone is normal\". Keep a bank of precise tone words and use one:\n- Detached, clinical, matter-of-fact, ironic, wry, sardonic, mocking\n- Nostalgic, elegiac, wistful, tender, reverent, celebratory\n- Indignant, bitter, accusatory, urgent, foreboding, resigned\n- Ambivalent, self-mocking, defensive, conspiratorial"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*\"Of course, the new flyover opened only three years late, and has cracked only twice.\"* Which tone word fits best?",
+      "options": [
+        "Celebratory",
+        "Sardonic",
+        "Reverent",
+        "Nostalgic"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The words look like praise, but *only three years late* is not something anyone celebrates.",
+        null,
+        "Reverent means deeply respectful. This sentence is mocking the flyover.",
+        "Nostalgic looks back fondly at the past. This is scornful about the present."
+      ],
+      "explain": "*Of course* and the two *only*s pretend to praise while mocking: a **sardonic** (or ironic) tone. Never settle for *negative*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Then **prove it from diction**. Tone is carried by:\n- **Word choice**, especially the connotation of small words (*shuffled* vs *walked*; *insisted* vs *said*).\n- **Register** — formal/informal, technical/colloquial, and any *shift* between them.\n- **Modality and hedging** — *perhaps*, *of course*, *no doubt* (often sarcastic).\n- **Punctuation** — dashes, parenthesis, the italicised word, the sentence that trails off.\n\nA reliable structure for a tone sentence: *The tone is [precise word], established by [feature] — \"[short quote]\" — which suggests [attitude].*"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "l3yWmXbC36s",
+        "duration": 304,
+        "title": "Analyzing tone through word choice | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "l3yWmXbC36s",
+          "title": "Analyzing tone through word choice | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how tone shows the author's feelings about a topic, and how good readers pick it up from the clues in the words the author chooses."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video tracks tone through word choice. Two writers describe the same scene: *the old man **strolled** to the bus stop* and *the old man **shuffled** to the bus stop*. What has changed?",
+      "options": [
+        "Nothing: both verbs mean he walked",
+        "The register, from formal to technical",
+        "The connotation, and with it the attitude: leisure versus weariness",
+        "The punctuation"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "They share a basic meaning, but tone lives in the *connotation* of small words.",
+        "Both verbs are everyday English. The change is in what the words suggest.",
+        null,
+        "The sentences are punctuated the same way. Only one word has changed."
+      ],
+      "explain": "*Strolled* suggests ease and leisure; *shuffled* suggests age, tiredness or defeat. Proving tone from diction means zooming in on exactly this kind of choice."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The plain-word swap",
+      "body": "To find the word carrying the tone, swap it for the plainest word possible (*shuffled* to *walked*, *insisted* to *said*). Whatever is lost in the swap is the tone, and that word is your quotation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Board note: Cambridge IGCSE English Language (0500/0990) Paper 1 and IB MYP Criterion A both ask directly about tone, mood and register; ICSE unseen-passage questions frequently ask 'What is the tone of the passage?' and expect *one precise word plus justification*, not a paragraph of retelling."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "An exam question asks, *What is the tone of the passage?* Which answer does the examiner want?",
+      "options": [
+        "A paragraph retelling what happens in the passage",
+        "\"The tone is negative.\"",
+        "\"The tone is indignant: the narrator calls the delay 'a disgrace', which suggests anger at the officials.\"",
+        "\"The tone is sad, happy and angry.\""
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Retelling earns little. The question wants a tone word and its proof.",
+        "*Negative* is too vague. Choose a precise word from your tone bank.",
+        null,
+        "A list of feelings isn't precise. Choose one word and prove it."
+      ],
+      "explain": "One **precise word plus justification**: *The tone is [word], established by [feature], \"[quote]\", which suggests [attitude].*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A property advertisement calls a house *characterful, wonderfully private, set among mature trees*. A horror trailer calls the same house *isolated, overgrown, unlit after dark*. Nothing about the building has changed. The **diction** has, and with it the atmosphere."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A hotel website calls a lane in Old Delhi *lively, colourful and full of history*. Which description of the **same lane** creates the opposite atmosphere?",
+      "options": [
+        "Bustling, vibrant and full of character",
+        "Crowded, noisy and crumbling",
+        "Historic and much loved by visitors",
+        "Charming, with lots to see"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "These words are just as positive as the website's.",
+        null,
+        "This keeps the same welcoming atmosphere.",
+        "*Charming* is still selling the lane."
+      ],
+      "explain": "The facts stay the same; the **diction** changes, and with it the atmosphere: *lively* becomes *noisy*, *full of history* becomes *crumbling*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "This is why setting analysis is not a decorative skill. Advertising copywriters, political speechwriters, travel journalists and estate agents are all paid to control the semantic field around a place. A news report can call a neighbourhood *bustling* or *congested*; a resettlement *relocation* or *eviction*. Each pair describes identical facts and produces opposite atmospheres.\n\nThe examiner's version of this skill — noticing exactly which words are doing the emotional work, and being able to name them — is the same skill that stops you being managed by them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: one report calls the clearing of a settlement a *beautification drive*; another calls it *the bulldozing of 300 homes*. What are the two writers really controlling?",
+      "options": [
+        "The number of homes involved",
+        "The facts of what happened",
+        "The point of view of the narrator",
+        "The semantic field, and so the atmosphere around the event"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Only one report gives a number, but both describe the same event.",
+        "The facts are identical. What differs is the words chosen around them.",
+        "Both are reports, not stories with narrators. The difference is in word choice.",
+        null
+      ],
+      "explain": "*Beautification* draws on a field of improvement; *bulldozing* on a field of destruction. Same facts, opposite atmospheres, and noticing it stops you being managed by the words."
+    }
+  ]
+}

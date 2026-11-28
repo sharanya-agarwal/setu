@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**FITT** is a checklist for building or adjusting any training programme. **F**requency — how *often* you train. **I**ntensity — how *hard*. **T**ime — how *long* each session lasts. **T**ype — what *kind* of exercise you do."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Four questions",
+      "body": "FITT is just four questions about any workout: **How often? How hard? How long? What kind?** Ask them in that order and you have Frequency, Intensity, Time and Type."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/training-principles/swimmer-freestyle.jpg",
+        "width": 960,
+        "height": 639,
+        "alt": "A swimmer in a yellow cap and goggles swimming front crawl in a pool lane, one arm reaching forward over the water, with splashes all around and blue lane ropes on both sides.",
+        "caption": "A swimmer racing freestyle. How often, how hard and how long she trains are all choices her coach can change.",
+        "credit": {
+          "title": "File:Flickr - Official U.S. Navy Imagery - A U.S. Navy officer swims the 50-meter freestyle during a Rim of the Pacific Exercise..jpg",
+          "author": "Official Navy Page from United States of America",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_A_U.S._Navy_officer_swims_the_50-meter_freestyle_during_a_Rim_of_the_Pacific_Exercise..jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. This swimmer trains 3 days a week for 40 minutes. Her coach adds a 4th day, with the same length and pace as the others. Which FITT letter has changed?",
+      "options": [
+        "Frequency",
+        "Intensity",
+        "Time",
+        "Type"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Intensity is how hard. She swims at the same pace, so that hasn't changed.",
+        "Time is how long each session lasts. Each session is still 40 minutes.",
+        "Type is the kind of exercise. She is still swimming."
+      ],
+      "explain": "Going from 3 days a week to 4 changes how **often** she trains: that is **Frequency**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Change any one of the four to make training easier or harder. A coach who wants a runner to improve might raise the frequency (train more days) or the intensity (run faster)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which letter changed?",
+      "instructions": "Each change makes training harder. Tap it into the FITT letter it changes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "f",
+            "label": "Frequency (how often)"
+          },
+          {
+            "id": "i",
+            "label": "Intensity (how hard)"
+          },
+          {
+            "id": "t",
+            "label": "Time (how long)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Train 4 days a week instead of 3",
+            "group": "f"
+          },
+          {
+            "text": "Add a Saturday morning session",
+            "group": "f"
+          },
+          {
+            "text": "Cycle at a faster pace",
+            "group": "i"
+          },
+          {
+            "text": "Lift a heavier dumbbell",
+            "group": "i"
+          },
+          {
+            "text": "Make each session 45 minutes instead of 30",
+            "group": "t"
+          },
+          {
+            "text": "Stay on the badminton court 10 minutes longer",
+            "group": "t"
+          }
+        ]
+      },
+      "explain": "More sessions a week changes **Frequency**. Going faster or heavier changes **Intensity**. Longer sessions change **Time**. Switching to a different kind of exercise, such as swimming instead of running, would change the fourth letter, **Type**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Sneha skips with a rope every day. She used to skip for 10 minutes and now skips for 15, at the same speed. Which FITT word has she changed? ___",
+      "accepted": [
+        "time",
+        "t"
+      ],
+      "explain": "She trains just as often and just as hard, but each session lasts longer, so she has changed **Time**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Rohan can do 10 push-ups. Which plan will make him stronger, safely?",
+      "options": [
+        "Do 10 push-ups every day, for ever",
+        "Add one or two more push-ups each week",
+        "Try 50 push-ups tomorrow"
+      ],
+      "answer": 1,
+      "reveal": "**A little more each week** wins. Doing the same 10 for ever gives his body no reason to change, and jumping to 50 at once risks injury and exhaustion.",
+      "explain": "The body adapts only when it is pushed a bit past what it is used to. The next card names this idea."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The body only improves when it is asked to do a little **more** than it is used to — this is **overload**. But the increase must be *gradual*, which is why we call it **progressive overload**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Aisha has run 2 km, three times a week, for six months. It feels easy now, and her fitness has stopped improving. Why?",
+      "options": [
+        "She is running too often",
+        "Running is the wrong type of exercise for fitness",
+        "She needs to stop running for a month",
+        "Her body is used to 2 km, so there is no overload any more"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Three times a week is a sensible amount. The problem is that nothing about her training has changed for months.",
+        "Running builds fitness well. It has just stopped being a challenge for her body.",
+        "Stopping would make her fitness fade. She needs a little more, not none.",
+        null
+      ],
+      "explain": "Her body has adapted to 2 km, so it is no longer asked to do more than it is used to. To keep improving she needs **overload**: run a bit further, a bit faster, or a bit more often."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Push too hard too soon and you risk injury and exhaustion; never push at all and the body has no reason to adapt. Small, steady increases each week are the safe, effective path."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Steady or rushed?",
+      "instructions": "Two running plans both start at 20 minutes a session. Drag the weeks forward and compare how fast each one grows.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Week",
+          "min": 1,
+          "max": 8,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Steady plan",
+            "per": 3,
+            "plus": 17
+          },
+          {
+            "label": "Rushed plan",
+            "per": 10,
+            "plus": 10
+          }
+        ],
+        "unit": "min",
+        "readout": "Week {x}: the steady plan runs for {0} minutes a session, the rushed plan for {1} minutes."
+      },
+      "challenge": {
+        "scenario": "Before the inter-school tournament, a school football coach wants training sessions to last 35 minutes. Both plans on the widget start at 20 minutes.",
+        "target": {
+          "x": 6
+        },
+        "ask": {
+          "prompt": "Find the week when the steady plan reaches 35 minutes. How long is a rushed-plan session in that same week?",
+          "answer": 70,
+          "unit": "min",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the weeks forward and watch the Steady plan bar. Stop when it shows 35 minutes.",
+          "The steady plan adds 3 minutes a week: 20, 23, 26, 29... Once it reaches 35, read the Rushed plan bar in that week."
+        ],
+        "explain": "The steady plan reaches 35 minutes in **week 6** (20 + 5 × 3). In week 6 the rushed plan is already at **70 minutes**, twice as long, because it adds 10 minutes every week. The steady plan gets there safely; the rushed one risks injury.",
+        "hi": {
+          "scenario": "अंतर-विद्यालय टूर्नामेंट से पहले स्कूल के फ़ुटबॉल कोच चाहते हैं कि अभ्यास 35 मिनट का हो। विजेट की दोनों योजनाएँ 20 मिनट से शुरू होती हैं।",
+          "prompt": "वह हफ़्ता ढूँढिए जब धीमी-स्थिर योजना 35 मिनट तक पहुँचती है। उसी हफ़्ते जल्दबाज़ योजना का अभ्यास कितना लंबा है?",
+          "unit": "मिनट",
+          "hints": [
+            "हफ़्ते आगे खिसकाइए और Steady plan वाली पट्टी देखिए। जब वह 35 मिनट दिखाए, तब रुकिए।",
+            "स्थिर योजना हर हफ़्ते 3 मिनट जोड़ती है: 20, 23, 26, 29... जब वह 35 पर पहुँचे, उसी हफ़्ते Rushed plan वाली पट्टी पढ़िए।"
+          ],
+          "explain": "स्थिर योजना **6वें हफ़्ते** में 35 मिनट पर पहुँचती है (20 + 5 × 3)। 6वें हफ़्ते तक जल्दबाज़ योजना **70 मिनट** पर पहुँच चुकी है, दुगुनी, क्योंकि वह हर हफ़्ते 10 मिनट जोड़ती है। स्थिर योजना सुरक्षित पहुँचती है; जल्दबाज़ योजना में चोट का ख़तरा है।"
+        }
+      },
+      "question": {
+        "prompt": "By week 8 the rushed plan has gone from 20 to 90 minutes a session. What is the biggest risk?",
+        "options": [
+          "No improvement, because there is no overload",
+          "Injury and exhaustion, because it pushes too hard too soon",
+          "Fitness fading, because the runner rests too much"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "There is plenty of overload here, too much in fact. The steady plan has overload too, just gradually.",
+          null,
+          "The rushed plan has no extra rest in it. Its problem is the opposite: far too much, far too fast."
+        ],
+        "explain": "Adding 10 minutes every week more than quadruples the session in two months. That is pushing too hard too soon, which risks **injury and exhaustion**. The steady plan adds 3 minutes a week: small, steady increases are **progressive overload**."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Easy? Add a little",
+      "body": "Watch out for the big jump. When a session starts to feel easy, add **a little**: a couple of minutes, a few reps, or a slightly faster pace. Then let your body get used to that before adding more."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Specificity** means training should match the demands of your sport or goal. A swimmer improves most by swimming; a sprinter trains explosive speed rather than long slow runs."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/training-principles/dutee-chand-sprint.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "India's Dutee Chand sprinting on a red running track holding a relay baton, beside a runner from China, in a floodlit stadium with spectators and a big screen behind them.",
+        "caption": "Dutee Chand runs for India in the women's 4 x 100 m relay at the 2017 Asian Athletics Championships in Odisha.",
+        "credit": {
+          "title": "File:Women 4x100m Relay Dutee Chand In Action 2017.jpg",
+          "author": "Odisha Games 2017 were cc by sa - Organised by Asian Athletics Assoc and Odisha government",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_4x100m_Relay_Dutee_Chand_In_Action_2017.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: a relay runner must sprint flat out and pass the baton without slowing down. Which session follows specificity best for her team?",
+      "options": [
+        "A slow 10 km jog together",
+        "An hour of yoga",
+        "Short, full-speed sprints, passing the baton at top speed",
+        "Lifting light weights while sitting down"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A long slow run trains endurance, not the explosive speed a 100 m leg needs.",
+        "Yoga can help flexibility, but it doesn't train sprinting or baton passing.",
+        null,
+        "This doesn't mirror anything a relay runner does in a race."
+      ],
+      "explain": "The race is a short, explosive sprint with a baton change at full speed, so the training should be exactly that: **short sprints and baton passes at top speed**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The body adapts to *exactly* what you ask of it, so choosing exercises that mirror your activity is the fastest route to relevant improvement."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Train like you play",
+      "body": "To check specificity, picture the real match or race. Does the training use the same movements, at the same speed, for about the same length of time? The closer the match, the more useful the training."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A kabaddi player will improve most for kabaddi by doing only long, slow bike rides.",
+      "answer": false,
+      "why": "Kabaddi needs quick raids, sudden dodges, tackles and short bursts of speed. Long, slow bike rides don't mirror any of that.",
+      "explain": "By **specificity**, a kabaddi player should train short, explosive movements, dodging and grappling, because the body adapts to exactly what it is asked to do."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "It feels backwards, but the body actually gets **fitter during rest**, not during the workout. Exercise creates the stimulus; the repair and adaptation happen afterwards while you recover and sleep."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "2tM1LFFxeKg",
+        "title": "What makes muscles grow? - Jeffrey Siegel",
+        "channel": "TED-Ed",
+        "duration": 260,
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "2tM1LFFxeKg",
+          "title": "What makes muscles grow? - Jeffrey Siegel",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "why everyday activities don't make muscles grow, what hard exercise does to muscle fibres, and when the repair happens."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video shows exercise damaging muscle fibres, which are then repaired and made stronger. When does most of that repair happen?",
+      "options": [
+        "During the workout itself",
+        "Only while you are eating",
+        "During rest, especially while you sleep"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The workout creates the damage, the stimulus. The fixing comes afterwards.",
+        "Food gives the body building materials, but the repair work happens while you recover.",
+        null
+      ],
+      "explain": "Exercise is the stimulus; the repair and adaptation happen **afterwards, while you recover and sleep**. That's why rest is part of training."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Too little rest leads to **overtraining** — tiredness, poorer performance and a higher injury risk. Rest days are not laziness; they are when the improvement is built."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Vikram trains hard every single day with no rest days. For two weeks he has felt tired all the time, his race times are getting slower and his knee aches. What is most likely happening?",
+      "options": [
+        "He needs to train even harder",
+        "He has stopped training, so his fitness is reversing",
+        "His training lacks overload",
+        "He is overtraining and needs rest days"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "More training would make the tiredness and the injury risk worse, not better.",
+        "Reversibility happens when you stop training. Vikram is training every day.",
+        "Hard training every day gives plenty of overload. What's missing is recovery.",
+        null
+      ],
+      "explain": "Tiredness, poorer performance and aches are the signs of **overtraining**. His body never gets the rest it needs to repair, so the improvement can't be built. Rest days would help him get faster."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "**Reversibility** is the flip side of overload: stop training and fitness gradually fades. After a few weeks off — through illness or injury — muscles weaken and endurance drops."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Meera, a school footballer, had dengue and could not train for five weeks. When she comes back, what is most likely?",
+      "options": [
+        "She can run for less time before tiring than she could before",
+        "She is fitter, because the long rest let her body repair",
+        "Her fitness is exactly the same as before"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Rest between sessions builds fitness, but weeks with no training at all let it fade.",
+        "Fitness doesn't stay put. After a few weeks off, muscles weaken and endurance drops."
+      ],
+      "explain": "Weeks without training mean **reversibility**: her muscles have weakened and her endurance has dropped, so she tires sooner."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The good news is that fitness returns with training, though it takes time. This is why athletes keep ticking over even in the off-season rather than stopping completely."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "memory",
+      "title": "Use it or lose it",
+      "body": "Overload builds fitness up; reversibility lets it slide back down. Remember it as **use it or lose it**: even a few light sessions a week in the holidays help you hold on to what you built."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Once fitness has faded through reversibility, it can never come back.",
+      "answer": false,
+      "why": "Fitness returns with training. It just takes time to build it back up.",
+      "explain": "Meera will get her fitness back by training again, gradually, using **progressive overload**. Keeping ticking over in breaks means there is less to rebuild."
+    }
+  ]
+}

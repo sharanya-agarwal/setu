@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Exam writing tasks come in two broad families. **Directed writing** gives you a *form* and a *reader*: write a letter, an article, a speech, a leaflet or an email for a named audience and purpose. Your job is to hit the conventions of that form and pitch it correctly — a letter to a head teacher does not sound like a text to a friend."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Task: *Write an email to your housing society's Residents' Welfare Association asking for a cricket net in the park.* What should you pin down first?",
+      "options": [
+        "The arguments for and against cricket",
+        "A catchy headline and a byline",
+        "The form (an email) and the reader (the association's committee)",
+        "How many words your favourite author uses"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Weighing both sides is discursive writing. This task names a form and a reader, so it is directed.",
+        "Headlines and bylines belong to articles. This task asks for an email.",
+        null,
+        "That has nothing to do with this task. Look at what the task names."
+      ],
+      "explain": "A **directed** task hands you a form and a reader. Here that is an email to a committee of adults, so it should be polite and fairly formal: not the way you would text a friend."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Discursive writing** asks you to *explore an issue*, usually weighing more than one side before reaching a measured view: *'Discuss the arguments for and against school uniforms.'* Here the marks come from balance and organisation, not from letter layout."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In a discursive essay on whether homework should be banned, most of the marks come from setting out a perfect letter layout.",
+      "answer": false,
+      "why": "A discursive essay has no letter layout to get right. Its marks come from balance (weighing more than one side) and organisation.",
+      "explain": "Directed writing is marked on form and pitch; **discursive** writing is marked on **balance and organisation**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "A close cousin is **argumentative** writing, which openly pushes one side. Read the task twice and decide which family it belongs to before you plan — answering the wrong kind of question is the most expensive mistake in the paper."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Task: *'Every school should have a library period every day.' Write an essay persuading your readers to agree.* Which kind of writing is this?",
+      "options": [
+        "Argumentative: it openly pushes one side",
+        "Discursive: it weighs both sides equally",
+        "Directed: it asks for a letter to a named reader",
+        "A story"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "'Persuading your readers to agree' asks you to take a side, not to stay balanced.",
+        "No form such as a letter or a reader such as a principal is named. It asks for an essay that pushes one view.",
+        "Nothing asks you to tell a story. Read the task twice: what does 'persuading' ask for?"
+      ],
+      "explain": "*Persuade readers to agree* means openly pushing one side: **argumentative** writing. 'Discuss' or 'consider both sides' would make it discursive."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Circle the task's key words",
+      "body": "*Write a letter / article / speech for…* means **directed**. *Discuss* or *consider both sides* means **discursive**. *Argue* or *persuade* means **argumentative**. Circle those words before you plan a single line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **formal letter** follows conventions: a greeting, or **salutation** (*Dear Sir or Madam* when you do not know the name, *Dear Mrs Okafor* when you do), a clear opening that states your purpose, organised paragraphs, and a matching sign-off."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The pairing is a fixed rule in British English: *Dear Sir or Madam* closes with *Yours faithfully*, while a named *Dear Mrs Okafor* closes with *Yours sincerely*. An easy memory hook is that you never place two capital letters together, so 'Sir' never pairs with 'Sincerely'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You are emailing your school principal, and you start with *Dear Mrs Iyer*. Which sign-off matches?",
+      "options": [
+        "Yours faithfully",
+        "Yours sincerely",
+        "Cheers",
+        "Love from"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Faithfully* goes with an unnamed greeting like *Dear Sir or Madam*. You know her name.",
+        null,
+        "Far too chatty for a principal. A formal letter needs a formal sign-off.",
+        "That is for family and close friends, not a formal letter."
+      ],
+      "explain": "A **named** greeting (*Dear Mrs Iyer*) pairs with **Yours sincerely**. Only an unnamed *Dear Sir or Madam* takes *Yours faithfully*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/directed-discursive-writing/formal-letter.jpg",
+        "width": 960,
+        "height": 665,
+        "alt": "A typed formal letter from 1946 on a government department's letterhead. It is dated 23rd October, 1946 and begins 'Dear Madam,'. The first paragraph says the writer is acknowledging receipt of the reader's letter; a second paragraph gives the reply. It ends 'Yours faithfully,' with a signature above the words 'Under-Secretary'.",
+        "caption": "A real formal letter from 1946. The writer did not use the reader's name in the greeting, and look how it closes.",
+        "credit": {
+          "title": "File:Under-Secretary letter to Miriam Soljak.jpg",
+          "author": "Under-Secretary, Department of Internal Affairs, New Zealand",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Under-Secretary_letter_to_Miriam_Soljak.jpg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Label the formal letter",
+      "instructions": "This letter follows the formal conventions. Put each label on the part of the letter where it belongs.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/directed-discursive-writing/formal-letter.jpg",
+          "width": 960,
+          "height": 665,
+          "alt": "The same typed letter from 1946. Marker 1 is on the greeting 'Dear Madam,', marker 2 on the first paragraph, which says why the writer is writing, marker 3 on the second paragraph, which gives the reply, and marker 4 on 'Yours faithfully,' near the bottom.",
+          "caption": "A formal letter from 1946, with its parts numbered.",
+          "credit": {
+            "title": "File:Under-Secretary letter to Miriam Soljak.jpg",
+            "author": "Under-Secretary, Department of Internal Affairs, New Zealand",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Under-Secretary_letter_to_Miriam_Soljak.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 11,
+            "y": 38,
+            "label": "Salutation"
+          },
+          {
+            "x": 50,
+            "y": 48,
+            "label": "Opening that states the purpose"
+          },
+          {
+            "x": 50,
+            "y": 66,
+            "label": "Organised paragraph"
+          },
+          {
+            "x": 72,
+            "y": 80,
+            "label": "Sign-off"
+          }
+        ],
+        "distractors": [
+          "Headline",
+          "Byline"
+        ]
+      },
+      "explain": "*Dear Madam* is the **salutation**. The first paragraph is the **opening that states the purpose** (it acknowledges the reader's letter), the next paragraph gives the reply, and *Yours faithfully* is the **sign-off**, the right match for a greeting with no name. Headlines and bylines belong to articles, not letters."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Know the surname? Be sincere",
+      "body": "If you know their **s**urname, you sign off **s**incerely. If you only know they're a Sir or Madam, stay faithful to the form: *Yours faithfully*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "An **article** looks and sounds different. It opens with a **headline** to grab attention, often adds a subheading and a **byline** naming the writer, and speaks more directly to its readers. A lively magazine article can use humour, rhetorical questions and a personal voice that a formal complaint letter never would."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/directed-discursive-writing/hindustan-times-1947.jpg",
+        "width": 500,
+        "height": 674,
+        "alt": "The front page of The Hindustan Times newspaper, New Delhi, Friday, August 15, 1947. Across the top in huge capitals: 'INDIA INDEPENDENT: BRITISH RULE ENDS', with smaller subheadings below such as 'Constituent Assembly takes over'. The page has several columns of articles and photographs.",
+        "caption": "The Hindustan Times on 15 August 1947. Huge headlines and smaller subheadings pull the reader into each article.",
+        "credit": {
+          "title": "File:The Hindustan Times front page 15 August 1947 (1187 × 1600).jpg",
+          "author": "The Hindustan Times",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hindustan_Times_front_page_15_August_1947_(1187_%C3%97_1600).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the front page. Four lines from it are below. Which one is a **headline**?",
+      "options": [
+        "The Hindustan Times",
+        "By Our Special Representative",
+        "New Delhi, Friday, August 15, 1947",
+        "INDIA INDEPENDENT: BRITISH RULE ENDS"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is the newspaper's own name, printed on every issue. A headline belongs to one article and grabs attention for it.",
+        "That line names who wrote the report, so it is a **byline**.",
+        "That is the date line. It tells you when, but it doesn't grab attention.",
+        null
+      ],
+      "explain": "A **headline** grabs attention and sums up the story in a few big words: *INDIA INDEPENDENT: BRITISH RULE ENDS*. *By Our Special Representative* is a byline: it names the writer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Whether you are arguing one side or discussing several, structure carries the reader. Open with an **introduction** that frames the issue and, for an argument, states your **thesis** — your overall position in a sentence. Then give each idea its own paragraph."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Essay title: *Should schools start at 9 a.m. instead of 7.30 a.m.?* Which sentence works as a **thesis**?",
+      "options": [
+        "Many schools in India start early in the morning.",
+        "In this essay I am going to write about school timings.",
+        "What time does your school start?",
+        "Schools should start at 9 a.m., because students who sleep enough learn better."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is a fact, not a position. A thesis says what *you* think.",
+        "This announces the topic but takes no position.",
+        "A question can open an essay, but it doesn't state your view.",
+        null
+      ],
+      "explain": "A **thesis** is your overall position in one sentence: *schools should start at 9 a.m.*, with a reason. Everything else in the essay then backs it up."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "A dependable paragraph shape is **PEEL**: make your *Point* in a topic sentence, give *Evidence* or an example, *Explain* how it supports your case, and *Link* to what comes next."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "These four sentences make one PEEL paragraph for an essay about the school canteen. Put them in order.",
+      "items": [
+        "Swapping fried snacks for healthier food in the canteen would help students eat better.",
+        "For example, when our canteen replaced samosas with fruit chaat for a week, the fruit sold out every day.",
+        "This shows that students will choose healthy food when it is easy to get.",
+        "Better health is not the only reason to change the menu, though: it could also cut waste."
+      ],
+      "explain": "**Point** (the claim), **Evidence** (the fruit chaat example), **Explain** (*this shows that…*), **Link** (on to the next reason). Words like *For example* and *This shows* are clues to each sentence's job."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "In a discursive piece you deal fairly with both sides before your **conclusion**, which weighs everything up and gives your considered view. In an argumentative piece you still raise the opposing view — then answer it — because facing the counter-argument makes you look reasonable, not weak."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "msHjgIsYOkU",
+        "title": "Incorporating opposing viewpoints | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 335,
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "msHjgIsYOkU",
+          "title": "Incorporating opposing viewpoints | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "why a writer brings the other side into their own argument, and the martial-arts comparison: block as you strike."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video is about bringing the opposing view into your own argument. Think of a martial art: you *block as you strike*. In an argumentative essay, what is the 'block'?",
+      "options": [
+        "Leaving the opposing view out completely",
+        "Raising the opposing view and then answering it",
+        "Switching to the other side halfway through",
+        "Repeating your own point more loudly"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Ignoring it leaves you open: the reader is still thinking of the other side's best point.",
+        null,
+        "That gives up your argument. You raise the other view in order to answer it, not to join it.",
+        "Repetition doesn't deal with the objection. You need to face the counter-argument and reply."
+      ],
+      "explain": "You **raise the opposing view, then answer it**. Facing the counter-argument makes you look reasonable, not weak, and your own case comes out stronger."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Some say… but…",
+      "body": "A ready-made counter-argument: *Some people argue that [the other view]. However, [your answer, with a reason or example].* Name the other view fairly first, then reply to it. Never mention it and walk away."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Discourse markers** are the words and phrases that signal where your argument is going, like road signs for the reader. Some add to a point (*furthermore*, *in addition*, *moreover*); some introduce a contrast or the other side (*however*, *on the other hand*, *nevertheless*); some give examples (*for instance*, *for example*); and some signal the end (*in conclusion*, *to sum up*)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Sort the road signs",
+      "instructions": "Each discourse marker points the reader a different way. Tap each one into the group that matches its job.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "add",
+            "label": "Adds a point"
+          },
+          {
+            "id": "contrast",
+            "label": "Turns to a contrast"
+          },
+          {
+            "id": "end",
+            "label": "Signals the end"
+          }
+        ],
+        "items": [
+          {
+            "text": "also",
+            "group": "add"
+          },
+          {
+            "text": "what is more",
+            "group": "add"
+          },
+          {
+            "text": "besides",
+            "group": "add"
+          },
+          {
+            "text": "in contrast",
+            "group": "contrast"
+          },
+          {
+            "text": "yet",
+            "group": "contrast"
+          },
+          {
+            "text": "even so",
+            "group": "contrast"
+          },
+          {
+            "text": "overall",
+            "group": "end"
+          },
+          {
+            "text": "all in all",
+            "group": "end"
+          },
+          {
+            "text": "to conclude",
+            "group": "end"
+          }
+        ]
+      },
+      "explain": "*Also*, *what is more* and *besides* **add** to a point, like *furthermore*. *In contrast*, *yet* and *even so* **turn** the other way, like *however*. *Overall*, *all in all* and *to conclude* **signal the end**, like *in conclusion*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look again at the letter from 1946: *you are regarded as being once more British and, furthermore, you are deemed never to have lost your British nationality.* What job does **furthermore** do there?",
+      "options": [
+        "It adds a second point on top of the first",
+        "It turns to the opposite view",
+        "It introduces an example",
+        "It signals the end of the letter"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Both halves of the sentence point the same way, so nothing is being contrasted.",
+        "It doesn't introduce an example of the first point; it adds a new point.",
+        "The letter carries on after it, and closing markers sound like *in conclusion*."
+      ],
+      "explain": "*Furthermore* **adds** to a point: first the reader is British again, and on top of that, she is treated as never having lost it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Use them deliberately. If you write *however*, the reader braces for a change of direction, so make sure one actually follows. Well-placed markers make an essay feel organised and easy to follow — a quality every mark scheme rewards under 'structure' or 'organisation'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which pair of sentences uses **however** correctly?",
+      "options": [
+        "Homework builds discipline. However, it also teaches responsibility.",
+        "Homework builds discipline. However, homework builds discipline every day.",
+        "Homework builds discipline. However, too much of it leaves no time for sport or rest.",
+        "However, homework. It builds discipline."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Both sentences praise homework, so there is no change of direction. *Furthermore* or *also* fits here.",
+        "This just repeats the first point. *However* promises a turn that never comes.",
+        null,
+        "*However* needs a full idea before and after it to contrast."
+      ],
+      "explain": "*However* makes the reader brace for **a change of direction**. Only the 'too much of it' sentence actually turns, from a benefit to a drawback."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "The 'however' test",
+      "body": "After *however*, *on the other hand* or *nevertheless*, read the next sentence. Does it push the other way? If it agrees with the sentence before, you wanted *furthermore* or *also* instead."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Directed writing is not an artificial exam game. A strong **cover letter** can win you a job or a work-experience place; a clear, calm **letter of complaint** is far more likely to get a refund than an angry rant; an **opinion article** or blog post can change how people vote or shop."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A pressure cooker you bought online leaked the first time it was used. Which is most likely to get you a refund?",
+      "options": [
+        "A post in capital letters calling the company useless",
+        "A calm letter of complaint giving the order date, the problem and the refund you want",
+        "A text to the company saying 'pls refund asap'",
+        "An article for your school magazine about bad cookers"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "An angry rant is easy for a company to ignore. Calm and clear works far better.",
+        null,
+        "Too short and too casual: it gives the company nothing to act on.",
+        "That is the wrong reader. The company needs to hear from you directly."
+      ],
+      "explain": "A **clear, calm letter of complaint** with the facts (order date, the problem, what you want) is far more likely to get a refund than an angry rant."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The underlying skill — choosing the right **register** and structure for a specific reader — travels everywhere. Someone who can switch smoothly from a formal email to a chatty caption, and back again, tends to be trusted with more, because they can be relied on to say the right thing to the right audience in the right way."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A caption for your Diwali rangoli photo and an email to your teacher asking for more time on a project should be written in the same register.",
+      "answer": false,
+      "why": "The readers are different, so the register should change: chatty and relaxed for the caption, polite and formal for the email to your teacher.",
+      "explain": "**Register** is chosen for the reader. Switching smoothly between a chatty caption and a formal email is exactly the skill that travels everywhere."
+    }
+  ]
+}

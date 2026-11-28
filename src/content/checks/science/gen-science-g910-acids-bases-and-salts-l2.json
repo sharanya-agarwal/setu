@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "These two words are constantly confused, and boards test the confusion deliberately.\n\n**Strength** describes the *extent of ionisation* in water.\n- A **strong acid** ionises almost completely. `HCl(aq) → H⁺(aq) + Cl⁻(aq)` — one-way arrow. Strong acids: HCl, HNO₃, H₂SO₄."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- A **weak acid** ionises only partially, setting up an equilibrium. `CH₃COOH(aq) ⇌ CH₃COO⁻(aq) + H⁺(aq)` — double arrow. Weak acids: ethanoic (acetic), carbonic, citric, methanoic.\n- Similarly, **strong bases** are NaOH and KOH; **weak bases** are aqueous ammonia (NH₄OH) and Mg(OH)₂."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Strong or weak?",
+      "instructions": "Tap each acid or base into its group: does it split into ions completely, or only partly?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "strong",
+            "label": "Strong: ionises completely"
+          },
+          {
+            "id": "weak",
+            "label": "Weak: ionises partly"
+          }
+        ],
+        "items": [
+          {
+            "text": "Nitric acid, HNO₃",
+            "group": "strong"
+          },
+          {
+            "text": "Sulfuric acid, H₂SO₄",
+            "group": "strong"
+          },
+          {
+            "text": "Potassium hydroxide, KOH",
+            "group": "strong"
+          },
+          {
+            "text": "Sodium hydroxide, NaOH",
+            "group": "strong"
+          },
+          {
+            "text": "Citric acid (in lemons)",
+            "group": "weak"
+          },
+          {
+            "text": "Ethanoic acid (in vinegar)",
+            "group": "weak"
+          },
+          {
+            "text": "Carbonic acid (in soda water)",
+            "group": "weak"
+          },
+          {
+            "text": "Aqueous ammonia, NH₄OH",
+            "group": "weak"
+          }
+        ]
+      },
+      "explain": "HCl, HNO₃ and H₂SO₄ are the strong acids, and NaOH and KOH the strong bases: they ionise almost completely (one-way arrow). Ethanoic, carbonic and citric acids, and aqueous ammonia, only partly ionise, so they are **weak** (double arrow ⇌)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Concentration** describes *how much* solute is dissolved per dm³ of solution, measured in mol/dm³ (molarity, M).\n\nSo a *dilute strong acid* (0.001 M HCl) and a *concentrated weak acid* (5 M ethanoic acid) are both perfectly ordinary things. You can have concentrated-and-weak, or dilute-and-strong."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a **concentrated weak** acid?",
+      "options": [
+        "0.01 mol/dm³ nitric acid",
+        "8 mol/dm³ sulfuric acid",
+        "6 mol/dm³ methanoic acid",
+        "0.05 mol/dm³ carbonic acid"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nitric acid is strong, and 0.01 mol/dm³ is dilute: this is dilute and strong.",
+        "8 mol/dm³ is concentrated, but sulfuric acid is a strong acid.",
+        null,
+        "Carbonic acid is weak, but 0.05 mol/dm³ is dilute."
+      ],
+      "explain": "Methanoic acid only partly ionises, so it is **weak**; 6 mol/dm³ is a lot of acid per dm³, so it is **concentrated**. Strength and concentration are two separate questions."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Two separate dials",
+      "body": "**Strong/weak** = *how many molecules split into ions*. **Concentrated/dilute** = *how much acid is in each dm³*. Turn one dial and the other stays where it was."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**How you can tell them apart in the lab.** Take equal volumes of 0.1 mol/dm³ HCl and 0.1 mol/dm³ CH₃COOH:\n- The HCl has a **lower pH** (about 1) than the ethanoic acid (about 2.9), because it releases more H⁺ ions.\n- The HCl **conducts electricity better** — more free ions.\n- Magnesium ribbon **fizzes faster** in the HCl.\n- But both need the **same volume of alkali** to neutralise them, because both supply the same total *number* of moles of acid. This last point is the classic distinguishing question."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "HyKNyV0dfTI",
+        "duration": 315,
+        "title": "Strong and weak acids/bases | Acids, bases, and salts | Chemistry | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "HyKNyV0dfTI",
+          "title": "Strong and weak acids/bases | Acids, bases, and salts | Chemistry | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "the difference between an acid that splits into ions completely and one that only partly splits."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video compares strong and weak acids. Equal volumes of 0.1 mol/dm³ **nitric acid** and 0.1 mol/dm³ **methanoic acid** are titrated with the same sodium hydroxide solution. Which needs more alkali?",
+      "options": [
+        "Nitric acid, because it is strong",
+        "Methanoic acid, because it is weak",
+        "Neither: a weak acid cannot be neutralised",
+        "They need the same volume"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Being strong makes nitric acid react faster and gives it a lower pH, but it does not contain more acid.",
+        "A weak acid does not hide extra acid. Equal volumes at equal concentration hold the same number of moles.",
+        "Weak acids are neutralised perfectly well: as the alkali removes H⁺, more acid molecules ionise.",
+        null
+      ],
+      "explain": "Both contain the same number of moles of acid, so both need the **same volume** of alkali. The strong acid has a lower pH, conducts better and fizzes faster with magnesium, but the total amount of acid is equal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **pH scale**, introduced by Sørensen in 1909, runs from 0 to 14 in school work. 'p' stands for *potenz* (power) and 'H' for hydrogen.\n\n`pH = -log₁₀[H⁺]`  where [H⁺] is in mol/dm³\n\n- pH < 7 → acidic\n- pH = 7 → neutral (at 25 °C)\n- pH > 7 → alkaline/basic"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the pH",
+      "instructions": "A sample of rainwater has [H⁺] = 10⁻⁵ mol/dm³. Work out its pH, then put the marker on the scale.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 14,
+        "divisions": 14,
+        "target": 5,
+        "format": "integer",
+        "labelEvery": 1
+      },
+      "explain": "pH = -log₁₀[H⁺] = -log₁₀(10⁻⁵) = **5**. That is below 7, so the rain is acidic. (For a whole power of ten, the pH is just the power without its minus sign.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The scale is **logarithmic**: each whole pH unit is a **ten-fold** change in [H⁺]. A solution of pH 3 has 10³ = **1000 times** more H⁺ ions than a solution of pH 6."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Lemon juice has pH 2 and tomato juice has pH 4. Lemon juice has ___ times more H⁺ ions.",
+      "accepted": [
+        "100",
+        "a hundred",
+        "hundred"
+      ],
+      "explain": "The pH values differ by 2 units, and each unit is a ten-fold change: 10 × 10 = 10² = **100** times."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Worked example 1.* Find the pH of 0.001 mol/dm³ hydrochloric acid.\n- HCl is strong, so it ionises completely: [H⁺] = 0.001 = 1 × 10⁻³ mol/dm³"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "[H⁺] = 1 × 10⁻³ mol/dm³. What's the next step?",
+      "options": [
+        "pH = 14 - 3 = 11",
+        "pH = -log₁₀(10⁻³) = 3",
+        "pH = 10⁻³ = 0.001"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Taking from 14 is for working from OH⁻ ions. Here we have [H⁺] already, so use pH = -log₁₀[H⁺].",
+        null,
+        "0.001 is the concentration itself, not the pH. Take minus the log."
+      ],
+      "reveal": "- pH = -log₁₀(10⁻³) = **3**",
+      "explain": "pH = -log₁₀(10⁻³) = **3**. An acid of 0.001 mol/dm³ that ionises completely has pH 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "*Worked example 2.* A solution has pH 4. Find [H⁺].\n- [H⁺] = 10⁻ᵖᴴ = 10⁻⁴ = **0.0001 mol/dm³**\n\n*Worked example 3.* 10 cm³ of 0.1 mol/dm³ HCl is diluted with water to 100 cm³. Find the new pH.\n- moles of HCl = 0.1 × 10/1000 = 0.001 mol (unchanged by dilution)\n- new concentration = 0.001 ÷ (100/1000) = 0.01 mol/dm³"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "After dilution, [H⁺] = 0.01 mol/dm³ = 10⁻² mol/dm³. What's the next step?",
+      "options": [
+        "pH = -log₁₀(10⁻²) = 2",
+        "pH = -log₁₀(10⁻¹) = 1",
+        "pH = 3 + 10 = 13"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "10⁻¹ would be 0.1 mol/dm³, the concentration *before* dilution. Use the new concentration, 0.01.",
+        "Dilution does not add 10 to the pH, and no acid can reach pH 13 by adding water."
+      ],
+      "reveal": "- pH = -log₁₀(10⁻²) = **2**",
+      "explain": "pH = -log₁₀(10⁻²) = **2**. The acid started at 0.1 mol/dm³ (pH 1), so diluting it ten-fold raised the pH by exactly 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "So diluting an acid ten-fold **raises** its pH by exactly 1 unit — it moves *towards* 7 but can never cross it. Diluting an alkali ten-fold **lowers** its pH by 1 unit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A sodium hydroxide solution of pH 12 is diluted ten-fold with water. What is its new pH?",
+      "options": [
+        "13",
+        "11",
+        "7",
+        "2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Dilution moves pH *towards* 7, never away from it.",
+        null,
+        "One ten-fold dilution moves the pH by just 1 unit, and an alkali can never cross 7 by dilution.",
+        "Water cannot turn an alkali into an acid."
+      ],
+      "explain": "Diluting an alkali ten-fold **lowers** its pH by 1 unit: 12 → **11**. It moves towards 7 but never crosses it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 5,
+      "body": "**Safety note for the lab:** always add **acid to water**, slowly and with stirring. Dilution of concentrated H₂SO₄ is strongly exothermic; adding water to acid causes local boiling and dangerous spattering."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Do what you oughta",
+      "body": "*Do what you oughta, add acid to water.* Pour the acid slowly into the water, stirring, so the heat spreads through lots of water instead of boiling a small splash."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "An **indicator** is a substance whose colour depends on the pH of the solution.\n\n- **Litmus** (from lichens): **red** in acid, **blue** in alkali, purple when neutral. Available as solution or paper.\n- **Methyl orange**: **red** below pH 3.1, **yellow** above pH 4.4, orange in between. It changes in the *acidic* range, so it is used for titrating a **strong acid against a weak base**.\n- **Phenolphthalein**: **colourless** in acid, **pink/magenta** above about pH 8.3. It changes in the *alkaline* range, so it suits a **weak acid against a strong base**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l2/phenolphthalein-ph9.jpg",
+        "width": 960,
+        "height": 859,
+        "alt": "A glass beaker of bright pink liquid, with markings at 20, 40 and 60 ml on its side.",
+        "caption": "Phenolphthalein in a solution of pH 9. Above about pH 8.3 it turns pink.",
+        "credit": {
+          "title": "File:Phenolphthalein-at-pH-9.jpg",
+          "author": "Ben Mills",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phenolphthalein-at-pH-9.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: phenolphthalein has turned this solution bright pink. What does that tell you?",
+      "options": [
+        "The solution is acidic",
+        "The solution is exactly neutral",
+        "The pH is below 3.1",
+        "The pH is above about 8.3, so the solution is alkaline"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Phenolphthalein is colourless in acid.",
+        "In a neutral solution phenolphthalein is colourless.",
+        "Below 3.1 is where *methyl orange* turns red. Phenolphthalein is colourless there.",
+        null
+      ],
+      "explain": "Phenolphthalein turns pink only **above about pH 8.3**, in the alkaline range. That is why it suits a weak acid titrated with a strong base."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Universal indicator**: a mixture giving a continuous colour range — red (pH 1-3), orange/yellow (4-6), green (7), blue (8-11), violet (12-14). Matched against a colour chart; gives an approximate whole-number pH.\n- **pH meter**: an electrode-based instrument giving a precise reading, typically to 0.01 pH units — the only method acceptable for quantitative work."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l2/universal-indicator-paper.jpg",
+        "width": 960,
+        "height": 830,
+        "alt": "A roll of universal indicator paper in a plastic case, with a colour chart around it running from red for pH 1, through orange, yellow and green, to blue and purple for pH 14.",
+        "caption": "A roll of universal indicator paper with its colour chart, from pH 1 to pH 14.",
+        "credit": {
+          "title": "File:Universal indicator paper.jpg",
+          "author": "Bordercolliez",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Universal_indicator_paper.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the colour chart. A drop of soil water turns universal indicator **blue**. What does that tell you?",
+      "options": [
+        "The soil water is strongly acidic",
+        "The soil water is alkaline, roughly pH 8-11",
+        "The soil water is exactly neutral",
+        "Universal indicator cannot test soil"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Strong acids turn universal indicator red.",
+        null,
+        "Neutral (pH 7) is green.",
+        "Any watery sample can be tested; the colour is matched against the chart."
+      ],
+      "explain": "On the universal indicator scale, red is pH 1-3, orange/yellow 4-6, green 7, **blue 8-11** and violet 12-14. Blue means alkaline."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Olfactory indicators** (a CBSE Class 10 favourite) change *smell* rather than colour: onion and vanilla essence lose their characteristic smell in alkaline solution but keep it in acid. They are useful for visually impaired students.\n\n**Exam trap:** phenolphthalein in a *neutral* solution is **colourless**, not pink. Colourless means 'anything at or below about pH 8', not specifically 'acidic'."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "If phenolphthalein stays colourless in a solution, the solution must be acidic.",
+      "answer": false,
+      "why": "Colourless only means the pH is at or below about 8.3. Pure water (pH 7) and a weakly alkaline solution of pH 8 also leave phenolphthalein colourless.",
+      "explain": "This is the exam trap from the card: phenolphthalein in a **neutral** solution is colourless, not pink."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Tooth decay.** Tooth enamel is calcium phosphate, the hardest substance in the body. It begins to be corroded when the pH in the mouth falls below **5.5**. Bacteria in the mouth ferment leftover sugar to acids, dropping the pH. Toothpastes are mildly **basic** so that they neutralise this excess acid — which is exactly why brushing after sweets works."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Soil.** Most crops grow best between pH 6.5 and 7.5. If a farmer's soil is too acidic, **quicklime (CaO)**, **slaked lime (Ca(OH)₂)** or **chalk (CaCO₃)** is spread to raise the pH. If it is too alkaline, organic matter or gypsum is added."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "After eating a box of jalebis, why does brushing your teeth help protect them?",
+      "options": [
+        "Toothpaste is mildly basic, so it neutralises the acid made by mouth bacteria",
+        "Toothpaste is acidic, so it dissolves the sugar",
+        "Brushing raises the mouth's pH to 14",
+        "Toothpaste turns the sugar into calcium phosphate"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "An acidic paste would attack the enamel even more. Enamel is corroded below pH 5.5.",
+        "pH 14 would be dangerously alkaline. The paste only needs to neutralise the excess acid.",
+        "Enamel is calcium phosphate, but toothpaste does not make it from sugar."
+      ],
+      "explain": "Mouth bacteria turn leftover sugar into acids, dropping the pH below **5.5**, where enamel starts to corrode. Mildly **basic** toothpaste neutralises that acid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Acid rain.** Ordinary rain is already slightly acidic (pH ≈ 5.6) because atmospheric CO₂ dissolves to form carbonic acid. Rain is called **acid rain** when SO₂ and NO₂ from burning fossil fuels push the pH **below 5.6**. It corrodes marble and limestone buildings (`CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂`) and, when it drains into rivers, lowers the water pH until fish cannot survive."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Any rain with a pH below 7 counts as acid rain.",
+      "answer": false,
+      "why": "Ordinary rain is already slightly acidic, about pH 5.6, because CO₂ dissolves in it to form carbonic acid. It is called acid rain only when SO₂ and NO₂ push the pH below 5.6.",
+      "explain": "The line for acid rain is **5.6**, not 7."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Your body.** Gastric juice sits near pH 1.2-2, blood is tightly buffered at **7.35-7.45**, and a shift of even 0.4 pH units in blood is life-threatening. This is why living systems use buffers rather than relying on dilution."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these has the **lowest** pH?",
+      "options": [
+        "Blood",
+        "Gastric juice in the stomach",
+        "Pure water at 25 °C",
+        "Toothpaste"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Blood is kept between 7.35 and 7.45, slightly alkaline.",
+        null,
+        "Pure water at 25 °C is neutral, pH 7.",
+        "Toothpaste is mildly basic, above 7."
+      ],
+      "explain": "Gastric juice sits near **pH 1.2-2**, strongly acidic, far below blood (7.35-7.45), water (7) and toothpaste (above 7)."
+    }
+  ]
+}

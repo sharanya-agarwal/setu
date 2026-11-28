@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **circle** is the locus of all points at a fixed distance *r* (the radius) from a fixed point *(h, k)* (the centre). Applying the distance formula and squaring gives the **standard form**:\n\n`(x − h)² + (y − k)² = r²`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which is the equation of the circle with centre **(−1, 4)** and radius **3**?",
+      "options": [
+        "(x − 1)² + (y + 4)² = 9",
+        "(x + 1)² + (y − 4)² = 3",
+        "(x + 1)² + (y − 4)² = 9",
+        "(x − 1)² + (y − 4)² = 9"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Both signs are flipped the wrong way. With h = −1, x − h = x − (−1) = x + 1.",
+        "The right-hand side is r², not r: 3² = 9.",
+        null,
+        "The y part is right, but x − (−1) is x + 1."
+      ],
+      "explain": "(x − h)² + (y − k)² = r² with h = −1, k = 4, r = 3 gives **(x + 1)² + (y − 4)² = 9**. A minus inside the bracket means a positive centre coordinate, and a plus means a negative one."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l4/giant-wheel-kullu.jpg",
+        "width": 960,
+        "height": 539,
+        "alt": "A tall giant wheel with colourful cabins hanging around its rim, at a fair in a green mountain valley.",
+        "caption": "A giant wheel at the Kullu Dussehra fair in Himachal Pradesh: every cabin stays the same distance from the centre as it turns.",
+        "credit": {
+          "title": "File:Giant wheel at Kullu Dussehra fair, Himachal Pradesh 03.jpg",
+          "author": "Gannu03",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_wheel_at_Kullu_Dussehra_fair,_Himachal_Pradesh_03.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. Put the wheel's centre at **(0, 10)** and give it radius **8** (in metres). Which point is on the rim?",
+      "options": [
+        "(8, 18)",
+        "(0, 8)",
+        "(10, 8)",
+        "(0, 18)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Check it: (8 − 0)² + (18 − 10)² = 64 + 64 = 128, not 64. That point is outside the rim.",
+        "(0, 8) is only 2 m below the centre. The rim is 8 m away.",
+        "(10 − 0)² + (8 − 10)² = 100 + 4 = 104, not 64. Too far out.",
+        null
+      ],
+      "explain": "The rim is x² + (y − 10)² = 64. For (0, 18): 0 + 8² = 64, so it is on the rim: the very top cabin, 8 m above the centre."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "thDrJvWNI8M",
+        "duration": 313,
+        "title": "Graphing a circle from its standard equation | Mathematics II | High School Math | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "thDrJvWNI8M",
+          "title": "Graphing a circle from its standard equation | Mathematics II | High School Math | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how to read the centre and the radius straight off (x − h)² + (y − k)² = r², and how to draw the circle from them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "As in the video, read the circle straight from its equation: **(x − 5)² + (y + 1)² = 16**. What are its centre and radius?",
+      "options": [
+        "Centre (5, −1), radius 16",
+        "Centre (−5, 1), radius 4",
+        "Centre (5, −1), radius 4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "16 is r². The radius is √16.",
+        "The signs flip: x − 5 means h = 5, and y + 1 means k = −1.",
+        null
+      ],
+      "explain": "x − 5 gives h = **5**, y + 1 = y − (−1) gives k = **−1**, and r² = 16 gives r = **4**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Expanding and relabelling produces the **general form**:\n\n`x² + y² + 2gx + 2fy + c = 0`\n\nComparing the two shows that the centre is *(−g, −f)* and the radius is\n\n`r = √(g² + f² − c)`"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "The circle x² + y² + 4x − 6y − 3 = 0 has radius r = ___",
+      "accepted": [
+        "4"
+      ],
+      "explain": "2g = 4 so g = 2; 2f = −6 so f = −3; c = −3. r = √(g² + f² − c) = √(4 + 9 + 3) = √16 = **4**, and the centre is (−g, −f) = (−2, 3)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The equation represents a *real* circle only when *g² + f² − c > 0*. Note that in the general form the coefficients of *x²* and *y²* are equal and there is no *xy* term — a quick way to recognise a circle."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "x² + 2y² − 4x + 1 = 0 is the equation of a circle.",
+      "answer": false,
+      "why": "The x² term has coefficient 1 but the y² term has coefficient 2. A circle needs equal coefficients of x² and y² (and no xy term).",
+      "explain": "Look at the squared terms first: if their coefficients differ, it is not a circle."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Halve and flip",
+      "body": "To find the centre from x² + y² + 2gx + 2fy + c = 0, **halve** the x and y coefficients, then **flip** their signs. x² + y² − 8x + 2y + … has centre (4, −1)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Find the centre and radius of x² + y² − 6x + 4y − 12 = 0.*\n\nGroup and complete the square:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "x² + y² − 6x + 4y − 12 = 0. What's the next step?",
+      "options": [
+        "Put the x-terms together and the y-terms together, and move the 12 to the right",
+        "Divide every term by 12",
+        "Factor x² − 6x as x(x − 6) and stop"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That gives fractions and does not reveal a centre. Group the terms to complete the square.",
+        "Factorising does not make a perfect square. We need (x − something)² to read off the centre."
+      ],
+      "reveal": "- `(x² − 6x) + (y² + 4y) = 12`",
+      "explain": "Grouping the x-terms and the y-terms sets up completing the square, and −12 becomes +12 on the right."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "(x² − 6x) + (y² + 4y) = 12. What's the next step?",
+      "options": [
+        "Add 36 and 16 to both sides",
+        "Add 9 and 4 to the left side only",
+        "Add 9 and 4 to both sides"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "36 and 16 are the squares of 6 and 4. Completing the square adds the square of half the coefficient: 3² and 2².",
+        "Whatever you add to one side must be added to the other, or the equation changes.",
+        null
+      ],
+      "reveal": "- `(x² − 6x + 9) + (y² + 4y + 4) = 12 + 9 + 4`",
+      "explain": "Half of −6 is −3, and (−3)² = 9; half of 4 is 2, and 2² = 4. Add both to **both** sides."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "(x² − 6x + 9) + (y² + 4y + 4) = 25. What's the next step?",
+      "options": [
+        "(x + 3)² + (y − 2)² = 25",
+        "(x − 3)² + (y + 2)² = 25",
+        "(x − 3)² + (y + 2)² = 12"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "x² − 6x + 9 is (x − 3)², not (x + 3)²: expanding (x + 3)² gives + 6x.",
+        null,
+        "The right-hand side is now 12 + 9 + 4 = 25."
+      ],
+      "reveal": "- `(x − 3)² + (y + 2)² = 25`",
+      "explain": "x² − 6x + 9 = (x − 3)² and y² + 4y + 4 = (y + 2)², with 25 on the right."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "So the **centre is (3, −2)** and the **radius is √25 = 5**. Cross-check with the shortcut: *2g = −6 → g = −3*, *2f = 4 → f = 2*, so centre *(−g, −f) = (3, −2)* and *r = √(9 + 4 + 12) = √25 = 5*. ✓"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Find the centre and radius of **x² + y² + 10x − 4y + 4 = 0**.",
+      "options": [
+        "Centre (5, −2), radius 5",
+        "Centre (−5, 2), radius 5",
+        "Centre (−5, 2), radius √33"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Flip the signs: g = 5 and f = −2, so the centre is (−g, −f).",
+        null,
+        "That adds c instead of subtracting it: r = √(g² + f² − c) = √(25 + 4 − 4)."
+      ],
+      "explain": "g = 5, f = −2, c = 4. Centre (−g, −f) = **(−5, 2)**; r = √(25 + 4 − 4) = √25 = **5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "GPS positioning is circle geometry in disguise. Each satellite tells your receiver 'you are somewhere on a sphere of radius r around me'; intersecting three such spheres pins your location — this is **trilateration**, and its 2-D version is intersecting circles."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l4/trilateration-circles.png",
+        "width": 700,
+        "height": 700,
+        "alt": "A coordinate grid with three circles centred at C1, C2 and C3. Dotted radii r1, r2 and r3 run from each centre to a single point P, the one place where all three circles meet.",
+        "caption": "Trilateration: each circle is every place at one known distance from a station; only P lies on all three.",
+        "credit": {
+          "title": "File:Trilateration with Three Circles.png",
+          "author": "Serge Helfrich",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trilateration_with_Three_Circles.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. Why does trilateration use **three** circles and not just two?",
+      "options": [
+        "Two circles usually cross at two points, so a third circle is needed to pick one of them",
+        "Two circles never cross at all",
+        "Each circle can only give the x-coordinate or the y-coordinate"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Two circles whose edges reach each other do cross, usually in two places. That is the problem.",
+        "A circle gives a whole set of possible points, each with an x and a y. The question is which point."
+      ],
+      "explain": "Each distance puts you somewhere on a circle. Two circles usually meet in **two** points, and the third circle passes through only one of them, which fixes the location P."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Radar and sonar draw range circles the same way. Earthquake seismologists locate an epicentre by intersecting circles of estimated distance from three stations. Even a Ferris wheel's cabin height as it turns is read off the standard-form equation of the wheel's rim."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A seismograph station is at (0, 0) on a map grid in km. The earthquake was at (5, 12). The circle the station draws has radius ___ km.",
+      "accepted": [
+        "13"
+      ],
+      "explain": "The radius is the distance from the station to the epicentre: √(5² + 12²) = √169 = **13 km**. So (5, 12) lies on x² + y² = 169."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "If *(x₁, y₁)* and *(x₂, y₂)* are the **endpoints of a diameter**, the circle is\n\n`(x − x₁)(x − x₂) + (y − y₁)(y − y₂) = 0`\n\nbecause any point on the circle sees the diameter at a right angle (Thales' theorem)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A diameter of a circle runs from **(1, 2)** to **(5, 2)**. Which equation is the circle?",
+      "options": [
+        "(x − 1)(x − 5) + (y − 2)(y − 2) = 0",
+        "(x + 1)(x + 5) + (y + 2)(y + 2) = 0",
+        "(x − 1)(y − 2) + (x − 5)(y − 2) = 0"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The signs are wrong: the endpoints go in as (x − x₁) and (x − x₂).",
+        "That mixes x and y in the same product. Pair x with x: (x − x₁)(x − x₂), then (y − y₁)(y − y₂)."
+      ],
+      "explain": "(x − x₁)(x − x₂) + (y − y₁)(y − y₂) = 0 with (1, 2) and (5, 2). Check: the centre is the midpoint (3, 2) and the radius is 2; expanding gives (x − 3)² + (y − 2)² = 4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "To test a point *P* against a circle, compute the distance from *P* to the centre and compare with *r*: **less than r → inside, equal → on, greater → outside**. Equivalently, substitute *P* into *x² + y² + 2gx + 2fy + c*; a positive result means outside, zero means on, negative means inside."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Inside, on or outside?",
+      "instructions": "The circle is x² + y² = 25 (centre (0, 0), radius 5). Work out x² + y² for each point and sort it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "in",
+            "label": "Inside"
+          },
+          {
+            "id": "on",
+            "label": "On the circle"
+          },
+          {
+            "id": "out",
+            "label": "Outside"
+          }
+        ],
+        "items": [
+          {
+            "text": "(1, 2)",
+            "group": "in"
+          },
+          {
+            "text": "(−4, 2)",
+            "group": "in"
+          },
+          {
+            "text": "(3, 4)",
+            "group": "on"
+          },
+          {
+            "text": "(0, −5)",
+            "group": "on"
+          },
+          {
+            "text": "(−3, −4)",
+            "group": "on"
+          },
+          {
+            "text": "(4, 4)",
+            "group": "out"
+          },
+          {
+            "text": "(6, 0)",
+            "group": "out"
+          }
+        ]
+      },
+      "explain": "Compare x² + y² with r² = 25. **Inside**: 1 + 4 = 5 and 16 + 4 = 20. **On**: 9 + 16, 0 + 25 and 9 + 16 are all 25. **Outside**: 16 + 16 = 32 and 36 + 0 = 36."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Plug in, read the sign",
+      "body": "No square roots needed: substitute the point into x² + y² + 2gx + 2fy + c. **Negative**: inside. **Zero**: on. **Positive**: outside."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The point (2, −1) lies inside the circle x² + y² − 6x + 4y − 12 = 0.",
+      "answer": true,
+      "why": "4 + 1 − 12 − 4 − 12 = −23. A negative result means the point is inside.",
+      "explain": "Substitute the point: 2² + (−1)² − 6·2 + 4·(−1) − 12 = −23, which is negative, so it is inside."
+    }
+  ]
+}

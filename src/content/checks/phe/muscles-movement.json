@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Movement comes from **skeletal muscles** pulling on bones. The ones you will name most often are the **biceps** and **triceps** (upper arm), the **deltoids** (shoulders), the **pectorals** (chest), the **abdominals** (front of the trunk), the **quadriceps** and **hamstrings** (front and back of the thigh), the **gluteals** (hip), and the **gastrocnemius** (calf)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "After a morning of lunges in PE, Riya's legs ache at the **back of the thigh**. Which muscle group has she been working?",
+      "options": [
+        "Quadriceps",
+        "Gastrocnemius",
+        "Hamstrings",
+        "Deltoids"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The quadriceps are at the **front** of the thigh. Riya's ache is at the back.",
+        "The gastrocnemius is the calf, below the knee. The ache is higher up, on the thigh.",
+        null,
+        "The deltoids are the shoulders, nowhere near the thigh."
+      ],
+      "explain": "The **hamstrings** run down the back of the thigh, and the quadriceps run down the front. Lunges work both, so it is normal for either to ache the next day."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Count the heads",
+      "body": "The names count the muscle's parts. **Bi**ceps has **two** heads, like a **bi**cycle has two wheels. **Tri**ceps has **three**, like a **tri**angle. **Quad**riceps has **four**, like a **quad** bike."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Muscles attach to bone by tough cords called **tendons**. When a muscle contracts it shortens and *pulls* the bone it is attached to — a muscle can never push."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/muscles-movement/biceps-arm.png",
+        "width": 444,
+        "height": 557,
+        "alt": "A line drawing of a bent arm with the skin taken away. The biceps runs along the front of the upper arm and its end is fixed to a forearm bone just below the elbow. The triceps runs along the back of the upper arm.",
+        "caption": "The biceps on the front of the upper arm and the triceps on the back. The ends of each muscle are fixed to bones.",
+        "credit": {
+          "title": "File:Biceps (PSF).png",
+          "author": "Pearson Scott Foresman",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biceps_(PSF).png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the lower end of the biceps is fixed by a tendon to a forearm bone, just below the elbow. What happens when the biceps contracts?",
+      "options": [
+        "It gets longer and pushes the forearm down",
+        "It shortens and pulls the forearm up towards the shoulder",
+        "It pushes the upper-arm bone away from the elbow",
+        "It stays the same length and just gets harder"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Contracting means shortening, not getting longer, and a muscle can never push.",
+        null,
+        "A muscle can never push. It can only shorten and pull on the bone it is fixed to.",
+        "A contracting muscle shortens. That shortening is what moves the bone."
+      ],
+      "explain": "A contracting muscle **shortens**, so the biceps pulls on its tendon and drags the forearm up. That bends the arm at the elbow."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When you push a door open, the muscles in your arm push your arm bones forward.",
+      "answer": false,
+      "why": "Muscles can only pull. Your **hand** pushes the door, but inside your arm the triceps is shortening and *pulling* the forearm straight.",
+      "explain": "Even a pushing movement is made by muscles pulling. A muscle can only shorten and pull the bone it is attached to."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Muscles can only pull. Once your biceps has bent your arm, what straightens it again? Guess before you read.",
+      "options": [
+        "The biceps pushes the forearm back down",
+        "A different muscle, on the other side of the arm, pulls it straight",
+        "Nothing: the arm stays bent until you rest"
+      ],
+      "answer": 1,
+      "reveal": "A second muscle on the **opposite side** pulls the other way. For the elbow, that is the triceps on the back of the upper arm.",
+      "explain": "One muscle can only move a joint one way. To move it back, you need a partner muscle pulling in the opposite direction. The next card names these pairs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Because muscles can only pull, they are arranged in **antagonistic pairs** that pull in opposite directions. In any movement, the muscle doing the work is the **agonist** (or prime mover) and the one relaxing is the **antagonist**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "During a squat jump, the **quadriceps** (front of the thigh) contracts to straighten the knee. What are the **hamstrings** (back of the thigh) doing?",
+      "options": [
+        "Contracting as the agonist too",
+        "Pushing the knee straight",
+        "Relaxing as the antagonist",
+        "Nothing, because they are not attached to the knee"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "If both muscles of the pair pulled hard at once, they would fight each other and the knee would hardly move.",
+        "Muscles never push. The quadriceps pulls the knee straight.",
+        null,
+        "The hamstrings cross the back of the knee. They are the quadriceps' partner, pulling the other way."
+      ],
+      "explain": "The quadriceps is doing the work, so it is the **agonist**. The hamstrings, on the opposite side of the thigh, **relax** to let the knee straighten: they are the **antagonist**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "When you bend your elbow, the **biceps** is the agonist and the **triceps** is the antagonist. To straighten the arm again the roles swap: the triceps pulls while the biceps relaxes."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Agonist acts, antagonist allows",
+      "body": "**Ag**onist **ac**ts: it is the muscle shortening and doing the work. **Ant**agonist **all**ows: it relaxes and lets the movement happen. To find the agonist, ask *which muscle is getting shorter right now?*"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "VVL-8zr2hk4",
+        "title": "How your muscular system works - Emma Bryce",
+        "channel": "TED-Ed",
+        "duration": 285,
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "VVL-8zr2hk4",
+          "title": "How your muscular system works - Emma Bryce",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how many muscles a single step needs, how skeletal muscles are fixed to bones, and how muscles work together to move you."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video says about **200 muscles** work together in a single step. Each muscle can only pull. So how can your knee both bend and straighten as you walk?",
+      "options": [
+        "Each leg muscle pulls one way and then pushes the other way",
+        "Muscles on opposite sides of the knee take turns to pull",
+        "The knee bends with muscles but straightens by itself",
+        "All 200 muscles pull at exactly the same moment"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A muscle can never push. Moving back the other way needs a second muscle pulling.",
+        null,
+        "Straightening the knee is work too. The quadriceps pulls to straighten it.",
+        "If every muscle pulled at once, opposite muscles would cancel out and nothing would move smoothly."
+      ],
+      "explain": "Muscles work in **antagonistic pairs**: the hamstrings pull to bend the knee while the quadriceps relax, then the quadriceps pull to straighten it while the hamstrings relax."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Picture lifting a schoolbag towards your shoulder."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Aarav lifts his heavy schoolbag from the floor up towards his shoulder. What happens at his elbow?",
+      "options": [
+        "The triceps contracts and the biceps relaxes",
+        "The biceps contracts and the triceps relaxes",
+        "Both muscles contract as hard as they can"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That straightens the arm. Lifting the bag up to the shoulder bends the elbow.",
+        null,
+        "Both pulling hard would lock the elbow in place. One muscle pulls while its partner relaxes."
+      ],
+      "reveal": "The **biceps contracts** (shortens) to bend the elbow, while the **triceps relaxes** to allow it.",
+      "explain": "Bending the elbow is the biceps' job, so the biceps is the agonist and the triceps is the antagonist."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now Aarav lowers the bag back towards the floor and his arm straightens. What's the next step?",
+      "options": [
+        "The biceps contracts again, harder this time",
+        "Both muscles relax completely",
+        "The roles swap: the triceps contracts and the biceps relaxes"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The biceps bends the elbow. Straightening it needs the muscle on the other side.",
+        "If both relaxed, nothing would be controlling the arm at all.",
+        null
+      ],
+      "reveal": "Lower the bag and it reverses — the triceps contracts, the biceps relaxes.",
+      "explain": "Straightening the arm swaps the roles: now the **triceps** is the agonist and the **biceps** is the antagonist."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "This is why you cannot train just one side of a joint and expect smooth movement: healthy joints need *both* muscles of the pair working well."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Kabir trains his biceps with curls every day but never trains his triceps. That is fine, because only the biceps does real work at the elbow.",
+      "answer": false,
+      "why": "The triceps does the work every time the arm straightens. A strong biceps with a weak triceps makes the pair unbalanced, so the elbow moves less smoothly.",
+      "explain": "Both muscles of an antagonistic pair take turns as the agonist, so a healthy joint needs **both** of them trained."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **joint** is where two bones meet. The freely-moving ones are **synovial joints**. A **hinge joint** (elbow, knee) bends and straightens in one direction, like a door hinge. A **ball-and-socket joint** (shoulder, hip) lets the limb move in almost every direction and rotate."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/muscles-movement/synovial-joints.jpg",
+        "width": 960,
+        "height": 1144,
+        "alt": "A human skeleton with six joints picked out and drawn as simple shapes. The hinge joint at the elbow is a cylinder in a curved groove with one curved arrow. The ball-and-socket joint at the hip is a round ball in a cup, with arrows going round in several directions. Pivot, saddle, condyloid and plane joints are also shown.",
+        "caption": "Six kinds of synovial joint. Compare (b), the hinge joint at the elbow, with (f), the ball-and-socket joint at the hip.",
+        "credit": {
+          "title": "File:909 Types of Synovial Joints.jpg",
+          "author": "OpenStax College",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the hinge joint (b) has **one** curved arrow, and the ball-and-socket joint (f) has arrows going **several** ways. Which movement can your hip do that your elbow cannot?",
+      "options": [
+        "Bend",
+        "Straighten",
+        "Rotate, swinging the limb round in a circle",
+        "Hold still"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The elbow bends too: that is what a hinge joint does.",
+        "The elbow straightens too: a hinge bends and straightens.",
+        null,
+        "Every joint can hold still. The question is about which movement only one of them allows."
+      ],
+      "explain": "A hinge joint only bends and straightens in **one direction**. A ball-and-socket joint moves in almost every direction and can **rotate**, so the hip can swing the leg round in a circle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The joint type sets the *range of movement* available — which is why you can circle your arm at the shoulder but only bend your knee back and forth."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Hinge or ball-and-socket?",
+      "instructions": "Each movement comes from one main joint. Tap each one into the type of joint that makes it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "hinge",
+            "label": "Hinge joint (one direction)"
+          },
+          {
+            "id": "ball",
+            "label": "Ball-and-socket joint (many directions)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Bending your knee to kick a football",
+            "group": "hinge"
+          },
+          {
+            "text": "A cricket bowler's arm whirling over at the shoulder",
+            "group": "ball"
+          },
+          {
+            "text": "Bending your elbows to lower into a push-up",
+            "group": "hinge"
+          },
+          {
+            "text": "Swinging your leg out sideways at the hip in kabaddi",
+            "group": "ball"
+          },
+          {
+            "text": "Circling your arms at the shoulders to warm up",
+            "group": "ball"
+          },
+          {
+            "text": "Straightening your knee as you stand up from a squat",
+            "group": "hinge"
+          }
+        ]
+      },
+      "explain": "Knee and elbow movements only go back and forth, so they come from **hinge joints**. Whirling, circling and swinging out to the side need movement in many directions, so they come from the **ball-and-socket** joints at the shoulder and hip."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Don't twist a hinge",
+      "body": "A knee is a hinge, not a ball-and-socket. If your foot stays planted while your body turns, the knee gets twisted in a direction it was never built to move. In games, pivot on the ball of your foot so the turn happens at the hip."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Every time you move, your body works as a **lever**: the **bones** are the rigid bars, the **joint** is the pivot (called the **fulcrum**), and the **muscle** provides the effort (the force)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Think of a biceps curl as a lever. Which part is the **fulcrum**?",
+      "options": [
+        "The biceps",
+        "The dumbbell",
+        "The forearm bones",
+        "The elbow joint"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The biceps provides the effort, the force that moves the lever.",
+        "The dumbbell is the weight being lifted, not the pivot.",
+        "The forearm bones are the rigid bar that gets turned, not the pivot.",
+        null
+      ],
+      "explain": "The fulcrum is the pivot, and in the body the pivot is always a **joint**. In a curl the forearm turns about the **elbow**, the biceps provides the effort and the forearm bones are the bar."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Rising onto your toes for a calf raise is a clear example — the ball of the foot acts as the pivot while the calf muscle supplies the effort. Understanding levers helps coaches see *why* one technique is more powerful or efficient than another."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Label the calf-raise lever",
+      "instructions": "This drawing shows a foot rising onto its toes. Put each label on the numbered marker where it belongs.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 260\"><line class=\"line\" x1=\"30\" y1=\"230\" x2=\"500\" y2=\"230\"/><rect class=\"frame\" x=\"170\" y=\"20\" width=\"40\" height=\"160\" rx=\"10\"/><ellipse class=\"a3\" cx=\"150\" cy=\"85\" rx=\"20\" ry=\"48\"/><path class=\"line\" d=\"M 150 133 L 108 172\" stroke-width=\"4\"/><polygon class=\"a1\" points=\"100,166 400,202 400,220 100,188\"/><polygon class=\"a2\" points=\"400,214 384,230 416,230\"/><path class=\"line\" d=\"M 80 210 L 80 132\" stroke-width=\"4\"/><polygon class=\"ink\" points=\"80,118 70,136 90,136\"/><path class=\"line\" d=\"M 245 38 L 245 166\" stroke-width=\"4\"/><polygon class=\"ink\" points=\"245,182 235,164 255,164\"/></svg>",
+          "alt": "A side-on lever drawing of a foot on tiptoe. A long bar for the foot slopes down from the heel on the left to the ball of the foot on the right, where it rests on a triangle on the ground. The shin stands up from the ankle, with the calf muscle on its back joined to the heel by a tendon. Marker 1 is on an upward arrow under the heel, marker 2 on a downward arrow pressing on the ankle, marker 3 on the foot bar and marker 4 on the triangle.",
+          "caption": "A calf raise drawn as a lever."
+        },
+        "hotspots": [
+          {
+            "x": 15.4,
+            "y": 44,
+            "label": "Effort: calf muscle pulling the heel up"
+          },
+          {
+            "x": 47.1,
+            "y": 12,
+            "label": "Load: body weight pressing down"
+          },
+          {
+            "x": 57.7,
+            "y": 75,
+            "label": "Lever: the foot bones"
+          },
+          {
+            "x": 76.9,
+            "y": 94,
+            "label": "Fulcrum: the ball of the foot"
+          }
+        ],
+        "distractors": [
+          "Fulcrum: the heel"
+        ]
+      },
+      "explain": "The **ball of the foot** stays on the ground and acts as the pivot, the **fulcrum**. The **calf muscle** pulls the heel up through its tendon: that is the **effort**. The **foot bones** are the rigid bar, and your **body weight** pressing down through the ankle is the load being lifted. The heel can't be the fulcrum, because it is the part that rises."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Priya kicks a football and her knee straightens. Which muscle is the **antagonist**, and what type of joint is the knee?",
+      "options": [
+        "Hamstrings; hinge joint",
+        "Quadriceps; hinge joint",
+        "Hamstrings; ball-and-socket joint",
+        "Gastrocnemius; ball-and-socket joint"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The quadriceps pulls the knee straight, so it is the agonist, the one doing the work.",
+        "The hamstrings are right, but the knee only bends and straightens: that makes it a hinge.",
+        "The calf muscle is below the knee and doesn't straighten it, and the knee is a hinge joint."
+      ],
+      "explain": "The **quadriceps** on the front of the thigh contracts to straighten the knee, so the **hamstrings** on the back relax as the **antagonist**. The knee bends and straightens in one direction only: it is a **hinge joint**."
+    }
+  ]
+}

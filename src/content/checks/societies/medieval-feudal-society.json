@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Medieval society was organised like a pyramid. At the very top sat the **monarch** (king or queen), who claimed ownership of all the land. Below came the great nobles or *barons*, then the *knights* who fought for them, and finally, forming the broad base, the *peasants* and **serfs** who worked the land."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Build the pyramid",
+      "instructions": "Tap each label onto the layer of the feudal pyramid where it belongs, from the top to the broad base.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><polygon class=\"a1\" points=\"200,20 240,85 160,85\"/><polygon class=\"a2\" points=\"160,85 240,85 280,150 120,150\"/><polygon class=\"a3\" points=\"120,150 280,150 320,215 80,215\"/><polygon class=\"a4\" points=\"80,215 320,215 360,280 40,280\"/><path class=\"line\" d=\"M 200 20 L 360 280 L 40 280 Z\"/></svg>",
+          "alt": "A pyramid cut into four layers: a small point at the top, two middle layers, and the widest layer at the bottom. Each layer has a numbered marker.",
+          "caption": "The feudal pyramid: one ruler at the top, the most people at the base."
+        },
+        "hotspots": [
+          {
+            "x": 50,
+            "y": 21,
+            "label": "Monarch"
+          },
+          {
+            "x": 50,
+            "y": 39,
+            "label": "Barons"
+          },
+          {
+            "x": 50,
+            "y": 61,
+            "label": "Knights"
+          },
+          {
+            "x": 50,
+            "y": 83,
+            "label": "Peasants and serfs"
+          }
+        ],
+        "distractors": [
+          "Merchants"
+        ]
+      },
+      "explain": "The **monarch** sits alone at the point, the great nobles or **barons** come next, then the **knights** who fought for them, and the **peasants and serfs** form the broad base. Merchants are not one of the four layers in this pyramid."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "My Brother Kicks Pebbles",
+      "body": "Read the pyramid from the point down: **M**y **B**rother **K**icks **P**ebbles = **M**onarch, **B**arons, **K**nights, **P**easants. The layers get wider as you go down, because each layer had more people in it than the one above."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The pyramid is narrow at the top and broad at the base. Which group had the **most people** in it?",
+      "options": [
+        "The knights",
+        "The monarch",
+        "The barons",
+        "The peasants and serfs"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Knights were a fighting group, but there were far fewer of them than the people who farmed. Look at which layer is widest.",
+        "There was just one monarch at a time: the single point at the very top.",
+        "The great nobles were powerful but few. Power and numbers go in opposite directions in this pyramid.",
+        null
+      ],
+      "explain": "The broad base is the **peasants and serfs**: by far the most people, with the least power. The higher the layer, the fewer people and the more power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Power and land flowed *downwards* from the monarch, while service and loyalty flowed *upwards* in return."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In the feudal pyramid, the monarch gave loyalty downwards to the peasants, and the peasants gave land upwards to the monarch.",
+      "answer": false,
+      "why": "It is the other way round: land and power flowed **down** from the monarch, while service and loyalty flowed **up** towards the monarch.",
+      "explain": "Picture two arrows on the pyramid: land and power pointing down, service and loyalty pointing up."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The glue of **feudalism** was an exchange. The monarch granted a **fief** (an estate of land) to a baron. In return, the baron swore **homage** — a public oath of loyalty — and promised *military service*, such as supplying knights in wartime."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Sir Roger kneels in front of everyone in the great hall and swears out loud to be loyal to Baron Hugh. What is this public oath called?",
+      "options": [
+        "A fief",
+        "Homage",
+        "Military service",
+        "A pyramid"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A fief is the **land** that is granted, not the oath that is sworn.",
+        null,
+        "Military service is what Sir Roger promises to **do** later, such as fighting in wartime. The oath itself has its own name.",
+        "The pyramid is the shape of the whole society, not something one person swears."
+      ],
+      "explain": "A public oath of loyalty is **homage**. The fief is the land, and military service is the fighting the oath promises."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A baron who received land from the monarch was that monarch's **vassal**. The same baron could grant land to knights below him, making him *their* lord. So one person could be both a vassal and a lord at once."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/medieval-feudal-society/homage-fouquet.jpg",
+        "width": 624,
+        "height": 403,
+        "alt": "A painted page from a medieval French chronicle. A young king with a crown, in a red and gold robe, kneels and places his hands between the hands of a standing crowned king in a blue robe covered in gold lilies. Lords watch on both sides.",
+        "caption": "In 1329 King Edward III of England (kneeling) did homage to King Philip VI of France (standing) for lands Edward held in France. Painted in a medieval French chronicle, the Grandes Chroniques de France.",
+        "credit": {
+          "title": "File:Edward III Plantagenet of England pays homage for Aquitaine to French King Philip VI Valois by Jean Fouquet, Grandes Chroniques de France (24532794988).jpg",
+          "author": "Levan Ramishvili from Tbilisi, Georgia",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_III_Plantagenet_of_England_pays_homage_for_Aquitaine_to_French_King_Philip_VI_Valois_by_Jean_Fouquet%2C_Grandes_Chroniques_de_France_(24532794988).jpg"
+        }
+      },
+      "say": "Here is a real homage ceremony, painted in a medieval chronicle. Even a king could kneel and do homage."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: King Edward III kneels and does homage to King Philip VI for land Edward held in France. For that land, what does this make Edward?",
+      "options": [
+        "Philip's vassal",
+        "Philip's lord",
+        "A serf",
+        "A fief"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The lord is the one who grants the land and receives the oath. Here Philip is standing and receiving it.",
+        "A serf worked a lord's fields and could not leave the manor. Edward was a king who held land from another king.",
+        "A fief is the land itself, not the person who holds it."
+      ],
+      "explain": "Whoever holds land from someone and swears loyalty for it is that person's **vassal**. Edward was a king in England, but for his French lands he was **Philip's vassal**: one person can be a lord in one place and a vassal in another."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Field, promise, person",
+      "body": "Three words, three different things. **Fief** sounds like *field*: it is the land. **Homage** is the *promise*: the public oath. **Vassal** is the *person* who receives the land and makes the promise."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Baron Hugh holds his land from the king and gives some of it to Sir Roger. So Baron Hugh is a vassal and a lord at the same time.",
+      "answer": true,
+      "why": "Hugh is the **king's vassal** (he received land from the king) and **Sir Roger's lord** (he granted land to Roger).",
+      "explain": "Look up the chain and Hugh is a vassal; look down it and he is a lord. Most people in the middle of the pyramid were both."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "p3pYuY4buIk",
+        "duration": 620,
+        "title": "Feudal system during the Middle Ages | World History | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "p3pYuY4buIk",
+          "title": "Feudal system during the Middle Ages | World History | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how lords and vassals were linked, the titles nobles held (dukes, earls, counts, barons), and what homage and fealty mean."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, a vassal does homage and swears loyalty (fealty) to a lord. What does the vassal get from the lord in return?",
+      "options": [
+        "A vote for the next king",
+        "Wages paid in gold every week",
+        "Nothing: the oath is a free gift",
+        "A fief: land to hold"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "There were no elections in this system. Kings usually inherited the crown.",
+        "Feudal ties ran on land, not weekly wages: land was the main source of wealth.",
+        "Feudalism was an exchange. The oath was sworn in return for something valuable.",
+        null
+      ],
+      "explain": "The vassal swears loyalty and service; the lord grants a **fief**, an estate of land. Land in return for loyalty is the glue that held feudalism together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A baron might spend his day managing estates, holding court and training for war, living in a stone manor or castle. A **serf** on the same land rose at dawn to plough the lord's fields, owed a share of his own crops as rent, and could not leave the manor without permission."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/medieval-feudal-society/tres-riches-heures-march.jpg",
+        "width": 500,
+        "height": 807,
+        "alt": "A painted calendar page from a medieval prayer book. A large castle with towers stands on a hill. Below it, a man in a blue tunic steers a plough pulled by two oxen, while other workers prune vines in walled fields.",
+        "caption": "March, from a French prayer book painted in the early 1400s: the lord's castle on the hill, and peasants working the fields below it.",
+        "credit": {
+          "title": "File:Les Très Riches Heures du duc de Berry mars.jpg",
+          "author": "Limbourg brothers / Barthélemy d'Eyck",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg"
+        }
+      },
+      "say": "This page was painted about six hundred years ago. Look at who lives in the castle, and who works in the fields."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: in front of the castle, a man ploughs a field with two oxen. Which group most likely did this work every day?",
+      "options": [
+        "The barons",
+        "The peasants and serfs",
+        "The monarch's advisers",
+        "The knights"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Barons lived in the castle and managed estates; they did not plough fields themselves.",
+        null,
+        "Advisers served at the royal court, far from the plough.",
+        "Knights trained for war and fought for their lords. Farming was done by the people at the base of the pyramid."
+      ],
+      "explain": "Ploughing the lord's fields from dawn was the work of **peasants and serfs**. In the painting the castle and the ploughed fields sit side by side: two very different lives on the same land."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A serf who heard of better land in the next valley could pack up and move there whenever he liked.",
+      "answer": false,
+      "why": "A serf **could not leave the manor without permission** from the lord. He was tied to the lord's land.",
+      "explain": "This lack of freedom is what made serfs different from free people: they owed labour and a share of their crops, and they stayed where they were."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Same society, utterly different lives — a vivid reminder of how unequal the feudal world was."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Life as a serf was hard and unfair. What do you think kept most peasants working for their lord for hundreds of years?",
+      "options": [
+        "The lord paid them very high wages",
+        "The lord gave them protection and land to grow food",
+        "They had voted for the lord in an election",
+        "They had nothing to fear, so they did not mind"
+      ],
+      "answer": 1,
+      "reveal": "It was a bargain: their labour in return for the lord's **protection** and a plot of **land** to grow food. In a dangerous world, that mattered a lot.",
+      "explain": "The next cards explain why protection was worth so much in the Middle Ages."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "It is easy to ask why peasants tolerated such a hard, unequal system. The answer lies in *exchange*: in return for their labour, a lord offered **protection** from raiders and bandits, plus land on which to grow food."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "In a violent age with no police or standing army, that security mattered enormously. This protection-for-labour bargain helped keep the system stable for centuries."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Imagine a kingdom where a strong royal army and police keep every road safe from raiders. What would most likely happen to the peasants' bargain with their lord?",
+      "options": [
+        "It would matter more, because peasants would need even more protection",
+        "Nothing would change at all",
+        "It would matter less, because peasants would need the lord's protection less",
+        "The peasants would become barons"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "If the army and police already keep people safe, the lord's protection is less needed, not more.",
+        "Protection was the peasants' half of the bargain. Take away the danger and that half is worth less.",
+        null,
+        "Safer roads don't give anyone land or a title. Think about what the peasants got from the lord."
+      ],
+      "explain": "The bargain worked because there was **no police or standing army**. If someone else kept people safe, the lord's protection would be worth less, and the hard bargain would be harder to accept."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Do not just memorise the layers — understand the *links between them*. Each level owed something to the level above (service and loyalty) and provided something to the level below (land and protection). If you can explain those two-way obligations, you understand feudalism far better than someone who has only learnt the order."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Up or down the chain?",
+      "instructions": "Tap each thing into the right group: did a level owe it to the level above, or provide it to the level below?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "up",
+            "label": "Owed to the level above"
+          },
+          {
+            "id": "down",
+            "label": "Provided to the level below"
+          }
+        ],
+        "items": [
+          {
+            "text": "Loyalty, sworn in homage",
+            "group": "up"
+          },
+          {
+            "text": "Knights for the king's army",
+            "group": "up"
+          },
+          {
+            "text": "Ploughing the lord's fields",
+            "group": "up"
+          },
+          {
+            "text": "A share of the crops as rent",
+            "group": "up"
+          },
+          {
+            "text": "A fief, an estate of land",
+            "group": "down"
+          },
+          {
+            "text": "Protection from raiders",
+            "group": "down"
+          }
+        ]
+      },
+      "explain": "Service and loyalty go **up**: the oath, the knights, the ploughing and the share of crops. Land and protection come **down**: the fief and the lord's protection."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Sir Roger holds a fief from Baron Hugh, and peasants farm part of Roger's land. Which sentence describes Sir Roger's two-way obligations?",
+      "options": [
+        "He gives Hugh land, and his peasants give him protection",
+        "He owes nothing to anyone, because he is a knight",
+        "He owes Hugh loyalty and military service, and gives his peasants land and protection",
+        "He owes his peasants loyalty, and Hugh owes him labour"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That flips both arrows. Land comes down from Hugh to Roger, and protection goes down from Roger to his peasants.",
+        "Knights sat in the middle of the pyramid, so they owed service upwards and provided for those below.",
+        null,
+        "Loyalty goes up the chain, not down, and a baron does not plough a knight's fields."
+      ],
+      "explain": "Look up: Roger owes Baron Hugh **loyalty and military service**. Look down: he provides his peasants with **land and protection**. Every middle layer has both kinds of link."
+    }
+  ]
+}

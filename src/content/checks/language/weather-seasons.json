@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "To ask about the weather, Spanish says **¿Qué tiempo hace?** — literally *what weather is it making?* Many answers keep that pattern: **hace sol** (*it's sunny*), **hace calor** (*it's hot*), **hace frío** (*it's cold*), **hace viento** (*it's windy*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "It's May in Chennai: bright sunshine and 38 °C. Which answer fits *¿Qué tiempo hace?*",
+      "options": [
+        "Hace frío y hace viento.",
+        "Hace sol y hace frío.",
+        "Hace viento y hace frío.",
+        "Hace sol y hace calor."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Frío is cold. At 38 °C it is anything but cold.",
+        "Sol (sunny) is right, but frío means cold.",
+        "Viento is wind and frío is cold. Neither describes this day.",
+        null
+      ],
+      "explain": "Sunny is **hace sol** and hot is **hace calor**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "*¿Qué tiempo hace?* asks what time it is.",
+      "answer": false,
+      "why": "Here tiempo means weather: ¿Qué tiempo hace? is literally 'what weather is it making?'",
+      "explain": "*¿Qué tiempo hace?* asks about the **weather**. The clock question is a different one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A few use different verbs: **llueve** (*it's raining*), **nieva** (*it's snowing*), **está nublado** (*it's cloudy*) and **hay niebla** (*there's fog*). Don't translate these word for word — learn each phrase as a ready-made chunk."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which word comes first?",
+      "instructions": "Each weather word needs a little word in front of it. Tap each one into the group it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "hace",
+            "label": "hace ___"
+          },
+          {
+            "id": "esta",
+            "label": "está ___"
+          },
+          {
+            "id": "hay",
+            "label": "hay ___"
+          }
+        ],
+        "items": [
+          {
+            "text": "sol",
+            "group": "hace"
+          },
+          {
+            "text": "calor",
+            "group": "hace"
+          },
+          {
+            "text": "frío",
+            "group": "hace"
+          },
+          {
+            "text": "viento",
+            "group": "hace"
+          },
+          {
+            "text": "nublado",
+            "group": "esta"
+          },
+          {
+            "text": "niebla",
+            "group": "hay"
+          }
+        ]
+      },
+      "explain": "**Hace sol, hace calor, hace frío, hace viento**, but **está nublado** and **hay niebla**. Llueve and nieva need no little word at all."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Rain and snow stand alone",
+      "body": "**Llueve** and **nieva** are complete on their own: no *hace* in front. Think of them as one-word sentences: *it rains*, *it snows*. Cloudy is the odd one: **está** nublado."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A monsoon afternoon in Mumbai: it has been raining for hours. What do you say?",
+      "options": [
+        "Hace lluvia.",
+        "Está llueve.",
+        "Llueve.",
+        "Hay llueve."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Rain doesn't take hace. It has its own verb.",
+        "Llueve is already a complete verb, so it needs nothing in front.",
+        null,
+        "Hay goes with niebla (fog), not with llueve."
+      ],
+      "explain": "**Llueve** on its own means *it's raining*."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "*Invierno* is related to the English word *hibernate*, what bears do in the cold months. Which season do you think **el invierno** is?",
+      "options": [
+        "winter",
+        "summer"
+      ],
+      "answer": 0,
+      "reveal": "**El invierno** is *winter*, the season bears sleep through.",
+      "explain": "The next card names all four seasons."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The four seasons: **la primavera** (*spring*), **el verano** (*summer*), **el otoño** (*autumn*) and **el invierno** (*winter*)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the seasons in order through the year, starting with spring.",
+      "items": [
+        "la primavera",
+        "el verano",
+        "el otoño",
+        "el invierno"
+      ],
+      "explain": "Spring **la primavera**, summer **el verano**, autumn **el otoño**, winter **el invierno**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Pair each season with its typical weather and you get instant sentences: **En verano hace calor y hace sol. En invierno hace frío y nieva en las montañas.** (*In summer it's hot and sunny. In winter it's cold and it snows in the mountains.*)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Delhi in January: cold mornings, and fog so thick you can barely see the road. Which sentence describes it?",
+      "options": [
+        "En verano hace calor y hay niebla.",
+        "En invierno hace frío y hay niebla.",
+        "En invierno hace calor y está nublado.",
+        "En primavera hace sol y hace calor."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Verano is summer, and January in Delhi is not hot.",
+        null,
+        "Invierno is right, but calor means hot.",
+        "Primavera is spring, and this is a cold, foggy morning."
+      ],
+      "explain": "Winter is **en invierno**, cold is **hace frío**, and fog is **hay niebla**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "In Kashmir, the chinar leaves turn red and fall in October. Write the season: En ___ hace viento y hace frío.",
+      "accepted": [
+        "otoño",
+        "otono",
+        "el otoño"
+      ],
+      "explain": "October in Kashmir is autumn: **el otoño**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Spring comes first",
+      "body": "**Prima**vera starts with *prima*, 'first': the first season after winter, when everything turns green again. And **in**vierno is the one you spend **in**side."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The months: **enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre**. Two things to notice — they're close enough to English to read easily, and Spanish does *not* capitalise them: *enero*, never 'Enero', in the middle of a sentence."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Find agosto",
+      "instructions": "Each tick is a month of the year, from 1 (enero) to 12 (diciembre). Put the marker on **agosto**.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 8,
+        "format": "integer"
+      },
+      "explain": "Count along: enero, febrero, marzo, abril, mayo, junio, julio, **agosto**, the eighth month (August)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In a Spanish sentence you write *Mi examen es en Marzo*, with a capital M.",
+      "answer": false,
+      "why": "Spanish does not capitalise the months in the middle of a sentence: en marzo.",
+      "explain": "Months take a small letter: *mi examen es en **marzo***."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which month comes just before **octubre**?",
+      "options": [
+        "noviembre",
+        "septiembre",
+        "agosto",
+        "diciembre"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Noviembre comes just after octubre.",
+        null,
+        "Agosto is two months before octubre.",
+        "Diciembre is the last month, after octubre."
+      ],
+      "explain": "September comes before October: **septiembre**, then *octubre*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Give a date with **en**: *Mi cumpleaños es en mayo* (*my birthday is in May*)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Diwali this year is in November. Write the month in Spanish: Diwali es en ___.",
+      "accepted": [
+        "noviembre"
+      ],
+      "explain": "November is **noviembre**, with a small n."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The -bre four",
+      "body": "The last four months all end in **-bre**: septiem**bre**, octu**bre**, noviem**bre**, diciem**bre**. Swap English *-ber* for *-bre* and you have them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Spanish is spoken on both sides of the equator, and that flips the calendar. In Argentina and Chile, **diciembre** falls at the height of summer — Christmas barbecues on the beach are completely normal — while **julio** brings ski season in the Andes."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/weather-seasons/beach-mar-del-plata-january.jpg",
+        "width": 960,
+        "height": 535,
+        "alt": "A sunny beach crowded with people and colourful umbrellas and tents on golden sand, with swimmers in the blue sea under a bright sky.",
+        "caption": "A beach in Mar del Plata, Argentina, packed with swimmers and sun umbrellas in January.",
+        "credit": {
+          "title": "File:PlayaLaPerlaMDP-ene2024.jpg",
+          "author": "Ezarate",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PlayaLaPerlaMDP-ene2024.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: a crowded beach in Argentina in January. Which sentence fits it?",
+      "options": [
+        "En enero hace calor en Argentina.",
+        "En enero nieva en la playa.",
+        "En enero hace frío en Argentina.",
+        "En enero hay niebla en la playa."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nieva means it's snowing. Look at the swimmers and sun umbrellas.",
+        "Frío is cold. January is summer in Argentina.",
+        "Niebla is fog, but the sky in the picture is clear and sunny."
+      ],
+      "explain": "South of the equator, January is summer, so **hace calor**: it's hot."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/weather-seasons/seasons-diagram.jpg",
+        "width": 960,
+        "height": 518,
+        "alt": "A diagram of the Earth at four points on its orbit around the Sun, each labelled with a date and with the season in the northern hemisphere and in the southern hemisphere.",
+        "caption": "The Earth's tilted axis means the two halves of the world get opposite seasons: in December it's winter in the north and summer in the south.",
+        "credit": {
+          "title": "File:North season.jpg",
+          "author": "Tauʻolunga",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_season.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the diagram. In December, which season is it in the southern hemisphere, where Argentina and Chile are?",
+      "options": [
+        "Winter",
+        "Autumn",
+        "Summer",
+        "Spring"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Winter is December in the north, where India is. The south has the opposite season.",
+        "Autumn in the south is around March.",
+        null,
+        "Spring in the south is around September."
+      ],
+      "explain": "In December the southern hemisphere has **summer**, which is why *diciembre* falls at the height of summer in Argentina and Chile."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "UQjT5uKp2hg",
+        "title": "Why Are There Seasons?",
+        "channel": "SciShow Kids",
+        "duration": 140,
+        "verified": {
+          "at": "2026-11-01",
+          "method": "oembed",
+          "id": "UQjT5uKp2hg",
+          "title": "Why Are There Seasons?",
+          "channel": "SciShow Kids"
+        }
+      },
+      "caption": "how the tilt of the Earth makes the seasons, and why one half of the world has summer while the other half has winter."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video shows that the Earth is tilted. In July it is summer north of the equator, where India is. What does Chile, south of the equator, have in July?",
+      "options": [
+        "Summer, the same as India",
+        "Winter",
+        "No seasons at all",
+        "Spring"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The two halves of the world have opposite seasons, not the same one.",
+        null,
+        "Chile has four seasons, like Spain. They just come at opposite times of the year.",
+        "Spring in Chile is around September to November."
+      ],
+      "explain": "When the north has summer, the south has **winter**, which is why **julio** brings ski season in the Andes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "So when you read *En diciembre hace calor*, don't assume it's a mistake. Explain the hemisphere and the sentence makes perfect sense — a good reminder that one language belongs to many countries and climates at once."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A message from Chile says *En julio nieva en las montañas*. This must be a mistake.",
+      "answer": false,
+      "why": "Chile is in the southern hemisphere, so julio is winter there and it snows in the Andes.",
+      "explain": "In the south, **julio** is winter: cold, with snow in the mountains."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: your penfriend in Buenos Aires writes *En diciembre vamos a la playa porque hace calor.* (vamos = we go) Why does this make sense?",
+      "options": [
+        "Buenos Aires is south of the equator, so diciembre is summer there.",
+        "It's a mistake: diciembre is always cold.",
+        "Playa means mountain, so they go skiing.",
+        "Hace calor means it's cold."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "December is cold only in the northern half of the world.",
+        "La playa is the beach.",
+        "Hace calor means it's hot. Cold is hace frío."
+      ],
+      "explain": "Argentina lies in the **southern hemisphere**, so *diciembre* is summer and beach weather: **hace calor**."
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Meera stands 2 m from a door. She walks 1 m, then half of what is left, then half of what is left again, and keeps going forever. How far does she walk in total?",
+      "options": [
+        "Infinitely far, because the steps never stop",
+        "Exactly 2 m",
+        "Less than 1 m"
+      ],
+      "answer": 1,
+      "reveal": "Her steps are 1 + ½ + ¼ + ⅛ + … metres, and they add up to exactly **2 m**. Each step closes half the gap to the door, so she never passes it.",
+      "explain": "Infinitely many pieces can still add up to a finite total, as long as each piece is a fixed fraction of the one before. The next cards show exactly when."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Consider the endless sum `a + ar + ar² + …`. Its partial sum is `Sₙ = a(1 − rⁿ)/(1 − r)`.\n\nNow ask what happens to `rⁿ` as n grows:"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- If `−1 < r < 1` (that is, `|r| < 1`), then `rⁿ → 0`, so `Sₙ → a/(1 − r)`. The series **converges** and its **sum to infinity** is\n`S∞ = a/(1 − r)`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the sum to infinity of 6 + 3 + 1.5 + … ___",
+      "accepted": [
+        "12"
+      ],
+      "explain": "a = 6 and r = ½, so S∞ = 6/(1 − ½) = 6/(½) = **12**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- If `|r| ≥ 1`, the terms do not shrink to zero, the partial sums grow without bound (or oscillate), and the series **diverges** — it has *no* finite sum."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Settles down or runs away?",
+      "instructions": "Find r for each series, then sort it: does it have a sum to infinity?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "conv",
+            "label": "Converges (|r| < 1)"
+          },
+          {
+            "id": "div",
+            "label": "Diverges (|r| ≥ 1)"
+          }
+        ],
+        "items": [
+          {
+            "text": "4 + 2 + 1 + …",
+            "group": "conv"
+          },
+          {
+            "text": "10 − 5 + 2.5 − …",
+            "group": "conv"
+          },
+          {
+            "text": "0.9 + 0.81 + 0.729 + …",
+            "group": "conv"
+          },
+          {
+            "text": "1 + 3 + 9 + …",
+            "group": "div"
+          },
+          {
+            "text": "5 − 5 + 5 − 5 + …",
+            "group": "div"
+          },
+          {
+            "text": "1 + 1 + 1 + …",
+            "group": "div"
+          }
+        ]
+      },
+      "explain": "r = ½, −½ and 0.9 all have |r| < 1, so those settle down. r = 3 grows without bound; r = −1 swings between 5 and 0 forever; r = 1 just keeps adding 1. Those have no sum to infinity."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Check |r| < 1 first",
+      "body": "The formula a/(1 − r) will happily give an answer for any r, even a wrong one. Try 2 + 4 + 8 + …: 2/(1 − 2) = −2, a negative total of positive numbers. Nonsense. Always check |r| < 1 before you use it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Intuition:** you can add infinitely many pieces and still get a finite total, provided each piece is a fixed fraction of the last. For example `½ + ¼ + ⅛ + … = 1` — the classic \"walk half the remaining distance\" (Zeno's paradox): infinitely many steps, but a finite journey."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Creep up on 1",
+      "instructions": "Add the first three pieces: ½ + ¼ + ⅛. Move the dot to the total.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 8,
+        "target": 7,
+        "format": "fraction"
+      },
+      "explain": "½ + ¼ + ⅛ = 4/8 + 2/8 + 1/8 = **7/8**. Each new piece covers half of the gap that is left, so the totals 1/2, 3/4, 7/8, 15/16, … get as close to 1 as you like but never pass it."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "b-7kCymoUpg",
+        "duration": 285,
+        "title": "Sum of an infinite geometric series | Sequences, series and induction | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "b-7kCymoUpg",
+          "title": "Sum of an infinite geometric series | Sequences, series and induction | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the finite sum formula turns into a/(1 − r) when rⁿ shrinks towards 0, which only happens when |r| < 1."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "As in the video, a sum to infinity exists only when |r| < 1. Which series has one?",
+      "options": [
+        "2 + 4 + 8 + …",
+        "3 − 3 + 3 − …",
+        "8 + 4 + 2 + …",
+        "1 + 1.5 + 2.25 + …"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "r = 2: the terms grow, so the sums run away.",
+        "r = −1: the sums swing between 3 and 0 and never settle.",
+        null,
+        "r = 1.5: each term is bigger than the last, so it diverges."
+      ],
+      "explain": "8 + 4 + 2 + … has r = ½, so S∞ = 8/(1 − ½) = **16**. The others have |r| ≥ 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a)** `½ + ¼ + ⅛ + …`: here `a = ½`, `r = ½`, so `S∞ = (½)/(1 − ½) = (½)/(½) = 1`.\n\n**(b)** `9 + 3 + 1 + ⅓ + …`: `a = 9`, `r = ⅓`, so `S∞ = 9/(1 − ⅓) = 9/(⅔) = 13.5`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the sum to infinity of 12 + 4 + 4/3 + … ___",
+      "accepted": [
+        "18"
+      ],
+      "explain": "a = 12 and r = ⅓, so S∞ = 12/(1 − ⅓) = 12/(⅔) = 12 × 3/2 = **18**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(c)** `2 + 4 + 8 + …`: `r = 2`, and since `|r| ≥ 1` the series **diverges** — there is no finite sum.\n\n**(d) Working backwards.** If `S∞ = 20` and `a = 5`, then"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "S∞ = 20 and a = 5. What's the next step?",
+      "options": [
+        "Divide 20 by 5 to get r = 4",
+        "Put them into S∞ = a/(1 − r) and solve for r",
+        "Use Sₙ with n = 20"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "r = 4 would make the series diverge, so it can't have a sum of 20.",
+        null,
+        "20 is the sum, not the number of terms. A sum to infinity has no last term."
+      ],
+      "reveal": "`20 = 5/(1 − r) ⇒ 1 − r = 5/20 = ¼ ⇒ r = ¾`.",
+      "explain": "Substitute into S∞ = a/(1 − r), then rearrange to get 1 − r = ¼ and r = ¾. Check: |¾| < 1, so the series really does converge."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A geometric series has S∞ = 12 and a = 4. Find r, as a fraction. r = ___",
+      "accepted": [
+        "2/3",
+        "0.67",
+        "0.667",
+        "0.6667"
+      ],
+      "explain": "12 = 4/(1 − r), so 1 − r = 4/12 = ⅓ and r = **2/3**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the sum to infinity of 1 − ½ + ¼ − ⅛ + … (as a fraction). ___",
+      "accepted": [
+        "2/3",
+        "0.67",
+        "0.667",
+        "0.6667"
+      ],
+      "explain": "a = 1 and r = −½, so S∞ = 1/(1 − (−½)) = 1/(3/2) = **2/3**. A negative r is fine as long as |r| < 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Every recurring decimal is secretly an infinite GP, which is why every recurring decimal is a *rational* number.\n\n`0.3333… = 3/10 + 3/100 + 3/1000 + …`\nThis is a GP with `a = 3/10`, `r = 1/10`, so\n`S∞ = (3/10)/(1 − 1/10) = (3/10)/(9/10) = 3/9 = 1/3`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "For a repeating *block*, the ratio is a power of 1/10. For example\n`0.272727… = 27/100 + 27/10000 + … = (27/100)/(1 − 1/100) = 27/99 = 3/11`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Write 0.181818… as a fraction in its simplest form.",
+      "options": [
+        "18/100",
+        "2/11",
+        "1/18",
+        "18/90"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "18/100 is 0.18 exactly, which stops. The block repeats, so r = 1/100 and you divide by 1 − 1/100.",
+        null,
+        "1/18 is 0.0555…, a different decimal.",
+        "Dividing by 90 is for a single repeating digit after one fixed one. A two-digit block goes over 99."
+      ],
+      "explain": "a = 18/100 and r = 1/100, so S∞ = (18/100)/(99/100) = 18/99 = **2/11**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Quick shortcut: a decimal with a k-digit repeating block equals (the block) / (k nines). So `0.7̄ = 7/9` and `0.4̄5̄ = 45/99 = 5/11`."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Why nines?",
+      "body": "1/9 = 0.111…, so every one-digit repeat is just a number of ninths: 0.555… = 5 × 0.111… = 5/9. Two-digit blocks are hundredths repeating, so they are counted in ninety-ninths: 1/99 = 0.0101…"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Write 0.888… as a fraction. ___",
+      "accepted": [
+        "8/9"
+      ],
+      "explain": "One repeating digit, so it goes over one nine: 0.888… = **8/9**. Check: 8 ÷ 9 = 0.888…"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The sum to infinity turns \"forever\" into a single finite number:\n\n- **A bouncing ball** that rebounds to a fixed fraction of its previous height travels a *finite* total distance, even though it bounces infinitely many times — computed with S∞.\n- **Perpetuities in finance:** an investment paying a fixed amount forever has a finite present value, because each future payment is discounted geometrically (PV = C/i)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-sequences-and-series-l4/bouncing-ball.jpg",
+        "width": 960,
+        "height": 618,
+        "alt": "A long-exposure flash photo of one basketball bouncing from left to right across a black background, shown many times along its path. The second arch is lower than the first.",
+        "caption": "One basketball, photographed many times as it bounces. Each bounce rises to only a fraction of the height before.",
+        "credit": {
+          "title": "File:Bouncing ball strobe edit.jpg",
+          "author": "MichaelMaggs Edit by Richard Bartz",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo. A ball is dropped from 3 m and each bounce rises to ⅔ of the height before: 2 m, then 4/3 m, and so on. What is the total of all the rises?",
+      "options": [
+        "Infinite, because it bounces forever",
+        "2 m",
+        "6 m",
+        "9 m"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Infinitely many bounces, but each is ⅔ of the last, so |r| < 1 and the total is finite.",
+        "2 m is only the first rise.",
+        null,
+        "9 m is 3/(1 − ⅔), which starts from the 3 m drop. The first rise is 2 m."
+      ],
+      "explain": "The rises are 2 + 4/3 + 8/9 + …, with a = 2 and r = ⅔: S∞ = 2/(⅓) = **6 m**. The ball falls the same again, so its whole journey is 3 + 6 + 6 = 15 m."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Drug steady state:** repeated doses, with a fixed fraction eliminated between doses, level off at a finite plateau concentration equal to an infinite GP sum.\n- **Fractals** (Koch snowflake, Sierpiński triangle) enclose finite areas built from infinitely many shrinking pieces.\n\nThe common thread: convergence (|r| < 1) lets an infinite process have a finite, predictable result."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sequences-and-series-l4/sierpinski-triangle.jpg",
+        "width": 600,
+        "height": 600,
+        "alt": "A Sierpinski triangle shaded from red at the top to green and blue at the bottom corners: a large triangle with its middle triangle cut out, and the same cut repeated inside every smaller triangle, again and again.",
+        "caption": "A Sierpiński triangle. At every stage, the middle quarter of each remaining triangle is cut away.",
+        "credit": {
+          "title": "File:Sierpinski triangle (RGB).jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierpinski_triangle_(RGB).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. Start with a triangle of area 1. Stage 1 cuts away ¼, stage 2 cuts away 3/16, stage 3 cuts away 9/64, and so on (r = ¾). What is the total area cut away, forever?",
+      "options": [
+        "¼",
+        "1",
+        "4",
+        "Infinite"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "¼ is only the first cut. Add all of them: a = ¼, r = ¾.",
+        null,
+        "That is 1/(1 − ¾), which forgets that the first term is ¼, not 1.",
+        "Each cut is ¾ of the last, so |r| < 1 and the total is finite."
+      ],
+      "explain": "S∞ = (¼)/(1 − ¾) = (¼)/(¼) = **1**. Infinitely many cuts remove the whole area, even though the picture never runs out of tiny triangles."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "An investment that pays ₹500 every year forever, at an interest rate of 5% (i = 0.05), has a present value of ₹10,000.",
+      "answer": true,
+      "why": "PV = C/i = 500/0.05 = ₹10,000. The discounted payments form an infinite GP with |r| < 1, so their total is finite.",
+      "explain": "Forever doesn't mean infinitely valuable: each future payment is worth less today, by a fixed factor."
+    }
+  ]
+}

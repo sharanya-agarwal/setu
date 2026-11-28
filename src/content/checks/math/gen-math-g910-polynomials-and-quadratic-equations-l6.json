@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Word problems become quadratics through a steady routine:\n- **Name the unknown** with a variable, e.g. let the width be x.\n- **Translate** each phrase into algebra ('3 more than' → x + 3, 'product' → multiply, 'area' → length × breadth)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Let a number be x. Which is 'the product of the number and 4 more than the number'?",
+      "options": [
+        "x + (x + 4)",
+        "4x",
+        "x(x + 4)",
+        "x^2 + 4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "'Product' means multiply, not add.",
+        "'4 more than the number' is x + 4, not 4 times it.",
+        null,
+        "x^2 + 4 is the square of the number plus 4. Multiply x by the whole of (x + 4)."
+      ],
+      "explain": "'4 more than the number' is x + 4, and 'product' means multiply: **x(x + 4)**, which is x^2 + 4x."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Form the equation** and rearrange to ax^2 + bx + c = 0.\n- **Solve** by factorisation or the formula."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the routine for a quadratic word problem in order.",
+      "items": [
+        "Name the unknown: let x be…",
+        "Translate each phrase into algebra",
+        "Form the equation and rearrange to = 0",
+        "Solve by factorisation or the formula",
+        "Interpret and check the roots against the words"
+      ],
+      "explain": "Name, translate, form, solve, then **interpret and check**. Stopping after 'solve' is the most common way to lose marks."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Interpret and check:** reject any root that is impossible in context (a negative length, a fractional number of people), and verify the sensible root against the original words.\n\nBoth the modelling and the *interpretation* earn marks in board exams — never stop at the algebra."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A problem about the number of students on a bus gives x = 12 or x = 2.5. Both answers are valid.",
+      "answer": false,
+      "why": "You can't have 2.5 students, so that root is impossible in context. Only x = 12 fits.",
+      "explain": "Always ask whether each root makes sense. A **fractional number of people** is rejected."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Write 'Let x = …' first",
+      "body": "Before any algebra, write one line: *Let x = the width in metres* (or whatever it is). It tells you what x means, so when a root comes out negative or as a fraction, you know at once whether it can be kept."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Number problem.* The product of two consecutive positive integers is 56."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Two consecutive positive integers multiply to 56. What's the next step?",
+      "options": [
+        "Let the integers be x and 2x, so 2x^2 = 56",
+        "Let the smaller be x, so the larger is x + 1, and write x(x + 1) = 56",
+        "Write x + (x + 1) = 56"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Consecutive means one after the other, like 7 and 8, so the next one is x + 1, not 2x.",
+        null,
+        "'Product' means multiply, not add."
+      ],
+      "reveal": "Let the smaller be x, so x(x + 1) = 56 → x^2 + x - 56 = 0 → (x + 8)(x - 7) = 0.",
+      "explain": "Consecutive integers differ by 1, so they are x and x + 1, and 'product' means multiply."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "(x + 8)(x - 7) = 0 gives x = -8 or x = 7. What's the next step?",
+      "options": [
+        "Keep both: the integers are -8 and 7",
+        "Keep -8 because it is bigger in size",
+        "Reject x = -8 because the integers must be positive"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The question says positive integers, so -8 can't be used.",
+        "Size isn't the test. The test is whether the root fits the question.",
+        null
+      ],
+      "reveal": "Reject x = -8 (not positive); x = 7, and the integers are 7 and 8.",
+      "explain": "The words say 'positive', so -8 is rejected. Check: 7 × 8 = 56."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Area problem.* A rectangular garden is 3 m longer than it is wide and has area 40 m^2. Find its width."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The width is w m, the length is (w + 3) m, and the area is 40 m^2. What's the next step?",
+      "options": [
+        "Write 2w + 2(w + 3) = 40",
+        "Write w(w + 3) = 40, then rearrange to = 0",
+        "Write w + (w + 3) = 40"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the perimeter. Area is length × breadth.",
+        null,
+        "Adding the sides doesn't give an area. Multiply length by breadth."
+      ],
+      "reveal": "Let the width be w: w(w + 3) = 40 → w^2 + 3w - 40 = 0 → (w + 8)(w - 5) = 0.",
+      "explain": "Area = length × breadth = w(w + 3). Setting it equal to 40 and moving 40 across gives a quadratic."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Reject w = -8; the width is w = 5 m and the length is 8 m."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A rectangular rangoli is 2 m longer than it is wide and covers 24 m^2. Its width is ___ m",
+      "accepted": [
+        "4"
+      ],
+      "explain": "w(w + 2) = 24, so w^2 + 2w - 24 = 0 and (w + 6)(w - 4) = 0. Reject w = -6, a negative width: the width is **4 m** (and the length 6 m, since 4 × 6 = 24)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "*Worked example.* A train covers 360 km at a uniform speed. Had the speed been 5 km/h greater, the journey would have taken 1 hour less. Find the original speed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l6/vande-bharat-express.jpg",
+        "width": 500,
+        "height": 307,
+        "alt": "A white Vande Bharat Express train with blue stripes and a streamlined nose, running on a railway track under overhead electric wires.",
+        "caption": "A Vande Bharat Express near Mumbai. Comparing two journeys at different speeds is a classic quadratic problem.",
+        "credit": {
+          "title": "File:Vande Bharat Express around Mumbai.jpg",
+          "author": "Harshul12345",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vande_Bharat_Express_around_Mumbai.jpg"
+        }
+      }
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Let the original speed be x km/h. What's the next step?",
+      "options": [
+        "Write 360 = x(x + 5)",
+        "Write each journey's time, 360/x and 360/(x + 5), which differ by 1 hour",
+        "Write 360/x + 360/(x + 5) = 1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Distance isn't speed × speed. Use time = distance ÷ speed for each journey.",
+        null,
+        "The times differ by 1 hour, so subtract them. Adding gives the total time of two trips."
+      ],
+      "reveal": "Let the original speed be x km/h. Time = distance ÷ speed, so\n`360/x - 360/(x + 5) = 1.`",
+      "explain": "The slower trip takes 360/x hours and the faster one 360/(x + 5) hours. 'One hour less' means their difference is 1."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "360/x - 360/(x + 5) = 1. What's the next step?",
+      "options": [
+        "Cross out the two 360s",
+        "Subtract the tops: (360 - 360)/(x - (x + 5))",
+        "Multiply every term by x(x + 5) to clear the fractions"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The 360s sit over different denominators, so they can't be cancelled.",
+        "Fractions with different denominators can't be subtracted top-from-top and bottom-from-bottom.",
+        null
+      ],
+      "reveal": "Multiply through by x(x + 5):\n`360(x + 5) - 360x = x(x + 5)`\n`1800 = x^2 + 5x`\n`x^2 + 5x - 1800 = 0.`",
+      "explain": "Multiplying every term by x(x + 5) clears both fractions and leaves a quadratic."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "x^2 + 5x - 1800 = 0. What's the next step?",
+      "options": [
+        "Solve it (the formula works) and keep only the positive root",
+        "x = 1800 ÷ 5 = 360",
+        "Divide every term by x"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That ignores the x^2 term. A quadratic needs factorising or the formula.",
+        "Never divide by the variable: it leaves 1800/x and can lose a root."
+      ],
+      "reveal": "The discriminant is 25 + 7200 = 7225 = 85^2, so x = (-5 + 85)/2 = 40 (reject the negative root).",
+      "explain": "The formula gives x = 40 or x = -45. A speed can't be negative, so x = 40."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The original speed is 40 km/h. Check: 360/40 = 9 h and 360/45 = 8 h — a difference of 1 h. ✓"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: a train like this covers 300 km. If its speed were 10 km/h more, the trip would take 1 hour less. With speed x km/h, which equation fits?",
+      "options": [
+        "300/(x + 10) - 300/x = 1",
+        "300/x - 300/(x + 10) = 1",
+        "300/x + 300/(x + 10) = 1",
+        "x(x + 10) = 300"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The faster trip is shorter, so this difference is negative. Put the slower time, 300/x, first.",
+        null,
+        "The times differ by 1 hour, so subtract them.",
+        "Distance isn't speed × speed. Each time is distance ÷ speed."
+      ],
+      "explain": "Slower time minus faster time = 1 hour: **300/x - 300/(x + 10) = 1**. Solving gives x^2 + 10x - 3000 = 0, so x = 50 km/h (6 h at 50 and 5 h at 60)."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "OZtqz_xw0SQ",
+        "duration": 353,
+        "title": "Example 4: Applying the quadratic formula | Quadratic equations | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "OZtqz_xw0SQ",
+          "title": "Example 4: Applying the quadratic formula | Quadratic equations | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "a real situation turned into a quadratic equation and solved with the quadratic formula."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "After watching: a quadratic model of the time until something lands gives t = 3 or t = -0.5 seconds. Which do you keep?",
+      "options": [
+        "t = -0.5, the smaller one",
+        "Both",
+        "t = 3, because a time after the start can't be negative"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A negative time would be before the event began, which doesn't fit the story.",
+        "Only roots that make sense in context are kept.",
+        null
+      ],
+      "explain": "Solving gives every root of the equation, but the situation decides which ones count: keep **t = 3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **Reject impossible roots.** Lengths, speeds, ages and counts cannot be negative; discard such roots with a one-line reason.\n- **Keep the right root, not just the bigger one.** Sometimes both roots are valid; then state both."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Keep or reject?",
+      "instructions": "Each value came out of a word problem. Tap it into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "keep",
+            "label": "Keep"
+          },
+          {
+            "id": "reject",
+            "label": "Reject"
+          }
+        ],
+        "items": [
+          {
+            "text": "A speed of 40 km/h",
+            "group": "keep"
+          },
+          {
+            "text": "A width of 2.5 m",
+            "group": "keep"
+          },
+          {
+            "text": "A time of 1.5 hours",
+            "group": "keep"
+          },
+          {
+            "text": "12 students in a group",
+            "group": "keep"
+          },
+          {
+            "text": "A length of -3 m",
+            "group": "reject"
+          },
+          {
+            "text": "7.5 students in a group",
+            "group": "reject"
+          },
+          {
+            "text": "An age of -4 years",
+            "group": "reject"
+          },
+          {
+            "text": "A speed of -45 km/h",
+            "group": "reject"
+          }
+        ]
+      },
+      "explain": "Lengths, speeds, ages and counts can't be negative, and a count of people must be a whole number. A fractional width or time is fine."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Watch the units** and answer the exact question asked (width? total? original speed?).\n- **Verify** the accepted root in the *original wording*, not only in your equation — this catches translation mistakes.\n- **Fractions are allowed** in answers unless the context (like 'number of students') forces a whole number."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera's age 3 years ago multiplied by her age 2 years from now is 50. Let her age now be x. How old is she?",
+      "options": [
+        "8 or -7",
+        "-7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Both are roots, but an age can't be negative. Reject one.",
+        "An age can't be negative.",
+        null,
+        "Check it: 7 × 12 = 84, not 50."
+      ],
+      "explain": "(x - 3)(x + 2) = 50 gives x^2 - x - 56 = 0, so (x - 8)(x + 7) = 0. Reject -7: Meera is **8**. Check: 5 × 10 = 50."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "If a garden's width comes out as 2.5 m, you should reject it because it is not a whole number.",
+      "answer": false,
+      "why": "A width can be a fraction of a metre. Only things you count, like people or buses, must be whole numbers.",
+      "explain": "**Fractions are allowed** unless the context forces a whole number."
+    }
+  ]
+}

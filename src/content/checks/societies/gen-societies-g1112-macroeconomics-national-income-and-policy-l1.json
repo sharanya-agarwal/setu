@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Gross Domestic Product (GDP)** is the *market value of all final goods and services produced within a country's domestic territory during a given time period* (usually a year).\n\nFour words carry the whole definition:\n- **Final** — only goods sold to their end user are counted. *Intermediate goods* (e.g. steel bought by a car maker) are excluded, because their value is already embedded in the final product. Counting both would be **double counting**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A tyre company sells ₹50 lakh of tyres to a car maker, which fits them on new cars sold to families. Why are the tyre sales **not** added to GDP on their own?",
+      "options": [
+        "Tyres are not useful to anyone on their own",
+        "Their value is already inside the price of the finished cars",
+        "The tyre company is a private firm",
+        "Tyres are imported goods"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Tyres are useful, but here they are an *intermediate good*: they get used up making something else.",
+        null,
+        "Private firms' output is counted all the time. The issue is which sale is the *final* one.",
+        "Nothing says the tyres were imported. The point is that they become part of a final product."
+      ],
+      "explain": "The tyres are an **intermediate good**. Their value is already embedded in the price of each finished car, so counting the tyre sale too would be **double counting**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Produced** — GDP counts *current* production. Second-hand sales (a used car) and purely *financial transactions* (buying shares, transfer payments like pensions) are excluded — no new output is created.\n- **Domestic territory** — output produced *inside* the country's borders, whoever owns the factors of production. This is what separates GDP from GNP."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Market value** — output is valued at market prices, which lets us add apples and haircuts into one money figure.\n\nBecause every rupee of output is simultaneously someone's spending and someone's income, GDP can be measured three equivalent ways — the **circular flow** identity:"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l1/vegetable-vendor.jpg",
+        "width": 822,
+        "height": 550,
+        "alt": "A vegetable stall on a street in Hyderabad: baskets of beans, tomatoes, cucumbers and leafy greens on the ground, with a seller arranging them and a small eatery behind advertising idli, dosa and tea.",
+        "caption": "A vegetable stall at Mir Alam Mandi, Hyderabad. Every sale here has a market price, which is how GDP adds beans and haircuts into one rupee figure.",
+        "credit": {
+          "title": "File:Vegetable vendor at Mir Alam Mandi, Hyderabad.JPG",
+          "author": "LASZLO ILYES",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_vendor_at_Mir_Alam_Mandi%2C_Hyderabad.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. A family buys 2 kg of beans to cook at home, and the eatery behind the stall buys 5 kg of tomatoes to make the chutney it serves with its dosas. Which purchase is counted in GDP **as a final good**?",
+      "options": [
+        "The eatery's tomatoes",
+        "Both purchases",
+        "The family's beans",
+        "Neither, because vegetables are not manufactured"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The eatery uses the tomatoes up to make its food, so they are an intermediate input. Their value turns up in the price of the dosa plates it sells.",
+        "Counting both would count the tomatoes twice: once now, and again inside the price of the eatery's food.",
+        null,
+        "GDP counts goods and services of every kind, farm produce included. What matters is who the end user is."
+      ],
+      "explain": "The family is the **end user** of the beans, so that sale is a final good. The eatery's tomatoes are an input into its meals; they are counted inside the price of the meals it sells."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Output (value-added) method:** sum the *value added* at each stage of production = sales value − cost of intermediate inputs.\n- **Income method:** sum factor incomes = wages + rent + interest + profit (plus depreciation and net indirect taxes to reach GDP at market price).\n- **Expenditure method:** `GDP = C + I + G + (X − M)`, i.e. consumption + investment + government spending + net exports.\n\nAll three must give the same total. Boards differ in emphasis: CBSE XI-XII drills all three plus the aggregate conversions below; IB DP and A-Level lean on the expenditure identity and the nominal/real distinction."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Who spends? Four groups",
+      "body": "Read `C + I + G + (X − M)` as four groups of spenders: **C** is households, **I** is firms buying machines and buildings, **G** is the government, and **(X − M)** is foreigners, buying our exports minus what we buy from them."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Counted in GDP or not?",
+      "instructions": "Tap each item into the right group: does it add to this year's GDP?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "in",
+            "label": "Counted in GDP"
+          },
+          {
+            "id": "out",
+            "label": "Not counted"
+          }
+        ],
+        "items": [
+          {
+            "text": "A new scooter sold to a family this year",
+            "group": "in"
+          },
+          {
+            "text": "A haircut at a local salon",
+            "group": "in"
+          },
+          {
+            "text": "A new machine bought by a textile factory",
+            "group": "in"
+          },
+          {
+            "text": "Cotton sold to a shirt factory and used up making shirts",
+            "group": "out"
+          },
+          {
+            "text": "A second-hand phone sold on a resale app",
+            "group": "out"
+          },
+          {
+            "text": "Buying shares of a company",
+            "group": "out"
+          },
+          {
+            "text": "A monthly pension paid to a retired teacher",
+            "group": "out"
+          }
+        ]
+      },
+      "explain": "New final goods and services count, including the factory's new machine (that is investment, **I**). The cotton is an intermediate good, the phone is a second-hand sale, and shares and pensions are financial transactions or transfers: none of them is new output."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(1) Expenditure method.** An open economy reports (₹ crore): C = 500, I = 150, G = 200, X = 100, M = 80."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "C = 500, I = 150, G = 200, X = 100, M = 80 (₹ crore). What's the next step?",
+      "options": [
+        "Add all five numbers: 500 + 150 + 200 + 100 + 80",
+        "Put them into C + I + G + (X − M)",
+        "Add only C, I and G"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Imports are spending on *foreign* output, so they must be subtracted, not added.",
+        null,
+        "That leaves out trade completely. Exports are domestic output too, and imports must be taken away."
+      ],
+      "reveal": "`GDP = C + I + G + (X − M) = 500 + 150 + 200 + (100 − 80) = `**`870`**` ₹ crore.`\nNote we subtract imports because C, I and G already include spending on foreign goods, which are not domestic output.",
+      "explain": "Use the identity: 500 + 150 + 200 + (100 − 80) = **870**. Imports are subtracted because C, I and G already include some spending on foreign goods."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(2) Value-added method (no double counting).** A farmer grows wheat (no inputs) and sells it to a miller for ₹100. The miller sells flour to a baker for ₹180. The baker sells bread for ₹300."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Wheat ₹100 → flour ₹180 → bread ₹300. What's the next step?",
+      "options": [
+        "Add up all the sales: 100 + 180 + 300",
+        "Take only the farmer's sale of ₹100",
+        "Find each stage's value added: its sales minus the cost of its inputs"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That counts the wheat three times and the flour twice. That is exactly the double counting we want to avoid.",
+        "That misses everything the miller and baker added.",
+        null
+      ],
+      "reveal": "- Farmer's value added = 100 − 0 = **100**\n- Miller's value added = 180 − 100 = **80**\n- Baker's value added = 300 − 180 = **120**",
+      "explain": "Value added = sales value − cost of intermediate inputs, at every stage: 100, 80 and 120."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- Total value added = 100 + 80 + 120 = **300** = the value of the final good (bread).\nSimply adding the sales (100 + 180 + 300 = 580) double counts the intermediate wheat and flour."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l1/wheat-harvest.jpg",
+        "width": 960,
+        "height": 539,
+        "alt": "A harvested wheat field in the evening light, with cut wheat tied into golden bundles lying in rows across the stubble and trees on the horizon.",
+        "caption": "Freshly cut wheat tied in bundles. This is the first stage of the wheat, flour, bread chain.",
+        "credit": {
+          "title": "File:Wheat harvest 2.jpg",
+          "author": "Olivepaktehi",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_2.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. A farmer sells this wheat (no bought inputs) to a chakki for ₹2,000. The chakki sells the atta to a roti shop for ₹3,200, and the shop sells rotis worth ₹5,000. What value does the **chakki** add?",
+      "options": [
+        "₹3,200",
+        "₹1,200",
+        "₹5,000",
+        "₹10,200"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "₹3,200 is the chakki's whole sales value. Take away what it paid for the wheat.",
+        null,
+        "₹5,000 is the value of the final rotis, which equals the value added by all three stages together.",
+        "That adds every sale, double counting the wheat and the atta."
+      ],
+      "explain": "Value added = sales − cost of inputs = 3,200 − 2,000 = **₹1,200**. The three stages add 2,000 + 1,200 + 1,800 = ₹5,000, the value of the final rotis."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "9G7ZWwlR_tQ",
+        "duration": 315,
+        "title": "Value added approach to calculating GDP | AP Macroeconomics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "9G7ZWwlR_tQ",
+          "title": "Value added approach to calculating GDP | AP Macroeconomics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how adding up the value added at each stage of production gives the same answer as the price of the final product, without counting anything twice."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, GDP is found by adding the value added at each stage. Why not simply add every sale along the chain?",
+      "options": [
+        "Sales between firms are kept secret",
+        "It would count intermediate goods more than once",
+        "It would leave out the final product",
+        "Value added is always bigger than total sales"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The problem is not missing data. Even with every sale known, adding them all gives the wrong total.",
+        null,
+        "Adding every sale includes the final product. The problem is that it also includes the inputs again and again.",
+        "It is the other way round: total value added equals only the final sale, which is less than all the sales added up."
+      ],
+      "explain": "Adding every sale counts the wheat and flour again inside the bread (₹580 instead of ₹300). Adding value added counts each stage's contribution exactly once."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**(3) Nominal vs real GDP.** *Nominal GDP* is valued at current prices; *real GDP* is valued at constant (base-year) prices and so isolates changes in the **volume** of output. They are linked by the **GDP deflator**:\n`GDP deflator = (Nominal GDP / Real GDP) × 100`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Nominal GDP is ₹1,200 crore and the GDP deflator is 120. What's the next step?",
+      "options": [
+        "Real GDP = (Nominal GDP / deflator) × 100",
+        "Real GDP = Nominal GDP × deflator",
+        "Real GDP = Nominal GDP − deflator"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Multiplying inflates the figure even more. To remove the effect of price rises, divide by the deflator.",
+        "The deflator is an index, not an amount of rupees, so it can't be subtracted from GDP."
+      ],
+      "reveal": "If nominal GDP in 2024 is ₹1,200 crore and the deflator is 120, then\n`Real GDP = (Nominal GDP / deflator) × 100 = (1200 / 120) × 100 = `**`1000`**` ₹ crore.`",
+      "explain": "Rearranging the deflator formula: Real GDP = (1200 / 120) × 100 = **₹1,000 crore**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "Output 'really' grew less than the nominal figure suggests because prices rose 20% above the base year."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Find real GDP",
+      "instructions": "Nominal GDP is ₹1,500 crore and the GDP deflator is 125. Work out real GDP, then put the dot where it belongs (₹ crore).",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 2000,
+        "divisions": 10,
+        "target": 6,
+        "format": "integer"
+      },
+      "explain": "Real GDP = (1,500 / 125) × 100 = 12 × 100 = **₹1,200 crore**. Prices are 25% above the base year, so the real figure is smaller than the nominal one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The word **Domestic** in GDP means *produced within the borders*. The word **National** means *earned by the country's residents*, wherever they are. The bridge between them is **Net Factor Income from Abroad (NFIA)** = factor income residents earn abroad − factor income foreigners earn here.\n\n- **GNP = GDP + NFIA.** If NFIA is negative (more factor income flows out than in), GNP < GDP."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "India's residents earn ₹40,000 crore of factor income abroad, while foreigners earn ₹65,000 crore of factor income in India. So GNP is smaller than GDP by ₹___ crore.",
+      "accepted": [
+        "25000",
+        "25,000"
+      ],
+      "explain": "NFIA = 40,000 − 65,000 = **−₹25,000 crore**. Because NFIA is negative, GNP = GDP + NFIA is ₹25,000 crore **below** GDP."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "We also move between *gross* and *net*, and between *market price* and *factor cost*:\n- **Net = Gross − Depreciation** (consumption of fixed capital). So **NNP = GNP − Depreciation**.\n- **Factor cost = Market price − Net indirect taxes**, where *net indirect taxes = indirect taxes − subsidies*. Factor cost is what producers actually receive; market price is what buyers pay."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A country's NNP at market price is ₹900 crore. Indirect taxes are ₹70 crore and subsidies are ₹20 crore. What is NNP at factor cost?",
+      "options": [
+        "₹850 crore",
+        "₹830 crore",
+        "₹950 crore",
+        "₹810 crore"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That takes off the indirect taxes but forgets the subsidies are netted out first: net indirect taxes = 70 − 20.",
+        "Going from market price to factor cost *subtracts* net indirect taxes; it does not add them.",
+        "That subtracts both the taxes and the subsidies. Subsidies reduce net indirect taxes: 70 − 20 = 50."
+      ],
+      "explain": "Net indirect taxes = 70 − 20 = 50. Factor cost = market price − net indirect taxes = 900 − 50 = **₹850 crore**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Putting it together, **National Income = NNP at factor cost**:\n`NNP_FC = GDP_MP − Depreciation + NFIA − Net indirect taxes`\n\nThis chain is a CBSE/ISC staple; IB DP and A-Level use the same ideas under the labels *GNI* (Gross National Income, essentially GNP) and *national income*, and stress that **GNI** can diverge sharply from GDP for economies with large remittance or profit flows (e.g. Ireland's GNI < GDP because of foreign-firm profits; the Gulf states send factor income abroad to migrant workers)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "One switch per word",
+      "body": "Change one word at a time. **Gross to Net:** subtract depreciation. **Domestic to National:** add NFIA. **Market price to Factor cost:** subtract net indirect taxes. Do all three and GDP at market price becomes National Income."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "GDP at market price = ₹2,000 crore, depreciation = ₹150 crore, NFIA = +₹30 crore, net indirect taxes = ₹180 crore. National Income = ₹___ crore.",
+      "accepted": [
+        "1700",
+        "1,700"
+      ],
+      "explain": "NNP at factor cost = 2,000 − 150 + 30 − 180 = **₹1,700 crore**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "When India's GDP crossed roughly **US$3.5 trillion**, headlines ranked it among the world's largest economies. Yet on **GDP per capita** India sits far lower, because the same output is divided among ~1.4 billion people — a reminder that *totals* and *averages per person* tell different stories."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Country A has GDP of $3,500 billion and 1,400 million people. Country B has GDP of $1,000 billion and 50 million people. Which has the higher GDP per capita?",
+      "options": [
+        "Country A, because its total GDP is bigger",
+        "They are equal",
+        "Country B"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A bigger total says nothing about each person's share until you divide by the population.",
+        "Work them out: 3,500 ÷ 1,400 and 1,000 ÷ 50 are very different.",
+        null
+      ],
+      "explain": "A: $3,500 bn ÷ 1.4 bn people = **$2,500** per person. B: $1,000 bn ÷ 0.05 bn people = **$20,000** per person. Totals and averages per person tell different stories."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "GDP is the single most-quoted gauge of an economy, used to date recessions (two consecutive quarters of falling real GDP is a common rule of thumb), set policy, and compare living standards. But it is an *imperfect* welfare measure:\n- **Non-market activity is missed:** unpaid household and care work, and much of the **informal / black economy**, are not captured — a large omission in developing economies."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these **adds to** measured GDP?",
+      "options": [
+        "A parent cooking the family's dinner every night",
+        "A cook hired for ₹8,000 a month to cook the same dinners",
+        "A grandmother looking after her grandchildren",
+        "A teenager helping a neighbour carry shopping for free"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Unpaid household work is real work, but it is never sold, so GDP misses it.",
+        null,
+        "Unpaid care work is not sold in a market, so GDP does not capture it.",
+        "No market sale takes place, so nothing is recorded."
+      ],
+      "explain": "GDP measures **marketed** output. The same dinners count only when someone is paid to cook them, which is why GDP misses so much unpaid household and care work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **No account of distribution:** GDP can rise while inequality worsens.\n- **Ignores externalities and depletion:** pollution and resource exhaustion may accompany higher GDP, even *raising* it (clean-up spending adds to GDP).\n- **Says nothing about quality of life:** health, leisure, and freedom are excluded.\nThis is why economists supplement GDP with measures like the **Human Development Index (HDI)**, **Genuine Progress Indicator**, and *green GDP*. For exams: GDP measures *marketed output*, not *welfare* — state this precisely."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "After an oil spill, a state spends ₹500 crore cleaning up its beaches. This spending lowers GDP.",
+      "answer": false,
+      "why": "The clean-up is paid work, so it is counted as output and actually raises GDP, even though people are no better off than before the spill.",
+      "explain": "GDP ignores externalities like pollution but counts the spending to fix them. That is one reason GDP measures **marketed output**, not **welfare**."
+    }
+  ]
+}

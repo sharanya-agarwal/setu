@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "With grouped data we cannot point to a single middle value, so we locate the *median class* and interpolate within it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Steps:\n1. Build the **cumulative frequency (cf)** column by running-totalling the frequencies.\n2. Compute `n/2`, where n = Sum(f).\n3. The **median class** is the first class whose cumulative frequency is greater than or equal to n/2."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Four classes have frequencies 3, 7, 12 and 8. The running totals start 3, 10, … What is the third cumulative frequency? ___",
+      "accepted": [
+        "22"
+      ],
+      "explain": "Keep adding: 3, then 3 + 7 = 10, then 10 + 12 = **22**, then 22 + 8 = 30. The last cf is always the total, n."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Classes 0-10: 4, 10-20: 9, 20-30: 15, 30-40: 8, 40-50: 4, so n = 40. Which is the median class?",
+      "options": [
+        "10-20",
+        "30-40",
+        "20-30",
+        "40-50"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The cf at the end of 10-20 is only 4 + 9 = 13, still below n/2 = 20.",
+        "30-40 is past the middle: the cf already reached 20 in the class before it.",
+        null,
+        "40-50 is the last class. Its cf is n itself, but the middle is reached much earlier."
+      ],
+      "explain": "Cumulative frequencies: 4, 13, **28**, 36, 40. n/2 = 20, and the first cf to reach 20 is 28, so the median class is **20-30**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "4. Apply the formula:\n`Median = l + ( (n/2 - cf) / f ) * h`\nwhere\n- l = lower limit of the median class,\n- cf = cumulative frequency of the class *before* the median class,\n- f = frequency of the median class,\n- h = class size."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Finish the same example: l = 20, cf = 13, f = 15, h = 10, n/2 = 20. Median = 20 + ((20 − 13)/15) × 10 = ___ (2 d.p.)",
+      "accepted": [
+        "24.67"
+      ],
+      "tolerance": 0.01,
+      "explain": "(20 − 13)/15 = 7/15, and 7/15 × 10 = 4.67, so the median is 20 + 4.67 = **24.67**. It sits inside 20-30, as the median class says it must."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The fraction (n/2 - cf)/f tells you how far *into* the median class the true middle lies, and multiplying by h converts that into actual data units."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Start, walk, scale",
+      "body": "Read the median formula as a journey: **start** at l, the lower edge of the median class; **walk** the fraction of that class you still need, (n/2 − cf)/f; **scale** that fraction into real units by multiplying by the class width h."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "itqgfAa2zm8",
+        "duration": 333,
+        "title": "Median of Grouped Data | Statistics | Class 10 | Maths | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "itqgfAa2zm8",
+          "title": "Median of Grouped Data | Statistics | Class 10 | Maths | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how the median class is found from the cumulative frequencies, and how the formula then pins the median down inside it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, a cumulative frequency column is built before the formula is used. What is it for?",
+      "options": [
+        "To find the class with the highest frequency",
+        "To find which class holds the (n/2)th observation",
+        "To work out the class marks",
+        "To check that the frequencies add up to 100"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The highest frequency gives the modal class. The median needs running totals.",
+        null,
+        "Class marks come from the class limits, not from adding frequencies.",
+        "The frequencies add up to n, whatever n is. The running totals show where the middle falls."
+      ],
+      "explain": "The running totals show how many observations lie below each class boundary, so you can see which class contains the **(n/2)th** observation: the median class."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Marks of 50 students:\n- 0-10 : f = 5\n- 10-20 : f = 10\n- 20-30 : f = 20\n- 30-40 : f = 10\n- 40-50 : f = 5\n\n**Cumulative frequencies:** 5, 15, 35, 45, 50. Here n = 50 so n/2 = 25."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Cumulative frequencies 5, 15, 35, 45, 50 and n/2 = 25. What's the next step?",
+      "options": [
+        "Take the class whose cf is exactly 25",
+        "Find the first cf that reaches or passes 25",
+        "Take the class with the biggest frequency"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "No cf here is exactly 25, and it rarely is. Look for the first one that reaches or passes it.",
+        null,
+        "The biggest frequency gives the modal class. Here it happens to be the same class, but that's luck."
+      ],
+      "reveal": "The first cf that reaches or passes 25 is **35**, which belongs to the class **20-30** — this is the median class.",
+      "explain": "15 is below 25 but 35 passes it, so the 25th mark lies in the class 20-30."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The median class is 20-30. What's the next step?",
+      "options": [
+        "Read off l = 20, cf = 35, f = 20, h = 10",
+        "Read off l = 30, cf = 15, f = 20, h = 10",
+        "Read off l = 20, cf = 15, f = 20, h = 10"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "35 is the cf of the median class itself. The formula needs the cf of the class *before* it.",
+        "30 is the upper limit. l is the lower limit of the median class.",
+        null
+      ],
+      "reveal": "Read off: l = 20, cf (of class before) = 15, f = 20, h = 10.\n`Median = 20 + ((25 - 15)/20)*10 = 20 + (10/20)*10 = 20 + 5 = 25`.\n\nSo the median mark is **25**.",
+      "explain": "Median = 20 + ((25 − 15)/20) × 10 = 25. Ten more observations are needed out of the 20 in the class, so the median is halfway through it."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Ages of 60 visitors to a museum in Pune: 0-20: 10, 20-40: 18, 40-60: 20, 60-80: 12. Find the median age. ___",
+      "accepted": [
+        "42"
+      ],
+      "explain": "cf: 10, 28, 48, 60. n/2 = 30, first reached by 48, so the median class is 40-60: l = 40, cf = 28, f = 20, h = 20. Median = 40 + ((30 − 28)/20) × 20 = 40 + 2 = **42** years."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The **modal class** is the class with the highest frequency. Within it, the mode is estimated by:\n`Mode = l + ( (f1 - f0) / (2*f1 - f0 - f2) ) * h`\nwhere\n- l = lower limit of the modal class,\n- f1 = frequency of the modal class,\n- f0 = frequency of the class *before* the modal class,\n- f2 = frequency of the class *after* the modal class,\n- h = class size."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-statistics-and-probability-l3/buttercup-petals.jpg",
+        "width": 319,
+        "height": 767,
+        "alt": "An old printed frequency chart with a dashed curve. The horizontal axis is labelled Scale of Petals, 5 to 12; the vertical axis Scale of Buttercups. The bar for 5 petals is by far the tallest, about 130, and the bars shrink quickly for 6, 7, 8 and more petals.",
+        "caption": "A frequency chart from the 1911 Encyclopaedia Britannica, after H. de Vries: how many buttercup flowers had 5, 6, 7 or more petals.",
+        "credit": {
+          "title": "File:EB1911 Variation and Selection - distribution - petals by buttercups.jpg",
+          "author": "H. de Vries",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:EB1911_Variation_and_Selection_-_distribution_-_petals_by_buttercups.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the chart: the bar for 5 petals is about 130 flowers tall, and every other bar is much shorter. What is the mode of the petal counts?",
+      "options": [
+        "12 petals, the largest value",
+        "8 petals, halfway along the axis",
+        "5 petals",
+        "130 petals"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The mode is the most *frequent* value, not the largest.",
+        "The middle of the axis isn't an average of the flowers at all.",
+        null,
+        "130 is a frequency (how many flowers), not a number of petals."
+      ],
+      "explain": "The tallest bar is the highest frequency, so the mode is **5 petals**. In a grouped table, the class with the tallest bar is the **modal class**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Worked example** (marks of 55 students):\n- 0-10 : 6\n- 10-20 : 9\n- 20-30 : 12\n- 30-40 : 20  <- highest frequency, modal class\n- 40-50 : 8"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The modal class is 30-40, with frequency 20. Which values go into the mode formula?",
+      "options": [
+        "l = 30, f1 = 20, f0 = 9, f2 = 12, h = 10",
+        "None: the class mark, 35, is the mode",
+        "l = 30, f1 = 20, f0 = 12, f2 = 8, h = 10"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "9 and 12 belong to the classes two places and one place before. f0 is the class just before (12) and f2 the class just after (8).",
+        "The class mark is only a rough guess. The formula shifts the mode towards the fuller neighbouring class.",
+        null
+      ],
+      "explain": "f0 is the class **just before** (20-30: 12) and f2 the class **just after** (40-50: 8). The next card puts them into the formula."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Here l = 30, f1 = 20, f0 = 12, f2 = 8, h = 10.\n`Mode = 30 + ((20 - 12)/(2*20 - 12 - 8))*10 = 30 + (8/20)*10 = 30 + 4 = 34`."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Lean towards the fuller neighbour",
+      "body": "Before using the formula, guess: the mode leans towards whichever neighbour class is fuller. Here the class before (12) beats the class after (8), so the mode should land below the class mark 35. It does: 34."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Cups of tea sold per hour at a stall: 10-20: 5, 20-30: 9, 30-40: 15, 40-50: 11, 50-60: 4. Find the mode. ___",
+      "accepted": [
+        "36"
+      ],
+      "explain": "Modal class 30-40: l = 30, f1 = 15, f0 = 9, f2 = 11, h = 10. Mode = 30 + ((15 − 9)/(30 − 9 − 11)) × 10 = 30 + (6/10) × 10 = **36**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Raw or cumulative?",
+      "instructions": "Tap each job into the column of numbers it uses.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "raw",
+            "label": "Raw frequencies (f)"
+          },
+          {
+            "id": "cum",
+            "label": "Cumulative frequencies (cf)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Finding the median class",
+            "group": "cum"
+          },
+          {
+            "text": "cf in the median formula",
+            "group": "cum"
+          },
+          {
+            "text": "Checking the cf before the median class is below n/2",
+            "group": "cum"
+          },
+          {
+            "text": "Finding the modal class",
+            "group": "raw"
+          },
+          {
+            "text": "f0 and f2 in the mode formula",
+            "group": "raw"
+          },
+          {
+            "text": "f in the median formula",
+            "group": "raw"
+          }
+        ]
+      },
+      "explain": "The median needs running totals to *find* its class, but the f in its formula is the plain frequency of the median class. Everything about the mode uses **raw** frequencies only."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "For a moderately skewed distribution the three averages are linked by the **empirical relationship**:\n`Mode = 3*Median - 2*Mean`.\nGiven any two averages you can estimate the third. Boards often test this directly."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "For a moderately skewed distribution the mean is 40 and the median is 37. Estimate the mode. ___",
+      "accepted": [
+        "31"
+      ],
+      "explain": "Mode = 3 × Median − 2 × Mean = 3 × 37 − 2 × 40 = 111 − 80 = **31**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "The 3 goes with the middle",
+      "body": "Mode = **3 Median** − 2 Mean: the bigger multiplier belongs to the **middle** average. Check it on symmetric data: if mean = median = 50, the mode is 150 − 100 = 50, exactly as it should be."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Error-checks and pitfalls**\n- The median needs the *cumulative* frequency of the class **before** the median class, not of the median class itself.\n- The mode formula uses raw frequencies f0, f1, f2 — do **not** use cumulative frequencies here.\n- Always confirm your median class by checking that the previous cf is below n/2 and the current cf is at or above it.\n- If two classes tie for the highest frequency, the distribution is bimodal and the simple formula does not apply cleanly."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Classes 0-10: 6, 10-20: 14, 20-30: 14, 30-40: 6. The simple mode formula gives one clean answer here.",
+      "answer": false,
+      "why": "Two classes tie for the highest frequency (14), so the distribution is bimodal and the simple formula doesn't apply cleanly.",
+      "explain": "The mode formula assumes one tallest class with lower neighbours either side. A tie means there is no single modal class."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: in the worked example (n/2 = 25, median class 20-30, f = 20), a student uses cf = 35, the median class's own cf, instead of 15. What goes wrong?",
+      "options": [
+        "They get 15, which isn't even inside the median class 20-30",
+        "Nothing: they still get 25",
+        "They get 30, the top of the class",
+        "They get 35"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The cf changed from 15 to 35, so the answer must change too. Work it out: 20 + ((25 − 35)/20) × 10.",
+        "Work it out: (25 − 35)/20 is negative, so the answer falls *below* 20, not up to 30.",
+        "35 is the cf they used, not the answer. Put it into the formula."
+      ],
+      "explain": "20 + ((25 − 35)/20) × 10 = 20 − 5 = **15**, which lies outside 20-30. A median outside its own median class is the quickest sign you used the wrong cf."
+    }
+  ]
+}

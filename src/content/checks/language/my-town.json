@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Places you'll mention every day: **el parque** (*park*), **el colegio** (*school*), **la biblioteca** (*library*), **la piscina** (*swimming pool*), **el supermercado** (*supermarket*), **el cine** (*cinema*) and **la plaza** (*town square*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Aarav wants to go swimming after school. Where does he go?",
+      "options": [
+        "el cine",
+        "la plaza",
+        "la piscina",
+        "el colegio"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "El cine is the cinema: good for films, not for swimming.",
+        "La plaza is the town square. Look for the swimming pool.",
+        null,
+        "El colegio is the school, and he has just left it."
+      ],
+      "explain": "**La piscina** is the *swimming pool*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Meera's family buys rice, milk and vegetables for the week. Which place do they go to?",
+      "options": [
+        "el supermercado",
+        "el parque",
+        "la biblioteca",
+        "el cine"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "El parque is the park. You can't buy groceries there.",
+        "La biblioteca lends books. Food shopping happens somewhere else.",
+        "El cine shows films. Look for the shop."
+      ],
+      "explain": "Groceries come from **el supermercado**, the *supermarket*. It looks almost the same as the English word."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Watch for the false friend: **la biblioteca** is the *library*, where you borrow books. A bookshop is *la librería*. Mixing them up is one of the most common slips in Spanish reading papers."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/my-town/street-signs-altea.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A painted tile sign on a white wall, with decorative blue and yellow swirls, reading BIBLIOTECA MUNICIPAL JOAN FUSTER.",
+        "caption": "A tile sign on a white wall in Altea, a town in Spain: Biblioteca Municipal, the town's public library.",
+        "credit": {
+          "title": "File:Street signs in Altea 04.jpg",
+          "author": "19Tarrestnom65",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_signs_in_Altea_04.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the sign on the wall says **BIBLIOTECA MUNICIPAL**. What can you do inside this building?",
+      "options": [
+        "Buy new books",
+        "Go for a swim",
+        "Watch a film",
+        "Borrow books"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is the false friend. A shop that sells books is la librería, not la biblioteca.",
+        "A swimming pool is la piscina.",
+        "Films are shown at el cine.",
+        null
+      ],
+      "explain": "**La biblioteca** is the *library*, where you borrow books. *Municipal* means it belongs to the town."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Library or bookshop?",
+      "body": "*Librería* looks like *library*, but it is a shop: you pay there. Link **biblio**teca to English *bibliography*, a list of books you have read, and remember: a biblioteca lends, a librería sells."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Kabir wants to buy a new comic. He should go to *la librería*, not *la biblioteca*.",
+      "answer": true,
+      "why": "Buying books happens at la librería, the bookshop. La biblioteca is the library, where books are borrowed.",
+      "explain": "Bookshop: **la librería**. Library: **la biblioteca**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Spanish *hay* means *there is*. How do you think you say **there are two cinemas**?",
+      "options": [
+        "hay dos cines",
+        "hayn dos cines"
+      ],
+      "answer": 0,
+      "reveal": "**Hay dos cines.** *Hay* stays exactly the same for one thing or many.",
+      "explain": "The next card shows hay with a park and two cinemas."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two small words describe a whole town. **Hay** means *there is* or *there are* — it introduces things: **En mi ciudad hay un parque y dos cines** (*in my town there is a park and two cinemas*). *Hay* never changes, whether you mention one thing or many."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which sentence means **In my town there are three parks**?",
+      "options": [
+        "En mi ciudad hayen tres parques.",
+        "En mi ciudad hay tres parques.",
+        "En mi ciudad está tres parques.",
+        "En mi ciudad es tres parques."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There is no form *hayen*. Hay never changes, even for many things.",
+        null,
+        "Está says where something is. To introduce things, use hay.",
+        "Es means *is*, but it doesn't introduce things that exist. Use hay."
+      ],
+      "explain": "**Hay** introduces the parks, and it stays the same for one park or three: **hay tres parques**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Está** says *where* something specific is: **El parque está cerca de mi casa** (*the park is near my house*). Quick test: introducing something new? Use **hay**. Locating something you've already named? Use **está**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Hay or está?",
+      "instructions": "Each sentence has a gap. Does it introduce something new (hay) or say where something is (está)? Tap each sentence into its group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "hay",
+            "label": "hay (introduces)"
+          },
+          {
+            "id": "esta",
+            "label": "está (locates)"
+          }
+        ],
+        "items": [
+          {
+            "text": "En mi ciudad ___ dos piscinas.",
+            "group": "hay"
+          },
+          {
+            "text": "___ un cine nuevo en la plaza.",
+            "group": "hay"
+          },
+          {
+            "text": "En Pune ___ muchos parques.",
+            "group": "hay"
+          },
+          {
+            "text": "La piscina ___ cerca de mi casa.",
+            "group": "esta"
+          },
+          {
+            "text": "El colegio ___ cerca de la plaza.",
+            "group": "esta"
+          },
+          {
+            "text": "Mi casa ___ cerca de la biblioteca.",
+            "group": "esta"
+          }
+        ]
+      },
+      "explain": "Sentences that bring in something new (*dos piscinas*, *un cine nuevo*, *muchos parques*) take **hay**. Sentences that say where a named place is (*la piscina*, *el colegio*, *mi casa*) take **está**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Look at the little word",
+      "body": "After **un, una** or a number (dos, tres), you are introducing: use **hay**. After **el, la** or **mi**, the place is already known: use **está**. *Hay un parque. El parque está cerca.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ananya writes: *En mi ciudad está un supermercado.* What should she change?",
+      "options": [
+        "Change está to hay",
+        "Change está to es",
+        "Change supermercado to supermercados",
+        "Nothing: it is correct"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Es doesn't introduce things that exist either. The sentence needs hay.",
+        "The number of supermarkets isn't the problem. Look at the verb.",
+        "She is introducing a supermarket for the first time (un supermercado), so está is the wrong word."
+      ],
+      "explain": "The supermarket is being introduced (*un* supermercado), so it needs **hay**: *En mi ciudad hay un supermercado.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "To ask where something is: **¿Dónde está la biblioteca?** The answer uses direction phrases: **sigue todo recto** (*carry straight on*), **gira a la derecha** (*turn right*), **gira a la izquierda** (*turn left*), **cerca de** (*near*) and **lejos de** (*far from*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A friend tells you: *gira a la izquierda*. What do you do?",
+      "options": [
+        "Turn right",
+        "Turn left",
+        "Carry straight on",
+        "Stop: it's far away"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Right is a la derecha. Izquierda is the other way.",
+        null,
+        "Straight on is todo recto.",
+        "Far from is lejos de. Gira means turn."
+      ],
+      "explain": "**Gira** means *turn* and **a la izquierda** means *to the left*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "A girl in the square asks you: *¿Dónde está la piscina?* Which reply gives her directions?",
+      "options": [
+        "Hay una piscina.",
+        "Sigue todo recto y gira a la izquierda.",
+        "La piscina es grande."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That only says a pool exists. She wants to know how to get there.",
+        null,
+        "That says the pool is big, not how to reach it."
+      ],
+      "reveal": "A full exchange: — ¿Dónde está la piscina? — Sigue todo recto y gira a la izquierda.",
+      "explain": "Directions use the phrases from the card: *sigue todo recto* (straight on), then *gira a la izquierda* (turn left)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Está cerca del parque. Notice **del** — Spanish squeezes *de + el* into one word."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Fill the gap: *La biblioteca está cerca ___ colegio.* (el colegio = the school)",
+      "options": [
+        "de el",
+        "de la",
+        "del",
+        "a el"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Spanish never writes de el side by side. It squeezes them into one word.",
+        "Colegio goes with el, not la.",
+        null,
+        "Cerca goes with de, not a."
+      ],
+      "explain": "*Cerca de* + *el colegio* becomes **cerca del colegio**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Only el gets squeezed",
+      "body": "**de + el = del**, but **de + la** stays as two words: *cerca del parque*, *cerca de la plaza*. If you hear *la*, nothing joins up."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In Jaipur, Ishaan asks the way to the library. The answer is: *Sigue todo recto y gira a la derecha. Está lejos del colegio.* Which is true?",
+      "options": [
+        "Turn left, and the library is near the school.",
+        "Go straight on, turn left, and it is far from the school.",
+        "Turn right straight away, and it is next to the park.",
+        "Go straight on, turn right, and it is far from the school."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Derecha is right, not left, and lejos means far, not near.",
+        "Straight on is right, but derecha means right, not left.",
+        "First he goes straight on (todo recto), and the park isn't mentioned.",
+        null
+      ],
+      "explain": "*Sigue todo recto* (straight on), *gira a la derecha* (turn right), *lejos del colegio* (far from the school)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Most Spanish towns are built around **la plaza**, the main square, ringed by cafés, the town hall and often a church. In the evening, families stroll around it — a ritual called **el paseo** — and friends meet *en la plaza* the way friends in India might meet at the local market."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/my-town/plaza-mayor-salamanca.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A corner of a large stone square ringed by tall golden-brown buildings with balconies and arches, with rows of café tables and chairs in front of the arches and people walking across the square.",
+        "caption": "La Plaza Mayor in Salamanca, Spain: tall buildings ring the square, with café tables set out in front of the arches.",
+        "credit": {
+          "title": "File:Plaza Mayor, Salamanca, Spain.jpg",
+          "author": "Thehelpfulone",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_Spain.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the Plaza Mayor in Salamanca. There are rows of café tables and chairs in front of the arches. What does the lesson say usually rings a Spanish plaza?",
+      "options": [
+        "Factories and warehouses",
+        "Cafés, the town hall and often a church",
+        "Swimming pools and cinemas",
+        "Only houses"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A plaza is the busy heart of the town, not an industrial area.",
+        null,
+        "A town may have these, but they aren't what rings the main square.",
+        "The square is a meeting place, ringed by cafés and public buildings."
+      ],
+      "explain": "A Spanish plaza is ringed by **cafés, the town hall and often a church**, which is why everyone meets there."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "*El paseo* is the name for the evening stroll families take around the plaza.",
+      "answer": true,
+      "why": "El paseo is the evening ritual of strolling around the main square.",
+      "explain": "In the evening, families do **el paseo** around **la plaza**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Now describe your own town with what you have: *En mi ciudad hay un supermercado y un parque, pero no hay cine.* Using **hay** and **no hay** to compare your real neighbourhood with a Spanish one is a great way to link what you learn to the real world."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Zoya lives in a small town near Kochi. It has a park and a library, but no cinema. Which sentence describes it?",
+      "options": [
+        "En mi ciudad hay un parque y una biblioteca, pero hay no cine.",
+        "En mi ciudad está un parque y una biblioteca, pero no está cine.",
+        "En mi ciudad hay un parque y una biblioteca, pero no hay cine.",
+        "En mi ciudad hay un parque y una biblioteca, pero no cine hay."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "No goes before hay: no hay, not hay no.",
+        "These places are being introduced, so the sentence needs hay, and no hay for the missing cinema.",
+        null,
+        "Keep the order no hay, then the thing: no hay cine."
+      ],
+      "explain": "Introduce what exists with **hay**, and what's missing with **no hay**: *pero no hay cine*."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Rahul's town has a swimming pool but no cinema. Write the Spanish word for *swimming pool*: En mi ciudad hay una ___, pero no hay cine.",
+      "accepted": [
+        "piscina"
+      ],
+      "explain": "A swimming pool is **la piscina**, so *hay una piscina*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which sentence first introduces a library and then says where it is?",
+      "options": [
+        "Está una biblioteca y hay cerca del colegio.",
+        "Hay una biblioteca y hay cerca del colegio.",
+        "Está una biblioteca y está cerca del colegio.",
+        "Hay una biblioteca y está cerca del colegio."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The two verbs are swapped. Introduce with hay, then locate with está.",
+        "Hay introduces the library, but locating it needs está.",
+        "Está can't introduce something new. Start with hay.",
+        null
+      ],
+      "explain": "**Hay una biblioteca** introduces it; **está cerca del colegio** says where it is. Each verb does its own job."
+    }
+  ]
+}

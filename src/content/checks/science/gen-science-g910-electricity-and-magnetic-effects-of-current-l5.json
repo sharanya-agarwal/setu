@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "In 1820 **Hans Christian Oersted** noticed that a compass needle placed near a current-carrying wire was deflected, and that the deflection reversed when the current reversed. Conclusion: **a current-carrying conductor produces a magnetic field around it.** Electricity and magnetism are two aspects of one phenomenon."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In Oersted's experiment, reversing the current in the wire makes the compass needle swing the same way as before.",
+      "answer": false,
+      "why": "Oersted saw the deflection **reverse** when the current reversed. The magnetic field around the wire depends on the direction of the current.",
+      "explain": "A current-carrying wire makes a magnetic field around it, and flipping the current flips the field, so the needle swings the other way."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **magnetic field** is the region around a magnet or current in which a magnetic force acts. It is a **vector** quantity with SI unit the **tesla (T)**. **Magnetic field lines** run from N to S outside a magnet, form **closed continuous loops**, and **never intersect** (two directions of field at one point is impossible). Closer lines mean a stronger field."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Why can two magnetic field lines **never cross**?",
+      "options": [
+        "The field would have two directions at one point, which is impossible",
+        "Field lines repel each other",
+        "Field lines only run from S to N",
+        "They can cross, but only inside a magnet"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is not the reason. A field line shows the field's direction at each point.",
+        "Outside a magnet they run from N to S, and this doesn't explain crossing anyway.",
+        "They never cross anywhere: a crossing would give one point two field directions."
+      ],
+      "explain": "A field line shows which way the field points. Where two lines crossed, the field would point **two ways at once**, which is impossible."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**1. Straight current-carrying conductor (described).** The field lines are **concentric circles** in a plane perpendicular to the wire, centred on the wire. Their direction is given by the **right-hand thumb rule** (Maxwell's corkscrew rule): *grasp the conductor in your right hand with the thumb pointing along the conventional current; the curl of the fingers gives the direction of the field lines.*\n- Field strength B ∝ **I** (current) and B ∝ **1/r** (distance) — the circles get further apart as you move away.\n- Symbols: a **dot (·)** means field or current out of the page; a **cross (x)** means into the page."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A compass sits **2 cm** from a long straight wire. It is moved to **6 cm** away, with the same current. The field strength there is…",
+      "options": [
+        "3 times stronger",
+        "the same",
+        "one third as strong",
+        "one ninth as strong"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Further from the wire, the field gets weaker, not stronger.",
+        "B ∝ 1/r, so distance matters.",
+        null,
+        "B ∝ 1/r, not 1/r². Three times as far gives one third."
+      ],
+      "explain": "B ∝ 1/r: 3 times the distance gives **one third** of the field. That is why the circles spread further apart as you move away."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Thumbs up for current",
+      "body": "Give the wire a **thumbs up** with your right hand: thumb along the current, and your curled fingers show the field going round. For a **solenoid**, swap jobs: fingers curl with the current, thumb points to **N**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**2. Circular loop (described).** Every element of the loop contributes circular lines; near the wire they are circles, but at the **centre of the loop all the contributions add**, and the field there is nearly **straight and perpendicular to the plane of the loop**. B ∝ I, B ∝ **n** (number of turns), and B ∝ 1/r (radius). *n* turns act like *n* separate loops, so their fields add."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "**3. Solenoid (described).** A solenoid is a long coil of many closely wound insulated turns. Inside, the field is **strong, uniform and parallel to the axis** — the lines are straight, equally spaced and all in the same direction. Outside, the pattern is exactly that of a **bar magnet**, emerging from one end (the N pole) and re-entering at the other (S pole). Use the right-hand thumb rule for a solenoid: *curl the fingers of the right hand along the current in the turns, and the thumb points to the N pole.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l5/coil-and-magnet-filings.jpg",
+        "width": 500,
+        "height": 386,
+        "alt": "Two patterns of iron filings side by side. Left (a): a coil of wire with filings lying in straight lines through its middle and curving round outside it. Right (b): a bar magnet, N at the top and S at the bottom, with filings curving round it in the same shape.",
+        "caption": "Iron filings around (a) a current-carrying coil and (b) a bar magnet. Outside, the two patterns look the same.",
+        "credit": {
+          "title": "File:Openstax college-physics 22.10 ironfilings-coil-magnet.jpg",
+          "author": "OpenStax",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Openstax_college-physics_22.10_ironfilings-coil-magnet.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: what do the filings **inside** the coil (a) show about the field there?",
+      "options": [
+        "It is zero inside the coil",
+        "It goes round in circles inside the coil",
+        "It is weak and points in every direction",
+        "It is strong and uniform: straight, parallel lines along the axis"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The filings are packed tightly inside, so the field there is strong, not zero.",
+        "Circles are the pattern round a *straight wire*. Inside a solenoid the lines run straight along the axis.",
+        "The lines inside are straight, evenly spaced and all one way.",
+        null
+      ],
+      "explain": "Inside a solenoid the field is **strong, uniform and parallel to the axis**. Outside, as picture (b) shows, it looks just like a **bar magnet's** field, with an N and an S end."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "**4. Electromagnet.** Insert a **soft iron** core into a solenoid and the field becomes hundreds of times stronger, because the iron is easily magnetised. The strength increases with **more turns**, **larger current**, and a **soft iron core**. Soft iron is used (not steel) because it is a **temporary magnet** — it loses its magnetism the instant the current stops, which is essential for cranes, electric bells, relays and MRI-style switching. Permanent magnets are made of **steel** or alnico for the opposite reason."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Soft iron or steel?",
+      "instructions": "Does each job need a magnet that switches off when the current stops, or one that stays magnetic? Tap each into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "t",
+            "label": "Temporary magnet (soft iron)"
+          },
+          {
+            "id": "p",
+            "label": "Permanent magnet (steel or alnico)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Core of a scrap-yard crane magnet",
+            "group": "t"
+          },
+          {
+            "text": "Core of an electric bell",
+            "group": "t"
+          },
+          {
+            "text": "Core of a relay switch",
+            "group": "t"
+          },
+          {
+            "text": "Compass needle",
+            "group": "p"
+          },
+          {
+            "text": "Bar magnet for the school lab",
+            "group": "p"
+          },
+          {
+            "text": "Magnet in a toy DC motor",
+            "group": "p"
+          }
+        ]
+      },
+      "explain": "A crane must **drop** its load when the current stops, and a bell or relay must spring back, so they need **soft iron**, a temporary magnet. A compass needle, a lab bar magnet and a toy motor's magnet must stay magnetic, so they use **steel** or alnico."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "If a current produces a magnetic field, then a magnet must exert a force back on a current-carrying conductor. Place a wire carrying current perpendicular to a magnetic field and it experiences a **force**.\n\n**Fleming's left-hand rule (for motors).** Stretch the **thumb, forefinger and centre finger of the LEFT hand** mutually perpendicular:\n- **Fore**finger → direction of the magnetic **Field** (N to S)\n- **Centre** finger → direction of the conventional **Current**\n- **Thumb** → direction of the **Thrust** (force / motion)\n\nMnemonic: *FBI* — Force (thumb), B-field (forefinger), Current (centre)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The force is **greatest when the conductor is perpendicular to the field** and **zero when it is parallel** to it. Reversing either the current or the field reverses the force; reversing **both** leaves it unchanged."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "0nMLSkoso00",
+        "duration": 344,
+        "title": "Numerical: Fleming's left hand rule | Magnetic Effects of Current | Class 10 |Science | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "0nMLSkoso00",
+          "title": "Numerical: Fleming's left hand rule | Magnetic Effects of Current | Class 10 |Science | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how to hold your left hand to find the direction of the force, worked through several problems. A moving positive charge counts as a current in the direction it moves."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, Fleming's left-hand rule gives the direction of the force. A wire's force points **upwards**. If you reverse **both** the current and the magnetic field, the force…",
+      "options": [
+        "points downwards",
+        "still points upwards",
+        "becomes zero",
+        "points sideways"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Reversing *one* of them flips the force. Reversing both flips it twice.",
+        null,
+        "The wire is still across the field with a current in it, so there is still a force.",
+        "Reversing directions can only flip the force, not turn it sideways."
+      ],
+      "explain": "Reverse the current: the force flips. Reverse the field as well: it flips back. So reversing **both** leaves the force **unchanged**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**The DC electric motor (described).** A rectangular coil **ABCD** of insulated wire is mounted on an axle between the poles of a permanent magnet. Current enters through carbon **brushes** and a **split-ring commutator**.\n- Current flows one way in arm AB and the opposite way in arm CD. Since these arms carry current in opposite directions in the same field, Fleming's left-hand rule gives forces in **opposite directions** — up on one, down on the other. This pair of forces forms a **couple** that rotates the coil."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "- After half a rotation the arms have swapped sides, and without intervention the couple would reverse and the coil would swing back. The **split-ring commutator** solves this: its two half-rings exchange contact with the brushes at exactly this moment, **reversing the current in the coil** so the couple keeps acting in the same rotational sense. The coil turns continuously.\n\nCommercial motors add a **soft iron armature** (increases field strength), many turns of wire, and a powerful electromagnet instead of a permanent magnet. Motors convert **electrical energy into mechanical energy** — in fans, pumps, mixers, drills and electric vehicles."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A student builds a DC motor but joins the coil's ends straight to the battery, with **no split-ring commutator**. What will the coil do?",
+      "options": [
+        "Spin faster than before",
+        "Spin the other way",
+        "Turn about half a rotation, then swing back and stop instead of spinning",
+        "Not move at all from the start"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Without the commutator the couple soon works *against* the rotation.",
+        "It does start turning one way, but it can't keep going.",
+        null,
+        "There is a couple at the start, so it does begin to turn."
+      ],
+      "explain": "After half a rotation the arms swap sides and the couple reverses. The **split-ring commutator** reverses the current in the coil at exactly that moment, so the couple keeps turning it the same way."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Guess first: a bar magnet is pushed **into** a coil joined to a meter, and the needle kicks to the right. What happens when you **pull it out**?",
+      "options": [
+        "The needle kicks to the right again",
+        "The needle kicks to the left",
+        "Nothing: the magnet is leaving"
+      ],
+      "answer": 1,
+      "reveal": "Pulling the magnet out makes the needle deflect the **opposite** way. Moving the magnet makes a current, and reversing the motion reverses the current.",
+      "explain": "This is Faraday's experiment, described on the next card."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Michael Faraday, 1831:** if a current produces magnetism, can magnetism produce a current? Yes — but only when something **changes**.\n\n**Faraday's experiment (described).** Connect a coil to a sensitive **galvanometer** (a centre-zero meter that shows small currents in either direction).\n- Push a bar magnet **into** the coil: the needle **deflects one way**.\n- Hold the magnet **stationary** inside: the needle returns to **zero** — no current.\n- Pull the magnet **out**: the needle deflects the **opposite** way.\n- Move the **coil** instead of the magnet: same result. Move faster, or use a stronger magnet or more turns: a **larger** deflection."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Electromagnetic induction** is the production of an induced emf (and hence current, in a closed circuit) in a conductor when the magnetic field linked with it **changes**. The essential requirement is **relative motion** between conductor and field — a static magnet induces nothing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these will make the galvanometer joined to a coil show a current?",
+      "options": [
+        "A strong magnet resting inside the coil",
+        "The coil and the magnet carried along together at the same speed",
+        "A magnet dropped so it falls through the coil",
+        "A magnet left lying beside the coil"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A static magnet induces nothing, however strong.",
+        "Moving together, there is no *relative* motion, so the field linked with the coil does not change.",
+        null,
+        "Nothing is changing, so no current is induced."
+      ],
+      "explain": "Induction needs a **change** in the magnetic field linked with the coil, which means **relative motion** between them. A falling magnet gives that."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Fleming's right-hand rule (for generators).** Stretch the **thumb, forefinger and centre finger of the RIGHT hand** mutually perpendicular:\n- **Fore**finger → **Field**\n- **Thumb** → **Motion** of the conductor\n- **Centre** finger → **Induced current**\n\nRemember the pairing: **left hand for motors** (current in, motion out), **right hand for generators** (motion in, current out)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "GeneRator = Right",
+      "body": "There is an **R** in gene**R**ator, so it gets the **R**ight hand. The motor gets the left. Same fingers for Field (forefinger) each time; thumb and centre finger swap roles."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Left hand or right hand?",
+      "instructions": "Is each machine using current to make motion (a motor), or motion to make current (a generator)? Tap each into the hand you would use.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "l",
+            "label": "Left-hand rule (motor)"
+          },
+          {
+            "id": "r",
+            "label": "Right-hand rule (generator)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Ceiling fan",
+            "group": "l"
+          },
+          {
+            "text": "Mixer-grinder",
+            "group": "l"
+          },
+          {
+            "text": "Electric scooter's wheel",
+            "group": "l"
+          },
+          {
+            "text": "Bicycle dynamo",
+            "group": "r"
+          },
+          {
+            "text": "Hydroelectric power station",
+            "group": "r"
+          },
+          {
+            "text": "Wind turbine",
+            "group": "r"
+          }
+        ]
+      },
+      "explain": "Fans, mixers and electric scooters put **current in and get motion out**: motors, left hand. Dynamos, power stations and wind turbines put **motion in and get current out**: generators, right hand."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**The AC generator (described).** A coil ABCD is rotated mechanically in a magnetic field. As arm AB moves up and CD moves down, Fleming's right-hand rule gives an induced current flowing round the coil in one sense. After half a rotation the arms have exchanged positions, so the **induced current reverses** — this is **alternating current**. The ends of the coil are connected to two separate **slip rings** pressing against brushes, which simply carry the alternating current out unchanged.\n\n**The one design difference:** an AC generator uses **two slip rings**; a DC generator (and a DC motor) uses a **split-ring commutator**. Change the rings and you change AC to DC."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "An engineer replaces the two slip rings of an AC generator with a split-ring commutator. What comes out now?",
+      "options": [
+        "Alternating current, as before",
+        "Direct current",
+        "No current at all",
+        "Current at twice the frequency"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Slip rings pass the alternating current out unchanged. A commutator is different.",
+        null,
+        "The coil still turns in the field, so a current is still induced.",
+        "The commutator doesn't change the frequency; it flips the connections every half turn."
+      ],
+      "explain": "A split-ring commutator swaps the connections every half turn, just as the induced current reverses, so the output keeps one direction: **DC**. Change the rings and you change AC to DC."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Mains AC.** In India the supply is **220 V, 50 Hz**; in the UK 230 V, 50 Hz; in the USA about 120 V, 60 Hz. At 50 Hz the current completes 50 cycles per second, so it **changes direction 100 times per second — once every 1/100 s = 0.01 s**. AC is used for transmission because its voltage can be stepped up and down efficiently by **transformers**, allowing transmission at high voltage and small current, which minimises I²R losses."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Mains AC in the USA is 60 Hz. In 10 seconds, the current there changes direction ___ times.",
+      "accepted": [
+        "1200",
+        "1,200"
+      ],
+      "explain": "Each cycle has two reversals, so 60 cycles a second means 120 reversals a second, and in 10 s that is **1200**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The mains supply reaching an Indian home consists of three wires, and knowing their colours and functions is examined by every board.\n\n- **Live (phase)** — red in the old Indian code, **brown** in the international code. At about **220 V** relative to earth. Carries the supply in.\n- **Neutral** — black (old) / **blue** (international). At approximately **0 V**. Completes the circuit.\n- **Earth** — **green**, or **green with a yellow stripe**. Connected to a metal plate buried deep in moist earth, at exactly 0 V. It is connected to the **metal body** of appliances."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Ravi's new house uses the international colour code. He finds a **blue** wire. What is it, and roughly what potential is it at?",
+      "options": [
+        "Live, at about 220 V",
+        "Earth, at 0 V",
+        "Neutral, at about 0 V",
+        "Live, at 0 V"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Live is **brown** in the international code (red in the old Indian one).",
+        "Earth is **green**, or green with a yellow stripe.",
+        null,
+        "The live wire is the one at about 220 V, and it is brown."
+      ],
+      "explain": "Blue is **neutral**, at about **0 V**; it completes the circuit. Brown is live (about 220 V); green or green-and-yellow is earth."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The pd between live and neutral is 220 V; between neutral and earth it is nearly zero."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Earthing — the safety net.** If the insulation inside a geyser fails and the live wire touches the metal casing, the casing becomes live at 220 V. Without earthing, the first person to touch it becomes the path to ground. With earthing, the casing is already joined by a **thick, very low-resistance** wire to the ground, so a huge current flows straight to earth, the fuse or MCB blows immediately, and the appliance is isolated. **Earthing gives the leakage current an easy alternative path and keeps the appliance body at zero potential.** That is why all metal-bodied appliances use three-pin plugs, with the **longest and thickest earth pin** — so it connects first and disconnects last."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l5/three-pin-plug.jpg",
+        "width": 500,
+        "height": 906,
+        "alt": "A black three-pin plug of the kind used in India, lying on a speckled floor with its pins pointing up. One pin, at the top, is longer and thicker than the other two.",
+        "caption": "An Indian three-pin plug. The top pin, longer and thicker than the others, is the earth pin.",
+        "credit": {
+          "title": "File:Three-pin plug.jpg",
+          "author": "Srikeit",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three-pin_plug.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the plug in the photo: one pin is longer and thicker. Why is the **earth** pin made that way?",
+      "options": [
+        "So the plug looks balanced",
+        "So it connects first and disconnects last",
+        "Because it carries the most current in normal use",
+        "So it fits only into a 5 A socket"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It's a safety reason, not looks.",
+        null,
+        "In normal use the earth wire carries no current at all; it is there for faults.",
+        "Size isn't about which socket. Think about the order in which the pins touch."
+      ],
+      "explain": "The longest, thickest earth pin **connects first and disconnects last**, so the metal body is always earthed whenever live could reach it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Overloading** — too many appliances switched on in parallel. The total resistance falls, the total current rises, cables overheat by I²R, insulation can melt and fire can result.\n\n**Short circuit** — live and neutral touch directly through damaged insulation. Resistance falls almost to zero, so the current becomes enormous and a spark or fire follows within moments."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A rat chews through a cable so that the live and neutral wires touch. Sparks fly. What is this?",
+      "options": [
+        "Overloading",
+        "Earthing",
+        "Electromagnetic induction",
+        "A short circuit"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Overloading is too many appliances on at once. Here the wires touch directly.",
+        "Earthing is a safety connection to the ground, not a fault.",
+        "Induction needs a changing magnetic field; this is a wiring fault.",
+        null
+      ],
+      "explain": "Live touching neutral directly is a **short circuit**: the resistance falls almost to zero, so the current becomes enormous and a spark or fire follows."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "In both cases the protection is the same: a **fuse or MCB in the live wire**, which melts or trips and breaks the circuit. Domestic circuits are also split into a **5 A lighting circuit** and a **15 A power circuit**, each with its own fuse, so a fault in one does not black out the house."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Because the house has a 5 A lighting circuit and a 15 A power circuit, a fault on the geyser's circuit need not black out the lights.",
+      "answer": true,
+      "why": "Each circuit has its own fuse or MCB. A fault on the power circuit trips only that circuit's protection; the lighting circuit keeps working.",
+      "explain": "Splitting the wiring into separate circuits, each with its own fuse or MCB in the live wire, means **a fault in one does not black out the house**."
+    }
+  ]
+}

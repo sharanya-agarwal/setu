@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The **Black Death** was a devastating outbreak of **plague** that swept across Europe from about 1347 to 1351. It was mainly spread by *fleas* living on black rats, which travelled with goods and people along busy trade routes and aboard ships."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In 1348 a merchant ship sails from one port to the next with sacks of grain and cloth. How could this ship carry the plague with it?",
+      "options": [
+        "The cloth itself was poisoned before it was loaded",
+        "Rats carrying infected fleas hid in the cargo",
+        "The sea breeze blew the disease from port to port",
+        "Ships could not carry the plague at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nobody poisoned the goods. Think about the living things that travelled hidden among them.",
+        null,
+        "Blaming the air was a common idea at the time, but the disease was spread by fleas, not wind.",
+        "Ships were one of the main ways the plague moved, because rats travelled aboard them."
+      ],
+      "explain": "Black rats lived among goods on ships and carts, and the **fleas** on those rats spread the plague. Wherever the cargo was unloaded, the rats and their fleas came ashore too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Crowded towns and thriving trade networks let it move from port to port with terrifying speed, making it one of history's deadliest **pandemics**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/medieval-black-death/plague-spread-map.png",
+        "width": 500,
+        "height": 524,
+        "alt": "A map of Europe coloured by the date the plague arrived. The darkest colour, for 1347, is on Mediterranean coasts and islands such as Sicily and the area around Marseilles. Lighter colours for 1348 to 1351 spread north across France, England, Germany and finally Scandinavia and Russia.",
+        "caption": "How the plague spread across Europe, 1347 to 1351: the darker the colour, the earlier it arrived.",
+        "credit": {
+          "title": "File:Bubonic plague map 2.png",
+          "author": "The original uploader was Bunchofgrapes at English Wikipedia.",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubonic_plague_map_2.png"
+        }
+      },
+      "say": "This map shows when the plague reached each part of Europe. Find the darkest colour first."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the map: the darkest colour shows where the plague arrived first, in 1347. Where was that?",
+      "options": [
+        "Norway and Sweden in the far north",
+        "Inland cities such as Prague and Vienna",
+        "Mediterranean ports and islands, such as Marseilles and Sicily",
+        "Everywhere in Europe on the same day"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The far north is the palest colour: the plague reached it last, around 1350 to 1351.",
+        "Inland cities were reached later, as the disease travelled along roads and rivers from the coast.",
+        null,
+        "The map uses different colours for different years, so it did not arrive everywhere at once."
+      ],
+      "explain": "It first arrived at **Mediterranean ports** in 1347, carried by ships. From there it moved port to port and then inland, reaching the far north last. Even without the map, the lesson tells you why: ships and trade routes carried it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Ship, rat, flea, person",
+      "body": "Think of a relay race: the **ship** carries the **rat**, the rat carries the **flea**, and the flea bites a **person**. Busy trade routes were the race track, which is why ports were hit first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The plague set off a powerful cause-and-consequence chain. Millions of deaths led to a severe **labour shortage**. Because surviving workers were now scarce and valuable, they could demand higher **wages** and greater freedom. Over time, this shift in bargaining power helped *serfdom* and the old feudal ties to decline."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/medieval-black-death/tournai-burials.jpg",
+        "width": 400,
+        "height": 418,
+        "alt": "A medieval painting of a crowd of townspeople carrying wooden coffins on their shoulders, piling them up, while a man in the corner digs a grave.",
+        "caption": "People of Tournai (in today's Belgium) burying plague victims in 1349, painted in a chronicle written in the town at the time.",
+        "credit": {
+          "title": "File:Burying Plague Victims of Tournai.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burying_Plague_Victims_of_Tournai.jpg"
+        }
+      },
+      "say": "This picture was painted by someone living through the plague. Count the coffins."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the people of one town carry coffin after coffin to be buried. What problem would so many deaths soon cause for the lords who owned the land around the town?",
+      "options": [
+        "Too few workers left to farm their fields",
+        "Too many workers, so wages would fall",
+        "More land would need to be given to the king",
+        "No problem, because the dead were easily replaced"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "So many deaths means fewer workers, not more, and fewer workers pushes wages up.",
+        "The plague did not change who owed land to the king. Think about who would work the fields now.",
+        "Millions died in a few years. Workers could not be replaced quickly."
+      ],
+      "explain": "So many deaths led to a **labour shortage**: too few people left to plough, sow and harvest. That shortage is the first link in the chain of consequences."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the chain of consequences in order, from the first cause to the long-term result.",
+      "items": [
+        "Millions of people die of plague",
+        "A severe labour shortage",
+        "Survivors demand higher wages and greater freedom",
+        "Serfdom and the old feudal ties decline"
+      ],
+      "explain": "Deaths cause the **labour shortage**; scarce workers can **demand more**; over time that bargaining power helps **serfdom decline**. Each link causes the next."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "One disease, therefore, helped reshape the whole structure of society — a long-term consequence far bigger than the immediate deaths."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Agnes is a serf who survived the plague. A lord in the next village offers her double pay to come and harvest his fields. Why can Agnes suddenly bargain like this?",
+      "options": [
+        "The king ordered every lord to double wages",
+        "Lords now had more workers than they needed",
+        "Serfdom had already ended everywhere in 1348",
+        "Workers were scarce, so her labour had become valuable"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Rulers actually tried to hold wages down. The pressure came from the shortage of workers.",
+        "It was the opposite: lords had too few workers after so many deaths.",
+        "Serfdom declined slowly, over many years. The shortage is what started to loosen it.",
+        null
+      ],
+      "explain": "With so many dead, **surviving workers were scarce and valuable**, so lords competed for them. That shift in bargaining power is how a disease helped weaken serfdom."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Historians estimate the Black Death killed roughly *one third* of Europe's population. To picture the scale, imagine a village of 240 people: losing a third means about 240 ÷ 3 = 80 deaths."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A town of 360 people loses about one third of them to the plague. About how many people die? ___ people",
+      "accepted": [
+        "120"
+      ],
+      "explain": "One third means dividing by 3: 360 ÷ 3 = **120** people. The other two thirds, 240 people, survive."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Died or survived?",
+      "body": "Read the question twice: does it ask how many **died** or how many were **left**? For one third: deaths = total ÷ 3, survivors = total − deaths. For 360 people that is 120 died and 240 left. Mixing them up is the most common slip."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Estimates vary because record-keeping was patchy, so historians treat these figures as careful approximations rather than exact counts — a useful reminder to question the *reliability* of old data."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "ySClB6-OH-Q",
+        "duration": 252,
+        "title": "The past, present, and future of the bubonic plague - Sharon N. DeWitte",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "ySClB6-OH-Q",
+          "title": "The past, present, and future of the bubonic plague - Sharon N. DeWitte",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what really causes plague, how many people the Black Death killed, and how scientists study the skeletons of its victims."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Compare the shares",
+      "instructions": "Set the bar to 1/3, then to 1/5. Watch how much of the bar is shaded each time, and the percentage under it.",
+      "widget": {
+        "type": "fraction-bars",
+        "numerator": 1,
+        "denominator": 3
+      },
+      "challenge": {
+        "scenario": "Death rates differed from place to place. Suppose the records of one English village suggest that about 2 in every 5 villagers died.",
+        "target": {
+          "numerator": 2,
+          "denominator": 5
+        },
+        "ask": {
+          "prompt": "Set the bar to show the village's share. What percentage of the village is that?",
+          "answer": 40,
+          "unit": "%",
+          "reads": "percent"
+        },
+        "hints": [
+          "Set the Denominator slider to the number of equal parts (5), then the Numerator slider to the parts shaded (2).",
+          "Each fifth is 20% of the bar, so two fifths is 2 × 20%. Read the percentage under the bar."
+        ],
+        "explain": "2/5 = 2 ÷ 5 = 0.4, which is **40%**. That is higher than the one third (about 33%) estimated for Europe as a whole: averages hide big differences between places.",
+        "hi": {
+          "scenario": "मृत्यु दर जगह-जगह अलग थी। मान लीजिए इंग्लैंड के एक गाँव के अभिलेख बताते हैं कि हर 5 में से लगभग 2 गाँव वालों की मृत्यु हुई।",
+          "prompt": "पट्टी पर गाँव का हिस्सा दिखाइए। यह गाँव का कितना प्रतिशत है?",
+          "unit": "%",
+          "hints": [
+            "Denominator स्लाइडर को बराबर हिस्सों की संख्या (5) पर रखिए, फिर Numerator स्लाइडर को रंगे हुए हिस्सों (2) पर।",
+            "हर पाँचवाँ हिस्सा पट्टी का 20% है, तो दो पाँचवें = 2 × 20%। पट्टी के नीचे लिखा प्रतिशत पढ़िए।"
+          ],
+          "explain": "2/5 = 2 ÷ 5 = 0.4, यानी **40%**। यह पूरे यूरोप के अनुमानित एक तिहाई (लगभग 33%) से ज़्यादा है: औसत जगहों के बीच के बड़े अंतर छिपा लेता है।"
+        }
+      },
+      "question": {
+        "prompt": "One estimate for the whole world says plague killed about **1/5 of the world's** people in the 1300s; this lesson says about **1/3 of Europe's**. Which share is bigger?",
+        "options": [
+          "1/5, because 5 is bigger than 3",
+          "1/3, about 33%, against about 20% for 1/5",
+          "They are exactly the same share"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "A bigger bottom number means the whole is cut into MORE pieces, so each piece is smaller. Compare the shaded bars.",
+          null,
+          "Shade 1 part of 3, then 1 part of 5: the bars look different, so the shares are different."
+        ],
+        "explain": "1/3 is about **33%** and 1/5 is **20%**, so a third is the bigger share. Both are estimates for different places (Europe, the whole world), and record-keeping was patchy, so historians treat them as careful approximations, not exact counts."
+      }
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "People in the 1300s had no microscopes and had never heard of germs. What do you think they blamed for the plague?",
+      "options": [
+        "Tiny bacteria carried by fleas",
+        "Things they could see or believe in, such as bad air, the planets or God",
+        "Nothing: they did not try to explain it"
+      ],
+      "answer": 1,
+      "reveal": "They used the ideas they had: **bad air** (called miasma), the movement of the **planets**, or punishment from **God**. Bacteria were not discovered for hundreds of years.",
+      "explain": "People always try to explain disasters. The question is what knowledge they have to explain them with."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "People in the 1300s had no knowledge of bacteria, so they explained the plague using the ideas available to them: 'bad air' (called *miasma*), the movement of the planets, or punishment from God."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "People in the 1300s blamed bad air because they were not clever enough to see the real cause.",
+      "answer": false,
+      "why": "They were not foolish: they had **no knowledge of bacteria**, so they used the best ideas available to them in their time.",
+      "explain": "Historians judge past ideas by what people could know then, not by what we know now."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Sadly, fear also led some communities to search for a **scapegoat** — a group to blame unfairly. Jewish communities in particular were wrongly accused and persecuted. Understanding this helps us see how fear can lead to injustice."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "During a disease outbreak today, some messages online unfairly blame one community for spreading it, with no evidence. What is this an example of?",
+      "options": [
+        "Miasma",
+        "A labour shortage",
+        "Scapegoating",
+        "A pandemic"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Miasma was the medieval idea of 'bad air', not blaming a group of people.",
+        "A labour shortage means too few workers. This is about blame.",
+        null,
+        "A pandemic is the disease spreading widely. The question is about unfairly blaming people for it."
+      ],
+      "explain": "Unfairly blaming a group is **scapegoating**. In the 1340s fear led to Jewish communities being wrongly accused; spotting the same pattern today helps stop fear turning into injustice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "When you analyse an event, sort its effects into *short-term* (the immediate deaths and panic) and *long-term* (the labour shortage, rising wages and decline of serfdom). Making this distinction shows an examiner that you understand how consequences can unfold over years and even decades, not just days."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Short-term or long-term?",
+      "instructions": "Tap each consequence of the Black Death into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "short",
+            "label": "Short-term"
+          },
+          {
+            "id": "long",
+            "label": "Long-term"
+          }
+        ],
+        "items": [
+          {
+            "text": "Thousands die in a town within weeks",
+            "group": "short"
+          },
+          {
+            "text": "Panic as people flee the towns",
+            "group": "short"
+          },
+          {
+            "text": "Hurried burials of many coffins at once",
+            "group": "short"
+          },
+          {
+            "text": "Too few workers for years afterwards",
+            "group": "long"
+          },
+          {
+            "text": "Wages rise as lords compete for workers",
+            "group": "long"
+          },
+          {
+            "text": "Serfdom slowly declines",
+            "group": "long"
+          }
+        ]
+      },
+      "explain": "The deaths, panic and burials happened **immediately**: short-term. The labour shortage, rising wages and the decline of serfdom unfolded over **years and decades**: long-term."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Which sentence best links a short-term consequence to a long-term one?",
+      "options": [
+        "The plague was very bad and lots of people were sad.",
+        "The plague happened in 1347 and ended in 1351.",
+        "Serfdom declined, and later the plague arrived.",
+        "So many people died so quickly that, for years afterwards, workers were scarce enough to demand higher wages."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This describes feelings, but it does not link one consequence to another.",
+        "These are dates, not consequences.",
+        "This puts the chain backwards: the plague came first and the decline of serfdom followed.",
+        null
+      ],
+      "explain": "The best answer starts with the **short-term** deaths and shows how they led, over years, to a **long-term** change: scarce workers and higher wages."
+    }
+  ]
+}

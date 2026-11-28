@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An **arithmetic progression** (AP) is a list of numbers where each term is found by adding a **fixed number** to the one before. That fixed step is the **common difference**, written `d`, and the first term is written `a`."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "AGQlSuBCQwk",
+        "title": "Intro to arithmetic progressions | Arithmetic progressions | Class 10 | Maths | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "duration": 322,
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "AGQlSuBCQwk",
+          "title": "Intro to arithmetic progressions | Arithmetic progressions | Class 10 | Maths | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what makes a list of numbers an arithmetic progression, and how the same step is added again and again."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "In the AP `2, 5, 8, 11, …` the first term is a = 2 and the common difference is d = 3, because 5 − 2 = 3, 8 − 5 = 3, and so on. To check whether a sequence is an AP, subtract each term from the next: if you always get the *same* value, it is arithmetic."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the common difference of the AP 7, 13, 19, 25, … d = ___",
+      "accepted": [
+        "6"
+      ],
+      "explain": "13 − 7 = 6, 19 − 13 = 6 and 25 − 19 = 6. The step is always the same, so **d = 6**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The common difference can be negative (`10, 7, 4, 1, …` has d = −3) or a fraction. What matters is that the step never changes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, each term comes from adding the same number to the one before. For the AP 40, 35, 30, 25, … what is the common difference d?",
+      "options": [
+        "5",
+        "−5",
+        "35",
+        "10"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The terms are getting smaller, so the step is a take-away. Work out next minus previous: 35 − 40.",
+        null,
+        "35 is the second term, not the step between terms.",
+        "10 is the gap between terms two apart, like 40 and 30. d is the step from one term to the very next."
+      ],
+      "explain": "35 − 40 = **−5**, and so is 30 − 35 and 25 − 30. A negative d means the AP goes down by the same amount each time."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Next minus previous",
+      "body": "Always subtract in the order *next term − previous term*. For 40, 35, 30, … that is 35 − 40 = −5, and the minus sign tells you the list is going down. Subtract the other way round and you lose the sign."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "AP or not?",
+      "instructions": "Subtract each term from the next. Tap each list into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ap",
+            "label": "Arithmetic (same step every time)"
+          },
+          {
+            "id": "not",
+            "label": "Not arithmetic"
+          }
+        ],
+        "items": [
+          {
+            "text": "3, 7, 11, 15, …",
+            "group": "ap"
+          },
+          {
+            "text": "2, 4, 8, 16, …",
+            "group": "not"
+          },
+          {
+            "text": "20, 17, 14, 11, …",
+            "group": "ap"
+          },
+          {
+            "text": "1, 1.5, 2, 2.5, …",
+            "group": "ap"
+          },
+          {
+            "text": "1, 4, 9, 16, …",
+            "group": "not"
+          },
+          {
+            "text": "5, 10, 20, 35, …",
+            "group": "not"
+          },
+          {
+            "text": "−6, −4, −2, 0, …",
+            "group": "ap"
+          }
+        ]
+      },
+      "explain": "3, 7, 11, 15 adds 4; 20, 17, 14, 11 adds −3; 1, 1.5, 2, 2.5 adds 0.5; −6, −4, −2, 0 adds 2. Those are APs. 2, 4, 8, 16 doubles; 1, 4, 9, 16 adds 3, then 5, then 7; 5, 10, 20, 35 adds 5, then 10, then 15. The step changes, so they are not."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "You do not have to list every term to find, say, the 50th. The **nth term** of an AP is:\n\n`aₙ = a + (n − 1)d`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Read it as: start at the first term, then take (n − 1) steps of size d."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Find the 10th term of the AP 2, 5, 8, … Here a = 2, d = 3 and n = 10. What's the next step?",
+      "options": [
+        "Work out 2 + 10 × 3",
+        "Work out 2 + (10 − 1) × 3",
+        "Work out 10 + (2 − 1) × 3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That takes 10 steps of 3, but the 10th term is only 9 steps after the first.",
+        null,
+        "This swaps a and n. Start at the first term, a = 2, and take n − 1 = 9 steps."
+      ],
+      "reveal": "For the AP `2, 5, 8, …` the 10th term is `a₁₀ = 2 + (10 − 1) × 3 = 2 + 27 = 29`.",
+      "explain": "Start at a = 2 and take 10 − 1 = 9 steps of 3: 2 + 27 = **29**. Check by counting on: 2, 5, 8, 11, 14, 17, 20, 23, 26, 29."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Walk along the AP",
+      "instructions": "This is the AP 2, 5, 8, … Drag the slider to pick a term and watch how many steps of 3 it takes to get there.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Term number n",
+          "min": 1,
+          "max": 20,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Steps of 3 taken",
+            "per": 1,
+            "plus": -1
+          },
+          {
+            "label": "Value of the term",
+            "per": 3,
+            "plus": -1
+          }
+        ],
+        "readout": "Term {x}: start at 2, take {0} steps of 3, and you land on **{1}**."
+      },
+      "challenge": {
+        "scenario": "The school gardener is planting saplings along a straight path. The first sapling goes 2 m from the gate, and each next one goes 3 m further on, so the distances are 2, 5, 8, … m. The gardener needs to know where the 12th sapling goes.",
+        "target": {
+          "x": 12
+        },
+        "ask": {
+          "prompt": "Use the slider to find the 12th term. How far from the gate does the 12th sapling go?",
+          "answer": 35,
+          "unit": "m",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Each sapling is one term of 2, 5, 8, … Set the Term number slider to the sapling's number and read the Value of the term bar.",
+          "The 12th sapling is 11 steps of 3 m after the first one: 2 + 11 × 3."
+        ],
+        "explain": "Use aₙ = a + (n − 1)d with a = 2, d = 3 and n = 12: 2 + 11 × 3 = 2 + 33 = **35 m** from the gate.",
+        "hi": {
+          "scenario": "स्कूल के माली एक सीधे रास्ते पर पौधे लगा रहे हैं। पहला पौधा गेट से 2 m पर लगता है, और हर अगला पौधा 3 m आगे, यानी दूरियाँ 2, 5, 8, … m हैं। माली को जानना है कि 12वाँ पौधा कहाँ लगेगा।",
+          "prompt": "स्लाइडर से 12वाँ पद ढूँढिए। 12वाँ पौधा गेट से कितनी दूर लगेगा?",
+          "unit": "m",
+          "hints": [
+            "हर पौधा 2, 5, 8, … का एक पद है। Term number स्लाइडर को पौधे की संख्या पर रखिए और Value of the term वाली पट्टी पढ़िए।",
+            "12वाँ पौधा पहले पौधे से 3 m के 11 कदम आगे है: 2 + 11 × 3।"
+          ],
+          "explain": "aₙ = a + (n − 1)d में a = 2, d = 3 और n = 12 रखिए: 2 + 11 × 3 = 2 + 33 = गेट से **35 m**।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at term 20, which is 59. Without the slider, what is the **30th** term of 2, 5, 8, …?",
+        "options": [
+          "92",
+          "89",
+          "90",
+          "62"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "92 is 2 + 30 × 3: that takes 30 steps, but term 30 is only 29 steps after the first.",
+          null,
+          "90 is 30 × 3: it forgets to start at the first term, 2.",
+          "62 is just one step after 59. Term 30 is ten steps after term 20."
+        ],
+        "explain": "a₃₀ = 2 + (30 − 1) × 3 = 2 + 87 = **89**. Or from the slider: term 20 is 59, and ten more steps of 3 add 30, giving 89."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The most common slip is using n instead of (n − 1) — remember that reaching the *first* term takes **zero** steps, the *second* term takes **one** step, so the nth term takes **n − 1** steps. That single subtraction is where most marks are lost."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Which term is it?",
+      "body": "To find *which* term a number is, run the formula backwards. For 5, 9, 13, … and the number 81: 81 − 5 = 76, and 76 ÷ 4 = 19 steps. Add 1 for the first term: 81 is the **20th** term."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the 25th term of the AP 10, 7, 4, … a₂₅ = ___",
+      "accepted": [
+        "-62",
+        "−62"
+      ],
+      "explain": "a = 10 and d = 7 − 10 = −3. a₂₅ = 10 + (25 − 1) × (−3) = 10 − 72 = **−62**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "To add up the first n terms of an AP you use the **sum formula**:\n\n`Sₙ = n/2 [ 2a + (n − 1)d ]`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "If you already know the **last term** l, there is an even simpler version: `Sₙ = n/2 (a + l)` — the number of terms times the *average* of the first and last term."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "An AP has 12 terms. The first term is 5 and the last term is 38. What is the sum of all 12 terms?",
+      "options": [
+        "516",
+        "43",
+        "21.5",
+        "258"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "516 is 12 × 43: it forgets the 1/2 in n/2.",
+        "43 is a + l, the total of just the first and last terms.",
+        "21.5 is the average term. Multiply it by the number of terms, 12.",
+        null
+      ],
+      "explain": "Sₙ = n/2 (a + l) = 12/2 × (5 + 38) = 6 × 43 = **258**. That is 12 terms times the average term, 21.5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The idea behind it is beautiful: pair the first term with the last, the second with the second-last, and so on. Each pair adds to the same total, and there are n/2 such pairs. The young Carl Gauss famously used this to add 1 to 100 in seconds: 50 pairs each summing to 101, giving 5050."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/arithmetic-progressions/carl-gauss.jpg",
+        "width": 500,
+        "height": 637,
+        "alt": "An oil painting of Carl Friedrich Gauss as an old man, wearing a dark velvet cap, a white ruffled shirt and a dark coat, against a dark background.",
+        "caption": "Carl Friedrich Gauss, painted in 1840. The famous story is that he added 1 to 100 in seconds as a schoolboy, by pairing the numbers.",
+        "credit": {
+          "title": "File:Carl Friedrich Gauss 1840 by Jensen.jpg",
+          "author": "Christian Albrecht Jensen",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Use Gauss's pairing idea to add 1 + 2 + 3 + … + 50.",
+      "options": [
+        "2550",
+        "1250",
+        "1275",
+        "2500"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "2550 is 50 pairs of 51, but 50 numbers make only 25 pairs.",
+        "1250 is 25 × 50. Each pair, like 1 + 50, adds to 51, not 50.",
+        null,
+        "2500 is 50 × 50. Pair the first with the last: 1 + 50 = 51, and there are 25 pairs."
+      ],
+      "explain": "Pair 1 with 50, 2 with 49, and so on: each pair makes 51, and 50 numbers make 25 pairs. 25 × 51 = **1275**. The formula agrees: 50/2 × (1 + 50) = 1275."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "n/2 counts the pairs",
+      "body": "Read Sₙ = n/2 (a + l) as *pairs × pair total*. n terms make n/2 pairs, and every pair adds to first + last. For 1 to 100: 50 pairs of 101."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Keep the two workhorse formulas straight:\n\n• Need a **single term** (the 20th value)? Use `aₙ = a + (n − 1)d`.\n• Need a **running total** (the sum of the first 20)? Use `Sₙ = n/2 [2a + (n − 1)d]`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Always write down a, d and n first — most errors come from mislabelling these, not from the algebra. And watch the wording: 'the 10th term' means aₙ, while 'the first 10 terms' means Sₙ. Underline which one the question wants before you start."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A hall's rows of chairs form an AP. A question asks: *How many chairs are there altogether in the first 15 rows?* Which formula do you need?",
+      "options": [
+        "aₙ = a + (n − 1)d",
+        "Sₙ = n/2 [2a + (n − 1)d]",
+        "Neither: just work out a + d"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "aₙ gives one row, the 15th. *Altogether* asks for a running total.",
+        null,
+        "a + d is only the second row. *Altogether in the first 15 rows* is a sum."
+      ],
+      "explain": "*Altogether* and *the first 15 rows* signal a running total, so use the **sum formula** Sₙ. aₙ would give just the 15th row on its own."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Riya saves ₹100 in week 1, ₹150 in week 2, ₹200 in week 3, and so on. How much does she save in week 10 alone? ₹___",
+      "accepted": [
+        "550"
+      ],
+      "explain": "*In week 10 alone* is a single term. a = 100, d = 50, n = 10: a₁₀ = 100 + 9 × 50 = **₹550**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "For any AP, 'the 12th term' and 'the sum of the first 12 terms' are the same number.",
+      "answer": false,
+      "why": "The 12th term is one value, aₙ. The sum of the first 12 terms adds up all twelve values, Sₙ. For 1, 2, 3, … the 12th term is 12 but the sum is 78.",
+      "explain": "Underline the wording: *the 12th term* means aₙ, *the first 12 terms* means Sₙ."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Arithmetic progressions model anything that grows by equal steps. A **fixed monthly saving** builds up as an AP; the **rows of seats** in a theatre often increase by a constant number each row; a **taxi fare** with a flag-fall plus a fixed charge per kilometre is arithmetic in distance."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/arithmetic-progressions/epidaurus-theatre.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "The ancient stone theatre at Epidaurus in Greece: curved rows of stone seats rise in a huge half circle around a round, flat stage, with trees behind.",
+        "caption": "The ancient theatre at Epidaurus, Greece. Each curved row of stone seats is a little longer than the row in front of it.",
+        "credit": {
+          "title": "File:Ancient Theatre of the Asklepieion at Epidaurus.jpg",
+          "author": "TimeTravelRome",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Theatre_of_the_Asklepieion_at_Epidaurus.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the theatre in the picture. Suppose its front row has 20 seats and each row behind has 4 more than the row in front. How many seats are in row 6?",
+      "options": [
+        "40",
+        "44",
+        "24",
+        "180"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "44 takes 6 steps of 4, but row 6 is only 5 steps behind row 1.",
+        "24 is row 2. Row 6 is five steps of 4 behind the front row.",
+        "180 is the total of all six rows. The question asks for row 6 on its own."
+      ],
+      "explain": "a = 20, d = 4, n = 6: a₆ = 20 + (6 − 1) × 4 = 20 + 20 = **40** seats."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Stacking is a classic case: logs piled with 20 on the bottom row, 19 on the next, and so on, form an AP, and the sum formula instantly tells you the total number of logs. Whenever a quantity changes by the *same amount* each time — not the same *percentage* — you are looking at an AP."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "Logs are stacked with 20 on the bottom row, 19 on the next, and so on up to 1 log on the top row. How many logs are there in total? ___",
+      "accepted": [
+        "210"
+      ],
+      "explain": "There are 20 rows, with first term 20 and last term 1. S₂₀ = 20/2 × (20 + 1) = 10 × 21 = **210** logs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Riya saves ₹100 in week 1, ₹150 in week 2, ₹200 in week 3, and so on, so ₹550 in week 10. How much has she saved **in total** after 10 weeks?",
+      "options": [
+        "₹5500",
+        "₹3250",
+        "₹6500",
+        "₹3000"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "₹5500 is 10 × 550: that treats every week like week 10. Use the average week instead.",
+        null,
+        "₹6500 is 10 × (100 + 550): it forgets the 1/2 in n/2.",
+        "₹3000 would mean an average week of ₹300. The average week is (₹100 + ₹550) ÷ 2 = ₹325, so use S₁₀ = 10/2 × (100 + 550)."
+      ],
+      "explain": "S₁₀ = 10/2 × (100 + 550) = 5 × 650 = **₹3250**. Equal steps each week, the same *amount* not the same percentage, make it an AP."
+    }
+  ]
+}

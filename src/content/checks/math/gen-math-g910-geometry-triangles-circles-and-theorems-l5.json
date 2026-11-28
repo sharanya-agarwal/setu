@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **tangent** touches a circle at exactly one point, the **point of contact**. The key theorems for this lesson:\n- **Tangent ⊥ radius.** A tangent is perpendicular to the radius drawn to the point of contact. This single fact turns most tangent problems into right-triangle (Pythagoras) problems."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l5/circle-lines.png",
+        "width": 960,
+        "height": 971,
+        "alt": "A circle with its centre marked. Coloured lines show a chord, a radius, a diameter and a secant crossing the circle, and a tangent line touching the circle at one point. A small square marks the right angle where the diameter meets the tangent.",
+        "caption": "Lines and a circle. The tangent touches at one point, at right angles to the diameter (and radius) through that point.",
+        "credit": {
+          "title": "File:CIRCLE LINES-en.svg",
+          "author": "Jleedev",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CIRCLE_LINES-en.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: a line is drawn from the point where the tangent touches the circle, at right angles to the tangent. Where does that line always go?",
+      "options": [
+        "Through the centre of the circle",
+        "Along another tangent",
+        "Nowhere special: it depends on the circle"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A line at right angles to the tangent cuts into the circle, so it can't just touch it.",
+        "It is always the same: the radius to the point of contact is the line at 90° to the tangent."
+      ],
+      "explain": "The radius to the point of contact is perpendicular to the tangent, so the perpendicular line *is* that radius: it passes **through the centre**. In the picture, the diameter meets the tangent at the right-angle mark."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "z3YXznrwtp8",
+        "duration": 205,
+        "title": "Radius Tangent Proof",
+        "channel": "corbettmaths",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "z3YXznrwtp8",
+          "title": "Radius Tangent Proof",
+          "channel": "corbettmaths"
+        }
+      },
+      "caption": "why the angle between a tangent and the radius at the point of contact is always 90°."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows that the tangent meets the radius at 90°. A tangent from T touches a circle with centre O at A. If ∠ATO = 25°, what is ∠AOT?",
+      "options": [
+        "25°",
+        "155°",
+        "65°",
+        "90°"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The two angles are not equal. Triangle OAT already has a right angle at A.",
+        "155° is 180° − 25°, which forgets the right angle at A.",
+        null,
+        "90° is the angle at A, between the tangent and the radius."
+      ],
+      "explain": "∠OAT = 90° (tangent ⊥ radius). Angles in triangle OAT add to 180°: ∠AOT = 180° − 90° − 25° = **65°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Equal tangents.** The two tangents drawn from an external point to a circle are equal in length (proved by RHS congruence, using the tangent-radius right angles and the common distance to the centre)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Two tangents from point T touch a circle at A and B. TA = (2x + 1) cm and TB = 11 cm. Find x. ___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Tangents from the same external point are equal, so 2x + 1 = 11. Then 2x = 10 and x = **5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Cyclic quadrilateral.** A quadrilateral whose four vertices lie on a circle has **opposite angles supplementary**: ∠A + ∠C = 180° and ∠B + ∠D = 180°. A consequence: the **exterior angle** of a cyclic quadrilateral equals the **interior opposite angle**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Opposite angles in a cyclic quadrilateral",
+      "instructions": "ABCD has all four corners on a circle. Drag ∠A and watch the angle opposite it, ∠C, and the exterior angle at C.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "∠A (°)",
+          "min": 40,
+          "max": 140,
+          "step": 5,
+          "start": 80
+        },
+        "bars": [
+          {
+            "label": "∠A",
+            "per": 1
+          },
+          {
+            "label": "∠C (opposite)",
+            "per": -1,
+            "plus": 180
+          },
+          {
+            "label": "Exterior angle at C",
+            "per": 1
+          }
+        ],
+        "unit": "°",
+        "readout": "∠A = {0}° and ∠C = {1}°: together they always make 180°. The exterior angle at C is {2}°."
+      },
+      "challenge": {
+        "scenario": "A carpenter is making a four-sided window frame ABCD whose four corners all touch a circular arch, so ABCD is a cyclic quadrilateral. The design says ∠C must be 65°.",
+        "target": {
+          "x": 115
+        },
+        "ask": {
+          "prompt": "Use the slider to make ∠C equal 65°. What must ∠A be?",
+          "answer": 115,
+          "unit": "°",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag ∠A and watch the ∠C (opposite) bar. Stop when ∠C shows 65°.",
+          "Opposite angles in a cyclic quadrilateral add up to 180°."
+        ],
+        "explain": "∠A + ∠C = 180°, so ∠A = 180° − 65° = **115°**. The exterior angle at C is also 115°, equal to ∠A.",
+        "hi": {
+          "scenario": "एक बढ़ई चार भुजाओं वाला खिड़की का फ़्रेम ABCD बना रहे हैं, जिसके चारों कोने एक गोल मेहराब को छूते हैं, यानी ABCD एक चक्रीय चतुर्भुज है। डिज़ाइन के अनुसार ∠C = 65° होना चाहिए।",
+          "prompt": "स्लाइडर से ∠C को 65° बनाइए। ∠A कितना होना चाहिए?",
+          "unit": "°",
+          "hints": [
+            "∠A को खिसकाइए और ∠C (opposite) वाली पट्टी देखिए। जब ∠C 65° दिखाए, तब रुकिए।",
+            "चक्रीय चतुर्भुज के आमने-सामने के कोणों का योग 180° होता है।"
+          ],
+          "explain": "∠A + ∠C = 180°, तो ∠A = 180° − 65° = **115°**। C पर बना बाहरी कोण भी 115° है, यानी ∠A के बराबर।"
+        }
+      },
+      "question": {
+        "prompt": "As you drag, which angle always stays exactly equal to ∠A?",
+        "options": [
+          "∠C",
+          "The exterior angle at C",
+          "None of them"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "∠C goes down as ∠A goes up: they add to 180°, they are not equal (except at 90°).",
+          null,
+          "Watch the bottom bar: it moves exactly with ∠A."
+        ],
+        "explain": "∠C = 180° − ∠A, and the exterior angle at C is 180° − ∠C, which is ∠A again. So the **exterior angle equals the interior opposite angle**."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In cyclic quadrilateral PQRS, ∠Q = 118°. What is ∠S?",
+      "options": [
+        "118°",
+        "62°",
+        "28°",
+        "242°"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Opposite angles of a cyclic quadrilateral are not equal: they add up to 180°.",
+        null,
+        "That uses 90°, not 180°. Opposite angles are supplementary.",
+        "242° is 360° − 118°. Only the opposite pair adds to 180°."
+      ],
+      "explain": "Q and S are opposite, so ∠Q + ∠S = 180°: ∠S = 180° − 118° = **62°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Alternate segment theorem.** The angle between a tangent and a chord drawn from the point of contact equals the inscribed angle in the *alternate segment* (the angle subtended by that chord on the far side)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A tangent at A makes an angle of 48° with the chord AB. What is the angle subtended by AB at a point C on the circle in the alternate segment?",
+      "options": [
+        "42°",
+        "96°",
+        "132°",
+        "48°"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "42° is 90° − 48°. The alternate segment theorem says the two angles are *equal*.",
+        "96° doubles 48°, which is the angle at the centre, not at C.",
+        "132° is 180° − 48°, the tangent-chord angle on the other side.",
+        null
+      ],
+      "explain": "The angle between the tangent and the chord equals the angle in the alternate segment: **48°**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Tangent means T for 'touch and turn 90°'",
+      "body": "A tangent only *touches*. Where it touches, the radius turns a perfect corner: 90°. So the first thing to draw in any tangent question is that radius, with a little square at the point of contact."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "From an external point T, a tangent touches a circle (centre O) at point A. The distance OT = 13 cm and the radius OA = 5 cm. Find the tangent length TA."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "OT = 13 cm and OA = 5 cm, with TA a tangent. What's the next step?",
+      "options": [
+        "Say TA = 13 − 5 = 8 cm",
+        "Say TA = 13 cm, because tangents are equal",
+        "Use the radius OA: it is perpendicular to TA, so triangle OAT has a right angle at A"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Lengths don't subtract like that. Look for a right angle so you can use Pythagoras.",
+        "Equal tangents compares two tangents from T. OT is not a tangent; it goes to the centre.",
+        null
+      ],
+      "explain": "The tangent-radius right angle at A turns the problem into a right triangle, with OT opposite the right angle as the hypotenuse.",
+      "reveal": "**Solution.** Because TA is a tangent and OA is the radius to the point of contact, OA ⊥ TA. So triangle OAT is right-angled at A, with hypotenuse OT = 13 and one leg OA = 5."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Triangle OAT is right-angled at A, with hypotenuse OT = 13 and leg OA = 5. What's the next step?",
+      "options": [
+        "TA² = 13² − 5² = 144",
+        "TA² = 13² + 5² = 194",
+        "TA = (13 + 5) ÷ 2 = 9"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Adding the squares finds a hypotenuse, but OT is already the hypotenuse. TA is a leg, so subtract.",
+        "Averaging the lengths has nothing to do with right triangles. Use Pythagoras."
+      ],
+      "explain": "A leg is found by subtracting: TA² = 169 − 25 = 144, so TA = 12 cm.",
+      "reveal": "By Pythagoras:\nTA² = OT² − OA² = 13² − 5² = 169 − 25 = 144,\nso TA = √144 = **12 cm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The tangent-radius right angle is what makes Pythagoras available — always draw the radius to the point of contact first."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A circle has radius 8 cm. A point T is 17 cm from the centre. How long is the tangent from T to the circle? ___ cm",
+      "accepted": [
+        "15"
+      ],
+      "explain": "The radius meets the tangent at 90°, so 17 cm is the hypotenuse: TA² = 17² − 8² = 289 − 64 = 225, and TA = **15 cm** (the 8-15-17 triple)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Three reliable moves:\n- Whenever a tangent appears, draw the **radius to the contact point** — you instantly get a right angle for Pythagoras.\n- With two tangents from one external point, mark them **equal**; this often creates isosceles triangles.\n- In a cyclic quadrilateral, opposite angles add to **180°** — not 90°, and not equal. The *exterior* angle instead *equals* the interior opposite angle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Tangents PA and PB are drawn from P to a circle, and ∠APB = 50°. What is ∠PAB?",
+      "options": [
+        "50°",
+        "65°",
+        "130°",
+        "40°"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "∠PAB is a base angle of triangle PAB, not the angle at P.",
+        null,
+        "130° is 180° − 50°, the two base angles together. Share it between them.",
+        "40° is 90° − 50°. Use the isosceles triangle instead: PA = PB."
+      ],
+      "explain": "PA = PB (equal tangents), so triangle PAB is isosceles and its base angles are equal: (180° − 50°) ÷ 2 = **65°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "For the alternate segment theorem, match the tangent-chord angle with the inscribed angle on the *other* side of the chord; drawing the chord and both angles clearly avoids picking the wrong one."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In a cyclic quadrilateral, ∠P = 70°, so the opposite angle ∠R must be 20°.",
+      "answer": false,
+      "why": "Opposite angles of a cyclic quadrilateral add up to 180°, not 90°. So ∠R = 180° − 70° = 110°.",
+      "explain": "180° for opposite angles; the exterior angle *equals* the interior opposite angle."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "180, not 90, not equal",
+      "body": "In a cyclic quadrilateral, opposite angles add to **180°**. Quick check: a rectangle has all four corners on a circle, and its opposite angles are 90° + 90° = 180°. If your pair adds to anything else, recheck."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Tangent geometry is everywhere machines transmit motion. A belt or bicycle chain leaves a pulley or sprocket exactly along a tangent line, and the tangent-radius right angle sets where contact begins and ends — essential for computing belt lengths. Road and railway engineers join straight sections to circular curves *tangentially* so that a vehicle's direction changes smoothly rather than with a sudden kink. Even a ball rolling off the rim of a bowl departs along the tangent at its last point of contact."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l5/matheran-railway-curve.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A narrow-gauge railway track running along a dry hillside on the Matheran Hill Railway in Maharashtra, bending round a long smooth curve into the distance.",
+        "caption": "The Matheran Hill Railway in Maharashtra. Straight track and curved track are joined so the train turns smoothly.",
+        "credit": {
+          "title": "File:Curve on Matheran Hill railway.JPG",
+          "author": "G Karunakar",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curve_on_Matheran_Hill_railway.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the hill railway. Engineers join each straight piece to the curve along a tangent. Why?",
+      "options": [
+        "So the straight track points exactly along the curve where they meet, and the train turns without a sudden kink",
+        "So the track is shorter",
+        "So the curve becomes a straight line"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Saving track isn't the reason. Think about what the train's wheels feel at the join.",
+        "The curve stays a curve. The tangent just meets it smoothly at one point."
+      ],
+      "explain": "A tangent has the **same direction** as the circle at the point of contact, so a tangential join has no sharp corner: the direction changes smoothly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Arjun whirls a stone on a string in a horizontal circle. The string snaps. In which direction does the stone fly off?",
+      "options": [
+        "Straight out, along the line of the string",
+        "Along the tangent, at right angles to where the string was",
+        "Straight back towards Arjun's hand"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The string is the radius. The stone leaves at right angles to the radius, not along it.",
+        null,
+        "Nothing pulls it inwards once the string snaps. It keeps going the way it was moving."
+      ],
+      "explain": "Like a ball leaving the rim of a bowl, the stone leaves along the **tangent** at its last point, and the tangent is perpendicular to the radius (the string)."
+    }
+  ]
+}

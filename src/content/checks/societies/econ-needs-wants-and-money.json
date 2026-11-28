@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Economics begins with a simple fact: people have almost unlimited *wants* but only limited resources. To make sense of this, economists separate **needs** from **wants**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **need** is something essential for survival or basic wellbeing — food, clean water, shelter and clothing. A **want** is something we would *like* to have but could live without, such as a games console, a holiday or the latest trainers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The line can shift with circumstances: a warm coat is a want in a hot climate but a need in a freezing winter. Sorting needs from wants is the first step in making sensible choices about how to use limited money and time."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A thick woollen sweater is a want for everyone, everywhere.",
+      "answer": false,
+      "why": "In a freezing Shimla winter a woollen sweater keeps you safe from the cold, so it is a need there. In hot Chennai it might only be a want.",
+      "explain": "The same item can be a need in one place and a want in another. Ask: *in these circumstances*, could the person manage without it?"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The 'could I live without it?' test",
+      "body": "Ask one honest question: *could I live safely and healthily without this?* If the answer is no, it is a **need**. If the answer is yes, even a loud yes-but-I-really-want-it, it is a **want**. Wanting something badly does not turn it into a need."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Need or want?",
+      "instructions": "Imagine a family living in Mumbai. Tap each item into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "need",
+            "label": "Need"
+          },
+          {
+            "id": "want",
+            "label": "Want"
+          }
+        ],
+        "items": [
+          {
+            "text": "Clean drinking water",
+            "group": "need"
+          },
+          {
+            "text": "A safe home to sleep in",
+            "group": "need"
+          },
+          {
+            "text": "Medicine when you are ill",
+            "group": "need"
+          },
+          {
+            "text": "Food for dinner",
+            "group": "need"
+          },
+          {
+            "text": "The latest video game",
+            "group": "want"
+          },
+          {
+            "text": "A trip to a theme park",
+            "group": "want"
+          },
+          {
+            "text": "Branded trainers",
+            "group": "want"
+          },
+          {
+            "text": "A second pair of headphones",
+            "group": "want"
+          }
+        ]
+      },
+      "explain": "Water, a safe home, medicine and food keep a person alive and well, so they are **needs**. A video game, a theme-park trip, branded trainers and spare headphones are nice to have, but the family could live without them, so they are **wants**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "iy-fhpbTH9E",
+        "duration": 344,
+        "title": "Scarcity | Basic economics concepts | Economics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "iy-fhpbTH9E",
+          "title": "Scarcity | Basic economics concepts | Economics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what economists mean by **scarcity**, and why limited resources force everyone to make choices."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and the lesson both describe the basic problem of economics. Which sentence sums it up?",
+      "options": [
+        "People have almost unlimited wants, but resources are limited, so we must choose",
+        "There is enough of everything, so nobody ever has to choose",
+        "Only poor people have to make choices about money",
+        "Wants are limited, but resources are unlimited"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "If there were enough of everything, there would be no need for economics at all. Resources are limited.",
+        "Everyone, rich or poor, and even whole countries, has limited money and time, so everyone must choose.",
+        "That is the wrong way round. Wants keep growing; it is the resources that run out."
+      ],
+      "explain": "Economics begins with almost unlimited **wants** meeting limited **resources**. Economists call this gap **scarcity**, and it is why every person, family and country has to choose."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The things people buy fall into two groups. **Goods** are *physical* items you can touch and own — an apple, a phone, a pair of shoes. **Services** are *actions* that someone performs for you — a haircut, a bus ride, a music lesson."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/econ-needs-wants-and-money/street-barber-delhi.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A street barber in Delhi standing beside a small roadside shelf with a mirror, razor and foam, shaving a man who sits back in a folding chair on the pavement.",
+        "caption": "A street barber at work in Delhi. His customer walks away with nothing to carry, yet he has still paid for something.",
+        "credit": {
+          "title": "File:Street barber, Delhi, India - दिल्ली, भारत (10226305444).jpg",
+          "author": "Romain Pontida",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_barber%2C_Delhi%2C_India_-_%E0%A4%A6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%80%2C_%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4_(10226305444).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: a man pays a street barber for a shave. What has he bought?",
+      "options": [
+        "A good, because the razor is a physical object",
+        "A service, because the barber does something for him",
+        "A good, because he paid money for it",
+        "Nothing, because he takes nothing home"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The razor belongs to the barber and stays with him. The customer is paying for the barber's work.",
+        null,
+        "You pay for goods *and* services, so paying money does not decide it. Ask: is it an object, or an action?",
+        "He did buy something: an action performed for him. That is exactly what a service is."
+      ],
+      "explain": "A shave is an **action** someone performs for you, so it is a **service**. Goods are physical things you can touch and keep, like the comb or the foam the barber bought for his stall."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The people who make goods or provide services are **producers**; the people who buy and use them are **consumers**. You are a consumer every time you buy a snack, and you become a producer when you do a job for someone else."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Farhan's mother bakes cakes at home and sells them to neighbours in their housing society. Who is the **producer**?",
+      "options": [
+        "The neighbours, because they pay",
+        "The cakes themselves",
+        "Farhan's mother, because she makes the cakes",
+        "Nobody, because it happens at home"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The neighbours buy and eat the cakes, which makes them consumers.",
+        "The cakes are the goods being exchanged, not a person in the exchange.",
+        null,
+        "Making goods at home and selling them is still producing. Where it happens does not matter."
+      ],
+      "explain": "The person who makes the goods is the **producer**: Farhan's mother. The neighbours who buy and eat the cakes are the **consumers**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Most of the economy is a constant exchange between producers and consumers, with money as the tool that makes the swap easy."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Touch it or watch it?",
+      "body": "If you can **touch it and take it home**, it is a good: a mango, a notebook, a cricket ball. If you **watch someone do it for you**, it is a service: a haircut, an auto-rickshaw ride, a tuition class."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "It is Diwali week. Everyone in town wants marigold flowers, but the flower sellers have the same number of marigolds as usual. What do you think happens to the price?",
+      "options": [
+        "It goes down",
+        "It goes up",
+        "It stays exactly the same"
+      ],
+      "answer": 1,
+      "reveal": "The price usually **goes up**. Many more buyers want the same number of flowers, so they compete for them, and sellers can ask for more.",
+      "explain": "When demand rises but supply stays the same, prices tend to rise. The next cards explain why."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Prices are not set at random. They emerge from the balance between **demand** and **supply**. **Demand** is how much of something buyers are willing to buy at a given price; **supply** is how much sellers are willing to offer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "As a rule, when *demand rises* but supply stays the same, prices tend to *go up*, because buyers compete for a limited amount. When *supply rises* but demand stays the same, prices tend to *fall*. **Scarcity** — when something is in short supply — usually pushes prices higher."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Fans and seats",
+      "instructions": "A band is playing a stadium with 5 thousand seats. Drag the slider to make the band more popular and compare the fans with the seats.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Fans who want a ticket (thousands)",
+          "min": 1,
+          "max": 10,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "Fans wanting a ticket",
+            "per": 1
+          },
+          {
+            "label": "Seats for sale",
+            "per": 0,
+            "plus": 5
+          }
+        ],
+        "unit": "thousand",
+        "readout": "{0} thousand fans want a ticket, and there are {1} thousand seats."
+      },
+      "challenge": {
+        "scenario": "A local football club's final is in the same 5-thousand-seat stadium. This time only 3 thousand fans want a ticket.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Show this final on the slider and compare the two bars. What is most likely to happen to ticket prices?",
+          "options": [
+            "They rise, because the final is a big event",
+            "They fall, because there are more seats than fans",
+            "They must stay the same, because the seats did not change"
+          ],
+          "answer": 1,
+          "perOptionFeedback": [
+            "Prices rise when fans outnumber seats. Here the seats bar is longer than the fans bar.",
+            null,
+            "Supply did not change, but demand is now lower than supply. To fill empty seats, sellers lower prices."
+          ]
+        },
+        "hints": [
+          "Set the fans bar to the number of fans who want a ticket for the final, then compare it with the seats bar. Which one is bigger?",
+          "When supply is bigger than demand, sellers have seats nobody wants at the current price. What do sellers usually do then?"
+        ],
+        "explain": "With 3 thousand fans for 5 thousand seats, supply is bigger than demand. To fill the empty seats, sellers usually **lower prices**. It is the same rule the other way round: scarcity pushes prices up, plenty pulls them down.",
+        "hi": {
+          "scenario": "एक स्थानीय फ़ुटबॉल क्लब का फ़ाइनल उसी 5 हज़ार सीटों वाले स्टेडियम में है। इस बार सिर्फ़ 3 हज़ार प्रशंसक टिकट चाहते हैं।",
+          "prompt": "इस फ़ाइनल को स्लाइडर पर दिखाइए और दोनों पट्टियों की तुलना कीजिए। टिकट के दामों का क्या होने की सबसे ज़्यादा संभावना है?",
+          "options": [
+            "बढ़ेंगे, क्योंकि फ़ाइनल बड़ा मौक़ा है",
+            "घटेंगे, क्योंकि सीटें प्रशंसकों से ज़्यादा हैं",
+            "वही रहेंगे, क्योंकि सीटें नहीं बदलीं"
+          ],
+          "hints": [
+            "प्रशंसकों वाली पट्टी को फ़ाइनल का टिकट चाहने वाले प्रशंसकों की संख्या पर रखिए, फिर उसकी तुलना सीटों वाली पट्टी से कीजिए। कौन-सी बड़ी है?",
+            "जब आपूर्ति माँग से ज़्यादा हो, तो विक्रेताओं के पास ऐसी सीटें बचती हैं जिन्हें उस दाम पर कोई नहीं चाहता। तब विक्रेता आमतौर पर क्या करते हैं?"
+          ],
+          "explain": "5 हज़ार सीटों के लिए 3 हज़ार प्रशंसक हैं, तो आपूर्ति माँग से ज़्यादा है। ख़ाली सीटें भरने के लिए विक्रेता आमतौर पर **दाम घटाते हैं**। यही नियम उल्टी तरफ़ से: कमी दाम बढ़ाती है, भरमार दाम घटाती है।"
+        }
+      },
+      "question": {
+        "prompt": "Slide until there are 9 thousand fans for the 5 thousand seats. What is most likely to happen to ticket prices?",
+        "options": [
+          "They fall, because the stadium will be full",
+          "They stay the same, because the number of seats did not change",
+          "They rise, because buyers compete for too few seats"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "A full stadium means the seats are scarce, not plentiful. Scarcity pushes prices up, not down.",
+          "Supply stayed the same, but demand went up. That change on its own is enough to push the price up.",
+          null
+        ],
+        "explain": "Demand (9 thousand fans) is now far bigger than supply (5 thousand seats). Buyers compete for the scarce seats, so prices **rise**. That is why tickets for a popular band cost far more than tickets for a half-empty hall."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Scarce means pricey",
+      "body": "**Few things, many buyers: the price climbs. Lots of things, few buyers: the price drops.** Picture an auction: when everyone wants the last item, the bids go up; when nobody wants it, the seller has to cut the price."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "This is why tickets for a popular band cost far more than tickets for a half-empty hall, and why strawberries are cheaper in summer when they are plentiful."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/econ-needs-wants-and-money/vegetable-stall-ooty.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "A vegetable stall in Ooty market with woven baskets piled high with potatoes, red tomatoes, green beans and pink-skinned beans.",
+        "caption": "A vegetable stall at Ooty market in the Nilgiris. When baskets like these are overflowing all over the market, supply is high.",
+        "credit": {
+          "title": "File:Potato Bean Tomato Veg Stall Ooty Market Nilgiris Aug25 A7CR 07103.jpg",
+          "author": "Timothy A. Gonsalves",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_Bean_Tomato_Veg_Stall_Ooty_Market_Nilgiris_Aug25_A7CR_07103.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: baskets piled high with tomatoes. After a huge harvest, every stall in the market has this many tomatoes, but shoppers buy about the same amount as usual. What happens to the price of tomatoes?",
+      "options": [
+        "It goes up, because there are so many tomatoes",
+        "It stays the same, because shoppers buy the same amount",
+        "It goes down, because supply has risen",
+        "It goes up, because farmers worked harder"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Lots of something makes it *less* scarce. Sellers have to compete for buyers, which pushes the price down.",
+        "Demand stayed the same, but supply rose. A change in supply alone is enough to move the price.",
+        null,
+        "Prices come from supply and demand, not from how hard anyone worked."
+      ],
+      "explain": "Supply has risen while demand stays the same, so the price tends to **fall**. Sellers lower their prices so they are not left with tomatoes that go bad. It is the same reason strawberries are cheaper in summer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Because resources are limited, every choice means giving something up. The **opportunity cost** of a decision is the *next best alternative* you did not choose."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Imagine you have enough money for either a cinema ticket or a new book, but not both. If you pick the cinema, the opportunity cost is the book you gave up. The cost of a choice is not only the money you spend, but the option you lose."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Arjun has ₹200. He could buy a cricket ball, a comic book or a big ice cream, and each costs ₹200. He likes them in that order: ball first, comic second, ice cream third. He buys the ball. What is his **opportunity cost**?",
+      "options": [
+        "The ₹200 he spent",
+        "The comic book",
+        "The comic book and the ice cream",
+        "The ice cream"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The money is part of the story, but opportunity cost is the *option* he gave up, not just the money.",
+        null,
+        "Opportunity cost is only the *next best* alternative, not every choice he skipped. He could only have had one of them anyway.",
+        "The ice cream was his third choice. The next best alternative is the one he liked second."
+      ],
+      "explain": "The opportunity cost is the **next best alternative** he did not choose. Arjun's second favourite was the **comic book**, so that is what the ball really cost him."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Governments face opportunity costs too: money spent on a new road cannot also be spent on a hospital. Thinking about opportunity cost helps people and countries make choices with their eyes open."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Only the runner-up counts",
+      "body": "Opportunity cost is **one** thing: the runner-up, your second-best choice. It is not every option you skipped, and it is not just the price tag. Line up your options from best to worst, pick the winner, and the runner-up is your opportunity cost."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A village panchayat has enough money for either a new well or a new playground, and the village prefers the well. It builds the well. The opportunity cost is the ___.",
+      "accepted": [
+        "playground",
+        "new playground",
+        "the playground",
+        "the new playground"
+      ],
+      "explain": "The village gave up the **playground** to get the well. Like a government choosing between a road and a hospital, the panchayat cannot spend the same money twice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Money is simply a convenient tool for exchange — it saves us from having to swap a bag of apples for a haircut. But because money is limited, using it well means **budgeting**: planning how much to spend and how much to *save*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Saving up",
+      "instructions": "A student gets ₹100 pocket money every week, spends ₹60 and saves ₹40. Drag the slider to see what happens over the weeks.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Weeks",
+          "min": 1,
+          "max": 20,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Spent so far (₹)",
+            "per": 60
+          },
+          {
+            "label": "Saved so far (₹)",
+            "per": 40
+          }
+        ],
+        "readout": "After {x} weeks, the student has spent ₹{0} and saved ₹{1}."
+      },
+      "challenge": {
+        "scenario": "You also get ₹100 pocket money a week, spend ₹60 and save ₹40. Your class is going on a school trip to a science museum, and your share of the cost is ₹480.",
+        "target": {
+          "x": 12
+        },
+        "ask": {
+          "prompt": "Use the slider to find the week your savings reach ₹480. How much have you spent on other things by then?",
+          "answer": 720,
+          "unit": "rupees",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the weeks and watch the Saved so far bar. Stop when it shows ₹480.",
+          "₹480 ÷ ₹40 a week tells you the number of weeks. Read the Spent so far bar at that week."
+        ],
+        "explain": "₹480 ÷ ₹40 = 12 weeks. By week 12 you have spent 12 × ₹60 = **₹720** on other things. Spending a little less each week would get you to the trip sooner: that is the trade-off a budget shows.",
+        "hi": {
+          "scenario": "आपको भी हर हफ़्ते ₹100 जेब ख़र्च मिलता है; आप ₹60 ख़र्च करते हैं और ₹40 बचाते हैं। आपकी कक्षा विज्ञान संग्रहालय की स्कूल यात्रा पर जा रही है, और आपके हिस्से का ख़र्च ₹480 है।",
+          "prompt": "स्लाइडर से वह हफ़्ता ढूँढिए जब आपकी बचत ₹480 हो जाती है। तब तक आप दूसरी चीज़ों पर कितना ख़र्च कर चुके हैं?",
+          "unit": "रुपये",
+          "hints": [
+            "हफ़्ते खिसकाइए और Saved so far वाली पट्टी देखिए। जब वह ₹480 दिखाए, तब रुकिए।",
+            "₹480 ÷ ₹40 प्रति हफ़्ता से हफ़्ते मिलेंगे। उसी हफ़्ते पर Spent so far वाली पट्टी पढ़िए।"
+          ],
+          "explain": "₹480 ÷ ₹40 = 12 हफ़्ते। 12वें हफ़्ते तक आप दूसरी चीज़ों पर 12 × ₹60 = **₹720** ख़र्च कर चुके हैं। हर हफ़्ते थोड़ा कम ख़र्च करें तो यात्रा के पैसे जल्दी जुड़ेंगे: बजट यही अदला-बदली दिखाता है।"
+        }
+      },
+      "question": {
+        "prompt": "The student wants a cricket bat that costs ₹600. Saving ₹40 a week, how many weeks will it take?",
+        "options": [
+          "6 weeks",
+          "10 weeks",
+          "15 weeks",
+          "60 weeks"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "In 6 weeks the student gets ₹600 of pocket money, but saves only ₹40 of each ₹100. Divide 600 by 40.",
+          "10 weeks is ₹600 ÷ ₹60, the amount spent. Use the amount saved: ₹40.",
+          null,
+          "That is far too long. ₹600 ÷ ₹40 is a much smaller number of weeks."
+        ],
+        "explain": "₹600 ÷ ₹40 = **15 weeks**. Slide to 15 and the saved bar reaches ₹600. Saving ₹50 a week instead would get there in 12 weeks: that is budgeting."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Every purchase you make is really two decisions at once: what you buy, and what you give up by not spending that money elsewhere. A person who saves part of their pocket money is choosing future options over something today."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "Ananya has ₹500. She spends ₹320 on a storybook. How much money does she have left for everything else? ₹___",
+      "accepted": [
+        "180"
+      ],
+      "explain": "₹500 − ₹320 = **₹180**. The book also has an opportunity cost: whatever else that ₹320 could have bought."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "Understanding needs, wants, supply, demand and opportunity cost turns you into a smarter consumer — someone who spends on purpose rather than by accident."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Diya has ₹300. She needs new school shoes next month, but she spends the ₹300 today on a phone cover she likes. Which sentence describes her choice best?",
+      "options": [
+        "She bought a want today, and the opportunity cost is money for the shoes she needs",
+        "She bought a need, so there is no opportunity cost",
+        "The phone cover is a service, because she uses it every day",
+        "The opportunity cost is the phone cover"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A phone cover is nice to have, but she could live without it, so it is a want. And every choice has an opportunity cost.",
+        "A phone cover is a physical item she can touch and keep, so it is a good, not a service.",
+        "The phone cover is what she *chose*. Opportunity cost is what she gave up."
+      ],
+      "explain": "The phone cover is a **want** (a good), and spending on it means giving up money for the shoes she **needs**. A smart consumer spends on purpose: saving part of the ₹300 would keep that future option open."
+    }
+  ]
+}

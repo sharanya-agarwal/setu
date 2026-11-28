@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Ordering in Spanish rests on one polite verb form: **quisiera** (*I would like*). It is gentler than **quiero** (*I want*), which can land bluntly on a waiter, and it fits anything on the menu: **Quisiera una tortilla española, por favor.**"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Priya is in a café in Madrid and wants a hot chocolate (**un chocolate**). Which is the most polite way to order?",
+      "options": [
+        "Quiero un chocolate.",
+        "Me gusta un chocolate, por favor.",
+        "Quisiera un chocolate, por favor.",
+        "Un chocolate. Ahora."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "**Quiero** (*I want*) is understood, but it lands bluntly, and there is no *por favor*.",
+        "**Me gusta** means *I like* in general. It tells the waiter your taste, but it doesn't order anything.",
+        null,
+        "**Ahora** means *now*: that sounds like an order to the waiter, not a polite request."
+      ],
+      "explain": "**Quisiera** (*I would like*) + the thing + **por favor** is the polite pattern: *Quisiera un chocolate, por favor.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A Spanish meal is ordered in courses, so the questions arrive in a fixed order: *¿Qué va a tomar?* (*what are you having?*), then **de primero** (*for the first course*), **de segundo** (*for the main course*), **de postre** (*for dessert*) and **para beber** (*to drink*)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "At lunch in Valencia, the waiter takes your order course by course. Put his questions in the order a Spanish meal goes.",
+      "items": [
+        "¿Qué va a tomar de primero?",
+        "¿Y de segundo?",
+        "¿Y de postre?"
+      ],
+      "explain": "**De primero** is the first course, **de segundo** the main course, and **de postre** dessert, the same order the food arrives."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Ask for the menu with **¿Me trae la carta, por favor?** — and mind the false friend: **la carta** is the menu, while **el menú** in Spain usually means the fixed-price *menú del día*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In a Spanish restaurant, asking for 'el menú' always gets you the full list of everything they cook.",
+      "answer": false,
+      "why": "In Spain **el menú** usually means the fixed-price *menú del día*. For the full list of dishes, ask for **la carta**.",
+      "explain": "**¿Me trae la carta, por favor?** brings the full menu. *El menú* is a false friend."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Carta first, cuenta last",
+      "body": "**La carta** is the *card* you read at the start. **La cuenta** comes from *contar*, to count: the money counted up at the end. Both start with *c*, so check the middle: c-**ar**-ta to begin, c-**ue**-nta to finish."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Las tapas** are small plates meant for sharing: ask for **una tapa** (a small portion), **una ración** (a full plate) or **media ración** (half a plate). Dependable ones are **la tortilla española** (*potato and egg omelette*), **las croquetas** (*creamy breadcrumbed croquettes*), **las patatas bravas** (*fried potato chunks in a spicy sauce*), **el jamón serrano** (*cured ham*) and **las aceitunas** (*olives*)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/ordering-food-drink/tortilla-espanola.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "A close-up of a thick, golden slice of Spanish omelette on a white plate, cut open to show thin layers of soft potato set in egg, with a fork resting on top.",
+        "caption": "La tortilla española: cut it open and you see layers of potato held together by egg.",
+        "credit": {
+          "title": "File:Tortilla de Patatas (Corte transversal).jpg",
+          "author": "Tamorlan",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tortilla_de_Patatas_(Corte_transversal).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the thick omelette cut open. Your cousin, who has only eaten Mexican food, asks what **una tortilla española** is. What do you tell him?",
+      "options": [
+        "A flat maize bread for wraps",
+        "A thick omelette of potato and egg",
+        "Fried potato chunks in a spicy sauce",
+        "Creamy breadcrumbed croquettes"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is a Mexican *tortilla*. On a Spanish menu the same word means something else.",
+        null,
+        "Those are **las patatas bravas**: potato too, but no egg.",
+        "Those are **las croquetas**."
+      ],
+      "explain": "In Spain, **la tortilla española** is a thick omelette of potato and egg, served in wedges. Same word, different food from Mexico's flat bread."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You are eating alone and are fairly hungry, but a full plate of croquetas would be too much. What do you ask for?",
+      "options": [
+        "una ración de croquetas",
+        "las croquetas para todos",
+        "media ración de croquetas",
+        "una carta de croquetas"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "**Una ración** is a full plate, which you said would be too much.",
+        "*Para todos* means *for everyone*: that is ordering for a whole table.",
+        null,
+        "**La carta** is the menu, not a portion size."
+      ],
+      "explain": "**Media ración** is half a plate, between a small **tapa** and a full **ración**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "To drink: **un café con leche** (*coffee with hot milk*), **un cortado** (*espresso with a dash of milk*), **un zumo de naranja natural** (*freshly squeezed orange juice*), **un batido** (*milkshake*) and **un agua con gas / sin gas** (*sparkling / still water*)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "To eat or to drink?",
+      "instructions": "Tap each item from a Spanish bar menu into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "eat", "label": "Para comer (to eat)" },
+          { "id": "drink", "label": "Para beber (to drink)" }
+        ],
+        "items": [
+          { "text": "un cortado", "group": "drink" },
+          { "text": "las croquetas", "group": "eat" },
+          { "text": "un batido", "group": "drink" },
+          { "text": "las aceitunas", "group": "eat" },
+          { "text": "un zumo de naranja natural", "group": "drink" },
+          { "text": "el jamón serrano", "group": "eat" },
+          { "text": "un agua sin gas", "group": "drink" },
+          { "text": "las patatas bravas", "group": "eat" }
+        ]
+      },
+      "explain": "Drinks: **un cortado, un batido, un zumo de naranja natural, un agua sin gas**. Tapas to eat: **las croquetas, las aceitunas, el jamón serrano, las patatas bravas**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Rohan wants fizzy water with his lunch. What does he order?",
+      "options": [
+        "un agua sin gas",
+        "un agua con leche",
+        "un batido",
+        "un agua con gas"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "**Sin** means *without*: *sin gas* is still water, with no bubbles.",
+        "**Con leche** means *with milk*. That belongs with coffee, not water.",
+        "**Un batido** is a milkshake.",
+        null
+      ],
+      "explain": "**Con** = with, **sin** = without. Fizzy water has gas in it, so it is **un agua con gas**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Put it together: — ¿Qué van a tomar? — Quisiera una ración de patatas bravas y un zumo de naranja, por favor. — ¿Algo más? — No, gracias."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "You have finished your patatas bravas and orange juice and you are ready to pay. What do you say next?",
+      "options": [
+        "La carta, por favor.",
+        "La cuenta, por favor.",
+        "¿Algo más?"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "**La carta** is the menu: the waiter would bring it back so you can order more.",
+        null,
+        "**¿Algo más?** (*anything else?*) is what the waiter asks, not what you say to pay."
+      ],
+      "reveal": "**La cuenta, por favor.**",
+      "explain": "**La cuenta** is the bill. Waiter's question *¿Algo más?*, your *No, gracias*, then **La cuenta, por favor**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Two verbs mean *to be*, and with food they say different things. **Ser** describes what a dish permanently *is* — its identity, origin and ingredients: **El gazpacho es una sopa fría de tomate** (*gazpacho is a cold tomato soup*, and always will be)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/ordering-food-drink/patatas-bravas.jpg",
+        "width": 960,
+        "height": 502,
+        "alt": "A brown clay dish of golden fried potato chunks topped with a bright orange-red spicy sauce, on a wooden bar table.",
+        "caption": "Patatas bravas in Madrid: fried potato chunks under a spicy sauce, served in a clay dish.",
+        "credit": {
+          "title": "File:Patatas bravas madrid (cropped).jpg",
+          "author": "Krista",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patatas_bravas_madrid_(cropped).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: patatas bravas always come with a spicy sauce, so spicy is simply what the dish is. Complete: 'Las patatas bravas ____ picantes.'",
+      "options": [
+        "están",
+        "es",
+        "son",
+        "está"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "**Están** would report how this one plate is right now. Here you are describing what the dish always is.",
+        "Right verb, wrong number: *las patatas* is plural.",
+        null,
+        "**Está** is estar, and singular too. The dish's permanent nature takes ser, plural."
+      ],
+      "explain": "Spicy is what patatas bravas *are*, every time, so it takes **ser**, and *las patatas* is plural: **son picantes**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Estar** describes how it *is right now*, in front of you: **La sopa está fría** (*the soup has gone cold* — worth mentioning to the waiter)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "You were chatting so long that your café con leche has gone cold. Tell the waiter: 'Perdone, el café ____ frío.'",
+      "options": [
+        "está",
+        "es",
+        "son",
+        "están"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "**Es frío** would mean coffee is a cold drink by nature. You mean this cup has gone cold.",
+        "**Son** is ser, and plural. One coffee, and a temporary state.",
+        "Right verb, but *el café* is one thing, so singular."
+      ],
+      "explain": "This cup has gone cold, a state right now, so **estar**: **el café está frío**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The pair works everywhere: *el jamón **es** salado* (ham is a salty food by nature) but *este jamón **está** salado* (this one is too salty tonight); *los plátanos **están** verdes* means they are unripe, not that they are green in colour. To praise what you are eating, always reach for estar: **¡Está riquísima!** (*said of la tortilla — riquísimo for a masculine dish*)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Ser or estar?",
+      "instructions": "Read each sentence and decide: is it about what the food always is (ser), or how it is right now (estar)? Tap it into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "ser", "label": "Ser: what it always is" },
+          { "id": "estar", "label": "Estar: how it is right now" }
+        ],
+        "items": [
+          { "text": "La paella ___ un plato de Valencia.", "group": "ser" },
+          { "text": "¡Esta paella ___ riquísima!", "group": "estar" },
+          { "text": "El lassi ___ una bebida de la India.", "group": "ser" },
+          { "text": "Los mangos todavía ___ verdes.", "group": "estar" },
+          { "text": "Las aceitunas ___ saladas.", "group": "ser" },
+          { "text": "Mi chocolate ___ frío ahora.", "group": "estar" },
+          { "text": "El queso manchego ___ de España.", "group": "ser" },
+          { "text": "Esta sopa ___ muy caliente hoy.", "group": "estar" }
+        ]
+      },
+      "explain": "Origin and identity take **ser**: *la paella es de Valencia*, *el lassi es una bebida de la India*, *el queso manchego es de España*, and olives *son saladas* by nature. Today's state takes **estar**: this paella tastes great, the mangoes are still unripe, the chocolate has gone cold, the soup is very hot today."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Could it change by tomorrow?",
+      "body": "Ask: *could this be different tomorrow?* Cold, hot, ripe, too salty, delicious tonight: yes, so **estar**. Where it comes from, what it is made of, what kind of dish it is: no, so **ser**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Your host father has made **el cocido** (a masculine dish) and it tastes wonderful. How do you praise it?",
+      "options": [
+        "¡Está riquísima!",
+        "¡Es riquísimo!",
+        "¡Está riquísimo!"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "**Está** is right, but *riquísima* is for a feminine dish like *la tortilla*. *El cocido* is masculine.",
+        "Praise for what you are eating right now takes **estar**, not ser.",
+        null
+      ],
+      "explain": "Praise uses **estar**, and *el cocido* is masculine, so **¡Está riquísimo!**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You will use this at a counter more often than at a table. Spanish bars serve breakfast standing up — **un café con leche y una tostada con tomate**, ordered in one breath and eaten in ten minutes on the way to school — and the person elbow to elbow with you is a builder, not a tourist."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Spanish bars are mostly for tourists, so local people rarely eat in them.",
+      "answer": false,
+      "why": "Bars are an everyday place for local people: workers grab a standing breakfast there on the way to work or school.",
+      "explain": "The person next to you at the counter is far more likely to be a builder than a tourist. Ordering at the bar is everyday Spanish life."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Two local habits are worth knowing. The bill never arrives until you ask for it (**La cuenta, por favor**), because hurrying you out would be rude, and tipping is small change or nothing at all, since service is already in the price. This is also the exact scene your speaking assessment will hand you: one waiter, one customer, one menu, three minutes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera and her family finished their tapas in Seville twenty minutes ago, and the bill still hasn't come. What is going on?",
+      "options": [
+        "The waiter has forgotten them and they should leave",
+        "They must pay at the door on the way out",
+        "The waiter is waiting until they add a big tip",
+        "Bringing it unasked would seem to hurry them out, so they should ask: La cuenta, por favor"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Nobody has forgotten them, and leaving without paying is not the answer. The bill waits for the customer to ask.",
+        "In a Spanish bar you ask for the bill at your table or the counter.",
+        "Tipping is small change or nothing, since service is already in the price.",
+        null
+      ],
+      "explain": "In Spain the bill comes only when you ask, because hurrying a customer out would be rude. Say **La cuenta, por favor**."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Practise your speaking scene. Put this breakfast at the bar in order.",
+      "items": [
+        "Camarero: ¿Qué va a tomar?",
+        "Tú: Quisiera un batido y una tostada con tomate, por favor.",
+        "Camarero: ¿Algo más?",
+        "Tú: No, gracias. La cuenta, por favor."
+      ],
+      "explain": "The waiter (**camarero**) asks *¿Qué va a tomar?*, you order with **quisiera… por favor**, he checks *¿Algo más?*, and you finish with **No, gracias. La cuenta, por favor**."
+    }
+  ]
+}

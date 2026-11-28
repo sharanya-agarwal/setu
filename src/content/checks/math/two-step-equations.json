@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A two-step equation is an unknown locked behind *two* operations. In `3x + 5 = 20`, the x was first multiplied by 3, then 5 was added. To free it, undo the operations **in reverse order** — last on, first off, exactly like taking off shoes before socks."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In `4x + 9 = 33`, what was done to x **last**?",
+      "options": [
+        "x was multiplied by 4",
+        "9 was added",
+        "x was divided by 4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That came first: x was multiplied by 4 to make 4x. Then something was done to 4x.",
+        null,
+        "Nothing was divided here. 4x means 4 × x."
+      ],
+      "explain": "Build it up: x × 4 makes 4x, **then 9 is added**. Last on means first off, so the + 9 is undone first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "So the addition of 5, applied last, is undone first; the multiplication by 3, applied first, is undone last. This reverse-order rule is the only genuinely new idea in this lesson. Every equation here is still a balance: each undoing move must hit both sides equally."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "To solve `7x + 2 = 30`, you should divide by 7 first, because the 7 is written first.",
+      "answer": false,
+      "why": "The + 2 was the last thing done to x, so it comes off first: subtract 2 to get 7x = 28, then divide by 7 to get x = 4.",
+      "explain": "Where a number is written doesn't decide the order. Undo the operations in reverse: last on, first off."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the moves for solving `2x + 7 = 19` in order.",
+      "items": [
+        "Subtract 7 from both sides: 2x = 12",
+        "Divide both sides by 2: x = 6",
+        "Check: 2 × 6 + 7 = 19"
+      ],
+      "explain": "The + 7 went on last, so it comes off first: 2x = 12. Then undo the × 2: **x = 6**. The check, 12 + 7 = 19, proves it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Unwrap the gift",
+      "body": "A gift goes in a box, then the box is wrapped in paper. To open it, the paper comes off first. In `3x + 5`, the × 3 is the box (closest to x) and the + 5 is the paper. Always unwrap from the outside in."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "_y_Q3_B2Vh8",
+        "duration": 312,
+        "title": "Solving two-step equations | Linear equations | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "_y_Q3_B2Vh8",
+          "title": "Solving two-step equations | Linear equations | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "which operation is undone first in a two-step equation, and how each move is made to both sides."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video solves two-step equations. For `5x + 4 = 29`, which move comes first?",
+      "options": [
+        "Subtract 4 from both sides",
+        "Divide both sides by 5",
+        "Add 4 to both sides",
+        "Subtract 5 from both sides"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Dividing first would mean dividing the 4 as well. Take off the + 4 first, the last thing done to x.",
+        "Adding 4 more makes it worse. The inverse of + 4 is − 4.",
+        "The 5 multiplies x, so it is undone by dividing, and that comes second."
+      ],
+      "explain": "The + 4 was the last thing done, so it comes off first: 5x = 25. Then divide by 5: **x = 5**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Before you look: to solve `3x + 5 = 20`, what is the first move?",
+      "options": [
+        "Divide both sides by 3",
+        "Subtract 5 from both sides"
+      ],
+      "answer": 1,
+      "reveal": "Subtract 5 first. The + 5 was the last thing done to x, so it is the first thing undone.",
+      "explain": "Last on, first off: deal with the added number before the multiplication."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Solve `3x + 5 = 20`.\n\nStep 1 — undo the +5 by subtracting 5 from both sides: 3x = 15. On the balance scale, five loose marbles have been lifted off each pan, and three identical bags now weigh the same as 15 marbles."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now `3x = 15`. What's the next step?",
+      "options": [
+        "Subtract 3 from both sides",
+        "Multiply both sides by 3",
+        "Divide both sides by 3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "3x means 3 × x, so subtracting 3 doesn't undo it. The inverse of multiplying is dividing.",
+        "That repeats the multiplication: 9x = 45. Do the opposite.",
+        null
+      ],
+      "reveal": "Step 2 — undo the ×3 by dividing both sides by 3: x = 5. Each bag holds 5 marbles.",
+      "explain": "Three bags weigh 15 marbles, so one bag weighs 15 ÷ 3 = **5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Check in the original: 3 × 5 + 5 = 15 + 5 = 20. Both sides match, so **x = 5** is certain, not just hopeful."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Solve `6x + 4 = 40`. x = ___",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Subtract 4 from both sides: 6x = 36. Divide by 6: **x = 6**. Check: 6 × 6 + 4 = 40."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Find x on the line",
+      "instructions": "Solve 4x + 2 = 30 on paper, then move the dot to your answer.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 7
+      },
+      "explain": "Subtract 2 from both sides: 4x = 28. Divide by 4: **x = 7**. A dot on 8 comes from dividing 32 by 4, which adds the 2 instead of taking it away. Check: 4 × 7 + 2 = 30."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Solve `x/2 - 3 = 4`.\n\nHere x was divided by 2, then 3 was subtracted."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "x was divided by 2, then 3 was subtracted. What's the next step?",
+      "options": [
+        "Multiply both sides by 2",
+        "Add 3 to both sides",
+        "Subtract 3 from both sides"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The division was done first, so it is undone last. Deal with the − 3 first.",
+        null,
+        "3 was already subtracted. Subtracting again makes it x/2 − 6. Use the inverse: add."
+      ],
+      "reveal": "Undo in reverse: first add 3 to both sides, giving x/2 = 7.",
+      "explain": "The − 3 was the last thing done, so undo it first by **adding 3**: x/2 = 7."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now `x/2 = 7`. What's the next step?",
+      "options": [
+        "Divide both sides by 2",
+        "Multiply both sides by 2",
+        "Subtract 2 from both sides"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "x has already been divided by 2. Dividing again gives x/4. Use the inverse.",
+        null,
+        "x/2 means x ÷ 2, so subtracting 2 doesn't undo it."
+      ],
+      "reveal": "Then multiply both sides by 2, giving x = 14.",
+      "explain": "The inverse of dividing by 2 is **multiplying by 2**: x = 7 × 2 = 14."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Check: 14 ÷ 2 − 3 = 7 − 3 = 4. Perfect. Whatever the mix of operations, the recipe holds: deal with the added or subtracted number first, then unwrap the multiplication or division sitting closest to x."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Solve `x/5 + 2 = 6`. x = ___",
+      "accepted": [
+        "20"
+      ],
+      "explain": "Subtract 2 from both sides: x/5 = 4. Multiply both sides by 5: **x = 20**. Check: 20 ÷ 5 + 2 = 4 + 2 = 6."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't multiply too early",
+      "body": "In `x/4 + 1 = 3`, multiplying by 4 first means the 1 must be multiplied too: x + 4 = 12. Forget that, and you get x = 11 instead of 8. Take the + 1 off first and the numbers stay small and safe."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Real prices are often two-step expressions in disguise. A taxi charging £2.50 to start plus £1.50 per kilometre costs `2.5 + 1.5k` pounds for k kilometres. If the meter reads £10 at the end, the journey satisfies `1.5k + 2.5 = 10` — a two-step equation whose solution reveals the distance."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/two-step-equations/auto-fare-meter.jpg",
+        "width": 960,
+        "height": 557,
+        "alt": "A black electronic auto and taxi fare meter with a bright blue screen showing the words FOR HIRE, and a row of buttons underneath.",
+        "caption": "A fare meter from an auto-rickshaw in Delhi. Meters like this work out the fare from a fixed starting charge plus a charge for the distance travelled.",
+        "credit": {
+          "title": "File:Delhi-Auto-Fare-Meter.jpg",
+          "author": "Rsrikanth05",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delhi-Auto-Fare-Meter.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the meter. Suppose an auto charges ₹25 to start plus ₹12 for every kilometre, and the meter shows ₹97 at the end. Which equation gives the distance k?",
+      "options": [
+        "25k + 12 = 97",
+        "12k = 97",
+        "12k + 25 = 97",
+        "37k = 97"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That swaps the charges: it charges ₹25 for every kilometre. The ₹25 is paid once, at the start.",
+        "That forgets the ₹25 starting charge, which is part of the ₹97.",
+        null,
+        "37k adds the start charge on for every kilometre. It is only paid once."
+      ],
+      "explain": "₹12 for each of k kilometres is 12k, plus the ₹25 paid once: **12k + 25 = 97**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Solve `12k + 25 = 97`. The ride was ___ km.",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Take off the fixed charge first: 12k = 97 − 25 = 72. Then divide by the rate: k = 72 ÷ 12 = **6 km**. Check: 25 + 12 × 6 = 25 + 72 = 97."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Phone contracts (fixed fee plus a rate per gigabyte), gym memberships (joining fee plus a monthly rate) and delivery charges all follow the same *fixed part plus rate times amount* pattern. Learn to spot it, and half the equation writes itself."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Fixed part or rate?",
+      "instructions": "Tap each charge into its group: is it paid once (the fixed part), or paid again for every unit (the rate)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "fixed",
+            "label": "Fixed part (paid once)"
+          },
+          {
+            "id": "rate",
+            "label": "Rate (paid per unit)"
+          }
+        ],
+        "items": [
+          {
+            "text": "₹1,000 joining fee at a gym",
+            "group": "fixed"
+          },
+          {
+            "text": "₹600 for every month at the gym",
+            "group": "rate"
+          },
+          {
+            "text": "₹30 starting charge in an auto",
+            "group": "fixed"
+          },
+          {
+            "text": "₹15 for every km in an auto",
+            "group": "rate"
+          },
+          {
+            "text": "₹40 delivery fee on one food order",
+            "group": "fixed"
+          },
+          {
+            "text": "₹250 for each pizza in that order",
+            "group": "rate"
+          },
+          {
+            "text": "₹50 for every extra GB of data",
+            "group": "rate"
+          }
+        ]
+      },
+      "explain": "Joining fees, starting charges and delivery fees are paid **once**: they are the fixed part, the constant. Anything charged *per* month, km, pizza or GB is the **rate**, which gets multiplied by the amount. Fixed part + rate × amount is the pattern."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Write each new version of the equation directly below the last, equals signs lined up in a neat column, with a note of the move you made alongside. `3x + 5 = 20`, then `3x = 15` (subtracted 5), then `x = 5` (divided by 3)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Lay out the solution of `5x − 2 = 18` vertically. Put the lines in order, top to bottom.",
+      "items": [
+        "5x − 2 = 18",
+        "5x = 20 (added 2)",
+        "x = 4 (divided by 5)",
+        "Check: 5 × 4 − 2 = 18"
+      ],
+      "explain": "One move per line, each written under the last: add 2, then divide by 5, so **x = 4**, and the check proves it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "This layout makes errors easy to spot, earns method marks even if a slip creeps in, and trains the habit every future algebra topic depends on. Untidy algebra is not a style problem — it is where wrong answers come from."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Isha solved `3x + 6 = 27` like this: `3x = 33` (subtracted 6), then `x = 11` (divided by 3). Where is the slip?",
+      "options": [
+        "In line 2: 33 ÷ 3 is not 11",
+        "There is no slip: x = 11",
+        "In line 1: 27 − 6 is 21, not 33",
+        "She should have divided by 3 first"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "33 ÷ 3 really is 11. The division is fine. Look at the line before it.",
+        "Check it in the original: 3 × 11 + 6 = 39, not 27. Something went wrong.",
+        null,
+        "Taking off the + 6 first was the right order. The mistake is in the arithmetic."
+      ],
+      "explain": "Her note says *subtracted 6*, but 27 − 6 = **21**, not 33 (she added). Then 21 ÷ 3 = 7, so x = 7. Check: 3 × 7 + 6 = 27. Writing the move beside each line is what makes the slip easy to find."
+    }
+  ]
+}

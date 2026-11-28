@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Before the 1800s, most Europeans lived in kingdoms and empires ruled by monarchs. The **French Revolution of 1789** changed everything: it declared that sovereignty — supreme power — belonged to the **people** (*la nation*), not the king."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Before 1789, a French king could say *\"The power is mine.\"* After the Revolution, who did France say held **sovereignty**?",
+      "options": [
+        "The king and his family",
+        "The Church",
+        "The people, as a nation",
+        "The army"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is exactly what the Revolution swept away: supreme power was taken from the king.",
+        "The Revolution did not hand power to the Church. Think of the phrase *la nation*.",
+        null,
+        "The army fought for the nation, but the Revolution said power belonged to someone else."
+      ],
+      "explain": "The French Revolution declared that **sovereignty**, supreme power, belonged to **the people** (*la nation*), not the king. That idea is the seed of every modern nation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Revolutionary France created shared symbols of the nation: a **tricolour flag**, a national anthem (the *Marseillaise*), a single language and legal system. The idea that a people sharing a common history and culture should govern themselves is called **nationalism**, and it spread across Europe like wildfire."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Revolutionary France tried to make people feel like one nation by giving them shared things: one flag, one anthem, one language and one set of laws.",
+      "answer": true,
+      "why": "The tricolour flag, the *Marseillaise*, a single language and a single legal system were all **shared symbols** meant to make people feel they belonged to one nation.",
+      "explain": "Symbols matter: when millions of strangers salute the same flag and sing the same song, they start to feel like one people. That feeling is what **nationalism** builds on."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "You already know these symbols",
+      "body": "India has the same kit France invented: a **tricolour** flag, an anthem (*Jana Gana Mana*) and one Constitution for everyone. When you stand for the anthem at school, you are feeling the very idea this lesson is about: **nationalism**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In the early 1800s 'Italy' was just a patchwork of seven states. Three men changed that. **Giuseppe Mazzini** inspired the dream through his secret society *Young Italy*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the early 1800s, why could you not buy a map of the country *Italy*?",
+      "options": [
+        "Italy was ruled entirely by France",
+        "Italy was split into seven separate states",
+        "Nobody lived there yet",
+        "Italy was one country, but had no maps"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Foreign powers had influence, but the real problem was that 'Italy' was in many pieces.",
+        null,
+        "Millions of people lived there; they just did not live in one country.",
+        "There was no single Italian country to map."
+      ],
+      "explain": "'Italy' was a **patchwork of seven states**, each with its own ruler. Mazzini's dream, through *Young Italy*, was to join them into one nation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Count Cavour**, chief minister of Sardinia-Piedmont, used clever diplomacy and a war with Austria. **Giuseppe Garibaldi** and his volunteer 'Red Shirts' conquered the south.\n\nIn **1861**, **Victor Emmanuel II** was proclaimed King of a united Italy."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Who did what?",
+      "instructions": "Three men, three jobs. Tap each fact into the group of the man it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mazzini",
+            "label": "Mazzini"
+          },
+          {
+            "id": "cavour",
+            "label": "Cavour"
+          },
+          {
+            "id": "garibaldi",
+            "label": "Garibaldi"
+          }
+        ],
+        "items": [
+          {
+            "text": "Founded the secret society Young Italy",
+            "group": "mazzini"
+          },
+          {
+            "text": "Inspired people to dream of one Italy",
+            "group": "mazzini"
+          },
+          {
+            "text": "Chief minister of Sardinia-Piedmont",
+            "group": "cavour"
+          },
+          {
+            "text": "Used clever diplomacy and a war with Austria",
+            "group": "cavour"
+          },
+          {
+            "text": "Led the volunteer Red Shirts",
+            "group": "garibaldi"
+          },
+          {
+            "text": "Conquered the south of Italy",
+            "group": "garibaldi"
+          }
+        ]
+      },
+      "explain": "**Mazzini** gave Italy the dream (*Young Italy*). **Cavour**, a government minister, used diplomacy and a war with Austria. **Garibaldi** was the fighter whose Red Shirts took the south. In 1861 Victor Emmanuel II became king of the united country."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Heart, head and sword",
+      "body": "**Mazzini was the heart**: he made people *want* Italy. **Cavour was the head**: he planned and bargained. **Garibaldi was the sword**: he fought for it. Heart, head, sword: in that order, the dream became a country."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Read the map of Italy",
+      "instructions": "This old map shows Italy coming together. The red line is Garibaldi's route by sea and land; the green line is the king's army marching south. Put each label where it belongs.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/nationalism-rise/italy-unification-map.jpg",
+          "width": 500,
+          "height": 550,
+          "alt": "An old coloured map of Italy titled The Unification of Italy 1815-1870. The Kingdom of Sardinia is in the north-west, Austria-Hungary in the north-east, the Papal States in the middle and the Kingdom of the Two Sicilies in the south. A red line runs from Genoa by sea to Sicily and then up through the south, labelled Garibaldi. A green line runs south through the middle, labelled Vittorio Emanuele.",
+          "caption": "A historical map of Italian unification, 1815 to 1870, with Garibaldi's route in red.",
+          "credit": {
+            "title": "File:Unification of Italy 1815-1870 V2.jpg",
+            "author": "Unknown author",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unification_of_Italy_1815-1870_V2.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 12,
+            "y": 21,
+            "label": "Sardinia-Piedmont: Cavour's state"
+          },
+          {
+            "x": 70,
+            "y": 72,
+            "label": "The south: taken by the Red Shirts"
+          },
+          {
+            "x": 84,
+            "y": 8,
+            "label": "Austria: Cavour's enemy in war"
+          }
+        ],
+        "distractors": [
+          "Prussia: Bismarck's state"
+        ]
+      },
+      "explain": "Cavour ran **Sardinia-Piedmont** in the north-west and fought **Austria**, which held the north-east. Follow the red line: Garibaldi's Red Shirts sailed from Genoa to Sicily and fought their way up through **the south**. Prussia is not on this map at all: it was Bismarck's state, far to the north, in Germany."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In which year was Victor Emmanuel II proclaimed King of a united Italy?",
+      "options": [
+        "1789",
+        "1871",
+        "1848",
+        "1861"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "1789 is the French Revolution, where the idea of the nation began.",
+        "1871 is Germany: the year the German Empire was proclaimed. Italy was ten years earlier.",
+        "1848 was a year of revolutions, but Italy was not yet united.",
+        null
+      ],
+      "explain": "Italy was united in **1861**. Keep the pair straight: **Italy 1861, Germany 1871**, ten years apart."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "KSjDe9_jZk8",
+        "title": "Italian and German Unification: Crash Course European History #27",
+        "channel": "CrashCourse",
+        "duration": 862,
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "KSjDe9_jZk8",
+          "title": "Italian and German Unification: Crash Course European History #27",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how Cavour and Garibaldi built Italy, how Bismarck used war to build Germany, and how the two stories are different."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Germany was unified not by revolutionaries but by the powerful state of **Prussia** and its chief minister **Otto von Bismarck**. He famously said the great questions of the day would be settled by *'blood and iron'* — meaning war, not speeches."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Bismarck said the great questions would be settled by *'blood and iron'*. What did he mean?",
+      "options": [
+        "By war and military strength",
+        "By votes and long speeches in parliament",
+        "By building railways and factories",
+        "By asking ordinary people what they wanted"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is the opposite: Bismarck said speeches would *not* settle things.",
+        "Iron sounds like factories, but in his phrase blood and iron stand for soldiers and weapons.",
+        "Bismarck was not a revolutionary of the people; he worked through the powerful Prussian state."
+      ],
+      "explain": "**Blood** (soldiers who would die) and **iron** (guns and cannons) meant **war**, not speeches. Germany would be made from above, by Prussia."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Bismarck wants the German states joined together under Prussia. Following his own words, what's his next move?",
+      "options": [
+        "Call a meeting of elected liberals to write a constitution",
+        "Fight a series of short wars",
+        "Ask Garibaldi's volunteers to help"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Bismarck had said speeches and meetings would not settle the great questions.",
+        null,
+        "Garibaldi fought for Italy, not Germany."
+      ],
+      "reveal": "Bismarck engineered three quick wars (against Denmark, Austria and France).",
+      "explain": "Blood and iron in action: **three quick wars**, against **Denmark**, **Austria** and **France**, each one pulling the German states closer around Prussia."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "After defeating France, the German Empire was proclaimed in **1871**, with the Prussian king **William I** as its Kaiser (emperor)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put Bismarck's road to a united Germany in order, from first to last.",
+      "items": [
+        "War against Denmark",
+        "War against Austria",
+        "War against France",
+        "German Empire proclaimed, with William I as Kaiser"
+      ],
+      "explain": "Denmark (1864), then Austria (1866), then France (1870 to 1871). Only **after defeating France** was the German Empire proclaimed, in **1871**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "D, A, F, then the Kaiser",
+      "body": "Bismarck's wars go in alphabetical order: **D**enmark, **A**ustria, **F**rance. After the last one, France, came the Kaiser in **1871**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/nationalism-rise/german-empire-proclaimed.jpg",
+        "width": 500,
+        "height": 370,
+        "alt": "A large painting of a grand hall lined with tall mirrors and arched windows. On a raised platform on the left, a grey-bearded king stands with princes beneath many flags. Below him a crowd of officers in uniform raise their swords and helmets and cheer. In the middle stands a tall man in a white uniform.",
+        "caption": "The proclamation of the German Empire in 1871, painted by Anton von Werner, who was there. It took place in the Hall of Mirrors at Versailles, in defeated France.",
+        "credit": {
+          "title": "File:A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
+          "author": "Anton von Werner",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg"
+        }
+      },
+      "say": "This is the moment Germany became one empire. Notice how many soldiers there are: this nation was made by armies."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the grey-bearded man on the platform, raised above everyone, is being proclaimed Kaiser. Who is he?",
+      "options": [
+        "Otto von Bismarck",
+        "Victor Emmanuel II",
+        "William I, King of Prussia",
+        "Giuseppe Garibaldi"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Bismarck made it happen, but he was the chief minister, not the emperor. He is the man in white in the middle of the hall.",
+        "Victor Emmanuel II became King of Italy in 1861, not Kaiser of Germany.",
+        null,
+        "Garibaldi fought for Italy and was never an emperor."
+      ],
+      "explain": "The Prussian king **William I** became **Kaiser** (emperor) of Germany in 1871. Bismarck, the man in the white uniform, stands below him: he did the work, the king took the crown."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video tells the stories of Italy and Germany side by side. Which sentence fits both the video and this lesson?",
+      "options": [
+        "Germany was united by ordinary people's revolutions, Italy by one king alone",
+        "Both countries were united without any war",
+        "Italy was united in 1871 and Germany in 1861",
+        "Italy owed much to a dreamer, a diplomat and volunteers; Germany was united from above by Prussia's wars"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This lesson says Germany was unified *not* by revolutionaries but by the state of Prussia.",
+        "Cavour fought Austria, Garibaldi fought in the south and Bismarck fought three wars.",
+        "The dates are swapped: Italy 1861, Germany 1871.",
+        null
+      ],
+      "explain": "Italy had **Mazzini** (dream), **Cavour** (diplomacy) and **Garibaldi's volunteers**. Germany was made **from above** by Prussia and Bismarck's *blood and iron*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In the 19th century, **liberalism** meant freedom for the individual and **equality before the law** — and, for the middle classes, the freedom of markets and an end to state restrictions on trade."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A cloth merchant in 1840s Europe calls himself a liberal. Which demand is he most likely to make?",
+      "options": [
+        "Give the king back all his old powers",
+        "Treat everyone equally under the law and stop the state blocking trade",
+        "Let the state own every shop and factory",
+        "Ban merchants from trading with other countries"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Keeping kings and old traditions powerful was what conservatives wanted.",
+        null,
+        "Liberals wanted the state to step *back* from trade, not take it over.",
+        "Liberals wanted an *end* to state restrictions on trade."
+      ],
+      "explain": "Liberalism meant **individual freedom**, **equality before the law** and, for middle-class people like this merchant, **free markets** without state restrictions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "It did **not** yet mean votes for everyone: early liberals often wanted voting rights only for property-owning men."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Most early 19th-century liberals wanted every adult, women included, to have the vote.",
+      "answer": false,
+      "why": "Early liberals often wanted the vote only for **property-owning men**. Votes for everyone came much later.",
+      "explain": "Liberalism started with freedom and equality before the law, not with votes for all."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Old word, old meaning",
+      "body": "Don't read *liberal* with today's meaning. In an exam on the 1800s, think: **free individual, equal law, free trade, vote for property-owning men**. If an answer says *votes for all*, it is probably the trap."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which of these is the best definition of **nationalism**?",
+      "options": [
+        "The belief that a people sharing a common history and culture should govern themselves",
+        "The belief that kings should hold all power",
+        "The belief that only property-owning men should vote",
+        "The belief that countries should never go to war"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nationalism began when the French Revolution took power *away* from the king.",
+        "That describes early liberals' views on voting, not nationalism.",
+        "Nationalism was often spread by war: think of Bismarck."
+      ],
+      "explain": "**Nationalism**: a people with a shared history and culture should govern themselves. Born in the French Revolution, it built Italy in 1861 and Germany in 1871."
+    }
+  ]
+}

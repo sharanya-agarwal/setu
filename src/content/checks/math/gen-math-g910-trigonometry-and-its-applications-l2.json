@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every standard-angle value comes from just two triangles you can draw from memory.\n\n**The 45°-45°-90° triangle:** take a square of side 1 and cut it along a diagonal. Each half is a right triangle with two 45° angles, legs 1 and 1, and hypotenuse √2. So `sin 45° = cos 45° = 1/√2` and `tan 45° = 1`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l2/set-squares.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "Two orange plastic set squares lying on a sheet of white paper: one long and thin, the other shorter and broader. Both are right-angled triangles with a triangular hole cut in the middle.",
+        "caption": "The two set squares from a geometry box. One has angles 45°, 45° and 90°; the other has 30°, 60° and 90°. They are the two special triangles of this lesson.",
+        "credit": {
+          "title": "File:Geometric triangles.jpg",
+          "author": "Unknown author",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geometric_triangles.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the 45° set square is half a square, with two equal short sides. If each short side is **7 cm**, how long is the longest side?",
+      "options": [
+        "7√2 cm",
+        "14 cm",
+        "7 cm",
+        "49 cm"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Doubling would make a flat line, not a triangle. The sides are in the ratio 1 : 1 : √2, so multiply by √2.",
+        "7 cm is a short side. The hypotenuse is the longest side: 1 : 1 : √2 means 7 × √2.",
+        "49 is 7². Pythagoras gives 7² + 7² = 98, and √98 = 7√2."
+      ],
+      "explain": "The 45°-45°-90° triangle has sides in the ratio 1 : 1 : √2. Scale it by 7 and the hypotenuse is **7√2 cm**, about 9.9 cm. The ratios don't change: sin 45° is still 7 / 7√2 = 1/√2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The 30°-60°-90° triangle:** take an equilateral triangle of side 2 and drop a perpendicular from the top. It splits into a right triangle with angles 30° and 60°, a short side 1, a long side √3 and hypotenuse 2. From it: `sin 30° = 1/2`, `cos 30° = √3/2`, `sin 60° = √3/2`, `cos 60° = 1/2`."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "SFL4stapeUs",
+        "duration": 419,
+        "title": "30-60-90 triangle side ratios proof | Right triangles and trigonometry | Geometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "SFL4stapeUs",
+          "title": "30-60-90 triangle side ratios proof | Right triangles and trigonometry | Geometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how an equilateral triangle cut in half makes a 30-60-90 triangle, and why its sides come out in the ratio 1 : √3 : 2."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, an equilateral triangle is cut in half. Why is the shortest side of the 30-60-90 triangle exactly **half** the hypotenuse?",
+      "options": [
+        "Because 30 is half of 60",
+        "The line from the top cuts the equilateral triangle's base into two equal halves",
+        "Because sin 90° = 1",
+        "Because the hypotenuse is always twice the other sides"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Halving an angle does not halve a side in general. Look at what the perpendicular does to the base.",
+        null,
+        "sin 90° = 1 is true, but it does not explain the side lengths. Look at what the perpendicular does to the base.",
+        "Only the shortest side is half the hypotenuse; the long side is √3 times the short side."
+      ],
+      "explain": "All sides of the equilateral triangle are 2. The perpendicular from the top splits the base of 2 into **two halves of 1**, so the short side is 1 and the hypotenuse is still 2. Pythagoras then gives the long side: √(2² − 1²) = √3."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A 30°-60°-90° set square has a hypotenuse of 12 cm. How long is its shortest side? ___ cm",
+      "accepted": [
+        "6"
+      ],
+      "explain": "The sides are in the ratio 1 : √3 : 2, so the shortest side is half the hypotenuse: 12 ÷ 2 = **6 cm**. It sits opposite the 30° angle, which is why sin 30° = 6/12 = 1/2."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Sketch, don't panic",
+      "body": "Forgot a value in an exam? Sketch the two triangles in the margin: **1, 1, √2** for 45°, and **1, √3, 2** for 30° and 60°. The shortest side, 1, is always opposite the smallest angle, 30°. Then read any ratio off with SOH-CAH-TOA."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Learn these by heart (angles across, ratios down):\n\n- **sin**:  0° → 0,  30° → 1/2,  45° → 1/√2,  60° → √3/2,  90° → 1\n- **cos**:  0° → 1,  30° → √3/2,  45° → 1/√2,  60° → 1/2,  90° → 0\n- **tan**:  0° → 0,  30° → 1/√3,  45° → 1,  60° → √3,  90° → undefined"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Using the table, which pair has **equal** values?",
+      "options": [
+        "sin 30° and cos 30°",
+        "tan 45° and sin 45°",
+        "sin 30° and cos 60°",
+        "sin 60° and tan 60°"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "sin 30° = 1/2 but cos 30° = √3/2. Look along the sin row and the cos row for the same value.",
+        "tan 45° = 1, but sin 45° = 1/√2, which is less than 1.",
+        null,
+        "sin 60° = √3/2 but tan 60° = √3, twice as big."
+      ],
+      "explain": "sin 30° = 1/2 and cos 60° = 1/2. In the 30-60-90 triangle, the side opposite 30° is the same side that is adjacent to 60°, so **sin 30° = cos 60°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Decimal check (taking √3 = 1.73): sin 60° = √3/2 = 0.865, tan 60° = √3 = 1.73, 1/√2 ≈ 0.707."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place cos 30°",
+      "instructions": "Use the table: cos 30° = √3/2. Put the dot at its value, to the nearest tenth.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 10,
+        "target": 9,
+        "format": "decimal"
+      },
+      "explain": "cos 30° = √3/2, the same as sin 60°, which is 0.865 with √3 = 1.73. To the nearest tenth that is **0.9**. A dot at 0.5 would be cos 60°, the other way round."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Why is **tan 90° undefined**? Because tan θ = sin θ / cos θ, and at 90° that is 1 / 0, which has no value."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "tan 0° is undefined too, because sin 0° = 0.",
+      "answer": false,
+      "why": "tan 0° = sin 0° / cos 0° = 0 / 1 = 0. A zero on top is fine; only a zero on the bottom (cos 90° = 0) has no value.",
+      "explain": "Dividing 0 by a number gives 0. Dividing a number by 0 is what has no answer, which is why only tan 90° is undefined."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Evaluate** `sin 30° · cos 60° + cos 30° · sin 60°`.\n\nSubstitute exact values:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We want sin 30° · cos 60° + cos 30° · sin 60°. What's the next step?",
+      "options": [
+        "Add the angles first: 30° + 60° + 30° + 60° = 180°",
+        "Swap in the exact values: sin 30° = 1/2, cos 60° = 1/2, cos 30° = √3/2, sin 60° = √3/2",
+        "Turn each value into a rounded decimal, like 0.87"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "sin and cos are not things you can add angles inside. Each one stands for a number: find those numbers first.",
+        null,
+        "Rounding early lets errors creep in. Use the exact surd values first and round only at the end, if at all."
+      ],
+      "reveal": "`= (1/2)(1/2) + (√3/2)(√3/2)`",
+      "explain": "Each ratio is just a number. Put in the exact values from the table, then do the arithmetic."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now we have (1/2)(1/2) + (√3/2)(√3/2). What's the next step?",
+      "options": [
+        "Cancel the 2s to get (1)(1) + (√3)(√3)",
+        "Add everything: 1/2 + 1/2 + √3/2 + √3/2",
+        "Multiply each pair: 1/2 × 1/2 = 1/4 and √3/2 × √3/2 = 3/4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "You can't cancel between two different fractions that are multiplied: 1/2 × 1/2 is 1/4, not 1.",
+        "The brackets side by side mean multiply, not add.",
+        null
+      ],
+      "reveal": "`= 1/4 + 3/4`\n`= 1`.",
+      "explain": "√3 × √3 = 3, so (√3/2)(√3/2) = 3/4. Then 1/4 + 3/4 = **1**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "(If you have met the angle-addition formula, notice this is `sin(30° + 60°) = sin 90° = 1` — a preview of later work.)\n\n*Strategy:* always substitute the exact surd values first, then simplify with ordinary algebra. Never round until the very end."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Evaluate 4 sin 30° + 2 cos 60° = ___",
+      "accepted": [
+        "3"
+      ],
+      "explain": "Substitute first: 4 × 1/2 + 2 × 1/2 = 2 + 1 = **3**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't add inside sin",
+      "body": "sin 30° + sin 60° is **not** sin 90°. It is 1/2 + √3/2, about 1.37, while sin 90° = 1. Work out each value on its own, then do the arithmetic."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "As the angle grows from 0° to 90°, what happens to sin θ?",
+      "options": [
+        "It gets bigger",
+        "It gets smaller",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "reveal": "sin θ climbs from 0 at 0° to 1 at 90°, while cos θ does the opposite and falls from 1 to 0.",
+      "explain": "Picture the opposite side: as θ opens up, the side across from it grows towards the hypotenuse, so opposite / hypotenuse grows towards 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The sine values follow a neat pattern. Write the angles 0°, 30°, 45°, 60°, 90° and beneath them √0, √1, √2, √3, √4. Now divide each root by 2:\n\n- sin 0° = √0 / 2 = 0\n- sin 30° = √1 / 2 = 1/2\n- sin 45° = √2 / 2 = 1/√2\n- sin 60° = √3 / 2\n- sin 90° = √4 / 2 = 1"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "For cosine, read the **same list in reverse** (cos 0° = 1, cos 90° = 0). For tangent, use `tan = sin / cos`. Notice sine **increases** and cosine **decreases** as the angle grows from 0° to 90°."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put these values in order, from smallest to largest.",
+      "items": [
+        "tan 0°",
+        "cos 60°",
+        "sin 45°",
+        "cos 0°",
+        "tan 60°"
+      ],
+      "explain": "tan 0° = 0, cos 60° = 1/2, sin 45° = 1/√2 ≈ 0.707, cos 0° = 1, and tan 60° = √3 ≈ 1.73. Only tan can go above 1."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Count on your hand",
+      "body": "Hold up your left hand: little finger = 0°, then 30°, 45°, 60°, thumb = 90°. Fold down the finger for your angle. **sin = √(fingers below it) / 2**, and **cos = √(fingers above it) / 2**. For 30°: one finger below, so sin 30° = √1 / 2."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which of these is the **largest**?",
+      "options": [
+        "cos 60°",
+        "sin 30°",
+        "cos 30°",
+        "cos 45°"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "cos 60° = 1/2. Cosine gets smaller as the angle grows, so a bigger angle gives a smaller cos.",
+        "sin 30° = 1/2, the same as cos 60°.",
+        null,
+        "cos 45° = 1/√2 ≈ 0.707. Cosine shrinks as the angle grows, so the smallest angle wins."
+      ],
+      "explain": "Cosine **decreases** from 0° to 90°, so the smallest angle has the largest cos: cos 30° = √3/2 ≈ 0.865 beats cos 45° ≈ 0.707 and cos 60° = sin 30° = 0.5."
+    }
+  ]
+}

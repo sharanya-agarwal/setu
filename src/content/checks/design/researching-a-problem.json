@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Criterion A of the design cycle — **inquiring and analysing** — asks you to prove that a problem is real before you spend weeks solving it. Research is how you do that. Without it, you are designing for an imaginary user with imaginary problems, and the result usually suits nobody."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Find research on the design cycle",
+      "instructions": "Tap each of the four stages of the design cycle and read what happens in it. Find the stage where you prove the problem is real.",
+      "widget": {
+        "type": "design-cycle",
+        "stage": 2
+      },
+      "challenge": {
+        "scenario": "Your class wants to design a better tiffin box. Before anyone sketches, the class visits the canteen, looks closely at the tiffin boxes students already use, and notes which ones leak and which lids break.",
+        "target": {
+          "stage": 0
+        },
+        "ask": {
+          "prompt": "Tap the stage where this work belongs and read what designers do there. Which of these jobs also belongs in that stage?",
+          "options": [
+            "Sketch three new lid designs",
+            "Make the final tiffin box",
+            "Research how others have solved the same problem",
+            "Test the finished box with real users"
+          ],
+          "answer": 2,
+          "perOptionFeedback": [
+            "Sketching ideas comes in stage B, once you know what the problem really is.",
+            "Making the box is stage C, creating the solution.",
+            null,
+            "Testing what you made is stage D, evaluating, right at the end."
+          ]
+        },
+        "hints": [
+          "Looking at products people already use happens before any sketching. Tap the very first stage on the wheel and read it.",
+          "Stage A asks you to explain the need, look at how others solved it, and analyse existing products. Which job fits that list?"
+        ],
+        "explain": "Studying the tiffin boxes students already use is **A: Inquiring & analysing**, and so is researching how others have solved the same problem. Both prove the problem is real before any sketching starts.",
+        "hi": {
+          "scenario": "आपकी कक्षा एक बेहतर टिफ़िन बॉक्स डिज़ाइन करना चाहती है। कोई स्केच बनाने से पहले कक्षा कैंटीन जाती है, विद्यार्थियों के पुराने टिफ़िन बॉक्स ध्यान से देखती है, और लिखती है कि कौन-से रिसते हैं और किनके ढक्कन टूटते हैं।",
+          "prompt": "वह चरण छूइए जिसमें यह काम आता है, और पढ़िए कि डिज़ाइनर वहाँ क्या करते हैं। इनमें से कौन-सा काम भी उसी चरण में आता है?",
+          "options": [
+            "ढक्कन के तीन नए डिज़ाइन स्केच करना",
+            "आख़िरी टिफ़िन बॉक्स बनाना",
+            "यह खोजना कि दूसरों ने यही समस्या कैसे हल की है",
+            "बने हुए बॉक्स को असली उपयोगकर्ताओं के साथ परखना"
+          ],
+          "hints": [
+            "लोग जो चीज़ें पहले से इस्तेमाल करते हैं, उन्हें देखना किसी भी स्केच से पहले होता है। पहिये का सबसे पहला चरण छूकर पढ़िए।",
+            "चरण A कहता है: ज़रूरत समझाइए, देखिए दूसरों ने इसे कैसे हल किया, और मौजूदा उत्पादों का विश्लेषण कीजिए। कौन-सा काम इस सूची में बैठता है?"
+          ],
+          "explain": "विद्यार्थियों के मौजूदा टिफ़िन बॉक्स का अध्ययन **A: Inquiring & analysing (जाँच और विश्लेषण)** है, और यह खोजना भी कि दूसरों ने यही समस्या कैसे हल की। दोनों स्केच शुरू होने से पहले साबित करते हैं कि समस्या असली है।"
+        }
+      },
+      "question": {
+        "prompt": "A classmate wants to start building a new pencil case today, before talking to anyone. Which stage is being skipped?",
+        "options": [
+          "A: Inquiring and analysing",
+          "C: Creating the solution",
+          "D: Evaluating"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "Building IS creating, so the classmate is rushing straight into stage C. What is missing comes before it.",
+          "Evaluating comes at the end, once something exists to test. The classmate is missing the very first stage."
+        ],
+        "explain": "Stage **A, inquiring and analysing**, is where research happens: proving the problem is real and finding out who has it. Skip it and the classmate is designing for an imaginary user."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Good research answers three questions: *who* has the problem, *what* exactly goes wrong for them, and *what already exists* to help. A designer who can answer all three has earned the right to start sketching. One who cannot is just guessing with expensive materials."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ishita is designing a better water bottle for her school's cricket team. Which research question is about **what already exists**?",
+      "options": [
+        "Which players run out of water during a match?",
+        "What goes wrong with the bottles the team uses now?",
+        "Which bottles are already sold for sports teams, and what do they do well?",
+        "What colour should my bottle be?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That asks *who* has the problem. It's a good question, but a different one of the three.",
+        "That asks *what exactly goes wrong*. Useful, but the question asks about what already exists.",
+        null,
+        "Colour is a design choice for later. None of the three research questions is about it."
+      ],
+      "explain": "Good research answers three questions: **who** has the problem, **what** exactly goes wrong, and **what already exists** to help. Looking at bottles already on sale answers the third."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Who, what, what's out there",
+      "body": "Before you sketch, check you can finish three sentences: **Who** has the problem is... **What** goes wrong for them is... **What's out there** already is... Can't finish one? Your research isn't done yet."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "OyTEfLaRn98",
+        "duration": 220,
+        "title": "Defining a Problem: Crash Course Kids #18.1",
+        "channel": "Crash Course Kids",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "OyTEfLaRn98",
+          "title": "Defining a Problem: Crash Course Kids #18.1",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "how engineers figure out exactly which problem needs fixing, and the difference between defining a problem and just complaining about something."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video says defining a problem is different from just complaining. Which of these is a **defined problem**, ready for a designer to research?",
+      "options": [
+        "School bags are so annoying.",
+        "Class 6 students say their bag straps dig into their shoulders on the 20-minute walk to school.",
+        "Somebody should invent a better bag.",
+        "I don't like my bag's colour."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That's a complaint: it doesn't say who has the problem or what exactly goes wrong.",
+        null,
+        "That jumps to a solution without saying who has the problem or what goes wrong for them.",
+        "That's one person's opinion. It names no group of users and nothing that actually goes wrong."
+      ],
+      "explain": "A defined problem answers **who** (Class 6 students) and **what exactly goes wrong** (straps dig in on a 20-minute walk). A complaint just says something is bad."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Primary research** is evidence you gather yourself, first-hand: surveying classmates, interviewing a user, measuring a desk, or taking apart an existing product. It is fresh, specific to your project, and nobody else has it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Secondary research** is evidence someone else gathered that you read or reuse: websites, books, published statistics, product reviews. It is fast and broad — you can learn in an hour what took someone else a year to discover — but it was collected for *their* purposes, not yours, so it may not quite fit your question."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Primary or secondary?",
+      "instructions": "Aarav is researching heavy school bags. Sort each piece of his evidence: did he gather it himself, or did someone else?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "p",
+            "label": "Primary (gathered first-hand)"
+          },
+          {
+            "id": "s",
+            "label": "Secondary (someone else gathered it)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Weighing 10 classmates' bags on a kitchen scale",
+            "group": "p"
+          },
+          {
+            "text": "Interviewing the school nurse about back pain",
+            "group": "p"
+          },
+          {
+            "text": "Taking apart an old bag to see how the straps are stitched",
+            "group": "p"
+          },
+          {
+            "text": "A newspaper article on the weight of school bags in India",
+            "group": "s"
+          },
+          {
+            "text": "Online shop reviews of a popular backpack",
+            "group": "s"
+          },
+          {
+            "text": "A government report with advice on bag weights",
+            "group": "s"
+          }
+        ]
+      },
+      "explain": "If Aarav collected it himself (weighing, interviewing, taking apart), it is **primary**. Articles, reviews and reports were gathered by other people for their own purposes, so they are **secondary**, even though Aarav found them himself."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Finding is not gathering",
+      "body": "Searching the internet yourself does **not** make the evidence primary. Ask: *who collected this information in the first place?* If it was you, it's primary. If you only found it, it's secondary."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Strong projects combine both. Secondary research gives you the big picture quickly; primary research fills the gaps with evidence about *your* users and *your* situation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Zoya's research on school canteen queues is a news report on canteen waiting times across Indian cities. What should she add next?",
+      "options": [
+        "More news reports, so she has a thicker folder",
+        "Timing the queue in her own school canteen and asking students what slows it down",
+        "Nothing: a published report is all the evidence she needs",
+        "A book about how canteens were run 50 years ago"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "More reports are still secondary research. They give the big picture but say nothing about *her* canteen.",
+        null,
+        "The report was collected for someone else's purposes. It may not fit her school's canteen at all.",
+        "Another secondary source, and an old one. She still has no evidence about her own users."
+      ],
+      "explain": "Her report is **secondary**: quick, broad background. **Primary** research, like timing her own canteen's queue and asking her own classmates, fills the gap with evidence about *her* users and *her* situation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A **survey** asks many people a small number of quick questions. It shines when you need numbers: *how many* students carry laptops, *what percentage* find their bag uncomfortable. Closed questions (yes/no, multiple choice, ratings) make survey results easy to count and compare."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Dev is surveying 200 students about the school bus. Which question gives results that are **easiest to count**?",
+      "options": [
+        "Tell me about your journey to school.",
+        "How long does your bus ride take? (under 15 min / 15-30 min / over 30 min)",
+        "What would you change about the bus, and why?"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That's an open question. 200 different stories are hard to count and compare.",
+        null,
+        "That's a good interview question, but 200 written answers would take ages to count."
+      ],
+      "explain": "A **closed** question with fixed choices gives answers you can simply tally, such as 120 students in the 15-30 minute box. That's what surveys are best at."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "An **interview** asks a few people deeper, open questions: *tell me about the last time your bag let you down*. You reach fewer people, but you hear stories, reasons and frustrations a tick-box could never capture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Product analysis** means studying existing products closely — their function, materials, cost, strengths and weaknesses. Analysing three rival lunchboxes tells you what already works, what everyone gets wrong, and where the gap for your design is."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/researching-a-problem/tiffin-box.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A tall stainless-steel tiffin carrier: four round tins stacked on top of each other, held together by a metal frame with a handle and a clip at the top.",
+        "caption": "A classic steel tiffin carrier. A designer analysing it would note what it does well and what it gets wrong.",
+        "credit": {
+          "title": "File:Tiffin box.jpg",
+          "author": "Nipunbayas",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiffin_box.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture of the steel tiffin. You are analysing it before designing a new lunchbox. Which note is **product analysis**?",
+      "options": [
+        "My friend says she would like a new lunchbox.",
+        "Made of stainless steel, four stacked tins held by a metal frame; the lids have no rubber seal, so dal could leak.",
+        "I read online that lunchbox sales are going up.",
+        "My lunchbox will be bright red."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That's a finding from talking to a user, like an interview, not from studying the product itself.",
+        null,
+        "That's secondary research about the market, not a close study of this product.",
+        "That's a design decision about your own product. Product analysis studies products that already exist."
+      ],
+      "explain": "Product analysis studies an existing product's **function, materials, cost, strengths and weaknesses**. Noting the steel, the stacking frame and the leaky lids shows what works and where the gap for a new design is."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Pick the right tool",
+      "instructions": "Each line is something a designer wants to find out. Sort each one to the research tool that fits it best.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "sv",
+            "label": "Survey"
+          },
+          {
+            "id": "iv",
+            "label": "Interview"
+          },
+          {
+            "id": "pa",
+            "label": "Product analysis"
+          }
+        ],
+        "items": [
+          {
+            "text": "How many of 300 students walk to school",
+            "group": "sv"
+          },
+          {
+            "text": "What percentage of the class bring a water bottle",
+            "group": "sv"
+          },
+          {
+            "text": "Why Grandma finds her phone hard to use",
+            "group": "iv"
+          },
+          {
+            "text": "The story of the day a student's umbrella broke",
+            "group": "iv"
+          },
+          {
+            "text": "What three rival pencil boxes are made of",
+            "group": "pa"
+          },
+          {
+            "text": "How much the best-selling geometry box costs, and what goes wrong with it",
+            "group": "pa"
+          }
+        ]
+      },
+      "explain": "**How many / what percentage** needs numbers from lots of people: a survey. **Why** and **stories** need depth from a few people: an interview. Studying **rival products' materials, costs and faults** is product analysis."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Match the question word",
+      "body": "*How many?* Survey. *Why?* or *Tell me about...* Interview. *What's already out there?* Product analysis. Look at the question you want answered, and the right tool usually picks itself."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "You ask 10 classmates: *\"Don't you agree the canteen queue is far too slow?\"* Nine say yes. What does that tell you?",
+      "options": [
+        "Strong evidence: 9 out of 10 agree the queue is a problem",
+        "Very little: the question pushed them towards yes",
+        "That the queue needs to be twice as fast"
+      ],
+      "answer": 1,
+      "reveal": "The question already contains the answer (*far too slow*) and invites a yes. People often agree just to be polite, so the 9 yeses mostly measure your question, not the queue.",
+      "explain": "The wording of a question can create its own answers. The next card names this trap."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **leading question** smuggles the answer inside the question: *'Don't you agree this heavy bag is uncomfortable?'* almost forces a yes. The evidence it produces is worthless, because you put the words in the user's mouth."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Ask neutral, open questions instead: *'How do you feel about carrying your bag?'* Then stay quiet and listen. The most valuable research findings are usually the ones you did not expect — and you only hear those when your questions leave room for them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You're researching how students use the school library. Which question does **not** lead?",
+      "options": [
+        "Wouldn't you visit more if the library had beanbags?",
+        "The library is boring, isn't it?",
+        "What do you usually do when you visit the library?",
+        "Surely the library should stay open later?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Wouldn't you...* plants the idea of beanbags and invites a polite yes.",
+        "*...isn't it?* tells the student what to think before they answer.",
+        null,
+        "*Surely* signals the answer you want. That's leading."
+      ],
+      "explain": "**What do you usually do when you visit the library?** is neutral and open: it plants no answer and leaves room for something you didn't expect."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Hunt the giveaway words",
+      "body": "Read your question aloud and listen for *don't you, wouldn't you, isn't it, surely, obviously*. Each one hints at the answer you want. Delete it and start again with *How*, *What* or *Tell me about*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "When designers at a toothbrush company watched children brush their teeth, they discovered something no survey had shown: children grip the brush in a fist, not with fingertips like adults. That single observation led to the fat, squashy toothbrush handles you see in every supermarket today — a multi-million-pound design decision built on watching a handful of real users."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/researching-a-problem/childrens-toothbrushes.jpg",
+        "width": 960,
+        "height": 637,
+        "alt": "A row of five black cups on a shelf in a school washroom, each holding brightly coloured children's toothbrushes. Several have thick, chunky, rubbery handles.",
+        "caption": "Children's toothbrushes in a school washroom. Many have thick, chunky handles.",
+        "credit": {
+          "title": "File:Toothbrushes for Children - 01.jpg",
+          "author": "Poulpy",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toothbrushes_for_Children_-_01.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: many children's toothbrushes have thick, chunky handles. Which research finding led to that design?",
+      "options": [
+        "A survey showed children like bright colours",
+        "Watching children brush showed they grip the brush in a fist, not with their fingertips",
+        "A website said fat handles were fashionable",
+        "Adults said thin handles were hard to clean"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Colour is a different feature. The fat handle came from how children *hold* the brush.",
+        null,
+        "That's secondary research, and not what happened. The insight came from watching real children.",
+        "The users who mattered here were children, and the finding was about their grip."
+      ],
+      "explain": "Designers **watched** children brush and saw they grip in a **fist**. A fat, squashy handle suits a fist. No survey had shown this: it took observing real users."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "This is why professional designers treat research as detective work, not paperwork. The goal is not a thick folder of printouts; it is one or two genuine insights about real people that competitors have missed."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Rhea's research folder has 60 printed pages, so her research must be excellent.",
+      "answer": false,
+      "why": "Research is judged by its insights, not its thickness. One or two genuine findings about real users are worth more than 60 pages of printouts.",
+      "explain": "Treat research as **detective work**: the goal is a real insight about real people that others have missed."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check. Tanvi surveys 50 students: most say their tiffins are fine. But in 5 interviews, 4 students say dal leaks into their bags most weeks. What is the best **design opportunity**?",
+      "options": [
+        "None: the survey says tiffins are fine, so stop",
+        "A tiffin lid that seals so wet food can't leak",
+        "A tiffin in more colours",
+        "A bigger tiffin"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The survey gave a broad picture, but the interviews uncovered a real problem a tick-box missed. That's worth investigating.",
+        null,
+        "Nobody mentioned colour. An opportunity should grow out of what the research actually found.",
+        "Nobody said tiffins were too small. The problem the interviews found was leaking."
+      ],
+      "explain": "The interviews revealed a specific, repeated problem: **leaking dal**. That's the genuine insight, the gap a leak-proof lid could fill. A good designer would now check it with more users before committing."
+    }
+  ]
+}

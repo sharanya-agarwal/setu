@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **government** is the group of people and institutions that make and enforce the rules of a society. Whenever many people live together, decisions have to be made: how to settle disputes, how to pay for roads and schools, and how to keep people safe."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a decision a whole society has to make together, the kind of decision a government exists for?",
+      "options": [
+        "Which film your family watches on Sunday",
+        "How to pay for a new bridge over the river in your town",
+        "What colour school bag you buy",
+        "Who you sit next to at lunch"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That choice only affects one family, so the family can settle it. Look for a decision that affects everyone living together.",
+        null,
+        "That is a personal choice. Governments deal with decisions that affect many people at once.",
+        "That is up to you and your friends. Look for a decision about something everyone shares and has to pay for."
+      ],
+      "explain": "A bridge is used by everyone and has to be paid for by everyone, so the society needs an agreed way to decide. That is the job of a **government**: making decisions such as how to pay for roads and schools."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Governments exist to do three main jobs: to *make laws*, to *provide services* such as education and healthcare, and to *keep order* so that people can live together peacefully. Without some form of government there would be no agreed way to solve these problems fairly."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Three jobs of government",
+      "instructions": "Tap each action into the job of government it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "laws",
+            "label": "Make laws"
+          },
+          {
+            "id": "services",
+            "label": "Provide services"
+          },
+          {
+            "id": "order",
+            "label": "Keep order"
+          }
+        ],
+        "items": [
+          {
+            "text": "A new rule that everyone on a two-wheeler must wear a helmet",
+            "group": "laws"
+          },
+          {
+            "text": "A ban on thin plastic bags across the state",
+            "group": "laws"
+          },
+          {
+            "text": "Running a free government school in Pune",
+            "group": "services"
+          },
+          {
+            "text": "Opening a health centre in a village",
+            "group": "services"
+          },
+          {
+            "text": "Police guiding the crowds at a big Diwali mela",
+            "group": "order"
+          },
+          {
+            "text": "Traffic police managing a busy junction",
+            "group": "order"
+          }
+        ]
+      },
+      "explain": "Helmet rules and plastic-bag bans are new **laws**. Schools and health centres are **services** such as education and healthcare. Police at a mela or a junction help **keep order** so people can live together peacefully."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The big question every society must answer is not *whether* to have a government, but *who* should hold the power and how they should be chosen."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Make it, give it, guard it",
+      "body": "Remember the three jobs as **make it, give it, guard it**: *make* the laws, *give* services like schools and hospitals, and *guard* order so everyone can live in peace."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "The word **democracy** comes from two Greek words. What do you think it means?",
+      "options": [
+        "Rule by the wisest",
+        "Rule by the people",
+        "Rule by the richest"
+      ],
+      "answer": 1,
+      "reveal": "*Demos* means 'the people' and *kratos* means 'power' or 'rule', so democracy is **rule by the people**.",
+      "explain": "In a democracy, ordinary citizens, not one wise or rich group, hold the ultimate power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The word **democracy** comes from the Greek for 'rule by the people'. In a democracy, ordinary citizens hold the ultimate power, usually by choosing their leaders in regular, free **elections**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Most modern democracies are *representative*: instead of everyone voting on every decision, citizens elect representatives to make decisions on their behalf. A *direct* democracy, where people vote on the decisions themselves, is rarer and used mainly for occasional referendums."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A housing society in Chennai has 80 families. Every year the families elect a 5-person committee, and the committee decides how to spend the society's money. What kind of democracy is this?",
+      "options": [
+        "Direct democracy",
+        "Representative democracy",
+        "Not a democracy at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "In a direct democracy all 80 families would vote on each decision themselves. Here they choose people to decide for them.",
+        null,
+        "The families choose their leaders in a regular election, so the power still comes from them."
+      ],
+      "explain": "The families **elect representatives** (the committee) to make decisions on their behalf, so this is a **representative democracy**, the same way most countries are run. If all 80 families voted on every single spending decision, that would be direct democracy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A true democracy needs more than just voting. It also depends on freedoms such as free speech, a free press and the protection of people's rights, so that citizens can make an informed choice and criticise their leaders without fear."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In an imaginary country, people vote every five years, but any newspaper that criticises the leader is shut down. What is missing for it to be a true democracy?",
+      "options": [
+        "More frequent elections",
+        "A bigger army",
+        "A free press",
+        "A larger parliament building"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Voting more often would not help if people cannot hear criticism of their leaders. Voting alone is not enough.",
+        "An army has nothing to do with whether citizens can choose freely.",
+        null,
+        "The size of a building does not change what citizens are allowed to read or say."
+      ],
+      "explain": "Without a **free press**, citizens cannot hear criticism of their leaders, so they cannot make an informed choice. A true democracy needs more than voting: it also needs free speech, a free press and protected rights."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Compare three ways of holding power. In a **democracy**, leaders are elected and can be voted out, and their power is limited by law. In a **monarchy**, a king or queen inherits their position; in an *absolute* monarchy they rule with total power, while in a *constitutional* monarchy their role is mostly ceremonial and elected politicians actually govern."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The United Kingdom has a king, but the laws are made by elected politicians in Parliament, and the king's role is mostly ceremonial. What kind of system is this?",
+      "options": [
+        "An absolute monarchy",
+        "A dictatorship",
+        "A direct democracy",
+        "A constitutional monarchy"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "In an absolute monarchy the king would rule with total power. Here elected politicians actually govern.",
+        "A dictator is not freely elected and cannot be removed. The UK's politicians are elected and can be voted out.",
+        "In a direct democracy people vote on every decision themselves. The UK has a monarch and elected representatives.",
+        null
+      ],
+      "explain": "A king or queen who inherits the throne but has a mostly ceremonial role, while elected politicians govern, is a **constitutional monarchy**. Having a monarch does not mean the monarch holds real power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "In a **dictatorship**, power is held by one person or a single party who is not freely elected and usually cannot be removed by the people. Elections, if they happen at all, are not free, and opposition and criticism are often silenced."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The sharpest difference between these systems is simple: in a democracy the people can peacefully change their government, while in a dictatorship they cannot."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Which system is it?",
+      "instructions": "Tap each description into the system of government it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "democracy",
+            "label": "Democracy"
+          },
+          {
+            "id": "absolute",
+            "label": "Absolute monarchy"
+          },
+          {
+            "id": "dictatorship",
+            "label": "Dictatorship"
+          }
+        ],
+        "items": [
+          {
+            "text": "Leaders who lose an election hand over power peacefully",
+            "group": "democracy"
+          },
+          {
+            "text": "Newspapers can criticise the prime minister without fear",
+            "group": "democracy"
+          },
+          {
+            "text": "A queen inherits the throne and makes every decision herself",
+            "group": "absolute"
+          },
+          {
+            "text": "The ruler's eldest child will rule with total power next",
+            "group": "absolute"
+          },
+          {
+            "text": "Only one party is allowed to stand in elections",
+            "group": "dictatorship"
+          },
+          {
+            "text": "A general seizes power, and critics of him are jailed",
+            "group": "dictatorship"
+          }
+        ]
+      },
+      "explain": "Peaceful hand-overs and a free press belong to a **democracy**. Inheriting total power belongs to an **absolute monarchy**. A leader who was never freely elected and silences opposition, even with one-party elections, is running a **dictatorship**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "If a country holds elections, it must be a democracy.",
+      "answer": false,
+      "why": "Some dictatorships hold elections, but they are not free: only one party may stand, or opposition and criticism are silenced. What matters is whether the people can really, peacefully change their government.",
+      "explain": "Elections only make a democracy when they are **free** and the people can actually vote their leaders out."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The one-question test",
+      "body": "To tell the systems apart, ask one question: **can the people peacefully vote the leader out?** Yes means democracy. No, because the leader was born to it, means absolute monarchy. No, because power was taken or kept by force, means dictatorship."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "To stop any one person or group becoming too powerful, most democracies divide government into three separate branches — an idea called the **separation of powers**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The **legislature** *makes* the laws (for example, a parliament or congress). The **executive** *carries out* the laws (the president or prime minister and their government). The **judiciary** *interprets and applies* the laws (the courts and judges)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Listen to the words",
+      "body": "Each name hides its job. **Legislature** sounds like *legislation*, which means laws, so it makes them. **Executive** sounds like *execute*, which means carry out. **Judiciary** sounds like *judge*, so it decides what the law means in court."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gov-systems-of-government/sansad-bhavan.jpg",
+        "width": 960,
+        "height": 632,
+        "alt": "A large round sandstone building with rows of columns and the Indian flag on top, seen across green lawns and trees in New Delhi.",
+        "caption": "Sansad Bhavan in New Delhi, opened in 1927. After independence, India's Parliament met here to debate and pass the country's laws, until it moved into a new building next door in 2023.",
+        "credit": {
+          "title": "File:Sansad Bhavan, Delhi, BNK.jpg",
+          "author": "Nikhilb239",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan%2C_Delhi%2C_BNK.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: India's Parliament met in this building to pass the country's laws. Which branch of government is Parliament?",
+      "options": [
+        "The judiciary",
+        "The executive",
+        "The legislature"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The judiciary is the courts and judges. They interpret and apply laws, they do not pass them.",
+        "The executive (the prime minister and their government) carries out laws. Passing them is another branch's job.",
+        null
+      ],
+      "explain": "A parliament **makes** the laws, so it is the **legislature**. In India the prime minister and ministers are the executive, and the courts are the judiciary."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "HuFR5XBYLfU",
+        "title": "How is power divided in the United States government? - Belinda Stutzman",
+        "channel": "TED-Ed",
+        "duration": 230,
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "HuFR5XBYLfU",
+          "title": "How is power divided in the United States government? - Belinda Stutzman",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the three branches of the United States government, and the ways each branch can stop the others, including how the Supreme Court can strike down a law."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Because each branch can limit the others — a system of **checks and balances** — no single branch can seize total control. If the executive tries to act unlawfully, for instance, the judiciary can rule against it. This division is one of the most important protections against tyranny."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, the Supreme Court can declare a law unconstitutional and stop it. Which branch is the Supreme Court part of?",
+      "options": [
+        "The judiciary",
+        "The legislature",
+        "The executive"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The legislature makes laws. Here a court is ruling on a law that has already been made.",
+        "The executive carries out laws, led by the president or prime minister. Courts belong to a different branch."
+      ],
+      "explain": "Courts and judges make up the **judiciary**, the branch that interprets and applies the laws. Ruling that a law or action is unlawful is one of its checks on the other branches."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A government asks Parliament to approve ₹500 crore for a project. Parliament votes no, so the government cannot spend the money. What does this show?",
+      "options": [
+        "The separation of powers has failed",
+        "Checks and balances: the legislature limiting the executive",
+        "The judiciary has taken control of the country",
+        "Parliament has become a dictatorship"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One branch stopping another is not a failure. It is the system doing exactly what it was designed to do.",
+        null,
+        "No court was involved here. Parliament is the legislature, and the government is the executive.",
+        "Parliament is elected and acted within its powers. Stopping another branch is a check, not a seizure of total control."
+      ],
+      "explain": "Parliament (the **legislature**) has limited the government (the **executive**). Each branch being able to limit the others is called **checks and balances**, and it stops any single branch from seizing total control."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "In a democracy, an **election** is the moment when power returns to the people. The right to vote is called **suffrage** (or the franchise). Over the last two centuries this right has been hard-won: campaigners fought for *universal suffrage* so that it no longer depended on being wealthy, male or of a particular race."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "When India's Constitution came into force in 1950, every adult citizen got the right to vote at once, whether rich or poor, woman or man. What is this called?",
+      "options": [
+        "A secret ballot",
+        "A referendum",
+        "Universal suffrage",
+        "Separation of powers"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A secret ballot is about voting privately. This is about who is allowed to vote at all.",
+        "A referendum is a vote on one decision. This is about who has the right to vote.",
+        null,
+        "Separation of powers divides government into three branches. This is about who may vote."
+      ],
+      "explain": "The right to vote is **suffrage**. When it no longer depends on being wealthy, male or of a particular race, and all adults have it, it is **universal suffrage**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gov-systems-of-government/voter-ink-1952.jpg",
+        "width": 743,
+        "height": 721,
+        "alt": "A black-and-white photo of a woman holding a small child while a polling officer marks her forefinger with ink at a polling station in Delhi.",
+        "caption": "India's first general election, Delhi, January 1952. The ink mark on a voter's finger lasts for days, so nobody can vote twice.",
+        "credit": {
+          "title": "File:A Polling Officer affixes indelible ink mark on the fore-finger of a voter before allowing her to cast the vote at a polling station in Delhi on 14 January 1952.jpg",
+          "author": "Photo Division, Ministry of Information & Broadcasting, Government of India",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Polling_Officer_affixes_indelible_ink_mark_on_the_fore-finger_of_a_voter_before_allowing_her_to_cast_the_vote_at_a_polling_station_in_Delhi_on_14_January_1952.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Most democracies now vote by *secret ballot*, so that people can choose freely without pressure, and each vote counts equally — which is why elections are often described as 'one person, one vote'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo: the polling officer marks the voter's finger with ink that lasts for days. Which idea does this protect?",
+      "options": [
+        "One person, one vote",
+        "The separation of powers",
+        "A free press",
+        "Rule by a monarch"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The separation of powers is about the three branches of government, not about how people vote.",
+        "A free press is about newspapers criticising leaders. The ink is about the voter.",
+        "The photo shows ordinary people choosing their government, the opposite of rule by a monarch."
+      ],
+      "explain": "The ink shows that a person has already voted, so nobody can vote twice. That keeps every vote equal: **one person, one vote**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "Even before you are old enough to vote, you take part in democratic choices — electing a school council, signing a petition or debating an issue. Learning how elections work is preparation for the day your vote helps decide your country's future."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Ananya is 12, so she cannot take part in any democratic choices until she turns 18.",
+      "answer": false,
+      "why": "She cannot vote in national elections yet, but she can elect a school council, sign a petition or debate an issue. Those are all democratic choices.",
+      "explain": "Democracy is practised long before voting age: every school council election is practice for the day your vote helps decide your country's future."
+    }
+  ]
+}

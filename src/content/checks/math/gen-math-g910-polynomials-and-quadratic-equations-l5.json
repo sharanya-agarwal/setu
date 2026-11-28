@@ -1,0 +1,439 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Without solving it: how many real roots do you think x^2 + 4 = 0 has?",
+      "options": [
+        "Two",
+        "One",
+        "None"
+      ],
+      "answer": 2,
+      "reveal": "None. x^2 + 4 = 0 means x^2 = -4, and no real number squared is negative. The discriminant shows it at once: b^2 - 4ac = 0 - 16 = -16, which is below zero.",
+      "explain": "The sign of one number, the discriminant, tells you how many real roots there are before you solve anything."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For ax^2 + bx + c = 0, the **discriminant** is\n\n`D = b^2 - 4ac.`\n\nIt is the quantity under the square root in the quadratic formula, so its sign controls the **nature of the roots**:"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the discriminant of x^2 + 6x + 5 = 0. D = ___",
+      "accepted": [
+        "16"
+      ],
+      "explain": "a = 1, b = 6, c = 5: D = 6^2 - 4(1)(5) = 36 - 20 = **16**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **D > 0** → two **distinct real** roots (the parabola cuts the x-axis twice).\n- **D = 0** → two **equal real** roots, a repeated root (the parabola just touches the x-axis).\n- **D < 0** → **no real** roots (the parabola misses the x-axis); the roots form a complex conjugate pair."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l5/discriminant-parabolas.png",
+        "width": 960,
+        "height": 822,
+        "alt": "Three parabolas on one pair of axes. A blue one crosses the x-axis at two marked points and is labelled Δ > 0. A dark red one, opening downwards, just touches the x-axis at one point and is labelled Δ = 0. An orange one sits completely above the x-axis and is labelled Δ < 0.",
+        "caption": "Three parabolas: one cuts the x-axis twice, one just touches it, one misses it. Δ (delta) is another symbol for the discriminant D.",
+        "credit": {
+          "title": "File:Quadratic eq discriminant.svg",
+          "author": "Olin",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quadratic_eq_discriminant.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the orange parabola never meets the x-axis. What does that tell you about its equation?",
+      "options": [
+        "D > 0: two distinct real roots",
+        "D = 0: two equal roots",
+        "D < 0: no real roots",
+        "Its roots are 0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Two real roots means two crossing points, like the blue curve.",
+        "Equal roots means the curve just touches the axis, like the dark red curve.",
+        null,
+        "A root of 0 would put the curve through the origin. This curve doesn't touch the x-axis at all."
+      ],
+      "explain": "Real roots are where the curve meets the x-axis. The orange curve misses it, so **D < 0** and there are no real roots."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "1213qW5k55I",
+        "duration": 276,
+        "title": "Discriminant for types of solutions for a quadratic | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "1213qW5k55I",
+          "title": "Discriminant for types of solutions for a quadratic | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the sign of b^2 - 4ac tells you how many real solutions a quadratic has."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and the card link the sign of b^2 - 4ac to the solutions. If b^2 - 4ac = -12, how many real solutions are there?",
+      "options": [
+        "Two",
+        "None",
+        "One",
+        "Twelve"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Two real solutions need a positive discriminant.",
+        null,
+        "One repeated solution needs the discriminant to be exactly 0.",
+        "A quadratic never has more than two roots. Only the sign of D matters here."
+      ],
+      "explain": "A negative discriminant means **no real solutions**: the square root of a negative number isn't a real number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "You can judge the roots *without solving the equation* — just compute D."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort by the discriminant",
+      "instructions": "Work out b^2 - 4ac for each equation, then tap it into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "two",
+            "label": "Two distinct real roots"
+          },
+          {
+            "id": "equal",
+            "label": "Equal roots"
+          },
+          {
+            "id": "none",
+            "label": "No real roots"
+          }
+        ],
+        "items": [
+          {
+            "text": "x^2 - 5x + 4 = 0",
+            "group": "two"
+          },
+          {
+            "text": "2x^2 + 3x - 2 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x^2 - 3x - 1 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x^2 + 2x + 1 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "4x^2 - 4x + 1 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "9x^2 + 6x + 1 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "x^2 + x + 3 = 0",
+            "group": "none"
+          },
+          {
+            "text": "x^2 + 5 = 0",
+            "group": "none"
+          }
+        ]
+      },
+      "explain": "Two roots: D = 25 - 16 = 9, 9 + 16 = 25 and 9 + 4 = 13 are all positive. Equal roots: 4 - 4, 16 - 16 and 36 - 36 are all 0. No real roots: 1 - 12 = -11 and 0 - 20 = -20 are negative."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Opposite signs? Two roots",
+      "body": "If a and c have **opposite signs**, then -4ac is positive, so D = b^2 - 4ac is definitely positive: two distinct real roots, no working needed. In 3x^2 + x - 7 = 0, a = 3 and c = -7, so it has two real roots."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Worked example 1.* Describe the roots of 2x^2 - 3x + 1 = 0."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Describe the roots of 2x^2 - 3x + 1 = 0. What's the next step?",
+      "options": [
+        "Work out D = -3^2 - 8 = -17",
+        "Factorise it first",
+        "Work out D = (-3)^2 - 4(2)(1)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "-3^2 without brackets squares only the 3. b = -3, so b^2 = (-3)^2 = +9.",
+        "You could, but the question only asks what kind of roots, and D answers that without solving.",
+        null
+      ],
+      "reveal": "D = (-3)^2 - 4(2)(1) = 9 - 8 = 1 > 0, so there are two distinct real roots.",
+      "explain": "Keep b in brackets: (-3)^2 = 9, so D = 9 - 8 = 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Worked example 2.* Find k so that x^2 - kx + 9 = 0 has equal roots."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "x^2 - kx + 9 = 0 must have equal roots. What's the next step?",
+      "options": [
+        "Set k = 9",
+        "Set the discriminant equal to 0",
+        "Set the discriminant greater than 0"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "9 is c, not k. Equal roots is a condition on the discriminant.",
+        null,
+        "D > 0 gives two different roots. Equal roots need D = 0 exactly."
+      ],
+      "reveal": "Equal roots need D = 0: k^2 - 4(1)(9) = 0, so k^2 = 36 and k = ±6.",
+      "explain": "Equal roots means D = 0, which gives an equation in k: k^2 = 36, so k = 6 or k = -6."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Worked example 3.* x^2 + x + 1 = 0 has D = 1 - 4 = -3 < 0, so it has no real roots."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the positive value of k for which x^2 + kx + 16 = 0 has equal roots. k = ___",
+      "accepted": [
+        "8"
+      ],
+      "explain": "Equal roots: k^2 - 4(1)(16) = 0, so k^2 = 64 and k = ±8. The positive value is **8**. Check: x^2 + 8x + 16 = (x + 4)^2."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "b^2 against 4ac",
+      "instructions": "For x^2 - 6x + c = 0, drag c and compare the two bars. D = b^2 - 4ac, so the roots depend on which bar is longer.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "c",
+          "min": 0,
+          "max": 15,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "b^2",
+            "per": 0,
+            "plus": 36
+          },
+          {
+            "label": "4ac",
+            "per": 4
+          }
+        ],
+        "readout": "c = {x}: b^2 = {0} and 4ac = {1}. D = b^2 - 4ac."
+      },
+      "challenge": {
+        "scenario": "A maths puzzle card asks: in x^2 - 6x + c = 0, what is the biggest whole number c that still gives two distinct real roots?",
+        "target": {
+          "x": 8
+        },
+        "ask": {
+          "prompt": "Use the slider to find the biggest whole number c that still keeps D above zero. What is c?",
+          "answer": 8,
+          "reads": "x"
+        },
+        "hints": [
+          "Drag c and watch the 4ac bar. Two distinct real roots need the b^2 bar to be longer than the 4ac bar.",
+          "You need 4c < 36. Find the biggest whole number c that keeps 4c under 36."
+        ],
+        "explain": "Two distinct real roots need D = 36 − 4c > 0, so c < 9. The biggest whole number is **8**: D = 36 − 32 = 4 > 0. At c = 9 the roots become equal.",
+        "hi": {
+          "scenario": "गणित का एक पहेली कार्ड पूछता है: x^2 - 6x + c = 0 में वह सबसे बड़ी पूर्ण संख्या c कौन-सी है जिससे अब भी दो अलग-अलग वास्तविक मूल मिलें?",
+          "prompt": "स्लाइडर से वह सबसे बड़ी पूर्ण संख्या c ढूँढिए जिससे D शून्य से ऊपर रहे। c कितना है?",
+          "hints": [
+            "c को खिसकाइए और 4ac वाली पट्टी देखिए। दो अलग वास्तविक मूलों के लिए b^2 वाली पट्टी 4ac वाली से लंबी होनी चाहिए।",
+            "आपको 4c < 36 चाहिए। वह सबसे बड़ी पूर्ण संख्या c ढूँढिए जिससे 4c, 36 से कम रहे।"
+          ],
+          "explain": "दो अलग वास्तविक मूलों के लिए D = 36 − 4c > 0, यानी c < 9। सबसे बड़ी पूर्ण संख्या **8** है: D = 36 − 32 = 4 > 0। c = 9 पर मूल बराबर हो जाते हैं।"
+        }
+      },
+      "question": {
+        "prompt": "For which value of c does x^2 - 6x + c = 0 have equal roots?",
+        "options": [
+          "c = 6",
+          "c = 36",
+          "c = 9",
+          "c = 3"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "At c = 6, 4ac = 24, still shorter than 36. D = 12 > 0: two roots.",
+          "At c = 36, 4ac = 144, far longer than 36, so D is negative.",
+          null,
+          "At c = 3, 4ac = 12, so D = 24 > 0: two roots."
+        ],
+        "explain": "The bars match when 4c = 36, so **c = 9** and D = 0. Then x^2 - 6x + 9 = (x - 3)^2. For c below 9 there are two roots; above 9 there are none."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "If α and β are the roots of ax^2 + bx + c = 0, they are tied to the coefficients:\n- **Sum of roots:** α + β = -b/a\n- **Product of roots:** α·β = c/a\n\nThese come straight from comparing ax^2 + bx + c with a(x - α)(x - β)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "For 3x^2 + 6x - 9 = 0, what is α + β, the sum of the roots?",
+      "options": [
+        "2",
+        "-2",
+        "-3",
+        "3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The sum is -b/a. Don't drop the minus sign: -6/3.",
+        null,
+        "-3 is c/a, the product of the roots.",
+        "3 is just a. The sum is -b/a."
+      ],
+      "explain": "α + β = -b/a = -6/3 = **-2**. (The product is c/a = -9/3 = -3; the roots are 1 and -3.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Uses.*\n- Quick checks: for 2x^2 - 5x + 3 = 0, α + β = 5/2 and αβ = 3/2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- **Building an equation from its roots:** a quadratic with roots α and β is\n`x^2 - (α + β)x + αβ = 0.`\nSo the equation with roots 2 and 5 is x^2 - 7x + 10 = 0."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "The quadratic with roots 3 and -4 is x^2 + bx + c = 0. Find b. b = ___",
+      "accepted": [
+        "1"
+      ],
+      "explain": "Sum = 3 + (-4) = -1 and product = -12, so the equation is x^2 - (-1)x + (-12) = 0, which is x^2 + x - 12 = 0. So **b = 1**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "- Knowing one root and a coefficient, you can find the other root or a missing constant."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "One root of x^2 - 10x + k = 0 is 4. Find the other root and k.",
+      "options": [
+        "Other root 6, k = 10",
+        "Other root -14, k = -56",
+        "Other root 6, k = 24",
+        "Other root -6, k = -24"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "6 is right, but k is the product of the roots, 4 × 6.",
+        "The roots add to -b/a = +10, not -10.",
+        null,
+        "The roots add to 10: 4 + (-6) is -2."
+      ],
+      "explain": "The roots add to -b/a = 10, so the other root is 10 - 4 = 6. k is the product: 4 × 6 = **24**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Sum flips, product keeps",
+      "body": "For x^2 + bx + c = 0 (a = 1): the roots add to -b (the sign **flips**) and multiply to c (the sign **stays**). x^2 - 7x + 10 = 0: they add to 7 and multiply to 10, so they are 2 and 5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The discriminant is not just exam bookkeeping. Engineers modelling a projectile's height h = -5t^2 + vt find the times it reaches a target height H by solving -5t^2 + vt - H = 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- If D > 0, the object passes that height twice (going up, then coming down).\n- If D = 0, it *just* reaches that height — the peak grazes it.\n- If D < 0, the object never gets that high at all."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A ball's height is h = -5t^2 + 20t. Can it reach 25 m? For -5t^2 + 20t - 25 = 0, D = 400 - 500.",
+      "options": [
+        "Yes, twice: on the way up and on the way down",
+        "Only just: 25 m is its peak",
+        "No: it never gets that high"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That needs D > 0. Here D = -100.",
+        "That needs D = 0. Here D = -100.",
+        null
+      ],
+      "explain": "D = 20^2 - 4(-5)(-25) = 400 - 500 = **-100 < 0**, so no time gives 25 m: the ball never gets that high. (Its peak is 20 m.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "So a single sign check on b^2 - 4ac answers a very physical question — 'can it even reach that height?' — before any roots are calculated."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "If D = 0 for -5t^2 + vt - H = 0, the object reaches height H exactly once, at the top of its path.",
+      "answer": true,
+      "why": "D = 0 means one repeated root: a single moment when the height is H. That only happens when H is exactly the peak.",
+      "explain": "**D = 0** means the peak just grazes the target height."
+    }
+  ]
+}

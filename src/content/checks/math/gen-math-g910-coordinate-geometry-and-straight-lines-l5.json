@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The **slope** (or **gradient**) of a line measures its steepness and direction. Between two points `A(x1, y1)` and `B(x2, y2)`:\n\n`m = (y2 - y1)/(x2 - x1) = rise/run`\n\n*Rise* is the change in y (vertical); *run* is the change in x (horizontal)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Rise before you run",
+      "body": "You **rise** out of bed before you **run** to school, so rise goes on top: slope = rise/run. Rise is up (the change in y), run is across (the change in x)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l5/slope-rise-run.png",
+        "width": 960,
+        "height": 1035,
+        "alt": "A straight line climbing from bottom left to top right across a pair of axes. Two points on it, (x1, y1) and (x2, y2), are joined by a horizontal purple leg labelled delta x = x2 minus x1 and a vertical teal leg labelled delta y = y2 minus y1. The angle theta between the line and the x-axis is marked.",
+        "caption": "Between two points on a line, the run is the change in x (Δx) and the rise is the change in y (Δy). θ is the angle the line makes with the x-axis.",
+        "credit": {
+          "title": "File:Wiki slope in 2d.svg",
+          "author": "Maschen",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiki_slope_in_2d.svg"
+        }
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Suppose the rise Δy is **10** and the run Δx is **4**. What is the slope? ___",
+      "accepted": [
+        "2.5",
+        "5/2"
+      ],
+      "explain": "Slope = rise/run = 10/4 = **2.5**. The line goes up 2.5 for every 1 across."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- A **positive** slope rises left-to-right; a **negative** slope falls.\n- A **horizontal** line has `m = 0` (no rise).\n- A **vertical** line has an **undefined** slope (run = 0, and you cannot divide by 0)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Uphill, downhill or flat?",
+      "instructions": "Each line passes through the two points shown. Picture it from left to right, then sort it by its slope.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "pos",
+            "label": "Positive slope"
+          },
+          {
+            "id": "neg",
+            "label": "Negative slope"
+          },
+          {
+            "id": "flat",
+            "label": "Slope 0 or undefined"
+          }
+        ],
+        "items": [
+          {
+            "text": "(0, 0) and (2, 6)",
+            "group": "pos"
+          },
+          {
+            "text": "(1, 5) and (3, 1)",
+            "group": "neg"
+          },
+          {
+            "text": "(−2, 4) and (5, 4)",
+            "group": "flat"
+          },
+          {
+            "text": "(3, −1) and (3, 8)",
+            "group": "flat"
+          },
+          {
+            "text": "(−4, −3) and (2, 0)",
+            "group": "pos"
+          },
+          {
+            "text": "(0, 7) and (7, 0)",
+            "group": "neg"
+          }
+        ]
+      },
+      "explain": "Going right, (0, 0) to (2, 6) and (−4, −3) to (2, 0) climb, so their slopes are positive. (1, 5) to (3, 1) and (0, 7) to (7, 0) fall: negative. (−2, 4) to (5, 4) has the same y, so it is horizontal (slope 0), and (3, −1) to (3, 8) has the same x, so it is vertical (undefined)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Read it like a sentence",
+      "body": "Read a graph left to right, like a line of writing. Walking **uphill** means a positive slope, **downhill** means negative. A flat road has slope **0**. A wall you can't walk up at all is **undefined**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Slope links to the **angle of inclination** theta that the line makes with the positive x-axis: `m = tan(theta)`. A 45 degree line has slope `tan 45 = 1`."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "MeU-KzdCBps",
+        "duration": 415,
+        "title": "Introduction to slope | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "MeU-KzdCBps",
+          "title": "Introduction to slope | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "slope as change in y divided by change in x: how much a line goes up for each step across."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video defines slope as change in y over change in x. A line goes from **(2, 1)** to **(5, 13)**. What is its slope?",
+      "options": [
+        "0.25",
+        "12",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "0.25 is run over rise, 3/12, upside down. The change in y goes on top.",
+        "12 is the rise on its own. Divide it by the run, 5 − 2 = 3.",
+        null,
+        "That divides 12 by 2. The run is 5 − 2 = 3, not 2."
+      ],
+      "explain": "Rise = 13 − 1 = 12 and run = 5 − 2 = 3, so the slope is 12/3 = **4**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Two lines:**\n- **parallel** lines have **equal** slopes: `m1 = m2`;\n- **perpendicular** lines have slopes whose **product is -1**: `m1 * m2 = -1` (each is the negative reciprocal of the other)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Line L has slope **−3/4**. What is the slope of a line perpendicular to L?",
+      "options": [
+        "3/4",
+        "−4/3",
+        "4/3",
+        "−3/4"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That changes the sign but doesn't flip the fraction. Check: −3/4 × 3/4 is not −1.",
+        "That flips the fraction but keeps the sign. Perpendicular slopes have opposite signs.",
+        null,
+        "That is the same slope, which makes a parallel line, not a perpendicular one."
+      ],
+      "explain": "Flip −3/4 and change its sign: **4/3**. Check: (−3/4) × (4/3) = −1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a) Slope through (2, 3) and (6, 11):** `m = (11 - 3)/(6 - 2) = 8/4 = 2`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "(b) What slope does a line parallel to this one have?",
+      "options": [
+        "2",
+        "−2",
+        "−1/2"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A negative slope falls while this line rises, so they would cross. Parallel lines have equal slopes.",
+        "−1/2 is the perpendicular slope. Parallel lines have the SAME slope."
+      ],
+      "reveal": "**(b) A line parallel** to this also has slope 2.",
+      "explain": "Parallel lines never meet because they climb at exactly the same rate: equal slopes."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "(c) And what slope does a line perpendicular to it have?",
+      "options": [
+        "−2",
+        "1/2",
+        "−1/2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That changes the sign but doesn't flip. 2 × (−2) = −4, not −1.",
+        "That flips but keeps the sign. 2 × 1/2 = 1, not −1.",
+        null
+      ],
+      "reveal": "**(c) A line perpendicular** to it has slope `-1/2 = -0.5`, the negative reciprocal, because `2 * (-1/2) = -1`.",
+      "explain": "Flip 2 (which is 2/1) to 1/2 and change the sign: −1/2. The two slopes multiply to −1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(d) Are the line through (1, 2), (3, 6) and the line through (0, 5), (4, 3) perpendicular?**"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "What's the next step?",
+      "options": [
+        "Find both slopes, then multiply them",
+        "Check whether the two lines have the same y-intercept",
+        "Measure the angle between them with a protractor"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The y-intercept says where a line crosses the y-axis, not which way it points. Perpendicular is about slopes.",
+        "The point of coordinates is to prove it with arithmetic. Work out m1 and m2."
+      ],
+      "reveal": "`m1 = (6-2)/(3-1) = 2`, `m2 = (3-5)/(4-0) = -2/4 = -0.5`. Product `= 2 * (-0.5) = -1` → **yes, perpendicular**.",
+      "explain": "Two lines are perpendicular exactly when m1 × m2 = −1, so find both slopes first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Slope is the maths of steepness everywhere. A wheelchair ramp built to the common accessibility standard rises at most 1 unit for every 12 travelled — a slope of about `0.083`, i.e. a gentle 1 : 12. A road sign reading '10%' means a slope of 0.1 (10 m up per 100 m along). Roofers quote 'pitch' as rise over run, and ski runs are graded by gradient. Whenever something is described as steep or gentle, a slope is hiding behind it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l5/wheelchair-ramp.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A tiled ramp with a green handrail running up beside a flight of stone steps, against a green wall.",
+        "caption": "A wheelchair ramp beside a flight of steps. The steps climb steeply; the ramp climbs the same height over a much longer run.",
+        "credit": {
+          "title": "File:Gerai Selera Impian Kota Damansara - Wheelchair Ramp.jpg",
+          "author": "Wiki Farazi",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerai_Selera_Impian_Kota_Damansara_-_Wheelchair_Ramp.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo. A ramp like this must climb **50 cm** to reach a school doorway. At the 1 : 12 standard, how long must its run be?",
+      "options": [
+        "60 cm",
+        "6 m",
+        "12 m",
+        "4.2 cm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A 60 cm run for a 50 cm climb would be almost as steep as the steps. The run must be 12 TIMES the rise.",
+        null,
+        "12 m would suit a 100 cm climb. Here the climb is 50 cm.",
+        "That divides 50 by 12. A gentle ramp needs a run 12 TIMES its rise."
+      ],
+      "explain": "1 up for every 12 along, so the run is 50 × 12 = 600 cm = **6 m**. Slope = 50/600, about 0.083."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Ramp or road?",
+      "instructions": "Drag the run. Watch how high a 1 : 12 ramp and a 10% road climb over the same distance.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Run (cm)",
+          "min": 0,
+          "max": 1200,
+          "step": 120,
+          "start": 600
+        },
+        "bars": [
+          {
+            "label": "1 : 12 ramp",
+            "per": 0.08333333333333333
+          },
+          {
+            "label": "10% road",
+            "per": 0.1
+          }
+        ],
+        "unit": "cm up",
+        "readout": "Over a run of {x} cm, the ramp rises {0} cm and the road rises {1} cm."
+      },
+      "challenge": {
+        "scenario": "Your school is building a wheelchair ramp up to the stage, which is 60 cm high. The ramp must follow the 1 : 12 standard.",
+        "target": {
+          "x": 720
+        },
+        "ask": {
+          "prompt": "Use the slider so the 1 : 12 ramp rises 60 cm. How long a run does the ramp need?",
+          "answer": 720,
+          "unit": "cm",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Run slider and watch the 1 : 12 ramp bar. Stop when it rises 60 cm.",
+          "A 1 : 12 ramp needs 12 cm of run for every 1 cm it rises, so multiply the rise by 12."
+        ],
+        "explain": "For a slope of 1 : 12, run = 12 × rise = 12 × 60 = **720 cm** (7.2 m). Over that same run, a 10% road would climb 72 cm.",
+        "hi": {
+          "scenario": "आपका स्कूल मंच तक एक व्हीलचेयर रैंप बना रहा है, जो 60 cm ऊँचा है। रैंप को 1 : 12 के मानक पर बनना है।",
+          "prompt": "स्लाइडर ऐसे रखिए कि 1 : 12 रैंप 60 cm ऊपर उठे। रैंप की लंबाई (run) कितनी चाहिए?",
+          "unit": "cm",
+          "hints": [
+            "Run स्लाइडर को खिसकाइए और 1 : 12 ramp वाली पट्टी देखिए। जब वह 60 cm उठे, तब रुकिए।",
+            "1 : 12 रैंप हर 1 cm ऊँचाई के लिए 12 cm आगे बढ़ता है, तो ऊँचाई को 12 से गुणा कीजिए।"
+          ],
+          "explain": "1 : 12 ढाल के लिए run = 12 × ऊँचाई = 12 × 60 = **720 cm** (7.2 m)। उतनी ही दूरी में 10% वाली सड़क 72 cm चढ़ती।"
+        }
+      },
+      "question": {
+        "prompt": "Which is steeper: a 1 : 12 ramp or a road with a 10% sign?",
+        "options": [
+          "The 1 : 12 ramp",
+          "The 10% road",
+          "They are exactly as steep"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "The ramp's bar is always the shorter one. Compare the slopes: 1/12 is about 0.083, and 10% is 0.1.",
+          null,
+          "Look at the bars at 1200 cm: 100 cm against 120 cm. The slopes are different."
+        ],
+        "explain": "The road's slope is 0.1 and the ramp's is 1/12, about 0.083. Over 1200 cm the road climbs 120 cm but the ramp only 100 cm, so the **10% road** is steeper."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- Subtract the coordinates in the **same order** top and bottom: `(y2 - y1)/(x2 - x1)`. Reversing one but not the other flips the sign.\n- **Undefined is not the same as zero.** Horizontal → 0; vertical → undefined. A frequent exam error is calling a vertical line's slope 0."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The line through **(5, 2)** and **(5, 9)** has slope 0.",
+      "answer": false,
+      "why": "Both points have x = 5, so the line is vertical. The run is 0, and 7/0 can't be worked out: the slope is **undefined**, not 0.",
+      "explain": "Slope 0 belongs to horizontal lines (no rise). Vertical lines have no run, so their slope is undefined."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- For perpendicular slopes, take the reciprocal **and** change the sign. The reciprocal of 2 is 1/2; the perpendicular slope is -1/2.\n- Board note: slope/gradient is central in IGCSE, ICSE/ISC Class 10 and MYP 4-5. In CBSE, slope and straight-line equations formally appear in Class 11, though many CBSE students meet gradient earlier through graphs."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A line has slope **5/2**. What is the slope of a line perpendicular to it? Give a decimal. ___",
+      "accepted": [
+        "-0.4",
+        "-2/5",
+        "−0.4",
+        "−2/5"
+      ],
+      "explain": "Flip 5/2 to 2/5 and change the sign: −2/5 = **−0.4**. Check: (5/2) × (−2/5) = −1."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Final check: Line 1 passes through **(0, 1)** and **(4, 3)**. Line 2 passes through **(1, 6)** and **(3, 2)**. How are they related?",
+      "options": [
+        "Parallel",
+        "Perpendicular",
+        "Neither"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Parallel needs equal slopes. Here one slope is positive and the other negative.",
+        null,
+        "Multiply the two slopes before deciding: what is 0.5 × (−2)?"
+      ],
+      "explain": "m1 = (3 − 1)/(4 − 0) = 0.5 and m2 = (2 − 6)/(3 − 1) = −2. Their product is 0.5 × (−2) = −1, so the lines are **perpendicular**."
+    }
+  ]
+}

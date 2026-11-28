@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Almost every account of tragedy in the Western tradition argues with, or builds on, Aristotle's *Poetics* (c. 335 BCE). Aristotle defines tragedy as 'an imitation (*mimesis*) of an action that is serious, complete, and of a certain magnitude,' which through **pity and fear** effects the **catharsis** of such emotions. His key terms are essential vocabulary for senior study:"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l2/epidaurus-theatre.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "A huge ancient Greek open-air theatre of stone seats rising in a semicircle up a hillside, curving round a flat circular performance floor, with trees behind.",
+        "caption": "The ancient theatre at Epidaurus in Greece. Greek tragedies were performed to vast audiences in open-air theatres like this.",
+        "credit": {
+          "title": "File:Theatre of Epidaurus OLC.jpg",
+          "author": "Olecorre",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus_OLC.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: thousands of people could sit in this theatre. According to Aristotle, which two emotions should a tragedy stir in such an audience?",
+      "options": [
+        "Joy and relief",
+        "Anger and disgust",
+        "Pity and fear",
+        "Surprise and laughter"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Joy and relief belong to comedy's happy ending, not to tragedy.",
+        "Aristotle does not name these. Think of what we feel for a suffering hero, and for ourselves.",
+        null,
+        "Those suit comedy. Aristotle's definition names two darker emotions."
+      ],
+      "explain": "Aristotle says tragedy works through **pity and fear**: pity for the hero's suffering, fear that it could happen to us. Through them it brings about **catharsis**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Hamartia** — the hero's *error* or *missing of the mark*. Often translated 'tragic flaw', but the Greek is closer to an error of judgement than a moral defect.\n- **Hubris** — overweening pride or arrogance that leads the hero to overstep human limits and defy the moral/divine order."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a new play, a brilliant young emperor orders a palace built taller than the holy mountain and announces that not even the gods can stop him. Which term names this attitude?",
+      "options": [
+        "Hamartia",
+        "Hubris",
+        "Catharsis",
+        "Anagnorisis"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Hamartia is an *error of judgement*, a missing of the mark. The emperor's problem here is overweening pride that defies the divine order.",
+        null,
+        "Catharsis happens to the *audience*, not to a character.",
+        "Anagnorisis is a moment of recognition. The emperor has not recognised anything yet."
+      ],
+      "explain": "Defying the gods and overstepping human limits out of pride is **hubris**. It usually invites **nemesis**, the downfall that answers it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In Aristotle's Greek, hamartia means the hero is a wicked person.",
+      "answer": false,
+      "why": "Hamartia is closer to an *error of judgement* or *missing the mark* than to a moral defect. That is why 'tragic flaw' can mislead.",
+      "explain": "Think of an archer missing the target: the hero makes a mistake, which is not the same as being evil."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Peripeteia** — the *reversal* of the hero's situation from good fortune to bad (or the sudden turn of events against them).\n- **Anagnorisis** — the *recognition* or *discovery*: the moment the hero passes from ignorance to knowledge, often about their own identity or responsibility.\n- **Nemesis** — the retribution or downfall that answers the hero's transgression.\n- **Catharsis** — the *purgation* or *purification* of the audience's pity and fear, the emotional clarification tragedy is meant to produce."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Turn, then know",
+      "body": "**Peri-PET-eia** is the *turn*: fortune flips from good to bad. **Ana-GNO-risis** hides *gno*, as in *know* and *diagnosis*: it is the moment the hero comes to *know* the truth. First the tables turn, then the hero knows, or (in the best tragedies) both at once."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "nGlQkaoIfBI",
+        "title": "Tragedy Lessons from Aristotle: Crash Course Theater #3",
+        "channel": "CrashCourse",
+        "duration": 750,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "nGlQkaoIfBI",
+          "title": "Tragedy Lessons from Aristotle: Crash Course Theater #3",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "Aristotle's rules for the basic elements of tragedy, and how they lead to catharsis, the emotional release an audience feels after watching suffering on stage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Aristotle prized *plot* (mythos) above all, and famously analysed tragedy into **six** component parts: plot, character, thought, diction, melody (song), and spectacle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video goes through Aristotle's rules for tragedy. Of the six parts he names, which did he prize **above all**?",
+      "options": [
+        "Spectacle",
+        "Character",
+        "Melody",
+        "Plot"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Spectacle (what we see on stage) is one of the six parts, but not the one Aristotle valued most.",
+        "Character is on the list, but Aristotle put something else first.",
+        "Melody (song) is on the list, but it is not the most important part.",
+        null
+      ],
+      "explain": "Aristotle prized **plot** (*mythos*) above all. The six parts are plot, character, thought, diction, melody and spectacle."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Oedipus hunts for the murderer who has cursed his city. Guess: what does he find?",
+      "options": [
+        "The murderer has already fled Thebes.",
+        "The murderer is Oedipus himself.",
+        "The murderer was a god in disguise."
+      ],
+      "answer": 1,
+      "reveal": "Oedipus discovers that **he himself** is the murderer he has been hunting. The moment he learns who he is, he also falls from king to outcast.",
+      "explain": "This is Aristotle's ideal: the recognition and the reversal happen at the same moment. Read on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Aristotle's ideal tragedy makes *reversal* and *recognition* coincide. In Sophocles' *Oedipus Rex*, Oedipus relentlessly hunts the murderer who has cursed Thebes — only to discover that **he himself** is that murderer, and that he has killed his father and married his mother. The **anagnorisis** (recognition of identity) *is* the **peripeteia** (reversal from king to outcast). The horror is intensified by *dramatic irony*: the audience grasps the truth long before Oedipus does."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l2/blind-oedipus.jpg",
+        "width": 960,
+        "height": 733,
+        "alt": "A painting of an old, blind man in a red robe seated in a stone courtyard, his weeping daughters clinging to him while soldiers and townspeople look on.",
+        "caption": "Bénigne Gagneraux's painting of the blind Oedipus commending his children to the gods: no longer a king, now an outcast.",
+        "credit": {
+          "title": "File:Bénigne Gagneraux, The Blind Oedipus Commending his Children to the Gods.jpg",
+          "author": "Bénigne Gagneraux",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A9nigne_Gagneraux%2C_The_Blind_Oedipus_Commending_his_Children_to_the_Gods.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the painting: Oedipus, once king of Thebes, is now a blind outcast saying goodbye to his children. Which term names this change from good fortune to bad?",
+      "options": [
+        "Peripeteia",
+        "Catharsis",
+        "Hubris",
+        "Mimesis"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Catharsis is what the *audience* feels, not what happens to Oedipus.",
+        "Hubris is pride that oversteps limits. The painting shows the fall itself.",
+        "Mimesis means imitation. Aristotle uses it to define what tragedy is, not a turn in the plot."
+      ],
+      "explain": "The fall from king to outcast is the **peripeteia**, the reversal. In *Oedipus Rex* it comes at the very moment of the **anagnorisis**, the recognition."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Compare Shakespeare's *Othello*. Othello's **hamartia** is not simple jealousy but a fatal readiness to trust 'honest' Iago over Desdemona — an error of *judgement*. His **peripeteia** is the murder of Desdemona; his **anagnorisis** is the shattering moment he learns she was innocent ('one that loved not wisely but too well'). The recognition arrives *too late* to prevent the catastrophe — and that lateness is precisely the source of tragic pity."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Name the moment",
+      "instructions": "Tap each moment into the right Aristotelian term.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ham",
+            "label": "Hamartia (error)"
+          },
+          {
+            "id": "per",
+            "label": "Peripeteia (reversal)"
+          },
+          {
+            "id": "ana",
+            "label": "Anagnorisis (recognition)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Othello trusts 'honest' Iago over Desdemona",
+            "group": "ham"
+          },
+          {
+            "text": "A hero's mistaken judgement, not a wicked heart",
+            "group": "ham"
+          },
+          {
+            "text": "Othello murders Desdemona",
+            "group": "per"
+          },
+          {
+            "text": "Oedipus falls from king to outcast",
+            "group": "per"
+          },
+          {
+            "text": "Othello learns that Desdemona was innocent",
+            "group": "ana"
+          },
+          {
+            "text": "A hero passes from ignorance to knowledge",
+            "group": "ana"
+          }
+        ]
+      },
+      "explain": "Othello's **hamartia** is his readiness to trust Iago, an error of judgement. His **peripeteia** is the murder of Desdemona, and his **anagnorisis** is learning that she was innocent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Analytical move:* always connect the term to its *effect*. Recognition is powerful because of *timing* — it comes too late to save anyone but not too late for the hero to understand their ruin."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why does Othello's recognition fill the audience with such **pity**?",
+      "options": [
+        "It comes too late to save Desdemona, though not too late for him to understand his ruin.",
+        "It proves that Othello was right all along.",
+        "It happens at the very start of the play.",
+        "It shows that Iago was honest after all."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The recognition proves the opposite: Othello was terribly wrong about Desdemona.",
+        "It comes near the end. Its power depends on that late timing.",
+        "Iago is the villain. Othello finally sees that Desdemona, not Iago, was true."
+      ],
+      "explain": "Recognition is powerful because of **timing**: it arrives too late to save anyone, but not too late for the hero to understand what he has done."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Merely naming 'hamartia' or 'catharsis' earns little credit at senior level. Examiners want you to analyse *how the device works on the audience*. Upgrade a sentence like 'Othello has a hamartia' to: *'Othello's hamartia — his misplaced faith in Iago's honesty — makes his downfall feel neither accidental nor deserved, so the audience experiences the Aristotelian blend of pity (for his suffering) and fear (that such error could be anyone's).'*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which sentence would earn the most credit at senior level?",
+      "options": [
+        "Macbeth has hubris.",
+        "Hubris is a Greek word meaning pride.",
+        "Macbeth's hubris, his belief that the prophecies make him untouchable, lets the audience watch his confidence harden into recklessness, so that his fall feels earned and yet still frightening.",
+        "There is a lot of hubris in Macbeth."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Naming the device earns little credit. Say how it works on the audience.",
+        "A definition explains the word, not the play. Connect it to an effect.",
+        null,
+        "Saying a device is 'there' is still just labelling it."
+      ],
+      "explain": "The strong answer names the device, ties it to a moment in the play and says **what it does to the audience**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Board note: A-Level (AO1/AO2/AO3) rewards linking form to context and effect; IB DP rewards evaluation of the emotional and thematic function of choices. Never let a technical term sit unexplained."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Term, then 'which makes'",
+      "body": "Never let a term end your sentence. After *hamartia*, *peripeteia* or *catharsis*, keep going with **which makes the audience...** and finish the thought. A term with no effect after it is only a label."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The most acclaimed television of the last two decades — the chemistry teacher who becomes a drug lord, the mob boss in therapy — is built on the ancient tragic template. A capable protagonist with a fatal error of judgement (pride, resentment, ambition) rises, overreaches (*hubris*), and is destroyed by the consequences he set in motion (*nemesis*), while we watch with a mixture of admiration and dread. Aristotle would recognise these figures instantly. Understanding tragic theory is how you move from *enjoying* such stories to *explaining why they grip us* — the difference between a fan and a critic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In a TV drama, a gifted surgeon covers up one mistake, then lies again and again, until the lies he started finally destroy his career. Which term names this downfall, the retribution that answers his own actions?",
+      "options": [
+        "Catharsis",
+        "Mimesis",
+        "Anagnorisis",
+        "Nemesis"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Catharsis is the audience's emotional clarification, not the hero's downfall.",
+        "Mimesis means imitation, Aristotle's word for what tragedy does.",
+        "Anagnorisis is a moment of recognition, not the punishment itself.",
+        null
+      ],
+      "explain": "When the consequences a hero set in motion come back to destroy him, that is **nemesis**: the ancient tragic template in a modern setting."
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Money** performs four functions: a *medium of exchange*, a *unit of account*, a *store of value*, and a *standard of deferred payment*. The **money supply** is the total money in circulation with the public — measured in graded aggregates (e.g. **M1** = currency + demand deposits; broader **M3** adds time deposits)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A shop labels a shirt ₹600 and a kurta ₹900, so customers can compare their worth at a glance. Which function of money is this?",
+      "options": [
+        "Medium of exchange",
+        "Unit of account",
+        "Store of value",
+        "Standard of deferred payment"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Medium of exchange is money changing hands in a sale. Here nobody has paid yet; prices are just being compared.",
+        null,
+        "Store of value is about keeping money to spend later.",
+        "Deferred payment is about settling debts in the future, like a loan repaid in instalments."
+      ],
+      "explain": "Pricing everything in rupees gives a common measure for comparing values: money as a **unit of account**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **central bank** (RBI in India, the Federal Reserve in the US, the Bank of England in the UK) conducts **monetary policy**: managing the money supply and interest rates to achieve price stability, support growth and employment. Two stances:\n- **Expansionary (cheap / easy money)** — *lower policy rates and reserve requirements, buy bonds* to expand credit, cut interest rates and raise AD (used in recessions).\n- **Contractionary (dear / tight money)** — *raise policy rates and reserve requirements, sell bonds* to restrain credit and curb inflation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l5/rbi-tower.jpg",
+        "width": 506,
+        "height": 683,
+        "alt": "A tall, plain white tower block with rows of small windows rising above trees on a Mumbai street, with old stone buildings at the side.",
+        "caption": "The Reserve Bank of India's central office tower in Mumbai. India's monetary policy is decided by the RBI.",
+        "credit": {
+          "title": "File:RBI-Tower.jpg",
+          "author": "Unknown author",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RBI-Tower.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of the RBI's headquarters. Inside, policymakers see inflation running well above their target. Which stance should they take?",
+      "options": [
+        "Expansionary: cut policy rates and buy bonds",
+        "Contractionary: raise policy rates and sell bonds",
+        "Do nothing, because inflation is the government's job"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Cheap money would add to demand and push inflation even higher.",
+        null,
+        "Price stability is one of the central bank's main goals; monetary policy is exactly the tool for it."
+      ],
+      "explain": "**Contractionary (dear money)** policy raises rates and reserve requirements and sells bonds, restraining credit to curb inflation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Main **quantitative (general) tools**:\n- **Repo rate** — the rate at which the central bank lends short-term funds to commercial banks (the key **policy rate**); the **reverse repo rate** is the rate at which it *borrows* from banks.\n- **Cash Reserve Ratio (CRR)** — the fraction of deposits banks must hold as reserves with the central bank."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Statutory Liquidity Ratio (SLR)** — the fraction banks must hold in liquid assets (cash, gold, approved securities).\n- **Open Market Operations (OMO)** — buying/selling government securities to inject or withdraw liquidity.\nThere are also **qualitative tools** (margin requirements, moral suasion, selective credit controls)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Easy money or tight money?",
+      "instructions": "Tap each central-bank action into the stance it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "easy",
+            "label": "Expansionary (cheap money)"
+          },
+          {
+            "id": "tight",
+            "label": "Contractionary (dear money)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Cut the repo rate",
+            "group": "easy"
+          },
+          {
+            "text": "Buy government securities from banks",
+            "group": "easy"
+          },
+          {
+            "text": "Lower the CRR",
+            "group": "easy"
+          },
+          {
+            "text": "Raise the repo rate",
+            "group": "tight"
+          },
+          {
+            "text": "Sell government securities to banks",
+            "group": "tight"
+          },
+          {
+            "text": "Raise the SLR",
+            "group": "tight"
+          }
+        ]
+      },
+      "explain": "**Cheap money:** lower rates and reserve requirements, buy bonds, so banks have more to lend. **Dear money:** raise them and sell bonds, which soaks up liquidity and restrains credit."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Repo and reverse repo",
+      "body": "**Repo:** the RBI **lends** to banks; money flows out to them. **Reverse repo:** the money flows the **reverse** way, back into the RBI, because it is borrowing from banks."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "1dq7mMort9o",
+        "start": 0,
+        "end": 470,
+        "duration": 564,
+        "title": "What's all the Yellen About? Monetary Policy and the Federal Reserve: Crash Course Economics #10",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "1dq7mMort9o",
+          "title": "What's all the Yellen About? Monetary Policy and the Federal Reserve: Crash Course Economics #10",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how a central bank (here the US Federal Reserve) changes the money supply and interest rates, using reserve requirements, its lending rate and open market operations."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the central bank buys government bonds from banks. What does this do?",
+      "options": [
+        "It injects money into banks, expanding the money supply",
+        "It withdraws money from banks, shrinking the money supply",
+        "It raises the reserve ratio banks must keep"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is what *selling* bonds does: banks pay the central bank, so money leaves the banking system.",
+        "Buying bonds is an open market operation. Reserve ratios are a separate tool (CRR / SLR)."
+      ],
+      "explain": "In **open market operations**, buying securities pays money to banks and injects liquidity; selling them withdraws it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Commercial banks create money through **credit creation**. When a bank receives a deposit, it must keep a fraction as reserves (set by the CRR/reserve ratio, `r`) and can lend the rest; the loan is re-deposited elsewhere, and the process repeats. The total deposits the banking system can create from an initial deposit is governed by the **money (credit) multiplier**:\n`money multiplier = 1 / r`, and `total deposits created = initial deposit × (1 / r)`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Banks must keep 25% of deposits as reserves (r = 0.25). The money multiplier is ___",
+      "accepted": [
+        "4"
+      ],
+      "explain": "Money multiplier = 1 / r = 1 / 0.25 = **4**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Worked example.* With a reserve ratio **r = 10% = 0.10**, the money multiplier is `1/0.10 = 10`. A fresh deposit of **₹2,000 crore** can support up to\n`2000 × 10 = `**`₹20,000 crore`** of total deposits across the banking system."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Where banks must hold *both* a CRR and an SLR against deposits, treat their sum as the required-reserve ratio. For example, CRR = 4% and SLR = 16% give `r = 20% = 0.20`, so the multiplier is `1/0.20 = 5`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Grow a deposit",
+      "instructions": "Here the reserve ratio is 10%, so the money multiplier is 10. Drag the size of a fresh deposit and compare it with the most the banking system can create.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Fresh deposit (₹ crore)",
+          "min": 0,
+          "max": 1000,
+          "step": 100,
+          "start": 200
+        },
+        "bars": [
+          {
+            "label": "Fresh deposit",
+            "per": 1
+          },
+          {
+            "label": "Maximum total deposits",
+            "per": 10
+          }
+        ],
+        "readout": "A fresh deposit of ₹{x} crore can support up to ₹{1} crore of deposits across all banks."
+      },
+      "challenge": {
+        "scenario": "Before the kharif sowing season, the banking system wants to be able to support up to ₹7000 crore of total deposits for crop loans. The reserve ratio is 10%, as on the widget.",
+        "target": {
+          "x": 700
+        },
+        "ask": {
+          "prompt": "Use the slider to reach ₹7000 crore of total deposits. What fresh deposit is needed?",
+          "answer": 700,
+          "unit": "crore",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the fresh deposit and watch the Maximum total deposits bar. Stop when it shows ₹7000 crore.",
+          "With r = 10%, the money multiplier is 1 / 0.10 = 10, so the fresh deposit is 7000 ÷ 10."
+        ],
+        "explain": "Fresh deposit = total deposits ÷ money multiplier = 7000 ÷ 10 = **₹700 crore**. Each loan is re-deposited and lent again, until ₹700 crore supports ten times as much in deposits.",
+        "hi": {
+          "scenario": "ख़रीफ़ की बुआई से पहले बैंकिंग व्यवस्था फ़सल-ऋणों के लिए ₹7000 करोड़ तक की कुल जमा सँभाल सकना चाहती है। आरक्षित अनुपात विजेट की तरह 10% है।",
+          "prompt": "स्लाइडर से ₹7000 करोड़ की कुल जमा तक पहुँचिए। कितनी नई जमा चाहिए?",
+          "unit": "करोड़",
+          "hints": [
+            "नई जमा खिसकाइए और Maximum total deposits वाली पट्टी देखिए। जब वह ₹7000 करोड़ दिखाए, तब रुकिए।",
+            "r = 10% पर मुद्रा गुणक 1 / 0.10 = 10 है, तो नई जमा = 7000 ÷ 10।"
+          ],
+          "explain": "नई जमा = कुल जमा ÷ मुद्रा गुणक = 7000 ÷ 10 = **₹700 करोड़**। हर ऋण फिर जमा होता है और फिर उधार दिया जाता है, जब तक ₹700 करोड़ से दस गुना जमा न बन जाए।"
+        }
+      },
+      "question": {
+        "prompt": "Now banks must keep a CRR of 3% and an SLR of 22%. What is the most that a fresh ₹500 crore deposit can support?",
+        "options": [
+          "₹5,000 crore",
+          "₹125 crore",
+          "₹2,000 crore",
+          "₹16,667 crore"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "That uses the widget's 10% reserve ratio. Here r is much higher.",
+          "₹125 crore is the reserves kept (25% of 500), not the total deposits created.",
+          null,
+          "That uses only the CRR of 3%. Add the SLR too: r = 3% + 22%."
+        ],
+        "explain": "r = 3% + 22% = 25% = 0.25, so the multiplier is 1 / 0.25 = 4, and 500 × 4 = **₹2,000 crore**. A higher reserve ratio means a smaller multiplier."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "The multiplier is a *maximum*: it shrinks if banks hold **excess reserves** or if the public holds more cash outside banks (**currency drain**). By changing `r` (via CRR) or the amount of reserves (via OMO and the repo rate), the central bank changes how much credit — and therefore money — the banking system creates."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-macroeconomics-national-income-and-policy-l5/bank-queue-kolkata.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A long queue of people standing outside an Axis Bank branch in Kolkata, with more people gathered near the door and motorbikes parked along the building.",
+        "caption": "A queue outside a bank branch in Kolkata in November 2016, when old ₹500 and ₹1,000 notes had to be exchanged or deposited.",
+        "credit": {
+          "title": "File:Queue at Bank to Exchange INR 500 and 1000 Notes - Salt Lake City - Kolkata 2016-11-10 02103.jpg",
+          "author": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queue_at_Bank_to_Exchange_INR_500_and_1000_Notes_-_Salt_Lake_City_-_Kolkata_2016-11-10_02103.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of customers queuing at a bank. Suppose many of them withdraw cash and keep it at home instead of in their accounts. What happens to the money the banking system can create?",
+      "options": [
+        "It grows, because people have more cash",
+        "It shrinks, because less is re-deposited and lent again",
+        "Nothing, because the multiplier is fixed by the CRR"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Cash at home can't be lent out, so it stops the deposit-and-lend chain.",
+        null,
+        "1 / r is only the maximum. Cash kept outside banks makes the real multiplier smaller."
+      ],
+      "explain": "This **currency drain** (like banks holding excess reserves) means less money is re-deposited and lent, so the actual multiplier falls below 1 / r."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "1 / r is a ceiling",
+      "body": "The money multiplier 1 / r tells you the **most** that can be created. Real banks keep spare reserves and people keep cash at home, so the actual figure is smaller. Write \"up to\" in exam answers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Monetary policy affects the real economy through the **monetary transmission mechanism**. Take a **rise in the repo rate**:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The RBI raises the repo rate. What happens next?",
+      "options": [
+        "AD rises straight away",
+        "Banks find borrowing from the RBI costlier, so market interest rates rise",
+        "Prices fall the next morning"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A higher rate makes credit dearer, which *lowers* AD, and only after several links.",
+        null,
+        "The effect on prices comes at the end of a chain, often many months later."
+      ],
+      "reveal": "`higher repo rate → banks' borrowing costlier → higher market interest rates → costlier loans → lower investment (I) and interest-sensitive consumption (C) → AD falls → downward pressure on output and inflation.`\nAn *expansionary* move runs the chain in reverse: lower rates → cheaper credit → more I and C → higher AD.",
+      "explain": "The **transmission mechanism** runs link by link: dearer bank borrowing, higher market rates, costlier loans, less I and C, lower AD, and less pressure on output and inflation."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "The RBI **cuts** the repo rate. Put the chain in order, first to last.",
+      "items": [
+        "The RBI cuts the repo rate",
+        "Banks can borrow more cheaply",
+        "Interest rates on loans fall",
+        "Firms invest more and families buy more on credit",
+        "Aggregate demand rises"
+      ],
+      "explain": "An expansionary move runs the same chain in reverse: lower rates, cheaper credit, more **I** and **C**, higher **AD**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Strengths:** monetary policy is flexible and quick to *announce*, free of the political bargaining that slows fiscal policy, and — where the central bank is independent — insulated from electoral pressure."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Limitations to evaluate:**\n- **Time lags:** changes in rates take months (often 6–18) to feed fully through to spending and prices.\n- **Liquidity trap:** when interest rates are already near zero, cutting them further does little to boost spending — households and firms hoard money regardless. Expansionary monetary policy becomes ineffective (a Keynesian point, seen after 2008 and 2020), pushing central banks toward *unconventional* tools like **quantitative easing**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Interest rates are already 0.25%. The central bank cuts them to 0.1%, yet households and firms hardly borrow or spend more. What is this situation called?",
+      "options": [
+        "Crowding out",
+        "A liquidity trap",
+        "Cost-push inflation",
+        "An automatic stabilizer"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Crowding out is about government borrowing pushing interest rates *up*.",
+        null,
+        "Cost-push inflation is about rising production costs, not interest rates near zero.",
+        "Automatic stabilizers are features of the government budget, not central bank tools."
+      ],
+      "explain": "With rates already near zero, further cuts do little and people hoard money: a **liquidity trap**. Central banks then turn to tools like **quantitative easing**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "- **Weak transmission:** if banks are unwilling to lend or firms unwilling to borrow (low confidence), rate cuts may not raise credit.\n- **Trade-offs:** fighting inflation with high rates can raise unemployment and slow growth.\n\nMany central banks now follow **inflation targeting** — the RBI, for instance, targets CPI inflation of **4% within a ±2% band** — anchoring expectations and guiding rate decisions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The RBI targets CPI inflation of 4% within a ±2% band. Inflation comes in at 6.8%. What is the RBI most likely to do?",
+      "options": [
+        "Cut the repo rate to boost growth",
+        "Leave everything unchanged, because 6.8% is close to 4%",
+        "Raise the repo rate"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Cutting rates would add to demand and push inflation further above the band.",
+        "The band runs from 2% to 6%, so 6.8% is outside it.",
+        null
+      ],
+      "explain": "4% ± 2% is a band of **2% to 6%**. At 6.8% inflation is above it, so the RBI would tighten, raising the repo rate to cool demand and anchor expectations."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "When post-pandemic **CPI inflation** breached the RBI's upper tolerance band, the central bank shifted decisively to **contractionary (dear money) policy**, raising the **repo rate** through a series of hikes to cool demand and re-anchor expectations. The US **Federal Reserve** and the **Bank of England** ran the same playbook, lifting policy rates at their fastest pace in decades. Each hike worked through the **transmission mechanism**: costlier loans, softer investment and consumption, and — with a lag — easing price pressure."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "After a series of repo-rate hikes, Kavya's parents find the monthly payment on a new car loan has gone up. What are they, and families like them, most likely to do?",
+      "options": [
+        "Borrow more, since rates may rise again",
+        "Postpone the car, so consumption falls",
+        "Nothing changes, because rates only affect firms"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Dearer loans make borrowing *less* attractive, not more.",
+        null,
+        "Interest-sensitive consumption, like cars bought on loans, is part of the transmission mechanism."
+      ],
+      "explain": "Costlier loans soften **consumption** and **investment**, lowering AD and, with a lag, easing price pressure. That is how hikes fight inflation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The episode showcased the central tensions of monetary policy. The **time lag** meant policymakers had to act on *forecasts*, risking doing too much or too little. Higher rates raised borrowing costs for households and governments and threatened to slow growth — the classic **inflation-versus-output trade-off**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Because a rate change takes many months to work, the RBI had to act on forecasts of future inflation, not just on today's figures.",
+      "answer": true,
+      "why": "Rate changes often take 6–18 months to feed through, so waiting for today's figures would mean acting too late.",
+      "explain": "The **time lag** forces policymakers to act on forecasts, with the risk of doing too much or too little."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "And because part of the 2021–22 inflation was **cost-push** (energy and supply shocks), interest rates — a *demand-side* tool — could address the demand component but not the supply shock itself, a limitation of relying on monetary policy alone. This is why economists stress **policy coordination**: monetary policy managing demand and price stability, fiscal and supply-side policy addressing capacity, deficits and structural constraints. For exams, contrast the *speed and independence* of monetary policy with the *targeting and structural reach* of fiscal policy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why couldn't interest-rate hikes alone fully fix the 2021–22 inflation?",
+      "options": [
+        "Part of it was cost-push, from energy and supply shocks, which a demand-side tool cannot fix",
+        "Central banks are not allowed to raise rates during inflation",
+        "Higher interest rates always raise prices"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Raising rates is exactly what central banks did; the question is what that tool can reach.",
+        "Higher rates cool demand; they don't push prices up in general."
+      ],
+      "explain": "Interest rates work on **demand**. The **supply shock** part of the inflation needed other help, which is why economists stress **policy coordination** between monetary, fiscal and supply-side policy."
+    }
+  ]
+}

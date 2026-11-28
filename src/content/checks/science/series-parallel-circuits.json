@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "There are only two basic ways to connect components. In a **series circuit**, everything sits in a single loop — the charge has exactly one path, passing through every component in turn. In a **parallel circuit**, the wires split into **branches**, giving the charge a choice of routes, and each branch reconnects to the battery."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/series-parallel-circuits/parallel-circuit-diagram.png",
+        "width": 410,
+        "height": 562,
+        "alt": "A circuit diagram. A battery sits at the top. Below it the wires split into two branches: the upper branch has one bulb, and the lower branch has two bulbs one after the other.",
+        "caption": "A real circuit diagram. Each circle with a cross is a bulb. Below the battery the wires split into two branches.",
+        "credit": {
+          "title": "File:Parallel circuit 3 bulbs 2 branches no meters.png",
+          "author": "Paulgwilliamson",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parallel_circuit_3_bulbs_2_branches_no_meters.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the diagram. How many different routes (branches) can the charge take on its way from one end of the battery back to the other?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One route would make it a series circuit. Follow the wires: they split into more than one path.",
+        null,
+        "There are 3 bulbs, but two of them sit on the same branch, one after the other. Count the paths, not the bulbs.",
+        "Count the separate paths between where the wires split and where they join again."
+      ],
+      "explain": "The wires split into **2 branches**: one with a single bulb and one with two bulbs in a row. Each branch reconnects to the battery, so this is a **parallel** circuit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The difference sounds small but changes everything. In series, one broken bulb breaks the entire loop and every component dies. In parallel, each branch is its own complete loop with the battery, so a failure in one branch leaves the others running happily. This is why one blown bulb in old-style fairy lights could kill the whole string."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the diagram again. The single bulb on the upper branch blows. What happens to the two bulbs on the lower branch?",
+      "options": [
+        "They stay lit, because their branch is still a complete loop with the battery",
+        "They go out, because the whole circuit is broken",
+        "They glow twice as brightly to make up for it"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is what happens in a series circuit. Here each branch is its own complete loop with the battery.",
+        "Each branch still gets the same push from the battery, so their brightness does not change."
+      ],
+      "explain": "In parallel, a failure in one branch **leaves the others running**. The lower branch still makes a complete loop with the battery, so its two bulbs stay lit."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In the diagram, if one of the two bulbs on the lower branch breaks, the other bulb on that branch keeps glowing.",
+      "answer": false,
+      "why": "Those two bulbs are in series with each other: their branch is a single path. One broken bulb breaks that path, so both go out. The bulb on the upper branch stays lit, because its own loop is unbroken.",
+      "explain": "A circuit can mix both: the two branches are in parallel, but the two bulbs on the lower branch are in **series** with each other."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/series-parallel-circuits/diwali-lights.jpg",
+        "width": 500,
+        "height": 332,
+        "alt": "Trees and a red and pink canopy at an Indian shopping area at dusk, covered in strings of tiny electric fairy lights for Diwali.",
+        "caption": "Strings of fairy lights for Diwali. In old-style strings wired in series, one blown bulb could put out the whole string.",
+        "credit": {
+          "title": "File:Diwali Lights India November 2012.jpg",
+          "author": "Ian Brown",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diwali_Lights_India_November_2012.jpg"
+        }
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Series is single",
+      "body": "**S**eries has a **s**ingle path, like beads on one thread. **P**arallel gives **p**aths to choose, like lanes on a road. Cut the thread and every bead falls off; close one lane and the traffic still flows in the others."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Series rules:** the current is the **same at every single point** in the loop — remember, charge is never used up — while the battery's voltage is **shared out** between the components. Two identical bulbs on a 12 V battery get 6 V each. Adding more components in series also increases the total resistance, so the current everywhere falls and all the bulbs dim."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Three identical bulbs are connected in series to a 9 V battery. What is the voltage across each bulb? ___ V",
+      "accepted": [
+        "3"
+      ],
+      "explain": "In series the battery's voltage is **shared out**. Three identical bulbs take equal shares: 9 ÷ 3 = **3 V** each, and 3 + 3 + 3 = 9 V."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Parallel rules:** each branch receives the **full battery voltage**, while the current from the battery **splits** between the branches and recombines afterwards. Identical branches share the current equally; a branch with less resistance takes a bigger share. The current arriving at any junction always equals the current leaving it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "At a junction, 0.9 A arrives and splits into two branches. One branch carries 0.6 A. What does the other branch carry?",
+      "options": [
+        "0.9 A",
+        "1.5 A",
+        "0.6 A",
+        "0.3 A"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "0.9 A is the total arriving. It splits, so each branch gets only part of it.",
+        "1.5 A is 0.9 + 0.6. But the 0.6 A is already part of the 0.9 A: take it away instead.",
+        "Equal shares only happen when the branches are identical. Here one branch already has 0.6 A of the 0.9 A.",
+        null
+      ],
+      "explain": "The current arriving at a junction equals the current leaving it: 0.9 = 0.6 + ?, so the other branch carries 0.9 − 0.6 = **0.3 A**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Label the circuit",
+      "instructions": "Put each label on the part of the circuit diagram where it belongs.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/series-parallel-circuits/parallel-circuit-diagram.png",
+          "width": 410,
+          "height": 562,
+          "alt": "The same circuit diagram: a battery at the top, a branch with one bulb in the middle, and a branch with two bulbs at the bottom. Marker 1 is on the battery, marker 2 where the wires split on the left, marker 3 on the middle bulb, and marker 4 on the wire between the two bottom bulbs.",
+          "caption": "One battery, two parallel branches, three bulbs.",
+          "credit": {
+            "title": "File:Parallel circuit 3 bulbs 2 branches no meters.png",
+            "author": "Paulgwilliamson",
+            "licence": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parallel_circuit_3_bulbs_2_branches_no_meters.png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 49,
+            "y": 13,
+            "label": "Battery"
+          },
+          {
+            "x": 16,
+            "y": 48,
+            "label": "Junction: the current splits"
+          },
+          {
+            "x": 49,
+            "y": 48,
+            "label": "A bulb on its own branch"
+          },
+          {
+            "x": 49,
+            "y": 83,
+            "label": "Two bulbs in series"
+          }
+        ],
+        "distractors": [
+          "Switch"
+        ]
+      },
+      "explain": "The battery is the set of long and short lines at the top. On the left, the wire meets a **junction** where the current splits. The middle bulb has a **branch of its own**, and the bottom branch holds **two bulbs in series**, one after the other. There is no switch in this circuit."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "What gets shared?",
+      "body": "In **series** the *voltage* is shared and the current is the same everywhere. In **parallel** the *current* is shared and every branch gets the same full voltage. Whatever is shared, the shares add back up to the battery's total."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "4EMGG1znvS8",
+        "duration": 358,
+        "title": "Series and Parallel Circuits | Middle School Science | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "4EMGG1znvS8",
+          "title": "Series and Parallel Circuits | Middle School Science | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "why every series bulb goes out when one is fused, and how parallel branches each get the full voltage and keep glowing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, one bulb in a series circuit is fused (broken). Why do the other bulbs go out?",
+      "options": [
+        "The broken bulb used up all the current",
+        "The other bulbs suddenly get too much voltage",
+        "The single loop is broken, so no current can flow anywhere in it",
+        "The battery switches itself off"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Current is never used up. The problem is the gap the broken bulb leaves in the only path.",
+        "With a gap in the loop, no current flows at all, so nothing gets more than before.",
+        null,
+        "The battery is still there, ready to push. The loop is just not complete any more."
+      ],
+      "explain": "A series circuit has **one path**. A fused bulb leaves a gap in it, so the loop is broken and the current stops **everywhere**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A 12 V battery drives a series circuit containing a 2 Ω resistor and a 4 Ω resistor. Let us find the current."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "12 V battery, 2 Ω and 4 Ω in series. What's the first step?",
+      "options": [
+        "Find the total resistance by adding: 2 + 4",
+        "Divide 12 by 2 to get the current",
+        "Multiply the resistances: 2 × 4"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That uses only one resistor. The charge has to get through both, so start with the total resistance.",
+        "In series the oppositions come one after the other, so resistances add, they don't multiply."
+      ],
+      "reveal": "*Step 1:* in series, resistances simply add, so the total resistance is 2 + 4 = 6 Ω.",
+      "explain": "The charge must pass through both resistors, one after the other, so in series **resistances add**: 2 + 4 = **6 Ω**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The total resistance is 6 Ω and the battery is 12 V. What's the next step?",
+      "options": [
+        "I = 12 × 6 = 72 A",
+        "I = V / R = 12 / 6",
+        "I = 6 / 12 = 0.5 A"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "V = I × R, so to find I you divide V by R, not multiply.",
+        null,
+        "That is R / V, upside down. Current is voltage divided by resistance."
+      ],
+      "reveal": "*Step 2:* apply I = V / R using the whole circuit: I = 12 / 6 = **2 A**.",
+      "explain": "Use the whole circuit's voltage and total resistance: I = V / R = 12 / 6 = **2 A**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The current from the battery is 2 A. What current flows through the 4 Ω resistor?",
+      "options": [
+        "Less than 2 A, because the 2 Ω resistor used some first",
+        "4 A, because it has more resistance",
+        "The same 2 A, because a series loop has only one path"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Current is never used up. In a series loop the same current passes every point.",
+        "More resistance never adds current. In series every component carries the same current.",
+        null
+      ],
+      "reveal": "*Step 3:* because this is a series loop, that same 2 A flows through both resistors — an ammeter reads 2 A wherever you place it.",
+      "explain": "One loop, one current: **2 A** flows through both resistors, and an ammeter anywhere in the loop reads 2 A."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "As a bonus check, the voltages across the resistors are 2 × 2 = 4 V and 2 × 4 = 8 V, and 4 + 8 = 12 V, exactly the battery voltage. Everything balances."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Now you try: a 9 V battery drives a series circuit with a 1 Ω resistor and a 2 Ω resistor. What current flows? ___ A",
+      "accepted": [
+        "3"
+      ],
+      "explain": "Step 1: total resistance = 1 + 2 = 3 Ω. Step 2: I = V / R = 9 / 3 = **3 A**. Bonus check: 3 × 1 = 3 V and 3 × 2 = 6 V, and 3 + 6 = 9 V, the battery voltage."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "A torch bulb glows on a battery. A second, identical bulb is added *in parallel* with it. Guess: how brightly does each bulb glow now?",
+      "options": [
+        "Half as brightly, because they share the battery",
+        "Just as brightly as the single bulb did",
+        "More brightly than the single bulb did"
+      ],
+      "answer": 1,
+      "reveal": "Each bulb glows **just as brightly** as the single bulb did, because each branch still gets the full battery voltage.",
+      "explain": "Most people guess half as bright. The next card shows why that guess is a misconception."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Connect one bulb to a battery and note its brightness. Now add a second identical bulb *in parallel*. Most people predict both bulbs will glow at half brightness, sharing the supply. Try it: **each bulb shines just as brightly as the single bulb did**, because each branch still receives the full battery voltage."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Add bulbs in parallel",
+      "instructions": "Each bulb sits on its own branch of a 6 V battery. Drag to add branches and watch what each bulb gets, and what the battery has to give.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Identical bulbs in parallel",
+          "min": 1,
+          "max": 5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Volts across each bulb",
+            "per": 0,
+            "plus": 6
+          },
+          {
+            "label": "Amps from the battery",
+            "per": 0.5
+          }
+        ],
+        "readout": "{x} bulb(s) in parallel: each bulb still gets {0} V, so each glows just as brightly. The battery now pushes out {1} A in total."
+      },
+      "challenge": {
+        "scenario": "For a Diwali display, identical bulbs are wired in parallel to a 6 V battery, each on its own branch. A meter shows the battery pushing out 1.5 A in total.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to match 1.5 A from the battery. How many bulbs are in the display?",
+          "answer": 3,
+          "unit": "bulbs",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the bulbs slider and watch the Amps from the battery bar. Stop when it shows 1.5 A.",
+          "Each branch takes the same current as a single bulb would, so divide the total by one bulb's share, 0.5 A."
+        ],
+        "explain": "Each bulb's branch takes 0.5 A, so 1.5 A ÷ 0.5 A = **3 bulbs**. Each one still gets the full 6 V and glows just as brightly as a single bulb.",
+        "hi": {
+          "scenario": "दिवाली की सजावट के लिए एक जैसे बल्ब 6 V की बैटरी से समांतर क्रम में जोड़े गए हैं, हर एक अपनी अलग शाखा में। मीटर दिखाता है कि बैटरी कुल 1.5 A दे रही है।",
+          "prompt": "स्लाइडर से बैटरी के 1.5 A तक पहुँचिए। सजावट में कितने बल्ब हैं?",
+          "unit": "बल्ब",
+          "hints": [
+            "बल्बों वाले स्लाइडर को खिसकाइए और Amps from the battery वाली पट्टी देखिए। जब वह 1.5 A दिखाए, तब रुकिए।",
+            "हर शाखा उतनी ही धारा लेती है जितनी अकेला बल्ब लेता, तो कुल धारा को एक बल्ब के हिस्से, 0.5 A, से भाग दीजिए।"
+          ],
+          "explain": "हर बल्ब की शाखा 0.5 A लेती है, तो 1.5 A ÷ 0.5 A = **3 बल्ब**। हर बल्ब को अब भी पूरे 6 V मिलते हैं और वह अकेले बल्ब जितना ही चमकता है।"
+        }
+      },
+      "question": {
+        "prompt": "With 4 bulbs in parallel, how does the current from the battery compare with just 1 bulb?",
+        "options": [
+          "It is the same",
+          "It is a quarter as much",
+          "It is 4 times as much"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "Each bulb's own current is the same, but every new branch takes its own share from the battery.",
+          "That would happen if the bulbs shared one current. Here each branch adds its own current to the total.",
+          null
+        ],
+        "explain": "Each branch draws 0.5 A, so 4 branches draw 4 × 0.5 = **2 A**: 4 times as much. The bulbs stay bright, but the battery runs down faster."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The extra brightness is not free, though — the battery now pushes out twice the total current, so it drains roughly twice as fast. Golden habit for this topic: *predict, then test*. Write down what you expect before touching the circuit, and treat every wrong prediction as a misconception found and fixed."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "One loop or many branches?",
+      "body": "*Half as bright* is the series rule sneaking into a parallel circuit. Before you answer, ask: *one loop or many branches?* One loop: the voltage is shared out. Many branches: every branch gets the full battery voltage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Every socket and light in your home sits on a parallel branch of the mains supply. That way each appliance receives the full 230 V it is designed for, and you can switch the kettle off without plunging the house into darkness. If homes were wired in series, adding every extra appliance would dim all the lights — and one blown bulb would shut down the freezer."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Meera switches off the geyser in her bathroom in Pune. Why do the kitchen lights stay on?",
+      "options": [
+        "The lights have their own battery",
+        "Switching off the geyser sends extra voltage to the lights",
+        "The geyser was using up current the lights needed",
+        "The geyser and the lights are on separate parallel branches of the mains"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Homes run on the mains supply. The lights keep working because of how the branches are wired.",
+        "Each parallel branch already gets the full 230 V. Switching one off doesn't change the others.",
+        "Current is never used up, and in parallel each branch has its own share anyway.",
+        null
+      ],
+      "explain": "Each appliance sits on its **own parallel branch**, a complete loop with the mains. Switching off the geyser breaks only its branch; the lights' branch still gets the full 230 V."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Series connections still have jobs, though: a switch is placed in series with the component it controls, and a fuse sits in series so that *all* the current must pass through it — the perfect place to stand guard."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A fan has its own switch on the wall. How is the switch connected to the fan, and why?",
+      "options": [
+        "In parallel, so the fan gets the full voltage",
+        "In series, so opening the switch breaks the fan's loop",
+        "It doesn't matter how it is connected"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A switch in parallel would give the current another route around it, so the fan could never be turned off.",
+        null,
+        "It matters a lot: only a switch in the fan's own loop can stop the current through the fan."
+      ],
+      "explain": "A switch is placed **in series** with the component it controls. All of the fan's current must pass through it, so opening the switch breaks the loop and the fan stops. A fuse sits in series for the same reason."
+    }
+  ]
+}

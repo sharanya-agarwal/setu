@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **multinational corporation (MNC)** is a company that **owns or controls production in more than one nation**. Until the middle of the twentieth century production was largely organised within a country; today the parts of a single product may be made in five countries and assembled in a sixth."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these companies is a multinational corporation?",
+      "options": [
+        "A Delhi shop that sells imported phones",
+        "A Mumbai firm that exports to 20 countries from its one factory in India",
+        "A Kerala spice farm that sells to buyers in Kochi",
+        "A Ludhiana company that owns factories in Punjab and in Vietnam"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Selling imported goods is trade. The shop does not own or control production anywhere abroad.",
+        "Exporting is trade too. All its production is still in one country.",
+        "Everything here happens inside India.",
+        null
+      ],
+      "explain": "An MNC **owns or controls production in more than one nation**. Owning factories in India and Vietnam makes the Ludhiana company an MNC; selling abroad alone does not."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Why do MNCs spread production? They locate each stage where the **cost of production is lowest** while the essentials are still available:\n\n- **Cheap labour and other resources** (China, Bangladesh, parts of India)\n- **Skilled engineers and English-speaking workers** at low cost (Indian IT and back-office services)\n- **Proximity to markets** with buyers who can afford the product\n- **Favourable government policies** — assured infrastructure, tax concessions, **Special Economic Zones (SEZs)** with world-class facilities and exemption from taxes for an initial period"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l4/indian-call-centre.jpg",
+        "width": 480,
+        "height": 640,
+        "alt": "Young people wearing headsets sit at rows of desks in small cubicles inside an Indian call centre, with notes pinned to the partitions.",
+        "caption": "Staff at a call centre in India. Skilled, English-speaking workers at low cost draw MNCs' customer-service and back-office work to India.",
+        "credit": {
+          "title": "File:An Indian call center.jpg",
+          "author": "Sonamsaxena at English Wikipedia",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Indian_call_center.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of the call centre. A British bank moves its customer helpline to a centre like this in Pune. Which reason fits best?",
+      "options": [
+        "To be close to its customers in Britain",
+        "Skilled, English-speaking workers are available at low cost",
+        "India has cheap iron ore for the bank",
+        "Its British customers want to visit the office"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Its customers are thousands of kilometres away in Britain, so nearness to the market is not the reason.",
+        null,
+        "A helpline needs people, not raw materials.",
+        "A helpline is reached by phone or internet, so customers never visit."
+      ],
+      "explain": "MNCs place each stage where it costs least. For a helpline, the key resource is **skilled, English-speaking workers at low cost**, which is why Indian IT and back-office services grew."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "MNCs enter a country in several ways:\n\n- **Setting up production jointly with a local company** — the local firm gains money for extra investment and new technology.\n- **Buying up local companies** outright and expanding them (Cargill Foods buying Parakh Foods is the NCERT example).\n- **Placing orders with small local producers** for garments, footwear or sports goods, which the MNC then sells under its own brand in developed-country markets. Here the MNC does not own the factory but **controls it through the contract** — dictating price, quality, delivery date and labour conditions, leaving the small producer with very little bargaining power."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A US sports brand orders 50,000 cricket balls from small workshops in Jalandhar. It fixes the price, quality and delivery date, and sells the balls under its own name. How has it entered India?",
+      "options": [
+        "By buying the workshops outright",
+        "By setting up a joint factory with a local company",
+        "By placing orders with small producers and controlling them through the contract",
+        "By selling its own US-made balls in India"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "It does not own the workshops; they stay with their local owners.",
+        "There is no shared factory. The workshops simply receive orders.",
+        null,
+        "The balls are made in Jalandhar, not in the US."
+      ],
+      "explain": "The brand **places orders** with small producers. It owns no factory, yet it **controls** them through the contract, so the workshops have very little bargaining power."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Three doors in: partner, purchase, place orders",
+      "body": "An MNC enters a country by **partnering** a local firm (joint production), **purchasing** one (buying it up), or **placing orders** with small producers (control by contract). Only in the third does it own no factory at all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Money spent to buy assets such as land, machinery or buildings is **investment**; investment made by MNCs is **foreign investment**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A Korean company spends ₹500 crore on land and machinery for a factory near Chennai. This is foreign investment.",
+      "answer": true,
+      "why": "Money spent on assets such as land, machinery or buildings is investment, and investment made by an MNC is foreign investment.",
+      "explain": "Land and machines are **assets**, so buying them is investment. Because a multinational from abroad makes it, it is **foreign investment**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Foreign trade** is the oldest route to connecting countries. Its economic effect is to give producers an **opportunity to reach beyond the domestic market** and give buyers a **choice of goods beyond what is produced at home**. The deeper consequence is that **markets in the two countries become connected**: prices of similar goods in the two countries tend to move together, and producers in the two countries begin to compete with one another even though they are thousands of kilometres apart."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Cheap imported toys appear in shops all over India. What does market integration predict for wooden-toy makers in Channapatna, Karnataka?",
+      "options": [
+        "Nothing changes, because the foreign makers are thousands of kilometres away",
+        "They now compete with the foreign makers, and toy prices in the two countries tend to move together",
+        "They get a protected market that only they can sell in",
+        "Toy prices in India rise because of the extra choice"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Distance no longer protects them. Foreign trade connects the two markets.",
+        null,
+        "Foreign trade removes that protection by giving buyers more choice.",
+        "More choice and competition usually push prices down, not up."
+      ],
+      "explain": "Foreign trade **connects markets**: producers in the two countries compete even though they are far apart, and prices of similar goods tend to move together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Worked example — an import tax.* Suppose Chinese toys can be landed in India at **₹150** each while similar Indian toys cost **₹180**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The government puts a 30% import tax on these toys. What's the next step to find the Chinese toy's price in India?",
+      "options": [
+        "180 + 30% of 180",
+        "150 + 30% of 150",
+        "150 × 30"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The tax is on the imported toy, landed at ₹150. ₹180 is the Indian toy, which is not taxed.",
+        null,
+        "That multiplies by 30 instead of taking 30%. 30% of 150 is 150 × 30 ÷ 100."
+      ],
+      "reveal": "- If the government imposes a **30% import tax**, the Chinese toy sells at 150 + (30% of 150) = 150 + 45 = **₹195**, which is *dearer* than the Indian toy. Indian producers are protected.",
+      "explain": "30% of 150 is 45, so the imported toy now costs **₹195**, more than the ₹180 Indian toy. The tax protects Indian toy makers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- If the tax is **removed**, the Chinese toy sells at **₹150** — cheaper by ₹30. Consumers gain, but Indian toy makers face severe competition and many small units may shut down."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Set the import tax",
+      "instructions": "Drag the import tax and watch the price of the Chinese toy (landed at ₹150) against the Indian toy (₹180).",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Import tax (%)",
+          "min": 0,
+          "max": 50,
+          "step": 5,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "Chinese toy (₹)",
+            "per": 1.5,
+            "plus": 150
+          },
+          {
+            "label": "Indian toy (₹)",
+            "per": 0,
+            "plus": 180
+          }
+        ],
+        "readout": "With a {x}% import tax the Chinese toy sells at ₹{0}; the Indian toy costs ₹{1}."
+      },
+      "challenge": {
+        "scenario": "Suppose the toy makers of Channapatna ask for an import tax that makes the imported Chinese toy cost ₹30 more than their own ₹180 toy.",
+        "target": {
+          "x": 40
+        },
+        "ask": {
+          "prompt": "Use the slider to price the Chinese toy at ₹210. What import tax does that need?",
+          "answer": 40,
+          "unit": "%",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the import tax and watch the Chinese toy bar. Stop when it shows ₹210.",
+          "Each 1% of tax adds ₹1.50 to the ₹150 toy, and the toy has to rise by ₹60 in all."
+        ],
+        "explain": "The toy must rise from ₹150 to ₹210, a rise of ₹60. Each 1% adds ₹1.50, so 60 ÷ 1.5 = **40%**. Indian toy makers would gain, but buyers would pay more for imported toys.",
+        "hi": {
+          "scenario": "मान लीजिए चन्नपटना के खिलौना-निर्माता ऐसा आयात कर माँगते हैं जिससे आयातित चीनी खिलौना उनके अपने ₹180 के खिलौने से ₹30 महँगा हो जाए।",
+          "prompt": "स्लाइडर से चीनी खिलौने का दाम ₹210 कीजिए। इसके लिए कितना आयात कर चाहिए?",
+          "unit": "%",
+          "hints": [
+            "आयात कर खिसकाइए और Chinese toy वाली पट्टी देखिए। जब वह ₹210 दिखाए, तब रुकिए।",
+            "कर का हर 1% ₹150 के खिलौने में ₹1.50 जोड़ता है, और खिलौने को कुल ₹60 बढ़ना है।"
+          ],
+          "explain": "खिलौने को ₹150 से ₹210 होना है, यानी ₹60 की बढ़त। हर 1% ₹1.50 जोड़ता है, तो 60 ÷ 1.5 = **40%**। भारतीय खिलौना-निर्माताओं को फ़ायदा होगा, पर ख़रीदारों को आयातित खिलौनों के ज़्यादा पैसे देने होंगे।"
+        }
+      },
+      "question": {
+        "prompt": "What is the **smallest** import tax that makes the Chinese toy cost the same as the Indian toy?",
+        "options": [
+          "30%",
+          "10%",
+          "20%"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "At 30% the Chinese toy is ₹195, already dearer than ₹180. A smaller tax is enough.",
+          "At 10% the Chinese toy is only ₹165, still cheaper.",
+          null
+        ],
+        "explain": "The gap is ₹30, and ₹30 is **20%** of ₹150. At 20% the Chinese toy costs 150 + 30 = ₹180, the same as the Indian toy."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "An **import tax** is one example of a **trade barrier** — a restriction used by a government to regulate foreign trade. India put up barriers after 1947 to protect infant domestic industries from foreign competition. From **1991** policy was reversed: barriers were **largely removed**, a process called **liberalisation** — allowing goods to be imported and exported freely and businesses to make their own decisions about what to import and export."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A phone can be landed in India at ₹10,000. With a 20% import tax it will sell for ₹___",
+      "accepted": [
+        "12000",
+        "12,000"
+      ],
+      "explain": "20% of 10,000 is 2,000, so the phone sells for 10,000 + 2,000 = **₹12,000**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Tax the import, not the rival",
+      "body": "An import tax is a percentage of the **imported** good's landed price. Work out that percentage, add it on, and only then compare with the home-made good. Taking the percentage of the Indian price gives the wrong answer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Globalisation** is the rapid integration or interconnection between countries — through the movement of **goods, services, investment, technology and people** across borders. Three forces drove it.\n\n**1. Technology.**\n- Faster and cheaper **transport**: the container ship dramatically cut the cost and time of shipping cargo, and air freight allows perishables to be moved across continents.\n- **Information and communication technology**: telecom, computers and the internet allow instantaneous, near-costless contact. A call centre in India can serve customers in London; a design made in one country can be transmitted to a factory in another in seconds."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l4/jnpt-port.jpg",
+        "width": 640,
+        "height": 480,
+        "alt": "A large ship stacked with green containers is moored beside a row of tall red cranes at a port, with trucks driving underneath.",
+        "caption": "A container ship beside giant cranes at Jawaharlal Nehru Port near Mumbai, one of India's busiest container ports.",
+        "credit": {
+          "title": "File:Jawaharlal Nehru Trust Port.jpg",
+          "author": "Jaxer",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Trust_Port.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the port. A T-shirt exporter in Tiruppur can now send a container to Europe cheaply and quickly. Which force behind globalisation does this show?",
+      "options": [
+        "Technology: faster and cheaper transport",
+        "The WTO's rules on farm subsidies",
+        "Foreign investment by an MNC",
+        "Liberalisation of trade policy"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Farm subsidies are about support to farmers, not about how goods are shipped.",
+        "No company is buying assets abroad here. The change is in how goods travel.",
+        "Liberalisation removes barriers, but the photo shows the shipping technology itself."
+      ],
+      "explain": "The **container ship** cut the cost and time of shipping cargo. That is **technology**, the first of the three forces."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**2. Liberalisation of foreign trade and investment policy.** Removing barriers allows firms to import, export and invest freely — India's post-1991 reforms are the standard Indian example.\n\n**3. The World Trade Organisation (WTO).** Started at the initiative of developed countries, the WTO aims to **liberalise international trade** by framing rules and seeing that they are observed; over 160 countries are members."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In 1991 India allowed companies to import machines without first getting a government licence. What is this change called?",
+      "options": [
+        "Protection",
+        "Liberalisation",
+        "Foreign investment",
+        "Disguised unemployment"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Protection means putting barriers up. This took a barrier away.",
+        null,
+        "Foreign investment is an MNC spending money on assets. This is a change in government rules.",
+        "That is about too many workers sharing the same work, not trade rules."
+      ],
+      "explain": "Removing barriers so firms can import, export and invest freely is **liberalisation**. India's post-1991 reforms are the standard example."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "But the WTO attracts serious criticism, which boards expect students to be able to state: **developed countries have unfairly retained trade barriers of their own**, while **pressing developing countries to remove theirs**. The most cited case is agriculture — developed countries continue to give **large subsidies to their own farmers**, so their surplus produce can be sold cheaply abroad while developing-country farmers, receiving far less support, must compete with those artificially low prices in their own markets."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Under the WTO, developed countries have stopped supporting their own farmers, so trade in farm goods is now completely fair.",
+      "answer": false,
+      "why": "Developed countries still give large subsidies to their own farmers, so their surplus is sold cheaply abroad while developing countries are pressed to remove their own barriers.",
+      "explain": "This is the main criticism of the WTO: developed countries **kept their own barriers and subsidies** while pressing developing countries to drop theirs."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Three forces: T, L, W",
+      "body": "Globalisation was driven by **T**echnology (containers, internet), **L**iberalisation (removing barriers) and the **W**TO (rules for trade). In an answer, name all three and give one example of each."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Globalisation's benefits have been **uneven**.\n\n**Who has gained:**\n- **Consumers**, especially urban and better-off consumers, enjoy **greater choice, better quality and lower prices** in cars, electronics, mobile phones and processed foods.\n- **Large Indian companies** such as Tata Motors, Infosys, Ranbaxy and Asian Paints have grown into MNCs themselves, buying companies abroad.\n- **Service exporters** — IT, business process outsourcing, financial and administrative services delivered from India.\n- New jobs have been created in industries with rising exports and in services."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Who has lost:**\n- **Small manufacturers** in batteries, capacitors, plastics, toys, tyres, dairy and vegetable oil faced imports they could not match on price; many units shut and workers lost jobs.\n- **Workers' security has fallen.** To compete on cost, employers increasingly hire **casual and contract workers** rather than permanent employees, avoid social-security obligations, and demand long hours in peak season. The **flexibility** that makes exporters competitive is paid for by workers' insecurity."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Who gained, who lost?",
+      "instructions": "Sort each person or business: did they mostly gain from globalisation, or mostly lose?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "g",
+            "label": "Mostly gained"
+          },
+          {
+            "id": "l",
+            "label": "Mostly lost"
+          }
+        ],
+        "items": [
+          {
+            "text": "An urban family buying a cheaper, better mobile phone",
+            "group": "g"
+          },
+          {
+            "text": "An IT engineer in Bengaluru serving clients abroad",
+            "group": "g"
+          },
+          {
+            "text": "A large Indian company buying a firm abroad",
+            "group": "g"
+          },
+          {
+            "text": "A small battery maker facing cheap imports",
+            "group": "l"
+          },
+          {
+            "text": "A toy workshop that had to shut down",
+            "group": "l"
+          },
+          {
+            "text": "A permanent worker moved to a contract with no social security",
+            "group": "l"
+          }
+        ]
+      },
+      "explain": "Better-off consumers, service exporters and big companies **gained**. Small manufacturers who could not match import prices, and workers who lost job security, **lost**. The benefits have been uneven."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "9MpVjxxpExM",
+        "title": "Globalization and Trade and Poverty: Crash Course Economics #16",
+        "channel": "CrashCourse",
+        "duration": 542,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "9MpVjxxpExM",
+          "title": "Globalization and Trade and Poverty: Crash Course Economics #16",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "why free trade can raise average incomes overall while still leaving some workers and businesses worse off."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video argues that globalisation raises average incomes but is not good for every individual. Which group in India is an example of those who lost?",
+      "options": [
+        "Well-off city shoppers with more choice of cars and phones",
+        "Small makers of tyres, plastics and toys who could not match import prices",
+        "Indian IT firms selling services abroad",
+        "Large Indian companies that became MNCs"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "These consumers gained: greater choice, better quality and lower prices.",
+        null,
+        "Service exporters are among the gainers.",
+        "Companies such as Tata Motors and Infosys grew and bought firms abroad, so they gained."
+      ],
+      "explain": "**Small manufacturers** in batteries, plastics, toys, tyres, dairy and vegetable oil faced imports they could not match on price. Many units shut and workers lost jobs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Fair globalisation** means creating conditions in which **everyone shares the benefits**. Measures usually listed:\n\n- Government policy that protects the interests **not only of the rich and powerful but of all the people**\n- **Support for small producers** — credit, technology and marketing — so they can become competitive rather than simply be wiped out\n- **Effective enforcement of labour laws** so workers get their rights\n- Using **trade barriers selectively and legitimately**, and negotiating at the **WTO for fairer rules**\n- Joining other developing countries with similar interests to counter the dominance of developed countries in the WTO"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Channapatna's small toy makers are losing sales to cheap imports. Which response best fits **fair globalisation**?",
+      "options": [
+        "Do nothing: consumers are getting cheaper toys",
+        "Remove labour laws so the workshops can cut wages",
+        "Give the toy makers credit, technology and marketing support so they can compete",
+        "Ban every imported good forever"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Fair globalisation protects all the people, not only consumers who gain.",
+        "Fair globalisation asks for effective enforcement of labour laws, not their removal.",
+        null,
+        "Barriers should be used selectively and legitimately, not as a blanket ban."
+      ],
+      "explain": "Fair globalisation means **everyone shares the benefits**. Supporting small producers with credit, technology and marketing lets them compete instead of being wiped out."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The population of any place changes through exactly four flows:\n`Population change = (births − deaths) + (in-migration − out-migration)`\nThe first bracket is **natural increase**; the second is **net migration**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In one year a town has 900 births, 300 deaths, 200 people moving in and 500 moving out. What is its population change?",
+      "options": [
+        "+300",
+        "+600",
+        "+1,900",
+        "−300"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "+600 is only the natural increase. Net migration (200 − 500 = −300) must be added too.",
+        "That adds every flow. Deaths and people moving out *reduce* the population.",
+        "−300 is only net migration. Add the natural increase (900 − 300 = +600) as well."
+      ],
+      "explain": "Natural increase = 900 − 300 = +600. Net migration = 200 − 500 = −300. Change = 600 + (−300) = **+300**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The measures you must be able to compute.**\n- **Crude birth rate (CBR)** — live births per 1,000 people per year. India is around 19-20.\n- **Crude death rate (CDR)** — deaths per 1,000 people per year. India is around 6.\n- **Natural growth rate** = CBR − CDR, expressed per 1,000 or as a percentage (13.5 per 1,000 = 1.35%).\n- **Total fertility rate (TFR)** — average children per woman over her lifetime. **Replacement level is 2.1.** India's TFR fell to **2.0** in NFHS-5 (2019-21), already below replacement."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A state has a crude birth rate of 24 and a crude death rate of 9 (both per 1,000). Its natural growth rate as a percentage is ___%.",
+      "accepted": [
+        "1.5"
+      ],
+      "explain": "CBR − CDR = 24 − 9 = 15 per 1,000. Per 1,000 to per cent: divide by 10, so **1.5%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Infant mortality rate (IMR)** — deaths under one year per 1,000 live births; the single best proxy for healthcare quality.\n- **Population density** = population ÷ area (persons per km²). India's 2011 Census figure was 382; Bihar, the densest state, exceeded 1,100.\n- **Sex ratio** — in Indian usage, **females per 1,000 males**. Census 2011: 943 overall; Kerala highest at 1,084; Haryana lowest at 879. The **child sex ratio (0-6 years)** was 919, a warning signal about sex selection."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A district in India reports a sex ratio of 900. What does that mean?",
+      "options": [
+        "900 males for every 1,000 females",
+        "900 people per square kilometre",
+        "900 females for every 1,000 males"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the wrong way round. In Indian usage the sex ratio counts females per 1,000 males.",
+        "That would be population density, measured per km².",
+        null
+      ],
+      "explain": "In India, sex ratio = **females per 1,000 males**. 900 is below the 2011 national figure of 943, a worrying sign."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Dependency ratio** = `(population under 15 + population 65 and over) ÷ population 15-64 × 100`.\n- **Doubling time** ≈ `70 ÷ annual growth rate in %` (the 'rule of 70').\n\n**Population pyramids.** A wide-based, sharply tapering pyramid means high fertility and high mortality (Niger, Bihar). A barrel shape means low fertility and long life (Japan, Kerala). Look at the base for fertility, the sides for mortality, and the apex for longevity."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l3/india-population-pyramid-2015.png",
+        "width": 610,
+        "height": 425,
+        "alt": "A population pyramid titled India - 2015. Males are on the left in blue, females on the right in red, in five-year age groups from 0-4 at the bottom to 100+ at the top. The bars are widest from 0-4 to 20-24 and shrink steadily towards the top. The 0-4 bar is slightly shorter than the 10-14 bar.",
+        "caption": "India's population pyramid for 2015, in millions of people in each five-year age group.",
+        "credit": {
+          "title": "File:Population pyramid of India 2015.png",
+          "author": "The Central Intelligence Agency.",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Population_pyramid_of_India_2015.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the pyramid: the bottom bar (ages 0-4) is now slightly shorter than the bars above it (10-14). Reading the base, what does that suggest?",
+      "options": [
+        "Fertility has started to fall: fewer babies are being born than ten years earlier",
+        "More old people are dying",
+        "People are living longer",
+        "The death rate of teenagers has risen"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Deaths among old people show up near the top of the pyramid, not at the base.",
+        "Longevity shows at the apex (the top), not the base.",
+        "The base shows births, and a narrower base means fewer births."
+      ],
+      "explain": "**Look at the base for fertility.** A base that narrows means fewer births than before, which fits India's TFR falling to **2.0**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "**The Demographic Transition Model (DTM).**\n- **Stage 1 — High Stationary:** high, fluctuating birth and death rates; slow growth. Almost no country today.\n- **Stage 2 — Early Expanding:** death rate falls sharply (clean water, sanitation, vaccination, better food) while birth rate stays high; **very rapid growth**. Parts of sub-Saharan Africa.\n- **Stage 3 — Late Expanding:** birth rate falls (female education and employment, contraception, urbanisation, lower infant mortality); growth slows. India as a whole, Bangladesh, Mexico."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "- **Stage 4 — Low Stationary:** both rates low; population near stable. USA, UK, China.\n- **Stage 5 — Declining:** deaths exceed births; population shrinks and ages. Japan, Italy, South Korea, and arguably Kerala.\n\nThe world passed **8 billion in November 2022** and stands at roughly 8.2 billion; **India overtook China as the most populous country in 2023**, with about 1.45 billion people."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the stages of the Demographic Transition Model in order, from Stage 1 to Stage 5.",
+      "items": [
+        "High birth and death rates; slow growth",
+        "Death rate falls sharply, birth rate stays high; very rapid growth",
+        "Birth rate falls; growth slows",
+        "Both rates low; population near stable",
+        "Deaths exceed births; population shrinks and ages"
+      ],
+      "explain": "**1** High Stationary → **2** Early Expanding → **3** Late Expanding → **4** Low Stationary → **5** Declining."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Death drops first, birth follows",
+      "body": "In the DTM, the **death** rate always falls first (Stage 2), because clean water and vaccines work fast. The **birth** rate falls later (Stage 3), because family choices change slowly. The gap between them is the population boom."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "JpAiBg0hrfQ",
+        "duration": 637,
+        "title": "How Populations Grow and Change: Crash Course Geography #33",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "JpAiBg0hrfQ",
+          "title": "How Populations Grow and Change: Crash Course Geography #33",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "the idea of carrying capacity, and how geographers use the Demographic Transition Model to explain why populations grow quickly and then slow down."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video walks through the Demographic Transition Model. Which stage has a falling death rate but a birth rate that stays high, causing very rapid growth?",
+      "options": [
+        "Stage 1",
+        "Stage 4",
+        "Stage 2",
+        "Stage 5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "In Stage 1 both rates are high, so growth is slow.",
+        "In Stage 4 both rates are low.",
+        null,
+        "In Stage 5 deaths exceed births and the population shrinks."
+      ],
+      "explain": "**Stage 2 (Early Expanding)**: clean water, sanitation, vaccination and better food cut deaths while births stay high, so the population grows very fast."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Example 1 — total growth rate of a country.**\nCountry P has CBR 22 per 1,000, CDR 8 per 1,000, immigration 3 per 1,000 and emigration 5 per 1,000."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want Country P's total growth rate. What's the next step?",
+      "options": [
+        "Add all four numbers: 22 + 8 + 3 + 5",
+        "Work out natural increase (CBR − CDR) and net migration (in − out) separately",
+        "Use only the birth rate, 22"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Deaths and emigrants take people away, so they must be subtracted.",
+        null,
+        "Births alone ignore deaths and migration, which all change the population."
+      ],
+      "reveal": "`Natural increase = 22 − 8 = 14 per 1,000`\n`Net migration = 3 − 5 = −2 per 1,000`",
+      "explain": "Natural increase = 22 − 8 = **14** per 1,000. Net migration = 3 − 5 = **−2** per 1,000: more people leave than arrive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "`Total growth = 14 + (−2) = 12 per 1,000 = 1.2% per year`\n\nNote how emigration masks a fast natural increase — this is exactly the situation of several Caribbean and Central American states, and of Kerala in the Gulf-migration decades."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Example 2 — doubling time (rule of 70).**\n`Doubling time ≈ 70 ÷ 1.2 ≈ 58 years`\nAt 1.2% a year, P's population doubles in under six decades. At 2.8% it would double in just 25 years — the arithmetic that alarmed planners in the 1970s. At India's current rate of under 1%, doubling would take more than 70 years, and in fact India's population is projected to peak around the 2060s and then decline."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A country's population grows by 3.5% a year. Using the rule of 70, it doubles in about ___ years.",
+      "accepted": [
+        "20",
+        "twenty"
+      ],
+      "explain": "Doubling time ≈ 70 ÷ growth rate in % = 70 ÷ 3.5 = **20 years**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Example 3 — dependency ratio.**\nA district has 3,20,000 people under 15, 8,00,000 aged 15-64, and 80,000 aged 65 and over."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want the dependency ratio. What's the next step?",
+      "options": [
+        "Add the under-15s and the 65-and-overs, then divide by the 15-64s and multiply by 100",
+        "Divide the 15-64s by the under-15s",
+        "Add all three groups together"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That leaves out the old and puts the groups the wrong way up. Dependants go on top.",
+        "That is just the total population. The ratio compares dependants with working-age people."
+      ],
+      "reveal": "`Dependants = 3,20,000 + 80,000 = 4,00,000`\n`Dependency ratio = 4,00,000 ÷ 8,00,000 × 100 = 50`",
+      "explain": "Dependants = 3,20,000 + 80,000 = 4,00,000. Ratio = 4,00,000 ÷ 8,00,000 × 100 = **50**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "For every 100 people of working age there are 50 dependants — a **low** ratio, and therefore the window of the **demographic dividend**. Split it further: the child dependency ratio is `3,20,000 ÷ 8,00,000 × 100 = 40` and the old-age dependency ratio is `80,000 ÷ 8,00,000 × 100 = 10`. Two districts can share a ratio of 50 while facing opposite problems — one needs schools, the other needs pensions and geriatric care."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 5,
+      "body": "**Example 4 — density.**\nA district has 4,80,000 people and an area of 1,200 km².\n`Density = 4,80,000 ÷ 1,200 = 400 persons per km²`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Kerala's transition without wealth.** Kerala achieved a TFR below replacement, an IMR in single figures, near-universal literacy and India's only sex ratio favouring women — while remaining a middle-income state. The drivers were female education, land reform, decentralised public health and strong local government. It is the standard exam evidence that **social development, not income alone, ends high fertility**, and it now faces the next stage's problem: an ageing population and shrinking workforce."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Kerala to the Gulf.** From the 1970s oil boom, millions of Malayalis migrated to the UAE, Saudi Arabia, Oman and Qatar. Push factors: unemployment despite high education, low local wages. Pull factors: construction and service jobs at multiples of home wages, tax-free earnings, established networks. The money sent home — **remittances** — rebuilt housing, funded schooling and lifted consumption."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Ravi, a qualified electrician in Kozhikode, can't find work at home, and his cousin in Dubai says a company there pays four times as much. Which pair is a push factor and a pull factor?",
+      "options": [
+        "Push: high wages in Dubai. Pull: no jobs in Kozhikode",
+        "Push: no jobs in Kozhikode. Pull: much higher wages in Dubai",
+        "Both are push factors",
+        "Both are pull factors"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Reversed. Push factors drive people *away* from home; pull factors draw them *towards* the destination.",
+        null,
+        "Higher wages abroad draw Ravi *towards* Dubai, so that one is a pull.",
+        "Having no job at home drives Ravi *away*, so that one is a push."
+      ],
+      "explain": "**Push**: unemployment and low wages at home. **Pull**: jobs at multiples of home wages, and an established network (his cousin)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**India is the world's largest recipient of remittances, receiving roughly US$129 billion in 2024.** Costs were real too: the *Gulf wife* phenomenon of long family separation, dependence on a volatile oil economy, brain drain of nurses and engineers, and, for some workers, exploitative recruitment and the kafala sponsorship system."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Internal migration.** Census 2011 counted about **45.6 crore internal migrants** — roughly 37% of India's population. The dominant streams are rural-to-urban and interstate flows from Uttar Pradesh, Bihar, Rajasthan, Madhya Pradesh and Odisha towards Delhi, Maharashtra, Gujarat, Punjab, Karnataka and Tamil Nadu. Women dominate the numbers, largely for marriage. In April-May 2020 the COVID-19 lockdown produced a dramatic **reverse migration** of workers walking home, exposing how invisible migrants are to ration cards, housing law and social security — the argument behind the One Nation One Ration Card reform."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l3/migrant-workers-lockdown-2020.jpg",
+        "width": 500,
+        "height": 312,
+        "alt": "A group of men and women wearing face masks wait on a pavement beside a wall, surrounded by suitcases, bags and large bundles of belongings.",
+        "caption": "Migrant workers stranded with their belongings during the COVID-19 lockdown in May 2020.",
+        "credit": {
+          "title": "File:Stranded migrant workers during fourth phase of the lockdown IMG 20200523 125500.jpg",
+          "author": "Sumita Roy Dutta",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stranded_migrant_workers_during_fourth_phase_of_the_lockdown_IMG_20200523_125500.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of workers stranded in 2020. Many could not get rations in the city where they worked. Which reform was meant to fix this?",
+      "options": [
+        "One Nation One Ration Card",
+        "The 1951 Refugee Convention",
+        "The kafala sponsorship system"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That protects refugees who cross international borders. These are Indian citizens moving within India.",
+        "Kafala is a system for workers in the Gulf, and the lesson calls it exploitative."
+      ],
+      "explain": "The lockdown showed how invisible migrants are to ration cards, housing law and social security. **One Nation One Ration Card** lets a ration card work anywhere in India."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**International forced migration.** By the mid-2020s over 120 million people worldwide were forcibly displaced — Syrians, Afghans, Ukrainians, Rohingya, Sudanese. A **refugee** has crossed an international border with a well-founded fear of persecution and is protected by the 1951 Refugee Convention and UNHCR; an **internally displaced person (IDP)** has not crossed a border and has far weaker protection. India is not a signatory to the 1951 Convention but has hosted Tibetans, Sri Lankan Tamils, Chakmas and Afghans for decades."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Get the vocabulary exactly right.**\n- **Migrant** — anyone who moves; **emigrant** leaves a country, **immigrant** enters one.\n- **Refugee** — has crossed a border fleeing persecution, war or violence; legally protected.\n- **Asylum seeker** — has applied for refugee status but the claim is not yet decided.\n- **IDP** — displaced within their own country (for example by the 2004 tsunami or by conflict).\n- **Voluntary vs forced**; **permanent vs seasonal** (sugarcane and brick-kiln workers) vs **daily commuting**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Refugee, asylum seeker or IDP?",
+      "instructions": "Tap each person into the right group. Ask two questions: did they cross a border, and has their claim been decided?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ref",
+            "label": "Refugee"
+          },
+          {
+            "id": "asy",
+            "label": "Asylum seeker"
+          },
+          {
+            "id": "idp",
+            "label": "Internally displaced (IDP)"
+          }
+        ],
+        "items": [
+          {
+            "text": "A family that fled war in Ukraine and was given protection in Poland",
+            "group": "ref"
+          },
+          {
+            "text": "A Sri Lankan Tamil family that fled the civil war and lives in a camp in Tamil Nadu",
+            "group": "ref"
+          },
+          {
+            "text": "An Afghan man who has asked Germany for protection and is waiting for a decision",
+            "group": "asy"
+          },
+          {
+            "text": "A woman whose claim for refugee status in Canada has not been decided yet",
+            "group": "asy"
+          },
+          {
+            "text": "A fishing family in Nagapattinam moved inland after the 2004 tsunami",
+            "group": "idp"
+          },
+          {
+            "text": "A Sudanese family forced from their village into a camp elsewhere in Sudan",
+            "group": "idp"
+          }
+        ]
+      },
+      "explain": "Crossed a border and protected: **refugee**. Crossed a border but the claim is not yet decided: **asylum seeker**. Never left their own country: **IDP**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Watch your units.** Rates are 'per 1,000' — a natural growth rate of 15 per 1,000 is 1.5%, not 15%. Density is 'per square kilometre'. Sex ratio in **India** is *females per 1,000 males*; several other countries and the UN report *males per 100 females*, so read the question's wording, not your memory."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A country's natural growth rate is 22 per 1,000. As a percentage, that is ___%.",
+      "accepted": [
+        "2.2"
+      ],
+      "explain": "Per 1,000 to per cent: divide by 10. 22 per 1,000 = **2.2%**, not 22%."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Never write 'overpopulation' loosely.** Overpopulation means population exceeding the resources available at the current level of technology and organisation — the Netherlands is dense but not overpopulated; parts of the Sahel are sparse but overpopulated relative to their water."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A place with very few people per km² can still be overpopulated.",
+      "answer": true,
+      "why": "Overpopulation means more people than the resources can support at the current level of technology. Parts of the Sahel are sparse but overpopulated relative to their water.",
+      "explain": "Density and overpopulation are different. The Netherlands is **dense but not overpopulated**; parts of the Sahel are **sparse but overpopulated**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**Structure migration answers by place, not by list.** Deal with *consequences at the source* (labour loss, remittances, ageing, reduced pressure on land) and then *consequences at the destination* (labour supply, cultural diversity, pressure on housing and services, wage effects), each with positives and negatives. That symmetry is what earns full marks in IGCSE, ICSE and MYP alike.\n\n**Board notes.** CBSE IX Geography covers *Population* (size, distribution, composition, health, literacy, occupation, National Population Policy 2000, Adolescent health). ICSE emphasises population distribution and migration in India. IGCSE 0460 has a dedicated Population and Settlement theme with the DTM and pyramids. IB MYP frames it through *Fairness and development* and *Identities and relationships*."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Elections are the mechanism by which a representative democracy allows citizens to choose, judge and remove their rulers at regular intervals. An election is **democratic** only if: everyone can vote with equal value; there is a real choice of parties and candidates; elections are held regularly; the preference of the people actually decides who governs; and the whole process is conducted freely and fairly."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "India's system has four structural features.\n- **Territorial constituencies.** The country is divided into **543** Lok Sabha constituencies of roughly equal population, each electing one MP; states are divided into assembly constituencies electing MLAs. Redrawing boundaries as population changes is called **delimitation**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l5/lok-sabha-constituencies.png",
+        "width": 500,
+        "height": 529,
+        "alt": "An outline map of India divided into hundreds of small areas by thin grey lines, titled India Lok Sabha Constituencies.",
+        "caption": "India's Lok Sabha constituencies. Each small area elects one MP.",
+        "credit": {
+          "title": "File:Lok-sabha-constituencies 01.png",
+          "author": "Rajeshodayanchal",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lok-sabha-constituencies_01.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the map: the areas in crowded states are much smaller than in empty deserts or mountains. Why?",
+      "options": [
+        "Each constituency has roughly the same population, not the same land area",
+        "Bigger states get fewer MPs",
+        "The boundaries were drawn at random"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It is the other way round: states with more people get more constituencies.",
+        "Boundaries are drawn deliberately, and redrawn as population changes. That redrawing is called delimitation."
+      ],
+      "explain": "Constituencies have **roughly equal population**, so crowded areas get small ones. Redrawing them as population changes is **delimitation**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **First Past the Post (FPTP).** In each constituency the candidate who polls **the largest number of votes wins**, even if that is far short of half. There is no second round. India, the UK, the USA and Canada all use FPTP; it is also called the *plurality system*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a Lucknow seat, Meera gets 41% of the votes, Arjun 39% and Salim 20%. What happens under FPTP?",
+      "options": [
+        "Meera wins, with the most votes",
+        "A second round between Meera and Arjun, because nobody passed 50%",
+        "Meera and Arjun share the seat"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Under FPTP there is no second round. Some countries use one, but India does not.",
+        "Each constituency elects one MP."
+      ],
+      "explain": "The candidate with **the largest number of votes** wins, even short of half. That is why FPTP is also called the *plurality* system."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Reserved constituencies.** Of the 543 Lok Sabha seats, **84** are reserved for **Scheduled Castes** and **47** for **Scheduled Tribes**, roughly in proportion to their share of the population. In a reserved seat **only** an SC (or ST) candidate may contest — but **every** voter in that constituency votes, without restriction. The **106th Amendment, 2023** additionally provides for reserving one-third of Lok Sabha and state assembly seats for women, to take effect after a census and delimitation."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In a constituency reserved for Scheduled Tribes, only Scheduled Tribe voters may vote.",
+      "answer": false,
+      "why": "Only an ST candidate may contest in that seat, but every voter in the constituency votes, without restriction.",
+      "explain": "The reservation is on who can **stand**, not on who can **vote**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Universal adult franchise** at 18, with a photo electoral roll and Electronic Voting Machines paired with **VVPAT** slips.\n*Board note:* Cambridge IGCSE and IB MYP courses often compare FPTP with **proportional representation (PR)**, used in Israel, the Netherlands and (in part) Germany and New Zealand, where seats are allocated in proportion to national vote share. India uses PR with a single transferable vote for the **Rajya Sabha** and for electing the **President**, but not for the Lok Sabha."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l5/vvpat.jpg",
+        "width": 500,
+        "height": 1109,
+        "alt": "A blue VVPAT machine labelled VVPAT-M3 with a small dark viewing window, a green Power On light, and an Election Commission of India label below.",
+        "caption": "A VVPAT machine. After a voter presses a button on the EVM, a paper slip showing their chosen candidate appears behind the window for a few seconds.",
+        "credit": {
+          "title": "File:VVPAT MACHINE.jpg",
+          "author": "Sridhar G",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VVPAT_MACHINE.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of the VVPAT. Which Indian election uses proportional representation with a single transferable vote instead of FPTP?",
+      "options": [
+        "Lok Sabha elections",
+        "Rajya Sabha elections",
+        "Municipal ward elections in Delhi"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Lok Sabha uses FPTP, with EVMs and VVPATs like the one in the picture.",
+        null,
+        "The lesson names only two PR elections in India: the Rajya Sabha and the President."
+      ],
+      "explain": "The **Rajya Sabha** and the **President** are elected by PR with a single transferable vote. Lok Sabha voters use FPTP, pressing one button on the EVM."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**A single constituency.** Votes polled:\n- Candidate A — 32,000\n- Candidate B — 28,000\n- Candidate C — 25,000\n- Candidate D — 15,000\n- Total votes = 100,000"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Four candidates, 100,000 votes. Who wins?",
+      "options": [
+        "Nobody yet: no one passed 50,000",
+        "Candidate A, with the most votes",
+        "A and B, the top two"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Under FPTP nobody needs more than half. There is no second round.",
+        null,
+        "Each constituency elects one member."
+      ],
+      "reveal": "**Winner:** A, with 32,000 votes.",
+      "explain": "32,000 is more than any other candidate, so A wins."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "What is A's vote share?",
+      "options": [
+        "32%",
+        "68%",
+        "57%"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "68% is everyone else put together.",
+        "That compares A with B and C only. Divide by the total, 100,000."
+      ],
+      "reveal": "**A's vote share** = 32,000 ÷ 100,000 × 100 = **32%**.",
+      "explain": "Votes for A ÷ total votes × 100 = 32%."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "So A is elected although **68% of voters preferred someone else**. Under FPTP this is perfectly valid — the winner needs a *plurality*, not a *majority*.\n**Scaling up to a legislature.** Suppose in a 100-seat legislature a party wins **40%** of the national vote and **62** seats."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the winner's share",
+      "instructions": "In a Patna seat, the winner gets 27,000 of the 90,000 votes cast. Work out the vote share, then put the marker on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 100,
+        "divisions": 20,
+        "target": 6,
+        "labelEvery": 2
+      },
+      "explain": "27,000 ÷ 90,000 × 100 = **30%**. The winner is elected even though 70% voted for someone else: a plurality, not a majority."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The party won 62 of 100 seats. What is its seat share?",
+      "options": [
+        "40%",
+        "62%",
+        "22%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "40% is its vote share. The seat share uses seats won.",
+        null,
+        "22 is the gap between the two shares, which comes next."
+      ],
+      "reveal": "- Seat share = 62 ÷ 100 × 100 = **62%**",
+      "explain": "Seats won ÷ total seats × 100."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Vote share 40%, seat share 62%. What is the distortion?",
+      "options": [
+        "22%",
+        "22 percentage points",
+        "155%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Right number, wrong unit. A gap between two percentages is in percentage points.",
+        null,
+        "That divides 62 by 40. Distortion is a subtraction: seat share minus vote share."
+      ],
+      "reveal": "- Distortion = 62 − 40 = **22 percentage points** more seats than votes.",
+      "explain": "Seat share − vote share = 62 − 40 = 22 **percentage points**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Points, not per cent",
+      "body": "Going from 40% to 62% is **22 percentage points**. Writing \"22%\" is a different claim (22% of 40 is only 8.8). Subtract two percentages and the answer is always in *points*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "This magnification is the defining property of FPTP:\n- It **rewards** parties whose support is large or geographically concentrated (a regional party with 5% of the national vote packed into one state can win many seats).\n- It **punishes** parties whose support is thin but spread evenly (20% everywhere, first nowhere, may yield almost no seats).\n**Consequence:** FPTP usually produces a clear single-party majority and a stable government — but a legislature that does not mirror the country's opinions. PR mirrors opinion closely but often produces multi-party coalitions and slower government formation. In every board, the correct answer to 'which is better?' is a *reasoned trade-off*, not a preference."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "PaxVCsnox_4",
+        "duration": 332,
+        "title": "Which voting system is the best? - Alex Gendler",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "PaxVCsnox_4",
+          "title": "Which voting system is the best? - Alex Gendler",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the plurality system (India's FPTP) and the other ways a group can choose, and why each one can give a different winner."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video starts with plurality voting, the same idea as India's FPTP. Party P has 20% of the vote in every constituency but comes first in none. What happens to it?",
+      "options": [
+        "It wins about 20% of the seats",
+        "It may win almost no seats",
+        "It wins most of the seats"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is what PR would give. FPTP gives a seat only to whoever comes first.",
+        null,
+        "Coming second or third everywhere wins nothing under FPTP."
+      ],
+      "explain": "FPTP **punishes** thin, evenly spread support: 20% everywhere, first nowhere, can mean almost no seats. A regional party with concentrated support does far better."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The **Election Commission of India (ECI)** is created by **Article 324** and is independent of the government of the day: the Chief Election Commissioner can be removed only by the same difficult procedure as a Supreme Court judge.\nIts powers are unusually strong by world standards."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- It **superintends, directs and controls** the entire process — preparing electoral rolls, announcing the schedule, allotting symbols, and settling disputes over party splits and symbols.\n- From the day the schedule is announced, the **Model Code of Conduct (MCC)** comes into force. No new schemes or transfers of officials may be announced, government machinery may not be used for campaigning, and no appeal to caste or communal feeling is permitted. During an election, officials on election duty work **under the ECI, not their own government**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Is it allowed under the Model Code?",
+      "instructions": "The election schedule has just been announced. Tap each action into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "no",
+            "label": "Breaks the Model Code"
+          },
+          {
+            "id": "ok",
+            "label": "Allowed"
+          }
+        ],
+        "items": [
+          {
+            "text": "The state government announces a new free-cycle scheme",
+            "group": "no"
+          },
+          {
+            "text": "A minister uses government cars and staff for a rally",
+            "group": "no"
+          },
+          {
+            "text": "A candidate asks people to vote for her because of their caste",
+            "group": "no"
+          },
+          {
+            "text": "The government transfers the district's police chief",
+            "group": "no"
+          },
+          {
+            "text": "A candidate goes door to door asking for votes",
+            "group": "ok"
+          },
+          {
+            "text": "A party prints posters about what it did in office",
+            "group": "ok"
+          }
+        ]
+      },
+      "explain": "Once the schedule is out: **no new schemes or transfers**, **no government machinery for campaigning**, **no caste or communal appeals**. Ordinary campaigning with the party's own resources goes on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- It can **order a repoll** in a booth or a constituency where the poll was not free and fair, **countermand** an election, and act on complaints of MCC violations.\n- Since 2003, every candidate must file an **affidavit** disclosing assets, liabilities, education and pending criminal cases — a transparency reform ordered by the Supreme Court. Since 2013 the ballot includes **NOTA** ('None of the Above')."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "At one booth in a village near Gaya, armed men take over and stamp votes for one candidate. What can the Election Commission do?",
+      "options": [
+        "Nothing: the count must stand",
+        "Order a repoll at that booth",
+        "Ask the state government for permission to act",
+        "Disqualify every voter at the booth"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The ECI has real teeth: it does not have to accept a poll that was not free and fair.",
+        null,
+        "During an election the ECI does not need the government's permission; officials on duty work under it.",
+        "The voters did nothing wrong. The remedy is a fresh, fair poll."
+      ],
+      "explain": "The ECI can **order a repoll** where the poll was not free and fair, and can even countermand an election."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Evidence that Indian elections are broadly free and fair:** ruling parties are routinely defeated — roughly half of sitting MPs lose their seats at each general election, and governments at the centre have changed peacefully many times. **Continuing challenges:** the influence of money, criminalisation of politics, unequal access for smaller parties and independents, and the dominance of dynastic candidates."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "One strong piece of evidence that Indian elections are broadly free and fair is that ruling parties are often defeated.",
+      "answer": true,
+      "why": "Roughly half of sitting MPs lose their seats at each general election, and central governments have changed peacefully many times. Rigged systems rarely let the rulers lose.",
+      "explain": "Mexico's PRI never lost for 70 years. In India, losing power is routine, and that is a good sign."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Formulae to have ready:**\n- Vote share % = (votes polled by party ÷ total valid votes) × 100\n- Seat share % = (seats won ÷ total seats) × 100\n- Turnout % = (votes cast ÷ registered electors) × 100\n- Distortion = seat share − vote share (in *percentage points*, never '%')"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Vocabulary precision that earns marks:**\n- *Plurality* = most votes; *majority* = more than half. FPTP requires only a plurality.\n- A **by-election** fills a single vacancy; a **mid-term election** follows an early dissolution of the House.\n- **Anti-incumbency** is voter dissatisfaction with sitting representatives; it is a *tendency*, not a law.\n**Key ages and thresholds:** vote at **18**; contest the Lok Sabha or an assembly at **25**; Rajya Sabha at **30**; President at **35**. A candidate forfeits the security deposit if they poll less than **one-sixth** of the valid votes."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "18, 25, 30, 35",
+      "body": "The ladder climbs as the job grows: **18** to vote, **25** for the Lok Sabha or an assembly, **30** for the Rajya Sabha, **35** for President."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "In a seat with 90,000 valid votes, a candidate must poll at least ___ votes to keep the security deposit.",
+      "accepted": [
+        "15000",
+        "15,000"
+      ],
+      "explain": "One-sixth of 90,000 = 90,000 ÷ 6 = **15,000**. Fewer than that and the deposit is lost."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Structure for 'Are Indian elections free and fair?'** — state the criteria, give two pieces of evidence in favour (defeat of ruling parties, independent ECI with MCC powers), give two limitations (money power, limited choice for the poor and for smaller parties), then a balanced conclusion. Never answer with an unqualified yes or no."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Final check: put the parts of an answer to \"Are Indian elections free and fair?\" in order.",
+      "items": [
+        "State the criteria",
+        "Two pieces of evidence in favour",
+        "Two limitations",
+        "A balanced conclusion"
+      ],
+      "explain": "Criteria → evidence for (ruling parties defeated, an independent ECI) → limits (money power, limited choice) → balanced conclusion. Never a bare yes or no."
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every living thing — a blade of grass, a blue whale, the bacteria on your hands, *you* — is built from **cells**. A cell is the smallest unit that can be called alive, and most are far too small to see without a microscope. This single idea is one of the most powerful in all of biology: it tells us that an organism as complex as a human is really a community of tiny living units working together."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is **not** made of cells?",
+      "options": [
+        "A neem leaf",
+        "A housefly",
+        "A steel spoon",
+        "The skin on your hand"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A leaf is part of a living plant, so it is built from cells, millions of them.",
+        "A housefly is a living animal, so every part of it is made of cells.",
+        null,
+        "Your skin is part of you, and you are built from cells."
+      ],
+      "explain": "Every living thing, and every part of one, is built from cells. A **steel spoon** was never alive, so it has no cells at all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Some living things, such as bacteria and amoebae, are made of just *one* cell. Others, like plants and animals, are **multicellular**, built from billions or even trillions of cells. Whatever the organism, most of its cells share a common toolkit of parts, called **organelles**, each doing a particular job."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "An amoeba is only one cell, so it is too simple to count as alive.",
+      "answer": false,
+      "why": "A cell is the smallest unit that can be called alive. An amoeba is one whole living cell: it feeds, grows and moves on its own.",
+      "explain": "Some living things are just one cell, like bacteria and amoebae; others are multicellular. Both kinds are fully alive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The **nucleus** is the control centre: it holds the genetic instructions (DNA) that tell the cell what to do. The jelly-like **cytoplasm** is where most of the cell's chemical reactions happen, and it is wrapped in a thin **cell membrane** that controls what enters and leaves. Tiny sausage-shaped **mitochondria** release the energy the cell needs by carrying out respiration."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "A cell is like a school",
+      "body": "**Nucleus** = the principal's office, holding the rule book (DNA). **Cell membrane** = the gate with a guard, deciding what comes in and goes out. **Cytoplasm** = the busy classrooms where the work happens. **Mitochondria** = the generator room that supplies the power."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/cells-organisation/cheek-cells.jpg",
+        "width": 960,
+        "height": 993,
+        "alt": "Four flat, irregular-shaped cells stained light blue on a pale background, seen through a microscope. Each cell has one small dark-blue oval near its middle.",
+        "caption": "Human cheek cells, scraped gently from inside the mouth and stained blue so they show up under a microscope.",
+        "credit": {
+          "title": "File:Human Cheek Cells (Methylene Blue Stain).jpg",
+          "author": "Fritzmann2002",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_Cheek_Cells_(Methylene_Blue_Stain).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: each cheek cell has one small, dark-blue oval near its middle. Which part of the cell is it?",
+      "options": [
+        "The cell membrane",
+        "The nucleus",
+        "A mitochondrion",
+        "The cytoplasm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The membrane is the thin edge wrapped around the whole cell, not a dot in the middle.",
+        null,
+        "Mitochondria are tiny and there are many in each cell, far too small to pick out here.",
+        "The cytoplasm is the pale-blue jelly filling most of the cell around the dot."
+      ],
+      "explain": "Each cell has one **nucleus**, the control centre that holds the DNA. The pale jelly around it is the cytoplasm, and the thin outer edge is the cell membrane."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poison stops a cell's mitochondria from working. What will the cell run short of?",
+      "options": [
+        "Energy",
+        "DNA",
+        "A membrane",
+        "Cytoplasm"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The DNA is kept in the nucleus, which is not affected. Think about what mitochondria release.",
+        "The membrane is a separate part and is still there. Think about what mitochondria release.",
+        "The cytoplasm is still there. Think about what mitochondria release."
+      ],
+      "explain": "Mitochondria carry out respiration, which releases the **energy** the cell needs. Without it, the cell soon can't do its jobs."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Plant cells have a tough wall around the outside. Do they still have a cell membrane as well?",
+      "options": [
+        "No, the wall replaces the membrane",
+        "Yes, the wall sits outside the membrane"
+      ],
+      "answer": 1,
+      "reveal": "Yes. A plant cell has everything an animal cell has, membrane included, and the wall sits just outside it.",
+      "explain": "The wall gives shape and strength; the membrane still controls what enters and leaves. They do different jobs, so a plant cell keeps both."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Plant cells contain everything an animal cell has — nucleus, cytoplasm, cell membrane and mitochondria — *plus* three extra features that animal cells never have."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The first is a tough **cell wall** made of cellulose, sitting just outside the membrane. It gives the cell a fixed shape and stops it bursting, which is part of why a plant can stand upright without a skeleton. The second is a set of green **chloroplasts**, which capture light energy and use it to make food during photosynthesis; their green colour comes from the pigment chlorophyll. The third is a large, permanent **vacuole** filled with cell sap, which pushes outwards on the cell wall and helps keep the plant firm."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Plant only, or both?",
+      "instructions": "Sort each cell part: is it found only in plant cells, or in both plant and animal cells?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "plant",
+            "label": "Plant cells only"
+          },
+          {
+            "id": "both",
+            "label": "Both plant and animal cells"
+          }
+        ],
+        "items": [
+          {
+            "text": "Cell wall",
+            "group": "plant"
+          },
+          {
+            "text": "Chloroplasts",
+            "group": "plant"
+          },
+          {
+            "text": "Large permanent vacuole",
+            "group": "plant"
+          },
+          {
+            "text": "Nucleus",
+            "group": "both"
+          },
+          {
+            "text": "Cell membrane",
+            "group": "both"
+          },
+          {
+            "text": "Cytoplasm",
+            "group": "both"
+          },
+          {
+            "text": "Mitochondria",
+            "group": "both"
+          }
+        ]
+      },
+      "explain": "Plant cells have the whole animal-cell toolkit (nucleus, cytoplasm, cell membrane, mitochondria) **plus** three extras: a cell wall, chloroplasts and a large permanent vacuole."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Wall, kitchen, water tank",
+      "body": "Picture a plant cell as a house with three extras: a strong **wall** around it (the cell wall), its own **kitchen** that cooks food from sunlight (chloroplasts), and a big **water tank** that keeps it firm (the vacuole). Animal cells have none of the three."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A quick way to tell the two apart under a microscope: a boxy, regular shape with a green tint is almost certainly a plant cell. Animal cells tend to have rounder, more irregular outlines because they have no rigid wall to hold their shape."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/cells-organisation/elodea-leaf-cells.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A round microscope view of a pondweed leaf: long, boxy cells lined up in neat diagonal rows, each one speckled with many small green dots.",
+        "caption": "Leaf cells of the pondweed Elodea under a school microscope. Each boxy cell is packed with small green chloroplasts.",
+        "credit": {
+          "title": "File:Cloroplasti Elodea.jpg",
+          "author": "Cimice50",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloroplasti_Elodea.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the pondweed cells have straight, boxy outlines, unlike the floppy cheek cells. Which part gives them that fixed shape?",
+      "options": [
+        "The chloroplasts",
+        "The nucleus",
+        "The cell wall",
+        "The cell membrane"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The chloroplasts are the small green dots that make food; they don't hold the cell's shape.",
+        "The nucleus controls the cell, but it doesn't hold the outline in shape.",
+        null,
+        "Cheek cells have a membrane too, and they are floppy. The membrane is thin; something tougher holds a plant cell's shape."
+      ],
+      "explain": "The tough **cell wall**, made of cellulose, gives a plant cell its fixed, boxy shape. Animal cells have no wall, so their outlines are rounder and more irregular."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "HjC-eMiMDfo",
+        "duration": 236,
+        "title": "Comparing animal and plant cells | Cells and organisms | Middle school biology | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "HjC-eMiMDfo",
+          "title": "Comparing animal and plant cells | Cells and organisms | Middle school biology | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "which parts plant and animal cells share, which parts only plant cells have, and what the cell wall does for a plant."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, plant cells have something outside the cell membrane that animal cells don't. What job does it do for the plant?",
+      "options": [
+        "It makes food using light",
+        "It releases energy from food",
+        "It controls what enters and leaves",
+        "It gives the cell a fixed shape and support"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Making food from light is the chloroplasts' job, and they are inside the cell.",
+        "Releasing energy is the mitochondria's job, and animal cells have them too.",
+        "That is the cell membrane's job, and both kinds of cell have a membrane.",
+        null
+      ],
+      "explain": "The **cell wall** sits outside the membrane. It gives the cell a fixed shape and stops it bursting, which helps a plant stand upright without a skeleton."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A student looks at an unknown cell and records three observations: a *regular, boxy shape*, some *green colour in small round structures*, and a *thick outer boundary*. Which type of cell is it? Let us reason from the evidence rather than guess."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Clue 1: some green colour in small round structures. What's the next step?",
+      "options": [
+        "Decide they must be nuclei, because every cell has a nucleus",
+        "Match them to chloroplasts, which only plant cells have",
+        "Ignore the colour, because it tells us nothing"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A cell has one nucleus, and it isn't green. Many small green structures point to something else.",
+        null,
+        "Green is a strong clue: it comes from chlorophyll. Match it to the structure that has it."
+      ],
+      "reveal": "*Step 1:* the green round structures are **chloroplasts**, and only plant cells have these.",
+      "explain": "Match each observation to the structure that explains it. Small, round and green means **chloroplasts**, found only in plant cells."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Clue 2: a thick outer boundary. What's the next step?",
+      "options": [
+        "Call it a thick cell membrane, so it's an animal cell",
+        "Call it the vacuole",
+        "Match it to a cell wall, found only in plant cells"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A membrane is thin. A thick boundary around the outside is something tougher.",
+        "The vacuole is inside the cell, filled with sap, not around the outside.",
+        null
+      ],
+      "reveal": "*Step 2:* the thick outer boundary is a **cell wall**, again found only in plant cells.",
+      "explain": "A thick boundary around the outside is a **cell wall**, the second clue pointing to a plant cell."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Step 3:* the boxy, regular shape is exactly what a cell wall produces. Three clues, all pointing the same way — this is a **plant cell**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The method matters more than the answer. You match each observation to the structure that explains it, then let the evidence decide. Had the cell been round, with no wall and no chloroplasts, the very same reasoning would have pointed to an animal cell instead."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A new mystery cell is round with an uneven outline. It has a nucleus and a thin membrane, but no wall and no green structures. What is it most likely to be?",
+      "options": [
+        "An animal cell",
+        "A plant cell",
+        "Impossible to tell",
+        "A plant cell that has lost its chloroplasts"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A plant cell would have a wall around it and a boxy shape. This cell has neither.",
+        "The clues are enough: no wall, no chloroplasts and a round outline all point the same way.",
+        "Even without chloroplasts, a plant cell would still have its cell wall and a boxy shape."
+      ],
+      "explain": "Reason from the evidence: no cell wall, no chloroplasts and a rounded, irregular outline all point to an **animal cell**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Plant cells make their own food in their chloroplasts. Do they also need mitochondria?",
+      "options": [
+        "No, the chloroplasts do that job for them",
+        "Yes, they still need to release energy from the food"
+      ],
+      "answer": 1,
+      "reveal": "Yes. Plant cells contain mitochondria and respire, just like animal cells, to release the energy stored in their food.",
+      "explain": "Making food (photosynthesis) and releasing energy from food (respiration) are two different jobs, so a plant cell needs both chloroplasts and mitochondria."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Here is a trap that catches many students. Because plant cells make their own food using chloroplasts, it is tempting to conclude they have no need for mitochondria. This is wrong: **plant cells contain mitochondria too**, and they respire just like animal cells to release the energy stored in that food."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Make it, then use it",
+      "body": "Chloroplasts **make** food from light (photosynthesis). Mitochondria **release** the energy stored in food (respiration). A plant cell does both jobs; an animal cell does only the second. Never let one stand in for the other."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A second common slip is imagining that every cell looks like the same tidy diagram. In reality, cells are **specialised** for their jobs: a nerve cell is long and thin to carry signals, a red blood cell is packed with haemoglobin and has even lost its nucleus to carry more oxygen, and a root hair cell has a long extension to absorb water. Whenever you meet an unfamiliar cell, ask yourself: *what job does this shape help it do?*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A single nerve cell running from the bottom of your back down to your toe can be about a metre long. How does that long, thin shape help it do its job?",
+      "options": [
+        "It holds more haemoglobin for oxygen",
+        "It soaks up water from the soil",
+        "It makes food from light",
+        "It carries signals a long way through the body"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That's the red blood cell's trick, and it does it by losing its nucleus, not by being long.",
+        "That's the root hair cell's job, in plants.",
+        "Making food from light needs chloroplasts, which animal cells never have.",
+        null
+      ],
+      "explain": "A nerve cell is **specialised** to carry signals, so a long, thin shape lets one cell carry a message all the way from your back to your toe. Always ask: *what job does this shape help it do?*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "A single cell can do a lot, but a whole plant or animal needs its cells to specialise and team up. This teamwork is organised into neat levels. Similar cells that do the same job group together into a **tissue** — for example, muscle tissue is made of many muscle cells that contract together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Different tissues then combine to form an **organ**, a structure that carries out a particular function. Your stomach is an organ built from muscle tissue, lining tissue and more, all working together to digest food. Organs that cooperate on a bigger task form an **organ system**, such as the digestive system, and all the systems together make up the whole **organism**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "The order runs: **cell to tissue to organ to organ system to organism**. The same pattern appears in plants, where leaf cells build leaf tissue, which builds a leaf. Recognising which level you are looking at is a skill you will use again and again in biology."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Put these in order, from smallest to largest.",
+      "items": [
+        "One muscle cell",
+        "Muscle tissue",
+        "The stomach",
+        "The digestive system",
+        "A whole person"
+      ],
+      "explain": "Cell to tissue to organ to organ system to organism: one **muscle cell**, then **muscle tissue**, then the **stomach** (an organ), then the **digestive system** (an organ system), then the whole **person**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Which level is it?",
+      "instructions": "Sort each one: is it a single cell, a tissue (many similar cells together) or an organ (different tissues working together)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "cell",
+            "label": "Cell"
+          },
+          {
+            "id": "tissue",
+            "label": "Tissue"
+          },
+          {
+            "id": "organ",
+            "label": "Organ"
+          }
+        ],
+        "items": [
+          {
+            "text": "A red blood cell",
+            "group": "cell"
+          },
+          {
+            "text": "A root hair cell",
+            "group": "cell"
+          },
+          {
+            "text": "A band of muscle cells that contract together",
+            "group": "tissue"
+          },
+          {
+            "text": "A layer of similar cells covering a leaf",
+            "group": "tissue"
+          },
+          {
+            "text": "The stomach",
+            "group": "organ"
+          },
+          {
+            "text": "A mango leaf",
+            "group": "organ"
+          }
+        ]
+      },
+      "explain": "A red blood cell and a root hair cell are single **cells**. A band of muscle cells and a layer of leaf cells are groups of similar cells doing the same job: **tissues**. The stomach and a leaf are built from several tissues working together: **organs**."
+    }
+  ]
+}

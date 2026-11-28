@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Sleep is when the body does most of its **repair and growth**. During deep sleep the body releases growth hormone that rebuilds muscle, and the brain consolidates the skills practised that day."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Aditya spends an evening practising a new cover drive. The next morning, after a good night's sleep, the shot feels smoother. Why?",
+      "options": [
+        "His bat was lighter in the morning",
+        "His brain consolidated the skill while he slept",
+        "Skills only improve if you practise first thing in the morning",
+        "Sleep made him forget his old, bad habits completely"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The bat hasn't changed. Something happened inside Aditya overnight.",
+        null,
+        "He practised in the evening, and the shot still improved. The work was done overnight.",
+        "Sleep doesn't wipe out old habits. It strengthens what you practised that day."
+      ],
+      "explain": "During sleep the brain **consolidates** the skills practised that day, locking them in. Deep sleep also releases growth hormone that rebuilds the muscles he worked."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Too little sleep slows recovery, worsens mood, and dulls **reaction time** and concentration — dangerous in fast sports. Teenagers need roughly **8–10 hours** a night, more than adults, because they are still growing."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A 14-year-old needs less sleep than her parents, because younger people have more energy.",
+      "answer": false,
+      "why": "Teenagers need roughly 8–10 hours a night, more than adults, because they are still growing.",
+      "explain": "A growing body has more repair and growth to do, so teenagers need **more** sleep than adults, not less."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Your sleep in a week",
+      "instructions": "Drag the slider to choose how many hours you sleep each night, and compare your week with a week of 9 hours a night.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Hours of sleep a night",
+          "min": 4,
+          "max": 10,
+          "start": 6
+        },
+        "bars": [
+          {
+            "label": "Your week",
+            "per": 7
+          },
+          {
+            "label": "9 hours a night",
+            "per": 0,
+            "plus": 63
+          }
+        ],
+        "unit": "hours",
+        "readout": "Sleeping {x} hours a night gives **{0} hours** a week. Nine hours a night would give **{1} hours**."
+      },
+      "challenge": {
+        "scenario": "In the week before a district football tournament, the coach asks every player to sleep the same number of hours each night. One player's sleep diary adds up to 56 hours for the week.",
+        "target": {
+          "x": 8
+        },
+        "ask": {
+          "prompt": "Use the slider to match 56 hours a week. How many hours did the player sleep each night?",
+          "answer": 8,
+          "unit": "hours",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the slider and watch the Your week bar. Stop when it shows 56 hours.",
+          "A week has 7 nights, so the hours each night are 56 ÷ 7."
+        ],
+        "explain": "56 ÷ 7 = **8 hours** a night. That sits inside the 8–10 hours teenagers need, and one more hour a night would reach the 63-hour week on the other bar.",
+        "hi": {
+          "scenario": "ज़िला फ़ुटबॉल टूर्नामेंट से पहले वाले हफ़्ते में कोच हर खिलाड़ी से हर रात बराबर घंटे सोने को कहते हैं। एक खिलाड़ी की नींद की डायरी में पूरे हफ़्ते का जोड़ 56 घंटे आता है।",
+          "prompt": "स्लाइडर से हफ़्ते के 56 घंटे मिलाइए। खिलाड़ी हर रात कितने घंटे सोया?",
+          "unit": "घंटे",
+          "hints": [
+            "स्लाइडर खींचिए और Your week वाली पट्टी देखिए। जब वह 56 घंटे दिखाए, तब रुकिए।",
+            "हफ़्ते में 7 रातें होती हैं, तो हर रात के घंटे = 56 ÷ 7।"
+          ],
+          "explain": "56 ÷ 7 = **8 घंटे** हर रात। यह किशोरों के लिए ज़रूरी 8–10 घंटों के भीतर है, और हर रात एक घंटा और सोने से दूसरी पट्टी वाला 63 घंटे का हफ़्ता बन जाएगा।"
+        }
+      },
+      "question": {
+        "prompt": "A goalkeeper sleeps 6 hours every night instead of 9. How many hours of sleep does the goalkeeper miss in one week?",
+        "options": [
+          "3 hours",
+          "21 hours",
+          "42 hours",
+          "15 hours"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "3 hours is what the goalkeeper misses in one night. A week has 7 nights.",
+          null,
+          "42 hours is how much the goalkeeper does sleep (6 × 7). The question asks how much is missed.",
+          "Check the multiplication: 3 hours are missed on each of 7 nights."
+        ],
+        "explain": "The goalkeeper misses 9 − 6 = 3 hours a night, and 3 × 7 = **21 hours** a week: almost a whole day and night of lost repair, growth and skill-building."
+      }
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "dqONk48l5vY",
+        "title": "What would happen if you didn’t sleep? - Claudia Aguirre",
+        "channel": "TED-Ed",
+        "duration": 275,
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "dqONk48l5vY",
+          "title": "What would happen if you didn’t sleep? - Claudia Aguirre",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what happens to the brain and body when people go without sleep, and how many teenagers are not getting enough."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows what goes wrong when we skip sleep. Which effect makes too little sleep especially dangerous in fast sports like hockey or kabaddi?",
+      "options": [
+        "Slower reaction time and poorer concentration",
+        "Muscles growing too quickly",
+        "Feeling too calm to play",
+        "Getting taller overnight"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It is the other way round: too little sleep slows the repair and growth of muscle.",
+        "Lack of sleep usually makes mood worse, not calmer. Think about how quickly a tired player can react.",
+        "Growth happens during sleep, so missing sleep does not help a body grow."
+      ],
+      "explain": "Too little sleep dulls **reaction time** and **concentration**. In a fast game, being a split second slow to react to a stick, a ball or a raider can cause a collision or an injury."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Sleep is part of training",
+      "body": "Training breaks the muscles down a little; **sleep builds them back stronger**. Think of the night as the second half of every training session. Skip it and you have done only half the work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "For a minor soft-tissue injury such as a sprained ankle, the first-aid routine is **RICE**: **R**est (stop and protect it), **I**ce (a cold pack wrapped in cloth to reduce swelling and pain), **C**ompression (a gentle bandage to limit swelling), and **E**levation (raise the injured part above heart level)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/sleep-recovery-injury/ankle-wrap.png",
+        "width": 960,
+        "height": 720,
+        "alt": "A line drawing of a bare foot with a stretchy bandage wrapped neatly around the ankle and heel, leaving the toes uncovered.",
+        "caption": "A sprained ankle wrapped in a stretchy bandage. It should feel snug, never tight.",
+        "credit": {
+          "title": "File:Ankle-wrap.png",
+          "author": "Baedr-9439",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ankle-wrap.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the wrapped ankle. Which step of RICE does it show, and what is it for?",
+      "options": [
+        "Rest: it stops the ankle from moving at all",
+        "Ice: the bandage keeps the ankle cold",
+        "Elevation: the bandage lifts the ankle up",
+        "Compression: a gentle bandage that limits swelling"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Rest means stopping the activity. A bandage does something different: it presses gently on the injury.",
+        "Ice is a cold pack wrapped in cloth. This bandage is not cold.",
+        "Elevation means raising the injured part above heart level. A bandage doesn't lift anything.",
+        null
+      ],
+      "explain": "Wrapping is **Compression**: a gentle bandage that limits swelling. The toes are left free so you can check the bandage isn't too tight."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Fresh sprain: do or don't?",
+      "instructions": "A friend has just sprained an ankle. Tap each action into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "do",
+            "label": "Do"
+          },
+          {
+            "id": "dont",
+            "label": "Don't"
+          }
+        ],
+        "items": [
+          {
+            "text": "Stop playing and protect the ankle",
+            "group": "do"
+          },
+          {
+            "text": "Hold ice straight on bare skin",
+            "group": "dont"
+          },
+          {
+            "text": "Put a cold pack wrapped in a cloth on it",
+            "group": "do"
+          },
+          {
+            "text": "Put a hot water bottle on it",
+            "group": "dont"
+          },
+          {
+            "text": "Wrap it in a gentle, snug bandage",
+            "group": "do"
+          },
+          {
+            "text": "Run around to 'loosen it up'",
+            "group": "dont"
+          },
+          {
+            "text": "Rest it on cushions, raised above heart level",
+            "group": "do"
+          },
+          {
+            "text": "Let the foot hang down off a chair",
+            "group": "dont"
+          }
+        ]
+      },
+      "explain": "The four 'do' actions are **R**est, **I**ce wrapped in cloth, gentle **C**ompression and **E**levation. Bare ice can hurt the skin, heat and running make a fresh sprain worse, and a foot hanging down lets swelling collect."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Cold, never hot, on a fresh injury",
+      "body": "A fresh sprain needs **cold** to keep swelling down, so skip the hot water bottle. And always put a cloth between the ice and the skin: ice straight on bare skin can hurt it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "RICE reduces swelling and speeds early recovery. A serious or very painful injury always needs proper medical help."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Raj has a sprained ankle and is lying on the sofa. Where should his ankle be?",
+      "options": [
+        "Hanging off the edge of the sofa, below his body",
+        "Resting on a pile of cushions, higher than his heart",
+        "Flat on the floor",
+        "Tucked underneath him to keep it warm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Hanging down makes fluid collect in the ankle, so the swelling gets worse.",
+        null,
+        "Flat on the floor is lower than his heart. Elevation means raising it higher than the heart.",
+        "Sitting on it squashes the injury, and warmth is not what a fresh sprain needs."
+      ],
+      "explain": "**Elevation** means raising the injured part **above heart level**, so swelling can drain away. Cushions under the ankle while he lies down do that."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "An **acute injury** happens suddenly — a twisted ankle, a pulled muscle, a fracture from a fall. You usually know the exact moment it occurred."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "An **overuse injury** builds up gradually from repeating the same movement too much without enough rest — shin splints in a runner, or a sore tennis elbow. These are often caused by ignoring rest or increasing training too quickly."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "One moment or over time?",
+      "body": "Ask: *can you name the exact moment it happened?* If yes, it's **acute** (one moment). If it crept up over days or weeks, it's **overuse** (*over* time)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Acute or overuse?",
+      "instructions": "Tap each injury into the right group: did it happen in one moment, or build up over time?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "acute",
+            "label": "Acute"
+          },
+          {
+            "id": "overuse",
+            "label": "Overuse"
+          }
+        ],
+        "items": [
+          {
+            "text": "Twisting an ankle landing from a basketball jump",
+            "group": "acute"
+          },
+          {
+            "text": "A sore shoulder after bowling every day for weeks",
+            "group": "overuse"
+          },
+          {
+            "text": "A finger jammed by a cricket ball",
+            "group": "acute"
+          },
+          {
+            "text": "Knee pain that slowly grew over a month of daily long runs",
+            "group": "overuse"
+          },
+          {
+            "text": "A wrist broken in a fall off a cycle",
+            "group": "acute"
+          },
+          {
+            "text": "An aching elbow after hours of extra badminton smashes each week",
+            "group": "overuse"
+          },
+          {
+            "text": "A hamstring pulled in a sprint",
+            "group": "acute"
+          }
+        ]
+      },
+      "explain": "Jumps, falls, a ball hitting a finger and a pulled muscle all happen in **one moment**: acute. Pain that grows from repeating the same movement for weeks, like bowling, running or smashing, is **overuse**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Isha wants to run her first 10 km race next month. Which plan gives her the lowest risk of an overuse injury?",
+      "options": [
+        "Run 10 km every single day from tomorrow",
+        "Ignore any aches and keep going",
+        "Add a little distance each week and keep rest days",
+        "Train only on the day before the race"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Jumping straight to 10 km a day, with no rest, is exactly how overuse injuries like shin splints start.",
+        "Ignoring rest and warning signs is a common cause of overuse injuries.",
+        null,
+        "One huge session on a body that isn't ready is risky, and it won't prepare her for the race."
+      ],
+      "explain": "Overuse injuries often come from **ignoring rest** or **increasing training too quickly**. Building up gradually, with rest days, lets the body repair between runs."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Arjun bounces up and down to touch his toes, trying to reach further each time. Is bouncing into a stretch a good idea?",
+      "options": [
+        "Yes: bouncing helps you reach further, faster",
+        "No: bouncing into a stretch can tear muscle",
+        "It doesn't matter how you stretch"
+      ],
+      "answer": 1,
+      "reveal": "Bouncing jerks the muscle past where it is ready to go, which can tear it. A safe stretch is held gently and steadily.",
+      "explain": "How you stretch matters as much as whether you stretch. The next card explains the safe way."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Stretching helps flexibility, but only when done well. **Warm up first** — never force a deep stretch into cold muscles, which strain easily. Hold a **static stretch** gently and steadily; avoid **bouncing** into a stretch, which can tear muscle."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/sleep-recovery-injury/static-stretch.jpg",
+        "width": 960,
+        "height": 641,
+        "alt": "A woman in a grey hoodie stands in a park with one heel resting on a low log, leaning forward over her straight leg and holding her toes to stretch the back of her thigh.",
+        "caption": "A hamstring stretch, held still and steady with the heel resting on a low log.",
+        "credit": {
+          "title": "File:Woman stretching her hamstrings and glutes on a log in nature.jpg",
+          "author": "Shixart1985",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_stretching_her_hamstrings_and_glutes_on_a_log_in_nature.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: she is holding a deep hamstring stretch still. What should she have done BEFORE it to keep it safe?",
+      "options": [
+        "Warmed up with some gentle jogging",
+        "Sat still for ten minutes so her legs were fresh",
+        "Bounced a few times to loosen up",
+        "Nothing: a stretch is always safe"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Sitting still leaves the muscles cold, and cold muscles strain easily.",
+        "Bouncing into a stretch can tear muscle, warm or not.",
+        "A deep stretch on cold muscles can strain them. Stretching is only safe when done well."
+      ],
+      "explain": "**Warm up first**: a few minutes of gentle jogging warms the muscles so they stretch instead of straining. Then hold the stretch still and steady, as she is doing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "And never stretch into sharp pain. A stretch should feel like mild tension, not agony — pain is the body's signal to stop."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "If a stretch gives you a sharp pain, push a little further: it means the stretch is working.",
+      "answer": false,
+      "why": "A stretch should feel like mild tension. Sharp pain is the body's signal to stop.",
+      "explain": "Ease off as soon as a stretch hurts. **Mild tension** is the right feeling; sharp pain means you are close to injuring the muscle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "A player rolls their ankle in training. The old idea of 'run it off' is wrong and can make things worse. Instead: stop, sit them down, apply **RICE**, and watch how the injury responds."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "During a school kho-kho match, Tanvi rolls her ankle. Put the first response in order, first to last.",
+      "items": [
+        "Stop the game for her",
+        "Sit her down",
+        "Apply rest, ice, compression and elevation",
+        "Watch how the ankle responds"
+      ],
+      "explain": "Stop, sit her down, apply **RICE**, then watch how the injury responds. 'Running it off' is the old idea, and it can make the sprain worse."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "If it is very swollen, misshapen or too painful to bear weight, it needs medical assessment. Acting calmly and correctly in the first minutes protects the athlete's recovery."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Twenty minutes after RICE, which sign means Tanvi's ankle needs to be seen by a doctor?",
+      "options": [
+        "It aches a little, but she can walk on it",
+        "The swelling is going down",
+        "It feels a bit stiff",
+        "It looks a strange shape and she can't stand on it"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A small ache with walking possible is what a minor sprain often feels like. Keep watching it.",
+        "Swelling going down is a good sign that RICE is working.",
+        "Some stiffness is normal after a minor sprain.",
+        null
+      ],
+      "explain": "An ankle that is **very swollen**, **misshapen** or **too painful to bear weight** needs medical assessment. It could be a fracture or a bad tear, which RICE alone can't fix."
+    }
+  ]
+}

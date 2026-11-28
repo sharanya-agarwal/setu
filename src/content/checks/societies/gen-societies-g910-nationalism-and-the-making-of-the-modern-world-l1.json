@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "On the morning of **14 July 1789** a crowd stormed the Bastille prison in Paris. Within weeks, a society organised around *birth* was being rebuilt around *citizenship*. To explain that, you need four strands of causation — and board examiners expect all four."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l1/storming-the-bastille.jpg",
+        "width": 500,
+        "height": 380,
+        "alt": "A watercolour of a huge stone fortress with round towers, wrapped in grey and black smoke. In front, a crowd with muskets, a cannon and carts surges towards the gate.",
+        "caption": "The storming of the Bastille, Paris, 14 July 1789, painted by Jean-Pierre Houël, who lived through it.",
+        "credit": {
+          "title": "File:Prise de la Bastille.jpg",
+          "author": "Jean-Pierre Houël",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg"
+        }
+      },
+      "say": "This is the Bastille, the royal prison in Paris, on the day the crowd stormed it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of the Bastille being stormed. After 1789, society was rebuilt around *citizenship* instead of *birth*. Which change fits that idea best?",
+      "options": [
+        "A duke's son keeps his family's right not to pay taxes",
+        "A shopkeeper's son and a duke's son face the same law and the same taxes",
+        "The king chooses which families count as noble",
+        "Only people born in Paris can become citizens"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the old way: privilege that comes with birth. The Revolution attacked exactly this.",
+        null,
+        "That still sorts people by family. Citizenship treats every member of the nation as equal.",
+        "Where you are born in France does not decide citizenship here. The point is equal rights for all citizens."
+      ],
+      "explain": "Under the Old Regime your **birth** decided your rights. **Citizenship** means everyone in the nation has the same rights and faces the same law."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Social**: French society under the *Old Regime* was divided into three **estates**. The First Estate (clergy) and Second Estate (nobility) together were a tiny fraction of a population of about **28 million**, yet enjoyed *feudal privileges* — above all, exemption from the direct tax called the **taille**. The Third Estate — peasants (about 90% of the population), artisans, servants, and also wealthy merchants, lawyers and officials — paid for the state."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l1/three-estates-cartoon.jpg",
+        "width": 500,
+        "height": 609,
+        "alt": "A coloured cartoon from 1789. A bent old peasant leaning on a hoe carries two men on his back: a priest in grey and a nobleman in a red coat, plumed hat and sword. Rabbits and birds eat the crops at his feet.",
+        "caption": "A French cartoon of 1789: the Third Estate (a peasant) carries the clergy and the nobility on its back.",
+        "credit": {
+          "title": "File:A faut esperer q'eu se jeu la Finira bentot sic, G.23829.jpg",
+          "author": "Anonyme, graveur",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_faut_esperer_q'eu_se_jeu_la_Finira_bentot_sic%2C_G.23829.jpg"
+        }
+      },
+      "say": "Look closely at who is doing the carrying, and who is riding."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the cartoon: a peasant carries a priest and a nobleman. Which fact from the Old Regime is the artist attacking?",
+      "options": [
+        "Priests and nobles had to do farm work",
+        "Peasants were the smallest group in France",
+        "Clergy and nobles were exempt from the taille, so the Third Estate paid for the state",
+        "The king paid the peasants' taxes for them"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "In the cartoon the priest and the noble are riding, not working.",
+        "The opposite: peasants were about 90% of the population.",
+        null,
+        "The king is not in the picture, and he did not pay anyone's taxes. The weight on the peasant is the privileged estates."
+      ],
+      "explain": "The first two estates were a tiny fraction of about 28 million people, yet were **exempt from the taille**. The Third Estate carried the whole cost of the state, just as the peasant carries the two riders."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which estate?",
+      "instructions": "Tap each person into the estate they belonged to under the Old Regime.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "first",
+            "label": "First Estate (clergy)"
+          },
+          {
+            "id": "second",
+            "label": "Second Estate (nobility)"
+          },
+          {
+            "id": "third",
+            "label": "Third Estate (everyone else)"
+          }
+        ],
+        "items": [
+          {
+            "text": "A bishop",
+            "group": "first"
+          },
+          {
+            "text": "A village priest",
+            "group": "first"
+          },
+          {
+            "text": "A duke",
+            "group": "second"
+          },
+          {
+            "text": "A countess",
+            "group": "second"
+          },
+          {
+            "text": "A peasant farmer",
+            "group": "third"
+          },
+          {
+            "text": "A rich merchant",
+            "group": "third"
+          },
+          {
+            "text": "A lawyer",
+            "group": "third"
+          },
+          {
+            "text": "A carpenter",
+            "group": "third"
+          }
+        ]
+      },
+      "explain": "The clergy made the First Estate and the nobility the Second. **Everyone else** was Third Estate, including wealthy merchants and lawyers. Being rich did not make you privileged: being born noble did."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Economic**: Louis XVI inherited an empty treasury in 1774. Wars, the upkeep of Versailles, and above all French aid to the American War of Independence pushed the debt past 2 billion **livres**. Meanwhile population growth outran grain production, so bread prices rose faster than wages — a **subsistence crisis**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a town, the price of bread goes up by 30% in a year, but wages go up by only 10%. What is this situation called?",
+      "options": [
+        "A tax revolt",
+        "A subsistence crisis",
+        "A customs union",
+        "A separation of powers"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nobody is refusing taxes here. The problem is that food costs more than people can earn.",
+        null,
+        "A customs union removes tariffs between states. This is about food prices and wages.",
+        "Separation of powers is Montesquieu's idea about government, not about prices."
+      ],
+      "explain": "When the price of the basic means of living (here, bread) rises faster than wages, it is a **subsistence crisis**. That is exactly what hit France in the 1780s."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Intellectual**: Philosophers gave people a vocabulary for their anger. **Locke** attacked the divine right of kings, **Rousseau** proposed a social contract between people and government, and **Montesquieu** argued for a *separation of powers* between legislature, executive and judiciary."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A pamphlet in 1788 says: *the people who make the laws, the people who carry them out and the judges must never be the same people.* Whose idea is this?",
+      "options": [
+        "Locke",
+        "Rousseau",
+        "Montesquieu",
+        "Louis XVI"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Locke attacked the divine right of kings. Splitting the law-makers from the judges is a different idea.",
+        "Rousseau proposed a social contract between the people and the government.",
+        null,
+        "The king held all these powers himself, so he would not argue for splitting them."
+      ],
+      "explain": "Keeping the legislature, executive and judiciary apart is **Montesquieu's** *separation of powers*. India's Constitution uses the same idea today."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Political trigger**: To raise new taxes Louis XVI summoned the **Estates General** in May 1789 — a body that had not met since 1614. When voting was to be held by estate (one vote each, guaranteeing 2–1 defeat), Third Estate deputies walked out, called themselves the **National Assembly**, and swore the Tennis Court Oath to write a constitution."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Why did voting *by estate* at the Estates General guarantee that the Third Estate would lose?",
+      "options": [
+        "The Third Estate had no deputies at all",
+        "Each estate had one vote, so the clergy and nobles could always outvote it 2 to 1",
+        "Only the king was allowed to vote",
+        "The Third Estate's deputies could not read the proposals"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It did have deputies: they are the ones who walked out and formed the National Assembly.",
+        null,
+        "The estates did vote; the problem was how the votes were counted.",
+        "Many Third Estate deputies were lawyers and officials. The problem was the voting rule, not reading."
+      ],
+      "explain": "One vote per estate meant clergy + nobles = 2 votes against the Third Estate's 1, even though the Third Estate was about 90% of the people. So its deputies walked out and became the **National Assembly**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Four strands: S-E-I-P",
+      "body": "Causes of the Revolution come in four strands: **S**ocial (privilege by birth), **E**conomic (debt and dear bread), **I**ntellectual (Locke, Rousseau, Montesquieu), **P**olitical trigger (the Estates General). Say *\"Some Eat In Paris\"* and check your answer has all four."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "What followed compressed centuries into a decade. The August 1789 decrees abolished feudal dues and the clergy's **tithe**. The **Declaration of the Rights of Man and of the Citizen** proclaimed liberty, equality before the law and freedom of speech as *natural and inalienable* rights."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l1/declaration-of-rights.jpg",
+        "width": 500,
+        "height": 634,
+        "alt": "A painting of the Declaration of the Rights of Man written on two stone tablets. Above them, a seated woman on the left holds a broken chain and a winged figure on the right points to an eye inside a triangle. A red cap sits on top of a bundle of rods between the tablets.",
+        "caption": "The Declaration of the Rights of Man and of the Citizen (1789), painted like a set of stone tablets.",
+        "credit": {
+          "title": "File:Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+        }
+      },
+      "say": "The painter wrote the Declaration on stone tablets, as if its rights were laws that could never be broken."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the painter shows the Declaration carved in stone. Which of its ideas does that fit best?",
+      "options": [
+        "Rights are a gift the king can take back",
+        "Rights are natural and inalienable: no one can take them away",
+        "Rights belong only to the First and Second Estates",
+        "Rights change every year with the harvest"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the old idea the Declaration rejected. Its rights do not depend on a king's favour.",
+        null,
+        "The Declaration was about equality before the law, the opposite of privilege for two estates.",
+        "Stone is chosen because it lasts. The Declaration said these rights are permanent."
+      ],
+      "explain": "The Declaration called liberty, equality before the law and freedom of speech **natural and inalienable** rights: everyone has them, and no ruler can take them away. Stone tablets say *permanent*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 6,
+      "body": "The Constitution of 1791 made France a constitutional monarchy. In September 1792 the newly elected **Convention** abolished the monarchy; Louis XVI was executed on 21 January 1793. Under **Robespierre** and the **Jacobins** came the Reign of Terror (1793–94), then the Directory, then, in 1799, a young general named Napoleon Bonaparte."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put these events of the Revolution's decade in order, earliest first.",
+      "items": [
+        "The Constitution makes France a constitutional monarchy",
+        "The Convention abolishes the monarchy",
+        "Louis XVI is executed",
+        "The Reign of Terror under Robespierre",
+        "Napoleon Bonaparte takes power"
+      ],
+      "explain": "1791 constitution → September 1792 the Convention abolishes the monarchy → 21 January 1793 Louis XVI executed → the Terror, 1793–94 → the Directory → **1799** Napoleon."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 7,
+      "body": "Hold on to the key idea: the Revolution invented the **nation** as a community of equal citizens holding **sovereignty**, replacing the idea of a kingdom as the private property of a monarch."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "lTTvKwCylFY",
+        "title": "The French Revolution: Crash Course World History #29",
+        "channel": "CrashCourse",
+        "duration": 714,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "lTTvKwCylFY",
+          "title": "The French Revolution: Crash Course World History #29",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "the three estates, the Tennis Court Oath, the storming of the Bastille, the Declaration of the Rights of Man, and how the Revolution ended with Napoleon."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and the lesson both say the Revolution changed who held power. Under the new idea of the **nation**, who holds sovereignty?",
+      "options": [
+        "The king, who owns the kingdom",
+        "The Church, which crowns the king",
+        "The community of equal citizens",
+        "The nobles, because of their birth"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the old idea: the kingdom as the monarch's private property. The Revolution replaced it.",
+        "The Revolution took privileges away from the Church, such as the tithe.",
+        null,
+        "Privilege by birth is exactly what the Revolution abolished."
+      ],
+      "explain": "The Revolution invented the **nation** as a community of equal citizens holding **sovereignty**: power comes from the people, not from a king who owns the country."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Question:** *\"Explain any three causes of the French Revolution.\" (5 marks, CBSE-style)*\n\nWeak answers list facts. Strong answers use the **PEEL** move: **P**oint, **E**vidence, **E**xplain, **L**ink."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In a PEEL paragraph, which part is this sentence? *\"In 1789 a Parisian labourer spent about half his daily wage on bread.\"*",
+      "options": [
+        "Point",
+        "Evidence",
+        "Explain",
+        "Link"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A Point is a general claim, like *economic hardship caused anger*. This sentence is a specific fact.",
+        null,
+        "Explain says *why* a fact matters. This sentence just states the fact.",
+        "Link ties the paragraph back to the question. This sentence is a specific fact with a number in it."
+      ],
+      "explain": "A specific fact with a number is **Evidence**. The Point is the claim it supports; the Explain says why it mattered."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Model paragraph 1 — social inequality:*\n\"French society was divided into three estates in which privilege depended on birth. **(P)** The first two estates, though a small minority of the 28 million people, were exempt from the **taille**, while peasants — about 90% of the population — paid the taille, the **tithe** to the Church, and feudal dues to their lord. **(E)**"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The model paragraph has its Point (privilege by birth) and its Evidence (who paid the taille, the tithe and feudal dues). What's the next move?",
+      "options": [
+        "Add a second list of taxes",
+        "Explain why this mattered: the people who made the wealth had no power, so a crisis felt like injustice",
+        "Start a new cause straight away"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "More facts make a longer list, not a better answer. The marks come from explaining.",
+        null,
+        "Moving on now leaves the fact without its mechanism. Explain first, then link."
+      ],
+      "reveal": "This meant the group that produced the wealth had no share in political power, so any economic shock was experienced as *injustice* rather than misfortune. **(E-explain)** Resentment of privilege therefore turned an economic crisis into a political demand for equality. **(L)**\"",
+      "explain": "After Evidence comes **Explain**: why the fact made people act. Then the **Link** ties it back to the question: resentment turned an economic crisis into a political demand."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Model paragraph 2 — financial crisis:* debt over 2 billion livres from wars including the American War of Independence → the king must either tax the privileged or tax the Third Estate again → summoning the Estates General in 1789 opened the door to constitutional demands."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "*Model paragraph 3 — Enlightenment ideas:* Rousseau's *Social Contract* and Montesquieu's *Spirit of the Laws* circulated in salons and cheap pamphlets → educated members of the Third Estate had a *language* of rights → grievances became a programme."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Marking insight:** the third sentence of each paragraph (the *Explain*) is where marks are won. Notice each paragraph converts a fact into a mechanism: privilege → resentment; debt → summoning the Estates General; ideas → a programme. IGCSE and MYP mark schemes call this moving from *description* to *analysis*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which sentence moves from *description* to *analysis*?",
+      "options": [
+        "Louis XVI summoned the Estates General in May 1789.",
+        "The debt was over 2 billion livres.",
+        "Because the king could not tax the privileged, the debt forced him to summon the Estates General, which opened the door to demands for a constitution.",
+        "Rousseau wrote *The Social Contract*."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A true fact, but it only describes what happened. It does not say why or what it led to.",
+        "A good piece of evidence, but on its own it describes. Analysis turns it into a cause and effect.",
+        null,
+        "This states a fact about a book. Analysis would say how the book changed what people did."
+      ],
+      "explain": "Analysis turns a fact into a **mechanism**: debt → summoning the Estates General → constitutional demands. Words like *because*, *so* and *which led to* are a sign you are explaining."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "The arrow test",
+      "body": "Before you write a paragraph, draw it as an arrow: **fact → what it caused**. *Privilege → resentment. Debt → Estates General. Ideas → a programme.* If you can't draw the arrow, you only have a description."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "In 1789 a Parisian labourer spent roughly **half his daily wage on bread**. When the price of a 4-pound loaf climbed from about 8 sous towards 12–14 sous after the bad harvest of 1788, families did not merely economise — they starved. On 5 October 1789 thousands of women marched the 20 km from Paris to Versailles demanding bread, and brought the royal family back to the capital."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "The price of a loaf",
+      "instructions": "Imagine a labourer earning 16 sous a day, so an 8-sous loaf is half his wage. Drag the price of the loaf up and watch what is left for everything else.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Price of a 4-pound loaf (sous)",
+          "min": 8,
+          "max": 14,
+          "start": 8
+        },
+        "bars": [
+          {
+            "label": "Spent on bread",
+            "per": 1
+          },
+          {
+            "label": "Left for rent, fuel, clothes",
+            "per": -1,
+            "plus": 16
+          }
+        ],
+        "unit": "sous",
+        "readout": "At {x} sous a loaf, bread takes {0} sous and only {1} sous are left from a 16-sous day."
+      },
+      "challenge": {
+        "scenario": "In the spring of 1789 the price of bread kept climbing. Picture a labourer on 16 sous a day who must keep at least 5 sous for rent and fuel.",
+        "target": {
+          "x": 11
+        },
+        "ask": {
+          "prompt": "Use the slider to find the highest loaf price that still leaves him 5 sous. What is that price?",
+          "answer": 11,
+          "unit": "sous",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the price of the loaf up and watch the Left for rent, fuel, clothes bar. Stop when it shows 5 sous.",
+          "What is left is 16 minus the loaf price, so the loaf can cost at most 16 − 5 sous."
+        ],
+        "explain": "Left = 16 − loaf price, so the loaf can cost at most 16 − 5 = **11 sous**. Any dearer and rent or fuel goes unpaid, and by 1789 loaves were heading towards 12–14 sous.",
+        "hi": {
+          "scenario": "1789 के वसंत में रोटी का दाम लगातार बढ़ता गया। एक मज़दूर की कल्पना कीजिए जो दिन के 16 sous कमाता है और जिसे किराए और ईंधन के लिए कम से कम 5 sous बचाने हैं।",
+          "prompt": "स्लाइडर से रोटी का वह सबसे ऊँचा दाम ढूँढिए जिस पर उसके 5 sous फिर भी बचते हैं। वह दाम क्या है?",
+          "unit": "sous",
+          "hints": [
+            "रोटी का दाम बढ़ाइए और Left for rent, fuel, clothes वाली पट्टी देखिए। जब वह 5 sous दिखाए, तब रुकिए।",
+            "बचा हुआ = 16 घटा रोटी का दाम, तो रोटी ज़्यादा से ज़्यादा 16 − 5 sous की हो सकती है।"
+          ],
+          "explain": "बचा हुआ = 16 − रोटी का दाम, तो रोटी ज़्यादा से ज़्यादा 16 − 5 = **11 sous** की हो सकती है। इससे महँगी हो तो किराया या ईंधन छूट जाता है, और 1789 तक रोटी 12–14 sous की ओर बढ़ रही थी।"
+        }
+      },
+      "question": {
+        "prompt": "Set the loaf to 14 sous. How much of the 16-sous wage is left for everything else?",
+        "options": [
+          "8 sous",
+          "2 sous",
+          "6 sous",
+          "14 sous"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "8 sous were left when bread cost 8. The loaf now costs 14.",
+          null,
+          "6 is how much the price went up. Take the new price away from the whole wage: 16 − 14.",
+          "14 sous is what the bread costs, not what is left."
+        ],
+        "explain": "16 − 14 = **2 sous** for rent, fuel and clothes. A rise from 8 to 14 sous does not mean *economise*: it means going hungry. That is why women marched to Versailles demanding bread."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "This mechanism has not gone away. Between 2007 and 2011 world cereal prices spiked twice, and food riots broke out in more than thirty countries; bread subsidies and the cost of flour were among the grievances behind the uprisings of 2010–11 in North Africa and West Asia. Economists still use the phrase *subsistence crisis* for a situation where the basic means of living become unaffordable for a large part of the population."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Food-price riots belong to the 1700s: since then, the cost of bread has not been a cause of protests.",
+      "answer": false,
+      "why": "Between 2007 and 2011 world cereal prices spiked twice and food riots broke out in more than thirty countries; bread prices were among the grievances in the uprisings of 2010–11.",
+      "explain": "The **subsistence crisis** is still a live idea: when basic food becomes unaffordable for many people, governments are in danger."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The historical lesson for your exam is precise: **economic distress supplies the anger, but political ideas supply the direction.** France in 1789 had both. Hungry crowds alone produce riots; hungry crowds plus a theory of popular sovereignty produce revolutions. When you evaluate any movement in this unit — European nationalism, Non-Cooperation, Civil Disobedience — test it against that pair."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A country has a terrible harvest and hungry crowds attack grain stores, but no one is spreading ideas about the people holding power. Using the lesson's rule, what is the most likely result?",
+      "options": [
+        "A revolution that writes a new constitution",
+        "Riots, but not a revolution",
+        "Nothing at all, because hunger does not make people angry"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A revolution needs direction as well as anger. Here there is no theory of popular sovereignty.",
+        null,
+        "Hunger supplies plenty of anger; it is direction that is missing."
+      ],
+      "explain": "**Economic distress supplies the anger, political ideas supply the direction.** Hungry crowds alone produce riots; with a theory of popular sovereignty, they produce revolutions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every board in this unit rewards **qualification** — showing you know the limits of a change.\n\nOn the Declaration of Rights, always add the limits sentence:\n- The Constitution of 1791 divided men into **active citizens** (aged over 25 and paying taxes equal to at least 3 days of a labourer's wage) who could vote, and **passive citizens** who could not."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Under the Constitution of 1791, which of these people could vote as an **active citizen**?",
+      "options": [
+        "Pierre, 22, a rich merchant's son",
+        "Marie, 40, a widow who owns land and pays taxes",
+        "Jacques, 30, who pays taxes worth 4 days of a labourer's wage",
+        "Louis, 50, a labourer too poor to pay taxes"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Active citizens had to be over 25. Pierre is too young, however rich his family is.",
+        "Women were declared passive citizens, even if they paid taxes.",
+        null,
+        "Active citizens had to pay taxes worth at least 3 days of a labourer's wage. Louis pays none."
+      ],
+      "explain": "Jacques is a man **over 25** paying taxes worth **at least 3 days' wages**, so he is active. Age, gender and property all limited the vote: that is the *limits sentence* examiners want."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Women were declared passive citizens; **Olympe de Gouges** replied in 1791 with a *Declaration of the Rights of Woman and the Female Citizen* and was guillotined in 1793.\n- The Convention abolished slavery in the French colonies in **1794**; **Napoleon reintroduced it in 1802–04**, and it was finally abolished only in **1848**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Once the Convention abolished slavery in the French colonies in 1794, it stayed abolished from then on.",
+      "answer": false,
+      "why": "Napoleon reintroduced slavery in 1802–04. It was finally abolished only in 1848.",
+      "explain": "Rights won in the Revolution could be taken back. Mentioning 1794, 1802–04 and 1848 shows you know the **limits** of the change."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "On Napoleon, use the *double verdict* formula: *\"Napoleon destroyed the political republic but carried its social revolution abroad.\"* The **Civil Code of 1804** abolished privileges based on birth, established equality before the law and secured the right to property; it also standardised weights and measures and simplified administration in the territories he conquered — while abolishing elected government and restoring hereditary rule. Board answers that hold both halves together score in the highest band."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Napoleon's double verdict",
+      "instructions": "Sort what Napoleon did into the two halves of the verdict.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "social",
+            "label": "Carried the social revolution abroad"
+          },
+          {
+            "id": "political",
+            "label": "Destroyed the political republic"
+          }
+        ],
+        "items": [
+          {
+            "text": "Abolished privileges based on birth",
+            "group": "social"
+          },
+          {
+            "text": "Equality before the law",
+            "group": "social"
+          },
+          {
+            "text": "Secured the right to property",
+            "group": "social"
+          },
+          {
+            "text": "Standardised weights and measures",
+            "group": "social"
+          },
+          {
+            "text": "Abolished elected government",
+            "group": "political"
+          },
+          {
+            "text": "Restored hereditary rule",
+            "group": "political"
+          }
+        ]
+      },
+      "explain": "The **Civil Code of 1804** spread equality before the law, the end of birth privileges, property rights and simpler administration. But Napoleon also **ended elected government and brought back hereditary rule**. Top answers hold both halves together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "Finally, learn five anchor dates only: **1789** (Bastille, Declaration), **1791** (Constitution), **1793** (execution of Louis XVI, Terror begins), **1804** (Civil Code, Napoleon crowned Emperor), **1815** (Waterloo). Every other date can be positioned relative to these."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A source mentions *\"the year the Civil Code was issued\"*. How many years is that before Waterloo?",
+      "options": [
+        "15",
+        "11",
+        "4",
+        "26"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "15 years before 1815 would be 1800. The Civil Code came a little later.",
+        null,
+        "4 years is the gap between the Bastille (1789) and the execution of Louis XVI (1793).",
+        "26 years is the whole span from the Bastille (1789) to Waterloo (1815)."
+      ],
+      "explain": "Civil Code **1804**, Waterloo **1815**: 1815 − 1804 = **11** years. Placing other dates next to the five anchors is how you remember them."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "89, 91, 93, 04, 15",
+      "body": "Say the anchors as a rhythm: **89** Bastille, **91** Constitution, **93** king executed, **04** Civil Code, **15** Waterloo. The first three are two years apart, so learn 89 and count up in twos."
+    }
+  ]
+}

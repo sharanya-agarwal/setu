@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Concord** (agreement) means the verb matches its subject in number and person. Almost every agreement error in exam papers comes from one cause: the writer matched the verb to the **nearest noun** instead of the **head noun of the subject**.\n\n*The **box** of chocolates **was** on the table.* — head noun *box*, not *chocolates*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-grammar-editing-and-language-use-l2/sweet-shop.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A glass counter in an Indian sweet shop with four shelves of metal trays holding different sweets, each with a yellow price tag. Round yellow laddoos sit in a tray on the bottom shelf.",
+        "caption": "A sweet-shop counter: many sweets, but each tray is one thing.",
+        "credit": {
+          "title": "File:Different sweet shop.jpg",
+          "author": "Anushka10patel",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Different_sweet_shop.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. *The tray of laddoos on the bottom shelf ___ almost full.*",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*are* agrees with *laddoos*, the nearest noun. The head noun of the subject is *tray*, and there is one tray.",
+        "*were* is plural, matched to *laddoos* again, and it also changes the tense.",
+        null,
+        "*have been* is plural. Find the head noun first: *The tray ... is*."
+      ],
+      "explain": "Head noun **tray** (one tray), so the verb is singular: *The tray of laddoos **is** almost full.* *of laddoos* only describes the tray."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Cross out every intervening phrase before you choose the verb:\n- prepositional phrases: *of the students, with his friends, along with the captain, as well as the coach* — these **never** change the number of the subject. *The captain, along with the players, **is** ready.*\n- relative clauses: *The report that the officers submitted **was** rejected.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*Riya, together with her two cousins, ___ coming to the wedding in Jaipur.*",
+      "options": [
+        "are",
+        "is",
+        "were"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*are* agrees with *cousins*, but they sit inside a *together with* phrase, which never changes the subject.",
+        null,
+        "*were* is plural (and past). The subject is *Riya*, one person."
+      ],
+      "explain": "Cross out *together with her two cousins*. What is left: *Riya ... **is** coming*. Phrases like *together with*, *along with* and *as well as* never change the number of the subject."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Bracket it off",
+      "body": "Put brackets round everything between the subject and the verb: *The list [of things to buy] ___ on the fridge.* Read the sentence without the brackets: *The list ___ on the fridge* → **is**. The brackets hide the noun that was trying to fool you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The core rules examiners test:\n- **Indefinite pronouns** — *each, every, either, neither, one, everyone, somebody, nobody* take a singular verb: *Each of the answers **is** wrong.*\n- **Correlatives** — with *either...or, neither...nor, not only...but also*, the verb agrees with the **nearer** subject (the proximity rule): *Neither the principal nor the teachers **were** satisfied.*\n- **Collective nouns** — singular when the group acts as a unit (*The committee **has** decided*), plural when members act individually (*The committee **are** divided among themselves*). British and Indian usage tolerate both; American usage prefers the singular.",
+      "hi": "परीक्षक जिन मुख्य नियमों को जाँचते हैं:\n- **अनिश्चित सर्वनाम (indefinite pronouns)** — *each, every, either, neither, one, everyone, somebody, nobody* एकवचन क्रिया लेते हैं: *Each of the answers **is** wrong.*\n- **सहसंबंधी युग्म (correlatives)** — *either...or, neither...nor, not only...but also* के साथ क्रिया **पास वाले** कर्ता से मेल खाती है (proximity rule): *Neither the principal nor the teachers **were** satisfied.*\n- **समूहवाचक संज्ञाएँ (collective nouns)** — जब समूह एक इकाई की तरह काम करे तब एकवचन (*The committee **has** decided*), और जब सदस्य अलग-अलग काम करें तब बहुवचन (*The committee **are** divided among themselves*)। ब्रिटिश और भारतीय प्रयोग में दोनों चलते हैं; अमेरिकी प्रयोग एकवचन पसंद करता है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*Either the class monitors or the class teacher ___ going to collect the forms.*",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*are* agrees with *monitors*, but with *either...or* the verb agrees with the **nearer** subject, *the class teacher*.",
+        null,
+        "*were* is plural and past. The nearer subject is singular, and the sentence is about now.",
+        "*have going* is not a verb form. The nearer subject, *the class teacher*, takes *is*."
+      ],
+      "explain": "Proximity rule: with *either...or*, the verb agrees with the subject **nearer** to it. *the class teacher* is singular, so **is**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Plural-looking singulars** — *mathematics, physics, news, politics, measles* take singular verbs.\n- **Quantities as a single amount** — *Ten kilometres **is** a long walk; Fifty thousand rupees **is** a fair price.*\n- **The number / a number** — *The number of applicants **has** risen* (singular); *A number of applicants **have** withdrawn* (plural).\n- **Inversion** — *There **are** three reasons for the delay*; the real subject follows the verb.",
+      "hi": "- **बहुवचन जैसी दिखने वाली एकवचन संज्ञाएँ** — *mathematics, physics, news, politics, measles* एकवचन क्रिया लेती हैं।\n- **एक ही मात्रा के रूप में परिमाण** — *Ten kilometres **is** a long walk; Fifty thousand rupees **is** a fair price.*\n- **The number / a number** — *The number of applicants **has** risen* (एकवचन); *A number of applicants **have** withdrawn* (बहुवचन)।\n- **उलटी वाक्य-रचना (inversion)** — *There **are** three reasons for the delay*; असली कर्ता क्रिया के बाद आता है।"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Singular or plural verb?",
+      "instructions": "Decide which kind of verb each subject takes. Find the real subject first.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "sing",
+            "label": "Singular verb (is / has)"
+          },
+          {
+            "id": "plur",
+            "label": "Plural verb (are / have)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Each of the girls ...",
+            "group": "sing"
+          },
+          {
+            "text": "Mathematics ...",
+            "group": "sing"
+          },
+          {
+            "text": "Two hundred rupees (as a price) ...",
+            "group": "sing"
+          },
+          {
+            "text": "The number of buses ...",
+            "group": "sing"
+          },
+          {
+            "text": "A number of buses ...",
+            "group": "plur"
+          },
+          {
+            "text": "There ... three mangoes left",
+            "group": "plur"
+          },
+          {
+            "text": "Neither the coach nor the players ...",
+            "group": "plur"
+          },
+          {
+            "text": "The news from home ...",
+            "group": "sing"
+          }
+        ]
+      },
+      "explain": "*Each*, *mathematics*, *news*, an amount of money and *the number of* are singular. *A number of* means *many*, so plural. After *There*, the real subject (*three mangoes*) follows the verb. With *neither...nor*, the nearer subject, *the players*, decides."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "4fMipjAnlRk",
+        "duration": 293,
+        "title": "Subject-verb agreement | Syntax | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "4fMipjAnlRk",
+          "title": "Subject-verb agreement | Syntax | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a subject and its verb are made to agree: singular with singular, plural with plural."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, singular subjects take singular verbs. Which sentence gets the agreement right?",
+      "options": [
+        "The list of school supplies are on the notice board.",
+        "The list of school supplies is on the notice board.",
+        "The list of school supplies were on the notice board."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*are* matches *supplies*, the nearest noun. The subject is *the list*, which is singular.",
+        null,
+        "*were* is plural (and past). The head noun *list* is singular."
+      ],
+      "explain": "The head noun is **list** (one list), so **is**. *of school supplies* is a prepositional phrase and never changes the number of the subject."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**1.** *One of the boys who _____ (be) selected for the team _____ (be) my cousin.*",
+      "hi": "**1.** *One of the boys who _____ (be) selected for the team _____ (be) my cousin.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Sentence 1 has two blanks. *One of the boys who ___ selected for the team ___ my cousin.* Which pair is right?",
+      "options": [
+        "was ... is",
+        "were ... are",
+        "were ... is"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The second blank is right, but *who* refers back to *boys*, so the first verb is plural.",
+        "The first blank is right, but the main subject is *One*, which is singular.",
+        null
+      ],
+      "reveal": "The relative clause *who were selected* refers to **boys** (plural), while the main subject is *One* (singular): *One of the boys who **were** selected for the team **is** my cousin.*",
+      "explain": "Two subjects, two verbs: *who* = *the boys* (plural: **were**), and the main subject *One* (singular: **is**)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**2.** *Every one of the machines _____ serviced last week.*\n*Every one* is singular: **was** serviced.\n\n**3.** *Neither of the answers _____ correct.*\n*Neither* used alone is singular: **is** correct."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "*Neither of my sisters ___ (like) spicy food.* (present tense)",
+      "accepted": [
+        "likes"
+      ],
+      "explain": "*Neither* used alone is singular, so the verb takes *-s*: *Neither of my sisters **likes** spicy food.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**4.** *The jury _____ unable to agree on a verdict.*\nThe members are disagreeing individually, so the plural reading is natural: **are** unable — though *is unable* is defensible if you present the jury as one body. Examiners accept either when the context is neutral; keep it consistent within a passage."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The team acts as **one unit** here: *The school team ___ won the inter-school quiz for the third year running.*",
+      "options": [
+        "have",
+        "has",
+        "are"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*have* treats the members as individuals. Winning a quiz is something the team does together, as one body.",
+        null,
+        "*are won* is not a correct verb form here, and the team is acting as one unit."
+      ],
+      "explain": "A collective noun acting as **one unit** takes a singular verb: *The school team **has** won*. If the members were arguing among themselves, the plural would be natural, like the jury."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**5.** *Bread and butter _____ my usual breakfast.*\nA single combined idea: **is**. Contrast *The bread and the butter are on the shelf* (two separate things).\n\n**6.** *Not only the students but also the teacher _____ present.*\nProximity rule — nearer subject is *the teacher*: **was** present."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "*Dal and rice ___ my favourite lunch.*",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*are* treats them as two separate things, but here *dal and rice* is one combined dish, like *bread and butter*.",
+        "*were* is plural and past. One combined idea takes a singular verb.",
+        null,
+        "*have been* is plural. One combined dish takes a singular verb."
+      ],
+      "explain": "*Dal and rice* is one combined idea here, a single meal, so the verb is singular: **is**. Compare *The dal and the rice are on the stove*, two separate things."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Determiners (articles, demonstratives, quantifiers, possessives) are the single most common omission in CBSE-style omission tasks and IGCSE accuracy marking.\n\n**Articles — the working rules:**\n- *a* / *an* is chosen by **sound**, not spelling: *an MBA, an hour, an honest man* but *a university, a European, a one-rupee coin*.\n- *the* for something already identified, unique, superlative, ordinal, or the only one in context: *the sun, the first chapter, the best debater, the violin* (musical instruments), *the Ganges, the Himalayas*.\n- **No article** with uncountable and plural nouns used in a general sense: *Water is scarce*, *Books are expensive*, *He is studying physics*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which phrase uses *a* / *an* correctly?",
+      "options": [
+        "a hour-long test",
+        "an university in Pune",
+        "an honest answer",
+        "a MLA from Kerala"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The *h* in *hour* is silent, so it starts with a vowel sound: *an hour-long test*.",
+        "*university* starts with a *yoo* sound (a consonant sound): *a university*.",
+        null,
+        "*MLA* is said *em-el-ay*, starting with a vowel sound: *an MLA*."
+      ],
+      "explain": "*a* / *an* follows the **sound**, not the spelling. *honest* starts with a silent *h*, so the first sound is a vowel: **an honest answer**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*Every evening, my grandfather plays ___ harmonium while we sing.*",
+      "options": [
+        "a",
+        "the",
+        "no article",
+        "an"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*a harmonium* is fine for owning one (*He bought a harmonium*), but *play* + an instrument takes *the*.",
+        null,
+        "Sports go without an article (*plays cricket*), but musical instruments take *the*.",
+        "*harmonium* begins with a consonant sound (*h*), and anyway *play* + an instrument takes *the*."
+      ],
+      "explain": "With musical instruments we use **the**: *plays the harmonium*, like *the violin*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Quantifiers that flip meaning:**\n- *few* = hardly any (negative); *a few* = some (positive). *Few students passed* is bad news; *A few students passed* is not.\n- *little* = hardly any; *a little* = some. *There is little hope* vs *There is a little hope.*\n- *many / few / number of* with countables; *much / little / amount of* with uncountables."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*___ students turned up for the Saturday class, so Ma'am had to cancel it.* Which word fits?",
+      "options": [
+        "A few",
+        "Few",
+        "A little",
+        "Much"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*A few* is positive (*some*), so the class would go ahead. Here the result is bad news.",
+        null,
+        "*little* goes with uncountable nouns. *students* can be counted.",
+        "*much* is for uncountable nouns, and it does not fit this negative meaning."
+      ],
+      "explain": "**Few** means *hardly any*, a negative idea, which matches the class being cancelled. *A few* would mean *some*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "The little *a* adds a little hope",
+      "body": "Put *a* in front and the meaning turns positive: *a few friends* (some, nice), *a little time* (some, enough). Take the *a* away and the meaning turns negative: *few friends*, *little time* (hardly any)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Uncountable trap nouns** that many students wrongly pluralise: *advice, information, furniture, luggage, equipment, scenery, machinery, poetry, homework, news*. Use a **partitive** instead: *a piece of advice, an item of furniture, two pieces of luggage*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "*Our teacher gave us many useful advices before the exam* is correct English.",
+      "answer": false,
+      "why": "*advice* is uncountable, so it has no plural and does not take *many*. Say *a lot of useful advice* or *many useful pieces of advice*.",
+      "explain": "Uncountable trap nouns (*advice, information, furniture, luggage, homework, news*) never take *-s*. Use a partitive: *a piece of advice*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Determiners carry legal and commercial weight. A contract clause reading *the party may appoint **a** representative* permits one of several; *the representative* implies a specific, already-named person. Insurance policies distinguish *damage caused by **a** fire* from *damage caused by **the** fire* referred to earlier in the claim.\n\nHeadlines strip determiners out for compression — *Minister Orders Probe Into Bridge Collapse* — which is why headline English feels clipped, and why rewriting a headline into a full sentence (a common IGCSE and MYP directed-writing task) means putting the articles back correctly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Rewrite the headline *Girl From Madurai Wins National Chess Title* as a full sentence. Which version puts the determiners back correctly?",
+      "options": [
+        "Girl from Madurai has won national chess title.",
+        "A girl from Madurai has won the national chess title.",
+        "The girl from Madurai has won a national chess title.",
+        "A girl from the Madurai has won the national chess title."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is still headline English: the articles are missing.",
+        null,
+        "*The girl* suggests a girl we already know about, and there is only one national title, so it is *the* title, not *a* title.",
+        "City names take no article: *from Madurai*, not *from the Madurai*."
+      ],
+      "explain": "The girl is new to the reader, so **a girl**; there is only one national title, so **the national chess title**; the city name takes no article."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Agreement matters in public notices too. *A number of complaints have been received* tells readers there were many; *The number of complaints has fallen* reports a statistic. Newspapers, school circulars and RTI replies use these two structures constantly, and marking schemes for notice-writing and report-writing check them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: *The number of students who cycle to school ___ doubled this year, and a number of parents ___ asked for a bigger cycle stand.*",
+      "options": [
+        "have ... have",
+        "has ... has",
+        "have ... has",
+        "has ... have"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The second verb is right, but *The number of* reports one statistic, so it is singular.",
+        "The first verb is right, but *a number of* means *many*, so it is plural.",
+        "Both are the wrong way round: *the number* is singular, *a number of* is plural.",
+        null
+      ],
+      "explain": "*The number of* is one figure: **has** doubled. *A number of parents* means *many parents*: **have** asked."
+    }
+  ]
+}

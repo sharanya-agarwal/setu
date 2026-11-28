@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "In a **series** arrangement, components are joined end to end so there is only **one path** for the current.\n\n**The two governing facts:**\n- The **current is the same** through every component: I = I₁ = I₂ = I₃. (Charge cannot pile up or disappear at a junction.)\n- The **potential differences add up** to the supply pd: V = V₁ + V₂ + V₃. (Energy given to each coulomb by the cell is shared out among the components.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Three bulbs are joined in series to a 9 V battery. The voltmeter reads **2 V** across the first bulb and **4 V** across the second. What does it read across the third?",
+      "options": [
+        "9 V",
+        "6 V",
+        "3 V",
+        "2 V"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "9 V is the whole supply. In series the supply pd is *shared* between the bulbs.",
+        "6 V is what the first two bulbs use together. Take that away from the supply.",
+        null,
+        "In series it is the **current** that is the same everywhere, not the pd."
+      ],
+      "explain": "In series the pds add up to the supply: 2 + 4 + V₃ = 9, so V₃ = **3 V**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Derivation of the equivalent resistance.** Let a pd V drive current I through R₁, R₂, R₃ in series.\nV = V₁ + V₂ + V₃\nI Rs = I R₁ + I R₂ + I R₃\nDividing throughout by I:\n\n`Rs = R₁ + R₂ + R₃`"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Resistors of 4 Ω, 6 Ω and 10 Ω are joined in series. Their equivalent resistance is ___ Ω.",
+      "accepted": [
+        "20"
+      ],
+      "explain": "In series, Rs = R₁ + R₂ + R₃ = 4 + 6 + 10 = **20 Ω**, bigger than the largest one, as it must be."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Key consequences:**\n- The equivalent resistance in series is **greater than the largest** individual resistance.\n- The **largest resistor gets the largest share of the pd** (V ∝ R when I is common) — this is the *potential divider* idea.\n- If one component fails (breaks), the circuit is broken and **everything stops**. This is why old Christmas-tree light strings all went out when one bulb blew.\n\nAmmeters, fuses and switches are always placed **in series** with the circuit they control."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l3/diwali-lights.jpg",
+        "width": 500,
+        "height": 332,
+        "alt": "Strings of tiny white and coloured bulbs wound around a tree and hung over a decorated, brightly lit building at dusk during Diwali.",
+        "caption": "Diwali lights in India. Long strings of tiny bulbs like these are often wired in series.",
+        "credit": {
+          "title": "File:Diwali Lights India November 2012.jpg",
+          "author": "Ian Brown",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diwali_Lights_India_November_2012.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo: suppose one string of these lights has all its bulbs **in series**, and one bulb's filament breaks. What happens?",
+      "options": [
+        "Only that bulb goes out",
+        "The other bulbs glow brighter",
+        "The whole string goes dark",
+        "The bulbs next to it go out, the rest stay on"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is what happens in parallel. In series there is only one path.",
+        "With the path broken, no current flows at all, so nothing glows.",
+        null,
+        "There is only one path for the current, so a break anywhere stops it everywhere."
+      ],
+      "explain": "A series circuit has only **one path**. A broken filament breaks that path, so the current stops and **everything goes dark**, just like the old Christmas-tree strings."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Series: Same current, Shared voltage",
+      "body": "In **S**eries the current is the **S**ame and the voltage is **S**hared. Three S's on one path. The biggest resistor takes the biggest share of the voltage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In a **parallel** arrangement, components are connected between the **same two points**, so the current has more than one path.\n\n**The two governing facts:**\n- The **pd is the same** across every branch: V = V₁ = V₂ = V₃.\n- The **currents add up**: I = I₁ + I₂ + I₃. (This is Kirchhoff's junction rule — a statement of conservation of charge.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A torch has three bulbs in parallel. The branch currents are **2 A, 1 A and 0.5 A**. What current comes from the battery?",
+      "options": [
+        "2 A",
+        "0.5 A",
+        "1.17 A",
+        "3.5 A"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is only the biggest branch. In parallel the currents *add up*.",
+        "That is the smallest branch. The battery supplies all three branches.",
+        "That is the average. The main current is the total, not the average.",
+        null
+      ],
+      "explain": "In parallel the currents add up: I = 2 + 1 + 0.5 = **3.5 A**. Charge is conserved at every junction."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Derivation of the equivalent resistance.**\nI = I₁ + I₂ + I₃\nV/Rp = V/R₁ + V/R₂ + V/R₃\nDividing throughout by V:\n\n`1/Rp = 1/R₁ + 1/R₂ + 1/R₃`\n\n**Two-resistor shortcut:**\n`Rp = (R₁ R₂) / (R₁ + R₂)`  — the \"product over sum\" rule (valid for **two** resistors only)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A 10 Ω and a 15 Ω resistor are connected in parallel. Their equivalent resistance is ___ Ω.",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Product over sum: (10 x 15) ÷ (10 + 15) = 150 ÷ 25 = **6 Ω**, less than the smaller resistor, as it must be."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Key consequences:**\n- The equivalent resistance in parallel is **less than the smallest** individual resistance. Adding another resistor in parallel always *reduces* the total resistance, because you are adding another path for charge.\n- For *n* identical resistors of value R in parallel, Rp = **R/n**.\n- Current divides in **inverse** proportion to resistance: the branch with less resistance takes more current.\n- If one branch breaks, the others keep working."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Adding a large 1000 Ω resistor in parallel with a 10 Ω resistor makes the total resistance bigger than 10 Ω.",
+      "answer": false,
+      "why": "Any resistor added in parallel adds another path for charge, so the total always goes *down*: here to just under 10 Ω (about 9.9 Ω).",
+      "explain": "In parallel, Rp is always **less than the smallest** resistor, however big the new one is."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Series vs parallel at a glance:**\n- Series — one path; same current; pd shares out; Rs > largest; one failure stops all.\n- Parallel — many paths; same pd; current shares out; Rp < smallest; one failure does not affect others."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Series or parallel?",
+      "instructions": "Tap each fact into the arrangement it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "s",
+            "label": "Series"
+          },
+          {
+            "id": "p",
+            "label": "Parallel"
+          }
+        ],
+        "items": [
+          {
+            "text": "Only one path for the current",
+            "group": "s"
+          },
+          {
+            "text": "Same current through every part",
+            "group": "s"
+          },
+          {
+            "text": "Total resistance is more than the largest",
+            "group": "s"
+          },
+          {
+            "text": "One failure stops everything",
+            "group": "s"
+          },
+          {
+            "text": "Same pd across every branch",
+            "group": "p"
+          },
+          {
+            "text": "Currents add up to the main current",
+            "group": "p"
+          },
+          {
+            "text": "Total resistance is less than the smallest",
+            "group": "p"
+          },
+          {
+            "text": "One branch can break and the rest keep working",
+            "group": "p"
+          }
+        ]
+      },
+      "explain": "**Series**: one path, same current, pds share out, Rs bigger than the largest, one failure stops all. **Parallel**: many paths, same pd, currents share out, Rp smaller than the smallest, a broken branch leaves the others working."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "4EMGG1znvS8",
+        "duration": 358,
+        "title": "Series and Parallel Circuits | Middle School Science | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "4EMGG1znvS8",
+          "title": "Series and Parallel Circuits | Middle School Science | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "a circuit simulator comparing bulbs in series and in parallel: what happens to brightness, and what happens when one bulb fails or is removed."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video compares series and parallel circuits. If one bulb is taken out of a **parallel** circuit, what happens to the other bulbs?",
+      "options": [
+        "They all go out",
+        "They keep glowing, because each has its own path and the full pd",
+        "They glow dimmer",
+        "Only the bulb next to it goes out"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is what happens in series. In parallel each bulb has its own path.",
+        null,
+        "Each branch still has the full pd across it, so each bulb stays just as bright.",
+        "Branches are independent: one branch breaking does not affect another."
+      ],
+      "explain": "Each parallel branch is connected between the same two points, so it keeps the **full pd** and its own path. If one branch breaks, the others keep working."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1 — pure combinations.**\nResistors of 2 Ω, 3 Ω and 5 Ω.\n- In series: Rs = 2 + 3 + 5 = **10 Ω**\n- 6 Ω and 3 Ω in parallel: Rp = (6 x 3)/(6 + 3) = 18/9 = **2 Ω** (less than the smaller one — a good check)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Example 2 — a mixed network (the standard board question).**\nA 6 Ω and a 3 Ω resistor are connected in parallel; this combination is joined in series with a 4 Ω resistor across a 12 V battery of negligible internal resistance. Find (a) the total resistance, (b) the total current, (c) the pd across the parallel section, (d) the current in each parallel branch."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "6 Ω and 3 Ω in parallel, that pair in series with 4 Ω, across 12 V. What's the first step?",
+      "options": [
+        "Add all three: 6 + 3 + 4 = 13 Ω",
+        "Find the current: 12 ÷ 4 = 3 A",
+        "Reduce the parallel part to one resistor first"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Only resistors in series simply add. The 6 Ω and 3 Ω are in parallel.",
+        "The 4 Ω does not have the whole 12 V across it; it shares the supply with the parallel part.",
+        null
+      ],
+      "explain": "Work from the inside out: replace the parallel pair by one resistor, 1/Rp = 1/6 + 1/3, so Rp = 2 Ω.",
+      "reveal": "*(a) Reduce the parallel part first.*\n1/Rp = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, so Rp = 2 Ω"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The parallel pair is now one 2 Ω resistor. What's the next step?",
+      "options": [
+        "It is in series with the 4 Ω, so add: 2 + 4",
+        "Use product over sum again: (2 x 4) / (2 + 4)",
+        "Divide 12 V by 2 Ω"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Product over sum is for parallel. The 2 Ω block and the 4 Ω are in series.",
+        "The 2 Ω block does not get the whole 12 V. Find the total resistance first."
+      ],
+      "explain": "The 2 Ω block and the 4 Ω are in series, so the total is 2 + 4 = 6 Ω.",
+      "reveal": "*Total:* R = Rp + 4 = 2 + 4 = **6 Ω**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "*(b)* I = V/R = 12/6 = **2 A** (this flows through the 4 Ω resistor, since it is in series)\n\n*(c)* pd across the 4 Ω resistor = I R = 2 x 4 = 8 V\npd across the parallel section = 12 - 8 = **4 V**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "(Check: I x Rp = 2 x 2 = 4 V)\n\n*(d)* I through 6 Ω = 4/6 = **0.67 A**; I through 3 Ω = 4/3 = **1.33 A**\nCheck: 0.67 + 1.33 = 2 A — the branch currents must add to the main current."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A 12 Ω and a 6 Ω resistor are in parallel, and the pair is in series with a 2 Ω resistor across a 30 V supply. The current from the supply is ___ A.",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Parallel part: (12 x 6) ÷ (12 + 6) = 72 ÷ 18 = 4 Ω. Total: 4 + 2 = 6 Ω. Current: I = 30 ÷ 6 = **5 A**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Example 3 — maximum and minimum.** Four 8 Ω resistors.\n- Maximum resistance (all in series) = 4 x 8 = 32 Ω\n- Minimum resistance (all in parallel) = 8/4 = 2 Ω\n- Ratio = 32/2 = **16** (in general, n² for n identical resistors)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Ishaan has **three 6 Ω resistors**. What is the ratio of the largest to the smallest resistance he can make with all three?",
+      "options": [
+        "3",
+        "9",
+        "6",
+        "18"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Check both ends: all in series is 18 Ω and all in parallel is 2 Ω.",
+        null,
+        "6 Ω is just one resistor. Compare all-series with all-parallel.",
+        "18 Ω is the largest value, not the ratio. Divide by the smallest (all in parallel)."
+      ],
+      "explain": "All in series: 3 x 6 = 18 Ω. All in parallel: 6 ÷ 3 = 2 Ω. Ratio 18 ÷ 2 = **9**, which is n² = 3²."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Check your parallel answer",
+      "body": "A parallel answer must be **smaller than the smallest** resistor; a series answer **bigger than the biggest**. And the branch currents must add back to the main current. If not, you used the wrong rule."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every socket, light and fan in a building is connected **in parallel** across the live and neutral lines. There are three solid reasons, and boards ask for them by name.\n\n**1. Each appliance gets the full supply voltage.** In India that is 220 V (UK 230 V, USA about 120 V). Appliances are designed and rated for that voltage. In series, the 220 V would be shared out and a fan would receive only a fraction of what it needs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**2. Each appliance works independently.** Switch off the fan and the lights stay on; if one bulb blows, the rest of the house is unaffected. In series, one failure would break the single path and everything would go dark.\n\n**3. Each appliance can draw the current it needs.** A 2000 W geyser needs about 9 A while a 10 W LED needs 0.05 A. In parallel each branch draws its own current, set by its own resistance. In series they would all be forced to carry the same current."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Imagine the Sharmas' flat were wired with the fan, lights and TV all **in series**. What would happen when Dadi switches off the fan?",
+      "options": [
+        "Only the fan stops",
+        "Everything else gets brighter",
+        "Nothing changes",
+        "The lights and TV go off too, because the single path is broken"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is how a parallel circuit behaves. In series there is only one path.",
+        "Switching off breaks the circuit, so no current flows anywhere.",
+        "Opening a switch in series stops the current through everything.",
+        null
+      ],
+      "explain": "In series one switch breaks the **single path**, so everything stops. Parallel wiring lets each appliance work **independently**, with the full 220 V and the current it needs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "There is a price to pay: adding branches **lowers** the total resistance of the house circuit, so the total current from the mains **rises**. Switch on too many high-power appliances at once and you get **overloading** — the cables heat up, and the **fuse or MCB in the live wire** melts or trips, breaking the circuit before anything catches fire."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l3/mcb-row.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A row of white miniature circuit breakers clipped side by side in an open distribution board, each with a black switch lever, a printed rating such as C10 or C16, and a numbered label below. Black cables enter from the top.",
+        "caption": "A row of MCBs in a distribution board. Each circuit has its own breaker, marked with the current it allows, such as C10 for 10 A.",
+        "credit": {
+          "title": "File:MCB Circuit breakers for DIN rail.jpg",
+          "author": "Santeri Viinamäki",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MCB_Circuit_breakers_for_DIN_rail.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: one breaker is marked **C10**, meaning it trips above about 10 A. On that circuit someone switches on a heater, an iron and a kettle together. What happens?",
+      "options": [
+        "The total resistance rises, so the current falls",
+        "Each appliance gets less voltage, so nothing happens",
+        "The total resistance falls, the current rises above 10 A and the MCB trips",
+        "The MCB makes the extra current go to earth"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding branches in parallel *lowers* the total resistance.",
+        "In parallel each appliance still gets the full supply voltage, and each draws its own current.",
+        null,
+        "An MCB doesn't redirect current; it breaks the circuit."
+      ],
+      "explain": "Each new branch **lowers** the total resistance, so the total current **rises**. Past the rating, the circuit is **overloaded** and the MCB in the live wire trips, before the cables can overheat."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "The deliberate exception: fuses, switches, MCBs and ammeters are always wired **in series**, because a device that controls or measures the current must have all of it flowing through it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "An MCB protects a circuit best when it is connected in parallel with the appliances.",
+      "answer": false,
+      "why": "A device that controls or measures current must have all of it flowing through it, so fuses, switches, MCBs and ammeters go in series.",
+      "explain": "Appliances go in **parallel**; the things that guard or measure the current, such as fuses, MCBs, switches and ammeters, go in **series**."
+    }
+  ]
+}

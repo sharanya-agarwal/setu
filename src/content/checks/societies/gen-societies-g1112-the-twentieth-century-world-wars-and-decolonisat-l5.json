@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Between roughly 1945 and 1975, most of Asia and Africa won independence. No single factor explains this; historians stress a *convergence* of causes.\n\n- **Imperial weakness** — the Second World War left European powers economically exhausted and militarily overstretched, and had shattered the myth of white invincibility (e.g. Japan's early victories over European colonisers)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In 1942 Japan captured Singapore, Britain's great fortress in Asia. Why did defeats like this weaken European empires?",
+      "options": [
+        "They showed colonised peoples that European rulers could be beaten",
+        "They made Japan the new ruler of India",
+        "They made Britain richer by ending its spending in Asia"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Japan never ruled India. The damage was to Europe's image of power.",
+        "The war left Britain economically exhausted, not richer."
+      ],
+      "explain": "Japan's early victories **shattered the myth of white invincibility**. If Europeans could lose, their rule was not permanent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Nationalist agency** — mass movements had matured, from the Indian National Congress to pan-African and pan-Arab organisations, with credible leaders and popular support.\n- **The principle of self-determination** — enshrined in the Atlantic Charter (1941) and the UN Charter, it gave nationalist claims international legitimacy.\n- **The Cold War context** — both superpowers were formally anti-colonial and courted the new states, making the maintenance of old empires diplomatically costly."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Why the empires fell",
+      "instructions": "Tap each cause into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "weak",
+            "label": "Weak empires"
+          },
+          {
+            "id": "nat",
+            "label": "Strong nationalist movements"
+          },
+          {
+            "id": "world",
+            "label": "World pressure"
+          }
+        ],
+        "items": [
+          {
+            "text": "European powers economically exhausted by the war",
+            "group": "weak"
+          },
+          {
+            "text": "Armies militarily overstretched",
+            "group": "weak"
+          },
+          {
+            "text": "The Indian National Congress, a mass movement",
+            "group": "nat"
+          },
+          {
+            "text": "Pan-African and pan-Arab organisations",
+            "group": "nat"
+          },
+          {
+            "text": "Self-determination in the Atlantic Charter and UN Charter",
+            "group": "world"
+          },
+          {
+            "text": "Both superpowers courting the new states",
+            "group": "world"
+          }
+        ]
+      },
+      "explain": "No single factor explains it: **imperial weakness**, **nationalist agency**, the principle of **self-determination** and the **Cold War** context all came together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Indian independence in 1947** acted as a catalyst, signalling that even the largest colony could leave and encouraging movements elsewhere."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The lesson calls India's independence in 1947 a **catalyst**. What does that mean here?",
+      "options": [
+        "It was the very last colony to become free",
+        "It sped up independence movements elsewhere by showing even the largest colony could leave",
+        "It stopped other colonies from trying"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It came early, not last: most of Asia and Africa followed in the next two decades.",
+        null,
+        "The opposite: it encouraged movements elsewhere."
+      ],
+      "explain": "A catalyst speeds up a change. If Britain's largest colony could go, **so could others**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Decolonisation took very different forms, and comparing cases is a classic exam skill.\n\n- **India (negotiated transfer)** — a mass, largely non-violent movement under Gandhi and the Congress pressured an exhausted Britain into a negotiated **transfer of power in 1947**. Yet independence came with the trauma of **Partition**: the creation of Pakistan, the displacement of an estimated 10-15 million people and horrific communal violence."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l5/partition-refugee-train.jpg",
+        "width": 500,
+        "height": 342,
+        "alt": "A black-and-white photo of a crowded train: men and women wrapped in shawls sit packed together on the outside of the carriages and on the roof, with bundles of belongings.",
+        "caption": "A refugee train in Punjab, 1947. Millions crossed the new border between India and Pakistan at Partition.",
+        "credit": {
+          "title": "File:A refugee train, Punjab, 1947.jpg",
+          "author": "Unknown authorUnknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_refugee_train,_Punjab,_1947.jpg"
+        }
+      },
+      "say": "A refugee train in Punjab in 1947, packed inside and on the roof."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the refugee train. What does it show about the way India became independent?",
+      "options": [
+        "Freedom came through a long war against the British army",
+        "The transfer of power was negotiated, but Partition displaced millions of people",
+        "Only a few families moved, so independence changed little"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "India's movement was mass and largely non-violent; power was transferred by negotiation.",
+        null,
+        "An estimated 10-15 million people were displaced, one of the largest movements of people in history."
+      ],
+      "explain": "India's **negotiated transfer of power** came with the trauma of **Partition**: the creation of Pakistan, 10-15 million displaced and horrific communal violence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Algeria (armed struggle)** — as a *settler* colony that France treated as part of France itself, Algeria won freedom only through a brutal **war of independence (1954-62)** led by the FLN, with mass casualties and torture."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why did Algeria have to fight a long war, when India's independence was negotiated?",
+      "options": [
+        "Algeria was a settler colony that France treated as part of France itself",
+        "Algeria had no nationalist movement until 1962",
+        "Algeria was ruled by Britain, which refused to negotiate"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The FLN led the war of independence from 1954; the movement came well before 1962.",
+        "Algeria was ruled by France, not Britain."
+      ],
+      "explain": "With many European **settlers**, and treated as **part of France**, Algeria won freedom only through the brutal war of 1954-62."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Settlers and strategy",
+      "body": "To predict how a colony won freedom, ask two questions. **Were there many European settlers?** **Was it strategically valuable?** Two yeses usually meant war (Algeria). Fewer settlers made a negotiated exit more likely (India, Ghana)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Other African milestones: **Ghana** became the first sub-Saharan African colony of Britain to gain independence (**1957**), and **1960** was the 'Year of Africa' when **17** countries became independent. The comparison shows that the *presence of European settlers* and the *strategic value* of a colony strongly shaped whether decolonisation was peaceful or violent."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "The Year of Africa",
+      "instructions": "Put the dot on the year when 17 African countries became independent.",
+      "widget": {
+        "type": "number-line",
+        "min": 1945,
+        "max": 1965,
+        "divisions": 20,
+        "target": 15,
+        "format": "integer",
+        "labelEvery": 5
+      },
+      "explain": "**1960** was the 'Year of Africa', three years after Ghana (1957) became the first of Britain's sub-Saharan African colonies to win independence."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "T_sGTspaF4Y",
+        "duration": 768,
+        "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "T_sGTspaF4Y",
+          "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how the European empires broke up after 1945, and how India's freedom struggle and Partition fit into the story."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video and the lesson both describe India's freedom movement. How does this lesson describe it?",
+      "options": [
+        "A small armed group that seized power",
+        "A mass, largely non-violent movement under Gandhi and the Congress",
+        "A movement led by European settlers"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That fits neither India nor the way power was handed over in 1947.",
+        null,
+        "Settler colonies like Algeria were different; India's movement was a mass Indian one."
+      ],
+      "explain": "India's was a **mass, largely non-violent** movement that pressured an exhausted Britain into a negotiated transfer of power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Winning independence was only the beginning; building a stable, prosperous nation-state proved far harder.\n\nCommon challenges for the new states:\n\n- **Arbitrary borders** — colonial frontiers cut across ethnic and religious lines, creating heterogeneous states prone to internal conflict.\n- **Weak economies** — many were dependent on exporting a few primary commodities, leaving them vulnerable and reliant on former rulers — a relationship critics called **neocolonialism**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A new country earns almost all its money selling cocoa, mostly to companies from its former ruler, which set the price. What did critics call this kind of dependence?",
+      "options": [
+        "Non-alignment",
+        "Neocolonialism",
+        "Self-determination"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Non-alignment was about refusing to join a Cold War bloc.",
+        null,
+        "Self-determination is a people's right to choose its government; here the economy is still controlled from outside."
+      ],
+      "explain": "Relying on a few primary commodities kept new states **vulnerable and dependent on former rulers**: critics called it **neocolonialism**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Political choices** — leaders had to design constitutions and choose systems; some sustained democracy (notably India), while many drifted into one-party or military rule amid instability.\n- **Integration** — states had to weld together diverse regions and, in India's case, hundreds of princely states, into a single polity."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In 1947-49 India brought hundreds of princely states, such as Hyderabad and Mysore, into one Union. Which nation-building challenge was this?",
+      "options": [
+        "Arbitrary borders",
+        "Weak economies",
+        "Integration"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Arbitrary borders are colonial frontiers cutting across ethnic and religious groups. This was about joining units together.",
+        "This was a political task of uniting the country, not an economic one.",
+        null
+      ],
+      "explain": "**Integration** meant welding diverse regions, and in India's case **hundreds of princely states**, into a single polity."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Development strategies varied — from *import-substitution industrialisation* and central planning to state-led socialism — as new governments sought rapid growth and genuine economic independence, not merely a change of flag."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "For most leaders of the new states, independence simply meant raising a new flag.",
+      "answer": false,
+      "why": "New governments sought rapid growth and genuine economic independence, not merely a change of flag.",
+      "explain": "Winning independence was only the beginning. Strategies such as **import-substitution industrialisation** and planning aimed at real economic independence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Many newly independent states refused to be absorbed into either Cold War bloc, asserting a distinctive path.\n\n- The **Bandung Conference (1955)** in Indonesia brought together Asian and African states to affirm anti-colonial solidarity and sovereignty."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l5/bandung-conference-1955.jpg",
+        "width": 640,
+        "height": 453,
+        "alt": "A black-and-white photo of delegates standing in a row on a stage: on the left a man in military uniform, then a man in a white suit, a man in a patterned kente cloth, and on the right an older man in a white cap and long white coat reading a paper.",
+        "caption": "Delegates stand at the Asian-African Conference in Bandung, Indonesia, April 1955. Egypt's Nasser is on the left and India's Nehru, in a white cap, on the right.",
+        "credit": {
+          "title": "File:Asian–African Conference at Bandung April 1955.jpg",
+          "author": "Unknown authorUnknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg"
+        }
+      },
+      "say": "Leaders from Asia and Africa at Bandung in 1955."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the delegates at Bandung. What did their conference set out to affirm?",
+      "options": [
+        "Loyalty to the Western bloc",
+        "Anti-colonial solidarity and sovereignty",
+        "A new military alliance against the USSR"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Bandung was about refusing to be absorbed into either bloc.",
+        null,
+        "It was not a military pact against anyone."
+      ],
+      "explain": "The **Bandung Conference (1955)** brought Asian and African states together to affirm **anti-colonial solidarity and sovereignty**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- The **Non-Aligned Movement (NAM)**, founded at Belgrade in **1961**, was led by figures such as Nehru (India), Nasser (Egypt), Tito (Yugoslavia), Sukarno (Indonesia) and Nkrumah (Ghana). It rejected formal membership of either bloc while demanding a fairer global order."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l5/nehru-nasser-tito-belgrade.jpg",
+        "width": 640,
+        "height": 400,
+        "alt": "A black-and-white photo of three men seated at a table signing papers: on the left a man in a dark suit, in the middle a man in a white suit and glasses, on the right a man in glasses and a buttoned Indian jacket.",
+        "caption": "Nasser of Egypt, Tito of Yugoslavia and Nehru of India, three of the leading founders of the Non-Aligned Movement.",
+        "credit": {
+          "title": "File:Jawaharlal Nehru, Nasser and Tito at the Conference of Non-Aligned Nations held in Belgrade.jpg",
+          "author": "Unknown authorUnknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru,_Nasser_and_Tito_at_the_Conference_of_Non-Aligned_Nations_held_in_Belgrade.jpg"
+        }
+      },
+      "say": "Nasser, Tito and Nehru, leaders of the Non-Aligned Movement."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which policy best fits the non-alignment these three leaders stood for?",
+      "options": [
+        "Joining NATO in return for American aid",
+        "Joining the Warsaw Pact to protect the revolution",
+        "Accepting aid and trade from both blocs while joining neither alliance"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Joining NATO is formal membership of a bloc, which NAM rejected.",
+        "The Warsaw Pact was the Soviet bloc's alliance. NAM rejected formal membership of either side.",
+        null
+      ],
+      "explain": "NAM **rejected formal membership of either bloc** while demanding a fairer global order."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Non-alignment did **not** mean neutrality or isolation: NAM states actively lobbied, mediated and later pressed for a *New International Economic Order*. Yet the Cold War intruded anyway, through aid, coups and proxy interventions. India's own model — a parliamentary democracy with a *mixed economy* and Five-Year Plans — became an influential experiment in building a large, diverse post-colonial nation. The story of decolonisation is thus not only about *leaving* empire but about the difficult, ongoing project of *making* durable, sovereign nations."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Non-alignment meant staying silent and keeping out of world affairs.",
+      "answer": false,
+      "why": "Non-alignment did not mean neutrality or isolation: NAM states actively lobbied, mediated and pressed for a New International Economic Order.",
+      "explain": "Non-aligned states were **active**, not silent. They simply refused to take orders from either superpower."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Non-aligned is not neutral",
+      "body": "Don't write *non-aligned = neutral*. Neutral means staying out. Non-aligned means **joining no bloc but speaking up loudly**: lobbying, mediating and demanding a fairer world economy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which model did India choose to build its post-colonial nation?",
+      "options": [
+        "A one-party state with a fully planned economy",
+        "Military rule after independence",
+        "A parliamentary democracy with a mixed economy and Five-Year Plans",
+        "Rule by the former colonial power until 1960"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "India kept many parties and elections; its economy mixed public and private sectors.",
+        "Many new states drifted into military rule, but India sustained democracy.",
+        null,
+        "India was fully independent from 1947."
+      ],
+      "explain": "India's **parliamentary democracy**, **mixed economy** and **Five-Year Plans** became an influential experiment in building a large, diverse post-colonial nation."
+    }
+  ]
+}

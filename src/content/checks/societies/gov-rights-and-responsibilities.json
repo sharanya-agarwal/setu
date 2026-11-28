@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Human rights** are the basic freedoms and protections that belong to *every* person, simply because they are human. They do not have to be earned, and no government grants them as a favour — a person holds them whether or not the law of their country respects them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Human rights are often described as **universal** (they apply to everyone, everywhere) and *inalienable* (they cannot rightfully be taken away). Examples include the right to education, to a fair trial, to freedom of speech, and to be free from slavery."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Imagine a ruler announces that girls in his country may no longer go to school. Have those girls lost their human right to education?",
+      "options": [
+        "Yes, because the ruler's law is now different",
+        "Yes, but only until they grow up",
+        "No, because human rights are inalienable: the ruler is wrongly denying a right they still hold",
+        "No, because girls never had that right in the first place"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A person holds human rights whether or not the law of their country respects them. A new law can deny a right, but it cannot rightfully take it away.",
+        "Rights do not switch off and on with age or with a ruler's orders. They belong to every person, simply because they are human.",
+        null,
+        "The right to education is universal: it applies to everyone, everywhere, girls included."
+      ],
+      "explain": "Human rights are **inalienable**: they cannot rightfully be taken away. The girls still hold the right to education. The ruler is *violating* it, which is exactly why people around the world would speak up for them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "In 1948, after the horrors of the Second World War, the United Nations set out these rights in the **Universal Declaration of Human Rights**, a landmark document that most countries have signed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gov-rights-and-responsibilities/eleanor-roosevelt-udhr.jpg",
+        "width": 960,
+        "height": 753,
+        "alt": "A black-and-white photo of Eleanor Roosevelt holding up a large poster titled The Universal Declaration of Human Rights, with the United Nations emblem in the corner.",
+        "caption": "Eleanor Roosevelt, who chaired the UN committee that wrote it, holds a poster of the Universal Declaration of Human Rights.",
+        "credit": {
+          "title": "File:Eleanor Roosevelt UDHR.jpg",
+          "author": "FDR Presidential Library & Museum",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the poster's title begins with the word **Universal**. What does that word tell you about the rights it lists?",
+      "options": [
+        "They apply only to people in countries that won the war",
+        "They apply to everyone, everywhere",
+        "They apply only to adults who can vote",
+        "They apply only to citizens of the United States"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The declaration came after the Second World War, but it was written for every person, on every side.",
+        null,
+        "Human rights do not have to be earned, and they do not depend on age or voting. Children hold them too.",
+        "It was written by the United Nations, for people in every country, not just one."
+      ],
+      "explain": "**Universal** means the rights apply to everyone, everywhere, simply because they are human."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "nDgIVseTkuE",
+        "title": "What are the universal human rights? - Benedetta Berti",
+        "channel": "TED-Ed",
+        "duration": 286,
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "nDgIVseTkuE",
+          "title": "What are the universal human rights? - Benedetta Berti",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "when the Universal Declaration of Human Rights was written and why, who led the committee that wrote it, and why some people argue about who should protect these rights."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video tells the story of the Universal Declaration of Human Rights. In which year did the United Nations set it out?",
+      "options": [
+        "1918, after the First World War",
+        "1947, the year India became independent",
+        "1948, after the Second World War",
+        "1950, when India's Constitution came into force"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The United Nations did not exist yet in 1918. The declaration came after a later war.",
+        "1947 is India's independence year. The declaration came one year later.",
+        null,
+        "1950 is when India's Constitution came into force. The declaration was set out two years earlier."
+      ],
+      "explain": "The United Nations set out the **Universal Declaration of Human Rights** in **1948**, after the horrors of the Second World War."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Rights are not prizes",
+      "body": "A right is not a reward for good marks or good behaviour, and it is not a gift from a ruler. If someone says *you have to earn that right*, they are talking about a privilege, not a human right."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **rule of law** is the principle that *everyone* — including leaders, police and the wealthy — must obey the law and be treated equally by it. No one is 'above the law'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A minister's son is caught driving dangerously. The police let him go without a fine because of who his father is. Which principle has been broken?",
+      "options": [
+        "The rule of law",
+        "Universal suffrage",
+        "Freedom of speech"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Universal suffrage is about everyone having the right to vote. This is about the law treating people differently.",
+        "Nobody was stopped from speaking. The problem is that one person was treated as above the law."
+      ],
+      "explain": "Under the **rule of law**, everyone must obey the law and be treated equally by it, including the families of powerful people. Letting him go puts him 'above the law'."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "For the rule of law to hold, laws must be *known* in advance, *applied fairly* to all, and enforced by *independent* courts rather than by the whim of a powerful individual. This is what stops a ruler simply punishing enemies and rewarding friends."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gov-rights-and-responsibilities/supreme-court-of-india.jpg",
+        "width": 960,
+        "height": 598,
+        "alt": "The Supreme Court of India in New Delhi: a cream and red sandstone building with a large dome, the Indian flag, and a dark statue in front.",
+        "caption": "The Supreme Court of India in New Delhi, the country's highest court.",
+        "credit": {
+          "title": "File:Supreme Court of India 01.jpg",
+          "author": "Subhashish Panigrahi",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the Supreme Court of India. For the rule of law to hold, why must its judges be **independent**?",
+      "options": [
+        "So that they can write all of the country's laws themselves",
+        "So that cases are decided by the law, not by what a powerful person wants",
+        "So that they never have to follow any law",
+        "So that the prime minister can choose the result of each case"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Courts interpret and apply laws. Making them is the legislature's job.",
+        null,
+        "Judges must obey the law too. No one is above it.",
+        "That is the opposite of independence: it would let a ruler punish enemies and reward friends."
+      ],
+      "explain": "Independent courts decide by the law, not by the whim of a powerful individual. That is what stops a ruler simply punishing enemies and rewarding friends."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The rule of law and human rights work together: fair, equal laws are exactly what protect a person's rights in practice. Where the rule of law breaks down, rights are usually the first thing to disappear."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Known, fair, independent",
+      "body": "Test any rule with three questions. Was it **known** before? Is it **fair** to everyone, rich or poor? Is it judged by an **independent** court? Three yeses mean the rule of law is working."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "When the rule of law breaks down, people's rights usually become stronger, because there are fewer rules.",
+      "answer": false,
+      "why": "Fair, equal laws are what protect rights in practice. Without them, the powerful can do as they like, so rights are usually the first thing to disappear.",
+      "explain": "Rights and the rule of law work together: take away fair laws and independent courts, and rights lose their protection."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Every right you hold implies a **responsibility** to respect the same right in others. Your right to free speech does not include the right to bully, threaten or spread lies about someone else, because they hold rights too."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kabir posts a made-up rumour about a classmate in the class group chat. When told off, he says, 'I have freedom of speech!' Is he right?",
+      "options": [
+        "Yes, freedom of speech means you can say anything about anyone",
+        "Yes, because it was online, not at school",
+        "No, because only adults have freedom of speech",
+        "No, because free speech does not include spreading lies about someone else"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Every right comes with a responsibility to respect the same right in others. The classmate has rights too.",
+        "The same responsibilities apply online as in a classroom.",
+        "Children hold human rights too, including free speech. The problem is how he used it.",
+        null
+      ],
+      "explain": "Kabir's right to free speech comes with a **responsibility**: it does not include the right to bully or spread lies about someone else, because they hold rights too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Think of a simple example: you have a right to an education, and with it comes a responsibility to let your classmates learn as well. Your right to a clean environment comes with a responsibility not to spoil it for everyone else."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gov-rights-and-responsibilities/classroom-sikkim.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "Young children in school uniform writing in their notebooks at wooden desks, while a teacher sits among them and watches one child's work.",
+        "caption": "A classroom in East Sikkim. Every child here holds the right to an education.",
+        "credit": {
+          "title": "File:Classroom in East Sikkim, India (3848315549).jpg",
+          "author": "dhillan chandramowli",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Classroom_in_East_Sikkim%2C_India_(3848315549).jpg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Right or responsibility?",
+      "instructions": "Each right comes with a responsibility. Tap each one into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "right",
+            "label": "A right I hold"
+          },
+          {
+            "id": "resp",
+            "label": "A responsibility I have"
+          }
+        ],
+        "items": [
+          {
+            "text": "To go to school and learn",
+            "group": "right"
+          },
+          {
+            "text": "To keep quiet so my classmates can learn",
+            "group": "resp"
+          },
+          {
+            "text": "To say what I think",
+            "group": "right"
+          },
+          {
+            "text": "Not to spread lies about other people",
+            "group": "resp"
+          },
+          {
+            "text": "To enjoy a clean park",
+            "group": "right"
+          },
+          {
+            "text": "To put my litter in the bin",
+            "group": "resp"
+          }
+        ]
+      },
+      "explain": "Each right on the list is paired with a responsibility: learning with letting others learn, speaking freely with not spreading lies, and a clean park with not littering. Rights and responsibilities are two sides of the same coin."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Rights and responsibilities are therefore two sides of the same coin. A society only works when people claim their own rights *and* accept the responsibilities that protect everyone else's."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Flip the coin",
+      "body": "To find the responsibility hiding behind any right, turn *I have a right to…* into *so I must let others…*. I have a right to learn, **so I must let others** learn too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **citizen** is a recognised member of a community or country, holding both rights and responsibilities. An **active citizen** goes further than simply obeying the law — they take part in improving their community."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Active citizenship can be small or large: voting when old enough, volunteering, joining a school council, recycling, standing up against unfair treatment, or peacefully campaigning for a cause they believe in."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these four children in Bengaluru is being an **active citizen**?",
+      "options": [
+        "Arjun, who never breaks any rules but stays out of everything",
+        "Meera, who organises a Sunday clean-up of the lake near her home",
+        "Dev, who complains about the dirty lake but does nothing",
+        "Sara, who throws her wrappers in the lake when nobody is looking"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Obeying the law matters, but an active citizen goes further and takes part in improving the community.",
+        null,
+        "Noticing a problem is a start, but an active citizen takes part in fixing it.",
+        "That spoils the lake for everyone else. It is the opposite of active citizenship."
+      ],
+      "explain": "Meera goes further than obeying the law: she volunteers to improve her community. That is **active citizenship**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The idea rests on a simple truth: a healthy society is not something that just happens to us — it is something we help to build. Democracies in particular depend on citizens who are willing to take part, not just look on."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "An active citizen is simply someone who never breaks the law.",
+      "answer": false,
+      "why": "Obeying the law is part of being a citizen, but an active citizen goes further: they take part in improving their community, for example by volunteering or joining a school council.",
+      "explain": "A healthy society is something we help to build, not something that just happens to us."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "You are already a citizen of several communities at once — your school, your town, your country and, increasingly, the online world. Each brings its own rights and responsibilities."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "**Digital citizenship** is a modern example: online you have a right to be safe and respected, and a responsibility to treat others kindly, protect your privacy and not spread false information. The same principles of respect and fairness apply, whether the community is a classroom or a social network."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A message in your family WhatsApp group says 'All schools closed tomorrow!' but gives no source. What is the responsible thing to do?",
+      "options": [
+        "Forward it to every group straight away, just in case",
+        "Check it with your school or an official source before sharing it",
+        "Add your home address so people know where you live",
+        "Reply that whoever sent it is stupid"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "If it is false, forwarding it spreads false information to many more people.",
+        null,
+        "Sharing your address goes against your responsibility to protect your privacy.",
+        "Digital citizens treat others kindly, even when they disagree."
+      ],
+      "explain": "A digital citizen has a responsibility **not to spread false information**. Checking an official source first is how you meet it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "Acting as a responsible citizen in these everyday settings is practice for the larger role you will play as an adult — as a voter, a worker and a member of the wider global community."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: in an online class group, some students start mocking a new girl's accent. Which response best shows good citizenship?",
+      "options": [
+        "Join in so the group does not turn on you",
+        "Leave the group and say nothing to anyone",
+        "Post a kind message, refuse to join in, and tell a trusted adult",
+        "Share screenshots of the mocking in other groups for a laugh"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That breaks the responsibility to treat others kindly. She has a right to be respected online.",
+        "Staying safe matters, but an active citizen also stands up against unfair treatment.",
+        null,
+        "That spreads the unkindness further, which harms her even more."
+      ],
+      "explain": "Online, everyone has a right to be safe and respected. Treating her kindly and standing up against unfair treatment, safely, by telling a trusted adult, is what an active, responsible citizen does."
+    }
+  ]
+}

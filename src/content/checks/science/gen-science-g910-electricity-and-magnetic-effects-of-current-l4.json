@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "When current flows through a resistor, the drifting electrons collide with the lattice ions and transfer energy to them. The ions vibrate more vigorously — the conductor gets hot. This unavoidable conversion of electrical energy into heat is the **heating effect of current**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Derivation.** In time *t*, a charge Q = I t passes through a resistor with pd V across it. The work done by the source on this charge is\n\nW = V Q = V I t\n\nIf all of it appears as heat, H = V I t. Substituting V = I R from Ohm's law gives **Joule's law of heating**:\n\n`H = I² R t`   (in joules, with I in A, R in Ω, t in s)"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A current of 2 A flows through a 20 Ω coil for 10 s. The heat produced is ___ J.",
+      "accepted": [
+        "800"
+      ],
+      "explain": "H = I² R t = 2² x 20 x 10 = 4 x 20 x 10 = **800 J**. Square the current before you multiply."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Joule's law in words:** the heat produced in a resistor is directly proportional to\n- the **square of the current** (I²),\n- the **resistance** (R), and\n- the **time** (t) for which the current flows.\n\nThe I² dependence is the single most important idea here: **doubling the current quadruples the heat**. That is why a small increase in current can burn out a component, and why power is transmitted at high voltage and low current."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The current through a heater coil is **tripled**, with the same resistance and the same time. The heat produced becomes…",
+      "options": [
+        "3 times as much",
+        "6 times as much",
+        "9 times as much",
+        "the same"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would be true if H ∝ I. But the current is squared in H = I² R t.",
+        "Squaring 3 gives 9, not 6.",
+        null,
+        "More current means more collisions per second, so more heat."
+      ],
+      "explain": "H ∝ I², so 3 times the current gives 3² = **9 times** the heat. That is why a small rise in current can burn out a component."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Square first",
+      "body": "In H = I² R t, the **only** thing squared is the current. Work out I² first, then multiply by R and t. Forgetting the square is the commonest slip: 5 A, 10 Ω, 30 s gives 7500 J, not 1500 J."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Wanted heating:** electric iron, geyser, heater, toaster, incandescent bulb filament, fuse wire.\n**Unwanted heating:** motors, transformers, computer chips and connecting cables, where the heat wastes energy and must be removed by fans or heat sinks."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Wanted or unwanted heat?",
+      "instructions": "Tap each device into the right group: is the heat the whole point, or wasted energy?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "w",
+            "label": "Heating is wanted"
+          },
+          {
+            "id": "u",
+            "label": "Heating is unwanted"
+          }
+        ],
+        "items": [
+          {
+            "text": "Electric iron",
+            "group": "w"
+          },
+          {
+            "text": "Geyser",
+            "group": "w"
+          },
+          {
+            "text": "Toaster",
+            "group": "w"
+          },
+          {
+            "text": "Fuse wire",
+            "group": "w"
+          },
+          {
+            "text": "Ceiling fan motor",
+            "group": "u"
+          },
+          {
+            "text": "Transformer",
+            "group": "u"
+          },
+          {
+            "text": "Laptop's computer chip",
+            "group": "u"
+          },
+          {
+            "text": "Connecting cables",
+            "group": "u"
+          }
+        ]
+      },
+      "explain": "Irons, geysers, toasters and even **fuse wires** use the heat on purpose (a fuse *must* melt when the current is too big). In **motors, transformers, chips and cables** the heat is wasted energy, removed by fans or heat sinks."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Electric power** is the rate at which electrical energy is converted:\n\n`P = W / t = V I`\n\nThe SI unit is the **watt (W)**: 1 W = 1 J/s = 1 V x 1 A. Also 1 kW = 1000 W."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Using Ohm's law, there are **three equivalent forms** — and choosing the right one saves time:\n\n- `P = V I` — use when you know pd and current\n- `P = I² R` — use when the current is common, i.e. in a **series** circuit\n- `P = V² / R` — use when the pd is common, i.e. in a **parallel** circuit or across the mains"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Two different bulbs are both plugged into the 220 V mains, in parallel. To compare their powers from their resistances, which form is quickest?",
+      "options": [
+        "P = I² R",
+        "P = V² / R",
+        "P = V I",
+        "P = V / R"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That suits series, where the current is common. Here the pd is common.",
+        null,
+        "That needs each bulb's current, which you don't have.",
+        "V / R is the current, not the power."
+      ],
+      "explain": "In parallel (or across the mains) the **pd is common**, so use **P = V² / R**: the bulb with the smaller R has the bigger power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Power rating.** An appliance marked *220 V, 100 W* means it consumes 100 J per second **when operated at 220 V**. From this you can find its resistance and normal current:\n- R = V²/P = 220²/100 = 484 Ω\n- I = P/V = 100/220 = 0.45 A"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "An electric kettle is marked 220 V, 2200 W. When it works normally it draws a current of ___ A.",
+      "accepted": [
+        "10"
+      ],
+      "explain": "I = P / V = 2200 ÷ 220 = **10 A**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Commercial unit of energy.** The joule is far too small for billing, so electricity is sold in **kilowatt hours (kWh)**, popularly called one **\"unit\"**.\n\n1 kWh = 1000 W x 3600 s = **3.6 x 10^6 J**\n\nEnergy in kWh = (power in kilowatts) x (time in hours)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l4/electricity-meters.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "Five electricity meters mounted in a row on a wooden board on a wall in India, each with a counter window reading in kWh, with white porcelain fuse holders and grey boxes labelled with flat numbers below.",
+        "caption": "Electricity meters for five homes in a building. Each counter adds up the energy used, in kWh: one \"unit\" per kilowatt hour.",
+        "credit": {
+          "title": "File:Electricity meters in India.JPG",
+          "author": "Balaji Kasirajan",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electricity_meters_in_India.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the meters in the photo: each counter goes up by one for every kilowatt hour used. How many **joules** is one unit on the counter?",
+      "options": [
+        "1000 J",
+        "3600 J",
+        "3.6 x 10^6 J",
+        "60 J"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "1000 J is what 1 kW uses in one *second*. A unit is one *hour* at 1 kW.",
+        "3600 is the seconds in an hour. Multiply by 1000 W as well.",
+        null,
+        "60 doesn't come into it: an hour is 3600 seconds."
+      ],
+      "explain": "1 kWh = 1000 W x 3600 s = **3.6 x 10^6 J**. That is why bills use units, not joules."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Worked billing example.** A 1000 W geyser runs 2 hours a day for 30 days at ₹6.00 per unit.\n- Energy = 1.0 kW x 2 h x 30 = 60 kWh\n- Cost = 60 x 6.00 = **₹360**\n\nSwapping five 60 W incandescent bulbs for 9 W LEDs saves 255 W; over 6 hours a day for 30 days that is 45.9 kWh, or about ₹275 a month."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Run the air conditioner",
+      "instructions": "A 1.5 kW air conditioner, with electricity at ₹6 per unit. Drag to change how many hours a day it runs.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Hours a day",
+          "min": 1,
+          "max": 12,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Units used (kWh)",
+            "per": 1.5
+          },
+          {
+            "label": "Cost (₹)",
+            "per": 9
+          }
+        ],
+        "readout": "{x} hour(s) a day: 1.5 kW x {x} h = {0} kWh, which costs ₹{1} a day."
+      },
+      "challenge": {
+        "scenario": "A family plans to spend at most ₹54 a day on running their 1.5 kW air conditioner, with electricity at ₹6 per unit.",
+        "target": {
+          "x": 6
+        },
+        "ask": {
+          "prompt": "Use the slider to make the daily cost ₹54. How many hours a day can the AC run?",
+          "answer": 6,
+          "unit": "hours",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Hours a day slider and watch the Cost (₹) bar. Stop when it shows ₹54.",
+          "Find the cost of one hour first (1.5 kWh at the unit price), then see how many hours fit in ₹54."
+        ],
+        "explain": "One hour uses 1.5 kWh, costing 1.5 × ₹6 = ₹9. So ₹54 ÷ ₹9 = **6 hours** a day, which uses 9 kWh.",
+        "hi": {
+          "scenario": "एक परिवार अपने 1.5 kW के एयर कंडीशनर पर रोज़ ज़्यादा से ज़्यादा ₹54 ख़र्च करना चाहता है, और बिजली ₹6 प्रति यूनिट है।",
+          "prompt": "स्लाइडर से रोज़ का ख़र्च ₹54 बनाइए। AC रोज़ कितने घंटे चल सकता है?",
+          "unit": "घंटे",
+          "hints": [
+            "Hours a day स्लाइडर को खिसकाइए और Cost (₹) वाली पट्टी देखिए। जब वह ₹54 दिखाए, तब रुकिए।",
+            "पहले एक घंटे का ख़र्च निकालिए (यूनिट की दर पर 1.5 kWh), फिर देखिए कि ₹54 में कितने घंटे आते हैं।"
+          ],
+          "explain": "एक घंटे में 1.5 kWh लगता है, जिसका ख़र्च 1.5 × ₹6 = ₹9 है। तो ₹54 ÷ ₹9 = रोज़ **6 घंटे**, जिनमें 9 kWh लगता है।"
+        }
+      },
+      "question": {
+        "prompt": "The AC runs **8 hours a day**. What does it cost in a **30-day** month?",
+        "options": [
+          "₹72",
+          "₹2160",
+          "₹360",
+          "₹1440"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "₹72 is one day. Multiply by the 30 days.",
+          null,
+          "360 is the number of units (kWh) used in the month. Each unit costs ₹6, so multiply.",
+          "₹1440 would be 1 kW for 8 hours for 30 days. The AC is 1.5 kW."
+        ],
+        "explain": "Energy = 1.5 kW x 8 h x 30 = 360 kWh. Cost = 360 x ₹6 = **₹2160**. Power in kW, time in hours, and the answer comes out in units."
+      }
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "muKUmis91-o",
+        "duration": 588,
+        "title": "Electric power worked examples | Electricity | Class 10 Physics | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "muKUmis91-o",
+          "title": "Electric power worked examples | Electricity | Class 10 Physics | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "three worked problems: finding an appliance's power, and turning power and time into units of electricity and a bill."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, energy is counted in units (kWh). A **100 W** bulb is left on for **10 hours**. How many units is that?",
+      "options": [
+        "1000 units",
+        "10 units",
+        "0.1 unit",
+        "1 unit"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That multiplies watts by hours. Change 100 W into kilowatts first.",
+        "That uses 1 kW. 100 W is only 0.1 kW.",
+        "That forgets to multiply by the 10 hours.",
+        null
+      ],
+      "explain": "100 W = 0.1 kW, and 0.1 kW x 10 h = **1 kWh = 1 unit**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1.** A current of 5.0 A flows through a 10 Ω resistor for 30 s. Find the heat produced.\nH = I² R t = (5.0)² x 10 x 30 = 25 x 10 x 30 = **7500 J** (= 7.5 kJ)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Example 2.** Find the current drawn by an 1100 W appliance on a 220 V supply, and its resistance."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "1100 W on a 220 V supply. What's the first step for the current?",
+      "options": [
+        "I = P / V = 1100 / 220",
+        "I = V / P = 220 / 1100",
+        "I = P x V"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Upside down: that gives 0.2, far too small for an 1100 W appliance.",
+        "P = V I, so I = P ÷ V, not P x V."
+      ],
+      "explain": "From P = V I, the current is I = P / V = 1100 / 220 = 5 A.",
+      "reveal": "- I = P/V = 1100/220 = **5 A**"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "I = 5 A. What's the next step for the resistance?",
+      "options": [
+        "R = P / V = 1100 / 220",
+        "R = V² / P = 220² / 1100",
+        "R = P² / V"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That gives the current again, not the resistance.",
+        null,
+        "Check the units: power squared over volts is not ohms. Use P = V² / R."
+      ],
+      "explain": "From P = V² / R, R = V² / P = 48400 / 1100 = 44 Ω. (Check: V / I = 220 / 5 = 44 Ω too.)",
+      "reveal": "- R = V²/P = (220)²/1100 = 48400/1100 = **44 Ω**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Example 3 — the classic comparison.** A 60 W and a 100 W bulb, both rated 220 V, are connected (a) in parallel and (b) in series across a 220 V mains. Which glows brighter in each case?"
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Guess first: a 60 W and a 100 W bulb (both 220 V) are joined **in series** across the mains. Which glows brighter?",
+      "options": [
+        "The 100 W bulb",
+        "The 60 W bulb",
+        "They glow equally"
+      ],
+      "answer": 1,
+      "reveal": "In series the **60 W bulb** glows brighter. It has the higher resistance, and with the same current through both, P = I²R is larger for the larger R.",
+      "explain": "Surprising, but it follows from the resistances. The next cards work it out step by step."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "*First find their resistances (at rated conditions):*\n- R₆₀ = 220²/60 = 806.7 Ω\n- R₁₀₀ = 220²/100 = 484 Ω\nThe **lower**-power bulb has the **higher** resistance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "*(a) In parallel:* each bulb has the full 220 V across it, so use P = V²/R. The bulb with the **smaller** resistance dissipates more power — the **100 W bulb glows brighter**, exactly as rated.\n\n*(b) In series:* the same current I passes through both, so use P = I²R. Now the bulb with the **larger** resistance dissipates more power — the **60 W bulb glows brighter**! Each is also under-running, since the 220 V is shared.\n\nThis counter-intuitive result is a favourite of CBSE, ICSE and IGCSE examiners. The rule to remember: **in series, higher resistance means brighter; in parallel, lower resistance means brighter.**"
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Plugged into the mains in parallel, a 40 W bulb glows brighter than a 100 W bulb.",
+      "answer": false,
+      "why": "In parallel each bulb has the full 220 V, so P = V²/R. The 100 W bulb has the smaller resistance and gives the bigger power, exactly as rated.",
+      "explain": "In **parallel**, lower resistance means brighter, so the 100 W bulb wins. Only in **series** does the higher-resistance (lower-watt) bulb glow brighter."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Which formula decides?",
+      "body": "Ask what the bulbs **share**. Same **current** (series)? Use P = **I²R**: bigger R, brighter. Same **pd** (parallel)? Use P = **V²/R**: smaller R, brighter."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 5,
+      "body": "**Example 4.** How many joules are there in 1 kWh?\n1 kWh = 1000 J/s x 3600 s = **3.6 x 10^6 J** = 3600000 J"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **fuse** is a short piece of wire made of a tin-lead alloy with a **low melting point** and a **higher resistance** than the circuit cable. It is connected **in series** with the appliance, and always in the **live wire**.\n\nWhen the current exceeds the fuse rating — through **overloading** (too many appliances in parallel) or a **short circuit** (live touching neutral, resistance almost zero, current enormous) — the heat I²Rt melts the fuse wire first. The circuit breaks, and the appliance and wiring are saved."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-electricity-and-magnetic-effects-of-current-l4/fuses-ok-and-melted.jpg",
+        "width": 960,
+        "height": 481,
+        "alt": "Two identical pink plug-in fuses side by side, each marked 32 V, seen through a small window. In the left fuse a thin metal strip runs across the window; in the right fuse the strip has melted away, leaving a gap.",
+        "caption": "Two 4 A fuses: the left one is fine; in the right one the fuse strip has melted and broken the circuit.",
+        "credit": {
+          "title": "File:4 A insert fuses - OK and melted.jpg",
+          "author": "Cjp24",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4_A_insert_fuses_-_OK_and_melted.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the right-hand fuse's strip has melted. What most likely happened in its circuit?",
+      "options": [
+        "The current was much smaller than usual",
+        "The voltage of the supply dropped",
+        "The fuse was connected in parallel",
+        "The current became larger than the fuse's rating, and the I²Rt heat melted the strip"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A small current makes very little heat. Fuses melt when the current is too *big*.",
+        "Lower voltage would mean less current and less heat.",
+        "A fuse is always in series, so all the current flows through it.",
+        null
+      ],
+      "explain": "Overloading or a short circuit pushed the current above the rating. The heat I²Rt melted the low-melting-point wire **first**, breaking the circuit and saving the wiring."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Why in the live wire, not the neutral?** If the fuse were in the neutral wire, blowing it would stop the current, but the appliance would remain **connected to the live line at 220 V** — anyone touching it could still receive a fatal shock. With the fuse in the live wire, a blown fuse isolates the appliance from the dangerous conductor."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An electrician fits a fuse in the **neutral** wire of an iron. A fault makes it blow. Why is the iron still dangerous?",
+      "options": [
+        "The iron is still connected to the live line at 220 V",
+        "The neutral wire still carries a large current",
+        "A blown fuse in the neutral makes the iron hotter",
+        "It isn't dangerous; a blown fuse anywhere makes it safe"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Once the fuse blows, no current flows. The danger is the voltage that is left.",
+        "No current flows once the fuse blows, so there is no heating.",
+        "The current stops, but the iron is still joined to the live wire. Touch it and you could complete a path to earth."
+      ],
+      "explain": "A fuse in the neutral stops the current but leaves the appliance **connected to the live line at 220 V**. In the live wire, a blown fuse cuts the appliance off from the dangerous conductor."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Choosing a rating.** A 1500 W geyser on 220 V draws 1500/220 ≈ 6.8 A, so a **10 A** fuse is fitted — comfortably above the working current but well below the cable's safe limit. Domestic lighting circuits typically use 5 A, and power circuits 15 A."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A 500 W mixer runs on 220 V, so it draws about 2.3 A. Which fuse is the best choice?",
+      "options": [
+        "2 A",
+        "5 A",
+        "30 A"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "2 A is below the working current, so the fuse would blow every time the mixer runs.",
+        null,
+        "30 A is far above the working current; a fault could overheat the wiring before it blew."
+      ],
+      "explain": "Pick a rating **comfortably above** the working current (2.3 A) but well below the cable's safe limit: **5 A**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "Modern homes use **MCBs (miniature circuit breakers)** instead: an electromagnet trips a switch when the current is excessive. Unlike a fuse, an MCB is simply reset, not replaced — but the physics of the danger it guards against is the same I²R heating.\n\nOne more everyday application: the humble **incandescent bulb** is a heating device that is 95% inefficient — only about 5% of the energy leaves as light. An LED of the same brightness draws about one-tenth the power, which is why the world switched."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "When an MCB trips, it has to be thrown away and replaced, just like a blown fuse.",
+      "answer": false,
+      "why": "An MCB uses an electromagnet to trip a switch. Once the fault is fixed, you simply reset it; a fuse wire has melted and must be replaced.",
+      "explain": "Both guard against the same danger, I²R heating from too much current. A fuse melts; an **MCB trips and is reset**."
+    }
+  ]
+}

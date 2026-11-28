@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A cinema-booking screen opens. It has a film poster, a list of show times, a big bright 'Book seats' button and some small print at the bottom. Where will most people's eyes land first?",
+      "options": [
+        "The top-left corner, because we read from left to right",
+        "Whatever is biggest, boldest or brightest, like the poster or the button",
+        "The small print at the bottom"
+      ],
+      "answer": 1,
+      "reveal": "Eyes don't read a screen line by line like a page in a book. They jump straight to whatever is biggest, boldest or brightest, and a good designer plans for that jump.",
+      "explain": "Controlling where the eye jumps first has a name, which the next card explains."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "When a screen appears, a user's eye does not read it like a book — it jumps to whatever is biggest, boldest or brightest. **Visual hierarchy** is the designer's control over that jumping: deliberately using **size**, **colour**, **contrast** and **position** so the most important element is seen first, the second most important second, and so on."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "On a food-delivery app, a designer makes the 'Pay ₹240' button large, dark blue on a white background, and puts it at the bottom where the thumb rests. Which hierarchy tools has she used?",
+      "options": [
+        "Size, colour and contrast, and position",
+        "Only colour",
+        "None: hierarchy is about the words on the button",
+        "Decoration, to make the screen look busy"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Colour is one of them, but look again: the button is also large, and it sits in a chosen place.",
+        "The words matter, but hierarchy is about how the button looks and where it sits: size, colour, contrast and position.",
+        "She hasn't added decoration. She has made one button stand out on a plain screen."
+      ],
+      "explain": "Large is **size**, dark blue on white is **colour** and **contrast**, and at the bottom by the thumb is **position**. Using all four makes 'Pay' the first thing the eye lands on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A well-organised screen has one clear hero: on a music app it might be the play button; on a ticket app, the 'Buy' button. If everything is big, bold and colourful, *nothing* stands out — hierarchy comes from restraint, not decoration."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "To make a quiz app exciting, the designer should make every button big, bold and brightly coloured.",
+      "answer": false,
+      "why": "If everything is big, bold and colourful, nothing stands out. The eye has nowhere to land first.",
+      "explain": "Hierarchy comes from **restraint**: one hero element (say, 'Start quiz') stands out, and everything else is made quieter."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "One hero per screen",
+      "body": "Think of a film poster: one star's face is huge, everyone else is smaller. Before you design a screen, name its one hero in a single sentence (\"This screen is for *booking a seat*\"). Then turn the volume down on everything else."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "A quick way to plan hierarchy is to rank your screen's contents: what must users see first, what second, what can stay quiet? Then let size and contrast follow the ranking."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Rank the contents of a train-ticket booking screen, from what users must see first to what can stay quiet.",
+      "items": [
+        "The 'Book ticket' button",
+        "The two stations and the date of travel",
+        "The link to the terms and conditions"
+      ],
+      "explain": "The button is the reason the screen exists, so it is the hero. The stations and date come next, so users can check them before booking. The terms link must be there, but it can stay small and quiet. Size and contrast then follow this ranking."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Navigation** is how users move between screens, and its golden rule is simple: users should always know *where they are*, *where they can go*, and *how to get back*. An app that breaks any of the three feels like a maze."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Arjun opens the 'Thursday timetable' screen in his school app. The title tells him where he is and the tab bar shows the other sections, but there is no back arrow and the phone's back button closes the whole app. Which part of the golden rule is broken?",
+      "options": [
+        "Where he is",
+        "Where he can go",
+        "How to get back",
+        "Nothing is broken"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The title 'Thursday timetable' tells him where he is.",
+        "The tab bar shows him the other sections he can go to.",
+        null,
+        "Arjun can't return to the screen he came from without starting the app again. That breaks one of the three."
+      ],
+      "explain": "Users should always know where they are, where they can go and **how to get back**. With no way back, Arjun has to restart the app: that is what makes an app feel like a maze."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Designers rely on familiar patterns because users already know them: a **tab bar** along the bottom for an app's main sections, a back arrow at the top left, a magnifying glass for search. Inventing exotic navigation forces users to learn your app before they can use it — and most will simply leave."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Spot the familiar patterns",
+      "instructions": "This is a plain sketch of a ticket app's screen, called a wireframe. Put each label on the part of the screen it names.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 420\"><rect class=\"frame\" x=\"4\" y=\"4\" width=\"232\" height=\"412\" rx=\"22\"/><polyline class=\"line\" points=\"30,26 20,36 30,46\"/><text x=\"120\" y=\"42\" font-size=\"15\" text-anchor=\"middle\">Book a ticket</text><circle class=\"line\" cx=\"205\" cy=\"33\" r=\"8\"/><line class=\"line\" x1=\"211\" y1=\"39\" x2=\"219\" y2=\"47\"/><rect class=\"muted\" x=\"20\" y=\"70\" width=\"200\" height=\"90\" rx=\"10\" opacity=\"0.35\"/><rect class=\"muted\" x=\"20\" y=\"176\" width=\"160\" height=\"10\" rx=\"5\" opacity=\"0.5\"/><rect class=\"muted\" x=\"20\" y=\"196\" width=\"120\" height=\"10\" rx=\"5\" opacity=\"0.5\"/><rect class=\"muted\" x=\"20\" y=\"216\" width=\"180\" height=\"10\" rx=\"5\" opacity=\"0.5\"/><rect class=\"a1\" x=\"30\" y=\"262\" width=\"180\" height=\"52\" rx=\"12\"/><text x=\"120\" y=\"294\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\">Buy ticket</text><line class=\"line\" x1=\"4\" y1=\"356\" x2=\"236\" y2=\"356\"/><circle class=\"a2\" cx=\"45\" cy=\"386\" r=\"9\"/><circle class=\"line\" cx=\"95\" cy=\"386\" r=\"9\"/><circle class=\"line\" cx=\"145\" cy=\"386\" r=\"9\"/><circle class=\"line\" cx=\"195\" cy=\"386\" r=\"9\"/></svg>",
+          "alt": "A wireframe of a phone screen titled Book a ticket. Marker 1 is on an arrow pointing left at the top left, marker 2 on a magnifying glass at the top right, marker 3 on a large Buy ticket button in the middle, and marker 4 on a row of four round icons along the bottom.",
+          "caption": "A wireframe: a plain sketch of where everything sits on a screen."
+        },
+        "hotspots": [
+          {
+            "x": 10,
+            "y": 9,
+            "label": "Back arrow: how to get back"
+          },
+          {
+            "x": 87,
+            "y": 9,
+            "label": "Magnifying glass: search"
+          },
+          {
+            "x": 50,
+            "y": 69,
+            "label": "The hero: the main action"
+          },
+          {
+            "x": 50,
+            "y": 92,
+            "label": "Tab bar: the app's main sections"
+          }
+        ],
+        "distractors": [
+          "A menu five levels deep"
+        ]
+      },
+      "explain": "The back arrow sits at the **top left** and search is a **magnifying glass**, because that is where users already expect them. The **tab bar** along the bottom holds the main sections, and the big 'Buy ticket' button is the screen's one **hero**. Nothing here needs to be learned before it can be used."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A new music app hides its sections behind a wheel you turn by tilting your phone, instead of a tab bar. What is most likely to happen?",
+      "options": [
+        "Users will love it because it is new",
+        "Users must learn the app before they can use it, and many will simply leave",
+        "Nothing changes: users never notice navigation",
+        "Users will find songs faster than with a tab bar"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Novelty is fun for a moment, but users mainly want to play a song, not learn a new control.",
+        null,
+        "Users notice navigation the moment they can't find something.",
+        "A tab bar is already familiar. Everyone has to learn the tilting wheel first, which is slower."
+      ],
+      "explain": "Familiar patterns like a tab bar work because users **already know them**. Exotic navigation forces users to learn your app before they can use it, and most will simply leave."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Depth matters too. Every extra layer of menus is another place to get lost, so keep important screens within a couple of taps of the start. If a feature is buried five menus deep, to most users it does not exist."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "In a cricket-score app, 'Live scores' is 6 taps from the start screen. The designer wants it within 2 taps. How many taps must she remove? ___ taps",
+      "accepted": [
+        "4"
+      ],
+      "explain": "6 − 2 = **4** taps to remove. Live scores is what most users open the app for, so it belongs within a couple of taps of the start, perhaps right on the tab bar."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "The tap count",
+      "body": "List the three things users do most. For each one, start on the home screen and count your taps out loud. Anything that takes more than two or three taps is a feature most users won't find: move it closer to the start."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Accessibility** means designing so that everyone can use your product — including people with low vision, colour blindness or motor difficulties. Four basics carry most of the weight."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Contrast**: text must stand out clearly from its background — pale grey text on white looks stylish and excludes millions of readers. **Text size**: body text around 16 px or larger keeps reading comfortable. **Touch targets**: buttons need to be big enough for real fingers — around 44–48 px, roughly a fingertip — with space between them so a tap cannot hit two at once."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Grow the button",
+      "instructions": "Drag the slider to change the height of a button. Compare it with the fingertip guideline of about 48 px.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Button height (px)",
+          "min": 20,
+          "max": 64,
+          "step": 4,
+          "start": 24
+        },
+        "bars": [
+          {
+            "label": "Your button",
+            "per": 1
+          },
+          {
+            "label": "Fingertip guideline",
+            "per": 0,
+            "plus": 48
+          }
+        ],
+        "unit": "px",
+        "readout": "Your button is {0} px tall. The guideline is about {1} px."
+      },
+      "challenge": {
+        "scenario": "Students keep missing the 'Order' button on the school canteen app: it is only 24 px tall. For a big-print version of the app, the designer makes the button two and a half times its old height.",
+        "target": {
+          "x": 60
+        },
+        "ask": {
+          "prompt": "Set the slider to the new height. How tall is the button now?",
+          "answer": 60,
+          "unit": "px",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Two and a half times means the old height twice, plus half of it once more. Drag the slider and watch the Your button bar.",
+          "24 + 24 = 48, and half of 24 is 12. Add those, set the slider there and read the Your button bar."
+        ],
+        "explain": "Two and a half times 24 px is 24 + 24 + 12 = **60 px**. That is taller than the fingertip guideline of about 48 px, so even a big thumb can hit it without tapping something else by mistake.",
+        "hi": {
+          "scenario": "स्कूल कैंटीन ऐप पर विद्यार्थी 'Order' बटन बार-बार चूक जाते हैं: यह सिर्फ़ 24 px ऊँचा है। ऐप के बड़े अक्षरों वाले संस्करण के लिए डिज़ाइनर बटन को उसकी पुरानी ऊँचाई का ढाई गुना कर देती हैं।",
+          "prompt": "स्लाइडर को नई ऊँचाई पर रखिए। अब बटन कितना ऊँचा है?",
+          "unit": "px",
+          "hints": [
+            "ढाई गुना यानी पुरानी ऊँचाई दो बार, और फिर उसका आधा एक बार और। स्लाइडर खींचिए और Your button वाली पट्टी देखिए।",
+            "24 + 24 = 48, और 24 का आधा 12 है। इन्हें जोड़िए, स्लाइडर को वहाँ रखिए और Your button वाली पट्टी पढ़िए।"
+          ],
+          "explain": "24 px का ढाई गुना 24 + 24 + 12 = **60 px** है। यह उँगली वाले लगभग 48 px के मानक से ऊँचा है, इसलिए बड़ा अँगूठा भी इसे बिना गलती से कुछ और दबाए छू सकता है।"
+        }
+      },
+      "question": {
+        "prompt": "Set the button to 36 px. How many more pixels does it need to reach about 48 px?",
+        "options": [
+          "12 px",
+          "16 px",
+          "36 px",
+          "84 px"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "That would take it to 52 px. Find the difference: 48 − 36.",
+          "36 px is how tall it is now, not how much it must grow.",
+          "That adds the two heights together. You need the gap between them: 48 − 36."
+        ],
+        "explain": "48 − 36 = **12 px**. Touch targets of around 44–48 px match a real fingertip; smaller buttons get missed or tapped by accident."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Never rely on colour alone**: if an error is shown only by turning a box red, a colour-blind user may never see it; add an icon or message that says so in words."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/designing-an-app-screen/ishihara-test.jpg",
+        "width": 960,
+        "height": 657,
+        "alt": "An open book of colour-vision test cards. Each page shows a circle filled with small dots. On the left page, green dots form the number 5, and on the right page the number 7, among red, pink and yellow dots.",
+        "caption": "Ishihara test cards from 1948, used to check colour vision. Someone with red-green colour blindness may not be able to see the numbers hidden in the dots.",
+        "credit": {
+          "title": "File:Ishihara colour blindness test, London, England, 1948 Wellcome L0058975.jpg",
+          "author": "Unknown author (Wellcome Collection)",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishihara_colour_blindness_test%2C_London%2C_England%2C_1948_Wellcome_L0058975.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the numbers are shown only by a change of colour. A maths quiz app does the same thing: right answers turn green, wrong answers turn red, and nothing else changes. What is the best fix?",
+      "options": [
+        "Use brighter shades of red and green",
+        "Remove the colours completely",
+        "Tell colour-blind users to ask a friend",
+        "Keep the colours, and add a tick or cross and the words 'Correct' or 'Try again'"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A colour-blind user may still not tell the two shades apart, however bright they are.",
+        "The colours help many users. The problem is relying on colour *alone*.",
+        "That puts the job on the user. The design should work for everyone on its own.",
+        null
+      ],
+      "explain": "Never rely on colour alone. Keeping the colours **and** adding an icon and words means every user, colour-blind or not, knows whether the answer was right."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Around 1 in 12 men have some form of colour blindness — in a school of 800, that is dozens of your users. Accessibility is not an optional extra; it is designing for the users you actually have."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A school has 600 boys. If about 1 in 12 boys have some form of colour blindness, about how many colour-blind boys is that? ___",
+      "accepted": [
+        "50"
+      ],
+      "explain": "600 ÷ 12 = **50** boys. That is more than a whole classroom of users who could miss a message shown only in colour."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Who can use it?",
+      "instructions": "Sort each design choice: does it work for everyone, or does it shut some users out?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "all",
+            "label": "Works for everyone"
+          },
+          {
+            "id": "out",
+            "label": "Shuts some users out"
+          }
+        ],
+        "items": [
+          {
+            "text": "Dark text on a white background",
+            "group": "all"
+          },
+          {
+            "text": "Body text at 16 px or larger",
+            "group": "all"
+          },
+          {
+            "text": "Buttons about 48 px tall with a gap between them",
+            "group": "all"
+          },
+          {
+            "text": "A red box with a warning icon and the words 'Enter your PIN code'",
+            "group": "all"
+          },
+          {
+            "text": "Pale grey text on a white background",
+            "group": "out"
+          },
+          {
+            "text": "Body text at 10 px",
+            "group": "out"
+          },
+          {
+            "text": "Tiny buttons packed edge to edge",
+            "group": "out"
+          },
+          {
+            "text": "A box that only turns red when something is wrong",
+            "group": "out"
+          }
+        ]
+      },
+      "explain": "Strong **contrast**, body text of **16 px or more**, **fingertip-sized** buttons with space between them, and errors shown in **words and icons** as well as colour all work for everyone. Pale text, tiny text, cramped buttons and colour-only errors each shut out some of the users you actually have."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "\"Tap the green button\"",
+      "body": "Watch out for instructions that only name a colour, like \"tap the green button\". A colour-blind user may not know which one that is. Name the button by its words or its place instead: \"tap **Next** at the bottom\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Here is a designer's trick that costs nothing: lean back and **squint** at your screen until it blurs. Whatever you can still make out — one strong shape, one bright button — is what users will notice first. If the important button vanishes into the blur while a decorative banner dominates, your hierarchy is upside down."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Riya squints at her quiz app. Through the blur she can still see a big orange advert banner, but the 'Start quiz' button has disappeared. What should she do?",
+      "options": [
+        "Nothing: squinting isn't how real users look at screens",
+        "Make the banner even brighter",
+        "Make 'Start quiz' bigger and higher-contrast, and make the banner quieter",
+        "Add more text to the 'Start quiz' button"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Squinting shows what users will notice first, so it is a useful warning sign.",
+        "That makes the problem worse: the banner already steals the eye from the hero.",
+        null,
+        "More words don't make a button stand out. Size and contrast do."
+      ],
+      "explain": "Her hierarchy is **upside down**: decoration dominates and the hero vanishes. Giving 'Start quiz' more size and contrast, and quietening the banner, puts the hero back on top."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Squinting works because it strips away detail and leaves only size, contrast and position — exactly the ingredients hierarchy is built from. Do it before every design review, and encourage your test users to tell you the *first* thing their eye lands on. If their answer is not your hero element, redesign until it is."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The squint test works because it helps you read the small text on a screen more carefully.",
+      "answer": false,
+      "why": "Squinting blurs the screen so you *can't* read the details. What is left is only size, contrast and position, the ingredients of hierarchy.",
+      "explain": "The squint test hides the words on purpose, so you see the screen the way a quick glance does: by its biggest, strongest shapes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Open any app you find effortless and study it coldly: one clear action per screen, familiar navigation exactly where your thumb expects it, text you can read at arm's length. That 'obviousness' is not luck — it is hundreds of hierarchy, navigation and accessibility decisions made deliberately, then tested on real users and refined."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Accessible design also turns out to help everyone. High contrast helps a commuter reading in bright sunlight. Big touch targets help anyone using a phone one-handed on a bus. Captions help viewers in a noisy room. Designers call this the **curb-cut effect**, after pavement ramps built for wheelchairs that ended up helping parents with prams, travellers with suitcases and skateboarders alike."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/designing-an-app-screen/pram-ramp.jpg",
+        "width": 960,
+        "height": 480,
+        "alt": "A wet road with a raised kerb. In the middle of the kerb, a short concrete ramp slopes down from the footpath to the road, with a patch of bumpy grey tiles at the top.",
+        "caption": "A curb cut: a ramp where the kerb is lowered so wheels can roll from the footpath to the road.",
+        "credit": {
+          "title": "File:Pram Ramp.jpg",
+          "author": "Michael3",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pram_Ramp.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: ramps like this were built for wheelchair users. Which shows the curb-cut effect in an app?",
+      "options": [
+        "Big buttons, added for users with shaky hands, also let Kabir tap easily with one thumb while holding a rail on a crowded bus",
+        "A pale grey font that looks stylish on the designer's big screen",
+        "A feature that only wheelchair users are allowed to open",
+        "Hiding the settings so the home screen looks tidy"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Pale grey text shuts out readers with low vision. It helps nobody.",
+        "The curb-cut effect is about a design for some users that ends up helping everyone, not shutting others out.",
+        "That is about tidiness, and it hides features. It isn't designing for more users."
+      ],
+      "explain": "The **curb-cut effect**: a design made for some users ends up helping everyone. Big touch targets help users with motor difficulties, and also anyone using a phone one-handed on a bus."
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Six friends line up for a photo. In how many of the 720 possible orders are Riya and Dev standing next to each other? Guess first.",
+      "options": [
+        "About half of them (360)",
+        "One third of them (240)",
+        "Almost all of them (700)"
+      ],
+      "answer": 1,
+      "reveal": "Only **240** of the 720 orders, one third. Glue Riya and Dev into one block: 5 units give 5! = 120 orders, and the pair can stand as Riya-Dev or Dev-Riya, so 120 × 2 = 240. The next card shows this glue method.",
+      "explain": "Being next to each other is a real restriction: most orders split the two friends up."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Most restricted-counting problems fall into one of these patterns:\n- **Together (grouping) method:** if certain objects must be adjacent, tie them into a single block, arrange the blocks, then multiply by the internal arrangements of the block.\n- **Not-together (gap) method:** arrange the unrestricted objects first, then place the restricted objects into the gaps between and around them so they are never adjacent."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l4/ticket-queue.jpg",
+        "width": 960,
+        "height": 639,
+        "alt": "People standing one behind another in a queue at the ticket counter of Bharatpur Junction railway station, with timetable boards on the wall behind them.",
+        "caption": "A ticket queue at Bharatpur Junction: a queue is a row, so every order of the people in it is a different arrangement.",
+        "credit": {
+          "title": "File:Ticket Queue - Bharatpur Junction Railway Station - India (4609964299).jpg",
+          "author": "David Brossard",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ticket_Queue_-_Bharatpur_Junction_Railway_Station_-_India_(4609964299).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Five friends join a ticket queue, and two of them, siblings Anu and Vikram, insist on standing **next to each other**. In how many orders can the five stand?",
+      "options": [
+        "120",
+        "24",
+        "48",
+        "72"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "120 = 5! ignores the rule: it includes orders where the siblings are apart.",
+        "24 = 4! arranges the block and the other three, but forgets that inside the block it can be Anu-Vikram or Vikram-Anu.",
+        null,
+        "72 is the number of orders where the siblings are NOT together (120 − 48)."
+      ],
+      "explain": "Glue the siblings into one block: 4 units to arrange, 4! = 24. The block can be Anu-Vikram or Vikram-Anu, 2! = 2. Total 24 × 2 = **48**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "3 boys and 2 girls stand in a row so that the 2 girls are **never** next to each other. Use the gap method: arrange the boys (3!), then put the girls into the gaps (4P2). How many ways? ___",
+      "accepted": [
+        "72"
+      ],
+      "explain": "The boys stand in 3! = 6 orders, leaving 4 gaps: _ B _ B _ B _. The 2 girls take 2 different gaps in order: 4P2 = 12. Total 6 × 12 = **72**. Check: all 5! = 120 orders, minus the 48 with the girls together, is 72 too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Fixed positions:** fill the constrained positions first, then fill the rest.\n- **Complementary counting:** `favourable = total - unfavourable`; this is usually the fastest route for 'at least one' conditions.\n\nGolden rule: always deal with the *most restricted* choice first."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Using the letters of **KOCHI** once each, how many 5-letter arrangements **end with a vowel**?",
+      "options": [
+        "120",
+        "48",
+        "24",
+        "72"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "120 = 5! ignores the rule about the last letter.",
+        null,
+        "24 = 4! fills the other four places, but the last place has 2 choices of vowel, O or I.",
+        "72 counts the arrangements that end with a consonant (3 × 4!)."
+      ],
+      "explain": "Most restricted place first: the last letter is O or I, 2 ways. The other 4 letters fill the rest in 4! = 24 ways. Total 2 × 24 = **48**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Don't forget inside the glue",
+      "body": "Glued objects still swap places inside their block. Two glued people give × 2!, three glued people give × 3!. The most common slip is arranging the blocks and stopping there, which gives exactly half (or a sixth) of the right answer."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the steps of the together (glue) method in order.",
+      "items": [
+        "Tie the objects that must be adjacent into one block",
+        "Count the units: the block plus every other object",
+        "Arrange those units with a factorial",
+        "Multiply by the ways to arrange the objects inside the block"
+      ],
+      "explain": "Glue, count the units, arrange them, then remember the block can be rearranged inside. Leaving out the last step is the classic slip."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Arrange the 6 distinct letters of NUMBER so the two vowels U and E are always together.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "U and E must stay together in NUMBER. What's the next step?",
+      "options": [
+        "Arrange all 6 letters: 6! = 720",
+        "Tie U and E into one block, leaving 5 units to arrange: 5!",
+        "Put U and E in the first two places only"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "6! includes every order where U and E are apart. The rule has to be built in.",
+        null,
+        "The pair can sit anywhere in the word, not just at the start. Treat it as one unit and let it move."
+      ],
+      "reveal": "Tie (U, E) into one block. Now there are 5 units to arrange (the 4 consonants plus the block): `5! = 120`.",
+      "explain": "N, M, B, R and the block [UE] are 5 units: **5! = 120** arrangements."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The 5 units can be arranged in 5! = 120 ways. What's the next step?",
+      "options": [
+        "Stop: the answer is 120",
+        "Multiply by 2!, since the block can be UE or EU",
+        "Divide by 2!, because U and E are together"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "120 counts each block order only once. UE and EU are different spellings, so both count.",
+        null,
+        "We divide only for identical objects. U and E are different letters, so their swap is a new arrangement."
+      ],
+      "reveal": "Inside the block the two vowels can switch: `2! = 2`.\n\nTotal `= 5! x 2! = 120 x 2 = 240`.",
+      "explain": "Every one of the 120 block arrangements comes in two versions, UE and EU: 120 × 2 = **240**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Glue three together",
+      "instructions": "Five cousins sit in a row of 5 seats, and the 3 youngest must sit side by side. Work out the number of seatings, then place the dot.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 60,
+        "divisions": 15,
+        "target": 9,
+        "format": "integer"
+      },
+      "explain": "Glue the 3 youngest into one block: the block and the 2 others make 3 units, 3! = 6. Inside the block the three can sit in 3! = 6 orders. Total 6 × 6 = **36**. A dot at 12 used × 2! for a block of three."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Arrange the 7 different letters of KITCHEN so that the vowels I and E are always together. How many arrangements? ___",
+      "accepted": [
+        "1440"
+      ],
+      "explain": "Glue I and E: 5 consonants + 1 block = 6 units, 6! = 720. The block can be IE or EI: × 2! = 2. Total 720 × 2 = **1440**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "*From 4 red and 3 blue distinct balls, choose 3 so that at least one is blue.*\n\nInstead of adding several cases, subtract the unwanted case (no blue at all):"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We want selections of 3 balls (from 4 red and 3 blue) with at least one blue. What's the next step?",
+      "options": [
+        "Count all selections of 3 from the 7 balls: 7C3",
+        "Count the blue balls: 3",
+        "Count ordered selections: 7P3"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That's just how many blue balls there are, not how many selections. Start from the total number of selections.",
+        "A selection of balls has no order, so use combinations."
+      ],
+      "reveal": "- Total selections: `7C3 = 35`.",
+      "explain": "7C3 = (7 × 6 × 5)/(3 × 2 × 1) = **35** selections, with no rule yet."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "There are 35 selections in total. What's the next step?",
+      "options": [
+        "Count the selections with exactly one blue",
+        "Count the unwanted selections: no blue, all 3 from the 4 red",
+        "Count the selections that are all blue"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is one of three cases (one, two or three blue). The complement avoids all three cases at once.",
+        null,
+        "All-blue selections are WANTED (they have at least one blue). Remove the ones with none."
+      ],
+      "reveal": "- Selections with no blue (all 3 from the 4 red): `4C3 = 4`.",
+      "explain": "The opposite of 'at least one blue' is 'no blue': all 3 from the 4 red, 4C3 = **4**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "35 selections in all, 4 with no blue. What's the next step?",
+      "options": [
+        "Add: 35 + 4",
+        "Subtract: 35 − 4",
+        "Multiply: 35 × 4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The 4 no-blue selections are already inside the 35. Take them out, don't add them again.",
+        null,
+        "Multiplying is for stages that all happen. Here we remove unwanted cases from a total."
+      ],
+      "reveal": "- At least one blue: `35 - 4 = 31`.\n\nThe complement turns three cases into a single subtraction.",
+      "explain": "Favourable = total − unfavourable = 35 − 4 = **31**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A coin is tossed 4 times. The number of outcomes with at least one head is 2^4 − 1 = 15.",
+      "answer": true,
+      "why": "There are 2^4 = 16 outcomes in all. The only one with no head is TTTT, so 16 − 1 = 15 have at least one head.",
+      "explain": "'At least one' is the whole lot minus 'none', and 'none' is often a single easy case."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A group of 3 is chosen from 5 men and 4 women to plan a village fair. How many groups include **at least one woman**?",
+      "options": [
+        "84",
+        "74",
+        "10",
+        "40"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "84 = 9C3 is every group, including those with no woman.",
+        null,
+        "10 = 5C3 is the all-men groups: the ones you subtract.",
+        "40 counts only groups with exactly one woman (4 × 5C2). Groups with two or three women count too."
+      ],
+      "explain": "Total 9C3 = 84. No woman: 5C3 = 10. At least one woman: 84 − 10 = **74**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Read the constraint type before computing:\n- 'Always together' -> **glue** into a block, remember the internal factorial.\n- 'Never together' -> **gap method**, or total minus together.\n- 'At least' / 'at most' -> try **complementary counting** first.\n- 'Begins/ends with' or reserved seats -> **fill fixed positions first**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which strategy?",
+      "instructions": "Tap each problem into the strategy you would try first.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "glue",
+            "label": "Glue into a block"
+          },
+          {
+            "id": "gap",
+            "label": "Gap method"
+          },
+          {
+            "id": "comp",
+            "label": "Complement (total minus)"
+          }
+        ],
+        "items": [
+          {
+            "text": "The 3 books by one author must stay side by side",
+            "group": "glue"
+          },
+          {
+            "text": "Two best friends always sit next to each other",
+            "group": "glue"
+          },
+          {
+            "text": "No two vowels may be next to each other",
+            "group": "gap"
+          },
+          {
+            "text": "The 3 girls must have a boy between each of them",
+            "group": "gap"
+          },
+          {
+            "text": "A team of 4 with at least one teacher",
+            "group": "comp"
+          },
+          {
+            "text": "A 3-digit code with at least one repeated digit",
+            "group": "comp"
+          }
+        ]
+      },
+      "explain": "'Side by side' and 'next to each other' mean **glue**. 'No two together' and 'someone between them' mean the **gap method**. 'At least one' is quickest as **total minus none**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Write the strategy in words, then substitute numbers - it prevents mixing up 'together' with 'not together'."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Two answers that check each other",
+      "body": "Together and never-together always add up to the total. If you work out the 'together' count by gluing, then 'never together' is total − together. Doing it both ways (gap method and subtraction) is a free check on your answer."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a committee of 3 is chosen from 5 boys and 3 girls. How many committees have **at least one girl**?",
+      "options": [
+        "46",
+        "56",
+        "10",
+        "30"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "56 = 8C3 is every committee, including the all-boy ones. Take those away.",
+        "10 = 5C3 is the number of all-boy committees: the ones you remove, not the answer.",
+        "30 counts only committees with exactly one girl (3 × 5C2). Two- and three-girl committees count too."
+      ],
+      "explain": "Total 8C3 = 56. No girl means all 3 from the 5 boys: 5C3 = 10. At least one girl: 56 − 10 = **46**."
+    }
+  ]
+}

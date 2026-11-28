@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "English puts a small word in front of most singular countable nouns, and choosing it is not optional. **a / an** is the *indefinite article* — it means *one of several, and you cannot yet tell which one*: *I bought a book yesterday.* **the** is the *definite article* — it means *you and I both know exactly which one*: *I finished the book you lent me.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the exam hall Kabir whispers to his friend: *Can I borrow ___ pencil?* He doesn't mind which pencil he gets. Which word fits?",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "no word at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*The pencil* would mean one particular pencil you both already know about. Kabir will take any pencil at all.",
+        null,
+        "*An* goes before a vowel sound. *Pencil* starts with the consonant sound p.",
+        "*Pencil* is a singular countable noun, so it needs a small word in front of it. *Can I borrow pencil?* sounds unfinished."
+      ],
+      "explain": "Any one pencil, and the friend can't tell which one yet, so it is the indefinite article: *Can I borrow **a** pencil?*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Hindi, Mandarin and Russian have no articles at all, and Spanish uses *el* and *la* in places where English uses nothing, so the instinct is either to drop articles or to add too many. In English the article carries part of the meaning of the noun: leaving one out does not sound neutral, it sounds unfinished."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "No bare singular nouns",
+      "body": "A singular countable noun almost never stands alone. If you spot *book*, *bus* or *teacher* with nothing in front of it (no *a*, *an*, *the*, *my* or *this*), stop and add one. *I have new bicycle* becomes *I have **a** new bicycle*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "*Aarav has bicycle.* is a complete, correct English sentence.",
+      "answer": false,
+      "why": "*Bicycle* is a singular countable noun, so it needs an article or another small word in front of it: *Aarav has a bicycle* (or *his bicycle*, *the bicycle*).",
+      "explain": "Leaving the article out doesn't sound neutral in English, it sounds unfinished. This is the commonest slip for speakers of Hindi, which has no articles."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Watch what happens when the same thing is mentioned twice. *There is **a** new student in my class. **The** student sits next to me.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Why is it *a new student* the first time, but *the student* the second time?",
+      "options": [
+        "Because *the* is used for people and *a* is used for things",
+        "Because the first time the student is brand new information, and the second time your listener knows who you mean",
+        "Because the second sentence is shorter"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both articles work for people and things alike: *a teacher*, *the book*. What changes is what the listener knows.",
+        null,
+        "Sentence length has nothing to do with it. Ask: does the listener know which student yet?"
+      ],
+      "reveal": "The first mention is *a new student*, because the person is brand new information; the second is *the student*, because by then your listener knows exactly who you mean.",
+      "explain": "First mention: *a*. Once the listener can tell which one you mean: *the*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The same movement runs through longer speech: *I took **a** bus to school. **The** bus was late, so **the** teacher marked me absent.* *A bus* is any bus, *the bus* is the one you have just introduced, and *the teacher* is definite with no first mention at all, because a class has one teacher and everybody knows which."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Complete both blanks: *Papa bought ___ watermelon at the sabzi mandi. ___ watermelon weighed 6 kg!*",
+      "options": [
+        "the ... A",
+        "a ... A",
+        "an ... The",
+        "a ... The"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That's the wrong way round. The first time, the listener doesn't know about this watermelon yet; the second time, they do.",
+        "The second sentence talks about the same watermelon again, so the listener already knows which one.",
+        "*An* goes before a vowel sound, and *watermelon* starts with a w sound.",
+        null
+      ],
+      "explain": "First mention: ***a** watermelon* (new information). Second mention: ***The** watermelon* (the one just introduced)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "The articles are clues. Put this little story in order.",
+      "items": [
+        "Yesterday a parrot landed on our balcony.",
+        "The parrot was bright green with a red beak.",
+        "My sister gave the parrot a piece of guava, and it flew away happy."
+      ],
+      "explain": "*A parrot* has to come first: it brings the bird into the story. After that the listener knows which bird, so every later mention is *the parrot*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/english-additional-articles/waiting-for-school-bus.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "A young boy and girl in school uniform, white shirts, grey shorts and pinafore, striped ties and belts, standing and waiting.",
+        "caption": "Two students in Fatehpur, Uttar Pradesh, waiting for their school bus.",
+        "credit": {
+          "title": "File:Fatehpur-26-Waiting for school bus-20131008.jpg",
+          "author": "Daniel VILLAFRUELA.",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatehpur-26-Waiting_for_school_bus-20131008.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. The two students wait for their own school bus every morning, and nobody else's. Which word fits? *They are waiting for ___ school bus.*",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "no word at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*A school bus* would mean any school bus at all. They are waiting for one particular bus that everybody knows: theirs.",
+        null,
+        "*An* only goes before a vowel sound, and *school* starts with an s sound. Also, think: any bus, or one particular bus?",
+        "*Bus* is a singular countable noun here, so it needs an article."
+      ],
+      "explain": "Their school has one bus that everybody knows, just like a class has one teacher, so it is definite even without a first mention: *They are waiting for **the** school bus.*"
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Guess first: Ishaan found ___ one-rupee coin under the sofa. *One* starts with the vowel letter o. Which word fits?",
+      "options": [
+        "an",
+        "a"
+      ],
+      "answer": 1,
+      "reveal": "It is ***a** one-rupee coin*. Say *one* out loud: it starts with a w sound, a consonant sound. The letter doesn't matter; the sound does.",
+      "explain": "The next card shows the rule: *a* or *an* is chosen by the first sound you hear, not the first letter you see."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Use **an** before a *vowel sound*, not a vowel letter: *an hour*, *an honest reply*, *an MBA* — but *a university*, *a European city*, *a one-way street*, because those three begin with the consonant sounds /j/ and /w/."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Ears, not eyes",
+      "body": "Say the next word out loud and listen to its very first sound. *Honour* starts with an *o* sound, so **an** honour. *Unicorn* starts with a *you* sound, so **a** unicorn. *MP* starts with *em*, so **an** MP. Your ears choose the article, not your eyes."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "A or an?",
+      "instructions": "Say each word out loud, listen to its first sound, then put it in the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "a",
+            "label": "a"
+          },
+          {
+            "id": "an",
+            "label": "an"
+          }
+        ],
+        "items": [
+          {
+            "text": "umbrella",
+            "group": "an"
+          },
+          {
+            "text": "honour",
+            "group": "an"
+          },
+          {
+            "text": "one-day match",
+            "group": "a"
+          },
+          {
+            "text": "European tourist",
+            "group": "a"
+          },
+          {
+            "text": "X-ray",
+            "group": "an"
+          },
+          {
+            "text": "useful tip",
+            "group": "a"
+          },
+          {
+            "text": "MP",
+            "group": "an"
+          },
+          {
+            "text": "unicorn",
+            "group": "a"
+          },
+          {
+            "text": "egg",
+            "group": "an"
+          }
+        ]
+      },
+      "explain": "**an**: umbrella, honour (silent h), X-ray (*ex*), MP (*em*), egg: all start with a vowel sound. **a**: one-day (*w* sound), European, useful, unicorn (all *you* sounds): consonant sounds, even though the letters are vowels."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Some nouns are **uncountable** — *treated as a mass, not as separate items* — so they never take *a/an* and never take a plural -s: *advice*, *information*, *homework*, *furniture*, *luggage*, *bread*. Say *some advice* or *a piece of advice*, never *an advice*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The family is packing for a trip to Shimla. Which sentence is correct?",
+      "options": [
+        "Mum packed two luggages in the car.",
+        "Mum packed a luggage in the car.",
+        "Mum packed an luggage in the car.",
+        "Mum packed two pieces of luggage in the car."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Luggage* is uncountable, so it never takes a plural -s.",
+        "*Luggage* is uncountable, so it never takes *a* or *an*.",
+        "Uncountable nouns never take *a* or *an*, and *luggage* starts with a consonant sound anyway.",
+        null
+      ],
+      "explain": "*Luggage* is uncountable, like *advice*. To count it, count the pieces: *a piece of luggage*, ***two pieces of luggage***, or just *some luggage*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Use **no article at all**, the *zero article*, when you speak about plural or uncountable things in general: *Mangoes are expensive this year.* *Homework is boring.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/english-additional-articles/mangoes-market.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A basket heaped with green and yellow mangoes at a market stall, with bunches of bananas, red apples and oranges beside it, on sheets of newspaper.",
+        "caption": "A fruit stall in a market in West Bengal: mangoes, bananas, apples and oranges.",
+        "credit": {
+          "title": "File:Fresh mangoes for sale in an Indian market, in West Bengal.jpg",
+          "author": "Billjones94",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_mangoes_for_sale_in_an_Indian_market%2C_in_West_Bengal.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture of the fruit stall. Nikhil buys one orange and one banana from it. Which sentence is correct?",
+      "options": [
+        "Nikhil buys a orange and a banana.",
+        "Nikhil buys an orange and a banana.",
+        "Nikhil buys an orange and an banana.",
+        "Nikhil buys orange and banana."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Orange* starts with a vowel sound, so it takes *an*.",
+        null,
+        "*Banana* starts with a b sound, a consonant sound, so it takes *a*.",
+        "*Orange* and *banana* are singular countable nouns here, so each needs an article."
+      ],
+      "explain": "***an** orange* (vowel sound) and ***a** banana* (consonant sound): one new fruit each, so the indefinite article both times."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The stall owner says something true about **all** mangoes in general, not just the ones in his basket. Which sentence is correct?",
+      "options": [
+        "The mangoes are sweetest in May.",
+        "A mangoes are sweetest in May.",
+        "Mangoes are sweetest in May.",
+        "Mango are sweetest in May."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*The mangoes* points at particular mangoes, such as the ones in this basket. For mangoes in general, use no article.",
+        "*A* only goes with one thing, and *mangoes* is plural.",
+        null,
+        "*Mango* is singular, so it can't stand alone, and the verb *are* needs a plural subject."
+      ],
+      "explain": "Plural things spoken about in general take the **zero article**: ***Mangoes** are sweetest in May*, just like *Mangoes are expensive this year.*"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "TSd0uByBoTo",
+        "title": "Definite and indefinite articles | The parts of speech | Grammar | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 254,
+        "verified": {
+          "at": "2026-11-01",
+          "method": "oembed",
+          "id": "TSd0uByBoTo",
+          "title": "Definite and indefinite articles | The parts of speech | Grammar | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the difference between *the* and *a / an*, and why the sound that follows, not the spelling, decides between *a* and *an*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video and the lesson agree: the first sound decides between *a* and *an*. So why does *union* take **a**, not *an*, even though it starts with the letter u?",
+      "options": [
+        "Because *union* starts with a *you* sound, which is a consonant sound",
+        "Because the letter u is never a vowel",
+        "Because *union* is an uncountable noun",
+        "Because *a* is used before long words"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "U is often a vowel: *an umbrella*, *an uncle*. It is the sound, not the letter, that decides.",
+        "Uncountable nouns take no *a* at all. *A union* is countable, and the question is *a* or *an*.",
+        "Length has nothing to do with it: *an ox*, *a university*. Listen to the first sound."
+      ],
+      "explain": "*Union* begins with the consonant sound /j/, the sound of *you*, so it takes **a**, exactly like *a university* in the lesson."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You meet this the moment you open your mouth, not only in a writing paper. At the school canteen you ask for *a plate of rice* and *some water*; the next day you can just say *the usual*, because the person behind the counter already knows which plate you mean."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "At the canteen counter, Sana asks for one glass of lassi and something to drink after it. Which is correct? *Can I have ___ glass of lassi and ___ water, please?*",
+      "options": [
+        "the ... a",
+        "a ... some",
+        "an ... a",
+        "a ... a"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*The glass* would mean one glass the server already knows about, and *water* is uncountable, so never *a water*.",
+        null,
+        "*Glass* starts with a consonant sound, so *a*, and *water* is uncountable, so no *a* at all.",
+        "*A glass* is right, but *water* is uncountable: say *some water*."
+      ],
+      "explain": "***a** glass* (any one glass, countable) and ***some** water* (uncountable, so no *a/an*): just like *a plate of rice and some water*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "In class the same two words split the instruction: *Read **the** passage on page 12* points at one specific passage, while *Write **a** letter to your cousin* means any letter you invent. In exam writing tasks, missing and extra articles are among the most common errors in scripts from students whose first language has no articles, and they cost marks in every paragraph."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Proofread for articles",
+      "body": "Before you hand in writing, run one quick check. Find every singular countable noun: does each have *a*, *an*, *the* or a word like *my* in front? Then find every uncountable noun (*advice*, *homework*, *information*): make sure none has *a/an* or an -s."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Your teacher says *Solve the sum on the board.* She means you can pick any sum you like.",
+      "answer": false,
+      "why": "*The sum on the board* points at one specific sum that everyone can see. *Solve a sum* would mean any sum at all.",
+      "explain": "*The* points at one particular thing both of you can identify; *a* leaves it open, like *Write a letter to your cousin*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which sentence uses every article correctly?",
+      "options": [
+        "I need an information about the train to Jaipur.",
+        "She ate a apple and a orange at break.",
+        "Rice is cheap in our town, so we buy a big bag every month.",
+        "My cousin gave me a good advice about exams."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Information* is uncountable: *some information*, never *an information*.",
+        "*Apple* starts with a vowel sound, so *an apple*; *orange* does too, so *an orange*.",
+        null,
+        "*Advice* is uncountable: *some good advice* or *a piece of good advice*."
+      ],
+      "explain": "*Rice* in general takes the zero article, and *a big bag* is one countable bag, new to the listener. Every article in that sentence is doing its job."
+    }
+  ]
+}

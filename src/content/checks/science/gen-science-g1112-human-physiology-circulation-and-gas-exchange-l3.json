@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Blood is a tissue with a liquid matrix. About 55% is **plasma** and 45% is cells.\n\n- **Plasma** is roughly 90% water, carrying dissolved ions, glucose, amino acids, urea, hormones and plasma proteins (albumin, globulins and fibrinogen). It transports heat, nutrients and wastes and maintains osmotic balance."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A lab in Pune spins a 10 ml blood sample in a centrifuge until the cells settle at the bottom. Roughly how much of the tube is the pale yellow plasma on top?",
+      "options": [
+        "About 1 ml",
+        "About 4.5 ml",
+        "About 5.5 ml",
+        "About 9 ml"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is far too little: plasma is the larger part of blood, a little over half.",
+        "4.5 ml would be the cells (45%), not the plasma.",
+        null,
+        "9 ml is close to the share of plasma that is *water* (about 90%), not the share of blood that is plasma."
+      ],
+      "explain": "About **55%** of blood is plasma and 45% is cells, so 55% of 10 ml is about **5.5 ml** of plasma."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Red blood cells (erythrocytes)** are **biconcave discs** with *no nucleus and no mitochondria*, packed with the pigment **haemoglobin**. The biconcave shape gives a large surface-area-to-volume ratio and a short diffusion distance for oxygen. There are roughly 5 million per mm³."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l3/blood-cells-sem.jpg",
+        "width": 500,
+        "height": 326,
+        "alt": "A coloured electron-microscope photo of three blood cells: on the left a large red disc with a dip in its centre, in the middle a small spiky yellow fragment, and on the right a round blue cell covered in tiny bumps.",
+        "caption": "Real blood cells under a scanning electron microscope (colours added): a red blood cell (left), a platelet (middle) and a white blood cell (right).",
+        "credit": {
+          "title": "File:Red White Blood cells.jpg",
+          "author": "Electron Microscopy Facility at The National Cancer Institute at Frederick (NCI-Frederick)",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. The red blood cell is a disc that dips in the middle on both sides. What does this biconcave shape give it?",
+      "options": [
+        "Room for a nucleus in the thick rim",
+        "A way to swim through the plasma",
+        "A large surface area for its volume and a short distance for oxygen to diffuse",
+        "Spikes to catch and engulf bacteria"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Red blood cells have no nucleus at all, which leaves more room for haemoglobin.",
+        "Red cells are carried along by the blood; they don't swim.",
+        null,
+        "Engulfing pathogens is the job of phagocytes, a kind of white blood cell."
+      ],
+      "explain": "The **biconcave** shape gives a large surface-area-to-volume ratio and a short diffusion distance, so oxygen gets in and out of the cell quickly."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **White blood cells (leucocytes)** defend the body: **phagocytes** engulf pathogens; **lymphocytes** produce antibodies and coordinate immunity.\n- **Platelets** are cell fragments essential for **blood clotting**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which blood component?",
+      "instructions": "Tap each job or feature into the part of the blood it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "red",
+            "label": "Red blood cell"
+          },
+          {
+            "id": "white",
+            "label": "White blood cell"
+          },
+          {
+            "id": "plate",
+            "label": "Platelet"
+          }
+        ],
+        "items": [
+          {
+            "text": "Packed with haemoglobin",
+            "group": "red"
+          },
+          {
+            "text": "Biconcave disc",
+            "group": "red"
+          },
+          {
+            "text": "About 5 million in every mm³",
+            "group": "red"
+          },
+          {
+            "text": "Engulfs bacteria that get into a cut",
+            "group": "white"
+          },
+          {
+            "text": "Makes antibodies",
+            "group": "white"
+          },
+          {
+            "text": "A cell fragment, not a whole cell",
+            "group": "plate"
+          },
+          {
+            "text": "Helps a scraped knee stop bleeding",
+            "group": "plate"
+          }
+        ]
+      },
+      "explain": "**Red cells** carry oxygen in haemoglobin. **White cells** defend the body: phagocytes engulf pathogens and lymphocytes make antibodies. **Platelets** are cell fragments that make blood clot."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Because red cells lack a nucleus and mitochondria, they cannot divide or use aerobic respiration — leaving maximum room for haemoglobin and ensuring they do not consume the oxygen they carry."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A red blood cell uses some of the oxygen it carries for its own aerobic respiration.",
+      "answer": false,
+      "why": "Red cells have **no mitochondria**, so they cannot respire aerobically. That way they don't use up the oxygen they are delivering.",
+      "explain": "No nucleus and no mitochondria: more room for haemoglobin, and none of the cargo is used on the way."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "HQWlcSp9Sls",
+        "title": "Blood, Part 1 - True Blood: Crash Course Anatomy & Physiology #29",
+        "channel": "CrashCourse",
+        "duration": 599,
+        "verified": {
+          "at": "2026-11-25",
+          "method": "oembed",
+          "id": "HQWlcSp9Sls",
+          "title": "Blood, Part 1 - True Blood: Crash Course Anatomy & Physiology #29",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "what plasma carries, why red blood cells have no nucleus, and which cells defend you and which help blood clot."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video goes through the parts of blood. Which part is a piece of a cell rather than a whole cell?",
+      "options": [
+        "Red blood cells",
+        "Lymphocytes",
+        "Phagocytes",
+        "Platelets"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Red cells are whole cells, even though they have lost their nucleus.",
+        "Lymphocytes are whole white blood cells that make antibodies.",
+        "Phagocytes are whole white blood cells that engulf pathogens.",
+        null
+      ],
+      "explain": "**Platelets** are cell fragments, and they are essential for blood clotting."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Haemoglobin (Hb)** is a globular protein with four polypeptide chains, each holding a **haem group** containing an **Fe²⁺** ion that binds one O₂ molecule. So one haemoglobin can carry up to **four** oxygen molecules:\n\n`Hb + 4O₂ ⇌ Hb(O₂)₄` (oxyhaemoglobin)"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "One red blood cell holds about 270 million haemoglobin molecules. When all of them are fully saturated, the cell carries about ___ million oxygen molecules.",
+      "accepted": [
+        "1080",
+        "1,080"
+      ],
+      "explain": "Each haemoglobin has **four** haem groups, each with an Fe²⁺ that binds one O₂. So 270 million × 4 = **1080 million** O₂ molecules."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The amount of oxygen bound depends on the **partial pressure of oxygen (pO₂)**, also called oxygen tension. A graph of percentage saturation of haemoglobin against pO₂ is the **oxygen dissociation curve**, and it is **sigmoid (S-shaped)**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The S-shape arises from **cooperative binding**: when the first O₂ binds, it changes the shape of haemoglobin, making it *easier* for the next O₂ molecules to bind. This is why the curve rises steeply in the middle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why is it easier for the second and third oxygen molecules to bind to haemoglobin than the first?",
+      "options": [
+        "There is more oxygen in the blood by then",
+        "The first O₂ changes haemoglobin's shape, making the other sites easier to fill",
+        "The later haem groups contain more iron",
+        "The first O₂ is used up by the red blood cell"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The pO₂ around the cell hasn't changed; it is haemoglobin itself that has changed.",
+        null,
+        "All four haem groups are the same: one Fe²⁺ each.",
+        "Red cells don't use the oxygen they carry (no mitochondria)."
+      ],
+      "explain": "This is **cooperative binding**: once the first O₂ binds, haemoglobin changes shape and the next O₂ molecules bind more easily. That makes the curve **sigmoid**, rising steeply in the middle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "- In the **lungs**, pO₂ is high (about 13.3 kPa / 100 mmHg), so haemoglobin becomes ~95–98% saturated — it **loads** oxygen.\n- In **respiring tissues**, pO₂ is low, so haemoglobin gives up oxygen — it **unloads**. The steep part of the curve means a small fall in pO₂ releases a large amount of O₂ exactly where it is needed."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Haemoglobin leaves the lungs 98% saturated. In a resting thigh muscle it falls to 73% saturated. It has unloaded ___ % of its total oxygen-carrying capacity.",
+      "accepted": [
+        "25"
+      ],
+      "explain": "Oxygen unloaded = saturation when loaded − saturation after unloading = 98 − 73 = **25%**. In an exercising muscle the pO₂ is lower, so much more is unloaded."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "The steep middle pays out",
+      "body": "Tissue pO₂ sits on the **steep** part of the S-curve. There, a small drop in pO₂ means a big drop in saturation, so a muscle that uses a little more oxygen automatically gets a lot more delivered."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "During a 400 m race your leg muscles make lots of carbon dioxide. What do you think this does to haemoglobin passing through them?",
+      "options": [
+        "It grips oxygen more tightly",
+        "It lets go of oxygen more easily",
+        "It makes no difference to oxygen"
+      ],
+      "answer": 1,
+      "reveal": "Carbon dioxide lowers the pH, and that makes haemoglobin **let go of oxygen more easily**, right where it is needed.",
+      "explain": "This is the **Bohr shift**: more CO₂ means lower affinity, so more oxygen is unloaded."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Actively respiring tissues produce **carbon dioxide**, which lowers the pH of the blood. A higher pCO₂ (lower pH) reduces haemoglobin's **affinity** for oxygen, shifting the whole dissociation curve to the **right**. This is the **Bohr shift (Bohr effect)**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "At any given pO₂, a right-shifted curve means haemoglobin is *less* saturated, so it **releases more oxygen**. This is elegant: the tissues that are working hardest generate the most CO₂ and therefore automatically receive the most oxygen."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l3/dissociation-curves.png",
+        "width": 439,
+        "height": 413,
+        "alt": "A graph of haemoglobin saturation (0 to 100 percent) against PO2 (0 to 100 mmHg). A thick blue S-shaped curve sits in the middle. A green dotted curve lies to its left, labelled higher pH, lower DPG and lower temperature. A red dotted curve lies to its right, labelled lower pH, higher DPG and higher temperature, with a note saying Bohr effect: more CO2, lower pH.",
+        "caption": "The oxygen dissociation curve (blue) and how it shifts: left (green) when pH rises, right (red) when pH falls and temperature rises, as in a working muscle.",
+        "credit": {
+          "title": "File:Oxyhaemoglobin dissociation curve.png",
+          "author": "Ratznium at English Wikipedia Later versions were uploaded by Aaronsharpe at en.wikipedia.",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oxyhaemoglobin_dissociation_curve.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. At a pO₂ of 30 mmHg, how does the red (right-shifted) curve compare with the blue one, and what does that mean?",
+      "options": [
+        "Higher saturation, so the muscle receives less oxygen",
+        "The same saturation, because the pO₂ is the same",
+        "Lower saturation, so more oxygen has been released to the tissue",
+        "Higher saturation, so the blood carries more oxygen to the muscle"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Read the graph again: at the same pO₂ the right-shifted curve is lower, not higher.",
+        "A shifted curve gives a different saturation at the same pO₂; that is the whole point of the shift.",
+        null,
+        "On the right-shifted curve haemoglobin is less saturated, so it has given more oxygen away."
+      ],
+      "explain": "A right-shifted curve means haemoglobin is **less saturated** at any given pO₂, so it **releases more oxygen**: the hardest-working tissues get the most."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Related affinity differences:\n- **Fetal haemoglobin** has a *higher* affinity for oxygen than adult haemoglobin — its curve lies to the **left**. This lets the fetus load oxygen from the mother's blood across the placenta."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "- **Myoglobin** (in muscle) has an even higher affinity, acting as an oxygen store that only releases O₂ at very low pO₂."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put these from the HIGHEST affinity for oxygen (curve furthest to the left) to the LOWEST.",
+      "items": [
+        "Myoglobin in muscle",
+        "Fetal haemoglobin",
+        "Adult haemoglobin in resting tissue",
+        "Adult haemoglobin in a hard-working muscle (Bohr shift)"
+      ],
+      "explain": "**Myoglobin** holds on hardest (an oxygen store). **Fetal haemoglobin** lies left of adult haemoglobin so it can load oxygen from the mother's blood. A **Bohr shift** moves adult haemoglobin's curve to the right."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Left loads, right releases",
+      "body": "Curve shifted **left** = higher affinity: good at **loading** oxygen (fetus, myoglobin). Curve shifted **right** = lower affinity: good at **releasing** oxygen (a working muscle full of CO₂)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Carbon dioxide from respiring cells is transported in **three ways**:\n- About **5%** dissolves directly in the plasma.\n- About **10–20%** binds to haemoglobin (to the amino groups, not the haem) forming **carbaminohaemoglobin**.\n- The majority, about **70–85%**, travels as **hydrogencarbonate ions (HCO₃⁻)**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The carbon dioxide carried as carbaminohaemoglobin is bound to the haem group, in the same place as oxygen.",
+      "answer": false,
+      "why": "Carbon dioxide binds to haemoglobin's **amino groups**, not to the haem. The haem groups, with their Fe²⁺, are where oxygen binds.",
+      "explain": "Only about 10–20% of CO₂ travels this way; most of it (70–85%) travels as hydrogencarbonate ions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The hydrogencarbonate route works like this, inside the red blood cell:\n- CO₂ + H₂O → H₂CO₃, catalysed by the enzyme **carbonic anhydrase**.\n- H₂CO₃ dissociates: H₂CO₃ → H⁺ + HCO₃⁻."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- HCO₃⁻ diffuses out of the red cell into the plasma; to maintain electrical balance, **chloride ions (Cl⁻) move in** — the **chloride shift**.\n- The H⁺ ions are buffered by haemoglobin (forming haemoglobinic acid). This binding of H⁺ is what causes the **Bohr shift**, promoting oxygen release."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put the steps in a red blood cell passing a working muscle in order.",
+      "items": [
+        "CO₂ diffuses into the red blood cell",
+        "Carbonic anhydrase turns CO₂ and water into H₂CO₃",
+        "H₂CO₃ splits into H⁺ and HCO₃⁻",
+        "HCO₃⁻ diffuses out into the plasma and Cl⁻ moves in"
+      ],
+      "explain": "CO₂ + H₂O → H₂CO₃ (**carbonic anhydrase**) → H⁺ + HCO₃⁻. HCO₃⁻ leaves, and chloride moves in to balance the charge: the **chloride shift**. The H⁺ is buffered by haemoglobin, which helps it release oxygen."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "In the lungs, the whole process reverses: HCO₃⁻ re-enters the red cell, carbonic anhydrase reforms CO₂, and CO₂ diffuses into the alveoli to be exhaled."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Suppose a poison stopped carbonic anhydrase working inside red blood cells. What would happen?",
+      "options": [
+        "Haemoglobin could no longer carry any oxygen",
+        "Chloride ions would move into the red cells faster",
+        "More CO₂ would leave the blood in the lungs",
+        "Far less CO₂ would be turned into hydrogencarbonate, so the blood would carry CO₂ away from tissues much more poorly"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Oxygen binds to the haem groups; carbonic anhydrase isn't needed for that.",
+        "The chloride shift balances HCO₃⁻ leaving the cell. With little HCO₃⁻ made, there is little shift.",
+        "Carbonic anhydrase is also what reforms CO₂ in the lungs, so less would be released there too.",
+        null
+      ],
+      "explain": "Most CO₂ (70–85%) travels as **HCO₃⁻**, and that route depends on **carbonic anhydrase**, both to make HCO₃⁻ in the tissues and to turn it back into CO₂ in the lungs."
+    }
+  ]
+}

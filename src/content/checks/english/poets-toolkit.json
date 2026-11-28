@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Imagery** is descriptive language that appeals to the **senses** — sight, sound, smell, taste and touch — so the reader experiences a scene rather than just reading about it. A line like *the frost stitched silver lace across the window* makes you *see* the pattern and almost feel the cold. Poets prize imagery because a picture in the mind lasts far longer than a plain statement."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/poets-toolkit/frost-window.jpg",
+        "width": 500,
+        "height": 617,
+        "alt": "Close-up of feathery frost crystals spreading across a window pane, glowing gold and pink where low sunlight shines through them against a blue background.",
+        "caption": "Frost growing on a window pane. A poet sees crystals like these and writes about frost stitching silver lace.",
+        "credit": {
+          "title": "File:Frost on the window 01.jpg",
+          "author": "Alexandr frolov",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frost_on_the_window_01.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of frost on a window. Which line about it uses the strongest **imagery**?",
+      "options": [
+        "There was frost on the window this morning.",
+        "Frost forms when water vapour freezes on cold glass.",
+        "Feathers of ice crept across the glass, glinting gold in the first sun.",
+        "It was a very, very cold morning."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This tells us there was frost, but it gives the reader nothing to see or feel. It is a plain statement.",
+        "This is a true science fact, but it explains frost instead of letting the reader experience it.",
+        null,
+        "Repeating *very* says it was cold without making us feel the cold. Imagery shows; this only tells."
+      ],
+      "explain": "*Feathers of ice*, *crept* and *glinting gold* let you **see** the shape, the slow spreading and the colour of the frost. The other lines just state facts, so no picture forms in your mind."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*The rough bark scraped my palms as I climbed the neem tree.* Which sense does this line appeal to most strongly?",
+      "options": [
+        "Sight",
+        "Touch",
+        "Sound",
+        "Taste"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "You can picture the tree, but the key words *rough* and *scraped* are about what your skin feels.",
+        null,
+        "*Scraped* can make a small noise, but here it describes a feeling on the palms, not something heard.",
+        "Nothing in the line is eaten or tasted. Look at *rough* and *palms*."
+      ],
+      "explain": "*Rough* and *scraped my palms* describe what the skin feels, so the line appeals most strongly to **touch**. Naming the sense is the first step in explaining why an image feels real."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Strong imagery is often built from the other devices in this lesson: a metaphor, a simile or a burst of sound can each create an image. Think of imagery as the goal, and the specific devices as the tools that get you there."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Imagery is a single device, just like simile or metaphor.",
+      "answer": false,
+      "why": "Imagery is the goal: a picture in the reader's mind. Similes, metaphors and sound devices are tools that can build it.",
+      "explain": "Think of imagery as the result and the devices as the tools. A simile, a metaphor or a burst of sound can each create an image."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Run the five-sense scan",
+      "body": "Read a line and run down the list: **see, hear, smell, taste, touch**. Which sense lights up first? *Hot jalebis sizzling in oil* lights up hearing and taste at once. Naming the sense gives you the first words of your answer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **simile** compares two things using *like* or *as*: *the moon hung like a lantern.* A **metaphor** claims one thing *is* another: *the night was a black river.* And **personification** gives human qualities to something non-human: *the wind whispered through the reeds.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "*Ammu's laugh was a string of firecrackers.* Which device is this?",
+      "options": [
+        "Simile",
+        "Personification",
+        "Metaphor",
+        "Onomatopoeia"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "There is no *like* or *as*. The line says the laugh **was** firecrackers, so it is not a simile.",
+        "Ammu is a person, so giving her a laugh is not giving human qualities to something non-human.",
+        null,
+        "*Firecrackers* names a noisy thing, but it does not imitate a sound the way *bang* or *pop* would."
+      ],
+      "explain": "The line claims the laugh **is** a string of firecrackers, with no *like* or *as*, so it is a **metaphor**. It suggests her laugh is loud, sudden and bursts out in a quick chain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Each device forces two ideas together so the reader sees one thing in terms of another. The test for metaphor versus simile is simple: look for *like* or *as*. If they are there, it is a simile; if the poem states the comparison directly, it is a metaphor. Personification is easy to spot too — ask whether a non-human thing has been given a human action or feeling."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Two quick tests",
+      "body": "**Like / as test:** circle *like* or *as*. Found one? Simile. Not there, but one thing *is* another? Metaphor.\n\n**Person test:** could only a person do this? A fan that *groans*, a tree that *waves*: that is personification."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Sort the comparisons",
+      "instructions": "Tap each line into its group. Use the like / as test and the person test.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "simile",
+            "label": "Simile"
+          },
+          {
+            "id": "metaphor",
+            "label": "Metaphor"
+          },
+          {
+            "id": "person",
+            "label": "Personification"
+          }
+        ],
+        "items": [
+          {
+            "text": "The auto-rickshaw roared like a tiger.",
+            "group": "simile"
+          },
+          {
+            "text": "Her smile was as bright as a diya.",
+            "group": "simile"
+          },
+          {
+            "text": "He was as quiet as a mouse.",
+            "group": "simile"
+          },
+          {
+            "text": "The classroom was a zoo after lunch.",
+            "group": "metaphor"
+          },
+          {
+            "text": "The stars were diamonds scattered on black silk.",
+            "group": "metaphor"
+          },
+          {
+            "text": "The old ceiling fan groaned with every turn.",
+            "group": "person"
+          },
+          {
+            "text": "The mango tree waved its branches at us.",
+            "group": "person"
+          }
+        ]
+      },
+      "explain": "*Like* or *as* marks the three similes. The zoo and the diamonds are metaphors: the classroom **is** a zoo, the stars **are** diamonds. A fan cannot groan and a tree cannot wave, so those two give human actions to non-human things: personification."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "A0edKgL9EgM",
+        "duration": 338,
+        "title": "The art of the metaphor - Jane Hirshfield",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "A0edKgL9EgM",
+          "title": "The art of the metaphor - Jane Hirshfield",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how a simile is a comparison that admits it is comparing, why Shakespeare's *All the world's a stage* hits harder than a simile would, and Langston Hughes' crystal stair."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, Shakespeare's *All the world's a stage* is rewritten as *The world is like a stage*. What has the rewrite turned it into?",
+      "options": [
+        "Personification, because the world is acting",
+        "A simile, because it now uses *like*",
+        "Still a metaphor, because it compares two things"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing is given a human action or feeling here. Both lines compare the world to a stage.",
+        null,
+        "Both versions compare, but only one says the world **is** a stage. Run the like / as test on the rewrite."
+      ],
+      "explain": "*The world is like a stage* uses *like*, so it is a **simile**. Shakespeare's version states the comparison directly, so it is a metaphor, and the video argues that directness makes it feel stronger."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Before you read on: which of these words **imitates** the sound it names?",
+      "options": [
+        "quiet",
+        "thud",
+        "loud"
+      ],
+      "answer": 1,
+      "reveal": "*Thud* sounds like the dull, heavy noise it names. *Quiet* and *loud* describe sound, but saying them aloud sounds nothing like quiet or loud.",
+      "explain": "A word whose sound copies the noise it names has a special name, which the next card teaches."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Poetry is meant to be heard, so **sound devices** matter. **Alliteration** repeats the same starting sound in nearby words: *the wild waves whispered.* **Onomatopoeia** uses words that imitate the sounds they name: *hiss*, *clang*, *murmur*, *thud*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/poets-toolkit/temple-bells.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "Large brass bells and many small bells hanging from the branches of a huge old tree, tied with red thread, while worshippers sit and pray on the ground below.",
+        "caption": "Bells hanging from a tree at Tilinga Mandir in Tinsukia, Assam, a temple known for the bells devotees tie there.",
+        "credit": {
+          "title": "File:Bells at Tilinga Mandir.jpg",
+          "author": "Hiranmoy Boruah",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bells_at_Tilinga_Mandir.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture of the temple bells. A poet writes about them. Which line uses **onomatopoeia**?",
+      "options": [
+        "Bright brass bells bobbed in the breeze.",
+        "The bells were silver moons above our heads.",
+        "The big bells clanged and the small ones tinkled.",
+        "The bells hung from the oldest tree in town."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That repeats the *b* sound at the start of words: alliteration. None of the words imitates a bell's sound.",
+        "That says the bells **are** moons, with no *like* or *as*: a metaphor, not a sound word.",
+        null,
+        "This is a plain description. There is no word that copies a sound."
+      ],
+      "explain": "*Clanged* and *tinkled* imitate the deep and the light ringing of bells, so they are **onomatopoeia**. Say them aloud and you can almost hear the temple."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Sound can echo meaning. Soft, repeated *s* and *w* sounds can feel gentle or sinister; hard *c* and *k* sounds can feel harsh or sudden. When you analyse, listen for whether the *sound* of the words supports what the words are *saying* — that link between sound and sense is where a poem feels crafted rather than accidental."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*Cold claws clicked and cracked across the cave floor.* What do the repeated hard *c* / *k* sounds add?",
+      "options": [
+        "They make the scene feel gentle and soothing",
+        "They have no effect, because sound and meaning are separate",
+        "They make the line feel funny and light-hearted",
+        "They sound sharp and sudden, making the creature feel harsh and threatening"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Gentle, soothing sounds are soft ones like *s* and *w*. Hard *c* and *k* sounds work the other way.",
+        "The whole point of sound devices is that the sound of words can echo what they say.",
+        "Claws in a dark cave are not a comic image, and the hard sounds sharpen the danger rather than lighten it.",
+        null
+      ],
+      "explain": "The alliteration of hard *c* and *k* sounds is harsh and clicking, just like claws on stone, so the **sound supports the sense**: the creature feels sharp, sudden and menacing."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Sound, not spelling",
+      "body": "Alliteration is about the sound you **hear**, not the letter you see. *City cats* does not alliterate (an *s* sound, then a *k* sound), but *Faiz's phone fell* does, because *ph* sounds like *f*. Always say the words aloud."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "*Sita sold sweet sesame laddoos* uses alliteration.",
+      "answer": true,
+      "why": "*Sita*, *sold*, *sweet* and *sesame* all start with the same *s* sound, close together.",
+      "explain": "Repeating the same starting sound in nearby words is **alliteration**. Here the soft *s* sounds make the line feel light and pleasant, a good match for sweets."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Spotting a device is only half the marks; the rest comes from explaining its **effect**. Build a two-step habit: name the device precisely (*this is a metaphor*), then answer *what does it make the reader picture, feel or understand?*"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Analyse *The exam hall was a pressure cooker.* Put the steps in order.",
+      "items": [
+        "Name the device precisely: this is a metaphor.",
+        "Find the key words: *pressure cooker*.",
+        "Say what it makes the reader feel: heat and tension building until something might burst."
+      ],
+      "explain": "Name the device, zoom in on the exact words, then explain the effect. The effect comes from what a pressure cooker does: it traps heat and builds pressure until it whistles."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Push past empty phrases like 'it makes it more descriptive'. Be specific: *comparing the city to a black river suggests it is dark, deep and moving in currents the speaker cannot control.* Always tie the effect back to a particular word, because the exact word is where the meaning lives."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which sentence best explains the effect of *The exam hall was a pressure cooker*?",
+      "options": [
+        "It makes the writing more descriptive.",
+        "The metaphor compares the hall to a pressure cooker, suggesting the heat and tension are building until someone might burst.",
+        "It is a metaphor.",
+        "The exam hall was hot and the students were nervous."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is the empty phrase the lesson warns about. It could be said of any line in any poem.",
+        null,
+        "Naming the device is only half the job. What does it make the reader picture or feel?",
+        "This retells the line in plain words. It never mentions the device or the words *pressure cooker*."
+      ],
+      "explain": "The best answer names the device **and** ties a specific effect to the exact words *pressure cooker*: trapped heat and rising tension. That is the two-step habit."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "The swap test",
+      "body": "Read your explanation, then imagine pasting it under a different poem. If it still fits, like *it creates a picture in the reader's mind*, it is empty. A good explanation only works for **this** line, because it names this line's words."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Poems are short, so every word has to work hard — which is exactly why poets lean on these devices. The same tools power song lyrics, film scripts and advertising slogans, where a single vivid image has to land in seconds. When a song compares heartbreak to a *storm*, or a slogan alliterates to stick in your memory, you are meeting the poet's toolkit out in the wild."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A poster for a school fair says: *Fun, food and frolic!* Which device helps it stick in your memory?",
+      "options": [
+        "Simile",
+        "Personification",
+        "Onomatopoeia",
+        "Alliteration"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "There is no comparison with *like* or *as* here.",
+        "Nothing non-human is given human qualities.",
+        "None of the words imitates a sound.",
+        null
+      ],
+      "explain": "*Fun*, *food* and *frolic* repeat the same starting *f* sound: **alliteration**. Slogans use it because a repeated sound is easy to remember."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Learning to name and explain these devices does two things: it sharpens your own descriptive writing, and it lets you unlock how any crafted piece of language is working on you."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: *The hungry fire crackled and gobbled the dry sticks.* Which two devices work together here?",
+      "options": [
+        "Personification (*hungry*, *gobbled*) and onomatopoeia (*crackled*)",
+        "Simile and alliteration",
+        "Metaphor and simile",
+        "Onomatopoeia only"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There is no *like* or *as*, so there is no simile here.",
+        "There is no *like* or *as*, so there is no simile, and the fire is given a human appetite rather than called something else.",
+        "*Crackled* is onomatopoeia, but a fire cannot be *hungry* or *gobble*: those are human actions too."
+      ],
+      "explain": "A fire cannot be *hungry* or *gobble* food, so those words are **personification**, making the fire seem greedy and alive. *Crackled* imitates the sound, which is **onomatopoeia**. Together they let you see and hear a fire that devours everything."
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Scansion** is the marking-up of a line's stressed and unstressed syllables. English is a stress-timed language, so verse rhythm is built from patterns of stress, not from syllable-length as in Latin or Sanskrit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**The five feet you must know**\n- **Iamb** — unstressed + stressed (da-**DUM**): *a-**way***, *be-**cause***. The natural rhythm of English; sounds conversational, forward-moving.\n- **Trochee** — stressed + unstressed (**DUM**-da): ***Ty**-ger*, ***gar**-den*. Insistent, chanting, incantatory; used for spells, drums, urgency.\n- **Anapaest** — unstressed + unstressed + stressed (da-da-**DUM**): *in-ter-**vene***. Galloping, rushing, comic or breathless.\n- **Dactyl** — stressed + unstressed + unstressed (**DUM**-da-da): ***Half* a league**, ***mer**-ri-ly*. Falling, tumbling, elegiac or headlong.\n- **Spondee** — two consecutive stresses (**DUM-DUM**): ***Break, break***. Used sparingly for weight, blows or shock."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Say the word *begin* aloud: be-**GIN**. Which foot is it?",
+      "options": [
+        "A trochee",
+        "An iamb",
+        "A spondee",
+        "A dactyl"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A trochee is stressed first (**DUM**-da). *Begin* puts its stress second.",
+        null,
+        "A spondee has two stresses. *Be-* is unstressed.",
+        "A dactyl has three syllables. *Begin* has two."
+      ],
+      "explain": "Unstressed then stressed, da-**DUM**, is an **iamb**, the natural rhythm of English."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Tap out the beat",
+      "instructions": "Say each word aloud and clap on the strong syllable. Sort it: does the stress come second (iamb) or first (trochee)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "iamb",
+            "label": "Iamb: da-DUM"
+          },
+          {
+            "id": "tro",
+            "label": "Trochee: DUM-da"
+          }
+        ],
+        "items": [
+          {
+            "text": "below",
+            "group": "iamb"
+          },
+          {
+            "text": "return",
+            "group": "iamb"
+          },
+          {
+            "text": "delight",
+            "group": "iamb"
+          },
+          {
+            "text": "today",
+            "group": "iamb"
+          },
+          {
+            "text": "mother",
+            "group": "tro"
+          },
+          {
+            "text": "water",
+            "group": "tro"
+          },
+          {
+            "text": "pencil",
+            "group": "tro"
+          },
+          {
+            "text": "tiger",
+            "group": "tro"
+          }
+        ]
+      },
+      "explain": "be-**LOW**, re-**TURN**, de-**LIGHT**, to-**DAY** rise to the stress: **iambs**. **MO**-ther, **WA**-ter, **PEN**-cil, **TI**-ger fall away from it: **trochees**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Line lengths** (number of feet, not syllables)\n- monometer 1, dimeter 2, trimeter 3, **tetrameter 4**, **pentameter 5**, hexameter 6, heptameter 7.\n\nName a metre by combining the two: `foot type + line length`. Five iambs = **iambic pentameter** (10 syllables). Four trochees = **trochaic tetrameter** (8 syllables)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Feet and syllables",
+      "instructions": "Drag to change how many feet are in a line. Watch how many syllables a regular line needs with two-syllable feet and with three-syllable feet.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Feet per line",
+          "min": 1,
+          "max": 7,
+          "start": 5
+        },
+        "bars": [
+          {
+            "label": "Iambs or trochees (2 syllables each)",
+            "per": 2
+          },
+          {
+            "label": "Anapaests or dactyls (3 syllables each)",
+            "per": 3
+          }
+        ],
+        "unit": "syllables",
+        "readout": "{x} feet: {0} syllables with two-syllable feet, {1} with three-syllable feet. Metre counts feet, not syllables."
+      },
+      "challenge": {
+        "scenario": "Your class is writing a chant for Sports Day with a galloping rhythm: every foot is an anapaest, da-da-DUM. One perfectly regular line of the chant has 9 syllables.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to find the line length. How many feet does the line have?",
+          "answer": 3,
+          "unit": "feet",
+          "reads": "x"
+        },
+        "hints": [
+          "Move the Feet per line slider and watch the bar for anapaests. Stop when it shows 9 syllables.",
+          "Each anapaest has three syllables, so the number of feet is 9 divided by three. Then name the metre from the line-length list."
+        ],
+        "explain": "Each anapaest has 3 syllables, so 9 ÷ 3 = **3 feet**. Three feet is trimeter, so the line is **anapaestic trimeter**.",
+        "hi": {
+          "scenario": "आपकी कक्षा खेल दिवस के लिए दौड़ती लय वाला एक नारा लिख रही है: हर फ़ुट एक anapaest है, da-da-DUM। नारे की एक पूरी तरह नियमित पंक्ति में 9 syllables हैं।",
+          "prompt": "स्लाइडर से पंक्ति की लंबाई पता कीजिए। पंक्ति में कितने फ़ुट हैं?",
+          "unit": "फ़ुट",
+          "hints": [
+            "Feet per line स्लाइडर को खिसकाइए और anapaests वाली पट्टी देखिए। जब वह 9 syllables दिखाए, तब रुकिए।",
+            "हर anapaest में तीन syllables होते हैं, तो फ़ुट की संख्या = 9 को तीन से भाग। फिर line-length सूची से छंद का नाम बताइए।"
+          ],
+          "explain": "हर anapaest में 3 syllables हैं, तो 9 ÷ 3 = **3 फ़ुट**। तीन फ़ुट को trimeter कहते हैं, तो यह पंक्ति **anapaestic trimeter** है।"
+        }
+      },
+      "question": {
+        "prompt": "How many syllables are in a perfectly regular line of **anapaestic tetrameter**?",
+        "options": [
+          "8",
+          "12",
+          "16",
+          "7"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "8 is four two-syllable feet. An anapaest has three syllables: da-da-**DUM**.",
+          null,
+          "16 would be four feet of four syllables. An anapaest has three.",
+          "7 is the Tyger line, trochaic tetrameter with its last syllable dropped."
+        ],
+        "explain": "Tetrameter is **4 feet**, and each anapaest has **3 syllables**: 4 × 3 = **12**. The same four feet as trochees would give only 8."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Substitution matters more than regularity.** No good poet keeps a metre perfectly; the interest lies in the departures. A trochee substituted into the first foot of an iambic line (\"**Bat**-ter my heart\") jolts the reader awake. Write about the exception, not the rule."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Words that are their own feet",
+      "body": "The word **TRO-chee** is itself a trochee: stress first. Your heartbeat, da-**DUM**, da-**DUM**, is a run of **iambs**. When you forget which is which, say *trochee* and feel your pulse."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "I5lsuyUNu_4",
+        "duration": 321,
+        "title": "Why Shakespeare loved iambic pentameter - David T. Freeman and Gregory Taylor",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "I5lsuyUNu_4",
+          "title": "Why Shakespeare loved iambic pentameter - David T. Freeman and Gregory Taylor",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how stress patterns work in everyday speech, why Shakespeare wrote in iambic pentameter, and what your heartbeat has to do with it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video compares iambs to a heartbeat. Which description of an iamb matches that da-DUM beat?",
+      "options": [
+        "Stressed + unstressed",
+        "Two stresses in a row",
+        "Unstressed + stressed",
+        "Stressed + unstressed + unstressed"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Stressed then unstressed is a trochee, **DUM**-da: the beat falls instead of rising.",
+        "Two stresses together make a spondee, **DUM-DUM**.",
+        null,
+        "That is a dactyl, **DUM**-da-da."
+      ],
+      "explain": "An iamb is **unstressed + stressed**, da-**DUM**: the natural, forward-moving rhythm of English, which is why Shakespeare's lines can sound so close to speech."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem keeps a steady iambic beat, then one line suddenly opens with a stressed word: \"**NEV**-er a-**GAIN**…\". What is most worth writing about?",
+      "options": [
+        "That the poem is mostly iambic",
+        "The substitution: the line jolts the reader at that word",
+        "How many syllables the poem has altogether",
+        "That the poet made a mistake"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the rule. The interest lies in the departure from it.",
+        null,
+        "Counting the whole poem says nothing about meaning. Focus on the exception.",
+        "No good poet keeps a metre perfectly. Departures are choices, and they are the interesting part."
+      ],
+      "explain": "**Substitution matters more than regularity.** A trochee where an iamb should be jolts the reader awake, just like \"**Bat**-ter my heart\". Write about the exception, not the rule."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Line 1 — Shakespeare, Sonnet 18**\n*Shall I | compare | thee to | a sum | mer's day?*",
+      "hi": "**Line 1 — Shakespeare, Sonnet 18**\n*Shall I | compare | thee to | a sum | mer's day?*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Sonnet 18's line is split into feet. What's the next step?",
+      "options": [
+        "Mark which syllable in each foot is stressed",
+        "Find all the rhyming words in the sonnet",
+        "Decide that the poem is about summer"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Rhyme is a separate job. Scansion is about stress inside the line.",
+        "That is the topic, not the rhythm. Mark the stresses first."
+      ],
+      "reveal": "- Marking stresses: shall **I** / com-**pare** / thee **to** / a **sum** / mer's **day**.\n- Five feet, each unstressed-then-stressed → **iambic pentameter**, 10 syllables.",
+      "explain": "Once the feet are marked, find the stress in each. Five unstressed-stressed feet make **iambic pentameter**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- Effect: the metre is so close to speech that the extravagant compliment sounds reasonable, almost casual. That controlled ease is the poem's charm.\n\n**Line 2 — Blake, *The Tyger***\n*Tyger Tyger, burning bright*",
+      "hi": "- प्रभाव: metre बोलचाल के इतना निकट है कि यह अतिशयोक्तिपूर्ण प्रशंसा भी सहज, लगभग साधारण बातचीत जैसी लगती है। यही संयत सहजता कविता का आकर्षण है।\n\n**Line 2 — Blake, *The Tyger***\n*Tyger Tyger, burning bright*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now scan \"Tyger Tyger, burning bright\". What's the next step?",
+      "options": [
+        "Count the letters in each word",
+        "Look for a simile",
+        "Mark the stressed syllables"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Metre is about stressed and unstressed syllables, not letters.",
+        "There is no *like* or *as* here, and imagery is not scansion anyway.",
+        null
+      ],
+      "reveal": "- Marking stresses: **Ty**-ger / **Ty**-ger / **burn**-ing / **bright**.",
+      "explain": "Every pair starts on the stress, **DUM**-da: Blake's line falls instead of rising."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- Four feet, each stressed-then-unstressed, with the final unstressed syllable dropped (this docked ending is called *catalexis*) → **trochaic tetrameter (catalectic)**, 7 syllables.\n- Effect: the falling, hammer-blow rhythm turns the poem into an incantation or a blacksmith's beat — perfectly matched to the forge imagery of the middle stanzas. The missing final syllable makes every line end on a stress, like a struck anvil.",
+      "hi": "- चार feet, हर एक में पहले आघातित फिर अनाघातित, और अंतिम अनाघातित syllable हटा हुआ (इस कटे हुए अंत को *catalexis* कहते हैं) → **trochaic tetrameter (catalectic)**, 7 syllables।\n- प्रभाव: गिरती हुई, हथौड़े जैसी लय कविता को मंत्र या लोहार की ताल बना देती है — बीच के stanzas की भट्ठी (forge) वाली कल्पना से बिलकुल मेल खाती हुई। अंतिम syllable के लुप्त होने से हर पंक्ति आघात पर समाप्त होती है, जैसे निहाई पर पड़ी चोट।"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l2/the-tyger-plate.jpg",
+        "width": 500,
+        "height": 845,
+        "alt": "A hand-coloured page by William Blake: the title The Tyger and six four-line stanzas in curly handwriting, a bare tree on the right and a tiger walking at the bottom.",
+        "caption": "Blake etched The Tyger onto a copper plate, printed it and coloured the copies by hand. It first appeared in 1794. The first stanza comes back at the end.",
+        "credit": {
+          "title": "File:William Blake - Songs of Innocence and of Experience, Plate 42, \"The Tyger\" (Bentley 42) - Google Art Project.jpg",
+          "author": "William Blake",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Songs_of_Innocence_and_of_Experience%2C_Plate_42%2C_%22The_Tyger%22_(Bentley_42)_-_Google_Art_Project.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: line 2 reads \"In the forests of the night\" — **IN** the / **FOR**-ests / **OF** the / **NIGHT**. Seven syllables, ending on a stress. What is its metre?",
+      "options": [
+        "Iambic pentameter",
+        "Anapaestic tetrameter",
+        "Trochaic tetrameter, catalectic",
+        "Dactylic trimeter"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Iambic pentameter has five rising feet and 10 syllables. This has four falling feet.",
+        "Anapaests are three syllables, da-da-**DUM**, and four of them make 12 syllables, not 7.",
+        null,
+        "Dactyls are **DUM**-da-da. These feet are pairs, and there are four of them."
+      ],
+      "explain": "Four stressed-unstressed feet with the last unstressed syllable docked: **trochaic tetrameter (catalectic)**, the same beat as line 1. Every line ends on a stress, like a hammer on an anvil."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Line 3 — Byron, *The Destruction of Sennacherib***\n*The Assyrian came down like the wolf on the fold*",
+      "hi": "**Line 3 — Byron, *The Destruction of Sennacherib***\n*The Assyrian came down like the wolf on the fold*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Byron's line sounds fast. What's the next step?",
+      "options": [
+        "Call it iambic pentameter, since most English verse is",
+        "Mark the stresses and see how many light syllables come before each one",
+        "Write that it \"flows\" well"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Never guess the metre: mark the stresses first, then name what you find.",
+        null,
+        "\"Flows\" is the empty word examiners discount. Mark the stresses so you can say exactly what the rhythm does."
+      ],
+      "reveal": "- Marking stresses: the As-**syr** / i-an **came** / down like the **wolf**... resolving as four anapaests: da-da-**DUM** × 4 → **anapaestic tetrameter**.",
+      "explain": "Two light syllables before each stress, four times over: da-da-**DUM** × 4, **anapaestic tetrameter**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "- Effect: the rushing triple rhythm imitates cavalry at the gallop. The metre *is* the invasion; readers feel the hooves before they process the simile.\n\n**How to write it up:** *Byron's anapaestic tetrameter drives three light syllables into every stress, so the line accelerates like the charge it describes; the reader is overrun by the rhythm exactly as the fold is overrun by the wolf.*",
+      "hi": "- प्रभाव: तीन-अक्षरी दौड़ती लय घोड़ों की सरपट चाल की नकल करती है। यहाँ metre *ही* आक्रमण है; पाठक उपमा को समझने से पहले ही टापों की आवाज़ महसूस कर लेता है।\n\n**ऐसे लिखिए:** *Byron's anapaestic tetrameter drives three light syllables into every stress, so the line accelerates like the charge it describes; the reader is overrun by the rhythm exactly as the fold is overrun by the wolf.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Scan this new line: \"And the sound of the hooves on the road to the town\". Which metre is it?",
+      "options": [
+        "Anapaestic tetrameter",
+        "Iambic pentameter",
+        "Trochaic tetrameter",
+        "Dactylic hexameter"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Try it aloud: and-the-**SOUND** / of-the-**HOOVES**. There are two light syllables before each stress, not one.",
+        "Trochees start on the stress. This line starts with two light syllables, *and the*.",
+        "Count the stresses: SOUND, HOOVES, ROAD, TOWN. That's four, not six."
+      ],
+      "explain": "and the **SOUND** / of the **HOOVES** / on the **ROAD** / to the **TOWN**: four anapaests, **anapaestic tetrameter**, galloping just like Byron's cavalry."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Mapping a rhyme scheme.** Give the first line-ending the letter *a*; every new sound gets the next letter; every repeat reuses its letter. So *day / temperate / May / date* = **abab**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Map the rhyme scheme of these four line-endings: *rain / sky / high / lane*. ___",
+      "accepted": [
+        "abba",
+        "a b b a"
+      ],
+      "explain": "*rain* is **a**, *sky* is a new sound so **b**, *high* rhymes with sky so **b** again, *lane* rhymes with rain so **a**: **abba**, the pattern inside a Petrarchan octave."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Types worth naming**\n- **Full (perfect) rhyme** — *fold / gold*. Closure, satisfaction, inevitability.\n- **Half-rhyme / pararhyme / slant rhyme** — *escaped / scooped*, *groined / groaned* (Owen, *Strange Meeting*). The ear expects resolution and is denied it: unease, dissonance, a world out of joint. Owen uses it to make the reader feel the wrongness of trench warfare.\n- **Internal rhyme** — rhyme within a single line: *\"The fair breeze blew, the white foam flew\"*. Speed and incantation.\n- **Eye-rhyme** — spelled alike, sounded differently: *love / prove*. Often a historical shift in pronunciation, sometimes a deliberate visual tease."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which pair is a **half-rhyme** like Owen's?",
+      "options": [
+        "moon / June",
+        "love / move",
+        "blade / blood",
+        "cat / hat"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*moon / June* is a full rhyme: the vowel and the ending match.",
+        "*love / move* look alike but sound different: that is an eye-rhyme.",
+        null,
+        "*cat / hat* is a full rhyme, closed and satisfying."
+      ],
+      "explain": "*blade / blood* keeps the consonants (b-l-d) but changes the vowel, so the ear expects a rhyme and is denied it: a **half-rhyme**, full of unease."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Sound devices**\n- **Alliteration** — repeated initial consonants. **Sibilance** is the specific hissing kind (*s*, *sh*, *z*) — whispering, menace, sea, secrecy. **Plosives** (*p*, *b*, *t*, *d*, *k*, *g*) — force, violence, spitting.\n- **Assonance** — repeated vowel sounds inside words: *\"a host, of golden daffodils\"*. Long vowels slow a line; short vowels quicken it.\n- **Consonance** — repeated consonants anywhere, not just initially.\n- **Onomatopoeia** — words whose sound imitates sense: *hiss*, *clang*, *stuttering*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "\"Silent ships slide past the sleeping shore.\" Which sound device is strongest here?",
+      "options": [
+        "Plosives",
+        "Onomatopoeia",
+        "Eye-rhyme",
+        "Sibilance"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Plosives are *p, b, t, d, k, g*. The sound that keeps returning here is a hiss.",
+        "None of these words imitates a sound the way *hiss* or *clang* does.",
+        "An eye-rhyme needs two line-endings spelled alike. This is one line.",
+        null
+      ],
+      "explain": "The repeated *s* and *sh* sounds are **sibilance**: a hushed, whispering sound that suits the sea and the sleeping shore."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**The rule that earns marks:** never write \"the alliteration emphasises this\". Say *what kind* of sound it is and *what the mouth does*. Owen's \"stuttering rifles' rapid rattle\" is not just alliteration; the repeated *r* and *t* plosives force the tongue to stammer, so the reader's own mouth reproduces machine-gun fire."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Say what the mouth does",
+      "body": "\"The alliteration emphasises this\" earns almost nothing. Name the **kind** of sound and what your mouth does: *p, b, t, d, k, g* burst out (plosives); *s, sh, z* hiss (sibilance); long vowels slow you down. Then say how that matches the meaning."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A poem about a temple festival says: \"the bells began to beat and bang\". Which comment earns marks?",
+      "options": [
+        "There is alliteration on the letter b.",
+        "The alliteration emphasises the bells.",
+        "The poet uses sound to make it interesting.",
+        "The repeated plosive *b* makes the mouth strike again and again, so the reader feels the bells clanging."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That only names the device. Say what kind of sound it is and what it does.",
+        "\"Emphasises\" is exactly the phrase the card warns against.",
+        "\"Interesting\" is empty: it fits any poem.",
+        null
+      ],
+      "explain": "It names the kind of sound (**plosive**), what the mouth does (strikes), and links it to meaning (the bells), just like the Owen example."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You have been scanning rhythm since before you could read. Nursery rhymes are trochaic because a stressed-first beat is easy for small children to clap. Advertising slogans lean on the same devices as verse: alliteration for memorability, a spondee for the product name so it lands like a punch.\n\nRap is the most sophisticated living tradition of English prosody. A rapper 'riding the beat' is negotiating exactly the tension Shakespeare exploited — a fixed underlying pulse against the natural stresses of speech, with deliberate substitutions for emphasis. Multisyllabic rhyme, internal rhyme chains and half-rhyme are technical terms that describe hip-hop as accurately as they describe Wilfred Owen."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "In Indian classical and film music, the *taal* cycle provides the fixed pattern and the vocalist plays against it, resolving on the *sam* — structurally identical to a metrical line resolving on its final stress. Ghazal singers stretch and compress syllables against the *bahr* (metre) for precisely the expressive effect Byron gets from an anapaest.\n\nWhen you scan a line, you are learning to describe, in shared technical language, something your ear has always known. That is why examiners value it: it converts intuition into evidence."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l2/tabla-player-patna.jpg",
+        "width": 960,
+        "height": 1473,
+        "alt": "An older man in a white kurta and grey shirt sits on the floor playing a pair of tabla drums with both hands.",
+        "caption": "A tabla player in Patna. The tabla keeps the taal, the repeating rhythmic cycle that a singer plays against.",
+        "credit": {
+          "title": "File:Pandit Bhola Prasad Singh,Tabla Player,Patna-26.jpg",
+          "author": "PettyOfficerRobin",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pandit_Bhola_Prasad_Singh%2CTabla_Player%2CPatna-26.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: the tabla keeps the *taal* while the singer plays against it, resolving on the *sam*. What in a line of verse is like the *sam*?",
+      "options": [
+        "The title of the poem",
+        "The line's final stress",
+        "The first unstressed syllable",
+        "A stanza break"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The title sits outside the rhythm. The *sam* is a beat inside the cycle.",
+        null,
+        "The *sam* is where the cycle lands with weight, not a light syllable.",
+        "A stanza break is white space, not a beat. Think of where a line lands."
+      ],
+      "explain": "The *sam* is where the cycle resolves, just as a metrical line resolves on its **final stress**. Scansion puts a name to what your ear already knows."
+    }
+  ]
+}

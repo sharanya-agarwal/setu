@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Two triangles are **similar** (symbol *∼*) when they have the same shape but not necessarily the same size. Formally, triangle ABC ∼ triangle DEF means:\n- corresponding angles are equal: ∠A = ∠D, ∠B = ∠E, ∠C = ∠F, and\n- corresponding sides are in the same ratio: AB/DE = BC/EF = CA/FD."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Triangle KLM ∼ triangle XYZ. Which ratio must be equal to **KL/XY**?",
+      "options": [
+        "KL/YZ",
+        "LM/YZ",
+        "KM/XY",
+        "XY/KL"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "KL matches XY, not YZ. Pair the letters by position: K↔X, L↔Y, M↔Z.",
+        null,
+        "KM matches XZ, so KM/XY mixes two sides that don't correspond.",
+        "XY/KL is the same ratio flipped upside down. It is only equal to KL/XY if the triangles are the same size."
+      ],
+      "explain": "K↔X, L↔Y, M↔Z, so LM matches YZ. Every pair of matching sides has the same ratio: KL/XY = **LM/YZ** = KM/XZ."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "That common ratio is the **scale factor** *k*. Congruence is just the special case *k* = 1.\n\nAs with congruence, you don't need to check everything. The **similarity criteria** are:\n- **AA** — two pairs of equal angles (the third pair is then automatically equal). This is the workhorse.\n- **SSS (similarity)** — all three pairs of sides in the same ratio.\n- **SAS (similarity)** — two pairs of sides in the same ratio with the included angles equal."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Triangle ABC ∼ triangle DEF with AB = 8 cm and DE = 2 cm. If BC = 12 cm, then EF = ___ cm.",
+      "accepted": [
+        "3"
+      ],
+      "explain": "The scale factor is AB/DE = 8/2 = 4, so every side of ABC is 4 times its partner in DEF. EF = 12 ÷ 4 = **3 cm**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "One triangle has angles of 40° and 75°. Another has angles of 40° and 65°. Are they similar?",
+      "options": [
+        "No: 75° and 65° don't match",
+        "Yes: both have angles 40°, 65° and 75°",
+        "We can't tell without the side lengths"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Find the third angle of each first. Angles in a triangle add up to 180°.",
+        null,
+        "Angles alone are enough for similarity (AA). Work out each third angle."
+      ],
+      "explain": "The first triangle's third angle is 180° − 40° − 75° = 65°. The second's is 180° − 40° − 65° = 75°. Both are 40°, 65°, 75°, so they are **similar by AA**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Two angles are really three",
+      "body": "Angles in a triangle always add up to 180°, so if two angles match, the third one has no choice. That is why AA is the quickest test: spot two equal angles, often from parallel lines or a shared corner, and you are done."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "A cornerstone result is the **Basic Proportionality Theorem (BPT / Thales' theorem):** *a line drawn parallel to one side of a triangle, cutting the other two sides, divides them in the same ratio.* If DE ∥ BC with D on AB and E on AC, then AD/DB = AE/EC."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "94IRgatBRjM",
+        "duration": 413,
+        "title": "Basic Proportionality Theorem | Similar Triangles | TG Grade 10 | Math | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "94IRgatBRjM",
+          "title": "Basic Proportionality Theorem | Similar Triangles | TG Grade 10 | Math | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how a line drawn parallel to one side of a triangle cuts the other two sides in the same ratio."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "As in the video, DE is parallel to BC, with D on AB and E on AC. If AD/DB = 2/3, what is AE/EC?",
+      "options": [
+        "3/2",
+        "2/5",
+        "2/3",
+        "We need to measure it"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That flips the ratio. The parallel line cuts both sides the same way round: top part over bottom part.",
+        "2/5 compares AD with the whole of AB. The theorem compares the top part with the bottom part.",
+        null,
+        "No measuring needed: the Basic Proportionality Theorem says the two ratios are equal."
+      ],
+      "explain": "A line parallel to one side divides the other two sides in the **same ratio**, so AE/EC = AD/DB = **2/3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In triangle ABC, DE is drawn parallel to BC, with D on AB and E on AC. Given AD = 4 cm, DB = 6 cm and AE = 5 cm, find EC."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "AD = 4 cm, DB = 6 cm, AE = 5 cm, and DE ∥ BC. What's the next step?",
+      "options": [
+        "Use Pythagoras on triangle ADE",
+        "Use the Basic Proportionality Theorem: AD/DB = AE/EC",
+        "Say EC = DB, because the line is parallel"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "We don't know of any right angle here. The parallel line is the clue.",
+        null,
+        "Parallel lines give equal *ratios*, not equal lengths. EC need not equal DB."
+      ],
+      "explain": "DE ∥ BC is exactly the condition for the Basic Proportionality Theorem.",
+      "reveal": "**Solution.** Because DE ∥ BC, the Basic Proportionality Theorem applies:\nAD/DB = AE/EC."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have AD/DB = AE/EC. What's the next step?",
+      "options": [
+        "Write 4/6 = EC/5",
+        "Write 4/10 = 5/EC",
+        "Write 4/6 = 5/EC"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "EC belongs on the bottom, under AE = 5, the same way DB sits under AD.",
+        "10 is the whole of AB. The theorem uses DB = 6, the lower part only.",
+        null
+      ],
+      "explain": "Put each known length in its own place: AD = 4 over DB = 6, and AE = 5 over EC.",
+      "reveal": "Substitute the known values:\n4/6 = 5/EC."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have 4/6 = 5/EC. What's the next step?",
+      "options": [
+        "Cross-multiply: 4 × EC = 6 × 5, so EC = 30 ÷ 4",
+        "Say EC = 5 − (6 − 4) = 3 cm",
+        "Say EC = 5 + 2 = 7 cm, because DB is 2 more than AD"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Ratios work by multiplying, not by adding or taking away differences.",
+        "Ratios work by multiplying, not by adding differences. DB is 1.5 times AD, so EC is 1.5 times AE."
+      ],
+      "explain": "Cross-multiplying gives 4 · EC = 30, so EC = **7.5 cm**. Check: DB is 1.5 times AD, and EC = 7.5 is 1.5 times AE = 5.",
+      "reveal": "Cross-multiply: 4 · EC = 6 · 5 = 30, so EC = 30/4 = **7.5 cm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The same idea, seen through similar triangles: DE ∥ BC gives ∠ADE = ∠ABC and ∠AED = ∠ACB (corresponding angles), so triangle ADE ∼ triangle ABC by **AA**, and the sides are proportional."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "In triangle PQR, ST ∥ QR with S on PQ and T on PR. PS = 5 cm, SQ = 10 cm and PT = 3 cm. Find TR. ___ cm",
+      "accepted": [
+        "6"
+      ],
+      "explain": "By the Basic Proportionality Theorem, PS/SQ = PT/TR, so 5/10 = 3/TR. Cross-multiply: 5 · TR = 30, so TR = **6 cm**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Make every side of a triangle twice as long. What happens to its area?",
+      "options": [
+        "It doubles",
+        "It becomes 4 times as big",
+        "It becomes 8 times as big"
+      ],
+      "answer": 1,
+      "reveal": "The area becomes **4 times** as big. The base doubles *and* the height doubles, so the area is multiplied by 2 × 2 = 4.",
+      "explain": "Area uses two lengths multiplied together, so the scale factor gets used twice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A frequent exam trap: if two similar triangles have corresponding sides in ratio *k*, their **areas** are in ratio *k²*, not *k*. Doubling every length multiplies the area by four, not two.\n\nSo for triangle ABC ∼ triangle PQR:\n- area(ABC)/area(PQR) = (AB/PQ)² = (BC/QR)² = k²."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Two similar triangles have matching sides in the ratio 3 : 5. What is the ratio of their areas?",
+      "options": [
+        "3 : 5",
+        "6 : 10",
+        "9 : 25",
+        "27 : 125"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the side ratio. Areas use the ratio squared.",
+        "6 : 10 is just 3 : 5 again. Square each number instead.",
+        null,
+        "Cubing is for volumes of solids. Triangles are flat, so square."
+      ],
+      "explain": "Area ratio = (side ratio)² = 3² : 5² = **9 : 25**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Running it backwards is just as useful: if you know the area ratio, take its square root to recover the side ratio. Always match up *corresponding* sides — reversing the ratio inverts your answer."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Two similar triangles have areas 16 cm² and 49 cm². A side of the smaller one is 8 cm. The matching side of the bigger one is ___ cm.",
+      "accepted": [
+        "14"
+      ],
+      "explain": "Area ratio 16 : 49, so the side ratio is √16 : √49 = 4 : 7. The bigger side is 8 × 7/4 = **14 cm**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Square for area, root for sides",
+      "body": "Going from sides to areas? Square. Going from areas back to sides? Square-root. If an area answer came out with the same ratio as the sides, you forgot to square."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Similarity lets you measure heights and distances you could never reach with a tape. A classic method: at the same moment, a metre rule and a tall tree both cast shadows. The Sun's rays are effectively parallel, so the rule-and-shadow triangle is similar to the tree-and-shadow triangle, and height/shadow is the same ratio for both. Thales is said to have found the height of the Great Pyramid this way. The same principle underlies scale drawings, architects' models, map scales, and the way a camera or your eye forms a smaller, proportional image of a large scene."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l2/great-pyramid.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "One sloping face of the Great Pyramid of Giza, made of rows of huge stone blocks rising to a point against a blue sky.",
+        "caption": "The Great Pyramid of Giza in Egypt. Its top is far too high to reach with a measuring tape.",
+        "credit": {
+          "title": "File:Pyramid of Cheops - side.jpg",
+          "author": "kallerna",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l2/thales-application.jpg",
+        "width": 500,
+        "height": 488,
+        "alt": "A drawing of a pyramid and its shadow, which reaches 30 units from the centre of its base, with the unknown height marked x. Beside it, a vertical stick 10.5 units tall casts a shadow 15 units long.",
+        "caption": "Thales' shadow method: a stick and a pyramid, with their shadows, at the same moment.",
+        "credit": {
+          "title": "File:Tales aplication.jpg",
+          "author": "Matteo Carcassi",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tales_aplication.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the diagram. A stick 10.5 m tall casts a 15 m shadow, and the pyramid's shadow (measured from the centre of its base) is 30 m. How tall is the pyramid?",
+      "options": [
+        "21 m",
+        "42.9 m",
+        "25.5 m",
+        "15 m"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That works out 30 × 15 ÷ 10.5, the ratio upside down. A shadow longer than the object means the object is shorter than its shadow.",
+        "That adds 15 to 10.5. Similar triangles multiply: the pyramid's shadow is 2 times the stick's.",
+        "15 m is the stick's shadow. Use the ratio height : shadow."
+      ],
+      "explain": "The two triangles are similar, so height/shadow is the same: 10.5/15 = x/30. The pyramid's shadow is 2 times the stick's, so x = 2 × 10.5 = **21 m**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Heights from shadows",
+      "instructions": "At 4 pm in Jaipur, a 2 m pole casts a 3 m shadow. Drag the shadow length and watch the height that goes with it.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Shadow (m)",
+          "min": 3,
+          "max": 30,
+          "step": 3,
+          "start": 3
+        },
+        "bars": [
+          {
+            "label": "Shadow",
+            "per": 1
+          },
+          {
+            "label": "Height",
+            "per": 0.666667
+          }
+        ],
+        "unit": "m",
+        "readout": "A shadow of {0} m belongs to something {1} m tall: the height is always 2/3 of the shadow at this moment."
+      },
+      "challenge": {
+        "scenario": "At the same 4 pm moment in Jaipur, when a 2 m pole casts a 3 m shadow, the school flagpole casts a shadow 15 m long. The caretaker wants to know how tall the flagpole is without climbing it.",
+        "target": {
+          "x": 15
+        },
+        "ask": {
+          "prompt": "Use the slider for a 15 m shadow. How tall is the flagpole?",
+          "answer": 10,
+          "unit": "m",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Set the Shadow slider to the flagpole's shadow and read the Height bar.",
+          "The triangles are similar, so the height is 2/3 of the shadow: divide the shadow by 3, then double it."
+        ],
+        "explain": "Height ÷ shadow = 2 ÷ 3 for everything at that moment, so height = 2/3 × 15 = **10 m**.",
+        "hi": {
+          "scenario": "जयपुर में शाम 4 बजे के उसी पल, जब 2 m का खंभा 3 m की छाया बनाता है, स्कूल के झंडे के खंभे की छाया 15 m लंबी है। चौकीदार बिना चढ़े जानना चाहते हैं कि झंडे का खंभा कितना ऊँचा है।",
+          "prompt": "स्लाइडर को 15 m छाया पर रखिए। झंडे का खंभा कितना ऊँचा है?",
+          "unit": "m",
+          "hints": [
+            "Shadow स्लाइडर को झंडे के खंभे की छाया पर रखिए और Height वाली पट्टी पढ़िए।",
+            "त्रिभुज समरूप हैं, तो ऊँचाई छाया की 2/3 है: छाया को 3 से भाग देकर दोगुना कीजिए।"
+          ],
+          "explain": "उस पल हर चीज़ के लिए ऊँचाई ÷ छाया = 2 ÷ 3, तो ऊँचाई = 2/3 × 15 = **10 m**।"
+        }
+      },
+      "question": {
+        "prompt": "At the same moment, a neem tree casts a 27 m shadow. How tall is the tree?",
+        "options": [
+          "40.5 m",
+          "26 m",
+          "18 m"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "That multiplies by 3/2, the ratio upside down. Here every shadow is longer than the thing casting it.",
+          "That just takes 1 m off. Heights and shadows grow by multiplying, not by taking away.",
+          null
+        ],
+        "explain": "Height/shadow = 2/3 for everything at that moment, so the tree is 27 × 2/3 = **18 m** tall."
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Final check: at one moment a 1 m rule casts a 1.5 m shadow, and the Qutub Minar in Delhi casts a 109.5 m shadow. The Qutub Minar is about ___ m tall.",
+      "accepted": [
+        "73"
+      ],
+      "explain": "Height/shadow is the same for both: 1/1.5 = h/109.5, so h = 109.5 ÷ 1.5 = **73 m**."
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The trigger was constitutional. The British government constituted a **Statutory Commission under Sir John Simon** to look into the functioning of the constitutional system and suggest changes. Because it had **not a single Indian member**, it was met on arrival in **1928** with the slogan **'Go back Simon'**, and all parties, including the Congress and the Muslim League, participated in the demonstrations."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Imagine a committee set up to rewrite your school's rules with not a single student or teacher from your school on it. Which 1928 protest had the same complaint?",
+      "options": [
+        "The Rowlatt satyagraha",
+        "'Go back Simon'",
+        "The Khilafat movement",
+        "Quit India"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Rowlatt protests (1919) were against detention without trial.",
+        null,
+        "Khilafat was about the treatment of the Ottoman Khalifa.",
+        "Quit India came much later, in 1942."
+      ],
+      "explain": "The **Simon Commission** was to suggest changes to India's constitutional system, yet had **no Indian member**. Even the Congress and the Muslim League protested together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Meanwhile the world economy collapsed. After the crash of 1929, agricultural prices fell sharply — in some regions by more than 50% between 1928 and 1934 — while the colonial government refused to reduce revenue demands. Peasants who had produced for the world market could not sell their harvests and could not pay."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A Patidar farmer sold his cotton for ₹100 in 1928. By 1934 the price has fallen by more than half, but the revenue he owes is the same. What is his problem?",
+      "options": [
+        "He earns less than ₹50 but still owes the same revenue, so he cannot pay",
+        "He earns more, so he pays more revenue",
+        "Nothing changes, because revenue fell too",
+        "He can no longer grow cotton at all"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Prices fell, so he earns less, not more.",
+        "The government refused to reduce revenue demands.",
+        "He can still grow it. The problem is that he cannot sell it for enough."
+      ],
+      "explain": "Falling prices plus **unchanged revenue demands** squeezed peasants hard. That is why rich peasants became keen supporters of Civil Disobedience."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "At the **Lahore Congress of December 1929**, under the presidency of **Jawaharlal Nehru**, the demand of **Purna Swaraj**, or complete independence, was formalised, and **26 January 1930** was declared Independence Day, to be celebrated with pledges of struggle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "India's Constitution came into force on 26 January 1950. Using this card, why might that date have been chosen?",
+      "options": [
+        "It was Gandhi's birthday",
+        "It honoured the Independence Day declared at Lahore for 26 January 1930",
+        "It was the day the Salt March ended",
+        "It was the day the British left India"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Gandhi's birthday is 2 October.",
+        null,
+        "The Salt March reached Dandi on 6 April 1930.",
+        "Independence came on 15 August 1947."
+      ],
+      "explain": "The **Lahore Congress (December 1929)** demanded **Purna Swaraj** and named **26 January 1930** Independence Day. Twenty years later, the same date became Republic Day."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Gandhi then found the perfect symbol. On **31 January 1930** he sent a letter to Viceroy Irwin with **eleven demands**, ranging from industrialists' concerns to peasants' grievances. The most stirring was the demand to **abolish the salt tax**. Salt is consumed by rich and poor alike and is one of the most essential items of food; the state monopoly over its production and sale was, Gandhi wrote, the most oppressive face of British rule."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Gandhi had eleven demands. Why did he make **salt** the centre of the campaign?",
+      "options": [
+        "Only rich people used salt, so they would fund the movement",
+        "Everyone, rich or poor, eats salt, so the tax hit everyone",
+        "Salt was India's biggest export",
+        "The British had banned eating salt"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The opposite: salt is eaten by rich and poor alike.",
+        null,
+        "The lesson says nothing about exports. The point is who eats salt.",
+        "Salt was not banned; the state held a monopoly on making and selling it, and taxed it."
+      ],
+      "explain": "Salt is one of the most essential foods and is eaten by **rich and poor alike**. A tax on it, and a state monopoly, showed British rule's harshest face to every Indian."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "When the ultimatum expired, Gandhi began the **Salt March on 12 March 1930**, walking with 78 volunteers from Sabarmati to the Gujarati coastal town of **Dandi** — over 240 miles, covered in **24 days**, about 10 miles a day. On **6 April 1930** he reached Dandi and ceremonially violated the law by boiling sea water to manufacture salt."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l4/salt-march.jpg",
+        "width": 960,
+        "height": 645,
+        "alt": "A black-and-white photograph of Gandhi, bare-headed and wearing a white shawl and dhoti, walking with a long stick along a sunlit road. A group of men in white caps and khadi walks beside and behind him.",
+        "caption": "Gandhi and volunteers on the Salt March from Sabarmati to Dandi, March–April 1930.",
+        "credit": {
+          "title": "File:Marche sel.jpg",
+          "author": "Yann",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg"
+        }
+      },
+      "say": "Here are Gandhi and the marchers on the road to Dandi in 1930."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Walk to Dandi",
+      "instructions": "The marchers covered about 10 miles a day. Drag the slider through the days of the march and watch the distance grow.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Days of marching",
+          "min": 1,
+          "max": 24,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Miles walked",
+            "per": 10
+          }
+        ],
+        "unit": "miles",
+        "readout": "After {x} days, the marchers have walked about {0} miles."
+      },
+      "challenge": {
+        "scenario": "A school heritage club is making a timeline of the Salt March. It wants to mark the day the marchers had covered about 120 miles, half of the 240-mile route.",
+        "target": {
+          "x": 12
+        },
+        "ask": {
+          "prompt": "Use the slider to reach about 120 miles. After how many days of marching was that?",
+          "answer": 12,
+          "unit": "days",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the days of marching and watch the Miles walked bar. Stop when it shows 120 miles.",
+          "At about 10 miles a day, the days needed are 120 ÷ 10."
+        ],
+        "explain": "120 ÷ 10 = **12 days**, exactly half of the 24-day march, because the marchers kept a steady pace of about 10 miles a day.",
+        "hi": {
+          "scenario": "स्कूल का विरासत क्लब नमक यात्रा की समय-रेखा बना रहा है। वह उस दिन को चिह्नित करना चाहता है जब यात्री लगभग 120 मील चल चुके थे, यानी 240 मील के रास्ते का आधा।",
+          "prompt": "स्लाइडर से लगभग 120 मील तक पहुँचिए। यह कितने दिन चलने के बाद हुआ?",
+          "unit": "दिन",
+          "hints": [
+            "चलने के दिन खिसकाइए और Miles walked वाली पट्टी देखिए। जब वह 120 मील दिखाए, तब रुकिए।",
+            "लगभग 10 मील प्रतिदिन की चाल से, ज़रूरी दिन = 120 ÷ 10।"
+          ],
+          "explain": "120 ÷ 10 = **12 दिन**, 24 दिन की यात्रा का ठीक आधा, क्योंकि यात्री लगभग 10 मील प्रतिदिन की स्थिर चाल से चले।"
+        }
+      },
+      "question": {
+        "prompt": "Look at the photo: the marchers are walking, not riding. At about 10 miles a day, how far from Sabarmati were they after 15 days?",
+        "options": [
+          "15 miles",
+          "150 miles",
+          "240 miles",
+          "25 miles"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That is one mile a day. They walked about 10 miles every day.",
+          null,
+          "240 miles is the whole march, which took 24 days.",
+          "That adds 10 and 15. Multiply: 15 days × 10 miles."
+        ],
+        "explain": "15 × 10 = **150 miles**. The whole march was over 240 miles in 24 days. Walking it slowly, village by village, gave the news time to spread."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "Civil Disobedience differed from Non-Cooperation in one decisive respect. People were now asked not merely to *refuse cooperation* with the British but to **break colonial laws**: salt was manufactured, foreign cloth boycotted, liquor shops picketed, peasants refused to pay revenue and *chaukidari* taxes, village officials resigned, and forest people violated forest laws."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In Civil Disobedience, people refused to cooperate with the British but were careful not to break any law.",
+      "answer": false,
+      "why": "Breaking colonial laws was the whole point: people made salt, refused revenue and chaukidari taxes, and broke forest laws.",
+      "explain": "Non-Cooperation **withdrew** help; Civil Disobedience **broke laws**. That step up is the decisive difference."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Won't help vs. won't obey",
+      "body": "**Non-Cooperation** says: *\"I won't help you\"* (give back titles, leave your schools and courts). **Civil Disobedience** says: *\"I won't obey you\"* (make salt, don't pay revenue). Help, then obey: the second is a bigger step."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Question:** *\"How was the Civil Disobedience Movement different from the Non-Cooperation Movement?\" (5 marks)*\n\nBuild the answer on **four axes of comparison**, not a story.\n\n- **Method**: Non-Cooperation asked Indians to *withdraw* cooperation — surrender titles, boycott schools, courts, councils and foreign goods. Civil Disobedience asked Indians to *break the law* — manufacture salt, refuse revenue payments, violate forest laws. The moral escalation is the core difference."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Demand**: Non-Cooperation combined **swaraj** with support for the **Khilafat** cause. Civil Disobedience was launched behind the Lahore Congress demand for **Purna Swaraj**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "How did the **demand** behind Civil Disobedience differ from Non-Cooperation's?",
+      "options": [
+        "Civil Disobedience asked only for lower salt prices",
+        "Non-Cooperation combined swaraj with Khilafat; Civil Disobedience demanded Purna Swaraj, complete independence",
+        "Both demanded exactly the same thing",
+        "Civil Disobedience was mainly about the Khilafat"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Salt was the symbol, but the demand behind the movement was Purna Swaraj.",
+        null,
+        "The demand grew: from swaraj to complete independence.",
+        "Khilafat belonged to 1920–22, not 1930."
+      ],
+      "explain": "Non-Cooperation: **swaraj + Khilafat**. Civil Disobedience: **Purna Swaraj**, the Lahore demand of 1929."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- **Participation**: In 1930–34 the movement reached deeper. **Rich peasants** such as the Patidars of Gujarat and Jats of Uttar Pradesh, hit by falling prices, became enthusiastic supporters; **poorer peasants** wanted rents to landlords remitted; **business classes**, organised in the **Indian Industrial and Commercial Congress (1920)** and **FICCI (1927)**, wanted protection against imports and gave financial support; **women** participated in large numbers, joining processions, manufacturing salt and picketing shops. However, Muslim political participation was far lower than in 1920–22."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why did Indian **business classes** support Civil Disobedience?",
+      "options": [
+        "They wanted rents to landlords remitted",
+        "They wanted protection against foreign imports",
+        "They wanted separate electorates",
+        "They wanted to keep the salt tax"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That was the poorer peasants' demand.",
+        null,
+        "Separate electorates were a demand of Dalit leaders, not industrialists.",
+        "No group in the movement wanted the salt tax kept."
+      ],
+      "explain": "Business groups organised in the Indian Industrial and Commercial Congress and **FICCI** wanted **protection against imports**, and gave money to the movement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "- **Government response and outcome**: Repression was severe — Abdul Ghaffar Khan was arrested in April 1930, Gandhi himself in early May, and about **100,000 people** were arrested. It ended in negotiation: the **Gandhi–Irwin Pact of 5 March 1931**, under which Gandhi agreed to participate in the **Second Round Table Conference** in London in December 1931 and the government agreed to release political prisoners. The conference was inconclusive; the movement was relaunched and, by 1934, lost momentum."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the Gandhi–Irwin Pact of March 1931, what did each side agree to?",
+      "options": [
+        "Gandhi would join the Second Round Table Conference; the government would release political prisoners",
+        "The British would leave India within a year",
+        "Gandhi would stop wearing khadi; the government would cut the salt tax",
+        "The Congress would join the army; the government would hold elections"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Independence was not on the table in 1931. The pact was a smaller deal.",
+        "Nothing like this was agreed. Think: talks in London, and prisoners.",
+        "Neither was part of the pact."
+      ],
+      "explain": "Gandhi went to the **Second Round Table Conference** in London, and **political prisoners were released**. The conference was inconclusive, and by 1934 the movement had lost momentum."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "1920 or 1930?",
+      "instructions": "Tap each feature into the movement it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ncm",
+            "label": "Non-Cooperation (1920–22)"
+          },
+          {
+            "id": "cdm",
+            "label": "Civil Disobedience (1930–34)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Surrender titles and boycott schools and courts",
+            "group": "ncm"
+          },
+          {
+            "text": "Support for the Khilafat",
+            "group": "ncm"
+          },
+          {
+            "text": "Ended after Chauri Chaura",
+            "group": "ncm"
+          },
+          {
+            "text": "Making salt against the law",
+            "group": "cdm"
+          },
+          {
+            "text": "Demand for Purna Swaraj",
+            "group": "cdm"
+          },
+          {
+            "text": "Led to the Gandhi–Irwin Pact",
+            "group": "cdm"
+          },
+          {
+            "text": "Refusing to pay revenue",
+            "group": "cdm"
+          }
+        ]
+      },
+      "explain": "Use the four axes: **method** (withdraw vs. break the law), **demand** (swaraj + Khilafat vs. Purna Swaraj), **participation**, and **outcome** (withdrawn after Chauri Chaura vs. a pact with Irwin)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**The evaluative last line:** *Civil Disobedience widened participation and destroyed the government's moral claim to legitimacy, but it also exposed the sharper conflicts of class and community that the vaguer slogans of 1921 had concealed.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A first-class answer on this period must explain who did **not** join, and why. This is not a footnote; it is the making of modern Indian politics."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Dalits and Ambedkar.** Dalits, whom Gandhi called *harijan* or children of God, had been largely untouched by the Congress before this period. Gandhi organised satyagraha to secure them entry into temples and access to public wells, tanks, roads and schools, and himself cleaned toilets to dignify the work of the *bhangi*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "But many Dalit leaders sought a *political* solution: reservation of seats in educational institutions and a **separate electorate** that would choose Dalit members for legislative councils. **Dr B. R. Ambedkar**, who organised the Dalits into the **Depressed Classes Association in 1930**, clashed with Gandhi at the Second Round Table Conference on this demand."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Under a **separate electorate** for Dalits, who would vote to choose the Dalit members of a council?",
+      "options": [
+        "Only Dalit voters",
+        "All voters together",
+        "The British Viceroy",
+        "The Congress"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is a general electorate, which is what the Poona Pact settled on.",
+        "Separate electorates are about which voters choose, not the Viceroy appointing.",
+        "Parties put up candidates, but the question is who votes."
+      ],
+      "explain": "A **separate electorate** means only voters from that group choose its members. Gandhi feared this would slow Dalits' integration into society."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "When the British conceded separate electorates, Gandhi began a **fast unto death**, believing separate electorates would slow down the process of their integration into society. The compromise was the **Poona Pact of September 1932**, which gave the Depressed Classes **reserved seats in provincial and central legislative councils, but they were to be voted in by the general electorate**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Under the Poona Pact, Dalits got reserved seats, but the members for those seats were chosen by the general electorate.",
+      "answer": true,
+      "why": "The Depressed Classes got reserved seats in the provincial and central councils, but all voters together elected them.",
+      "explain": "The **Poona Pact (1932)** was a compromise: **reserved seats** (what Ambedkar's side gained) with a **general electorate** (what Gandhi insisted on)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Muslim political organisations.** After the decline of the Non-Cooperation–Khilafat movement, a large section of Muslims felt alienated from the Congress, and relations were worsened by communal clashes. Negotiations over the share of representation continued: **Muhammad Ali Jinnah** was willing to give up the demand for separate electorates if Muslims were assured **reserved seats in the Central Assembly and representation in proportion to population in the Muslim-dominated provinces of Bengal and Punjab**. Hopes of resolving the issue at the All Parties Conference in 1928 dissolved when M. R. Jayakar of the Hindu Mahasabha strongly opposed efforts at compromise."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "What did Jinnah ask for in return for giving up separate electorates?",
+      "options": [
+        "A separate country straight away",
+        "Reserved seats in the Central Assembly, and seats in proportion to population in Bengal and Punjab",
+        "The end of the salt tax",
+        "That the Hindu Mahasabha lead the talks"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "In this period Jinnah was still negotiating within one India.",
+        null,
+        "This was about representation, not salt.",
+        "M. R. Jayakar of the Hindu Mahasabha opposed the compromise, and the talks broke down."
+      ],
+      "explain": "Jinnah would drop separate electorates for **reserved seats in the Central Assembly** and **seats in proportion to population** in Muslim-majority Bengal and Punjab. The 1928 talks failed when the Hindu Mahasabha opposed it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 5,
+      "body": "**The bigger lesson**, which transfers to any nation-building case study: *a national movement must simultaneously unify against an external power and negotiate internal differences, and the concessions it refuses in one decade become the fractures of the next.* The Congress's inability to settle the question of minority representation in the 1930s is inseparable from the Partition of 1947."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Ask: who stayed out?",
+      "body": "For any movement, write one sentence on **who did not join, and why**. In 1930 that means Dalits seeking separate electorates and Muslims feeling left out. Examiners treat it as the sign of a first-class answer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**How a sense of collective belonging was made** — this is a guaranteed question, and it needs concrete examples.\n- **Image**: Bankim Chandra Chattopadhyay wrote **'Vande Mataram'** in the 1870s as a hymn to the motherland, later included in his novel *Anandamath*. **Abanindranath Tagore** painted **Bharat Mata** as an ascetic figure — calm, composed, divine and spiritual — bearing learning, food and clothing."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Read Bharat Mata",
+      "instructions": "This is Abanindranath Tagore's Bharat Mata. Put each label on what she holds in her four hands.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l4/bharat-mata.jpg",
+          "width": 500,
+          "height": 923,
+          "alt": "A painting of Bharat Mata: a calm woman in a saffron sari with a halo behind her head stands on a green ground with white lotuses. She has four arms, holding a white cloth, a book, a string of prayer beads and a sheaf of rice.",
+          "caption": "Bharat Mata, painted by Abanindranath Tagore.",
+          "credit": {
+            "title": "File:Bharat Mata by Abanindranath Tagore.jpg",
+            "author": "Abanindranath Tagore",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 25,
+            "y": 20,
+            "label": "Cloth: clothing"
+          },
+          {
+            "x": 84,
+            "y": 23,
+            "label": "Book: learning"
+          },
+          {
+            "x": 19,
+            "y": 40,
+            "label": "Prayer beads: spiritual"
+          },
+          {
+            "x": 82,
+            "y": 44,
+            "label": "Sheaf of rice: food"
+          }
+        ],
+        "distractors": [
+          "Sword: protection",
+          "Broken chain: freedom"
+        ]
+      },
+      "explain": "Tagore's Bharat Mata is **calm, ascetic and spiritual** (the prayer beads), and she **gives learning, food and clothing**. Unlike Germania, she carries no sword or chain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Folklore**: nationalists recorded folk tales sung by bards; in Bengal **Rabindranath Tagore** collected ballads, nursery rhymes and myths; in Madras **Natesa Sastri** published *The Folklore of Southern India*. Folk traditions were treated as the authentic, uncorrupted culture of the nation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **Flag**: a **swadeshi tricolour** — red, green and yellow, with eight lotuses for eight provinces and a crescent moon — was designed in Bengal by 1921; Gandhi's version was red, green and white with a **spinning wheel** at the centre, representing self-help. Carrying the flag in a march became an act of defiance."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Gandhi put a **spinning wheel** at the centre of his flag. What message did it send?",
+      "options": [
+        "India should build more factories",
+        "Self-help: Indians can make what they need themselves",
+        "Eight provinces united",
+        "Loyalty to the British crown"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The spinning wheel is hand-work, the opposite of factory cloth.",
+        null,
+        "The eight lotuses on the 1921 swadeshi flag stood for eight provinces.",
+        "Carrying this flag in a march was an act of defiance against British rule."
+      ],
+      "explain": "The spinning wheel stood for **self-help**: spin your own khadi instead of buying foreign cloth."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "- **History**: nationalist writers rewrote the past to counter the colonial claim that Indians were backward, glorifying ancient achievements in art, architecture, science, mathematics, religion, craft and trade."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "**The final decade, compressed.**\n- **Government of India Act, 1935** — provincial autonomy; Congress ministries formed in 1937 in most provinces and resigned in 1939 when India was declared a belligerent in the Second World War without consulting Indians.\n- **Quit India, August 1942** — Gandhi's call to 'Do or Die'; the entire top leadership was arrested within hours, and the movement became a largely leaderless, spontaneous uprising with parallel governments established in places such as Ballia, Tamluk and Satara."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why did Quit India become a *leaderless, spontaneous* uprising?",
+      "options": [
+        "Gandhi refused to lead it",
+        "The entire top leadership was arrested within hours of the call",
+        "It was organised in secret by the British",
+        "The Congress ministries were still in office"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Gandhi gave the call himself: 'Do or Die'.",
+        null,
+        "The British arrested its leaders; they did not organise it.",
+        "The Congress ministries had resigned in 1939."
+      ],
+      "explain": "With the leaders jailed at once, ordinary people carried the movement on, even setting up **parallel governments** in places like Ballia, Tamluk and Satara."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 5,
+      "body": "- **1946–47** — Cabinet Mission, the failure of a federal compromise, communal violence, and **Independence with Partition on 14–15 August 1947**.\n\n**Exam tip:** whenever you are asked about 'the freedom struggle', devote at least one sentence to the *cost* of Partition — an estimated one million dead and 10–15 million displaced. Boards reward answers that treat freedom and Partition as one event with two faces."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "T_sGTspaF4Y",
+        "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+        "channel": "CrashCourse",
+        "duration": 768,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "T_sGTspaF4Y",
+          "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how Gandhi's non-violent movement helped end British rule in India, and the violence of Partition in 1947."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video and the lesson both show that freedom in 1947 came with Partition. About how many people died, and how many were displaced?",
+      "options": [
+        "About 10,000 died; 100,000 displaced",
+        "About one million died; 10–15 million displaced",
+        "Nobody died; 1 million moved",
+        "About 15 million died; 1 million displaced"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Far too small: Partition was one of the largest forced migrations in history.",
+        null,
+        "Partition came with terrible communal violence.",
+        "The numbers are the wrong way round."
+      ],
+      "explain": "An estimated **one million dead** and **10–15 million displaced**. Treat freedom and Partition as one event with two faces."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put the final decade in order, earliest first.",
+      "items": [
+        "Government of India Act gives provinces autonomy",
+        "Congress ministries take office in most provinces",
+        "Congress ministries resign over the Second World War",
+        "Quit India: 'Do or Die'",
+        "Independence with Partition"
+      ],
+      "explain": "**1935** Act → **1937** ministries → **1939** resignations → **August 1942** Quit India → **14–15 August 1947**."
+    }
+  ]
+}

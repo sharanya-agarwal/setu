@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **simile** compares two things using *like* or *as*: *Her laugh was like wind chimes.* A **metaphor** goes further and says one thing **is** another: *The classroom was a furnace.* The classroom is not literally a furnace — the metaphor asks the reader to borrow everything they know about furnaces (heat, discomfort, no escape) and apply it in one flash."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these lines is a **simile**?",
+      "options": [
+        "Priya was a rocket on sports day.",
+        "Priya ran very fast on sports day.",
+        "Priya ran like the wind to catch the school bus.",
+        "Priya's legs were tired after the race."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This says Priya **was** a rocket, with no *like* or *as*. That direct 'X is Y' comparison is a metaphor.",
+        "This is a plain, literal sentence. Nothing is being compared to anything.",
+        null,
+        "This is literal: her legs really were tired. There is no comparison here."
+      ],
+      "explain": "*Ran like the wind* compares Priya's running to the wind using the word **like**, so it is a **simile**. *Priya was a rocket* is the bolder version: a metaphor, because it says she **is** something else."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "That is why metaphors often feel bolder than similes: a simile keeps a polite distance with *like*, while a metaphor fuses the two ideas together."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Simile sounds like similar",
+      "body": "**Simile** sounds like *similar*: it says one thing is *similar to* another, and it waves a flag word, *like* or *as*, to show it. A **metaphor** drops the flag and simply says one thing **is** another."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Simile or metaphor?",
+      "instructions": "Look for the flag words *like* and *as*. Tap each line into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "simile",
+            "label": "Simile (like / as)"
+          },
+          {
+            "id": "metaphor",
+            "label": "Metaphor (is / was)"
+          }
+        ],
+        "items": [
+          {
+            "text": "The monsoon rain was like a drumroll on the roof.",
+            "group": "simile"
+          },
+          {
+            "text": "My little brother is a tornado at breakfast.",
+            "group": "metaphor"
+          },
+          {
+            "text": "Her smile was as bright as a Diwali lamp.",
+            "group": "simile"
+          },
+          {
+            "text": "The traffic jam was a slow river of metal.",
+            "group": "metaphor"
+          },
+          {
+            "text": "He eats like a hungry elephant.",
+            "group": "simile"
+          },
+          {
+            "text": "The exam hall was an icebox.",
+            "group": "metaphor"
+          },
+          {
+            "text": "The chapatis were as round as the full moon.",
+            "group": "simile"
+          },
+          {
+            "text": "Time is a thief.",
+            "group": "metaphor"
+          }
+        ]
+      },
+      "explain": "Every simile here carries a flag word: *like a drumroll*, *as bright as*, *like a hungry elephant*, *as round as*. The metaphors say one thing **is** another: the brother **is** a tornado, the hall **was** an icebox, time **is** a thief. Watch out: *was* alone does not make a metaphor, because *was like* is still a simile."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Personification** gives human qualities to non-human things: *The old gate groaned and complained.* Gates cannot complain, but the device makes the reader hear the gate as a grumpy old character. **Hyperbole** is deliberate, obvious exaggeration: *I've told you a million times.* Nobody counts to a million — the exaggeration carries the speaker's frustration."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/literary-devices/old-iron-gate.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "An old, rusty iron farm gate, slightly bent, standing between a wooden post and a stone wall, with brown moorland hills behind it.",
+        "caption": "An old iron gate on a moor. Writers often give objects like this a voice and a personality.",
+        "credit": {
+          "title": "File:Old Iron Gate on Cragdale Moor. - geograph.org.uk - 294896.jpg",
+          "author": "Steve Partridge",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Iron_Gate_on_Cragdale_Moor._-_geograph.org.uk_-_294896.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the rusty old gate. Which sentence describes it using **personification**?",
+      "options": [
+        "The gate was made of iron and painted long ago.",
+        "The gate was as rusty as an old nail.",
+        "The gate sulked in the cold wind, refusing to open.",
+        "That gate must be a million years old!"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This is a literal description. Nothing human is given to the gate.",
+        "This compares the gate to a nail using *as*, which makes it a simile, not personification.",
+        null,
+        "Nobody believes the gate is a million years old: this is deliberate exaggeration, which is hyperbole."
+      ],
+      "explain": "Gates cannot **sulk** or **refuse**: those are human moods and choices. Giving them to the gate is **personification**, and it makes the reader picture the gate as a stubborn, grumpy character."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Kabir groans, *My school bag weighs a tonne!* This is hyperbole.",
+      "answer": true,
+      "why": "No school bag weighs a tonne (1,000 kg), and everyone knows it. It is deliberate, obvious exaggeration, so it is **hyperbole**.",
+      "explain": "The exaggeration carries Kabir's real feeling: the bag is heavy and he is fed up with carrying it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Both devices work because the reader knows they are not literal. The gap between what is said and what is real is where the effect lives."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "lzKj-bLvrYQ",
+        "duration": 358,
+        "title": "Figurative language | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "lzKj-bLvrYQ",
+          "title": "Figurative language | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how figurative language says something that is not literally true in order to express something that is true."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video says figurative language says something that isn't literally true to express something that **is** true. Which line does exactly that?",
+      "options": [
+        "Arjun ate two plates of rice at lunch.",
+        "Arjun was so hungry he could have eaten a mountain of rice.",
+        "Rice grows best in wet, warm fields.",
+        "Arjun said he was hungry before lunch."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This could be literally true. Nothing is exaggerated or compared.",
+        null,
+        "This is a plain fact about farming, meant literally.",
+        "This reports what Arjun said, literally. There is no gap between what is said and what is real."
+      ],
+      "explain": "Nobody can eat a mountain of rice, so the line is not literally true, but it tells a true thing: Arjun was **very** hungry. That gap between what is said and what is real is where the effect lives."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "The 'literally?' test",
+      "body": "Stuck on a line? Ask: *could this literally happen?* If not, a device is at work. Can an object act like a person? Personification. Is it a huge, impossible amount? Hyperbole. Then ask what real feeling sits underneath it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Alliteration** repeats the same starting sound across nearby words: *the slippery snake slid silently south.* **Onomatopoeia** uses words that imitate the sound they name: *crackle*, *pop*, *thud*, *buzz*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/literary-devices/diwali-sparklers.jpg",
+        "width": 960,
+        "height": 667,
+        "alt": "Three lit sparklers throwing out bright golden sparks against a dark night, with a hand holding one of them on the right.",
+        "caption": "Sparklers on Diwali night. Writers reach for sound words to make a scene like this noisy on the page.",
+        "credit": {
+          "title": "File:Sparklers at Diwali 2010.jpg",
+          "author": "Ramesh NG",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sparklers_at_Diwali_2010.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture of the Diwali sparklers. Which word describing them is **onomatopoeia**?",
+      "options": [
+        "golden",
+        "bright",
+        "festive",
+        "fizz"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Golden* describes how the sparks look, not a sound.",
+        "*Bright* is about light. Onomatopoeia imitates a sound.",
+        "*Festive* describes the mood of the occasion. Say it aloud: it does not sound like anything.",
+        null
+      ],
+      "explain": "Say **fizz** aloud: the word sounds like the hiss of a sparkler. A word that imitates the sound it names is **onomatopoeia**, like *crackle*, *pop*, *thud* and *buzz*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Sound devices matter most when writing is read aloud, which is why you find them everywhere in poetry, advertising slogans and picture books. They make language physically pleasurable to say — and memorable to hear."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which line uses **alliteration**?",
+      "options": [
+        "The crow sat on the wall.",
+        "Seven silly sparrows sang on Sunday.",
+        "Buzz! went the bee past my ear.",
+        "The parrot was a green flash in the tree."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "These words start with different sounds. Alliteration repeats the same starting sound in nearby words.",
+        null,
+        "*Buzz* imitates a sound, which is onomatopoeia, not alliteration.",
+        "This says the parrot **was** a flash: that is a metaphor."
+      ],
+      "explain": "*Seven silly sparrows sang ... Sunday* repeats the **s** sound at the start of nearby words: **alliteration**. Read it aloud and notice how it is fun to say and easy to remember."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Start sound or whole sound?",
+      "body": "Say the line aloud. If nearby words **start** with the same sound, *mango, Mumbai, monsoon*, it is alliteration. If a word **sounds like the noise itself**, *thud, whoosh, tring tring*, it is onomatopoeia."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Spotting a device earns you half the marks; explaining its **effect** earns the rest. Use a two-step habit: first name the device precisely (*this is personification*), then answer the question *what does it make the reader think, feel or imagine?*"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put the steps for writing about a device in the right order.",
+      "items": [
+        "Find the device in the line",
+        "Name it precisely, for example *this is personification*",
+        "Explain what it makes the reader think, feel or imagine"
+      ],
+      "explain": "First find it, then **name** it precisely, then explain its **effect**. Naming earns half the marks; the effect earns the rest."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Avoid empty effects like 'it makes the writing more interesting'. Be specific: *the personification of the waves as clawing makes the sea feel predatory, as if it wants to drag something back with it.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "*The wind howled angrily around the hostel all night.* Which explanation of the effect is the most **specific**?",
+      "options": [
+        "It makes the writing more interesting.",
+        "It uses a literary device to describe the wind.",
+        "It is a good description of a windy night.",
+        "The personification of the wind as *howling angrily* makes the night feel hostile, as if the storm wants to get in."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This is the empty effect to avoid: it could be said about any line at all.",
+        "It does not name **which** device, or say what it makes the reader feel.",
+        "This is an opinion, not an explanation. What does the device make the reader think or feel?",
+        null
+      ],
+      "explain": "The strong answer names the device precisely (**personification**), points at the exact words (*howling angrily*) and says what the reader feels (the night seems hostile). That is the two-step habit in action."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Advertisers pay for the same tricks poets use free of charge. Slogans lean on alliteration because repeated sounds stick in memory. Sports brands use metaphor to turn shoes into wings and drinks into rocket fuel. Next time an advert catches your ear, pause and name the device — you will start seeing that persuasive language is engineered, not accidental."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A juice advert says: *Fresh, fruity, fantastic!* Which device helps the slogan stick in your memory?",
+      "options": [
+        "Metaphor",
+        "Onomatopoeia",
+        "Alliteration",
+        "Hyperbole"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nothing is said to **be** something else here.",
+        "None of these words imitates a sound.",
+        null,
+        "There is no impossible exaggeration in these three words."
+      ],
+      "explain": "*Fresh, fruity, fantastic* repeats the **f** sound at the start of each word: **alliteration**. Repeated sounds stick in memory, which is exactly why advertisers use them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a shoe advert says *These shoes are wings for your feet.* Which answer names the device **and** its effect correctly?",
+      "options": [
+        "Metaphor: it suggests the shoes make you fast and light, as if you could fly.",
+        "Simile: it compares the shoes to wings using *like*.",
+        "Personification: it gives the shoes human feelings.",
+        "Metaphor: it means the shoes really have feathers on them."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Look again: there is no *like* or *as*. The shoes **are** wings.",
+        "Wings are not human, and the shoes are not given feelings. What are the shoes said to **be**?",
+        "Right device, wrong effect: nobody thinks the shoes have feathers. The reader is meant to borrow the *qualities* of wings."
+      ],
+      "explain": "The advert says the shoes **are** wings, a direct comparison with no *like*: a **metaphor**. The reader borrows what they know about wings (speed, lightness, flying) and applies it to the shoes in one flash. Persuasive language is engineered, not accidental."
+    }
+  ]
+}

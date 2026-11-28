@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Scansion** is the practice of marking a line's pattern of *stressed* (´) and *unstressed* (˘) syllables to reveal its **meter** — the organised rhythm underlying the verse. English is a *stress-timed* language, so its meters are built from patterns of stress, grouped into repeating units called **feet**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Your friend marks every syllable of a line as stressed (´) or unstressed (˘) to find its beat. What is she doing?",
+      "options": [
+        "Paraphrasing",
+        "Scansion",
+        "Annotating the theme",
+        "Finding the volta"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Paraphrase restates the literal sense in your own words. She is marking stresses.",
+        null,
+        "Theme is the idea a poem explores. Marking stresses reveals rhythm, not theme.",
+        "The volta is a turn in the argument. She is working on rhythm."
+      ],
+      "explain": "Marking stressed and unstressed syllables to reveal a line's **meter** is called **scansion**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The common feet (each ´ = stressed, ˘ = unstressed):\n- **Iamb** (˘ ´) — 2 syllables, rising: *'today', 'the sun'*. The most natural foot in English.\n- **Trochee** (´ ˘) — 2 syllables, falling: *'garden', 'tiger'*.\n- **Spondee** (´ ´) — 2 stressed syllables, for emphasis or weight: *'heartbreak', 'stop! Look!'*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Say the word *monsoon* aloud: mon-SOON. Which foot is it?",
+      "options": [
+        "Trochee",
+        "Spondee",
+        "Iamb",
+        "Pyrrhic"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A trochee falls: stressed then unstressed, like GAR-den. *Monsoon* rises.",
+        "A spondee has two stresses. In *monsoon* only SOON is stressed.",
+        null,
+        "A pyrrhic has no stress at all, but SOON is clearly stressed."
+      ],
+      "explain": "*mon-SOON* is unstressed then stressed (˘ ´), a rising **iamb**, like *today*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Pyrrhic** (˘ ˘) — 2 unstressed, light and quick.\n- **Anapest** (˘ ˘ ´) — 3 syllables, galloping: *'in the night', 'unafraid'*.\n- **Dactyl** (´ ˘ ˘) — 3 syllables, falling: *'merrily', 'poetry'*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort by foot",
+      "instructions": "Say each word aloud and listen for the stressed syllable. Then put it in the group of its foot.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "iamb",
+            "label": "Iamb (˘ ´): da-DUM"
+          },
+          {
+            "id": "trochee",
+            "label": "Trochee (´ ˘): DUM-da"
+          },
+          {
+            "id": "dactyl",
+            "label": "Dactyl (´ ˘ ˘): DUM-da-da"
+          }
+        ],
+        "items": [
+          {
+            "text": "begin",
+            "group": "iamb"
+          },
+          {
+            "text": "alone",
+            "group": "iamb"
+          },
+          {
+            "text": "balloon",
+            "group": "iamb"
+          },
+          {
+            "text": "mango",
+            "group": "trochee"
+          },
+          {
+            "text": "river",
+            "group": "trochee"
+          },
+          {
+            "text": "pencil",
+            "group": "trochee"
+          },
+          {
+            "text": "elephant",
+            "group": "dactyl"
+          },
+          {
+            "text": "beautiful",
+            "group": "dactyl"
+          },
+          {
+            "text": "family",
+            "group": "dactyl"
+          }
+        ]
+      },
+      "explain": "*be-GIN, a-LONE, bal-LOON* rise (iambs). *MAN-go, RIV-er, PEN-cil* fall (trochees). *EL-e-phant, BEAU-ti-ful, FAM-i-ly* start strong and fall away over two light syllables (dactyls)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The dactyl is a finger",
+      "body": "*Dactyl* comes from the Greek for **finger**: one long bone, then two short ones, just like ´ ˘ ˘. And the word *trochee* is itself a trochee: **TRO**-chee."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Line lengths are named by the number of feet: *monometer* (1), *dimeter* (2), *trimeter* (3), *tetrameter* (4), *pentameter* (5), *hexameter* (6). Combine foot and length to name the meter: **iambic pentameter** = five iambs = ten syllables in an unstressed/stressed pattern — the staple of Shakespeare, Milton, and most English blank verse."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Count the syllables",
+      "instructions": "A line of pure **iambic tetrameter** has four iambs. How many syllables is that? Put the dot on your answer.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 8,
+        "format": "integer"
+      },
+      "explain": "Tetrameter means **four** feet, and each iamb has **two** syllables: 4 × 2 = **8** syllables. Pentameter would be 5 × 2 = 10."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Iambic pentameter.** 'Shall I compare thee to a summer's day?' Mark the stresses:\n˘ ´ | ˘ ´ | ˘ ´ | ˘ ´ | ˘ ´\n*Shall I | com-PARE | thee TO | a SUM- | mer's DAY* — five iambs, ten syllables. (In practice 'to' is lightly stressed; pure regularity is rare, which is the point.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Scan this line: *'The sun rose slow above the town.'* (the SUN | rose SLOW | a-BOVE | the TOWN). What is its meter?",
+      "options": [
+        "Iambic pentameter",
+        "Iambic tetrameter",
+        "Trochaic tetrameter",
+        "Dactylic dimeter"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Pentameter needs five feet. Count the bars: there are four.",
+        null,
+        "Each foot here rises (˘ ´), so it is iambic, not trochaic.",
+        "The feet have two syllables each, and there are four of them."
+      ],
+      "explain": "Four rising feet (˘ ´) make **iambic tetrameter**: eight syllables, one fewer foot than Shakespeare's pentameter."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-poetry-close-reading-and-unseen-analysis-l3/the-tyger-plate.jpg",
+        "width": 500,
+        "height": 845,
+        "alt": "A hand-coloured page by William Blake: the title The Tyger above six four-line stanzas, a bare tree trunk up the right side, and a striped tiger standing at the bottom.",
+        "caption": "Blake printed and coloured 'The Tyger' himself. The first line, 'Tyger Tyger, burning bright', comes back again in the last stanza.",
+        "credit": {
+          "title": "File:William Blake - Songs of Innocence and of Experience, Plate 42, \"The Tyger\" (Bentley 42) - Google Art Project.jpg",
+          "author": "William Blake",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Songs_of_Innocence_and_of_Experience%2C_Plate_42%2C_%22The_Tyger%22_(Bentley_42)_-_Google_Art_Project.jpg"
+        }
+      }
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now Blake's opening, 'Tyger Tyger, burning bright'. Say it aloud. Where do the stresses fall?",
+      "options": [
+        "On the first syllable of each pair: TY-ger TY-ger, a falling beat",
+        "On the second syllable of each pair: ty-GER ty-GER, a rising beat",
+        "Equally on every syllable"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nobody says ty-GER. The word tiger is stressed on its first syllable.",
+        "Say it naturally: TY and BURN are clearly heavier than ger and ing."
+      ],
+      "reveal": "**Trochaic tetrameter.** Blake's 'Tyger Tyger, burning bright':\n´ ˘ | ´ ˘ | ´ ˘ | ´\n*TY-ger | TY-ger | BURN-ing | BRIGHT* — four trochaic feet, but the last foot drops its final unstressed syllable (this clipping is called **catalexis**), giving a hammering, incantatory beat suited to the poem's awe and dread.",
+      "explain": "The beat falls: **TY**-ger **TY**-ger **BURN**-ing **BRIGHT**. Trochaic tetrameter with the last unstressed syllable clipped off, which gives a hammering, chant-like beat."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: 'Tyger Tyger, burning bright' opens and closes the poem. How many syllables does that line have?",
+      "options": [
+        "8",
+        "7",
+        "10",
+        "4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Four full trochees would give 8, but the last foot drops its unstressed syllable.",
+        null,
+        "10 would be pentameter. This line has four feet.",
+        "4 is the number of feet, not syllables."
+      ],
+      "explain": "TY-ger | TY-ger | BURN-ing | BRIGHT: three full trochees (6) plus one clipped foot (1) = **7**. That clipping is **catalexis**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**The analytical lesson:** the meaning lives in the *tension* between the metrical pattern and natural speech. A run of regular iambs can feel calm and controlled; a sudden **spondee** ('Break, break, break') or a **trochaic inversion** at the start of a line jolts the reader. When you scan, hunt for the moment the pattern *breaks* — that **substitution** is almost always doing expressive work."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A poem moves in smooth, regular iambs about a calm afternoon. Then a line begins *'Dead, dead, the river lay'*. What is the strongest comment?",
+      "options": [
+        "The poet lost the rhythm by accident",
+        "The two heavy stresses (a spondee) break the pattern and jolt the reader, stressing the death",
+        "It is still a perfectly regular iambic line",
+        "The line has no meter"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Close readers assume choices are deliberate. A break in the pattern is usually doing expressive work.",
+        null,
+        "'Dead, dead' is two stressed syllables in a row, not unstressed-stressed.",
+        "It still has a pattern: what matters is where that pattern breaks."
+      ],
+      "explain": "'DEAD, DEAD' is a **spondee**, a substitution that breaks the calm iambs. Hunt for that moment: the break is almost always doing expressive work."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Don't stop at the label",
+      "body": "'This poem is in iambic pentameter' earns almost nothing on its own. Find the one line where the pattern **breaks**, quote it, and say what the jolt does to the meaning."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Do not scan mechanically and stop. Meter matters because we feel it *against* the rhythm of ordinary speech: 'rising' meters (iamb, anapest) build toward a stress and can feel forward-driving; 'falling' meters (trochee, dactyl) start strong and can feel like dying away, chanting, or grief. Name the meter, then say what its movement *does*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A lament for a lost friend moves in dactyls: *'MOURN-ful-ly, MOURN-ful-ly, DOWN to the SEA'*. What might this falling meter suggest?",
+      "options": [
+        "Forward-driving excitement",
+        "A dying-away feeling suited to grief",
+        "Nothing: meter has no effect",
+        "A rising sense of hope"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Rising meters (iambs, anapests) drive forward. Dactyls fall.",
+        null,
+        "The lesson says to name the meter, then say what its movement does.",
+        "Dactyls start strong and fall away, so 'rising' is the wrong direction."
+      ],
+      "explain": "Falling meters like the dactyl start strong and die away, which can feel like **chanting or grief**. Name the meter, then say what its movement does."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Sound devices reinforce rhythm and meaning:\n- **Alliteration** — repeated initial consonant sounds ('*f*urrow *f*ollowed *f*ree').\n- **Assonance** — repeated vowel sounds ('the l*o*ng, l*o*w m*oa*n').\n- **Consonance** — repeated consonant sounds anywhere ('pi*tt*er pa*tt*er').\n- **Sibilance** — repeated 's'/'sh' sounds, often hushing or hissing.\n- **Onomatopoeia** — words that imitate the sound they denote ('buzz', 'crack', 'murmur')."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*'Mustard seeds pop and crackle in the hot oil.'* Which sound device do 'pop' and 'crackle' show?",
+      "options": [
+        "Assonance",
+        "Onomatopoeia",
+        "Sibilance",
+        "Caesura"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Assonance is repeated vowel sounds. These words imitate the sound they name.",
+        null,
+        "Sibilance is repeated 's' or 'sh' sounds.",
+        "A caesura is a pause within a line, not a sound device."
+      ],
+      "explain": "'Pop' and 'crackle' sound like what they describe: **onomatopoeia**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*'The cool blue moon rose soon.'* Which device links 'cool', 'blue', 'moon' and 'soon'?",
+      "options": [
+        "Alliteration",
+        "Assonance",
+        "Onomatopoeia",
+        "Consonance"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Alliteration repeats the first consonant sound. These words start differently.",
+        null,
+        "None of these words imitate a sound.",
+        "Consonance repeats consonants. What repeats here is the vowel sound 'oo'."
+      ],
+      "explain": "The repeated **'oo'** vowel sound is **assonance**, which gives the line a long, slow, hushed feel."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "The name gives it away",
+      "body": "**Conso**nance repeats **conso**nants; **asson**ance repeats vowels (think of the open 'o' and 'a' sounds). **Allit**eration lives at the **start** of words, like the first letters of a list."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Always connect sound to sense: harsh plosives can enact violence; soft sibilance can enact calm or menace. Ask *what does this sound make me feel or hear?*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A war poem reads: *'Bombs burst, bricks broke, the bazaar went black.'* What do the repeated hard 'b' sounds most likely do?",
+      "options": [
+        "Create a calm, gentle mood",
+        "Enact the violence with harsh, explosive sounds",
+        "Imitate a bird singing",
+        "Slow the line into a whisper"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Soft sibilance can enact calm. Hard 'b' sounds do the opposite.",
+        null,
+        "Nothing here imitates birdsong: ask what these harsh sounds feel like.",
+        "Plosives burst out of the mouth: they are loud, not whispered."
+      ],
+      "explain": "'B' is a **plosive**: it bursts out. Repeated plosives can **enact violence**, so the sound of the line matches its sense."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The reason iambic rhythm dominates English poetry is that it approximates natural speech and even the body: the *lub-DUB* of the heartbeat is essentially an iamb, and a comfortable spoken phrase in English tends to alternate weak and strong stresses. This is also why music works the way it does — a bar of 4/4 with a backbeat is a metrical grid, and a rapper 'riding the beat' is performing live scansion, placing stressed syllables on the strong beats and syncopating against them for effect."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "I5lsuyUNu_4",
+        "duration": 321,
+        "title": "Why Shakespeare loved iambic pentameter - David T. Freeman and Gregory Taylor",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "I5lsuyUNu_4",
+          "title": "Why Shakespeare loved iambic pentameter - David T. Freeman and Gregory Taylor",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the da-DUM beat of the iamb, why five of them in a line sound like natural English speech, and how Shakespeare used the rhythm."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video is all about the iamb's da-DUM beat. This lesson links that beat to a rhythm in your own body. Which one?",
+      "options": [
+        "Blinking",
+        "The heartbeat: lub-DUB",
+        "Sneezing",
+        "Walking backwards"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Blinking has no stressed and unstressed beat.",
+        null,
+        "A sneeze isn't a repeating pattern of weak and strong beats.",
+        "That isn't the comparison: think of a beat inside your chest."
+      ],
+      "explain": "The heartbeat's **lub-DUB** is weak then strong, essentially an **iamb**. That is one reason iambic rhythm feels so natural in English."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Nursery rhymes drill meter into children ('*JACK* and *JILL* went *UP* the *HILL*' — trochaic/iambic tetrameter) precisely because regular meter is memorable. When you learn to scan, you are decoding a rhythm you have felt since infancy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why do nursery rhymes like *'JACK and JILL went UP the HILL'* use such regular meter?",
+      "options": [
+        "Regular meter makes them memorable",
+        "Children can't hear irregular rhythm",
+        "It makes them sound sad",
+        "It hides the meaning"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Children hear rhythm very well. The point is what regular meter does for memory.",
+        "Nothing about 'Jack and Jill' is meant to sound sad.",
+        "Meter carries meaning; it doesn't hide it."
+      ],
+      "explain": "Nursery rhymes drill meter into children because **regular meter is memorable**. You have been feeling scansion since infancy."
+    }
+  ]
+}

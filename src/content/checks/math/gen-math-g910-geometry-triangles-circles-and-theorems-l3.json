@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "In a right-angled triangle, the side opposite the right angle is the **hypotenuse** (always the longest side); the other two are the **legs**. **Pythagoras' theorem** states:\n\n*The square on the hypotenuse equals the sum of the squares on the two legs.*\n\nIf the legs are *a* and *b* and the hypotenuse is *c*, then **a² + b² = c²**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l3/pythagoras-plain.jpg",
+        "width": 626,
+        "height": 569,
+        "alt": "A right-angled triangle with a square drawn on each side. The square on one short side is a 3 by 3 grid of small squares, the square on the other short side is a 4 by 4 grid, and the square on the longest side is a 5 by 5 grid.",
+        "caption": "Squares on the sides of a 3-4-5 right-angled triangle, each split into small unit squares.",
+        "credit": {
+          "title": "File:Pythagorean theorem.jpg",
+          "author": "Ntozis",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pythagorean_theorem.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the squares on the two shorter sides hold 9 and 16 small squares. How many small squares fit in the square on the longest side?",
+      "options": [
+        "20",
+        "25",
+        "49",
+        "144"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Count the big square's grid: it is 5 by 5. Or use the theorem: add the two smaller squares.",
+        null,
+        "49 is 7 × 7, from adding the sides 3 + 4 first. Add the *squares*, not the sides.",
+        "144 multiplies 9 by 16. The theorem adds the two squares."
+      ],
+      "explain": "The square on the hypotenuse equals the sum of the other two: 9 + 16 = **25**, which is the 5 × 5 square. So 3² + 4² = 5²."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Find the corner, look across",
+      "body": "Put your finger on the little square that marks the right angle, then look straight across the triangle. The side you are looking at is the hypotenuse, *c*. It is always the longest side, and it always sits alone in a² + b² = c²."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A right-angled triangle has legs of 20 cm and 21 cm. Its hypotenuse is ___ cm.",
+      "accepted": [
+        "29"
+      ],
+      "explain": "c² = 20² + 21² = 400 + 441 = 841, so c = √841 = **29 cm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "One clean way to see why: drop the altitude from the right angle to the hypotenuse. It creates two smaller triangles, each similar to the whole (as in the previous lesson). Writing the proportions for the two hypotenuse segments and adding them gives a² + b² = c² exactly."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The theorem runs in reverse too. The **converse** says: *if a² + b² = c² for the three sides of a triangle, then the angle opposite the longest side c is a right angle.* This lets you test for right angles using only a ruler."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l3/baudhayana-exhibit.jpg",
+        "width": 960,
+        "height": 638,
+        "alt": "A visitor turns a disc on a museum wall. Each disc holds a right-angled triangle with shapes on its three sides, partly filled with blue liquid. A panel beside it shows a Sanskrit verse from the Baudhayana Sulba Sutra.",
+        "caption": "An exhibit at Science City, Kolkata. The Sulba Sutras, ancient Indian texts on building fire altars, also state this rule for the diagonal of a rectangle.",
+        "credit": {
+          "title": "File:Exhibit Baudhayana Sulba Sutra Or Pythagorean Theorem - Science and Technology Heritage of India Gallery - Science Exploration Hall - Science City - Kolkata 2016-03-29 3048.JPG",
+          "author": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exhibit_Baudhayana_Sulba_Sutra_Or_Pythagorean_Theorem_-_Science_and_Technology_Heritage_of_India_Gallery_-_Science_Exploration_Hall_-_Science_City_-_Kolkata_2016-03-29_3048.JPG"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A triangle with sides 7 cm, 8 cm and 11 cm is right-angled.",
+      "answer": false,
+      "why": "Test with the converse: 7² + 8² = 49 + 64 = 113, but 11² = 121. They are not equal, so there is no right angle.",
+      "explain": "The converse only says *right-angled* when a² + b² equals c² exactly, with c the longest side."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "YompsDlEdtc",
+        "duration": 316,
+        "title": "How many ways are there to prove the Pythagorean theorem? - Betty Fei",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "YompsDlEdtc",
+          "title": "How many ways are there to prove the Pythagorean theorem? - Betty Fei",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "three famous proofs of the theorem, and a turning model where water from the biggest square exactly fills the two smaller ones."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A famous demonstration pours water from the square on the longest side into the squares on the two shorter sides, and it fills them exactly. What does that show?",
+      "options": [
+        "The area of the biggest square equals the two smaller areas added together",
+        "The longest side equals the two shorter sides added together",
+        "All three squares hold the same amount"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is about lengths, and it is false: 3 + 4 is not 5. The theorem is about the squares (areas) on the sides.",
+        "The big square holds as much as the other two *together*, so each smaller square holds less."
+      ],
+      "explain": "It shows c² = a² + b²: the **area** of the square on the hypotenuse equals the sum of the areas of the squares on the legs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A 10 m ladder leans against a vertical wall. Its foot is 6 m from the base of the wall. How high up the wall does the top of the ladder reach?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "A 10 m ladder, its foot 6 m from the wall. What's the next step?",
+      "options": [
+        "Call the 6 m ground distance the hypotenuse",
+        "Call the height up the wall the hypotenuse",
+        "Spot the right angle (wall meets ground) and call the ladder the hypotenuse"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The ground is next to the right angle, so it is a leg.",
+        "The wall is next to the right angle, so it is a leg. Look across from the corner where wall meets ground.",
+        null
+      ],
+      "explain": "The wall meets the ground at a right angle. The side across from it, the ladder, is the hypotenuse: c = 10.",
+      "reveal": "**Solution.** The wall, the ground and the ladder form a right-angled triangle. The ladder is the hypotenuse (c = 10); the distance along the ground is one leg (b = 6); the height up the wall is the other leg (a = ?)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "c = 10 (the ladder), b = 6 (the ground) and a is the height. What's the next step?",
+      "options": [
+        "a² = 10² + 6² = 136",
+        "a² + 6² = 10², so a² = 100 − 36",
+        "a = 10 − 6 = 4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding gives the hypotenuse, but the hypotenuse is already known. We want a leg, so subtract.",
+        null,
+        "Subtracting the lengths themselves doesn't work. Square them first."
+      ],
+      "explain": "To find a leg, subtract: a² = c² − b² = 100 − 36 = 64.",
+      "reveal": "Apply a² + b² = c²:\na² + 6² = 10²\na² + 36 = 100\na² = 64"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have a² = 64. What's the next step?",
+      "options": [
+        "a = 64 ÷ 2 = 32 m",
+        "a = 64 m",
+        "a = √64 = 8 m"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Halving undoes doubling, not squaring. Undo the square with a square root.",
+        "64 is a², the square of the height. Take the square root to get the height itself.",
+        null
+      ],
+      "explain": "Squaring is undone by the square root: √64 = 8, because 8 × 8 = 64.",
+      "reveal": "a = √64 = **8 m**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The ladder reaches 8 m up the wall. Notice this is the 6–8–10 triangle, a scaled-up 3–4–5."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A 2.5 m ladder leans against a wall with its foot 0.7 m from the wall. How high up the wall does it reach? ___ m",
+      "accepted": [
+        "2.4"
+      ],
+      "explain": "The ladder is the hypotenuse. a² = 2.5² − 0.7² = 6.25 − 0.49 = 5.76, so a = √5.76 = **2.4 m**. (It is the 7-24-25 triple, divided by 10.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Some right triangles have whole-number sides — **Pythagorean triples**. Memorising a few saves time and lets you spot answers instantly:\n- 3, 4, 5\n- 5, 12, 13\n- 8, 15, 17\n- 7, 24, 25\n\nAny multiple of a triple is also a triple (6, 8, 10 or 9, 12, 15 from 3-4-5)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Right-angled or not?",
+      "instructions": "Each card gives the three sides of a triangle. Use the triples, their multiples, or a² + b² = c² to sort them.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "right",
+            "label": "Right-angled"
+          },
+          {
+            "id": "not",
+            "label": "Not right-angled"
+          }
+        ],
+        "items": [
+          {
+            "text": "10, 24, 26",
+            "group": "right"
+          },
+          {
+            "text": "9, 12, 15",
+            "group": "right"
+          },
+          {
+            "text": "16, 30, 34",
+            "group": "right"
+          },
+          {
+            "text": "14, 48, 50",
+            "group": "right"
+          },
+          {
+            "text": "4, 5, 6",
+            "group": "not"
+          },
+          {
+            "text": "6, 9, 12",
+            "group": "not"
+          },
+          {
+            "text": "7, 8, 10",
+            "group": "not"
+          }
+        ]
+      },
+      "explain": "10-24-26 is 2 × (5-12-13), 9-12-15 is 3 × (3-4-5), 16-30-34 is 2 × (8-15-17) and 14-48-50 is 2 × (7-24-25). For 6, 9, 12: 36 + 81 = 117, not 144, so no right angle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Two habits prevent errors:\n- Identify the **hypotenuse** first — it is opposite the right angle and is the largest of the three sides. It must sit alone on one side of a² + b² = c².\n- To find a *leg*, rearrange to a² = c² − b² (subtract); to find the *hypotenuse*, add. Mixing these up is the most common slip."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A right-angled triangle has hypotenuse 17 cm and one leg 8 cm. How long is the other leg?",
+      "options": [
+        "9 cm",
+        "about 18.8 cm",
+        "15 cm",
+        "25 cm"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That subtracts the lengths, 17 − 8. Subtract the *squares*: 17² − 8².",
+        "That adds the squares, which is how you find a hypotenuse. A leg must be shorter than 17, so subtract.",
+        null,
+        "That adds the lengths. A leg is always shorter than the hypotenuse."
+      ],
+      "explain": "To find a leg, subtract: 17² − 8² = 289 − 64 = 225, and √225 = **15 cm**. It is the 8-15-17 triple."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Shrink it to a triple",
+      "body": "Big numbers? Divide all the sides by a common factor first. Legs 15 and 20 shrink by 5 to 3 and 4, which belong to 3-4-5, so the hypotenuse is 5 × 5 = 25. No squaring of big numbers needed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Builders 'square' a corner without a protractor using the **3-4-5 method**: measure 3 units along one edge, 4 along the other; if the diagonal between the marks is exactly 5, the corner is a perfect right angle — a direct use of the converse. Television and phone screens are sold by their *diagonal*, which Pythagoras links to width and height. GPS and navigation reduce 'as-the-crow-flies' distance to the hypotenuse of a right triangle of east-west and north-south displacements, which is exactly the distance formula in coordinate geometry."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A mason in Pune marks 60 cm along one wall and 80 cm along the other. For a perfect right-angled corner, the diagonal between the marks must be ___ cm.",
+      "accepted": [
+        "100"
+      ],
+      "explain": "60-80-100 is 20 × (3-4-5): 60² + 80² = 3600 + 6400 = 10000 = 100². If the diagonal is **100 cm**, the corner is exactly 90°."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Measure the screen",
+      "instructions": "A tablet screen is 12 cm wide and 16 cm tall. Screens are sold by their diagonal: work it out, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 24,
+        "divisions": 12,
+        "target": 10,
+        "format": "integer"
+      },
+      "explain": "The width, height and diagonal make a right-angled triangle. 12² + 16² = 144 + 256 = 400, and √400 = **20 cm**. (It is 4 × the 3-4-5 triangle.) Adding the sides instead, 12 + 16 = 28, would run right off the line."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a drone flies 9 km east and then 40 km north. How far is it from where it started, as the crow flies?",
+      "options": [
+        "49 km",
+        "31 km",
+        "41 km",
+        "about 1681 km"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "49 km is the distance it *travelled*, 9 + 40. The straight-line distance is the hypotenuse.",
+        "That subtracts the lengths. The two legs are east and north; add their squares.",
+        null,
+        "1681 is the distance squared. Take its square root."
+      ],
+      "explain": "East and north are at right angles, so the straight-line distance is the hypotenuse: 9² + 40² = 81 + 1600 = 1681, and √1681 = **41 km**."
+    }
+  ]
+}

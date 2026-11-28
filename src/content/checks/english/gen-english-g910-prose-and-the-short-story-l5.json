@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Ask a class for the theme of a story and you will get one-word answers: *love, poverty, war, betrayal*. Those are **topics**. A **theme** is what the text *says* about the topic — a proposition you could agree or disagree with.\n\n- Topic: *poverty*.\n- Theme: *The story presents poverty less as a shortage of money than as a shortage of time — the poor are made to wait, and waiting is what wears them down.*"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Topic or theme?",
+      "instructions": "Sort each answer to \"What is the story about?\": is it just a topic, or a theme you could argue with?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "topic",
+            "label": "Topic"
+          },
+          {
+            "id": "theme",
+            "label": "Theme"
+          }
+        ],
+        "items": [
+          {
+            "text": "Friendship",
+            "group": "topic"
+          },
+          {
+            "text": "Exams",
+            "group": "topic"
+          },
+          {
+            "text": "City life",
+            "group": "topic"
+          },
+          {
+            "text": "The story suggests that friendship survives distance but not silence.",
+            "group": "theme"
+          },
+          {
+            "text": "The story presents exams as a test of the family's pride more than the child's knowledge.",
+            "group": "theme"
+          },
+          {
+            "text": "The story shows the city offering freedom only to those who can pay for it.",
+            "group": "theme"
+          }
+        ]
+      },
+      "explain": "One-word answers are **topics**. A **theme** is a proposition about the topic, specific to the text, that someone could agree or disagree with, and it tells you what evidence to gather."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The second version is arguable, specific to this text, and immediately tells you what evidence to gather. That is why examiners reward it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Could someone argue back?",
+      "body": "If nobody could disagree with it, it's a topic (*poverty*). If a classmate could say *\"No, I read it differently\"*, it's a theme. Themes are sentences with a verb: *the story suggests that…*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Related terms, precisely distinguished:\n- **Motif** — a recurring image, object, phrase or situation (locked doors, hands, trains). Motifs are *countable*; they are the tracks a theme leaves in the text.\n- **Symbol** — a concrete thing standing for something larger (a stopped clock for arrested life). A motif becomes a symbol when it acquires a settled meaning.\n- **Allegory** — an entire narrative in which the correspondence is systematic."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l5/stopped-clock.jpg",
+        "width": 476,
+        "height": 640,
+        "alt": "An old red-brick building with a white gable holding a black clock face with gold Roman numerals, and a small bell tower on the roof above it.",
+        "caption": "A clock on an old building in England, photographed after it had stopped. Writers often use a stopped clock to stand for a life that has stopped moving.",
+        "credit": {
+          "title": "File:The clock has stopped - geograph.org.uk - 1182006.jpg",
+          "author": "Sebastian Ballard",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_clock_has_stopped_-_geograph.org.uk_-_1182006.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: a clock that has stopped. In a story, a widow's house has a clock stopped at the hour her husband died, and it clearly stands for her life having stopped too. Which term fits best?",
+      "options": [
+        "Motif",
+        "Symbol",
+        "Allegory",
+        "Topic"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A motif is a *recurring* image you can count. Here one concrete object has a settled, larger meaning.",
+        null,
+        "Allegory is a whole narrative where the correspondence is systematic, not one object.",
+        "A topic is what a story is about in one word, like *grief*. The clock is a concrete thing in the story."
+      ],
+      "explain": "A concrete thing standing for something larger, with a settled meaning, is a **symbol**: here, a stopped clock for arrested life."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**How to derive a theme from an extract, honestly:**\n- Find the **patterns**: repeated images, a dominant semantic field, a returning gesture.\n- Find the **conflict**: what is set against what — individual against institution, memory against present, duty against desire?\n- Find the **change**: what is different at the end of the extract, even if only in the reader's understanding?\n- Convert the pattern into a **claim**, and hedge it appropriately: *The extract suggests that...*"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "You are deriving a theme from a story about a girl, Zoya, in a strict household. Put your steps in the order the lesson recommends.",
+      "items": [
+        "Notice the pattern: Zoya washes her hands in five different scenes.",
+        "Find the conflict: her wish to study art against the family's plans for her.",
+        "Find the change: at the end she leaves the tap running and walks out.",
+        "Make the claim: the story suggests that obedience is a stain that cannot be washed off."
+      ],
+      "explain": "Patterns → conflict → change → a hedged **claim**. Each step gives the next one evidence, so the theme grows out of the words on the page."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "A warning: never import a theme from outside the text because the story 'is about India' or 'is by a woman writer'. Themes must be **evidenced from the words on the page**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A story by an Indian writer is about India, so you can safely say one of its themes is Indian identity.",
+      "answer": false,
+      "why": "Never import a theme from outside the text because of who wrote it or where it is set. Themes must be evidenced from the words on the page.",
+      "explain": "Start from the patterns, conflict and change you can quote, not from facts about the author."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "D2FFijvA00I",
+        "duration": 330,
+        "title": "Developing themes | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "D2FFijvA00I",
+          "title": "Developing themes | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how authors deliberately build themes into stories through symbols, settings, dialogue and characters' choices, and how readers can spot them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows themes being built from symbols, settings, dialogue and choices. So where must the evidence for your theme come from?",
+      "options": [
+        "The author's biography",
+        "What the story is famous for",
+        "The words on the page: repeated images, conflicts and changes",
+        "Your own opinion about the topic"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is importing a theme from outside the text.",
+        "A story's reputation is not evidence. Look at the text itself.",
+        null,
+        "Your view of poverty or war isn't the story's view. Find what the text says."
+      ],
+      "explain": "Themes are built into the text by the writer, so they must be **evidenced from the words on the page**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Extract:** *\"The corridor smelled of phenyl and old paper. Anjali counted the doors — seven — and then counted them again, because the counting was easier than the waiting. Somewhere behind the sixth door a chair scraped. She stood up. Nothing happened. She sat down. The clock above the notice board had stopped at ten past four, and no one, in all these years, had thought to wind it.\"*\n\n**Question:** *How does the writer create a sense of unease in this extract?*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "You have the extract and the question. What is your first move?",
+      "options": [
+        "Start writing straight away to save time",
+        "Retell what happens in the extract",
+        "Plan for two minutes: three points, one line each"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Without a plan, answers drift into retelling. Two minutes of planning saves more than it costs.",
+        "Retelling never scores. Decide what your *points* about unease will be.",
+        null
+      ],
+      "reveal": "**Plan (two minutes, always):**\n- Point A: time is made to stop — stopped clock, symbol.\n- Point B: repetition and sentence rhythm enact futile motion.\n- Point C: institutional detail (phenyl, notice board, 'no one... had thought') makes the unease impersonal.",
+      "explain": "Three points: the stopped clock (symbol), the rhythm of futile motion, and the impersonal institutional detail."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Point A is the stopped clock. Which sentence should open the paragraph?",
+      "options": [
+        "The writer uses a symbol of a clock.",
+        "The writer creates unease chiefly by making time refuse to move.",
+        "In the extract, Anjali is waiting in a corridor for a long time."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This opens with a device name. Lead with a claim about the *effect* that answers the question.",
+        null,
+        "This retells the extract. It doesn't answer *how* unease is created."
+      ],
+      "reveal": "**Model paragraph (Point A):**\n*The writer creates unease chiefly by making time refuse to move. The clock above the notice board \"had stopped at ten past four\", and the past perfect tense quietly implies that it stopped long before Anjali arrived and will not start again; it measures nothing except the fact that no one is coming. What converts this from a stray detail into the controlling symbol of the extract is the clause that follows — \"no one, in all these years, had thought to wind it\" — where the parenthetical \"in all these years\" enlarges a single afternoon's wait into an institutional habit of neglect. The unease is therefore not the fear of something happening, but the dread that nothing will: the reader is placed, with Anjali, inside a building where time has been allowed to fail.*",
+      "explain": "The model opens with a **claim about effect**, then zooms in on the past perfect and the parenthesis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Why this scores:**\n- Opens with a **claim** about effect, not a device name.\n- **Embeds** short quotations inside its own grammar.\n- **Zooms** on specific language: the past perfect, the parenthesis.\n- Moves from **detail to significance** without generalising.\n- Never retells the extract."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Point B: *\"She stood up. Nothing happened. She sat down.\"* What is the rhythm doing?",
+      "options": [
+        "Three clipped simple sentences give hope, disappointment and surrender the same tiny space: futile motion",
+        "The short sentences speed up the action towards a climax",
+        "The sentences are short because Anjali is a child"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nothing speeds towards a climax: she ends exactly where she started.",
+        "Nothing tells us Anjali is a child. Short sentences are the writer's choice for effect."
+      ],
+      "reveal": "**Model paragraph (Point B), shorter:**\n*The prose then makes futility audible. \"She stood up. Nothing happened. She sat down.\" — three clipped simple sentences with no conjunction between them, so that hope, disappointment and surrender occupy exactly the same amount of space and pass in the same three seconds. The earlier repetition of \"counted... counted them again\" prepares this rhythm, presenting Anjali's mind as something running in place to avoid running out.*",
+      "explain": "No conjunctions, equal length: the prose makes futility audible, prepared by the earlier *counted… counted them again*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Read the stem verb.** It tells you the task:\n- *How does the writer...* — you must write about **methods** (language, structure, voice, tone). Ideas alone will not score.\n- *What impressions do you form of...* — you may lead with the impression, but you still evidence it.\n- *Comment on / Analyse* — close language work expected.\n- *Discuss / To what extent* — a shaped argument with a counter-view."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The question reads: *How does the writer present the grandmother's loneliness?* What must your answer be about?",
+      "options": [
+        "Just the ideas: what makes her lonely",
+        "Methods: the language, structure, voice and tone that create her loneliness",
+        "An argument with a counter-view",
+        "Your own experience of grandparents"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*How does the writer* means ideas alone will not score.",
+        null,
+        "That is what *Discuss* or *To what extent* asks for.",
+        "Personal experience isn't evidence from the text."
+      ],
+      "explain": "*How does the writer…* is a **methods** question: language, structure, voice and tone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**A reliable paragraph shape (PETAL):**\n- **P**oint — an arguable claim answering the question.\n- **E**vidence — a short embedded quotation.\n- **T**echnique — named precisely (semantic field, free indirect discourse, juxtaposition).\n- **A**nalysis — the effect on the reader; zoom on one or two words.\n- **L**ink — back to the question, or on to theme."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put this PETAL paragraph about a market scene in order.",
+      "items": [
+        "The writer makes the market overwhelm Meera.",
+        "The stalls \"shouted their colours\" at her.",
+        "This is personification.",
+        "The verb \"shouted\" makes even cloth seem loud, crowding the reader's senses as it crowds hers.",
+        "This sensory overload prepares for her decision to leave the city."
+      ],
+      "explain": "**P**oint (a claim), **E**vidence (a short quote), **T**echnique (personification), **A**nalysis (zoom on *shouted*), **L**ink (on to her decision)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Non-negotiables:**\n- **Embed** quotations: *the clock \"had stopped\"* — not *The writer says, \"the clock had stopped.\"*\n- Quote **short**. Three to six words is usually enough; long quotations eat time and prove nothing.\n- **Never retell the plot.** If a sentence of yours would survive with the words *the writer* deleted, it is probably narration.\n- Cover **at least two different levels** — language *and* structure, or language *and* voice. Single-tool answers plateau.\n- **Plan for two minutes.** Three points, one line each, in the margin."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Use the deletion test. Which sentence is narration, not analysis?",
+      "options": [
+        "The writer's clipped sentences make the waiting feel endless.",
+        "Anjali counts the doors and then sits down again.",
+        "The past perfect implies the clock stopped long ago.",
+        "The parenthesis enlarges one afternoon into years of neglect."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is about the writer's sentences and their effect.",
+        null,
+        "This zooms in on a language choice (the past perfect) and what it implies.",
+        "This explains what a structural choice (the parenthesis) does."
+      ],
+      "explain": "\"Anjali counts the doors and then sits down again\" stays true with no writer in it: it just retells. The others are about choices and their effects."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Quote like a highlighter",
+      "body": "Don't photocopy a whole sentence. Highlight the three to six words doing the work, and fit them inside your own sentence: *the clock \"had stopped\"*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Time allocation.** Divide the paper's minutes by its marks and spend accordingly, keeping five minutes at the end to check tense consistency, apostrophes and quotation punctuation."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A 90-minute paper is worth 45 marks, so you have 2 minutes per mark. How long should you spend on a 12-mark extract question? ___ minutes",
+      "accepted": [
+        "24"
+      ],
+      "explain": "90 ÷ 45 = 2 minutes per mark, and 12 × 2 = **24 minutes**. Then keep your last five minutes for checking tenses, apostrophes and quotation punctuation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Board specifics.**\n- **CBSE X**: extract-based competency questions (MCQ and short answer) plus reference-to-context; answers must be concise and directly evidenced.\n- **ICSE**: context questions on prescribed prose; the mark scheme rewards accurate recall *plus* comment.\n- **Cambridge IGCSE Literature (0475/0992)**: the passage-based question is marked on response to the writing itself — 'the ways the writer...' — so method comment is compulsory.",
+      "hi": "**बोर्ड के अनुसार खास बातें।**\n- **CBSE X**: अंश-आधारित योग्यता-प्रश्न (MCQ और लघु उत्तर) तथा reference-to-context; उत्तर संक्षिप्त और सीधे प्रमाण पर टिके हों।\n- **ICSE**: निर्धारित गद्य पर संदर्भ-प्रश्न; अंक-योजना सही स्मरण *के साथ-साथ* टिप्पणी को भी अंक देती है।\n- **Cambridge IGCSE Literature (0475/0992)**: passage-आधारित प्रश्न लेखन पर आपकी प्रतिक्रिया के आधार पर जाँचा जाता है — 'the ways the writer...' — इसलिए विधि पर टिप्पणी अनिवार्य है।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 5,
+      "body": "- **IGCSE English Language (0500/0990)**: Paper 1 Question 2 rewards selection and analysis of individual word choices and imagery.\n- **IB MYP 4-5**: Criterion A (analysing) and Criterion B (organising) — you are assessed on structure and coherence of the response as well as its insight.\n- **IB DP Paper 1** (for those continuing): guided textual analysis of an unseen passage, framed by a guiding question.",
+      "hi": "- **IGCSE English Language (0500/0990)**: Paper 1 का Question 2 अलग-अलग शब्द-चयनों और बिंबों के चुनाव तथा विश्लेषण पर अंक देता है।\n- **IB MYP 4-5**: Criterion A (analysing) और Criterion B (organising) — आपकी अंतर्दृष्टि के साथ-साथ उत्तर की संरचना और सुसंगति भी आँकी जाती है।\n- **IB DP Paper 1** (उनके लिए जो आगे पढ़ेंगे): किसी अनदेखे अंश का निर्देशित पाठ-विश्लेषण, एक मार्गदर्शक प्रश्न के ढाँचे में।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The habit you are building — evidence, inference, precise claim — is the core operation of several professions.\n\nA lawyer reading a contract asks what *this* word does and what its omission implies; the difference between 'shall' and 'may' has decided cases worth crores. A journalist reading a press release notices the passive voice around who did the thing. A UX researcher watching a user say \"no, this is fine\" while hovering the cursor for nine seconds is reading indirect characterisation. A doctor reading a patient's account is triangulating an unreliable narrator, kindly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A bank officer notices that a loan applicant says *\"My business is doing very well\"* but asks three times how soon the money will arrive. Which skill from this unit is the officer using?",
+      "options": [
+        "Identifying a cyclical structure",
+        "Spotting a semantic field",
+        "Reading the gap between what someone claims and what their behaviour shows",
+        "Writing a topic sentence"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Cyclical structure is about stories that end where they began.",
+        "A semantic field is a cluster of related words. The clue here is behaviour.",
+        null,
+        "The officer isn't writing anything yet; he is reading behaviour."
+      ],
+      "explain": "This is close reading of indirect characterisation, the same skill as the UX researcher noticing the hovering cursor."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "And every one of them writes it up the same way you are being taught to: claim, evidence, reasoning, consequence. The PETAL paragraph is not an exam ritual invented by teachers; it is the shape that persuasive analytical writing takes in the world, because it is the shape that lets a reader check your thinking.\n\nWhich is the real defence of literature at board level: you are not learning to admire prose. You are learning to prove things about texts — and to notice when someone has not."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a student writes, *\"The writer makes the house feel abandoned. This is very effective and makes the reader want to read on.\"* What is missing?",
+      "options": [
+        "A point",
+        "Nothing: it is a full PETAL paragraph",
+        "A link to the question",
+        "Evidence, a named technique and real analysis"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "\"The writer makes the house feel abandoned\" is a fair point. The problem comes after it.",
+        "There is no quotation, no technique and no explanation of how anything works.",
+        "The link is the least of its problems: nothing yet proves the point.",
+        null
+      ],
+      "explain": "It makes a claim and then praises it. A reader can't check its thinking: it needs a short embedded **quotation**, the **technique**, and **analysis** of the effect, like claim, evidence, reasoning, consequence."
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "In 1987 the World Commission on Environment and Development, chaired by **Gro Harlem Brundtland**, published *Our Common Future*. Its definition is the one every board expects you to be able to quote: **development that meets the needs of the present without compromising the ability of future generations to meet their own needs.**"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A town in Rajasthan plans to pump its groundwater as fast as it can for 10 years to grow water-hungry crops, then move on. Using the Brundtland definition, what is wrong with the plan?",
+      "options": [
+        "Nothing: it meets the needs of the people living there today",
+        "It meets today's needs but leaves future generations unable to meet theirs",
+        "It uses a natural resource, and sustainable development means not using resources",
+        "It is too slow: development should happen faster"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Meeting today's needs is only half the definition. The other half is about the people who come after.",
+        null,
+        "The definition does not ban using resources. It asks that today's use does not take away what future generations need.",
+        "Speed is not the test. The test is whether future generations can still meet their own needs."
+      ],
+      "explain": "Brundtland's definition has two halves: meet **the needs of the present** *without compromising* **the ability of future generations** to meet theirs. Emptying the groundwater in 10 years fails the second half."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Two kinds of fairness are packed into that sentence:\n- **Intra-generational equity** — fairness *within* today's generation, so that a village is not impoverished to keep a distant city comfortable.\n- **Inter-generational equity** — fairness *between* generations, so that we do not hand our children an emptied aquifer or a destabilised climate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A new coal mine gives cheap power to Mumbai, but the forest village beside the mine loses its clean water. Which kind of fairness does this break most clearly?",
+      "options": [
+        "Inter-generational equity: fairness between generations",
+        "Intra-generational equity: fairness within today's generation",
+        "Neither, because the city gains more than the village loses"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Inter-generational is about our children and grandchildren. Here two groups of people alive *today* are treated unequally.",
+        null,
+        "A big gain for one group does not cancel the harm to another. That is exactly what equity is about."
+      ],
+      "explain": "The village and the city are both part of **today's** generation, so this is **intra-generational equity** (*intra* = within). A village is being impoverished to keep a distant city comfortable."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Intra stays inside, inter goes between",
+      "body": "**Intra**net is a network *inside* one school; the **Inter**net links *between* many. So **intra**-generational = fairness *inside* today's generation; **inter**-generational = fairness *between* us and our grandchildren."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Sustainable development is normally drawn as **three overlapping pillars**:\n- **Economic** — the activity must be financially viable and create livelihoods.\n- **Social** — costs and benefits must be shared fairly; rights, health and culture respected.\n- **Environmental** — the resource base and ecosystem services must survive intact.\nA project counts as sustainable only where all three overlap. Note also that *growth* (a rise in output or income) is not the same as *development* (a rise in wellbeing, health, education and freedom), and neither automatically equals *sustainable* development."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l1/sustainable-development-venn.png",
+        "width": 960,
+        "height": 612,
+        "alt": "A Venn diagram of three overlapping ovals labelled Social, Environment and Economic. Where Social and Environment overlap it says Bearable; Social and Economic, Equitable; Environment and Economic, Viable. The small centre where all three overlap says Sustainable.",
+        "caption": "The three pillars drawn as overlapping circles. Only the small centre, where all three overlap, is sustainable.",
+        "credit": {
+          "title": "File:Sustainable development.svg",
+          "author": "original: nojhan (talk · contribs) translation: Pro bug catcher (talk · contribs)",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sustainable_development.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. A factory makes good profits and treats its workers fairly, but pours waste into the river. Where on the diagram does it sit?",
+      "options": [
+        "In the centre: Sustainable",
+        "In Equitable: Social and Economic only",
+        "In Viable: Environment and Economic only",
+        "In Bearable: Social and Environment only"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The centre needs all three pillars. Polluting the river fails the environmental one.",
+        null,
+        "Viable needs the environment pillar, and this factory fails it by polluting the river.",
+        "Bearable needs the environment pillar too, and the factory is not good for the river."
+      ],
+      "explain": "It passes the **economic** pillar (profits) and the **social** pillar (fair to workers) but fails the **environmental** one. A project counts as sustainable **only where all three overlap**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "mT3P0YSNonE",
+        "duration": 363,
+        "title": "Can the economy grow forever?",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "mT3P0YSNonE",
+          "title": "Can the economy grow forever?",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "whether an economy can keep growing forever on a planet with limited resources, and how countries might balance growth with sustainability."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video asks whether the economy can grow forever. Using the lesson's words, which statement is correct?",
+      "options": [
+        "Growth and development mean the same thing",
+        "If income rises, the development is automatically sustainable",
+        "Growth is a rise in output or income; development is a rise in wellbeing, health, education and freedom"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The lesson separates them: income can rise while health or schooling stays poor.",
+        "Neither growth nor development automatically equals *sustainable* development.",
+        null
+      ],
+      "explain": "**Growth** is a rise in output or income. **Development** is a rise in wellbeing, health, education and freedom. Neither automatically equals **sustainable** development."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Classifying resources** (CBSE Class 10 Geography, *Resources and Development*; closely mirrored in ICSE and Cambridge IGCSE):\n- By **origin**: biotic (forests, fisheries) and abiotic (minerals, water).\n- By **exhaustibility**: renewable/replenishable (solar, wind, flowing water, forests) and non-renewable (coal, petroleum, most minerals).\n- By **ownership**: individual, community, national, international.\n- By **status of development**: potential, developed, stock, reserve."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "The crucial exam point: **renewable does not mean inexhaustible.** Groundwater, soil, fish and forests renew at a *rate*. Extract faster than that rate and the resource collapses. That is why geographers measure **carrying capacity** (the level of use an ecosystem can bear indefinitely) and the **ecological footprint** (the biologically productive land and sea area, in *global hectares*, needed to supply one person's consumption and absorb their waste)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Renewable or not?",
+      "instructions": "Tap each resource into the right group. Remember: renewable means it can be replenished, not that it can never run out.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ren",
+            "label": "Renewable / replenishable"
+          },
+          {
+            "id": "non",
+            "label": "Non-renewable"
+          }
+        ],
+        "items": [
+          {
+            "text": "Sunlight on a solar panel in Gujarat",
+            "group": "ren"
+          },
+          {
+            "text": "Wind turning turbines in Tamil Nadu",
+            "group": "ren"
+          },
+          {
+            "text": "Groundwater under a Punjab village",
+            "group": "ren"
+          },
+          {
+            "text": "Fish in the Arabian Sea",
+            "group": "ren"
+          },
+          {
+            "text": "Coal from a mine in Jharkhand",
+            "group": "non"
+          },
+          {
+            "text": "Petroleum from an oil well in Assam",
+            "group": "non"
+          },
+          {
+            "text": "Iron ore from a mine in Odisha",
+            "group": "non"
+          }
+        ]
+      },
+      "explain": "Sun, wind, groundwater and fish all **renew** - but groundwater and fish renew only at a *rate*. Pump or catch faster than that rate and they collapse. Coal, petroleum and most minerals like iron ore took millions of years to form, so they are **non-renewable**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Forests are a renewable resource, so a timber company can cut them as fast as it likes and they will never run out.",
+      "answer": false,
+      "why": "Renewable does not mean inexhaustible. A forest regrows at a rate; cut faster than that rate and it collapses.",
+      "explain": "The crucial exam point: **renewable does not mean inexhaustible.** The safe level of use is the **carrying capacity**, the level an ecosystem can bear indefinitely."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "**The timeline you should be able to sequence:** Stockholm Conference 1972 → Brundtland Report 1987 → **Rio Earth Summit 1992** (Agenda 21, UNFCCC, Convention on Biological Diversity) → Johannesburg 2002 → Rio+20 2012 → **Millennium Development Goals 2000-2015** (8 goals) → **Sustainable Development Goals 2015-2030** (17 goals, 169 targets), tracked in India by NITI Aayog's SDG India Index."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put these in time order, earliest first.",
+      "items": [
+        "Stockholm Conference",
+        "Brundtland Report, Our Common Future",
+        "Rio Earth Summit",
+        "Millennium Development Goals begin",
+        "Sustainable Development Goals begin"
+      ],
+      "explain": "Stockholm **1972** → Brundtland **1987** → Rio Earth Summit **1992** → MDGs **2000** → SDGs **2015** (17 goals, to 2030)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A village in south-west Punjab sits over an aquifer that is naturally recharged by **3,00,000 m³** of water each monsoon. To grow paddy, farmers pump **3,90,000 m³** a year. Usable water still stored in the aquifer is **18,00,000 m³**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Is the village using its aquifer sustainably? What's the first step?",
+      "options": [
+        "Divide the stored water by the recharge",
+        "Find the deficit: extraction minus recharge",
+        "Add the recharge to the extraction"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That would matter only if nobody pumped. First find how much more is taken out than nature puts back each year.",
+        null,
+        "Adding them gives a number with no meaning. We want the gap between what is taken out and what comes back."
+      ],
+      "reveal": "**Step 1 — find the annual deficit (overdraft).**\n`Deficit = extraction − recharge = 3,90,000 − 3,00,000 = 90,000 m³ per year`",
+      "explain": "Taking out 3,90,000 m³ while only 3,00,000 m³ comes back leaves a gap of **90,000 m³** every year. That gap is the overdraft."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The deficit is 90,000 m³ a year. To show how serious that is, what's the next step?",
+      "options": [
+        "Express it as a percentage of the recharge",
+        "Express it as a percentage of the stored water",
+        "Multiply it by the number of farmers"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The stored water comes in the next step. Here we compare the overdraft with what nature returns each year.",
+        "We don't know the number of farmers, and it isn't needed. Compare the deficit with the recharge."
+      ],
+      "reveal": "**Step 2 — express it as a rate of overdraft.**\n`Overdraft % = 90,000 ÷ 3,00,000 × 100 = 30%`\nThe village is withdrawing 30% more than nature returns each year.",
+      "explain": "90,000 ÷ 3,00,000 × 100 = **30%**. The village takes 30% more than nature returns."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "How long before the stored 18,00,000 m³ is gone? What's the next step?",
+      "options": [
+        "18,00,000 ÷ 3,90,000",
+        "18,00,000 ÷ 3,00,000",
+        "18,00,000 ÷ 90,000"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The recharge refills most of what is pumped each year. Only the deficit eats into the store.",
+        "The recharge is what comes in, not what is lost. Divide by the yearly loss: the deficit.",
+        null
+      ],
+      "reveal": "**Step 3 — how long before the stored water is gone?**\n`Years = 18,00,000 ÷ 90,000 = 20 years`\nIf nothing changes, the wells run dry in about two decades — and long before that, deeper pumping raises electricity costs and pulls up salts.",
+      "explain": "Only the **deficit** of 90,000 m³ a year eats into the store, so 18,00,000 ÷ 90,000 = **20 years**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "What cut in pumping would make it sustainable? What's the next step?",
+      "options": [
+        "Cut by 30%, the overdraft percentage",
+        "Cut by 90,000 m³, which is about 23.1% of present pumping",
+        "Stop all pumping"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "30% was measured against the recharge (3,00,000). A cut is measured against present pumping (3,90,000), so the percentage is smaller.",
+        null,
+        "Pumping up to the recharge, 3,00,000 m³, is sustainable. Only the extra 90,000 m³ has to go."
+      ],
+      "reveal": "**Step 4 — what cut would make it sustainable?**\nExtraction must fall to at most the recharge, i.e. by 90,000 m³.\n`Required cut = 90,000 ÷ 3,90,000 × 100 ≈ 23.1% of present pumping`",
+      "explain": "Extraction must fall to the recharge: a cut of 90,000 m³. As a share of present pumping, 90,000 ÷ 3,90,000 × 100 ≈ **23.1%**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Watch the aquifer drain",
+      "instructions": "Each year the village takes 90 thousand m³ more than the monsoon puts back. Drag the years and compare the water used up with the water that was stored.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Years",
+          "min": 0,
+          "max": 25,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "Stored water used up",
+            "per": 90
+          },
+          {
+            "label": "Stored water at the start",
+            "per": 0,
+            "plus": 1800
+          }
+        ],
+        "unit": "thousand m³",
+        "readout": "After {x} years the overdraft has used up {0} thousand m³ of the {1} thousand m³ that was stored."
+      },
+      "challenge": {
+        "scenario": "The village panchayat plans a rainwater-harvesting drive. It wants the drive working before half of the 1800 thousand m³ of stored water has been used up.",
+        "target": {
+          "x": 10
+        },
+        "ask": {
+          "prompt": "Use the slider to find when the overdraft has used up half the store. After how many years is that?",
+          "answer": 10,
+          "unit": "years",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the years and watch the Stored water used up bar. Stop when it reaches half of 1800 thousand m³.",
+          "Half of 1800 is 900, and the village overdraws 90 thousand m³ a year, so divide 900 by 90."
+        ],
+        "explain": "Half the store is 1800 ÷ 2 = 900 thousand m³. At 90 thousand m³ a year, that takes 900 ÷ 90 = **10 years**, so the panchayat has a decade to get rainwater harvesting working.",
+        "hi": {
+          "scenario": "गाँव की पंचायत वर्षा-जल संचयन अभियान की योजना बना रही है। वह चाहती है कि 1800 हज़ार m³ जमा पानी का आधा ख़र्च होने से पहले अभियान चालू हो जाए।",
+          "prompt": "स्लाइडर से ढूँढिए कि ज़्यादा निकासी कब तक आधा भंडार ख़र्च कर देती है। कितने साल बाद?",
+          "unit": "साल",
+          "hints": [
+            "साल खिसकाइए और Stored water used up वाली पट्टी देखिए। जब वह 1800 हज़ार m³ के आधे पर पहुँचे, तब रुकिए।",
+            "1800 का आधा 900 है, और गाँव हर साल 90 हज़ार m³ ज़्यादा निकालता है, तो 900 को 90 से भाग दीजिए।"
+          ],
+          "explain": "आधा भंडार 1800 ÷ 2 = 900 हज़ार m³ है। हर साल 90 हज़ार m³ की दर से इसमें 900 ÷ 90 = **10 साल** लगते हैं, यानी पंचायत के पास वर्षा-जल संचयन चालू करने के लिए एक दशक है।"
+        }
+      },
+      "question": {
+        "prompt": "A nearby village has 12,00,000 m³ stored and an overdraft of 60,000 m³ a year. How many years until its wells run dry?",
+        "options": [
+          "20 years",
+          "2 years",
+          "72 years",
+          "5 years"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "Check the zeros: 12,00,000 ÷ 60,000 is 20, not 2.",
+          "That multiplies instead of dividing. Divide the store by the yearly loss.",
+          "That divides 12 by 60 and flips it. Divide the store, 12,00,000, by the yearly loss, 60,000."
+        ],
+        "explain": "Years = stored water ÷ yearly overdraft = 12,00,000 ÷ 60,000 = **20 years**. Same method as the worked example."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Reading the answer like a geographer.** A 23% cut can come from *substitution* (paddy → maize, cotton or pulses), *efficiency* (laser levelling, direct-seeded rice, drip and sprinkler irrigation), *pricing* (metered rather than free power) or *augmentation* (check dams, recharge wells, rooftop harvesting). Notice that the arithmetic tells you *how much* change is needed; the three-pillar test tells you *which* change is acceptable — a policy that simply bans pumping would pass the environmental test and fail the social one."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A district switches its farmers from paddy to maize and pulses, which need far less water. Which kind of change is this?",
+      "options": [
+        "Augmentation",
+        "Pricing",
+        "Efficiency",
+        "Substitution"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Augmentation adds water, such as check dams or recharge wells. Here the crop itself is changed.",
+        "Pricing means charging for metered power. Nothing is being charged here.",
+        "Efficiency grows the same crop with less water, such as drip irrigation. Here the crop is replaced.",
+        null
+      ],
+      "explain": "Replacing paddy with maize, cotton or pulses is **substitution**. The arithmetic says *how much* change is needed; the three-pillar test says *which* change is acceptable."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**A second quick one.** If a country's ecological footprint is 3.2 gha per person while its biocapacity is only 0.8 gha per person, it is running an **ecological deficit**: `3.2 ÷ 0.8 = 4`, so it consumes four times what its own ecosystems can regenerate, making up the difference by importing resources and by dumping carbon into the shared atmosphere."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A country's ecological footprint is 4.2 gha per person, but its biocapacity is only 0.7 gha per person. It consumes ___ times what its own ecosystems can regenerate.",
+      "accepted": [
+        "6",
+        "six"
+      ],
+      "explain": "Footprint ÷ biocapacity = 4.2 ÷ 0.7 = **6**. It runs an **ecological deficit**, making up the gap with imports and by dumping carbon into the shared atmosphere."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Chipko Andolan, 1973.** In the Chamoli district of the Garhwal Himalaya, villagers led by Gaura Devi and mobilised by Sunderlal Bahuguna and Chandi Prasad Bhatt hugged trees to stop commercial felling at Reni. Their slogan — that the forest yields *soil, water and pure air* — is a textbook statement of ecosystem services, and the movement produced a 15-year ban on green felling above 1,000 m in Uttarakhand. Compare it with the **Narmada Bachao Andolan**, where dam benefits (irrigation, power) were weighed against displacement of adivasi families and submergence of forest — the classic three-pillar conflict."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Why is the Narmada Bachao Andolan called a classic three-pillar conflict?",
+      "options": [
+        "Economic benefits of the dam were weighed against social and environmental costs",
+        "Three states argued about who owned the river",
+        "It had three leaders who disagreed"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The pillars are economic, social and environmental, not three states.",
+        "The pillars are kinds of cost and benefit, not people."
+      ],
+      "explain": "Irrigation and power (**economic**) were weighed against displaced adivasi families (**social**) and submerged forest (**environmental**). The pillars pulled against each other."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Punjab's groundwater.** Free farm power and assured procurement of wheat and paddy pushed the state's water table down steeply across most blocks; a majority are officially 'over-exploited'. The Punjab Preservation of Subsoil Water Act (2009) delayed paddy transplanting until the monsoon arrives, cutting evaporation losses — a policy built directly on the recharge-versus-extraction arithmetic above."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-contemporary-world-issues-l1/paddy-field-punjab.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "A wide, flat field of tall green and golden paddy plants stretching to a line of trees on the horizon.",
+        "caption": "A paddy field in Punjab. Paddy needs standing water, so much of it comes from pumped groundwater.",
+        "credit": {
+          "title": "File:Paddy field in Punjab.jpg",
+          "author": "Sarbjit Bahga",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddy_field_in_Punjab.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo. Punjab's 2009 law delayed transplanting paddy like this until the monsoon arrives. How does that help the groundwater?",
+      "options": [
+        "It bans farmers from growing paddy",
+        "It makes groundwater free to pump",
+        "It cuts evaporation losses, so less water is pumped for the same crop",
+        "It moves paddy fields to other states"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Paddy is still grown; only the transplanting date moves.",
+        "Free farm power is part of the problem, not the fix.",
+        null,
+        "The fields stay in Punjab; only the timing changes."
+      ],
+      "explain": "Planting before the monsoon means flooding fields in the fierce heat, when much of the water evaporates. Waiting for the monsoon **cuts evaporation losses**, so extraction moves closer to the recharge."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Sikkim, 2016** became the world's first fully **organic state**, phasing out chemical fertilisers and pesticides across roughly 75,000 hectares and pairing it with ecotourism income — economic, social and environmental pillars pulling together.\n\n**Internationally:** Costa Rica reversed deforestation by *paying* landowners for ecosystem services and now runs on almost entirely renewable electricity; Denmark's wind fleet supplies about half its power; Bhutan measures progress by **Gross National Happiness** and is carbon-negative. Each shows that sustainability is a design choice, not a luxury of rich countries."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Always lead with the definition.** In a 3-5 mark answer, sentence one should be the Brundtland formulation. Examiners across CBSE, ICSE and IGCSE award a mark for it almost automatically.\n\n**Use the three pillars as your paragraph plan.** *Economic… Social… Environmental… therefore my judgement is…* This structure converts a vague answer into a structured one and earns the evaluation mark in IGCSE (0460/0470) and MYP Criterion D."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Watch the command word.**\n- *State/Name* — one line, no explanation.\n- *Explain* — cause → mechanism → consequence.\n- *Evaluate / To what extent* — argue both sides, then give a reasoned judgement. An answer with no judgement caps out at mid-band."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A question says: 'Evaluate the Punjab paddy policy.' What must your answer include to reach the top band?",
+      "options": [
+        "A one-line answer with no explanation",
+        "Only the causes of the water problem",
+        "A list of facts about Punjab",
+        "Both sides, then a reasoned judgement"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "One line is for *State/Name* questions.",
+        "Cause → mechanism → consequence is for *Explain*. *Evaluate* needs a judgement.",
+        "A list with no judgement caps out at mid-band.",
+        null
+      ],
+      "explain": "*Evaluate* and *To what extent* need **both sides and a reasoned judgement**. An answer with no judgement caps out at mid-band."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "D-P-J for a top answer",
+      "body": "**D**efinition first (Brundtland). **P**illars as paragraphs: economic, social, environmental. **J**udgement last: *therefore…* Definition, Pillars, Judgement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Board-specific notes.** CBSE Class 10 sets this within *Resources and Development* — memorise the four classification bases and the terms *potential, developed, stock, reserve*. ICSE Geography leans on resource conservation and waste management. IGCSE expects named case studies with figures. IB MYP frames it through the global context *Globalization and sustainability* and rewards a clearly stated statement of inquiry.\n\n**Two traps.** (1) Do not write that sustainable development means *stopping* the use of resources — it means using them within their rate of renewal. (2) Do not treat 'renewable' as a synonym for 'unlimited'; the Punjab aquifer is renewable and nearly finished."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Sustainable development means stopping the use of natural resources.",
+      "answer": false,
+      "why": "It means using resources within their rate of renewal, not stopping using them.",
+      "explain": "Trap 1: sustainable development means using resources **within their rate of renewal**. Trap 2: renewable is not unlimited; the Punjab aquifer is renewable and nearly finished."
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **clause** is a group of words with a subject and a verb. An **independent clause** can stand alone as a complete sentence: *The kettle boiled.* A **dependent clause** cannot stand alone because it starts with a word like *because*, *although*, *when* or *if* that leaves the reader hanging: *Because the kettle boiled...* — because the kettle boiled, **what happened**?"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a **dependent** clause?",
+      "options": [
+        "The power went out",
+        "Ravi lit a candle",
+        "When the power went out",
+        "The fan stopped spinning"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*The power went out* is a complete sentence on its own, so it is independent.",
+        "*Ravi lit a candle* has a subject and a verb and stands alone: independent.",
+        null,
+        "*The fan stopped spinning* is finished as it is. Nothing leaves the reader hanging."
+      ],
+      "explain": "*When* leaves the reader hanging: *When the power went out*... what happened? That makes it a **dependent clause**. The other three can each stand alone as a sentence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "That hanging feeling is your test. If you read a clause aloud and your listener would say 'and then what?', it is dependent. It needs an independent clause to lean on."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "*If the train is late* can stand alone as a complete sentence.",
+      "answer": false,
+      "why": "It has a subject (*the train*) and a verb (*is*), but *if* leaves the listener asking 'and then what?'. It is a dependent clause and needs an independent one, like *If the train is late, we will miss the film.*",
+      "explain": "A subject and a verb make a clause, but not always a sentence. Words like *if*, *because*, *when* and *although* make a clause dependent."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Spot the hook word",
+      "body": "Hook words like *because*, *although*, *when*, *if*, *while*, *until* and *since* hang a clause on to another one. Cover the hook word with your finger: if what is left could stand alone, the hook was what made the clause dependent."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Stand alone or hanging?",
+      "instructions": "Read each clause aloud. Tap it into the right group: could it be a sentence by itself, or does it leave you asking 'and then what?'",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ind",
+            "label": "Independent (stands alone)"
+          },
+          {
+            "id": "dep",
+            "label": "Dependent (leaves you hanging)"
+          }
+        ],
+        "items": [
+          {
+            "text": "The match started at noon",
+            "group": "ind"
+          },
+          {
+            "text": "Although Kabir was tired",
+            "group": "dep"
+          },
+          {
+            "text": "Meera won the quiz",
+            "group": "ind"
+          },
+          {
+            "text": "Because the shop was shut",
+            "group": "dep"
+          },
+          {
+            "text": "When the monsoon arrives",
+            "group": "dep"
+          },
+          {
+            "text": "The street flooded",
+            "group": "ind"
+          },
+          {
+            "text": "If you finish early",
+            "group": "dep"
+          },
+          {
+            "text": "Dadi made chai",
+            "group": "ind"
+          }
+        ]
+      },
+      "explain": "The four dependent clauses all start with a hook word (*although*, *because*, *when*, *if*) and leave you waiting for more. The other four have a subject and a verb and feel finished."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **simple sentence** is one independent clause: *The storm arrived.* A **compound sentence** joins two independent clauses with a comma plus a conjunction such as *and*, *but* or *so*: *The storm arrived, and the picnic was ruined.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "What type of sentence is this? *The bus was full, so Anjali walked to school.*",
+      "options": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A simple sentence has only one independent clause. Here there are two: *The bus was full* and *Anjali walked to school*.",
+        null,
+        "Complex needs a dependent clause. Both halves here can stand alone.",
+        "Compound-complex needs a dependent clause as well. Neither half here starts with a hook word."
+      ],
+      "explain": "*The bus was full* and *Anjali walked to school* can each stand alone, and they are joined with a comma plus *so*. Two independent clauses joined that way make a **compound** sentence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A **complex sentence** pairs an independent clause with at least one dependent clause: *When the storm arrived, everyone ran inside.* A **compound-complex sentence** has at least two independent clauses **and** at least one dependent clause: *When the storm arrived, everyone ran inside, but Sam stayed to watch the lightning.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/clauses-sentence-types/lightning-bengaluru.jpg",
+        "width": 500,
+        "height": 700,
+        "alt": "A purple night sky over Bengaluru with a bright bolt of lightning striking the ground on the left and thinner branches of lightning spreading across the sky, above dark trees and an electricity pole.",
+        "caption": "A storm over Bengaluru. One flash can be described in a simple, compound, complex or compound-complex sentence.",
+        "credit": {
+          "title": "File:Cloud to ground lightning bangalore.jpg",
+          "author": "Ezhuttukari",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_to_ground_lightning_bangalore.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the storm. Which sentence about it is **complex**?",
+      "options": [
+        "The lightning flashed.",
+        "The lightning flashed, and the thunder boomed.",
+        "When the lightning flashed, the street lit up.",
+        "When the lightning flashed, the street lit up, but nobody heard the thunder."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "One independent clause on its own is a simple sentence.",
+        "Two independent clauses joined by a comma and *and* make a compound sentence.",
+        null,
+        "This one has two independent clauses as well as the dependent one, so it is compound-complex."
+      ],
+      "explain": "*When the lightning flashed* is dependent and *the street lit up* is independent. One independent clause plus a dependent clause makes a **complex** sentence."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "Hnmm57B0JgQ",
+        "duration": 253,
+        "title": "Compound-complex sentences | Syntax | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "Hnmm57B0JgQ",
+          "title": "Compound-complex sentences | Syntax | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a compound sentence becomes compound-complex once a dependent clause is added to it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, a compound-complex sentence starts as a compound sentence. What has to be added to it?",
+      "options": [
+        "A third independent clause",
+        "At least one dependent clause",
+        "More commas",
+        "A longer subject"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "More independent clauses still make a compound sentence. Something that cannot stand alone is needed.",
+        null,
+        "Commas are punctuation. The sentence type depends on the clauses, not on the commas.",
+        "A longer subject makes the sentence longer, but the type is about structure, not length."
+      ],
+      "explain": "Compound-complex = at least two independent clauses **and** at least one dependent clause. A compound sentence already has the two independent clauses, so adding a dependent clause finishes the job."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Notice that the labels are about **structure**, not length. A long sentence can still be simple, and a short one can be complex."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "*Although it rained, we played.* is too short to be a complex sentence.",
+      "answer": false,
+      "why": "It is only five words, but *Although it rained* is a dependent clause and *we played* is independent. That structure makes it **complex**, whatever its length.",
+      "explain": "Sentence types are about **structure**, not length: count the clauses and check which ones can stand alone."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Two questions name any sentence",
+      "body": "Ask: *How many clauses could stand alone?* and *Is there a hanging one?* One stand-alone and nothing hanging: simple. Two or more, nothing hanging: compound. One plus a hanging clause: complex. Two or more plus a hanging clause: compound-complex."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Start simple: *Amira trained.* Add a second independent clause to make it compound: *Amira trained, and her times improved.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "We have *Amira trained, and her times improved.* Now we want a **complex** sentence. What's the next step?",
+      "options": [
+        "Add another *and* clause: *...and she won a medal*",
+        "Turn one clause into a dependent clause with a word like *because*",
+        "Take out the comma: *Amira trained and her times improved*"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Another independent clause keeps it compound. A complex sentence needs a clause that cannot stand alone.",
+        null,
+        "Removing the comma doesn't change the clauses. Both halves can still stand alone."
+      ],
+      "reveal": "Swap in a dependent clause to make it complex: *Because Amira trained every morning, her times improved.*",
+      "explain": "A complex sentence needs a **dependent clause**. Starting the first clause with *because* makes it hang on the second one, and it also tells the reader **why** the times improved."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Each version is grammatically correct, but they feel different. The complex version tells the reader **why** the times improved, so it does more work in the same space. Writers choose sentence types the way chefs choose knives: the right tool for the job."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Rohan wants to tell readers **why** the cricket match was cancelled. Which sentence does that best?",
+      "options": [
+        "The pitch flooded. The match was cancelled.",
+        "Because the pitch flooded, the match was cancelled.",
+        "The pitch flooded, and the match was cancelled.",
+        "The match was cancelled."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Two simple sentences sit side by side, but nothing says one caused the other.",
+        null,
+        "*And* only adds one event to another. It doesn't say the flooding caused the cancellation.",
+        "This drops the reason completely."
+      ],
+      "explain": "The dependent clause *Because the pitch flooded* shows the cause, so the **complex** sentence does more work in the same space, just like the Amira example."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Build Diya's sentence up, one type at a time. Put them in order: simple, compound, complex, compound-complex.",
+      "items": [
+        "Diya sang.",
+        "Diya sang, and the crowd cheered.",
+        "When the lights dimmed, Diya sang.",
+        "When the lights dimmed, Diya sang, and the crowd cheered."
+      ],
+      "explain": "One independent clause (simple); two joined by a comma and *and* (compound); one independent plus the dependent *When the lights dimmed* (complex); two independent plus that dependent clause (compound-complex)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **comma splice** happens when two independent clauses are joined with only a comma: *The bell rang, we sprinted to the field.* A comma alone is too weak for that job. You can fix a splice three ways: add a conjunction (*The bell rang, so we sprinted to the field*), use a semicolon (*The bell rang; we sprinted to the field*), or make two sentences."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which sentence is a **comma splice**?",
+      "options": [
+        "The lights went out, so we searched for a torch.",
+        "The lights went out; we searched for a torch.",
+        "When the lights went out, we searched for a torch.",
+        "The lights went out, we searched for a torch."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The comma has a conjunction (*so*) to help it. That is a correct compound sentence.",
+        "A semicolon is strong enough to join two independent clauses. This one is fine.",
+        "*When the lights went out* can't stand alone, so the comma is just ending a fronted clause. No splice.",
+        null
+      ],
+      "explain": "*The lights went out* and *we searched for a torch* can both stand alone, and only a comma joins them. That is a **comma splice**. Fix it with *so*, a semicolon, or a full stop."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Quick check: cover each half with your hand. If both halves could stand alone as sentences, a lonely comma between them is a splice."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Splice or fine?",
+      "instructions": "Cover each half with your hand. Tap each sentence into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "splice",
+            "label": "Comma splice"
+          },
+          {
+            "id": "ok",
+            "label": "Correct"
+          }
+        ],
+        "items": [
+          {
+            "text": "Papa cooked dinner, I set the table.",
+            "group": "splice"
+          },
+          {
+            "text": "Papa cooked dinner, and I set the table.",
+            "group": "ok"
+          },
+          {
+            "text": "It was hot, we went swimming.",
+            "group": "splice"
+          },
+          {
+            "text": "It was hot; we went swimming.",
+            "group": "ok"
+          },
+          {
+            "text": "Because it was hot, we went swimming.",
+            "group": "ok"
+          },
+          {
+            "text": "The film ended, everyone clapped.",
+            "group": "splice"
+          }
+        ]
+      },
+      "explain": "In the three splices, both halves could stand alone and only a comma sits between them. The fixes use a conjunction (*and*), a semicolon, or a dependent clause (*Because it was hot*), which is allowed a comma."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Not every comma is a splice",
+      "body": "*When the bell rang, we ran.* is correct: *When the bell rang* can't stand alone, so the comma just marks where it ends. It's only a splice when **both** halves could be sentences on their own."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Read any page of a novel you enjoy and count the sentence types. You will almost never find a full page of simple sentences, because rhythm keeps readers awake. Thriller writers use short simple sentences to make action feel fast. Travel writers stretch out complex sentences to make a description unfold slowly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "You're writing a chase scene and want it to feel fast. Which is the better choice?",
+      "options": [
+        "Short simple sentences: *He ran. The gate slammed. Footsteps followed.*",
+        "One long complex sentence that describes every step of the chase",
+        "Only compound-complex sentences, so it sounds clever"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Long complex sentences make a description unfold slowly, which is the opposite of what a chase needs.",
+        "Using one type all the time loses the rhythm. Choose the type that fits the job."
+      ],
+      "explain": "Thriller writers use short simple sentences to make action feel fast. Longer complex sentences slow the reader down, which suits a calm description."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Teachers notice this too: using a range of sentence structures for effect is one of the first things they look for when they mark a piece of writing."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "How many **independent** clauses are in this sentence? *When the rain stopped, Neha opened the window, and the cool air rushed in.* ___",
+      "accepted": [
+        "2",
+        "two"
+      ],
+      "explain": "*Neha opened the window* and *the cool air rushed in* can both stand alone: **2** independent clauses. *When the rain stopped* is dependent, because of *when*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: what type of sentence is *When the rain stopped, Neha opened the window, and the cool air rushed in.*?",
+      "options": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "There are three clauses here, not one.",
+        "There are two independent clauses, but there is also a dependent one: *When the rain stopped*.",
+        "There is a dependent clause, but there are two independent clauses as well, not one.",
+        null
+      ],
+      "explain": "Two independent clauses (*Neha opened the window*, *the cool air rushed in*) plus one dependent clause (*When the rain stopped*) make a **compound-complex** sentence."
+    }
+  ]
+}

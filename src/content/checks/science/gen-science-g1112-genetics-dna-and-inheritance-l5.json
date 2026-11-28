@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **mutation** is a heritable change in the DNA base sequence. They fall into three broad classes:\n\n**Gene (point) mutations** — a change in one or a few nucleotides:\n- **Substitution** (one base swapped for another). Depending on the codon change it may be:\n  - **Silent** — the new codon still codes the same amino acid (thanks to degeneracy).\n  - **Missense** — a different amino acid is inserted.\n  - **Nonsense** — a codon becomes a premature stop, truncating the protein."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "An mRNA codon changes from GAA to GAG. Both codons code for glutamic acid. What kind of mutation is this?",
+      "options": [
+        "Missense",
+        "Silent",
+        "Nonsense",
+        "Frameshift"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Missense puts a **different** amino acid in. Here the amino acid stays the same.",
+        null,
+        "Nonsense makes a stop codon. GAG is not a stop codon.",
+        "One base was swapped, not added or removed, so the reading frame is unchanged."
+      ],
+      "explain": "The code is degenerate, so the new codon still means glutamic acid: a **silent** substitution. The protein is unchanged."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A codon for tyrosine, UAC, mutates to UAA. What happens to the protein?",
+      "options": [
+        "Nothing: tyrosine is still added",
+        "One different amino acid is added",
+        "It is cut short, because UAA is a stop codon"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "UAA does not code tyrosine; it codes no amino acid at all.",
+        "That would be missense. UAA is one of the three stop codons.",
+        null
+      ],
+      "explain": "UAA is a stop codon, so translation ends early: a **nonsense** mutation, giving a truncated protein."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Same, mistaken, stopped",
+      "body": "**S**ilent = **s**ame amino acid. **Mis**sense = a **mis**taken amino acid. **No**nsense = **no** more protein (an early stop). All three are single-base substitutions; only the effect differs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Insertion / deletion** of nucleotides. If the number inserted or deleted is **not a multiple of 3**, it causes a **frameshift**, shifting the reading frame so that every codon downstream is altered — usually a severe effect."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Frame kept or frame shifted?",
+      "instructions": "Each change happens in the middle of a gene. Sort it by what it does to the reading frame.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "shift",
+            "label": "Frameshift"
+          },
+          {
+            "id": "kept",
+            "label": "Reading frame kept"
+          }
+        ],
+        "items": [
+          {
+            "text": "Insert 1 base",
+            "group": "shift"
+          },
+          {
+            "text": "Delete 2 bases",
+            "group": "shift"
+          },
+          {
+            "text": "Insert 4 bases",
+            "group": "shift"
+          },
+          {
+            "text": "Delete 3 bases",
+            "group": "kept"
+          },
+          {
+            "text": "Insert 6 bases",
+            "group": "kept"
+          },
+          {
+            "text": "Swap 1 base for another",
+            "group": "kept"
+          }
+        ]
+      },
+      "explain": "Only the **number** of bases added or removed matters. 1, 2 and 4 are not multiples of 3, so they shift the frame. 3 and 6 are, and a swap adds or removes nothing, so the frame is kept."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Chromosomal mutations** — larger changes: **deletion, duplication, inversion, translocation**, or changes in chromosome number (**aneuploidy**) such as **Down syndrome** (trisomy 21, 47 chromosomes), **Turner syndrome** (45, X) and **Klinefelter syndrome** (47, XXY)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l5/down-syndrome-karyotype.png",
+        "width": 960,
+        "height": 1033,
+        "alt": "A karyotype drawing: human chromosomes lined up in numbered pairs from 1 to 22, with the sex chromosomes at the end. Chromosome 21 has three copies instead of two.",
+        "caption": "A karyotype of Down syndrome: the chromosomes arranged in pairs by size, with three copies of chromosome 21.",
+        "credit": {
+          "title": "File:Down Syndrome Karyotype.png",
+          "author": "Courtesy: National Human Genome Research Institute",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Down_Syndrome_Karyotype.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. A person with this karyotype has how many chromosomes in each body cell?",
+      "options": [
+        "46",
+        "47",
+        "45",
+        "69"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "46 is the usual number. Here one chromosome, number 21, has an extra copy.",
+        null,
+        "45 is Turner syndrome (45, X), where one chromosome is missing.",
+        "69 would be a whole extra set of 23. Only one chromosome is extra here."
+      ],
+      "explain": "23 pairs = 46, plus one extra chromosome 21 = **47**. This change in chromosome number is called **aneuploidy** (trisomy 21)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Mutagens** raise mutation rates: physical (UV, X-rays, gamma rays), chemical (e.g. nitrous acid, base analogues) and biological (some viruses). Mutations may be **spontaneous** (replication errors) or **induced**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Every mutation is caused by a mutagen such as UV light or X-rays.",
+      "answer": false,
+      "why": "Many mutations are **spontaneous**: mistakes made while DNA is copied. Mutagens only raise the rate.",
+      "explain": "Mutations can be spontaneous (replication errors) or induced (by physical, chemical or biological mutagens)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Sickle-cell anaemia is the textbook example of a **point (substitution) mutation** with a large phenotypic effect.\n\nIn the **β-globin gene**, the **6th codon** changes from `GAG` to `GTG` in the DNA (mRNA `GAG → GUG`). This single-base substitution replaces **glutamic acid (Glu)** with **valine (Val)** at position 6 of the β-globin chain. Because only one amino acid changes, it is a **missense** mutation."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Glutamic acid has become valine at position 6 of β-globin. What's the next step in following its effect?",
+      "options": [
+        "The haemoglobin can no longer carry any oxygen at all",
+        "The changed haemoglobin, HbS, clumps into stiff fibres when it loses oxygen",
+        "Every gene in the cell now makes faulty proteins"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "HbS still carries oxygen. The trouble starts when it gives oxygen up.",
+        null,
+        "Only the β-globin gene is changed."
+      ],
+      "reveal": "Consequences:\n- Normal haemoglobin **HbA** becomes **HbS**.\n- On deoxygenation, HbS molecules polymerise into rigid fibres, distorting red cells into a **sickle** shape → blockage of capillaries, haemolysis and anaemia.",
+      "explain": "HbS polymerises into rigid fibres once deoxygenated, bending red cells into sickles that block capillaries and break down."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "hRnrIpUMyZQ",
+        "title": "How this disease changes the shape of your cells - Amber M. Yates",
+        "channel": "TED-Ed",
+        "duration": 281,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "hRnrIpUMyZQ",
+          "title": "How this disease changes the shape of your cells - Amber M. Yates",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how one small change in the haemoglobin gene makes red blood cells sickle-shaped, and what that does in the body."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l5/sickle-cell-smear.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A microscope view of many pink, round red blood cells, with several long, thin, crescent-shaped cells scattered among them.",
+        "caption": "A blood smear from a person with sickle-cell disease: most red cells are round discs, but some are stiff, crescent-shaped sickle cells.",
+        "credit": {
+          "title": "File:Sickle Cell Blood Smear.JPG",
+          "author": "Keith Chambers",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sickle_Cell_Blood_Smear.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: some cells are long and crescent-shaped. Why do these sickle cells harm the body?",
+      "options": [
+        "They are too small to carry oxygen",
+        "They have no haemoglobin inside",
+        "They multiply out of control",
+        "They are rigid, so they jam in narrow capillaries and break apart"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Size isn't the problem: their stiff, bent shape is.",
+        "They are full of haemoglobin, the faulty HbS kind.",
+        "Red blood cells don't divide at all.",
+        null
+      ],
+      "explain": "Rigid sickle cells **block capillaries** and are destroyed early (**haemolysis**), which causes pain and **anaemia**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video traces sickle-cell disease to a change in one base of the haemoglobin gene. Which kind of mutation is it?",
+      "options": [
+        "A frameshift caused by inserting one base",
+        "A nonsense mutation that stops the protein early",
+        "A missense substitution that changes one amino acid",
+        "A chromosomal mutation affecting a whole chromosome"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "No base is added: one base (A) is swapped for another (T).",
+        "The β-globin chain is still made full length, just with one different amino acid.",
+        null,
+        "Only one base pair changes, not a whole chromosome."
+      ],
+      "explain": "GAG → GTG swaps one base, putting valine in place of glutamic acid: a **missense** substitution."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Heterozygote advantage:** carriers (`HbA HbS`, sickle-cell *trait*) are relatively resistant to **malaria**, so the allele persists at high frequency in malarial regions — a classic example of **balanced polymorphism** maintained by natural selection. This links a single DNA base change all the way to genotype, phenotype and population genetics."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The HbS allele is fairly common in some communities of central India and in parts of Africa where malaria has long been widespread. Why hasn't natural selection removed it?",
+      "options": [
+        "Carriers (HbA HbS) are partly protected from malaria, so they survive better there",
+        "People with two HbS alleles are protected from all disease",
+        "Mutations are never affected by natural selection"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "People with two HbS alleles have sickle-cell anaemia, a serious disease.",
+        "Selection does act on it: in places with malaria it favours carriers."
+      ],
+      "explain": "**Heterozygote advantage**: carriers resist malaria better than HbA HbA people, so the allele stays common. This is a **balanced polymorphism**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Consider a reading frame `...AUG-CCU-GAU-...`.\n\n**Case 1 — single-base insertion.** Insert one `A` after the start: `...AUG-ACC-UGA-U...`. Every codon after the insertion point is re-read, so the amino acid sequence is completely altered downstream, and here a premature stop (**UGA**) appears. A single-base **insertion (or deletion)** causes a **frameshift** because 1 is not a multiple of 3 — usually producing a non-functional protein."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now delete the whole codon CCU from ...AUG-CCU-GAU-... What's the next step?",
+      "options": [
+        "Read on in threes: the codons after the gap are unchanged",
+        "Every codon after the deletion is now different",
+        "Translation stops at the deletion"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That happens when the change is **not** a multiple of 3. Three bases removed keeps the frame.",
+        "No stop codon is created: AUG is followed straight by GAU."
+      ],
+      "reveal": "**Case 2 — deletion of three bases.** Remove one whole codon (e.g. `CCU`): `...AUG-GAU-...`. The reading frame is **preserved**; only a single amino acid is lost and the rest of the sequence is unchanged. The effect is normally far less severe than a frameshift.",
+      "explain": "Removing 3 bases removes exactly one codon. AUG-GAU-… reads the same as before, minus one amino acid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Takeaway:** the *number* of bases added or removed matters more than the amount of DNA affected. Changes in multiples of 3 keep the frame; other changes shift it and corrupt everything downstream."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Think of DNA as a sentence read in 3-letter words: THE CAT ATE THE RAT. Delete the **first A**. How is it read now?",
+      "options": [
+        "THE CTA TET HER AT",
+        "THE CT ATE THE RAT",
+        "THE ATE THE RAT",
+        "THE CAT TE THE RAT"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The reader can't make a 2-letter word: it always takes 3 letters at a time.",
+        "That is what deleting all **three** letters of CAT gives: the frame is kept.",
+        "The reader never makes a 2-letter word: it always takes the next 3 letters, so every word after the gap changes."
+      ],
+      "explain": "Removing one letter shifts every word after it: **THE CTA TET HER AT**. That is a frameshift, and why it ruins the rest of the protein."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Divide by 3",
+      "body": "To judge an insertion or deletion, take the number of bases and divide by 3. A whole number means the frame is kept and only a few amino acids change. A remainder means a frameshift and a garbled protein from that point on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Cells regulate which genes are expressed. In prokaryotes, **Jacob and Monod** described the **operon** model using the **lac operon** of *E. coli* — a cluster of genes controlled together.\n\nComponents:\n- A **regulatory gene (i)** that codes a **repressor** protein.\n- A **promoter (P)** where RNA polymerase binds, and an **operator (O)** — a control switch.\n- Three **structural genes**: **lacZ** (β-galactosidase), **lacY** (permease), **lacA** (transacetylase) — enzymes for lactose metabolism."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Label the lac operon",
+      "instructions": "The top half of this picture shows the lac operon with no lactose. Put each label on the part it names.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l5/lac-operon.png",
+          "width": 960,
+          "height": 717,
+          "alt": "Two panels of the lac operon. Top: a yellow RNA polymerase is held off while a green repressor sits on a red operator next to an orange promoter, beside three blue gene boxes. Bottom: small cross-shaped lactose molecules bind the repressor, which comes off, and the polymerase sits on the promoter.",
+          "caption": "The lac operon of E. coli, switched off (top) and switched on by lactose (bottom).",
+          "credit": {
+            "title": "File:Lac Operon.svg",
+            "author": "T A RAJU",
+            "licence": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Operon.svg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 17.7,
+            "y": 12.6,
+            "label": "RNA polymerase"
+          },
+          {
+            "x": 35.4,
+            "y": 20.9,
+            "label": "Repressor"
+          },
+          {
+            "x": 24.6,
+            "y": 30.4,
+            "label": "Promoter"
+          },
+          {
+            "x": 35.1,
+            "y": 30.4,
+            "label": "Operator"
+          },
+          {
+            "x": 49,
+            "y": 30.4,
+            "label": "lacZ"
+          },
+          {
+            "x": 68.8,
+            "y": 30.4,
+            "label": "lacY"
+          }
+        ],
+        "distractors": [
+          "Regulatory gene (i)"
+        ]
+      },
+      "explain": "RNA polymerase binds the **promoter**; the **repressor** sits on the **operator** right next to it, blocking the way to the structural genes **lacZ**, **lacY** (and lacA). The regulatory gene i, which makes the repressor, is not drawn here."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Operation (an **inducible**, negatively regulated system):\n- **Lactose absent:** the repressor binds the **operator**, blocking RNA polymerase → the operon is **OFF**.\n- **Lactose present:** **allolactose** (an isomer of lactose) acts as an **inducer**, binding the repressor and changing its shape so it can no longer bind the operator → RNA polymerase transcribes the structural genes → the operon is **ON**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "When lactose is present, allolactose switches the operon on by binding directly to the operator.",
+      "answer": false,
+      "why": "Allolactose binds the **repressor**, changing its shape so it falls off the operator. It does not bind the operator itself.",
+      "explain": "Inducer binds repressor → repressor leaves operator → RNA polymerase can transcribe lacZ, lacY and lacA."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A mutant *E. coli* makes a repressor that still binds the operator but can **no longer bind allolactose**. Lactose is added. What happens?",
+      "options": [
+        "The operon switches on as normal",
+        "The operon stays off, even with lactose",
+        "The operon is on all the time, even without lactose"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Switching on needs allolactose to pull the repressor off. This repressor ignores it.",
+        null,
+        "This repressor still binds the operator, so without lactose it is off too."
+      ],
+      "explain": "The repressor stays stuck on the operator whatever happens, so RNA polymerase is blocked and the bacterium **can't** make the lactose enzymes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Thus the bacterium makes lactose-digesting enzymes only when lactose is available — an efficient, substrate-controlled response. Eukaryotic regulation is more elaborate (chromatin remodelling, enhancers, transcription factors, RNA processing), but the operon shows the core logic of controlled gene expression."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "A guard at the gate",
+      "body": "Picture the **operator** as a gate and the **repressor** as a guard standing in it, keeping RNA polymerase out. **Allolactose** calls the guard away. No lactose, guard stays, genes **off**; lactose, guard leaves, genes **on**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why is it useful for *E. coli* to make β-galactosidase **only** when lactose is around?",
+      "options": [
+        "β-galactosidase is poisonous to the cell",
+        "It saves energy and materials: no enzyme is made when there's nothing to digest",
+        "Lactose can only enter when the enzyme is missing",
+        "It stops the bacterium from ever using lactose"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The enzyme is harmless; the cell makes plenty of it when lactose is there.",
+        null,
+        "The permease from lacY actually helps lactose get **in**.",
+        "The whole point is that it **can** use lactose when it appears."
+      ],
+      "explain": "Making proteins costs energy and building blocks. A **substrate-controlled** switch means the enzymes are made only when they will be used."
+    }
+  ]
+}

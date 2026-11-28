@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The **design cycle** has four stages, lettered A to D: **A Inquiring and analysing**, **B Developing ideas**, **C Creating the solution**, and **D Evaluating**. Designers move through them and often loop back."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Go round the cycle",
+      "instructions": "Tap each part of the wheel, A to D, and read what a designer does in that stage.",
+      "widget": {
+        "type": "design-cycle",
+        "stage": 0
+      },
+      "challenge": {
+        "scenario": "Your class is making a bird feeder for the school garden. Halfway through cutting a plastic bottle, it cracks, so the team switches to a juice carton and writes down why they changed the plan.",
+        "target": {
+          "stage": 2
+        },
+        "ask": {
+          "prompt": "Tap round the wheel and read each stage. Which stage is the team working in?",
+          "options": [
+            "A: Inquiring & analysing",
+            "B: Developing ideas",
+            "C: Creating the solution",
+            "D: Evaluating"
+          ],
+          "answer": 2,
+          "perOptionFeedback": [
+            "Stage A is research, before any making starts.",
+            "Stage B is ideas on paper. The team is already cutting and building.",
+            null,
+            "Stage D is testing the finished feeder, and this one is not finished yet."
+          ],
+          "keepOrder": true
+        },
+        "hints": [
+          "The team is building with real materials. Find the stage on the wheel that talks about making.",
+          "Look for the stage that mentions following your plan, adapting when things change and recording how you built it."
+        ],
+        "explain": "Following the plan, adapting when a material fails and recording the change is **C: Creating the solution**. Writing down *why* they switched matters: it becomes evidence when they evaluate in D.",
+        "hi": {
+          "scenario": "आपकी कक्षा स्कूल के बगीचे के लिए चिड़ियों का दाना-घर बना रही है। प्लास्टिक की बोतल काटते-काटते वह चटक जाती है, तो टीम जूस के डिब्बे पर बदल जाती है और लिखती है कि योजना क्यों बदली।",
+          "prompt": "पहिये पर हर चरण को छूकर पढ़िए। टीम किस चरण में काम कर रही है?",
+          "options": [
+            "A: Inquiring & analysing (जाँच और विश्लेषण)",
+            "B: Developing ideas (विचार विकसित करना)",
+            "C: Creating the solution (समाधान बनाना)",
+            "D: Evaluating (मूल्यांकन)"
+          ],
+          "hints": [
+            "टीम असली सामान से कुछ बना रही है। पहिये पर वह चरण ढूँढिए जिसमें बनाने की बात है।",
+            "वह चरण ढूँढिए जिसमें योजना के अनुसार चलने, बदलाव आने पर ढलने और बनाने का तरीका लिखने की बात है।"
+          ],
+          "explain": "योजना के अनुसार चलना, सामान बिगड़ने पर ढलना और बदलाव लिखना **C: Creating the solution (समाधान बनाना)** है। *क्यों* बदला, यह लिखना ज़रूरी है: D में मूल्यांकन करते समय यही सबूत बनता है।"
+        }
+      },
+      "question": {
+        "prompt": "Tap stage B on the wheel. Which of these jobs belongs to B, developing ideas?",
+        "options": [
+          "Test the product with real users",
+          "Follow the plan and record how you built it",
+          "Write a measurable specification and sketch several ideas",
+          "Make the final product"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "Testing with users is how you judge the product, which is the last stage: D, evaluating.",
+          "Following the plan and recording the making is C, creating the solution.",
+          null,
+          "Making happens in C. In B you are still on paper, choosing what to make."
+        ],
+        "explain": "In **B, developing ideas**, you turn your research into a measurable specification, sketch several possible solutions and pick the strongest one with reasons. Nothing gets built until C."
+      }
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "A class is designing a better tiffin box. Put their work in the order of the design cycle.",
+      "items": [
+        "Ask classmates what goes wrong with their tiffin boxes and look at boxes sold in shops",
+        "Sketch three tiffin box ideas and choose the most promising one",
+        "Make the chosen tiffin box",
+        "Test it at lunch with classmates and list what to improve"
+      ],
+      "explain": "Inquiring and analysing (A) comes first, then developing ideas (B), creating the solution (C) and evaluating (D). The list of improvements at the end is where the next loop begins."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "A, B, C, D in plain words",
+      "body": "Let each letter start its own word: **A**sk (what's the problem?), **B**rainstorm (what could solve it?), **C**onstruct (make the best idea), **D**ecide (does it work?). Ask, Brainstorm, Construct, Decide: the same order as the criteria."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "fxJWin195kU",
+        "duration": 317,
+        "title": "The Engineering Process: Crash Course Kids #12.2",
+        "channel": "Crash Course Kids",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "fxJWin195kU",
+          "title": "The Engineering Process: Crash Course Kids #12.2",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "why engineers do the steps of their process in order, and the questions they ask before they start building anything."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, engineers do their steps in order. In the design cycle, what has to happen BEFORE stage C, creating the solution?",
+      "options": [
+        "Testing the product against the specification",
+        "Nothing: making can come first",
+        "Researching the problem and developing ideas",
+        "Writing up the improvements for next time"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "You can't test a product that hasn't been made yet. Testing is D, which comes after C.",
+        "Jumping straight to making skips the research and planning, so you may build the wrong thing.",
+        null,
+        "Improvements come out of evaluating (D), at the end of a loop."
+      ],
+      "explain": "A (inquiring and analysing) and B (developing ideas) come before C. You need to understand the problem and choose an idea before you can make it."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "A team tests their finished water filter and finds the water still tastes muddy. What happens next in the design cycle?",
+      "options": [
+        "The project is over, because it failed",
+        "They go back, find out why, and develop a better idea",
+        "They start a completely different project"
+      ],
+      "answer": 1,
+      "reveal": "A problem found in testing sends the team back round the cycle: inquire into why the water is still muddy, develop a fix, and make an improved filter.",
+      "explain": "That is exactly why design is drawn as a cycle and not a straight line, as the next card explains."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Design is a **cycle**, not a line, because evaluating a solution usually reveals new problems — which sends you back to inquire and develop again. Each loop makes the product better. This repeated improvement is called **iteration**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/the-design-cycle/phone-evolution.jpg",
+        "width": 960,
+        "height": 1044,
+        "alt": "Thirteen mobile phones in a diagonal line from 1992 to 2014: a tall brick phone with an aerial, then smaller keypad phones, then flat touch-screen smartphones with bigger and bigger screens.",
+        "caption": "Mobile phones from 1992 to 2014. Each model grew out of what people found wrong with the one before.",
+        "credit": {
+          "title": "File:Mobile Phone Evolution 1992 - 2014.jpg",
+          "author": "Jojhnjoy",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mobile_Phone_Evolution_1992_-_2014.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: over the years the aerials disappear, the phones get thinner and the screens grow. What best explains this?",
+      "options": [
+        "Each model was evaluated, and what users found fed into the next design",
+        "The first phone was perfect, and later ones only changed colour",
+        "Every phone was designed from scratch with no link to the one before",
+        "Phones changed only because the factories got bored"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The first phone was heavy, with a tiny screen. Big changes like losing the aerial came from finding problems and fixing them.",
+        "Each model builds on the last: the keypads, then the screens, improve step by step. That's a loop, not a fresh start.",
+        "Changes cost a lot of money. They happen because evaluation showed what people needed."
+      ],
+      "explain": "This is **iteration**: evaluate, find new problems, go back and develop again. Each loop of the cycle made the next phone better."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which of these is an example of iteration?",
+      "options": [
+        "Arjun builds a paper bridge, gives it marks out of 10 and stops there",
+        "Arjun's paper bridge holds 300 g. He studies where it bent, adds folds, tests again and it holds 800 g",
+        "Arjun makes ten identical copies of his bridge for his friends",
+        "Arjun builds a bridge, then a kite, then a boat"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Judging it is only one stage. Iteration means using what you found to go round again and improve it.",
+        null,
+        "Copies are the same design repeated. Iteration changes the design to make it better.",
+        "Those are three different projects. Iteration improves the same product loop after loop."
+      ],
+      "explain": "Arjun evaluated (300 g), went back to find out why it bent, developed a fix (folds) and made it again (800 g). Repeating the cycle to improve the same design is **iteration**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "A failed test is not a failed project",
+      "body": "When a test goes wrong, don't hide it and don't give up. Write down exactly what failed and why: that note is the starting point of your next loop, and it is good evidence for your teacher too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A **specification** is a checklist of what a good solution must do — measurable requirements like *must hold 2 kg*, *must cost under ₹500*, *must be waterproof*. You test the final product against the specification to judge success."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Testable or too vague?",
+      "instructions": "These are possible specification points for a bookshelf for a classroom. Sort each one: could a test check it, or is it too vague?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "test",
+            "label": "Testable"
+          },
+          {
+            "id": "vague",
+            "label": "Too vague"
+          }
+        ],
+        "items": [
+          {
+            "text": "Must hold 30 books without bending",
+            "group": "test"
+          },
+          {
+            "text": "Must cost under ₹1,500 to make",
+            "group": "test"
+          },
+          {
+            "text": "Must fit in a gap 80 cm wide",
+            "group": "test"
+          },
+          {
+            "text": "Must survive a wet cloth being wiped over it",
+            "group": "test"
+          },
+          {
+            "text": "Should look nice",
+            "group": "vague"
+          },
+          {
+            "text": "Should be really strong",
+            "group": "vague"
+          },
+          {
+            "text": "People should like it",
+            "group": "vague"
+          }
+        ]
+      },
+      "explain": "A testable point has a number, a size or a clear pass-or-fail test: load 30 books, add up the cost, measure the gap, wipe it. *Nice*, *really strong* and *people like it* can't be checked, so you could never prove the bookshelf met them."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/the-design-cycle/cardboard-car-prototype.jpg",
+        "width": 354,
+        "height": 210,
+        "alt": "Two views of a model van made of card: on the left the orange and white striped outside with wheels, on the right the inside with shelves and two pink pull-out drawers.",
+        "caption": "A card model of a van with shelves and drawers, made to try out the idea before building it for real.",
+        "credit": {
+          "title": "File:Cardboard Prototype of an Automobile.jpg",
+          "author": "Tea Point",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardboard_Prototype_of_an_Automobile.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the model has two drawers. Its specification says *each drawer must hold a 500 ml bottle*. How should the designer judge this point?",
+      "options": [
+        "Ask friends whether the drawers look nice",
+        "Check the drawers match the colours in the sketch",
+        "Count how many hours the model took to make",
+        "Put a 500 ml bottle in each drawer and see if it fits and closes"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Looks aren't what this point is about. The specification asks about holding a 500 ml bottle, so test exactly that.",
+        "Matching the sketch doesn't tell you whether a bottle fits.",
+        "Making time isn't in this specification point. Test what the point actually says.",
+        null
+      ],
+      "explain": "You test the product against the specification: put a 500 ml bottle in each drawer. It fits or it doesn't, so the answer is a clear yes or no."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A pencil box's specification says it *must hold 12 pencils*. The prototype holds 10. Does it meet the specification? Type yes or no. ___",
+      "accepted": [
+        "no"
+      ],
+      "explain": "**No**: 10 is fewer than 12, so this point fails. That's useful, not bad news: it tells the designer exactly what to improve in the next loop."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The yes-or-no test",
+      "body": "Read each specification point and ask: *could a test answer yes or no?* \"Must hold 2 kg\": put 2 kg in, yes or no. \"Must look cool\": nobody can say. If you can't test it, add a number, a size or a pass/fail check."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A quick way to remember the stages is to follow the story of any project: first you *understand* the problem (**A — inquiring and analysing**), then you *imagine* solutions (**B — developing ideas**), then you *build* the best one (**C — creating the solution**), and finally you *judge* it honestly (**D — evaluating**)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera is designing a pill box for her grandmother. She writes down what goes wrong with the old one and compares three pill boxes sold online. Which criterion is she working on?",
+      "options": [
+        "B — developing ideas",
+        "C — creating the solution",
+        "A — inquiring and analysing",
+        "D — evaluating"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "She isn't imagining her own solutions yet. She is still finding out about the problem.",
+        "Nothing is being made yet.",
+        null,
+        "There is no finished product of hers to judge yet. Comparing products that already exist is research."
+      ],
+      "explain": "She is *understanding* the problem: finding out what goes wrong and analysing existing products. That's **A — inquiring and analysing**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "In many schools, design work is assessed against these same four stages, so labelling each piece of your project folder with its criterion letter keeps your process organised — and makes it obvious to a teacher (or a client) that you followed a real design process rather than jumping straight to making."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Kabir's project folder has a page called *Test results against my specification, and what I would change*. Which criterion letter should he put on it?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A is understanding the problem at the start. This page is about a product that has already been made.",
+        "B is imagining solutions. Test results come after the product exists.",
+        "C is building. Testing what you built and suggesting changes is the next stage.",
+        null
+      ],
+      "explain": "Testing against the specification and suggesting improvements is *judging* the product: **D — evaluating**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Labelling the pages of a design folder with A, B, C and D is just for neatness: it doesn't matter for how the work is assessed.",
+      "answer": false,
+      "why": "In many schools, design work is assessed against the same four stages, A to D. Labels show the teacher where each criterion is, and that you followed a real design process.",
+      "explain": "The letters are the stages of the cycle and the assessment criteria at the same time, so labelling your work by them helps both you and your teacher."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Every product you own has been round the design cycle many times. Phone makers release a model, watch how people use it, gather complaints about battery life or camera quality, and feed all of that back into next year's version. Game studios run beta tests for exactly the same reason — evaluation from real players sends them back to developing ideas."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A game studio runs a beta test, and many players say level 3 is far too hard. Which stage is the beta test, and where does the studio go next?",
+      "options": [
+        "Creating the solution; next they evaluate",
+        "Evaluating; next they go back to developing ideas",
+        "Inquiring and analysing; next they create",
+        "Evaluating; next the game is finished"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The game is already made. Letting players try it and collecting their opinions is judging it.",
+        null,
+        "The beta test judges a game that already exists, so it's evaluating, not the opening research.",
+        "A problem was found, so the game isn't finished. It goes round the cycle again."
+      ],
+      "explain": "Players testing the game is **evaluating**. The complaint about level 3 sends the studio back to **developing ideas** for a fairer level, then creating it, then testing again."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Even recipes work this way: a chef tastes the dish (evaluating), tweaks the seasoning (developing ideas), and cooks it again (creating). Once you know the cycle, you start seeing it everywhere — and you realise that *finished* usually just means *good enough for this loop*."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Put this cook's loop in order, starting from the first tasting.",
+      "items": [
+        "Tastes the sambar and finds it too sour",
+        "Decides to use less tamarind and add a little jaggery",
+        "Cooks a fresh pot with the new amounts",
+        "Tastes the new pot to check it's better"
+      ],
+      "explain": "Tasting is evaluating, choosing the change is developing ideas, cooking again is creating, and tasting again starts the next loop of evaluating."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Priya's desk lamp passes every point of her specification, but users say the switch is hard to find in the dark. What does *finished* mean for her lamp?",
+      "options": [
+        "It's perfect, so the design can never change",
+        "It failed, so she should throw it away",
+        "Users are wrong, because it met the specification",
+        "It's good enough for this loop, and the switch can be improved in the next one"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Users just found a problem, so it isn't perfect. There's room for another loop.",
+        "It met every point of its specification, so it isn't a failure. One problem is a reason to improve, not to give up.",
+        "The specification may have missed something. User feedback is evidence to add to the next loop.",
+        null
+      ],
+      "explain": "*Finished* usually means *good enough for this loop*. The feedback about the switch goes into the next loop of the cycle, just as phone makers feed complaints into next year's model."
+    }
+  ]
+}

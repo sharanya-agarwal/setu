@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Matter moves between states when it gains or loses energy, and each change has its own name. A solid becoming a liquid is **melting**, and the reverse is **freezing**. A liquid becoming a gas is **evaporation** (or **boiling**, if it happens throughout the liquid at the boiling point), and the reverse is **condensation**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A jar of liquid ghee is left in a cold kitchen on a December night in Lucknow. By morning it has set solid. Which change of state is that?",
+      "options": [
+        "Melting",
+        "Condensation",
+        "Freezing",
+        "Evaporation"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Melting goes the other way: solid to liquid. Here the ghee went from liquid to solid.",
+        "Condensation is gas to liquid. The ghee started as a liquid, not a gas.",
+        null,
+        "Evaporation is liquid to gas. The ghee did not turn into a gas; it went solid."
+      ],
+      "explain": "Liquid to solid is **freezing**, the reverse of melting. It does not have to be icy cold: ghee sets at a much warmer temperature than water freezes."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Learn them in pairs",
+      "body": "Every change has a partner going the opposite way: **melting** and **freezing**, **evaporation** and **condensation**. Learn the pairs and you only need to remember half as many words."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "There is also a surprising shortcut: some substances, such as solid carbon dioxide (*dry ice*), jump straight from solid to gas without ever being a liquid. That is called **sublimation**. Every one of these changes is *physical*, not chemical — the particles themselves are unchanged, so the change can always be reversed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/states-of-matter/dry-ice.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A green-rimmed bowl of dry ice on a classroom table, with thick white fog pouring over the rim and spreading across the table. There is no puddle anywhere.",
+        "caption": "Dry ice in a school lab. It turns straight from a solid into a gas, so it never leaves a puddle.",
+        "credit": {
+          "title": "File:Dry ice sublimation.jpg",
+          "author": "Ибрагим Хаётов",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dry_ice_sublimation.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the dry ice is disappearing, but there is no puddle anywhere. Which change is the dry ice going through?",
+      "options": [
+        "Melting",
+        "Sublimation",
+        "Evaporation",
+        "Condensation"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Melting would make a liquid, and there is no puddle. The dry ice skips the liquid stage.",
+        null,
+        "Evaporation starts from a liquid. Dry ice is a solid, and it never becomes a liquid.",
+        "Condensation is gas to liquid. The dry ice starts as a solid."
+      ],
+      "explain": "Solid carbon dioxide turns **straight into a gas**: that is **sublimation**. The carbon dioxide gas itself is invisible; the white fog is tiny water droplets from the air, chilled by the very cold gas."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "KrR3VPGt6BY",
+        "title": "Changing States of Matter : Part 1 | Middle School | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "duration": 412,
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "KrR3VPGt6BY",
+          "title": "Changing States of Matter : Part 1 | Middle School | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how solids, liquids and gases change into one another, what each change is called, and how heating or cooling makes it happen."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "After the video: which change of state turns a **gas into a liquid**?",
+      "options": [
+        "Condensation",
+        "Evaporation",
+        "Sublimation",
+        "Melting"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Evaporation is the reverse journey: liquid to gas.",
+        "Sublimation skips the liquid altogether: solid straight to gas.",
+        "Melting starts from a solid, not a gas."
+      ],
+      "explain": "Gas to liquid is **condensation**, the partner of evaporation. It is how water vapour turns back into drops."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Heating or cooling?",
+      "instructions": "Matter changes state when it gains or loses energy. Tap each change into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "gain",
+            "label": "Gains energy (heated)"
+          },
+          {
+            "id": "lose",
+            "label": "Loses energy (cooled)"
+          }
+        ],
+        "items": [
+          {
+            "text": "A kulfi melting in your hand",
+            "group": "gain"
+          },
+          {
+            "text": "A wet school uniform drying on the line",
+            "group": "gain"
+          },
+          {
+            "text": "Dry ice turning into gas",
+            "group": "gain"
+          },
+          {
+            "text": "Candle wax melting near the flame",
+            "group": "gain"
+          },
+          {
+            "text": "Water in an ice tray turning to ice",
+            "group": "lose"
+          },
+          {
+            "text": "Dew forming on grass on a cold morning",
+            "group": "lose"
+          },
+          {
+            "text": "A bathroom mirror misting up",
+            "group": "lose"
+          },
+          {
+            "text": "Hot jaggery syrup setting hard as it cools",
+            "group": "lose"
+          }
+        ]
+      },
+      "explain": "Melting, evaporation and sublimation need **energy in**. Freezing and condensation happen when particles **lose energy**: the dew, the misty mirror and the setting jaggery were all cooled."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "A pot of water is already boiling at 100°C. Riya turns the gas flame up higher. What do you think happens to the water's temperature?",
+      "options": [
+        "It rises above 100°C",
+        "It stays at 100°C; the water just boils away faster",
+        "It drops a little, because boiling cools the water"
+      ],
+      "answer": 1,
+      "reveal": "It **stays at 100°C**. The extra energy makes the water boil away faster, but the thermometer does not budge until all the water has turned to steam.",
+      "explain": "This surprises almost everyone. The next card shows what the energy is doing instead."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Here is something that surprises almost everyone. If you heat pure ice steadily and plot its temperature against time, the graph does **not** climb in one smooth line. It rises, then goes completely *flat* at 0°C while the ice melts, then rises again, then goes flat a second time at 100°C while the water boils."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/states-of-matter/heating-curve.png",
+        "width": 720,
+        "height": 480,
+        "alt": "A heating curve for water. Temperature in degrees Celsius is on the upright axis and heat added on the flat axis. The line climbs through the solid stage, runs flat at 0 degrees labelled melting, climbs through the liquid stage, runs flat at 100 degrees labelled boiling, then climbs again as a gas.",
+        "caption": "The heating curve of water: two climbs, two flat parts, then a final climb.",
+        "credit": {
+          "title": "File:Heating-Curve.png",
+          "author": "C3bc-taaccct",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heating-Curve.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the heating curve. Where on the graph is the water a **liquid the whole time**?",
+      "options": [
+        "The flat part at 0°C",
+        "The flat part at 100°C",
+        "The sloping part between 0°C and 100°C",
+        "The very first sloping part, below 0°C"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "At the flat part at 0°C the ice is still melting, so there is solid and liquid together.",
+        "At the flat part at 100°C the water is boiling, so there is liquid and gas together.",
+        null,
+        "Below 0°C the water is still solid ice."
+      ],
+      "explain": "On the flat parts, two states are mixed while the change happens. Between the two flat parts, all the ice has melted and none has boiled yet, so the water is **all liquid**, and its temperature climbs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Why? During a change of state, all the incoming energy is being used to **break the forces holding particles in place**, not to speed the particles up. Temperature measures particle speed, so while the arrangement is being dismantled, the temperature holds steady. Only once the change is complete does the energy go back into making particles faster."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "While ice is melting at 0°C, the heat going into it is wasted, because the temperature is not rising.",
+      "answer": false,
+      "why": "The energy is not wasted: it is breaking the forces that hold the particles in their fixed places. That is exactly what melting needs.",
+      "explain": "During a change of state, energy goes into **changing the arrangement**, not into speeding the particles up. Once the change is done, the temperature climbs again."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Flat does not mean nothing",
+      "body": "A flat part on a heating curve does not mean the heating stopped. It means the energy is busy changing the state. Flat at the melting point: melting. Flat at the boiling point: boiling."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Bromine melts at -7°C and boils at 59°C. What state is it in at a room temperature of 20°C? Let us reason it out."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Bromine melts at -7°C and boils at 59°C. Is it solid, liquid or gas at 20°C? What's the first step?",
+      "options": [
+        "Add -7 and 59 and see if the answer is above 20",
+        "Check whether 20°C is above the melting point of -7°C",
+        "Decide it must be a gas, because 20°C is warm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding the two points does not tell you anything about the state. Compare the room temperature with each point in turn.",
+        null,
+        "Warm for people is not the same as hot enough to boil bromine. Compare 20°C with the real melting and boiling points."
+      ],
+      "reveal": "*Step 1:* is 20°C above the melting point of -7°C? Yes — so bromine is definitely not a solid; it has already melted.",
+      "explain": "First compare the temperature with the **melting point**. 20°C is above -7°C, so bromine is no longer solid."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Bromine is above its melting point, so it is not a solid. What's the next step?",
+      "options": [
+        "Stop here: above the melting point means it is a gas",
+        "Compare 20°C with 100°C, the boiling point of water",
+        "Check whether 20°C is above bromine's boiling point of 59°C"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Above the melting point only tells you it is not a solid. It could still be a liquid.",
+        "Every substance has its own boiling point. Bromine boils at 59°C, not 100°C.",
+        null
+      ],
+      "reveal": "*Step 2:* is 20°C above the boiling point of 59°C? No — so it has not boiled into a gas.",
+      "explain": "Now compare with the **boiling point**. 20°C is below 59°C, so bromine has not boiled into a gas."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Step 3:* between the melting point and the boiling point, a substance is a **liquid**. So bromine is a liquid at room temperature. This two-check method works for any substance whose melting and boiling points you know."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Oxygen melts at -218°C and boils at -183°C. In a classroom at 25°C, oxygen is a ___ (solid, liquid or gas).",
+      "accepted": [
+        "gas",
+        "a gas"
+      ],
+      "explain": "25°C is above the melting point (-218°C) **and** above the boiling point (-183°C), so oxygen has already boiled: it is a **gas**. That is why it is in the air you breathe."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Old clinical thermometers held mercury, which melts at -39°C and boils at 357°C. What state is mercury in on a 45°C afternoon in Rajasthan?",
+      "options": [
+        "Liquid",
+        "Solid",
+        "Gas",
+        "Half solid, half gas"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "45°C is far above mercury's melting point of -39°C, so it has already melted.",
+        "45°C is far below mercury's boiling point of 357°C, so it has not boiled.",
+        "Between the melting point and the boiling point, a substance is in just one state."
+      ],
+      "explain": "45°C is above -39°C (so not solid) and below 357°C (so not gas). Between the two points mercury is a **liquid**, which is why it could flow up the thermometer tube."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Draw a quick line",
+      "body": "Sketch a line with the melting point on the left and the boiling point on the right. Left of both: **solid**. Between them: **liquid**. Right of both: **gas**. Then see where today's temperature lands."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Clothes hung out in Shimla on a 15°C day still dry by evening. Can water turn into a gas without reaching 100°C?",
+      "options": [
+        "Yes, particles can escape from the surface at any temperature",
+        "No, water only turns to gas when it boils at 100°C",
+        "No, the clothes dry because the water soaks into the air as a liquid"
+      ],
+      "answer": 0,
+      "reveal": "**Yes.** The fastest particles at the surface can escape into the air at any temperature. That is evaporation, and it is how the clothes dry.",
+      "explain": "Boiling and evaporation both turn a liquid into a gas, but in different ways. Read on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A puddle dries up on a mild spring day at 15°C — nowhere near 100°C. How? **Evaporation** happens only at the *surface* of a liquid, at *any* temperature. The fastest, most energetic particles at the surface occasionally gain enough energy to escape into the air."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Boiling** is different: it happens *throughout* the liquid, but only *at the boiling point*, which is why you see bubbles of vapour forming deep inside a boiling kettle. Quick check for exams: bubbles rising from within the liquid means boiling; quiet disappearance from the surface means evaporation."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Evaporation or boiling?",
+      "instructions": "Tap each card into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "evap",
+            "label": "Evaporation"
+          },
+          {
+            "id": "boil",
+            "label": "Boiling"
+          }
+        ],
+        "items": [
+          {
+            "text": "Happens only at the surface",
+            "group": "evap"
+          },
+          {
+            "text": "Can happen at any temperature",
+            "group": "evap"
+          },
+          {
+            "text": "A mopped floor drying in a few minutes",
+            "group": "evap"
+          },
+          {
+            "text": "Sea water drying in salt pans in Gujarat, leaving salt",
+            "group": "evap"
+          },
+          {
+            "text": "Happens throughout the liquid",
+            "group": "boil"
+          },
+          {
+            "text": "Happens only at the boiling point",
+            "group": "boil"
+          },
+          {
+            "text": "Bubbles of vapour forming at the bottom of a pan of water",
+            "group": "boil"
+          },
+          {
+            "text": "A pot of dal bubbling hard on the stove",
+            "group": "boil"
+          }
+        ]
+      },
+      "explain": "**Evaporation**: only at the surface, at any temperature, quietly (the mopped floor, the salt pans). **Boiling**: all through the liquid, only at the boiling point, with bubbles of vapour forming inside."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "E for edge",
+      "body": "**E**vaporation happens at the **E**dge of the liquid (its surface), at **E**very temperature. **B**oiling makes **B**ubbles inside, and only at the **B**oiling point."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Your body uses evaporation as a cooling system. When sweat evaporates, it is the most energetic particles that escape, leaving slower (cooler) particles behind on your skin — so you cool down."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "After a game of kabaddi, Kabir is sweaty and sits in front of a fan. Why does he cool down?",
+      "options": [
+        "The fan blows cold particles into his skin",
+        "The sweat boils because his body is hot",
+        "As the sweat evaporates, the fastest particles leave and the slower, cooler ones stay on his skin",
+        "The sweat freezes in the moving air"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Cold is not something that flows into you. Think about which particles leave the sweat.",
+        "Body temperature is about 37°C, far below water's boiling point. This is happening at the surface, at any temperature.",
+        null,
+        "The fan's air is not below 0°C, so the sweat cannot freeze."
+      ],
+      "explain": "Evaporation takes away the **most energetic** particles, leaving **slower, cooler** ones behind. The fan also sweeps the escaped water particles away, so evaporation keeps going."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Wet clothes dry faster on a windy day because moving air sweeps escaped water particles away from the fabric, making room for more to leave. And on a cold morning, the water vapour in your warm breath *condenses* into tiny droplets when it meets a cold bus window — the reverse journey, from gas back to liquid."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A cold bottle of water from the fridge gets wet on the outside because water seeps out through the bottle.",
+      "answer": false,
+      "why": "The bottle is sealed. Water vapour in the warm air touches the cold bottle, loses energy and condenses into droplets on the outside.",
+      "explain": "It is the same journey as breath misting a cold bus window: **condensation**, from gas back to liquid."
+    }
+  ]
+}

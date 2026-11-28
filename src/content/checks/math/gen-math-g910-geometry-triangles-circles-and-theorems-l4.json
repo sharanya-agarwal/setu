@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **chord** is a segment joining two points on a circle; the longest chord is the **diameter**. A chord cuts the circle into two **arcs** and two **segments**. An angle is **subtended** by an arc or chord when its two arms pass through the endpoints of that arc or chord."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A circular rangoli has a radius of 35 cm. How long is the longest chord you could draw across it?",
+      "options": [
+        "35 cm",
+        "70 cm",
+        "about 110 cm",
+        "There is no longest chord"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "35 cm is the radius, from the centre to the edge. A chord goes from edge to edge.",
+        null,
+        "That is roughly the distance *around* half the circle. A chord is a straight line.",
+        "The longest chord is the one through the centre: the diameter."
+      ],
+      "explain": "The longest chord is the **diameter**, which is twice the radius: 2 × 35 = **70 cm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Three foundational theorems govern this lesson:\n- **Perpendicular from the centre bisects a chord.** The line from the centre perpendicular to a chord cuts it exactly in half (and the converse: the line from the centre to a chord's midpoint is perpendicular to it). This is proved by RHS congruence of the two right triangles formed, and pairs beautifully with Pythagoras."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Ravi draws a chord 8 cm long. He says the perpendicular from the centre meets it 3 cm from one end.",
+      "answer": false,
+      "why": "The perpendicular from the centre cuts a chord exactly in half, so it must meet an 8 cm chord 4 cm from each end, not 3 cm.",
+      "explain": "Perpendicular from the centre means midpoint of the chord, every time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Angle at the centre = twice the angle at the circumference.** An arc subtends an angle at the centre that is double the angle it subtends at any point on the remaining (major) arc.\n- Two immediate consequences: **angles in the same segment are equal** (they all equal half the same central angle), and **the angle in a semicircle is 90°** (the diameter's central angle is 180°, so the inscribed angle is 90°)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l4/central-inscribed-angle.png",
+        "width": 960,
+        "height": 927,
+        "alt": "A circle with centre O and points A, B and P on it. The arc AB on the right is drawn in red. Lines from A and B meet at the centre, making angle alpha, and at P on the far side of the circle, making angle beta.",
+        "caption": "The red arc AB makes angle α at the centre O and angle β at the point P on the circle.",
+        "credit": {
+          "title": "File:Insribed and central angle.png",
+          "author": "J Hokkanen",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insribed_and_central_angle.png"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Name the parts",
+      "instructions": "Tap the right label onto each numbered marker.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g910-geometry-triangles-circles-and-theorems-l4/central-inscribed-angle.png",
+          "width": 960,
+          "height": 927,
+          "alt": "The same circle with centre O, the red arc AB, angle alpha at the centre and angle beta at P. Numbered markers sit on angle alpha, angle beta, the red arc and the line from O to B.",
+          "caption": "Which part is which?",
+          "credit": {
+            "title": "File:Insribed and central angle.png",
+            "author": "J Hokkanen",
+            "licence": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insribed_and_central_angle.png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 56.5,
+            "y": 50,
+            "label": "Angle at the centre"
+          },
+          {
+            "x": 18,
+            "y": 64,
+            "label": "Angle at the circumference"
+          },
+          {
+            "x": 92,
+            "y": 50,
+            "label": "Arc AB"
+          },
+          {
+            "x": 62.6,
+            "y": 32.5,
+            "label": "Radius"
+          }
+        ],
+        "distractors": [
+          "Diameter",
+          "Tangent"
+        ]
+      },
+      "explain": "α is at the **centre** O; β is at P on the **circumference**. Both stand on the red **arc AB**. OB joins the centre to the circle, so it is a **radius**. No line here goes right across through O, so there is no diameter."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the diagram, suppose the angle at the centre, α, is 110°. What is β, the angle at P?",
+      "options": [
+        "220°",
+        "110°",
+        "70°",
+        "55°"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That doubles it, the wrong way round. The angle at the centre is the bigger one.",
+        "The two angles stand on the same arc but are not equal: the centre angle is double.",
+        "70° is 180° − 110°. The rule is about halving, not about adding to 180°.",
+        null
+      ],
+      "explain": "The angle at the centre is twice the angle at the circumference, so β = 110° ÷ 2 = **55°**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Double it at the centre",
+      "instructions": "Drag the angle at the circumference and watch the angle at the centre that stands on the same arc.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Angle at the circumference (°)",
+          "min": 10,
+          "max": 90,
+          "step": 5,
+          "start": 30
+        },
+        "bars": [
+          {
+            "label": "At the circumference",
+            "per": 1
+          },
+          {
+            "label": "At the centre",
+            "per": 2
+          }
+        ],
+        "unit": "°",
+        "readout": "Angle at the circumference {0}°, so the angle at the centre is {1}°: always double."
+      },
+      "challenge": {
+        "scenario": "A round school garden has a fountain at its centre. Two lamp-posts stand on the edge of the circle. From a bench on the far side of the edge, the two lamp-posts are 35° apart.",
+        "target": {
+          "x": 35
+        },
+        "ask": {
+          "prompt": "Use the slider: what angle do the two lamp-posts make at the fountain?",
+          "answer": 70,
+          "unit": "°",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "The bench is on the circumference and the fountain is at the centre. Set the angle at the circumference to the bench's angle and read the centre bar.",
+          "The angle at the centre is double the angle at the circumference on the same arc."
+        ],
+        "explain": "Both angles stand on the arc between the lamp-posts, so the angle at the centre is 2 × 35° = **70°**.",
+        "hi": {
+          "scenario": "स्कूल के एक गोल बगीचे के केंद्र में फ़व्वारा है। वृत्त के किनारे पर दो लैंप-पोस्ट हैं। किनारे के दूसरी ओर रखी एक बेंच से दोनों लैंप-पोस्ट 35° के कोण पर दिखते हैं।",
+          "prompt": "स्लाइडर से बताइए: दोनों लैंप-पोस्ट फ़व्वारे पर कितना कोण बनाते हैं?",
+          "unit": "°",
+          "hints": [
+            "बेंच परिधि पर है और फ़व्वारा केंद्र पर। परिधि वाले कोण को बेंच के कोण पर रखिए और केंद्र वाली पट्टी पढ़िए।",
+            "एक ही चाप पर केंद्र का कोण, परिधि के कोण का दोगुना होता है।"
+          ],
+          "explain": "दोनों कोण लैंप-पोस्टों के बीच वाले चाप पर बने हैं, तो केंद्र का कोण 2 × 35° = **70°** है।"
+        }
+      },
+      "question": {
+        "prompt": "Slide to the end, where the angle at the centre is 180°, a straight line. What does that tell you?",
+        "options": [
+          "The arc's ends are joined by a diameter, and the angle at the circumference is 90°",
+          "The angle at the circumference is 180° too",
+          "The arc is a full circle"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "The circumference angle is always half the centre angle. Read the top bar.",
+          "A 180° angle at the centre covers half the circle, not all of it."
+        ],
+        "explain": "A 180° angle at the centre is a straight line through O: a **diameter**. Half of 180° is **90°**, which is why the angle in a semicircle is a right angle."
+      }
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "y7-yT5qUtN0",
+        "duration": 269,
+        "title": "Angles at Centre and Circumference Proof",
+        "channel": "corbettmaths",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "y7-yT5qUtN0",
+          "title": "Angles at Centre and Circumference Proof",
+          "channel": "corbettmaths"
+        }
+      },
+      "caption": "why the angle at the centre is twice the angle at the circumference, step by step."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "As the video proves, the centre angle is double. If an arc makes an angle of 47° at the circumference, it makes ___° at the centre.",
+      "accepted": [
+        "94"
+      ],
+      "explain": "The angle at the centre is twice the angle at the circumference: 2 × 47° = **94°**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The centre is the boss",
+      "body": "The centre angle is the boss, and the boss gets double. Going *to* the centre, multiply by 2; coming *out* to the circumference, divide by 2. If your circumference angle is bigger than your centre angle, you have it upside down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A chord of length 16 cm is drawn in a circle of radius 10 cm. How far is the chord from the centre?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Chord 16 cm, radius 10 cm. What's the next step?",
+      "options": [
+        "Say the distance is 10 − 8 = 2 cm",
+        "Drop a perpendicular from O to the chord: it lands on the midpoint, so each half is 8 cm",
+        "Make a right triangle with the whole 16 cm chord as one side"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Subtracting lengths doesn't give the distance. We need a right triangle for Pythagoras.",
+        null,
+        "The right angle is where the perpendicular meets the chord, in the middle. The triangle uses half the chord."
+      ],
+      "explain": "The perpendicular from the centre bisects the chord, so CM = 16 ÷ 2 = 8 cm, and there is a right angle at M.",
+      "reveal": "**Solution.** Drop a perpendicular from the centre O to the chord, meeting it at M. By the chord theorem, M is the **midpoint** of the chord, so half the chord is CM = 8 cm."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Triangle OMC has a right angle at M, OC = 10 (radius) and CM = 8. What's the next step?",
+      "options": [
+        "OM² = 10² + 8² = 164",
+        "OM = 10 − 8 = 2",
+        "OM² = 10² − 8² = 36"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding gives a hypotenuse, but the hypotenuse is the radius OC = 10, which we know. OM is a leg, so subtract.",
+        "Square first, then subtract. Lengths themselves don't subtract like that.",
+        null
+      ],
+      "explain": "The radius is the hypotenuse (opposite the right angle at M), so OM is a leg: OM² = OC² − CM².",
+      "reveal": "Now OMC is right-angled at M, with hypotenuse the radius OC = 10 and one leg CM = 8. By Pythagoras:\nOM² = OC² − CM² = 10² − 8² = 100 − 64 = 36,"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "so OM = √36 = **6 cm**.\n\nThe radius, the half-chord and the centre-to-chord distance form a right triangle — a pattern that solves almost every chord problem."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A circle has radius 13 cm. A chord 24 cm long is drawn in it. How far is the chord from the centre? ___ cm",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Half the chord is 12 cm. Distance² = 13² − 12² = 169 − 144 = 25, so the distance is **5 cm** (the 5-12-13 triple)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Keep the central/inscribed relationship the right way round: the **centre** angle is the **bigger** one (double), the **circumference** angle is the **smaller** one (half). Whenever an inscribed angle stands on a diameter, jump straight to 90° — no calculation needed; that is the semicircle theorem."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "AB is a diameter and C is a point on the circle. If ∠CAB = 35°, what is ∠CBA?",
+      "options": [
+        "35°",
+        "55°",
+        "70°",
+        "145°"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The two angles at A and B need not be equal. Find ∠ACB first: it stands on a diameter.",
+        null,
+        "70° doubles 35°, but neither A nor B is the centre. Use the semicircle theorem.",
+        "145° is 180° − 35°, which leaves no room for the angle at C."
+      ],
+      "explain": "∠ACB stands on the diameter, so it is **90°**. Angles in triangle ABC add to 180°: ∠CBA = 180° − 90° − 35° = **55°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "For chord distances, always split the chord in half *first*, because the theorem gives you a right angle to feed into Pythagoras. And remember equal chords are equidistant from the centre, and vice versa: the closer a chord is to the centre, the longer it is."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In the same circle, a chord 3 cm from the centre is shorter than a chord 5 cm from the centre.",
+      "answer": false,
+      "why": "The closer a chord is to the centre, the longer it is. The chord 3 cm away is the longer one; the diameter, 0 cm away, is the longest of all.",
+      "explain": "Picture sliding a chord towards the edge of the circle: it shrinks until it is just a point."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Halve the chord first",
+      "body": "In chord problems, the most common slip is putting the whole chord into Pythagoras. The right angle sits in the *middle* of the chord, so the triangle only uses half of it. Write 'half chord = …' before anything else."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Circle geometry shapes real design. Stone arches and bridges are arcs whose keystone position depends on chord-and-radius relationships. A satellite dish is a slice of a circle (a paraboloid, closely related) that focuses signals to a single point. In sport, the 'angle in the same segment' theorem explains why every point on a certain arc gives a striker the *same* shooting angle to the goal mouth — coaches literally map these arcs to describe good scoring positions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A striker at point P on an arc through both goalposts sees the goal mouth at an angle of 32°. Her teammate stands at Q on the same arc. What angle does the goal mouth make at Q?",
+      "options": [
+        "64°",
+        "16°",
+        "It depends on how far Q is from the goal",
+        "32°"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "64° would be the angle at the centre of that circle, not at another point on the arc.",
+        "There is no halving here: P and Q are both on the circumference.",
+        "Not while Q stays on the same arc: angles in the same segment are equal.",
+        null
+      ],
+      "explain": "The goalposts are the ends of a chord, and P and Q are in the same segment, so the angles are equal: **32°**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a circle has radius 5 cm. AB is a diameter, C is on the circle and AC = 6 cm. How long is BC?",
+      "options": [
+        "4 cm",
+        "8 cm",
+        "about 11.7 cm",
+        "5 cm"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That subtracts lengths. Spot the right angle first, then use Pythagoras.",
+        null,
+        "That adds the squares, which gives a hypotenuse. AB is already the hypotenuse here.",
+        "5 cm is the radius. BC is a chord from B to C."
+      ],
+      "explain": "The angle at C stands on the diameter, so ∠ACB = 90° and AB = 10 cm is the hypotenuse. BC² = 10² − 6² = 64, so BC = **8 cm**."
+    }
+  ]
+}

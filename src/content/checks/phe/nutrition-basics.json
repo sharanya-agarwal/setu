@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Carbohydrates** are the body's main energy fuel; **proteins** build and repair muscle; **fats** store energy and protect organs. Athletes eat more carbohydrate before endurance events because it powers working muscles."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ishaan is running a 10 km race on Sunday morning. What should his Saturday dinner have more of than usual?",
+      "options": [
+        "Protein",
+        "Fat",
+        "Carbohydrate"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Protein builds and repairs muscle. A long run needs fuel for the working muscles.",
+        "Fat stores energy and protects organs, but carbohydrate is the main fuel athletes load up on before endurance events.",
+        null
+      ],
+      "explain": "A 10 km run is an endurance event, and **carbohydrate** is the main energy fuel that powers working muscles. Extra rice, roti or pasta the evening before tops up his fuel."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Fuel, Fix, Fat store",
+      "body": "**C**arbohydrate = **C**ar fuel: it makes you go. **P**rotein = **P**atch-up: it builds and repairs muscle. **F**at = **F**uel tank and padding: it stores energy and protects your organs."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Who does the job?",
+      "instructions": "Tap each job into the macronutrient that does it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "carb",
+            "label": "Carbohydrate"
+          },
+          {
+            "id": "protein",
+            "label": "Protein"
+          },
+          {
+            "id": "fat",
+            "label": "Fat"
+          }
+        ],
+        "items": [
+          {
+            "text": "Powers your legs in a long badminton match",
+            "group": "carb"
+          },
+          {
+            "text": "Main fuel to top up before a race",
+            "group": "carb"
+          },
+          {
+            "text": "Repairs muscles after a hard workout",
+            "group": "protein"
+          },
+          {
+            "text": "Builds muscle over months of training",
+            "group": "protein"
+          },
+          {
+            "text": "Cushions and protects the kidneys",
+            "group": "fat"
+          },
+          {
+            "text": "Stores energy for later",
+            "group": "fat"
+          }
+        ]
+      },
+      "explain": "**Carbohydrates** are the main energy fuel for working muscles. **Proteins** build and repair muscle. **Fats** store energy and protect organs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Beyond the big three, the body needs tiny amounts of **vitamins and minerals**, together called **micronutrients**. **Iron** helps red blood cells carry oxygen, and **calcium** builds strong bones and teeth."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Meera often feels tired and short of breath in PE. Her doctor says her blood isn't carrying enough oxygen. Which micronutrient might she be short of?",
+      "options": [
+        "Calcium",
+        "Iron",
+        "Fibre",
+        "Protein"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Calcium builds strong bones and teeth. Carrying oxygen in the blood is another mineral's job.",
+        null,
+        "Fibre keeps digestion healthy. It isn't a vitamin or mineral, and it doesn't carry oxygen.",
+        "Protein is one of the big three, not a micronutrient. Which mineral helps red blood cells carry oxygen?"
+      ],
+      "explain": "**Iron** helps red blood cells carry oxygen. Too little iron means less oxygen reaches the muscles, so you tire quickly. Dal, chana, rajma and green leafy vegetables all supply iron."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Fibre** — from wholegrains, fruit and vegetables — cannot be absorbed for energy, but it keeps digestion healthy and helps you feel full. A varied, colourful diet usually supplies all of these without any need for supplements."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Fibre is a great source of energy, because the body absorbs it quickly.",
+      "answer": false,
+      "why": "Fibre cannot be absorbed for energy at all. Its jobs are keeping digestion healthy and helping you feel full.",
+      "explain": "Fibre from wholegrains, fruit and vegetables still matters, just not as fuel. For energy, the body turns to carbohydrate."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Micro means small amount, not small job",
+      "body": "Micronutrients are needed in *tiny amounts*, but they are not less important. Without enough iron your muscles get less oxygen; without calcium your bones weaken. Eat the rainbow and you usually get them all."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "It's a hot afternoon and Rohan has a 90-minute football match. When should he drink water?",
+      "options": [
+        "Only once he feels thirsty",
+        "Before, during and after the match",
+        "Only after the final whistle, so he doesn't get cramp"
+      ],
+      "answer": 1,
+      "reveal": "**Before, during and after.** Even mild dehydration lowers performance and concentration, and by the time you feel thirsty you are already losing more water than you are taking in.",
+      "explain": "Athletes drink before, during and after exercise to stay ahead of dehydration. The next card explains why water matters so much."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Water regulates temperature and carries nutrients. Even mild **dehydration** reduces performance and concentration, so athletes drink before, during and after exercise."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "9iMGFqMmUFs",
+        "duration": 292,
+        "title": "What would happen if you didn’t drink water? - Mia Nacamulli",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "9iMGFqMmUFs",
+          "title": "What would happen if you didn’t drink water? - Mia Nacamulli",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how much of your body is water, the jobs water does inside you, and what happens to your energy and thinking when you don't drink enough."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video shows water doing many jobs in the body. Which two jobs does this lesson name?",
+      "options": [
+        "Building muscle and storing energy",
+        "Regulating temperature and carrying nutrients",
+        "Carrying oxygen and building bones",
+        "Giving energy and protecting organs"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Building muscle is protein's job, and storing energy is fat's.",
+        null,
+        "Those are the jobs of iron and calcium, two micronutrients.",
+        "Energy comes from carbohydrate (and fat), and fat protects organs."
+      ],
+      "explain": "Water **regulates temperature**, for example through sweat, and **carries nutrients** around the body. That's why even mild dehydration slows you down."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Only serious dehydration affects how well you play. Being a little short of water makes no difference.",
+      "answer": false,
+      "why": "Even **mild** dehydration reduces performance and concentration.",
+      "explain": "You don't have to be very dehydrated to feel it. Slower legs and a wandering mind can both come from being just a little short of water."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Sip, don't gulp",
+      "body": "Keep a bottle at the side of the ground and take a few sips at every break, rather than gulping a whole litre at the end. Little and often keeps you ahead of dehydration."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "*When* you eat matters as much as *what*. A carbohydrate-rich meal a few hours **before** endurance exercise tops up your energy stores, while a mix of **carbohydrate and protein after** training refuels the muscles and helps them repair."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "After a two-hour cricket practice, which snack best matches *carbohydrate and protein after training*?",
+      "options": [
+        "A banana and a glass of milk",
+        "A plate of cucumber slices",
+        "Just a glass of water",
+        "A packet of fried chips"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Cucumber is a healthy vegetable, but it has very little carbohydrate or protein to refuel and repair muscles.",
+        "Water is important after training, but it has no carbohydrate or protein, so it can't refuel or repair muscles.",
+        "Chips are mostly fat and salt, with almost no protein to repair muscles."
+      ],
+      "explain": "The banana gives **carbohydrate** to refuel the muscles, and milk gives **protein** to help them repair. Other good mixes: a curd and rice bowl, or an egg sandwich."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Eating a large, heavy meal moments before running, though, often leads to cramps and sluggishness — the body cannot digest and sprint at the same time."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Big meal, then wait",
+      "body": "A big plate of biryani at 3:45 for a 4 o'clock race means cramps. Have the big meal a few hours before. Hungry closer to the start? A small, light snack like a banana is fine."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Ananya has a 10 km run at 9 am on Sunday. Put her eating and drinking plan in the right order.",
+      "items": [
+        "A carbohydrate-rich breakfast of poha at 6 am",
+        "Sips of water while she warms up",
+        "The run, with water at the drinks stations",
+        "A meal with carbohydrate and protein, like dal and rice, after the run"
+      ],
+      "explain": "Carbohydrate a few hours **before** tops up her energy stores, water before and during keeps her hydrated, and carbohydrate plus protein **after** refuels and repairs her muscles."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "A balanced meal fills roughly half the plate with vegetables and fruit, a quarter with carbohydrate (rice, pasta, bread), and a quarter with protein (beans, fish, chicken), plus a little healthy fat."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/nutrition-basics/myplate.jpg",
+        "width": 960,
+        "height": 873,
+        "alt": "The MyPlate guide: a plate split into four sections labelled Fruits, Vegetables, Grains and Protein, with a small circle labelled Dairy beside it and a fork on the left.",
+        "caption": "MyPlate, a healthy-eating guide from the US government: fruits and vegetables fill half the plate, and grains and protein share the other half.",
+        "credit": {
+          "title": "File:Myplate blue.jpg",
+          "author": "United States Department of Agriculture",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myplate_blue.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the plate diagram. About how much of the plate do fruits and vegetables fill together?",
+      "options": [
+        "A quarter",
+        "Three quarters",
+        "Half",
+        "All of it"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A quarter is the share for carbohydrate (grains), or for protein.",
+        "That would leave only a quarter for both carbohydrate and protein together.",
+        null,
+        "Then there would be no room for carbohydrate or protein."
+      ],
+      "explain": "Fruits and vegetables fill roughly **half** the plate. Carbohydrate (grains) takes a quarter and protein takes the last quarter."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/nutrition-basics/indian-veg-thali.jpg",
+        "width": 500,
+        "height": 485,
+        "alt": "A steel thali seen from above: two folded rotis, a large heap of rice, a bowl of chickpea curry, a bowl of dal and a small portion of fried bhindi.",
+        "caption": "A home-style Indian thali: rotis, rice, chole, dal and a little bhindi sabzi.",
+        "credit": {
+          "title": "File:Indian veg thali 20201012.jpg",
+          "author": "Ashu1972",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_veg_thali_20201012.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the thali photo: two rotis, a big heap of rice, chole, dal and a small spoonful of bhindi. Compared with a balanced plate, what is it short of?",
+      "options": [
+        "Carbohydrate",
+        "Protein",
+        "Vegetables and fruit",
+        "Nothing, it is perfectly balanced"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Rotis and a big heap of rice are plenty of carbohydrate, probably more than a quarter of the plate.",
+        "Chole (chickpeas) and dal are both beans and lentils, good sources of protein.",
+        null,
+        "Look at the share: half the plate should be vegetables and fruit, and here there is only a little bhindi."
+      ],
+      "explain": "Half a balanced plate should be **vegetables and fruit**, but this thali has just a little bhindi. Swapping one roti or some rice for a bowl of salad or sabzi, and adding a fruit, would balance it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Fill the plate",
+      "instructions": "Drag the slider to change how many spoonfuls fit on the plate. The shares stay the same: half, a quarter and a quarter.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Spoonfuls on the plate",
+          "min": 4,
+          "max": 20,
+          "step": 4,
+          "start": 4
+        },
+        "bars": [
+          {
+            "label": "Vegetables and fruit",
+            "per": 0.5
+          },
+          {
+            "label": "Carbohydrate",
+            "per": 0.25
+          },
+          {
+            "label": "Protein",
+            "per": 0.25
+          }
+        ],
+        "unit": "spoonfuls",
+        "readout": "{x} spoonfuls: {0} of vegetables and fruit, {1} of carbohydrate and {2} of protein."
+      },
+      "challenge": {
+        "scenario": "After a cricket match, the canteen cook fills big plates for the team using the balanced-plate shares. Each plate gets 5 spoonfuls of dal and paneer for protein.",
+        "target": {
+          "x": 20
+        },
+        "ask": {
+          "prompt": "Use the slider to give the plate 5 spoonfuls of protein. How many spoonfuls of vegetables and fruit go with it?",
+          "answer": 10,
+          "unit": "spoonfuls",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Move the slider and watch the Protein bar. Stop when it shows 5 spoonfuls.",
+          "Protein is a quarter of the plate, so the whole plate is 5 × 4 spoonfuls. Now read the Vegetables and fruit bar."
+        ],
+        "explain": "Protein is a quarter, so the whole plate is 5 × 4 = 20 spoonfuls. Vegetables and fruit fill half of it: 20 ÷ 2 = **10 spoonfuls**, with 5 more of carbohydrate.",
+        "hi": {
+          "scenario": "क्रिकेट मैच के बाद कैंटीन के रसोइए संतुलित थाली के हिस्सों के हिसाब से टीम के लिए बड़ी थालियाँ भरते हैं। हर थाली में प्रोटीन के लिए 5 चम्मच दाल और पनीर जाता है।",
+          "prompt": "स्लाइडर से थाली में 5 चम्मच प्रोटीन रखिए। साथ में सब्ज़ियाँ और फल कितने चम्मच जाएँगे?",
+          "unit": "चम्मच",
+          "hints": [
+            "स्लाइडर खिसकाइए और Protein वाली पट्टी देखिए। जब वह 5 चम्मच दिखाए, तब रुकिए।",
+            "प्रोटीन थाली का एक चौथाई है, तो पूरी थाली 5 × 4 चम्मच है। अब Vegetables and fruit वाली पट्टी पढ़िए।"
+          ],
+          "explain": "प्रोटीन एक चौथाई है, तो पूरी थाली 5 × 4 = 20 चम्मच है। सब्ज़ियाँ और फल उसका आधा भरते हैं: 20 ÷ 2 = **10 चम्मच**, और 5 चम्मच कार्बोहाइड्रेट।"
+        }
+      },
+      "question": {
+        "prompt": "A lunch plate holds 12 spoonfuls of food. How many should be vegetables and fruit?",
+        "options": [
+          "3",
+          "6",
+          "4"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "3 is a quarter of 12, the share for carbohydrate or for protein.",
+          null,
+          "4 would be a third. Vegetables and fruit fill half the plate."
+        ],
+        "explain": "Half of 12 is **6** spoonfuls of vegetables and fruit, leaving 3 for carbohydrate and 3 for protein."
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A balanced plate should have no fat in it at all.",
+      "answer": false,
+      "why": "A balanced meal includes a little healthy fat. Fat stores energy and protects organs, so the aim is a small amount, not none.",
+      "explain": "A little ghee on the dal or some groundnuts in the poha is part of a balanced meal. It's the amount that matters."
+    }
+  ]
+}

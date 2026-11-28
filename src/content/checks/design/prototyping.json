@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **prototype** is an early, testable version of a design — but the sharpest way to think of one is as a *question made physical*. Will this handle fit a child's hand? Will users find the checkout button? Will the joint take the weight? Each prototype exists to answer a question you cannot answer on paper."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a question a prototype could answer?",
+      "options": [
+        "What is the history of lunch boxes in India?",
+        "Which colour do I like best?",
+        "Can a six-year-old open this lunch-box latch on their own?",
+        "How many lunch boxes were sold last year?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is a research question: you answer it by reading, not by building something and testing it.",
+        "Only you can answer that, and no model is needed. A prototype tests how a design works for real users.",
+        null,
+        "Sales figures come from research, not from building and testing a version of your design."
+      ],
+      "explain": "A prototype is a **question made physical**: build a rough latch, hand it to a six-year-old and watch. You can't answer that one on paper."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because the prototype only needs to answer its question, it does not need to be beautiful or complete. A lump of clay can answer the handle question. A hand-drawn screen can answer the button question. Working out *what you need to learn* before you build is what separates purposeful prototyping from just making a rough version of everything."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir's question is: *Will this torch handle fit a child's hand?* What should he build first?",
+      "options": [
+        "The complete torch with working bulb and battery",
+        "A detailed drawing of the torch for his folder",
+        "A poster advertising the torch",
+        "A lump of clay shaped like the handle"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The bulb and battery don't answer the question. A complete torch takes far longer and teaches him nothing extra about the grip.",
+        "A drawing can't be held. Fit in a hand has to be tested with a real hand.",
+        "A poster tests nothing about the handle.",
+        null
+      ],
+      "explain": "The question is only about **grip**, so the prototype only needs the handle's shape. Clay can be squeezed into a new shape in seconds if the first one doesn't fit."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Finish the sentence first",
+      "body": "Before building anything, finish this sentence: *This prototype will tell me whether…* If you can't finish it, you're not ready to build. If you can, build only what that sentence needs and nothing more."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **paper prototype** is a set of hand-drawn screens or layouts you put in front of a user: they 'tap' a drawn button with a finger and you slide the next sheet across. In ten minutes, with zero code, you learn whether people understand your app's flow. Professional software teams still start this way."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/prototyping/paper-prototype-test.jpg",
+        "width": 800,
+        "height": 600,
+        "alt": "A paper prototype of a form, drawn by hand with a green pen, with a box labelled 'Titel' and a bigger box labelled 'Beschreibung' (German for title and description). One person's fingers rest below it while another hand writes in the title box with a marker.",
+        "caption": "Testing a paper prototype: a hand-drawn form (labelled in German) being tried out, with a pen standing in for the keyboard.",
+        "credit": {
+          "title": "File:TestingPaperPrototype.jpg",
+          "author": "d_jan",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TestingPaperPrototype.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: someone is filling in a hand-drawn form with a pen. What can a test like this show the designer?",
+      "options": [
+        "How fast the finished app will load",
+        "Whether people understand where to type and what to do next",
+        "How much battery the app will use",
+        "Whether the app's code has bugs"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There is no app yet, so there is nothing to time. Paper tests how people understand the layout, not speed.",
+        null,
+        "Paper uses no battery. That question needs a working app.",
+        "There is zero code in a paper prototype, which is its whole point."
+      ],
+      "explain": "A paper prototype tests the **flow**: do people understand what to tap or fill in, and what comes next? You learn that in minutes, before writing any code."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Physical products use **models**: quick mock-ups in card, foam or clay to judge size, shape and feel, and **scale models** when the real thing is too big to build — architects rarely construct a trial skyscraper."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/prototyping/scale-model.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "A small architectural model of a modern white house with large windows, a long blue swimming pool, green lawn and model palm trees, sitting on a work table.",
+        "caption": "An architect's scale model of a house. The whole design fits on a table.",
+        "credit": {
+          "title": "File:Scale Architectural Model of a Mario Kleff Design 01.jpg",
+          "author": "Designer Mario Kleff",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scale_Architectural_Model_of_a_Mario_Kleff_Design_01.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the model house. Why did the designer make a scale model instead of a trial house?",
+      "options": [
+        "Scale models are always more accurate than real buildings",
+        "Clients are not allowed to see real buildings",
+        "The real house is far too big and costly to build just to test the design",
+        "A model is the final product the client will live in"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A model is smaller and simpler than the real thing, not more accurate. Its job is to show the idea cheaply.",
+        "Clients can visit real buildings. The point is that this one doesn't exist yet.",
+        null,
+        "Nobody lives in a model. It is an early version for judging the design."
+      ],
+      "explain": "**Scale models** are used when the real thing is too big to build as a test, the same reason architects rarely construct a trial skyscraper."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Designers talk about **fidelity**: a low-fidelity model is rough and fast, a high-fidelity one is close to the real product. The rule of thumb is to use the *lowest* fidelity that can still answer your current question — rough and early beats polished and late."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Low or high fidelity?",
+      "instructions": "Tap each prototype into the right group: rough and fast, or close to the real product?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "low",
+            "label": "Low fidelity"
+          },
+          {
+            "id": "high",
+            "label": "High fidelity"
+          }
+        ],
+        "items": [
+          {
+            "text": "App screens drawn with a pencil",
+            "group": "low"
+          },
+          {
+            "text": "Card model of a phone stand",
+            "group": "low"
+          },
+          {
+            "text": "Clay lump shaped like a handle",
+            "group": "low"
+          },
+          {
+            "text": "Foam block cut to a speaker's size",
+            "group": "low"
+          },
+          {
+            "text": "Painted 3D print with working buttons",
+            "group": "high"
+          },
+          {
+            "text": "Test app with real colours, code and sounds",
+            "group": "high"
+          },
+          {
+            "text": "Polished model car with a real paint job",
+            "group": "high"
+          }
+        ]
+      },
+      "explain": "**Low fidelity** = rough and fast: pencil, card, clay, foam. **High fidelity** = close to the real product: real finishes, working parts, real code. Both are useful; the trick is choosing the lowest one that answers your question."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ananya wants to know the right height for a bag hook in a Class 1 classroom. Which prototype follows the rule of thumb?",
+      "options": [
+        "A polished, 3D-printed hook with the school logo",
+        "A card hook taped to the wall at a few heights for children to try",
+        "A full CAD model with every screw drawn in",
+        "A carved wooden hook, varnished and finished"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The logo and polish tell her nothing about height, and the print costs time she could spend testing.",
+        null,
+        "A CAD model can't be tried by real children reaching up to a wall.",
+        "Beautiful, but slow. The question is only about height, and card answers that today."
+      ],
+      "explain": "Use the **lowest fidelity** that answers the question. Height is the only question, so a card hook moved up and down the wall answers it in minutes: rough and early beats polished and late."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Fidelity means faithful",
+      "body": "*Fidelity* means **faithfulness**: how faithful the prototype is to the final product. Low fidelity = a rough sketch of the idea. High fidelity = almost the real thing. Start low, and climb only when your question needs it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**CAD** — computer-aided design — means building a precise 2D drawing or 3D model of a product in software. Unlike a sketch, a CAD model knows its exact dimensions, so parts can be checked for fit before anything is made."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A quick freehand sketch is just as good as a CAD model for checking whether two parts will fit together.",
+      "answer": false,
+      "why": "A sketch doesn't know its exact dimensions. A CAD model does, so parts can be checked for fit before anything is made.",
+      "explain": "CAD's **precise dimensions** are what let designers check fit on screen."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "CAD's superpower is cheap change: dragging one dimension updates the whole model in seconds, where a physical model would need rebuilding from scratch. Designers can spin the model to view it from any angle, test how parts assemble, and even simulate stresses."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Priya's CAD phone stand is 2 mm too narrow for her phone. What's the quickest fix?",
+      "options": [
+        "Rebuild the whole model from the beginning",
+        "Redraw it by hand and then copy it back into CAD",
+        "Ask a friend to measure the phone again",
+        "Change that one dimension; the whole model updates in seconds"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That's what a physical model would need. In CAD, changes are cheap.",
+        "That throws away CAD's biggest advantage: change happens on screen, instantly.",
+        "Measuring again doesn't fix the model. She already knows the gap is 2 mm.",
+        null
+      ],
+      "explain": "**Cheap change** is CAD's superpower: drag one dimension and everything connected to it updates. A card or foam model would have to be rebuilt."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "CAD also connects directly to making: the same file can drive a **3D printer** or laser cutter, turning the on-screen model into a physical prototype in hours. This computer-controlled making is called **CAM** — computer-aided manufacture — and the CAD-to-CAM pipeline is how most modern products travel from idea to object."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/prototyping/3d-printer.jpg",
+        "width": 960,
+        "height": 812,
+        "alt": "Close-up of a 3D printer. A red print head with a fan and a metal nozzle is laying down purple plastic, building a small twisted column layer by layer on a flat yellow print bed. A purple plastic thread feeds into the head from the right.",
+        "caption": "A 3D printer building a small twisted part from purple plastic, layer by layer, following a CAD file.",
+        "credit": {
+          "title": "File:Felix 3D Printer - Printing Head Cropped.JPG",
+          "author": "Jonathan Juursema",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felix_3D_Printer_-_Printing_Head_Cropped.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: a machine is following a computer file to make a real part. Which word names this kind of making?",
+      "options": [
+        "CAD",
+        "CAM",
+        "Paper prototyping",
+        "Scale modelling"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "CAD is the designing on screen. Here the machine is actually making the object.",
+        null,
+        "No paper here: the machine is building a real part in plastic.",
+        "A scale model is a smaller copy of something big. This is a computer-controlled machine making a part."
+      ],
+      "explain": "Computer-controlled making is **CAM**, computer-aided manufacture. The **CAD** file says what to make; the CAM machine makes it."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the CAD-to-CAM pipeline in order, from idea to object.",
+      "items": [
+        "Sketch the idea by hand",
+        "Build a precise model in CAD and check the fit",
+        "Send the file to a 3D printer or laser cutter (CAM)",
+        "Hold and test the physical prototype"
+      ],
+      "explain": "Idea → precise **CAD** model → **CAM** machine → a physical prototype in hours. That's how most modern products travel from idea to object."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "A weak hinge on a new lunch box could be found at the paper-model stage, or after 10,000 boxes have been made and sold. Predict: how does the cost of fixing it compare?",
+      "options": [
+        "About the same either way",
+        "Much cheaper early",
+        "Cheaper later, because by then you know more"
+      ],
+      "answer": 1,
+      "reveal": "Much cheaper early. Early, the fix is a new sheet of paper. Later it means 10,000 faulty boxes, angry customers and maybe a recall.",
+      "explain": "The problem exists either way. The only choice is **when** you find it, and early is far cheaper."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every design has hidden problems. The only choice you get is *when* to find them — and early is exponentially cheaper. A flaw found in a paper prototype costs a new sheet of paper. The same flaw found after manufacturing costs a recall."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "This is the logic of **fail fast**: build the cheapest, quickest prototype that can expose your riskiest assumption, and actively try to make it fail. A prototype that collapses in testing is a success — it just saved the real product from collapsing later."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "d5_h1VuwD6g",
+        "duration": 488,
+        "end": 480,
+        "title": "Rapid prototyping Google Glass - Tom Chi",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "d5_h1VuwD6g",
+          "title": "Rapid prototyping Google Glass - Tom Chi",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how the team behind Google Glass built very rough first prototypes from everyday bits, very quickly, to learn what worked before building anything polished."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, the first Google Glass prototypes were rough mock-ups from everyday bits, not polished electronics. Which idea from this lesson explains that choice?",
+      "options": [
+        "A prototype should look like the finished product",
+        "Always begin with a high-fidelity CAD model",
+        "Build the cheapest, quickest prototype that can test your riskiest assumption",
+        "Only build once the design is certain to work"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That's the trap the lesson warns about: don't polish the first prototype.",
+        "CAD is precise, but the lesson's rule is to use the lowest fidelity that answers the question.",
+        null,
+        "If you wait until you're certain, you find the hidden problems late, when they're expensive."
+      ],
+      "explain": "**Fail fast**: the cheapest, quickest prototype that can expose the riskiest assumption. A rough mock-up answers *does this idea work at all?* in hours instead of months."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Where testing fits",
+      "instructions": "Tap round the design cycle and read what happens at each stage. Find where a prototype gets tested.",
+      "widget": {
+        "type": "design-cycle",
+        "stage": 2
+      },
+      "challenge": {
+        "scenario": "Your class built a cardboard prototype of a hook for hanging school bags. In testing, a full bag bent it. Now the team sketches three stronger hook ideas and picks the best one with reasons.",
+        "target": {
+          "stage": 1
+        },
+        "ask": {
+          "prompt": "Tap round the wheel and read each stage. Which stage is the team back in now?",
+          "options": [
+            "A: Inquiring & analysing",
+            "B: Developing ideas",
+            "C: Creating the solution",
+            "D: Evaluating"
+          ],
+          "answer": 1,
+          "perOptionFeedback": [
+            "Stage A is research into the problem. Sketching new ideas and choosing one comes after that.",
+            null,
+            "Stage C is making the hook. The team is still sketching on paper.",
+            "Testing with the full bag was stage D. Once it bent, the team looped round to new ideas."
+          ],
+          "keepOrder": true
+        },
+        "hints": [
+          "Tap each stage of the wheel and read what designers do there. Look for sketching ideas and choosing one.",
+          "Testing the hook was the last stage, and after it the cycle loops round. Find the stage that mentions sketching several ideas."
+        ],
+        "explain": "Sketching several ideas and picking the strongest with reasons is **B: Developing ideas**. The failed test did its job: it sent the team round the cycle again, now knowing how much weight the hook must hold.",
+        "hi": {
+          "scenario": "आपकी कक्षा ने स्कूल बैग टाँगने के लिए एक हुक का गत्ते का प्रोटोटाइप बनाया। परीक्षण में एक भरे बैग से वह मुड़ गया। अब टीम तीन मज़बूत हुक के विचार स्केच करती है और कारण के साथ सबसे अच्छा चुनती है।",
+          "prompt": "पहिये पर हर चरण को छूकर पढ़िए। टीम अब किस चरण में वापस आई है?",
+          "options": [
+            "A: Inquiring & analysing (जाँच और विश्लेषण)",
+            "B: Developing ideas (विचार विकसित करना)",
+            "C: Creating the solution (समाधान बनाना)",
+            "D: Evaluating (मूल्यांकन)"
+          ],
+          "hints": [
+            "पहिये के हर चरण को छूइए और पढ़िए कि डिज़ाइनर वहाँ क्या करते हैं। विचार स्केच करने और एक चुनने वाला चरण ढूँढिए।",
+            "हुक का परीक्षण आख़िरी चरण था, और उसके बाद चक्र फिर घूमता है। वह चरण ढूँढिए जिसमें कई विचार स्केच करने की बात है।"
+          ],
+          "explain": "कई विचार स्केच करना और कारण के साथ सबसे मज़बूत चुनना **B: Developing ideas (विचार विकसित करना)** है। असफल परीक्षण ने अपना काम किया: उसने टीम को चक्र में फिर घुमाया, अब यह जानते हुए कि हुक को कितना वज़न सँभालना है।"
+        }
+      },
+      "question": {
+        "prompt": "Testing a prototype with real users and judging it against the specification belongs to which stage?",
+        "options": [
+          "A: Inquiring & analysing",
+          "B: Developing ideas",
+          "C: Creating the solution",
+          "D: Evaluating"
+        ],
+        "answer": 3,
+        "perOptionFeedback": [
+          "Stage A is about understanding the problem, before there is anything to test.",
+          "Stage B is where ideas and the specification are developed. Testing what you made comes later.",
+          "Stage C is planning and making it. Judging it against the spec is the next stage.",
+          null
+        ],
+        "explain": "**D: Evaluating** is where you test with real users, measure against the spec and recommend improvements. Then the cycle loops round again, which is how a failed prototype leads to a better one."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "So do not polish your first prototype. Its job is to be wrong quickly, so your final product can be right."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Siddharth's first card prototype of a pencil stand tipped over when tested, so the prototype failed at its job.",
+      "answer": false,
+      "why": "Its job was to be wrong quickly. It exposed the tipping problem cheaply, before he built the real stand, so it did its job well.",
+      "explain": "A prototype that collapses in testing is a **success**: it saved the real product from collapsing later."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "James Dyson built **5,127 prototypes** of his bagless vacuum cleaner over five years before one finally worked. Most were quick, ugly test rigs made from cardboard and workshop scraps — each built to answer one question about airflow, and most answering 'no'. He describes every failed prototype as a lesson that pointed towards the next one."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "Dyson built 5,127 prototypes in five years. With 52 weeks in a year, that is roughly ___ prototypes a week (to the nearest whole number).",
+      "accepted": [
+        "20"
+      ],
+      "tolerance": 1,
+      "explain": "5 × 52 = 260 weeks, and 5,127 ÷ 260 ≈ **20 a week**, about three a day. Only quick, ugly rigs of cardboard and scraps make that pace possible."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The same habit runs through every design-led company: game studios play-test with placeholder graphics, car makers crash full-size clay and foam models, and app teams watch users poke at paper screens. The pattern is always identical — spend pennies on failure early, so the expensive final version succeeds."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a game studio in Hyderabad play-tests a new game using plain grey boxes instead of finished characters. Why?",
+      "options": [
+        "To find out early and cheaply whether the game is fun, before paying for expensive artwork",
+        "Because grey boxes look better than finished art",
+        "Because the artists have already gone home",
+        "Because play-testing is only allowed with grey boxes"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nobody thinks grey boxes look better. They're used because they are fast and cheap.",
+        "It's a deliberate choice, not an accident: placeholder graphics are part of the plan.",
+        "There's no such rule. It's a choice about spending little on early failure."
+      ],
+      "explain": "Same pattern as Dyson's cardboard rigs: **spend pennies on failure early**, so the expensive final version succeeds. If the game isn't fun with grey boxes, beautiful art won't save it."
+    }
+  ]
+}

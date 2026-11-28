@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "After the First World War, anger at British rule grew. The **Rowlatt Act (1919)** let the government jail Indians without trial."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Under the Rowlatt Act, a teacher in Lahore who spoke against British rule could be...",
+      "options": [
+        "fined a small amount after a fair trial",
+        "jailed without any trial at all",
+        "elected to the government",
+        "given a British title"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A fair trial is exactly what the Rowlatt Act took away.",
+        null,
+        "The Act was about punishing critics, not giving them power.",
+        "Titles were rewards; the Rowlatt Act was about punishment."
+      ],
+      "explain": "The **Rowlatt Act (1919)** let the government **jail Indians without trial**. Being locked up without a chance to defend yourself made people furious."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "When people protested peacefully at Amritsar, General Dyer's troops opened fire in the enclosed **Jallianwala Bagh (April 1919)**, killing hundreds. The massacre outraged the nation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/nationalism-india/jallianwala-bagh-wall.jpg",
+        "width": 500,
+        "height": 440,
+        "alt": "An old red-brick wall with two small barred windows. Small white squares have been painted around holes in the bricks. A line of text underneath says the wall has 36 bullet marks fired on General Dyer's order at a crowd protesting the Rowlatt Act.",
+        "caption": "A wall at Jallianwala Bagh, Amritsar, today. The white frames mark bullet holes from April 1919, kept so that people remember.",
+        "credit": {
+          "title": "File:Bullet holes on the wall of Jallianwala Bagh.jpg",
+          "author": "Ahoun Xinjitsu",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullet_holes_on_the_wall_of_Jallianwala_Bagh.jpg"
+        }
+      },
+      "say": "This wall still stands in Amritsar. The marks have been kept on purpose, as a memorial."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the garden is closed in by walls like this one. Why did that make the firing so deadly?",
+      "options": [
+        "The crowd had weapons and fired back",
+        "The walls protected the crowd from the bullets",
+        "The garden was enclosed, so the peaceful crowd was trapped",
+        "The protest happened at night"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The protesters were peaceful and unarmed.",
+        "The walls did the opposite: they stopped people escaping.",
+        null,
+        "The lesson does not say that; the problem was the shape of the place."
+      ],
+      "explain": "Jallianwala Bagh was **enclosed**, so the peaceful crowd had almost nowhere to run. Hundreds were killed, and the massacre **outraged the whole nation**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Mahatma Gandhi** channelled this anger into **satyagraha** — non-violent resistance — turning nationalism from an elite debate into a movement of millions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Before Gandhi, the freedom struggle was mostly debated by a small group of educated leaders. What did satyagraha change?",
+      "options": [
+        "It turned the struggle into a movement of millions of ordinary people",
+        "It made the struggle an armed war against the British",
+        "It kept the struggle to a few lawyers in big cities",
+        "It ended the freedom struggle"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Satyagraha means **non-violent** resistance: no weapons.",
+        "That describes the *elite debate* before Gandhi, not what came after.",
+        "It made the struggle much bigger, not over."
+      ],
+      "explain": "Non-violent resistance was something **anyone** could join: farmers, students, women, workers. Satyagraha turned nationalism into a **movement of millions**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Satya you already know",
+      "body": "India's national motto is *Satyameva Jayate*, truth alone triumphs. **Satya** means truth and **agraha** means holding on firmly. Satyagraha = **holding firmly to truth**, without violence."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Gandhi's plan was simple but radical: if Indians **refused to cooperate**, British rule would collapse. People boycotted British schools, courts, titles and foreign cloth; *khadi* (hand-spun cloth) became a symbol of self-reliance."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Non-cooperation or not?",
+      "instructions": "It is 1921. Tap each action into the right group: is it part of Gandhi's Non-Cooperation, or not?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yes",
+            "label": "Non-Cooperation"
+          },
+          {
+            "id": "no",
+            "label": "Not Non-Cooperation"
+          }
+        ],
+        "items": [
+          {
+            "text": "A student leaves a British-run school",
+            "group": "yes"
+          },
+          {
+            "text": "A lawyer stops going to British courts",
+            "group": "yes"
+          },
+          {
+            "text": "A rich man gives back his British title",
+            "group": "yes"
+          },
+          {
+            "text": "A family stops buying foreign cloth and wears khadi",
+            "group": "yes"
+          },
+          {
+            "text": "A shopkeeper buys more cloth from British mills",
+            "group": "no"
+          },
+          {
+            "text": "A crowd attacks a police station",
+            "group": "no"
+          },
+          {
+            "text": "A man happily accepts a new British title",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "Non-Cooperation meant **refusing** to take part: leaving British schools and courts, giving back titles, and boycotting foreign cloth for **khadi**. Buying British cloth or accepting titles is cooperating. Attacking a police station is violent, and Gandhi's movement had to be **non-violent**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/nationalism-india/charkha-poster.jpg",
+        "width": 500,
+        "height": 440,
+        "alt": "An old printed poster titled Mahatma Gandhi in Jail. Gandhi sits cross-legged on the floor of a brick-walled cell, spinning thread on a large wooden spinning wheel. Underneath are the words: Concentrate on Charkha and Swadeshi.",
+        "caption": "A poster from the freedom struggle: Gandhi spinning on a charkha in jail. The words say Concentrate on Charkha and Swadeshi.",
+        "credit": {
+          "title": "File:Concentrate on Charkha and Swadeshi bazaar art.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concentrate_on_Charkha_and_Swadeshi_bazaar_art.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the poster tells Indians to concentrate on the **charkha**, the spinning wheel. Why was spinning your own thread a way to protest?",
+      "options": [
+        "Spinning was against British law",
+        "Home-spun khadi meant not buying British cloth, so Indians relied on themselves",
+        "The British paid Indians to spin",
+        "Spinning wheels could be used as weapons"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Spinning was not illegal. Its power was economic: think about who sold cloth to India.",
+        null,
+        "No: the point was to stop depending on Britain.",
+        "Gandhi's movement was non-violent; the charkha was a symbol, not a weapon."
+      ],
+      "explain": "Every metre of **khadi** spun at home was a metre of British cloth not bought. Khadi became a symbol of **self-reliance** (*swadeshi*)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The movement was called off in **1922** after protesters at **Chauri Chaura** burned a police station, killing policemen. Gandhi, committed to non-violence, halted the whole campaign — a decision many found hard to accept."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why did Gandhi stop the whole Non-Cooperation Movement in 1922?",
+      "options": [
+        "India had already won independence",
+        "The British had cancelled the Rowlatt Act",
+        "Too few people had joined",
+        "Protesters at Chauri Chaura used violence, breaking his rule of non-violence"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Independence came much later, in 1947.",
+        "That is not why. Think about what happened at Chauri Chaura.",
+        "Millions had joined; the movement was big, not small.",
+        null
+      ],
+      "explain": "At **Chauri Chaura** protesters burned a police station and policemen were killed. Gandhi was **committed to non-violence**, so he halted the campaign, even though many found that hard to accept."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Stopped on principle, not failure",
+      "body": "A common wrong answer: *the movement failed, so it ended.* It was spreading fast. Gandhi **chose** to stop it because of the violence at Chauri Chaura. Write *on principle* and you will not fall into the trap."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "In 1930 Gandhi wanted a law to break that **every** Indian, rich or poor, felt in daily life. Which do you think he chose?",
+      "options": [
+        "A tax on salt",
+        "A law about buying cars",
+        "A tax on foreign holidays",
+        "A rule about university exams"
+      ],
+      "answer": 0,
+      "reveal": "He chose **salt**. Everyone needs salt every day, and the British taxed it and controlled its sale, so the salt tax hurt the poorest families too.",
+      "explain": "Cars, holidays and university exams touched only a few rich people in 1930. Salt touched everyone, which made it the perfect symbol."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "In 1930 Gandhi launched **Civil Disobedience** by attacking the hated **salt tax**. He walked about 240 miles from Sabarmati to the coastal village of **Dandi** and made salt from seawater, breaking the law in full view of the world."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Walk to Dandi",
+      "instructions": "The march from Sabarmati to Dandi took 24 days in March and April 1930. Drag the slider day by day and watch the distance grow.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Days of marching",
+          "min": 1,
+          "max": 24,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Miles walked",
+            "per": 10
+          },
+          {
+            "label": "Kilometres walked",
+            "per": 16
+          }
+        ],
+        "readout": "Day {x}: about {0} miles, or {1} km, on foot."
+      },
+      "challenge": {
+        "scenario": "Your class is planning a heritage walk along part of the Dandi route and wants to compare its pace with the marchers'. The guidebook gives distances in kilometres.",
+        "target": {
+          "x": 10
+        },
+        "ask": {
+          "prompt": "Find the day when the marchers had walked about 160 km. How many miles was that?",
+          "answer": 100,
+          "unit": "miles",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the days and watch the Kilometres walked bar. Stop when it shows 160 km.",
+          "The marchers covered about 16 km a day, so 160 km took 160 ÷ 16 days. Now read the Miles walked bar."
+        ],
+        "explain": "160 ÷ 16 = 10 days, and 10 days × 10 miles = **100 miles**. So 160 km and 100 miles are the same distance, just as 16 km and 10 miles were one day's walk.",
+        "hi": {
+          "scenario": "आपकी कक्षा दांडी मार्ग के एक हिस्से पर विरासत-पदयात्रा की योजना बना रही है और अपनी चाल की तुलना यात्रियों से करना चाहती है। मार्गदर्शिका में दूरियाँ किलोमीटर में हैं।",
+          "prompt": "वह दिन ढूँढिए जब यात्री लगभग 160 km चल चुके थे। वह कितने मील था?",
+          "unit": "मील",
+          "hints": [
+            "दिन खिसकाइए और Kilometres walked वाली पट्टी देखिए। जब वह 160 km दिखाए, तब रुकिए।",
+            "यात्री रोज़ लगभग 16 km चलते थे, तो 160 km में 160 ÷ 16 दिन लगे। अब Miles walked वाली पट्टी पढ़िए।"
+          ],
+          "explain": "160 ÷ 16 = 10 दिन, और 10 दिन × 10 मील = **100 मील**। यानी 160 km और 100 मील एक ही दूरी है, जैसे एक दिन की चाल 16 km या 10 मील थी।"
+        }
+      },
+      "question": {
+        "prompt": "About 240 miles in 24 days. Roughly how far did the marchers walk each day?",
+        "options": [
+          "About 2 miles",
+          "About 24 miles",
+          "About 10 miles (16 km)",
+          "About 240 miles"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "That would take 120 days. Share 240 miles over 24 days.",
+          "24 is the number of days, not the miles per day.",
+          null,
+          "240 miles is the whole march, not one day."
+        ],
+        "explain": "240 ÷ 24 = **10 miles a day**, about 16 km, every day for more than three weeks. Gandhi was 60 years old."
+      }
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/nationalism-india/salt-march.jpg",
+        "width": 960,
+        "height": 645,
+        "alt": "A black-and-white photograph of Gandhi walking with a long stick, wearing a white dhoti and shawl, in the middle of a group of men in white clothes and white caps, on a road shaded by trees.",
+        "caption": "Gandhi and fellow marchers on the Salt March, 1930.",
+        "credit": {
+          "title": "File:Marche sel.jpg",
+          "author": "Yann",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo: Gandhi walked for weeks, village by village, with crowds and reporters following. Why not just make salt quietly at home?",
+      "options": [
+        "Salt cannot be made at home",
+        "The British had asked him to walk",
+        "He wanted to avoid being noticed",
+        "Breaking the law in full view of the world drew huge attention to the unfair tax"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "At Dandi he made salt from seawater, which anyone near the sea could do.",
+        "The march was a protest against the British, not their idea.",
+        "The opposite: the whole point was to be seen.",
+        null
+      ],
+      "explain": "A long, slow march let news spread ahead of him. When he made salt at Dandi he broke the law **in full view of the world**, and newspapers everywhere reported it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The **Salt March** electrified India and drew global attention. Millions broke colonial laws; the British jailed tens of thousands, including Gandhi himself."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "After the Salt March, the British ignored the protests and arrested nobody.",
+      "answer": false,
+      "why": "The British **jailed tens of thousands** of people, including Gandhi himself.",
+      "explain": "Millions broke colonial laws, and mass arrests followed. The jails filled, but the movement kept going."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put these events of the freedom struggle in order, from earliest to latest.",
+      "items": [
+        "The Rowlatt Act lets the British jail Indians without trial",
+        "Troops fire on the crowd at Jallianwala Bagh",
+        "The Non-Cooperation Movement begins",
+        "Violence at Chauri Chaura; Gandhi calls the movement off",
+        "Gandhi marches to Dandi and makes salt"
+      ],
+      "explain": "Rowlatt Act (early **1919**), Jallianwala Bagh (**April 1919**), Non-Cooperation (**1920**), Chauri Chaura (**1922**), Salt March (**1930**)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "19, 20, 22, 30",
+      "body": "Four numbers carry the story: **19** anger (Rowlatt Act and Jallianwala Bagh), **20** Non-Cooperation begins, **22** it stops at Chauri Chaura, **30** salt at Dandi."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Non-violent protest put the British in an impossible position: crushing peaceful, unarmed people made the empire look brutal and lost it moral authority at home and abroad."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "T_sGTspaF4Y",
+        "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+        "channel": "CrashCourse",
+        "duration": 768,
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "T_sGTspaF4Y",
+          "title": "Decolonization and Nationalism Triumphant: Crash Course World History #40",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how European empires broke up in the 20th century, and how India's freedom movement and Gandhi's non-violent resistance fit into that story."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video and this lesson both describe Gandhi's non-violent resistance. Why did beating or jailing peaceful protesters hurt the British?",
+      "options": [
+        "It cost too much money to buy handcuffs",
+        "It made the empire look brutal, so it lost moral authority at home and abroad",
+        "The protesters fought back and won",
+        "It was against Indian law"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The cost was not the problem. Think about how it looked to the world.",
+        null,
+        "Satyagraha protesters did not fight back: that was the whole point.",
+        "The British made the laws; the problem was how their actions looked."
+      ],
+      "explain": "Whatever the British did, they lost: give in, or be seen **crushing peaceful, unarmed people**. That cost the empire its **moral authority** in Britain and around the world."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Satyagraha** turned the British claim to be a 'civilising' ruler against itself."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Meera says, *\"Non-violence worked because the British had no army in India.\"* What is wrong with her answer?",
+      "options": [
+        "Nothing: the British really had no army",
+        "Non-violence worked only because it was legal",
+        "The British did have an army; non-violence worked by winning the moral argument, not the military one",
+        "Non-violence did not work at all"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "General Dyer's troops at Jallianwala Bagh show the British had soldiers in India.",
+        "Breaking unjust laws, like the salt tax, was the method: it was deliberately illegal.",
+        null,
+        "It drew millions into the struggle and cost Britain its moral authority."
+      ],
+      "explain": "Britain had soldiers, as Jallianwala Bagh showed. Satyagraha won by turning Britain's claim to be a **'civilising' ruler** against itself: a civilised ruler cannot keep beating peaceful people."
+    }
+  ]
+}

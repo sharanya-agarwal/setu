@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Start with food you'd actually order: **el pan** (*bread*), **el queso** (*cheese*), **el pollo** (*chicken*), **la manzana** (*apple*), **la leche** (*milk*) and **el zumo de naranja** (*orange juice*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Diya is at a café in Madrid and wants a glass of milk. Which word does she need?",
+      "options": [
+        "el queso",
+        "el pan",
+        "la leche",
+        "la manzana"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "El queso is *cheese*: it's made from milk, but it isn't a drink.",
+        "El pan is *bread*.",
+        null,
+        "La manzana is *apple*."
+      ],
+      "explain": "Milk is **la leche**. Cheese, **el queso**, is made from it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Learn the el or la too",
+      "body": "**La leche** ends in -e, so its ending can't tell you whether it takes *el* or *la*. Always learn a food word with its little partner: *el pan, el queso, la leche, la manzana*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Arjun wants a cheese sandwich: some bread and some cheese. Which two words does he need?",
+      "options": [
+        "el pollo y la leche",
+        "el pan y el queso",
+        "la manzana y el pan",
+        "el queso y el zumo de naranja"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "El pollo is *chicken* and la leche is *milk*.",
+        null,
+        "La manzana is *apple*, not cheese.",
+        "El queso is right, but el zumo de naranja is *orange juice*, not bread."
+      ],
+      "explain": "Bread is **el pan** and cheese is **el queso**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "In Spain, **la comida** means both *food* in general and *lunch* — the main meal of the day, often eaten around two o'clock. Dinner is **la cena**, and it can start surprisingly late, often at nine or even ten at night."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Your host family in Valencia says: *La comida es a las dos.* (It's at two o'clock.) Which meal are they talking about?",
+      "options": [
+        "Breakfast",
+        "Lunch",
+        "Dinner",
+        "A snack before bed"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Breakfast isn't *la comida*, and two o'clock is too late for it.",
+        null,
+        "Dinner is *la cena*, and it comes much later in the evening.",
+        "Before bed is far later than two o'clock."
+      ],
+      "explain": "In Spain **la comida** means *food* and also *lunch*, the main meal, often eaten around two o'clock. Dinner is **la cena**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/food-ordering/menu-del-dia.jpg",
+        "width": 500,
+        "height": 782,
+        "alt": "A chalkboard in a wooden frame with a handwritten Spanish menu. Under 'Primero' are three starters, under 'Segundos' are four main dishes including Pollo a la brasa, and at the bottom 'Postre y bebida' with the price 10,50.",
+        "caption": "A *menú del día* chalkboard outside a restaurant in Madrid: a first course (*primero*), a main course (*segundo*), then dessert and a drink (*postre y bebida*), all for 10.50 euros.",
+        "credit": {
+          "title": "File:31 Spanish restaurant menu of the day (Menu del dia) in Madrid, Spain - blackboard menu sign.jpg",
+          "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:31_Spanish_restaurant_menu_of_the_day_(Menu_del_dia)_in_Madrid%2C_Spain_-_blackboard_menu_sign.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Kabir only knows the food words from this lesson. Which dish on the board can he be sure has chicken in it?",
+      "options": [
+        "Ensalada mixta",
+        "Calamares a la romana",
+        "Pollo a la brasa",
+        "Dorada a la plancha"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "None of this lesson's food words is in *ensalada mixta*.",
+        "Look for the word you learned for chicken: it isn't in this dish.",
+        null,
+        "This dish doesn't use a food word from the lesson."
+      ],
+      "explain": "**El pollo** means *chicken*, so *pollo a la brasa* is a chicken dish. Spotting the words you know is how you read a real menu."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Me gusta** means *I like*, but it literally says *it pleases me* — and that flips the grammar. The verb agrees with the thing being liked, not with you. One thing: **Me gusta el queso** (*cheese pleases me*). More than one: **Me gustan las manzanas** (*apples please me*)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Gusta or gustan?",
+      "instructions": "Finish *Me ___ …* for each food. One thing takes gusta; more than one takes gustan. Tap each food into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "gusta",
+            "label": "Me gusta… (one thing)"
+          },
+          {
+            "id": "gustan",
+            "label": "Me gustan… (more than one)"
+          }
+        ],
+        "items": [
+          {
+            "text": "el queso",
+            "group": "gusta"
+          },
+          {
+            "text": "la leche",
+            "group": "gusta"
+          },
+          {
+            "text": "el pollo",
+            "group": "gusta"
+          },
+          {
+            "text": "el zumo de naranja",
+            "group": "gusta"
+          },
+          {
+            "text": "las manzanas",
+            "group": "gustan"
+          },
+          {
+            "text": "los tomates",
+            "group": "gustan"
+          },
+          {
+            "text": "las naranjas",
+            "group": "gustan"
+          }
+        ]
+      },
+      "explain": "The verb agrees with the food. One thing (*el queso, la leche*) takes **gusta**; plural things with *los* or *las* (*las manzanas, los tomates*) take **gustan**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ishaan loves apples. Which sentence says so?",
+      "options": [
+        "Me gusta las manzanas.",
+        "Me gustan la manzana.",
+        "Me gustan las manzanas.",
+        "Yo gusto las manzanas."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Las manzanas* is plural, so the verb must be plural too: *gustan*.",
+        "*La manzana* is one apple, so this would need *gusta*. And Ishaan loves apples in general: plural.",
+        null,
+        "The verb agrees with the apples, not with *I*, so the pattern is *me gustan*."
+      ],
+      "explain": "**Me gustan las manzanas**: *apples please me*. The apples are plural, so the verb is **gustan**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Ask: what is pleasing?",
+      "body": "Point at the food, not at yourself. One thing pleases you: **gusta**. Lots of things please you: **gustan**. Think of the extra **n** as standing for *numerous*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "To say you don't like something, put **no** in front: **No me gusta la leche**. And keep the little word *el/la/los/las* after gusta — Spanish loves its articles: *me gusta **el** pan*, never just 'me gusta pan'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ananya doesn't like cheese. Which sentence is correct?",
+      "options": [
+        "Me no gusta el queso.",
+        "No me gusta el queso.",
+        "No me gusta queso.",
+        "No me gustan el queso."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*No* goes right at the front, before *me gusta*.",
+        null,
+        "Keep the article: Spanish says *el queso*, not just *queso*.",
+        "*El queso* is one thing, so the verb stays *gusta*."
+      ],
+      "explain": "**No me gusta el queso**: *no* at the front, *gusta* for one thing, and the article **el** kept."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "*Me gusta pan* is a correct Spanish sentence for *I like bread*.",
+      "answer": false,
+      "why": "Spanish keeps the article after gusta: *Me gusta el pan*.",
+      "explain": "English says *I like bread* with no article, but Spanish needs one: **me gusta el pan**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "No goes first",
+      "body": "English puts *don't* in the middle, so it's tempting to write *me no gusta*. In Spanish the **no** always comes first: **No me gusta…**"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Write the missing verb. *No me ___ las manzanas.* (I don't like apples.)",
+      "accepted": [
+        "gustan"
+      ],
+      "explain": "*Las manzanas* is plural, so the verb is **gustan**: **No me gustan las manzanas**. The **no** at the front doesn't change the agreement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The golden word for ordering is **quisiera** (*I would like*) — softer and more polite than 'I want'. A model exchange in a café:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "You sit down at a café in Seville and the waiter comes over. What does he ask first?",
+      "options": [
+        "— ¿Algo más?",
+        "— ¿Qué desea?",
+        "— La cuenta, por favor."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*¿Algo más?* means *anything else?*: he can only ask that after you've ordered something.",
+        null,
+        "*La cuenta, por favor* asks for the bill. That's what the customer says at the end."
+      ],
+      "reveal": "— *¿Qué desea?* (What would you like?)",
+      "explain": "The waiter opens with **¿Qué desea?**, *what would you like?*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Your turn. Order an orange juice and some bread politely.",
+      "options": [
+        "— ¡Un zumo de naranja y pan!",
+        "— Quisiera un zumo de naranja y un poco de pan, por favor.",
+        "— Me gusta el zumo de naranja."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The waiter would understand, but with no *quisiera* or *por favor* it sounds abrupt.",
+        null,
+        "That says you like orange juice, but it doesn't order anything."
+      ],
+      "reveal": "— **Quisiera un zumo de naranja y un poco de pan, por favor.**",
+      "explain": "**Quisiera** (*I would like*) plus **por favor** turns a list of food into a polite order."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The waiter writes down your order. What does he ask next?",
+      "options": [
+        "— ¿Algo más?",
+        "— ¿Qué desea?",
+        "— No, gracias."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "He already asked *¿qué desea?* and you've ordered.",
+        "*No, gracias* is the customer's reply, not the waiter's question."
+      ],
+      "reveal": "— *¿Algo más?* (Anything else?)",
+      "explain": "**¿Algo más?** means *anything else?*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "You don't want anything else, and later you're ready to pay. What do you say?",
+      "options": [
+        "— Sí, quisiera la leche.",
+        "— ¿Qué desea?",
+        "— No, gracias. La cuenta, por favor."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That orders more food, but you don't want anything else.",
+        "That's the waiter's question, not yours.",
+        null
+      ],
+      "reveal": "— *No, gracias.* **La cuenta, por favor.** (The bill, please.)",
+      "explain": "**No, gracias** turns down more food politely, and **la cuenta, por favor** asks for the bill."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Three phrases — *quisiera*, *por favor*, *la cuenta* — will carry you through almost any café in the Spanish-speaking world."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Meera is having lunch at a café in Mexico City. Put her conversation with the waiter in order.",
+      "items": [
+        "¿Qué desea?",
+        "Quisiera el pollo con pan, por favor.",
+        "¿Algo más?",
+        "No, gracias. La cuenta, por favor."
+      ],
+      "explain": "The waiter asks **¿Qué desea?**, Meera orders with **quisiera … por favor**, he asks **¿Algo más?**, and she finishes with **no, gracias** and **la cuenta, por favor**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Your three-phrase café kit",
+      "body": "Start with **quisiera**, end every request with **por favor**, and leave with **la cuenta, por favor**. Add the food words you know in the middle and you can order almost anything."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Food is social in Spain. **Tapas** are small plates — tortilla, olives, croquetas — ordered for the whole table and shared, so everyone tries a bit of everything. Meal times run late: lunch around 14:00 and dinner often at 21:00 or later."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/food-ordering/tapas-window.jpg",
+        "width": 450,
+        "height": 337,
+        "alt": "A glass counter in a restaurant packed with many small round plates of food on stands: seafood, potatoes, a tart, vegetables and other snacks, each on its own little dish.",
+        "caption": "Tapas in the window of a restaurant in Madrid. Each dish is small, so a table orders several and shares them.",
+        "credit": {
+          "title": "File:Tapas in the window of a Madrid restaurant.jpg",
+          "author": "Ana Ulin from Zurich, Switzerland",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tapas_in_the_window_of_a_Madrid_restaurant.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: lots of small plates of tapas. Rohan's family of five is visiting Madrid. How would they usually eat tapas?",
+      "options": [
+        "Each person orders one big plate just for themselves",
+        "They order several small plates for the table and share them",
+        "Tapas are only eaten after dinner",
+        "Tapas are only for take-away"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Tapas are small plates, not one big meal each.",
+        null,
+        "Tapas aren't a dessert: they are small plates ordered for the table.",
+        "Tapas are social: they are shared at the table."
+      ],
+      "explain": "**Tapas** are small plates ordered for the whole table and shared, so everyone tries a bit of everything."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In Spain, sitting down to dinner at 21:00 (9 p.m.) would be unusually late.",
+      "answer": false,
+      "why": "Meal times in Spain run late: dinner is often at 21:00 or later, and lunch around 14:00.",
+      "explain": "Dinner at **21:00** is completely normal in Spain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Wherever you order, courtesy counts: **por favor** and **gracias** cost nothing and change the whole tone. Evaluate your own café Spanish: could you order lunch politely, say what you like and don't like, and ask for the bill? That's language you can actually use."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Polite or abrupt?",
+      "instructions": "A waiter would understand all of these, but how do they sound? Tap each one into polite or abrupt.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "polite",
+            "label": "Polite"
+          },
+          {
+            "id": "abrupt",
+            "label": "Abrupt"
+          }
+        ],
+        "items": [
+          {
+            "text": "Quisiera un zumo de naranja, por favor.",
+            "group": "polite"
+          },
+          {
+            "text": "La cuenta, por favor.",
+            "group": "polite"
+          },
+          {
+            "text": "No, gracias.",
+            "group": "polite"
+          },
+          {
+            "text": "¡Dame pan!",
+            "group": "abrupt"
+          },
+          {
+            "text": "Zumo. Ahora.",
+            "group": "abrupt"
+          },
+          {
+            "text": "¡La cuenta!",
+            "group": "abrupt"
+          }
+        ]
+      },
+      "explain": "**Quisiera**, **por favor** and **gracias** make the difference. *¡Dame pan!* (*give me bread!*) and a bare *¡La cuenta!* get the message across, but they sound rude to a stranger."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check. At a café in Madrid, you want to order chicken and tell the waiter that you don't like milk. Which is the best thing to say?",
+      "options": [
+        "Quisiera el pollo, por favor. No me gusta la leche.",
+        "Me gusta el pollo. Me gusta la leche.",
+        "¡Dame el pollo! No me gustan la leche.",
+        "Quisiera el pollo, por favor. Me no gusta la leche."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That says you like milk, and it doesn't actually order anything.",
+        "*¡Dame!* is abrupt, and *la leche* is one thing, so it needs *gusta*.",
+        "Polite order, but *no* must come first: *no me gusta*."
+      ],
+      "explain": "**Quisiera el pollo, por favor** orders politely, and **No me gusta la leche** has *no* at the front and *gusta* for one thing."
+    }
+  ]
+}

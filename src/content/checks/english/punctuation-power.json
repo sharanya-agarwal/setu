@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Commas separate items in a list: *We packed sandwiches, apples and a torch.* They follow a fronted (opening) dependent clause or phrase: *After the concert finished, we waited by the stage door.* And they work in pairs to fence off extra, drop-in information: *Mr Osei, our football coach, never misses training.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence uses a pair of commas correctly to fence off extra information?",
+      "options": [
+        "Mrs Iyer our class teacher, loves cricket.",
+        "Mrs Iyer, our class teacher, loves cricket.",
+        "Mrs Iyer, our class teacher loves cricket.",
+        "Mrs, Iyer our class teacher loves cricket."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The fence needs a comma at the start of the extra information too, after *Iyer*.",
+        null,
+        "Only one side of the fence is there. Add a comma after *teacher* as well.",
+        "This comma splits the name. The extra information is *our class teacher*."
+      ],
+      "explain": "*our class teacher* is drop-in extra information, so a **pair** of commas fences it off: *Mrs Iyer, our class teacher, loves cricket.*"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "One comma is missing: *Before the match started we warmed up on the field.* Type the word the comma should come after. ___",
+      "accepted": [
+        "started"
+      ],
+      "explain": "*Before the match started* is a fronted dependent clause, so a comma follows it: *Before the match started, we warmed up on the field.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "If you removed the words between the paired commas, the sentence should still make complete sense — that is how you know the commas are in the right place."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In *Arjun, my cousin from Pune, plays the tabla.* you could remove *my cousin from Pune* and the sentence would still make complete sense.",
+      "answer": true,
+      "why": "Take it out and you get *Arjun plays the tabla.*, which is a complete sentence. So the paired commas are in the right place.",
+      "explain": "Paired commas fence off extra information. If the sentence still works without the fenced words, the commas are correct."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Front gets a comma, back usually doesn't",
+      "body": "When a dependent clause comes **first**, put a comma after it: *When it rains, we stay in.* Move it to the end and you usually need no comma: *We stay in when it rains.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Apostrophes show **contraction** (missing letters): *do not* becomes *don't*, *it is* becomes *it's*. They also show **possession**: *the girl's coat* (one girl), *the girls' coats* (more than one girl). For plurals ending in *s*, the apostrophe sits **after** the *s*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The bags belong to **several** students. Which is correct?",
+      "options": [
+        "the student's bags",
+        "the students bags'",
+        "the students' bags",
+        "the students's bags"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*student's* means one student owns the bags.",
+        "The apostrophe goes on the owners (*students*), not on the things owned (*bags*).",
+        null,
+        "For a plural that already ends in *s*, just add the apostrophe after the *s*."
+      ],
+      "explain": "*Students* is plural and ends in *s*, so the apostrophe goes **after** the *s*: *the students' bags*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The famous trap is *its* versus *it's*. *It's* always means *it is* or *it has*. The possessive is plain *its*, with no apostrophe at all: *The robot lowered its arm.* Apostrophes are **never** used just to make a word plural — *banana's* on a market stall is a classic error."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "its is like his",
+      "body": "*his*, *hers*, *ours* and *its* all show ownership and **none** of them has an apostrophe. Nobody writes *hi's bike*, so don't write *it's tail*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/punctuation-power/early-bird-sign.jpg",
+        "width": 750,
+        "height": 837,
+        "alt": "A dark wooden sign on a red wall with large cream letters reading: The Early BIRD get's the WORM, with an apostrophe wrongly placed in get's.",
+        "caption": "A real sign on a wall. Spot the apostrophe that has no job to do.",
+        "credit": {
+          "title": "File:Grammar error apostrophe.jpg",
+          "author": "Catboy69",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grammar_error_apostrophe.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the sign: *The Early Bird get's the Worm*. What is wrong with *get's*?",
+      "options": [
+        "Nothing; it is correct",
+        "The apostrophe should go after the s: *gets'*",
+        "It should be *get is*",
+        "No letters are missing and nothing is owned, so it should be plain *gets*"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "An apostrophe has only two jobs, contraction and possession. *Get's* does neither.",
+        "Moving the apostrophe doesn't help. *Gets* is a verb, so it needs no apostrophe at all.",
+        "*The early bird get is the worm* makes no sense, so it is not a contraction.",
+        null
+      ],
+      "explain": "Apostrophes show **missing letters** or **possession**. *Gets* is just a verb, so the sign should say *The early bird gets the worm*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Apostrophe check",
+      "instructions": "Check each apostrophe (or missing one). Tap each phrase into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ok",
+            "label": "Correct"
+          },
+          {
+            "id": "wrong",
+            "label": "Wrong"
+          }
+        ],
+        "items": [
+          {
+            "text": "it's raining again",
+            "group": "ok"
+          },
+          {
+            "text": "the dog wagged it's tail",
+            "group": "wrong"
+          },
+          {
+            "text": "fresh mangoes for sale",
+            "group": "ok"
+          },
+          {
+            "text": "fresh mango's for sale",
+            "group": "wrong"
+          },
+          {
+            "text": "the girls' hockey team",
+            "group": "ok"
+          },
+          {
+            "text": "two boy's bicycles",
+            "group": "wrong"
+          },
+          {
+            "text": "don't run in the corridor",
+            "group": "ok"
+          },
+          {
+            "text": "the cat licked its paw",
+            "group": "ok"
+          }
+        ]
+      },
+      "explain": "*it's raining* (it is) and *don't* (do not) are contractions; *the girls' hockey team* and *its paw* show possession correctly. *it's tail* should be *its tail*, *mango's* is a plain plural (*mangoes*), and two boys need *boys'*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A semicolon joins two independent clauses that are closely related in meaning: *The sky darkened; the first drops began to fall.* Both sides must be able to stand alone as sentences. The semicolon whispers to the reader: *these two ideas belong together.*"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "th-zyfvwDdI",
+        "duration": 216,
+        "title": "How to use a semicolon - Emma Bryce",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "th-zyfvwDdI",
+          "title": "How to use a semicolon - Emma Bryce",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "why the semicolon is stronger than a comma but less final than a full stop, and the two rules for using it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, a semicolon should only join clauses that are **related**. Which sentence uses one well?",
+      "options": [
+        "The power cut lasted hours; I like blue pens.",
+        "The power cut lasted hours; our ice cream melted.",
+        "The power cut lasted hours; because the storm hit.",
+        "The power cut; lasted hours."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both sides can stand alone, but the ideas have nothing to do with each other. Use a full stop.",
+        null,
+        "*because the storm hit* is a dependent clause, so it can't sit after a semicolon.",
+        "*The power cut* and *lasted hours* are not complete sentences."
+      ],
+      "explain": "Both sides of a semicolon must stand alone **and** be closely related. The power cut is why the ice cream melted, so they belong together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "A semicolon also teams up with linking adverbs like *however* and *therefore*: *The trail was steep; however, the view was worth it.* Notice the pattern — semicolon before the linking word, comma after it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which version punctuates *therefore* correctly?",
+      "options": [
+        "The road was blocked, therefore, we took the train.",
+        "The road was blocked; therefore we took the train,",
+        "The road was blocked therefore we took the train.",
+        "The road was blocked; therefore, we took the train."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Commas alone can't join two complete sentences. That is a comma splice.",
+        "The semicolon is right, but the comma belongs straight after *therefore*, not at the end.",
+        "With no punctuation, two sentences run together.",
+        null
+      ],
+      "explain": "Linking adverbs like *therefore* and *however* follow the pattern: **semicolon before, comma after**: *The road was blocked; therefore, we took the train.*"
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "*We were tired; but we kept walking.* uses the semicolon correctly.",
+      "answer": false,
+      "why": "A semicolon needs a clause that can stand alone on both sides, and *but we kept walking* leans on the first half. Use a comma with *but* (*We were tired, but we kept walking*) or drop *but* (*We were tired; we kept walking*).",
+      "explain": "A semicolon can **replace** a joining word like *but*, but it doesn't sit in front of one."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The full-stop swap",
+      "body": "Not sure about a semicolon? Swap it for a full stop. If you get two proper sentences, the semicolon is allowed. If either half falls apart, use a comma, a joining word, or rewrite."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Read your work aloud. A short breath usually means a comma; a full stop-sized pause between two complete ideas means a full stop or semicolon."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "For *its* and *it's*, use the swap test: replace the word with *it is*. If the sentence still makes sense (*it is going to rain*), you need the apostrophe. If it sounds wrong (*the dog wagged it is tail*), you need plain *its*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Use the swap test: *The school changed ___ timetable for exam week.*",
+      "options": [
+        "it's",
+        "its",
+        "its'"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Swap in *it is*: *The school changed it is timetable* sounds wrong, so no apostrophe.",
+        null,
+        "*its'* doesn't exist in English."
+      ],
+      "explain": "*The school changed it is timetable* makes no sense, so we need the possessive **its**: the timetable belongs to the school."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Read aloud: *We reached the station the train had already left.* Which is the best fix?",
+      "options": [
+        "We reached the station, the train had already left.",
+        "We reached the station; the train had already left.",
+        "We reached, the station the train had already left."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A comma alone between two complete ideas is a comma splice.",
+        null,
+        "This comma breaks *reached the station* apart and still leaves two sentences run together."
+      ],
+      "explain": "There is a full stop-sized pause between two complete ideas, so it needs a full stop or a **semicolon**: *We reached the station; the train had already left.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Punctuation errors change meaning in real life. A sign reading *Residents refuse to be put in bins* means something very different from *Residents' refuse to be put in bins* — the apostrophe turns angry neighbours into rubbish. Legal contracts have been fought over a single missing comma: in 2018 a dairy company in the USA agreed to pay its delivery drivers 5 million dollars to settle a court case that hinged on one missing comma in a law."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "On the sign *Residents' refuse to be put in bins*, what does *refuse* mean?",
+      "options": [
+        "The residents are refusing to be put into the bins",
+        "The rubbish that belongs to the residents",
+        "The residents have been told to stay away from the bins"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is what the sign means **without** the apostrophe, which is why the apostrophe matters.",
+        null,
+        "Nothing on the sign tells residents to stay away."
+      ],
+      "explain": "The apostrophe in *Residents'* shows possession, so *refuse* is a noun: the residents' **rubbish** goes in the bins. Without it, *refuse* becomes a verb and the sign says the neighbours refuse to be put in the bins."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "When you punctuate carefully, you are not following fussy rules — you are protecting your meaning."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: which sentence is punctuated correctly?",
+      "options": [
+        "After the rain stopped, the children's kites filled the sky; it was a perfect evening.",
+        "After the rain stopped the childrens' kites filled the sky, it was a perfect evening.",
+        "After the rain stopped, the childrens kites filled the sky; and it was a perfect evening.",
+        "After the rain, stopped the children's kites filled the sky it was a perfect evening."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Three problems: no comma after the fronted clause, *childrens'* (children is already plural), and a comma splice at the end.",
+        "*childrens* needs an apostrophe, and a semicolon doesn't sit before *and*.",
+        "The comma splits the fronted clause in half, and two sentences run together at the end."
+      ],
+      "explain": "A comma after the fronted clause *After the rain stopped*; *children's* (children is plural without an *s*, so add *'s*); and a semicolon between two related complete ideas."
+    }
+  ]
+}

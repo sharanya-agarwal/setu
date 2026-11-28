@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Beginners treat form as a box the poem happens to sit in. In fact **form is a way of thinking**. A poem's shape — how it groups lines, where it pauses, where it turns — enacts its logic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem about a family drifting apart begins in neat four-line stanzas, but each stanza gets shorter until the last is a single line. What would a close reader say about this?",
+      "options": [
+        "The shape is just how the poem happened to fit on the page",
+        "The shrinking stanzas enact the family coming apart",
+        "The poet ran out of ideas towards the end",
+        "Stanza length never matters, only the words do"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That treats form as a box the poem sits in. The lesson says form is a way of thinking.",
+        null,
+        "That guesses at the poet's mood. Ask what the shape does in the poem.",
+        "Form enacts a poem's logic, so a change in shape is a choice worth reading."
+      ],
+      "explain": "**Form is a way of thinking.** Stanzas that shrink as a family drifts apart make the shape of the poem act out its meaning."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Build your vocabulary of units:\n- **Stanza**: a grouped set of lines separated by white space (a 'paragraph' of verse). A two-line stanza is a **couplet**, three lines a **tercet**, four a **quatrain**, six a **sestet**, eight an **octave**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem about the three seasons of a Rajasthan village is written in stanzas of exactly three lines each. What is each stanza called?",
+      "options": [
+        "A couplet",
+        "A quatrain",
+        "A tercet",
+        "A sestet"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A couplet has two lines.",
+        "A quatrain has four lines.",
+        null,
+        "A sestet has six lines."
+      ],
+      "explain": "Three lines make a **tercet**. Here the three-line stanza may even mirror the three seasons: shape and subject working together."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Line and line break**: the line is the basic unit of verse; where a poet breaks a line is a deliberate act of emphasis and pacing.\n- **End-stopped vs. enjambed**: an *end-stopped* line closes with punctuation and a natural pause; an **enjambed** line runs its sense over the break with no pause, creating momentum, breathlessness, surprise, or a pun where the eye pauses but the grammar does not."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "End-stopped or enjambed?",
+      "instructions": "Each line below comes from a poem. Does it close with a pause, or does its sense run on into the next line?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "end",
+            "label": "End-stopped: closes with a pause"
+          },
+          {
+            "id": "enj",
+            "label": "Enjambed: the sense runs on"
+          }
+        ],
+        "items": [
+          {
+            "text": "The monsoon came early to Kochi that year.",
+            "group": "end"
+          },
+          {
+            "text": "We waited all night; the train never came.",
+            "group": "end"
+          },
+          {
+            "text": "My grandmother sang, and the kitchen grew warm.",
+            "group": "end"
+          },
+          {
+            "text": "and the river carried all the",
+            "group": "enj"
+          },
+          {
+            "text": "She opened the letter and slowly began to",
+            "group": "enj"
+          },
+          {
+            "text": "Under the neem tree where we used to",
+            "group": "enj"
+          }
+        ]
+      },
+      "explain": "An **end-stopped** line closes with punctuation and a natural pause. An **enjambed** line stops in the middle of its sense ('carried all the…'), so the reader is pulled over the break into the next line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Caesura**: a distinct pause *within* a line, often marked by punctuation — used for weight, hesitation, or a turn of thought."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these lines has a **caesura**?",
+      "options": [
+        "The train pulled out of Chennai at dawn",
+        "I waited. No one came. The platform emptied.",
+        "and all the kites above the rooftops",
+        "Across the fields the evening slowly fell"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This line runs without any pause inside it.",
+        null,
+        "No pause inside this line: it runs straight on.",
+        "A smooth line with no break in the middle."
+      ],
+      "explain": "A caesura is a distinct pause **within** a line, often marked by punctuation. The full stops in 'I waited. No one came.' break the line into heavy, hesitant pieces."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "The most important structural feature to hunt for is the **volta** (Italian for 'turn'): the pivot where a poem changes direction — from problem to solution, question to answer, past to present, praise to grief. Finding the volta is often the fastest route to a thesis, because it reveals the poem's argumentative spine."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem spends ten lines praising how strong a grandfather's hands were at the loom. Line 11 begins: *'But now those hands shake when he lifts his tea.'* What is line 11?",
+      "options": [
+        "The volta",
+        "A couplet",
+        "An end-stopped line, so nothing important",
+        "The poem's title"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A couplet is a pair of lines. Line 11 is where the poem changes direction.",
+        "Whether a line is end-stopped doesn't decide its importance. Look at what changes here.",
+        "A title sits above the poem. This is a line inside it."
+      ],
+      "explain": "The poem pivots from praise to grief at 'But': that turn is the **volta**, and it points straight to a thesis about strength and ageing."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Volta = re-VOLVE",
+      "body": "**Volta** means 'turn', like re*volve*. Words such as **But**, **Yet**, **Now** or **Still** at the start of a line are the poem's handbrake turn. Circle them first: the volta is often hiding right there."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The sonnet is a 14-line argument-machine, and its two traditions think differently — knowing both is expected at ISC, IB DP, and A-Level."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Petrarchan (Italian) sonnet.** Divides 8 + 6. The **octave** rhymes *ABBAABBA* and typically sets up a problem, question, or situation. The **sestet** (rhyming *CDECDE* or *CDCDCD*) responds. The **volta falls at line 9**, the hinge between octave and sestet. The shape *is* the thought: proposition, then turn, then resolution."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A Petrarchan sonnet spends its octave describing a student's fear before the board exam. What would you expect the sestet to do?",
+      "options": [
+        "Repeat the fear in the same words",
+        "Respond to it, perhaps with calm or a resolution",
+        "Stop the poem after line 8",
+        "Change the topic to something unrelated"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The sestet responds to the octave; it doesn't just repeat it.",
+        null,
+        "A sonnet has 14 lines; the octave is only the first 8.",
+        "The sestet answers the octave's problem. It stays in the same argument."
+      ],
+      "explain": "The octave sets up a problem; after the **volta at line 9**, the sestet responds. Proposition, then turn, then resolution."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Shakespearean (English) sonnet.** Divides 4 + 4 + 4 + 2: three **quatrains** rhyming *ABAB CDCD EFEF* and a final **couplet** *GG*. Each quatrain can develop or vary an idea; the volta often arrives late, at the couplet, which snaps the poem shut with an epigram or twist."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-poetry-close-reading-and-unseen-analysis-l2/sonnet-18-1609.jpg",
+        "width": 444,
+        "height": 359,
+        "alt": "A page from a 1609 printed book: the number 18, then fourteen lines of old-style type beginning 'Shall I compare thee to a Summers day?'. The last two lines are indented.",
+        "caption": "Sonnet 18 as it was first printed in 1609. The old spelling uses a long s that looks like an f.",
+        "credit": {
+          "title": "File:Sonnet 18 1609 2.jpg",
+          "author": "William Shakespeare",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonnet_18_1609_2.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the 1609 page. The printer indented the **last two lines**. Which part of a Shakespearean sonnet are they?",
+      "options": [
+        "The octave",
+        "The third quatrain",
+        "The sestet",
+        "The couplet"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The octave is the first 8 lines of a Petrarchan sonnet.",
+        "The quatrains are the three groups of four lines before the end.",
+        "The sestet belongs to the Petrarchan sonnet: its last 6 lines.",
+        null
+      ],
+      "explain": "A Shakespearean sonnet is 4 + 4 + 4 + 2, so its final two lines are the **couplet**, the part that snaps the poem shut."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Sonnet 18 is a Shakespearean sonnet that compares the beloved to a summer's day. Where should we look for its turn?",
+      "options": [
+        "Line 9, as in a Petrarchan sonnet",
+        "The final couplet",
+        "The very first line"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Line 9 is the Petrarchan hinge. In a Shakespearean sonnet the volta often arrives late.",
+        null,
+        "Line 1 sets up the comparison; a turn needs something to turn from."
+      ],
+      "reveal": "Sonnet 18 ('Shall I compare thee to a summer's day?') spends twelve lines comparing the beloved to summer and then turns at the couplet to claim that the poem itself confers immortality: 'So long lives this, and this gives life to thee.'",
+      "explain": "In a Shakespearean sonnet the volta often arrives at the **couplet**. Sonnet 18 builds its comparison for twelve lines, then turns: the poem itself will keep the beloved alive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Analytical move:** don't just label the form — read the argument the form is making. Petrarchan sonnets *balance*; Shakespearean sonnets *accumulate and then click shut*. When a poet chooses one, or breaks its rules, that choice is meaningful."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A modern poet writes a Petrarchan sonnet about leaving her village for Mumbai, but holds the turn back until line 13. What is the strongest comment?",
+      "options": [
+        "She has made a mistake with the form",
+        "The form doesn't matter in a modern poem",
+        "Delaying the expected turn is a choice: perhaps the speaker resists the change until the last moment",
+        "Line 13 is where every sonnet turns"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Breaking a form's rules is meaningful, not just an error. Ask what the delay does.",
+        "The lesson says the opposite: when a poet chooses a form, or breaks its rules, that choice is meaningful.",
+        null,
+        "The Petrarchan volta normally falls at line 9."
+      ],
+      "explain": "Read the argument the form is making. A Petrarchan sonnet **should** turn at line 9, so a delayed turn is a meaningful break: here it might enact reluctance to leave."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Balance or click",
+      "body": "**P**etrarchan: **P**roblem, then **P**ivot at line 9 (8 + 6, a balance). **S**hakespearean: **S**tack three quatrains, then **S**nap shut with the couplet (4 + 4 + 4 + 2)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Two traps. First, **do not stop your voice at every line-end.** Follow the grammar. With enjambment the sentence keeps going; mistaking the line for the sentence makes you miss the effect entirely."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Ask specifically: *why did the poet break the line HERE?* Often the break isolates a word, delays a revelation, or creates a momentary double meaning before the next line resolves it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A poem reads: *'She told me she would never leave / the house without her mother's ring.'* What does the line break after 'leave' do?",
+      "options": [
+        "Nothing: it is just where the line ran out of space",
+        "For a moment we think she will never leave at all, until the next line narrows the meaning",
+        "It shows the sentence has ended",
+        "It turns the line into a couplet"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Line breaks are deliberate acts of emphasis. Ask why the poet broke it here.",
+        null,
+        "The grammar runs on: there's no full stop after 'leave'. That's enjambment.",
+        "A couplet is a two-line stanza. The question is about the break itself."
+      ],
+      "explain": "The break isolates 'never leave', creating a **momentary double meaning** before the next line resolves it. Read on with the grammar to catch it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Breathe at the full stop",
+      "body": "When you read a poem aloud, pause only where the **punctuation** tells you to, not at every line end. Then read it again pausing at every line end. Where the two readings feel different, the poet has hidden an effect."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Second, **free verse is not formless.** Poets who abandon regular meter and rhyme still control rhythm through line length, spacing, repetition (*anaphora*), and syntax."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Never write 'the poem has no structure'. Instead analyse the structure it *does* have: short choppy lines can enact anxiety; long unspooling lines can suggest abundance or exhaustion. The absence of traditional form is itself a choice worth interrogating."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "JwhouCNq-Fc",
+        "duration": 320,
+        "title": "What makes a poem … a poem? - Melissa Kovacs",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "JwhouCNq-Fc",
+          "title": "What makes a poem … a poem? - Melissa Kovacs",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what makes a piece of writing a poem, and how line breaks, sound and shape help a poet build meaning, even without rhyme."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video and this lesson both take poems without regular rhyme or meter seriously. What should you write about a free-verse poem?",
+      "options": [
+        "That it has no structure",
+        "That it isn't really a poem",
+        "Analyse the structure it does have: line length, spacing, repetition and syntax",
+        "Only the story, since there is no form"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Never write 'the poem has no structure': free verse is not formless.",
+        "The poet abandoned regular meter and rhyme, not poetry. Line length and spacing still shape it.",
+        null,
+        "Free verse still controls rhythm through line length, spacing, repetition and syntax."
+      ],
+      "explain": "Free verse is **not formless**. Analyse the structure it does have, because the absence of traditional form is itself a choice worth interrogating."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A free-verse poem about a panic attack uses very short, choppy lines. A close reader could argue that the line lengths enact the speaker's anxiety.",
+      "answer": true,
+      "why": "Short choppy lines can enact anxiety. Line length is one of the ways free verse controls rhythm.",
+      "explain": "Even without rhyme or meter, line length is a choice: short broken lines can feel breathless and anxious; long unspooling lines can suggest abundance or exhaustion."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You might assume a 14-line Italian form from the 1300s would be a museum piece. Instead it keeps being reinvented as a container for pressure. Terrance Hayes wrote seventy 'American Sonnets for My Past and Future Assassin' as a book-length response to political violence; Tyehimba Jess fused sonnets into interlocking grids; rappers structure verses in tightly counted bars that function like quatrains with a punch-line couplet."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The reason is not nostalgia: a fixed form creates *resistance*, and resistance concentrates meaning. When you feel a constraint pushing back, you choose your words more carefully — which is exactly what an exam's time limit does to you, too."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why, according to the lesson, do modern poets and rappers keep using tight forms like the sonnet?",
+      "options": [
+        "Out of nostalgia for the 1300s",
+        "Because exams require it",
+        "A fixed form creates resistance, and resistance concentrates meaning",
+        "Because tight forms are easier to write"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The lesson says plainly that the reason is not nostalgia.",
+        "Hayes and Jess weren't writing for exams. The reason is what a constraint does to the words.",
+        null,
+        "The opposite: a constraint pushes back, which makes the writer choose words more carefully."
+      ],
+      "explain": "A fixed form pushes back, so every word is chosen more carefully. **Resistance concentrates meaning**, just as an exam's time limit sharpens your writing."
+    }
+  ]
+}

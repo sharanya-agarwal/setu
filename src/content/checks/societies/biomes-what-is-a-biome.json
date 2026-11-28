@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **biome** is a very large region of the planet defined by its *climate* and by the communities of plants and animals that have adapted to live there. Tropical rainforest, hot desert, grassland and tundra are all biomes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ishaan is sorting cards for a geography game. Which card names a **biome**?",
+      "options": [
+        "One neem tree in a park",
+        "Grassland",
+        "A rainy Monday in Kolkata",
+        "The fish tank in a classroom"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One tree is a single living thing, not a huge region with its own climate and many communities of plants and animals.",
+        null,
+        "One rainy day is weather. A biome is shaped by the climate a region has year after year.",
+        "A fish tank is tiny and made by people. A biome covers a very large part of the planet."
+      ],
+      "explain": "**Grassland** is a biome: a very large region defined by its climate and by the plants and animals adapted to it, just like tropical rainforest, hot desert and tundra."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The key idea is *scale*. A single pond is a small **habitat**, and the weather outside your window today is just *weather*. A biome is much bigger: think of the vast band of rainforest stretching across the Equator, or the frozen tundra ringing the Arctic."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The pond behind Meera's school has plants, frogs and water, so it is a biome.",
+      "answer": false,
+      "why": "Having living things is not enough: a biome is a very large region with its own climate. A single pond is a small habitat.",
+      "explain": "Think about *scale*. A pond, a garden or one tree is small and local. A biome stretches across a huge part of the planet, like the rainforest band along the Equator."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Could you see it from space?",
+      "body": "Ask yourself: *could an astronaut spot it from space?* A whole desert or a belt of rainforest, yes: that's a biome. A pond, a park or one tree, no: that's a habitat. And if it changes tomorrow, like a storm, it's only weather."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two **abiotic** (non-living) factors do most of the work in deciding which biome forms in a place: **temperature** and **precipitation** (rain and snow)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A scientist visits an unknown place and may take only **two** instruments to work out its biome. Which two should she take?",
+      "options": [
+        "A camera for birds and a net for insects",
+        "A compass and a ruler",
+        "A thermometer and a rain gauge",
+        "A wind sock and a light meter"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Birds and insects are living things. They are a *result* of the biome, not the factors that decide it.",
+        "A compass and ruler tell you direction and size, not what the climate is like.",
+        null,
+        "Wind and light matter a little, but the two factors that do most of the work are temperature and precipitation."
+      ],
+      "explain": "A thermometer measures **temperature** and a rain gauge measures **precipitation**: the two abiotic factors that do most of the work in deciding a biome."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Together they decide which plants can grow, and the plants decide which animals can survive. A warm, wet climate can support tall, dense forests, while a cold or dry climate supports only tough, low-growing plants. This is why geographers say *climate is the architect of a biome*."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put this chain in order, from cause to consequence.",
+      "items": [
+        "The climate is warm and wet all year",
+        "Tall, dense forest is able to grow",
+        "Many kinds of animals find food and shelter"
+      ],
+      "explain": "Climate comes first: it decides which **plants** can grow, and the plants decide which **animals** can survive. That is why climate is called the architect of a biome."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "C, then P, then A",
+      "body": "Remember the chain **C → P → A**: *Climate* decides the *Plants*, and the plants decide the *Animals*. Change the first link and every link after it changes too."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Two places are both about 27°C. One gets over 2000 mm of rain a year; the other gets under 250 mm. Will they be the same biome?",
+      "options": [
+        "Yes, because they are equally hot",
+        "No, because their rainfall is very different",
+        "You can't tell without counting their animals"
+      ],
+      "answer": 1,
+      "reveal": "They are completely different biomes. The wet one is a tropical rainforest; the dry one is a hot desert. Temperature alone is not enough: rainfall matters just as much.",
+      "explain": "Both abiotic factors count. Same heat with very different rainfall gives a completely different biome, as the next cards show."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Compare a *tropical rainforest* and a *hot desert*. The rainforest is warm all year (around 27°C) and soaked by over 2000 mm of rain, so plants grow in thick layers and **biodiversity** is enormous."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/biomes-what-is-a-biome/western-ghats-rainforest.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "Looking down on a thick rainforest canopy in the Western Ghats: tree crowns of many shades of green packed tightly together, with one bright lime-green tree in the middle.",
+        "caption": "Rainforest in the southern Western Ghats, India. Trees of many kinds crowd together so tightly that you cannot see the ground.",
+        "credit": {
+          "title": "File:Rainforest tree in southern western Ghats IMG 1851.jpg",
+          "author": "PJeganathan",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainforest_tree_in_southern_western_Ghats_IMG_1851.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the Western Ghats rainforest. Why can so many different kinds of animals live in a forest like this?",
+      "options": [
+        "It is cold, so animals don't get too hot",
+        "It has very little rain, so animals stay dry",
+        "Warmth and heavy rain let plants grow in thick layers, giving lots of food and shelter",
+        "People bring food for the animals"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A tropical rainforest is warm all year, around 27°C, not cold.",
+        "It is the opposite: a rainforest is soaked by over 2000 mm of rain a year.",
+        null,
+        "Rainforest animals feed themselves. The plants that grow there are what support them."
+      ],
+      "explain": "Warm all year plus over 2000 mm of rain means plants grow in thick layers. More plants give more food and shelter, so **biodiversity**, the variety of living things, is enormous."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The desert may be just as hot but receives under 250 mm of rain a year. Here a cactus survives by storing water in a thick stem and shrinking its leaves into spines to cut water loss. Same heat, very different rainfall — and so a completely different biome."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/biomes-what-is-a-biome/barrel-cactus.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A fat, round barrel cactus covered in long reddish spines, with no leaves, growing between rocks. A bighorn sheep with large curled horns stands behind it.",
+        "caption": "A barrel cactus in a hot desert in North America. It has a thick, swollen stem and spines instead of leaves.",
+        "credit": {
+          "title": "File:Bighorn & barrel cactus (29922502165).jpg",
+          "author": "Marshal Hedin from San Diego",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bighorn_%26_barrel_cactus_(29922502165).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture of the barrel cactus. How do its **spines** help it survive in the desert?",
+      "options": [
+        "They are shrunken leaves, so less water is lost",
+        "They soak up rain from the air",
+        "They store water inside them",
+        "They help the cactus grow taller to reach the sun"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Spines don't collect rain. They are leaves shrunk down small, so the plant loses less water.",
+        "The water is stored in the thick stem, not in the thin spines.",
+        "Spines don't help a cactus grow. Their job is to cut water loss."
+      ],
+      "explain": "A cactus shrinks its leaves into **spines** to cut water loss, and stores water in its **thick stem**. Both help it survive on under 250 mm of rain a year."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Desert means dry, not hot",
+      "body": "A desert is decided by **low rainfall**, not by heat. A rainforest and a desert can be equally hot. So when you see a temperature, always check the rainfall too before you name the biome."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Students often mix these up. A quick way to remember: a **habitat** is the *home* of one species, an *ecosystem* is a community of living things plus their non-living surroundings, and a **biome** is a *huge* region grouping many similar ecosystems under one climate. When a question mentions climate and a whole region, it is talking about a biome."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "A495e31cDdE",
+        "start": 160,
+        "duration": 452,
+        "title": "Ecosystems and biomes | Ecology and natural systems | High school biology | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "A495e31cDdE",
+          "title": "Ecosystems and biomes | Ecology and natural systems | High school biology | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how an ecosystem can be as small as a rock pool or as big as a rainforest, and how land ecosystems are grouped into biomes by their climate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, land ecosystems are grouped into biomes. What are they mainly grouped by?",
+      "options": [
+        "The number of people living there",
+        "Their climate",
+        "Which country they are in",
+        "How old the rocks are"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "People don't decide a biome. Deserts and rainforests exist with or without towns.",
+        null,
+        "Biomes ignore borders: the same rainforest band crosses many countries.",
+        "Rocks matter for soil, but the main thing that groups ecosystems into biomes is climate."
+      ],
+      "explain": "A biome groups many similar ecosystems under **one climate**. That is why a question about climate and a whole region is talking about a biome."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Habitat, ecosystem or biome?",
+      "instructions": "Tap each card into the right group. Ask: is it one species' home, a community plus its surroundings, or a huge climate region?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "habitat",
+            "label": "Habitat"
+          },
+          {
+            "id": "ecosystem",
+            "label": "Ecosystem"
+          },
+          {
+            "id": "biome",
+            "label": "Biome"
+          }
+        ],
+        "items": [
+          {
+            "text": "The hollow in a tree where an owl nests",
+            "group": "habitat"
+          },
+          {
+            "text": "The burrow a rabbit lives in",
+            "group": "habitat"
+          },
+          {
+            "text": "A lake with its fish, weeds, water and mud",
+            "group": "ecosystem"
+          },
+          {
+            "text": "A mangrove swamp with its crabs, trees, mud and salty water",
+            "group": "ecosystem"
+          },
+          {
+            "text": "The hot deserts of the world, grouped by their very dry climate",
+            "group": "biome"
+          },
+          {
+            "text": "The tropical rainforest band stretching across the Equator",
+            "group": "biome"
+          }
+        ]
+      },
+      "explain": "A **habitat** is one species' home (the owl's hollow, the rabbit's burrow). An **ecosystem** is a community of living things plus their non-living surroundings (the lake, the mangrove swamp). A **biome** is a huge region of similar ecosystems under one climate (hot desert, tropical rainforest)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Home, team, zone",
+      "body": "Go from small to big: a **habitat** is a *home* for one species, an **ecosystem** is a *team* of living things plus their surroundings, and a **biome** is a whole climate *zone*. Home, team, zone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Every place on Earth sits inside a biome. Your **latitude** — how far you are from the Equator — strongly influences the temperature you experience, because it controls how much solar energy reaches you."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Kerala is about 10° of latitude from the Equator. Norway is about 60° from it. What does latitude tell us?",
+      "options": [
+        "Norway gets more solar energy, so it is warmer",
+        "Both get the same solar energy because they are both by the sea",
+        "Latitude only affects rainfall, not temperature",
+        "Kerala gets more solar energy, so it is warmer"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "It's the other way round: the further from the Equator, the less solar energy arrives.",
+        "Being by the sea doesn't cancel latitude. How far a place is from the Equator controls how much solar energy reaches it.",
+        "Latitude strongly influences temperature, because it controls how much solar energy arrives.",
+        null
+      ],
+      "explain": "Kerala is much closer to the Equator, so more **solar energy** reaches it and it is warmer. Latitude controls how much of the Sun's energy a place receives."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Next time you look at a world map, notice how biomes form bands running roughly east to west: hot and wet near the Equator, colder towards the poles. Geography is happening right where you stand."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/biomes-what-is-a-biome/world-biomes-map.png",
+        "width": 500,
+        "height": 234,
+        "alt": "A world map coloured by biome. Green tropical forest sits around the Equator in South America, central Africa and South-East Asia; brown desert covers North Africa, Arabia and central Australia; a wide yellow band of boreal forest crosses northern North America, Europe and Asia.",
+        "caption": "The world's major land biomes. Look for the bands running east to west across the continents.",
+        "credit": {
+          "title": "File:Major terrestrial biomes in the world.png",
+          "author": "OpenStax",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Major_terrestrial_biomes_in_the_world.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the map. The yellow **boreal forest** stretches across Canada, northern Europe and Russia. Why does it form a band there?",
+      "options": [
+        "Those places are all at a similar, high latitude, so their climate is similar",
+        "Those countries all planted the same trees",
+        "It is near the Equator, where it is hot and wet",
+        "Forests only grow next to oceans"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Biomes are made by climate, not by people choosing what to plant.",
+        "The boreal forest is far from the Equator, towards the North Pole, where it is colder.",
+        "Much of this forest is far inland. What these places share is their latitude, and so their climate."
+      ],
+      "explain": "Places at a similar **latitude** receive a similar amount of solar energy, so they have similar climates and the same biome. That is why biomes form bands running roughly east to west."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Find the biomes",
+      "instructions": "Put each biome name on its numbered spot on the map. Think about latitude: hot and wet near the Equator, colder towards the poles, dry where little rain falls.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/biomes-what-is-a-biome/world-biomes-map.png",
+          "width": 500,
+          "height": 234,
+          "alt": "The world biome map with three numbered markers: marker 1 in the Amazon region of South America near the Equator, marker 2 in North Africa, and marker 3 in northern Russia.",
+          "caption": "Three places, three biomes.",
+          "credit": {
+            "title": "File:Major terrestrial biomes in the world.png",
+            "author": "OpenStax",
+            "licence": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Major_terrestrial_biomes_in_the_world.png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 31,
+            "y": 53,
+            "label": "Tropical rainforest"
+          },
+          {
+            "x": 50,
+            "y": 37,
+            "label": "Hot desert"
+          },
+          {
+            "x": 74,
+            "y": 15,
+            "label": "Boreal forest"
+          }
+        ]
+      },
+      "explain": "The Amazon (1) sits on the Equator: hot and wet, so **tropical rainforest**. North Africa (2) is the Sahara: very little rain, so **hot desert**. Northern Russia (3) is far from the Equator and cold, so **boreal forest**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a region near the Equator gets lots of solar energy and over 2000 mm of rain a year. Which chain is right?",
+      "options": [
+        "Many animals → dense plants → warm, wet climate",
+        "Warm, wet climate → dense plants → high biodiversity",
+        "Dense plants → warm, wet climate → high biodiversity",
+        "Warm, wet climate → few plants → low biodiversity"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That runs backwards. Animals don't make the climate: the climate comes first.",
+        null,
+        "Plants don't decide the climate. Climate is the architect, so it starts the chain.",
+        "Warmth and heavy rain let plants grow in thick layers, so there are many plants, not few."
+      ],
+      "explain": "Climate first: lots of sun and over 2000 mm of rain give a **warm, wet climate**, which lets **dense plants** grow in layers, which support enormous **biodiversity**. That is a tropical rainforest."
+    }
+  ]
+}

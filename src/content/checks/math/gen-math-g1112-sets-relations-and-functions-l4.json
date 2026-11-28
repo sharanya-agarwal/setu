@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "If f: A → B and g: B → C, the **composite** g∘f: A → C is defined by (g∘f)(x) = g(f(x)) — do f *first*, then g. For this to make sense the output of f must be a legal input of g, so the range of f must sit inside the domain of g."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l4/composite-function.png",
+        "width": 960,
+        "height": 480,
+        "alt": "An arrow diagram with three sets. X = {a, b, c, d} has arrows labelled f into Y = {1, 2, 3, 4}: a and b go to 1, c to 3, d to 4. Y has arrows labelled g into Z = {@, #, !!}: 1 to @, 2 and 3 to #, 4 to !!.",
+        "caption": "Two functions in a row: f takes X into Y, then g takes Y into Z. Following both arrows is the composite g∘f.",
+        "credit": {
+          "title": "File:Compfun.svg",
+          "author": "Tlep",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compfun.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: f sends c to 3, and g sends 3 to #. What is (g∘f)(c)?",
+      "options": [
+        "3",
+        "@",
+        "#",
+        "!!"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "3 is f(c), only halfway. Now apply g to it.",
+        "@ is where a and b end up, through 1. Follow c's arrows instead.",
+        null,
+        "!! is where d ends up, through 4."
+      ],
+      "explain": "Do f first: f(c) = 3. Then g: g(3) = #. So (g∘f)(c) = g(f(c)) = **#**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Order matters: in general g∘f ≠ f∘g. Composition *is* associative, h∘(g∘f) = (h∘g)∘f, and composing with the **identity function** I(x) = x changes nothing: f∘I = I∘f = f."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Read it right to left",
+      "body": "In g∘f the function written next to x acts first: (g∘f)(x) = g(f(x)), so f works on x, then g works on the result. Like getting ready for school: socks first, then shoes. Swap the order and you get a very different result."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "For f(x) = x + 1 and g(x) = x + 5, the composites g∘f and f∘g are different functions.",
+      "answer": false,
+      "why": "(g∘f)(x) = (x + 1) + 5 = x + 6 and (f∘g)(x) = (x + 5) + 1 = x + 6. They are the same here.",
+      "explain": "Composition does not commute *in general*, but particular pairs can still agree. Adding 1 then 5 is the same as adding 5 then 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Let f(x) = 2x + 1 and g(x) = x².\n- (g∘f)(x) = g(2x + 1) = (2x + 1)²; at x = 2 this is 5² = 25."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now find (f∘g)(x) and its value at x = 2. What's the next step?",
+      "options": [
+        "Square 2x + 1 again",
+        "Multiply f(x) by g(x)",
+        "Put x² into f: f(x²) = 2x² + 1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is g∘f again. For f∘g, g acts first, so start with x².",
+        "f∘g is not a product. It means f(g(x)): put g's output into f.",
+        null
+      ],
+      "reveal": "- (f∘g)(x) = f(x²) = 2x² + 1; at x = 2 this is 2(4) + 1 = 9.",
+      "explain": "f∘g means g first: g(x) = x², then f doubles and adds 1, giving 2x² + 1. At x = 2: 2(4) + 1 = 9."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Two different answers from the same pair of functions — a concrete proof that composition does not commute."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "wUNWjd4bMmw",
+        "title": "Introduction to function composition | Functions and their graphs | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 374,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "wUNWjd4bMmw",
+          "title": "Introduction to function composition | Functions and their graphs | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how to evaluate a composite by working from the inside out: find the inner function's output first, then feed it to the outer function."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Work from the inside out, as in the video. f(x) = x − 4 and g(x) = 3x. Find (g∘f)(6).",
+      "options": [
+        "14",
+        "6",
+        "18",
+        "2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "14 is (f∘g)(6) = f(18). For g∘f, f acts first.",
+        null,
+        "18 is g(6) alone. Apply f first, then g.",
+        "2 is f(6), only the inner step. Now apply g to it."
+      ],
+      "explain": "Inside first: f(6) = 6 − 4 = 2. Then g(2) = 3 × 2 = **6**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "f(x) = x − 1 and g(x) = x². Find (f∘g)(3). ___",
+      "accepted": [
+        "8"
+      ],
+      "explain": "g acts first: g(3) = 9. Then f(9) = 9 − 1 = **8**. (The other order gives g(f(3)) = g(2) = 4.)"
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "f(x) = x² on all real numbers. Could one single function undo it, always taking each output back to the input it came from?",
+      "options": [
+        "Yes: the square root undoes it",
+        "No: some outputs came from two different inputs"
+      ],
+      "answer": 1,
+      "reveal": "No. f(3) = 9 and f(−3) = 9, so an 'undo' function given 9 would not know whether to return 3 or −3. And it could never be given −4 at all, since no input makes −4.",
+      "explain": "The square root only gets back the non-negative input. The next cards explain exactly which functions can be undone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A function f: A → B is **invertible** if there is a function f⁻¹: B → A that undoes it: f⁻¹(f(x)) = x and f(f⁻¹(y)) = y."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Key theorem: **f is invertible if and only if f is bijective**. One-one guarantees each output has a *single* source; onto guarantees *every* element of B actually has a source."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which function from R to R is invertible?",
+      "options": [
+        "f(x) = x²",
+        "f(x) = 4x − 1",
+        "f(x) = |x|",
+        "f(x) = 7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "2 and −2 both give 4, so it is not one-one.",
+        null,
+        "|3| = |−3| = 3, so it is not one-one. It also never outputs a negative number.",
+        "A constant sends every input to 7: not one-one, and not onto."
+      ],
+      "explain": "4x − 1 is one-one and onto R (any y comes from x = (y + 1)/4), so it is bijective and therefore **invertible**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "To find an inverse: write y = f(x), solve for x in terms of y, then rename. For example, f(x) = 3x − 6 gives y = 3x − 6 ⟹ x = (y + 6)/3, so f⁻¹(x) = (x + 6)/3."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the steps for finding the inverse of f(x) = 5x + 2 in order.",
+      "items": [
+        "Write y = 5x + 2",
+        "Subtract 2: y − 2 = 5x",
+        "Divide by 5: x = (y − 2)/5",
+        "Rename: f⁻¹(x) = (x − 2)/5"
+      ],
+      "explain": "Write y = f(x), undo each operation in reverse order (subtract, then divide), then rename the letter: f⁻¹(x) = (x − 2)/5."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "f(x) = 4x + 8. Find f⁻¹(28). ___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "f⁻¹(28) is the input that f sends to 28: 4x + 8 = 28 gives 4x = 20, so x = **5**. Check: f(5) = 20 + 8 = 28."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Check by composing",
+      "body": "Test your inverse with one number. Put 1 into f(x) = 5x + 2 to get 7, then put 7 into (x − 2)/5 to get 1 back. If you land where you started, f⁻¹(f(x)) = x is working."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "An inverse function is a perfect 'undo' button. Converting Celsius to Fahrenheit, F = 9C/5 + 32, has inverse C = 5(F − 32)/9 — the same relationship read backwards. Encryption pairs an encoding function with its inverse for decoding; a currency converter runs alongside its reverse; 'miles ↔ kilometres' is invertible because each direction is one-one and onto on its range. The graph shortcut: f⁻¹ is just f reflected in the line y = x, because reflecting swaps the x- and y-coordinate of every point."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l4/celsius-fahrenheit-thermometer.jpg",
+        "width": 960,
+        "height": 1440,
+        "alt": "A wooden wall thermometer with two scales side by side: degrees Celsius on the left from −30 to 50, and degrees Fahrenheit on the right from −20 to 120.",
+        "caption": "A wall thermometer with a Celsius scale and a Fahrenheit scale. One column of liquid is read two ways: each scale is the other one converted.",
+        "credit": {
+          "title": "File:Analog wall thermometer showing temperature in Celsius and Fahrenheit.jpg",
+          "author": "A S M Jobaer",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Analog_wall_thermometer_showing_temperature_in_Celsius_and_Fahrenheit.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: the thermometer reads both scales. Use the inverse C = 5(F − 32)/9 to find the Celsius temperature for 212 °F.",
+      "options": [
+        "212 °C",
+        "180 °C",
+        "100 °C",
+        "118 °C"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The number changes between scales. Put F = 212 into the formula.",
+        "180 is F − 32. Now multiply by 5 and divide by 9.",
+        null,
+        "That takes 32 off and then subtracts more. Use C = 5(F − 32)/9."
+      ],
+      "explain": "C = 5(212 − 32)/9 = 5 × 180/9 = 5 × 20 = **100 °C**, the boiling point of water."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Celsius to Fahrenheit",
+      "instructions": "Drag the Celsius temperature and watch F = 9C/5 + 32 change. Then use it in reverse.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "°C",
+          "min": 0,
+          "max": 50,
+          "step": 5,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "°F",
+            "per": 1.8,
+            "plus": 32
+          }
+        ],
+        "readout": "{x} °C is **{0} °F**."
+      },
+      "challenge": {
+        "scenario": "On a hot May afternoon, the weather app shows 45 °C in Nagpur. A pen-pal abroad only understands Fahrenheit and asks how hot that is.",
+        "target": {
+          "x": 45
+        },
+        "ask": {
+          "prompt": "Use the slider to convert 45 °C. What is it in °F?",
+          "answer": 113,
+          "unit": "°F",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Set the °C slider to the Nagpur temperature and read the °F bar.",
+          "F = 9C/5 + 32: multiply 45 by 9/5, then add 32."
+        ],
+        "explain": "F = 9 × 45 / 5 + 32 = 81 + 32 = **113 °F**.",
+        "hi": {
+          "scenario": "मई की एक गर्म दोपहर में मौसम ऐप नागपुर में 45 °C दिखाता है। विदेश में रहने वाला एक पत्र-मित्र सिर्फ़ फ़ारेनहाइट समझता है और पूछता है कि यह कितनी गर्मी है।",
+          "prompt": "स्लाइडर से 45 °C को बदलिए। यह कितने °F है?",
+          "unit": "°F",
+          "hints": [
+            "°C स्लाइडर को नागपुर के तापमान पर रखिए और °F वाली पट्टी पढ़िए।",
+            "F = 9C/5 + 32: 45 को 9/5 से गुणा कीजिए, फिर 32 जोड़िए।"
+          ],
+          "explain": "F = 9 × 45 / 5 + 32 = 81 + 32 = **113 °F**।"
+        }
+      },
+      "question": {
+        "prompt": "A weather report in Delhi says 77 °F. Which Celsius temperature is that?",
+        "options": [
+          "45 °C",
+          "25 °C",
+          "77 °C",
+          "35 °C"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "45 is 77 − 32, halfway through the inverse. Now multiply by 5 and divide by 9.",
+          null,
+          "77 °C would be far too hot to live in. Convert with C = 5(F − 32)/9.",
+          "Set the slider to 35 °C: that gives 95 °F, not 77 °F."
+        ],
+        "explain": "Use the inverse: C = 5(77 − 32)/9 = 5 × 45/9 = **25 °C**. On the slider, 25 °C gives 77 °F."
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The graph of f⁻¹ is the reflection of the graph of f in the x-axis.",
+      "answer": false,
+      "why": "The mirror line is y = x. Reflecting in y = x swaps the coordinates of every point, turning (a, b) on f into (b, a) on f⁻¹.",
+      "explain": "If f(2) = 7, the point (2, 7) is on f and (7, 2) is on f⁻¹. Swapping x and y is exactly a reflection in the line y = x."
+    }
+  ]
+}

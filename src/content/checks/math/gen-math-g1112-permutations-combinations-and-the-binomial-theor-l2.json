@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A class of 5 students must choose a **captain** and a **vice-captain**. Is \"Asha captain, Ravi vice-captain\" the same outcome as \"Ravi captain, Asha vice-captain\"?",
+      "options": [
+        "Yes: it is the same two people",
+        "No: the jobs are swapped, so it is a different outcome"
+      ],
+      "answer": 1,
+      "reveal": "They are **different** outcomes: Asha leads the team in one and Ravi in the other. When swapping the order gives a new outcome, you are counting **permutations**.",
+      "explain": "Same people, different order, different result. That is exactly what a permutation counts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An arrangement of objects in a definite order is a **permutation**. When we choose and arrange r objects from n *distinct* objects, the number of permutations is\n\n`nPr = n!/(n-r)! = n(n-1)(n-2)...(n-r+1)` (a product of exactly r factors)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "In how many ways can a captain and a vice-captain be chosen from 5 students? That is 5P2 = ___",
+      "accepted": [
+        "20",
+        "twenty"
+      ],
+      "explain": "5P2 has exactly 2 factors, starting at 5: 5 × 4 = **20**. As a formula, 5!/(5−2)! = 120/6 = 20."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "r factors, counting down",
+      "body": "You never need the full factorials. Start at n and write r numbers counting down. 8P3 = 8 × 7 × 6 = 336: three factors because r = 3. One position for each factor, with one fewer object left each time."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "iKy-d5_erhI",
+        "end": 130,
+        "duration": 377,
+        "title": "Introduction to combinations | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "iKy-d5_erhI",
+          "title": "Introduction to combinations | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "six people, A to F, and three numbered chairs: count the choices for chair 1, then chair 2, then chair 3."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, 6 people are seated in 3 different chairs. Which permutation is that, and what is its value?",
+      "options": [
+        "6P3 = 6 × 5 × 4 = 120",
+        "6P3 = 6 × 3 = 18",
+        "3P6 = 3 × 2 × 1 = 6",
+        "6P6 = 720"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "6 × 3 multiplies people by chairs. Each chair is a stage, and each one has one person fewer to choose from: 6, then 5, then 4.",
+        "In nPr, n is how many objects you choose FROM (6 people) and r is how many positions you fill (3 chairs).",
+        "6P6 would seat all six people. Only 3 chairs are filled."
+      ],
+      "explain": "Choose from n = 6 people to fill r = 3 chairs: 6P3 = 6 × 5 × 4 = **120**, three factors for three chairs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Special cases you should recognise instantly:\n- `nPn = n!` (arrange all n objects)\n- `nP1 = n`\n- `nP0 = 1`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The defining feature is that reordering the chosen objects gives a *different* permutation: AB and BA are counted separately."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What is 9P1?",
+      "options": [
+        "1",
+        "9",
+        "9!",
+        "8"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "1 is nP0: arranging nothing. Here one object is placed.",
+        null,
+        "9! is 9P9, all nine placed in order. Only one position is filled here.",
+        "8 would be the choices for a second position. With one position, all 9 objects are possible."
+      ],
+      "explain": "One position, 9 objects to choose from: 9P1 = **9**. In general nP1 = n."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*How many 3-letter arrangements (meaningful or not) can be formed from the letters of HISTORY, using each letter at most once?* The 7 letters are distinct, and we take 3 of them in order:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "3 of the 7 different letters of HISTORY are arranged in order. What's the next step?",
+      "options": [
+        "Work out 7 × 3 = 21",
+        "Work out 7P3 = 7 × 6 × 5",
+        "Work out 7! = 5040"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "7 × 3 multiplies letters by positions. The positions have 7, then 6, then 5 letters to choose from.",
+        null,
+        "7! uses all seven letters. Only 3 positions are filled."
+      ],
+      "reveal": "`7P3 = 7!/(7-3)! = 7 x 6 x 5 = 210`.",
+      "explain": "Three positions, so three factors counting down from 7: 7 × 6 × 5 = **210**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now all 7 letters of HISTORY are used. What's the next step?",
+      "options": [
+        "Work out 7P7 = 7!",
+        "Work out 7P1 = 7",
+        "Double 210, since there are more letters"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "7P1 fills only one position. Here all 7 positions are filled.",
+        "Each extra position multiplies by the letters left (4, 3, 2, 1), it doesn't just double."
+      ],
+      "reveal": "*How many arrangements use all 7 letters?* That is `7P7 = 7! = 5040`.",
+      "explain": "Arranging all n objects is nPn = n!, so 7! = **5040**. That is 210 × 4 × 3 × 2 × 1."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-permutations-combinations-and-the-binomial-theor-l2/letter-tiles.jpg",
+        "width": 500,
+        "height": 357,
+        "alt": "A heap of wooden letter tiles from a word game. Letters such as R, C, M, S, W, J and E can be read on the tiles.",
+        "caption": "Letter tiles: lay a few down in a row and every new order is a new arrangement.",
+        "credit": {
+          "title": "File:Wooden srcabble tiles.jpg",
+          "author": "WOKANDAPIX",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_srcabble_tiles.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. Take 5 different tiles, **R, C, M, S, J**, and lay 2 of them in a row. How many different rows are possible?",
+      "options": [
+        "10",
+        "25",
+        "20",
+        "7"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "10 counts RC and CR as one. In a row, the order matters, so they are two different arrangements.",
+        "25 lets the same tile be used twice, like RR. There is only one R tile.",
+        null,
+        "7 adds 5 + 2. Positions multiply: 5 choices, then 4."
+      ],
+      "explain": "5P2 = 5 × 4 = **20**: 5 tiles could go first, and any of the 4 left could go second."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Repetition allowed.** If each of r positions may be filled by any of n objects, the number of arrangements is `n^r`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A locker code has 3 places, and each place can be any of the letters A, B, C, D or E (letters may repeat). How many codes are possible? ___",
+      "accepted": [
+        "125"
+      ],
+      "explain": "Each of the r = 3 places has n = 5 choices, every time: 5^3 = 5 × 5 × 5 = **125**. Without repetition it would be 5P3 = 60."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Identical (indistinguishable) objects.** The number of distinct arrangements of n objects, where one kind repeats p times, another q times, and so on, is `n!/(p! q! ...)`. Dividing removes the arrangements that only swap identical objects."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "How many distinct arrangements are there of all the letters of **PAPAYA**?",
+      "options": [
+        "720",
+        "60",
+        "360",
+        "120"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "720 = 6! treats the three A's and two P's as different. Swapping two A's doesn't make a new word.",
+        null,
+        "360 = 6!/2! removes only the P repeats. The A appears 3 times too.",
+        "120 = 6!/3! removes only the A repeats. The P appears twice too."
+      ],
+      "explain": "6 letters: A three times, P twice, Y once. 6!/(3! × 2!) = 720/12 = **60**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Circular permutations.** n distinct objects around a circle can be arranged in `(n-1)!` ways, because rotating a whole arrangement does not create a new one. If clockwise and anticlockwise are also treated as the same (for example beads on a necklace), divide again by 2 to get `(n-1)!/2`."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Sit one person down first",
+      "body": "At a round table, seat one person anywhere: every seat is the same until someone is in it. Now everyone else is in a line, counting round from that person, so 5 friends give 4! = 24. A necklace can also be flipped over, so halve it once more."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Five friends sit round a circular table for a birthday lunch. In how many different ways can they be seated? ___",
+      "accepted": [
+        "24"
+      ],
+      "explain": "n = 5 around a circle: (5 − 1)! = 4! = **24**. 5! = 120 would count each seating 5 times, once for every turn of the whole table."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "7 different beads are threaded onto a necklace. How many different necklaces are there?",
+      "options": [
+        "5040",
+        "720",
+        "360",
+        "2520"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "5040 = 7! treats the necklace as a straight line. Turning it round makes no new necklace.",
+        "720 = 6! handles the turning. But a necklace can also be flipped over, so clockwise and anticlockwise match too.",
+        null,
+        "2520 = 7!/2 handles the flip but not the turning: start from (7 − 1)!."
+      ],
+      "explain": "(7 − 1)!/2 = 720/2 = **360**: divide by turns (that gives 6!) and then by the flip (÷ 2)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Choosing the wrong model is the most common exam error. Before writing anything, ask:\n- **Does order matter?** Yes -> permutation.\n- **Are any objects identical?** If yes, divide by the factorial of each repeat count.\n- **Line or circle?** A circle costs you one factor: `(n-1)!` instead of `n!`.\n\nWrite the model in words first, then substitute numbers."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Pick the model",
+      "instructions": "Tap each task into the formula it needs.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "rep",
+            "label": "n^r (repeats allowed)"
+          },
+          {
+            "id": "ident",
+            "label": "n!/(p! q! ...) (identical objects)"
+          },
+          {
+            "id": "circle",
+            "label": "(n-1)! (round a circle)"
+          }
+        ],
+        "items": [
+          {
+            "text": "A 3-letter code where letters may repeat",
+            "group": "rep"
+          },
+          {
+            "text": "Answers to 6 true/false questions",
+            "group": "rep"
+          },
+          {
+            "text": "Arrange all the letters of KOLKATA",
+            "group": "ident"
+          },
+          {
+            "text": "Line up 3 red and 2 white identical flags",
+            "group": "ident"
+          },
+          {
+            "text": "Seat 8 guests round a table",
+            "group": "circle"
+          },
+          {
+            "text": "Place 6 dancers in a ring",
+            "group": "circle"
+          }
+        ]
+      },
+      "explain": "A code that may repeat and 6 true/false answers (2^6) give **n^r**. KOLKATA has two K's and two A's, and identical flags repeat, so **divide by the repeats**. Guests round a table and dancers in a ring sit in a **circle**: (n − 1)!."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: in how many ways can all the letters of **INDIA** be arranged?",
+      "options": [
+        "120",
+        "60",
+        "24",
+        "30"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "120 = 5! counts the two I's as different. Swapping them changes nothing.",
+        null,
+        "24 = 4! is the circle formula. These letters go in a line.",
+        "30 = 5!/(2! × 2!) divides twice, but only the I repeats. N, D and A appear once each."
+      ],
+      "explain": "Order matters, a line, and I appears twice: 5!/2! = 120/2 = **60**."
+    }
+  ]
+}

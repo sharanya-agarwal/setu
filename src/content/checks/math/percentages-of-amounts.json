@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "*Per cent* is Latin for **per hundred**, so 45% simply means 45 out of every 100 — the fraction 45/100, or the decimal 0.45. Percentages, fractions and decimals are three costumes for the same number, and fluent movers switch between them constantly: 50% = 1/2 = 0.5, and 25% = 1/4 = 0.25."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which fraction is the same as **40%**?",
+      "options": [
+        "2/5",
+        "1/4",
+        "4/100",
+        "1/40"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "1/4 is 25%, not 40%. Start from 40/100 and simplify.",
+        "4/100 is 4%. 40% means 40 out of every 100, so start from 40/100.",
+        "1/40 swaps the idea round. 40% means 40 out of 100, which is 40/100."
+      ],
+      "explain": "40% means 40 out of 100, which is 40/100. Divide top and bottom by 20 and you get **2/5**. As a decimal it is 0.4: three costumes, one number."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Two places, not one",
+      "body": "To turn a percentage into a decimal, divide by 100: the digits move **two** places smaller. 45% → 0.45, and 8% → **0.08**, not 0.8. Check by going back: 0.8 is 80%, far too big for 8%."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A bank pays 7% a year. Write 7% as a decimal. ___",
+      "accepted": [
+        "0.07",
+        ".07"
+      ],
+      "explain": "7% is 7 out of 100, and 7 ÷ 100 = **0.07**. Writing 0.7 would mean 70%, ten times too much."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Picture a bar model split into 100 tiny equal slices. Shading 45 of them shows 45%. The bar makes one truth obvious: 100% is always the *whole thing*, so a percentage above 100 means more than one whole, and 200% of something is double it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Place the percentage",
+      "instructions": "In a class survey, 35% of students walk to school. The line runs from 0 to 1 (the whole class). Put the dot where 35% belongs.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 20,
+        "target": 7,
+        "format": "decimal",
+        "labelEvery": 4
+      },
+      "explain": "35% = 35/100 = **0.35**. Each step on this line is 0.05 (5%), so 0.35 is 7 steps from 0. A dot at 0.035 or 3.5 would be the decimal point wandering."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Past 100%",
+      "instructions": "Drag the percentage and watch what it means for ₹200 and for ₹50. Notice what happens at 100% and beyond.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Percentage",
+          "min": 0,
+          "max": 200,
+          "step": 10,
+          "start": 50
+        },
+        "bars": [
+          {
+            "label": "Part of ₹200",
+            "per": 2
+          },
+          {
+            "label": "Part of ₹50",
+            "per": 0.5
+          }
+        ],
+        "readout": "{x}% of ₹200 is ₹{0}, and {x}% of ₹50 is ₹{1}. At 100% you get the whole amount."
+      },
+      "challenge": {
+        "scenario": "A box of crayons used to cost ₹50. At the stationery shop near the school, it now costs ₹90.",
+        "target": {
+          "x": 180
+        },
+        "ask": {
+          "prompt": "Use the slider: ₹90 is what percentage of ₹50?",
+          "answer": 180,
+          "unit": "%",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Percentage slider and watch the Part of ₹50 bar. Stop when it shows ₹90.",
+          "₹50 is 100%. ₹90 is more than one whole ₹50, so the answer is above 100%."
+        ],
+        "explain": "90 ÷ 50 = 1.8, and 1.8 = **180%**. The new price is the whole old price (100%) plus 80% more.",
+        "hi": {
+          "scenario": "क्रेयॉन का एक डिब्बा पहले ₹50 का था। स्कूल के पास वाली स्टेशनरी की दुकान पर अब वह ₹90 का है।",
+          "prompt": "स्लाइडर से बताइए: ₹90, ₹50 का कितना प्रतिशत है?",
+          "unit": "%",
+          "hints": [
+            "Percentage स्लाइडर को खिसकाइए और Part of ₹50 वाली पट्टी देखिए। जब वह ₹90 दिखाए, तब रुकिए।",
+            "₹50 = 100%। ₹90 एक पूरे ₹50 से ज़्यादा है, तो उत्तर 100% से ऊपर होगा।"
+          ],
+          "explain": "90 ÷ 50 = 1.8, और 1.8 = **180%**। नई क़ीमत पूरी पुरानी क़ीमत (100%) और उसके ऊपर 80% है।"
+        }
+      },
+      "question": {
+        "prompt": "Push the slider past 100%. What is **150% of ₹50**?",
+        "options": [
+          "₹7.50",
+          "₹50",
+          "₹75",
+          "₹150"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "₹7.50 is only 15% of ₹50: the decimal point slipped one place.",
+          "₹50 is 100% of ₹50, the whole thing. 150% is more than one whole.",
+          null,
+          "₹150 is three times ₹50, which is 300%. 150% is one whole and a half."
+        ],
+        "explain": "150% is one whole (₹50) plus half of it again (₹25), so 150% of ₹50 = **₹75**. As a decimal, 150% = 1.5, and 1.5 × 50 = 75."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Finding **10%** is effortless — just divide by 10 — and from that one block you can build almost any percentage in your head.\n\nTake 35% of 60."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want 35% of 60 without a calculator. What's the first step?",
+      "options": [
+        "Find the 10% block: 60 ÷ 10",
+        "Divide 60 by 35",
+        "Take 35 away from 60"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "60 ÷ 35 compares 60 with 35. It doesn't find a part of 60.",
+        "60 − 35 = 25 treats 35% as the plain number 35. A percentage is a share of the amount, not a number to subtract."
+      ],
+      "reveal": "First, 10% of 60 is 6.",
+      "explain": "10% is the easiest block: divide by 10. Every other block is built from it."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "10% of 60 is 6. What's the next step?",
+      "options": [
+        "Add 3 to the block: 6 + 3 = 9",
+        "Make 30% from three blocks: 3 × 6",
+        "Multiply the block by 35: 6 × 35"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "30% is three lots of 10%, so multiply the block by 3. Adding 3 gives 9, which is only 15%.",
+        null,
+        "6 × 35 = 210 is 350% of 60, far more than the whole 60. Only 3 blocks of 10% are needed for 30%."
+      ],
+      "reveal": "Then 30% is three blocks: 3 × 6 = 18.",
+      "explain": "30% = 3 × 10%, so it is 3 × 6 = 18. That covers 30% of the 35%."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "30% of 60 is 18. We still need 5% more. What's the next step?",
+      "options": [
+        "5% is five blocks: 5 × 6",
+        "5% is 60 ÷ 5",
+        "5% is half a block: 6 ÷ 2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Five blocks of 10% would be 50%. 5% is smaller than one block.",
+        "60 ÷ 5 = 12 is 20% of 60 (one fifth). 5% is half of 10%.",
+        null
+      ],
+      "reveal": "And 5% is half a block: 6 ÷ 2 = 3.",
+      "explain": "5% is half of 10%, so halve the block: 6 ÷ 2 = 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Stack them: 18 + 3 = **21**. So 35% of 60 is 21, found without touching a calculator."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Other handy blocks: 1% (divide by 100), 50% (halve), 25% (halve twice). Combining blocks like Lego is the fastest mental method there is."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Three blocks build almost anything",
+      "body": "Learn three blocks: **10%** (÷ 10), **5%** (half of 10%) and **1%** (÷ 100). Then 17% = 10% + 5% + 1% + 1%, and 95% = 100% − 5%. Taking a small block away from the whole is often quicker than stacking."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Use blocks to find **45% of ₹120**.",
+      "options": [
+        "₹48",
+        "₹60",
+        "₹5.40",
+        "₹54"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "₹48 is 40% (four blocks of ₹12). You still need the 5%: half a block.",
+        "₹60 is 50%, half of ₹120. 45% is a little less than that.",
+        "₹5.40 used blocks of 1% (₹1.20) instead of 10%. 10% of ₹120 is ₹12.",
+        null
+      ],
+      "explain": "10% of ₹120 is ₹12, so 40% is 4 × 12 = ₹48, and 5% is half a block, ₹6. Stack them: 48 + 6 = **₹54**. Check: 50% would be ₹60, and 45% is just under that."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A school trip costs ₹360, and a scholarship pays 25% of it. Halve twice to find 25%: ₹___",
+      "accepted": [
+        "90"
+      ],
+      "explain": "Half of 360 is 180 (that's 50%), and half again is **90** (that's 25%)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For calculator work there is an even more direct route. Since 45% = 0.45, and *of* means multiply, **45% of 80** is just 0.45 × 80 = 36. The decimal 0.45 is called the **multiplier**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which multiplier finds **6%** of an amount?",
+      "options": [
+        "0.6",
+        "0.06",
+        "6",
+        "1.06"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "0.6 is 60%. Dividing 6 by 100 moves the digits two places, not one.",
+        null,
+        "Multiplying by 6 gives 600% of the amount. Convert the percentage first: 6 ÷ 100.",
+        "1.06 is 106%: the whole amount plus 6%. To find just 6%, use 6 ÷ 100."
+      ],
+      "explain": "6% = 6/100 = **0.06**. So 6% of ₹500 is 0.06 × 500 = ₹30."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "One multiplication, no stages, no stacking — and this idea becomes a superpower in the next lesson, where whole percentage increases and decreases collapse into a single multiplier too. To find any percentage of any amount: convert the percentage to a decimal, then multiply."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "-lUEWEEpmIo",
+        "duration": 127,
+        "title": "Percentage of a whole number | Decimals | Pre-Algebra | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "-lUEWEEpmIo",
+          "title": "Percentage of a whole number | Decimals | Pre-Algebra | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how 30% of 6 is worked out twice: once as the fraction 30/100 times 6, and once with the decimal 0.3 times 6. Do both ways agree?"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, 30% of 6 is worked out two ways. Using the multiplier 0.3, what is **30% of 6**?",
+      "options": [
+        "18",
+        "1.8",
+        "0.18",
+        "2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "18 is 3 × 6. The multiplier is 0.3, not 3, so the answer is ten times smaller.",
+        null,
+        "0.18 is 3% of 6. The decimal point has slipped one place too far.",
+        "2 is 6 ÷ 3, which is a third of 6 (about 33%). 30% is a little less than that."
+      ],
+      "explain": "0.3 × 6 = **1.8**. The fraction way agrees: 30/100 × 6 = 180/100 = 1.8. Estimate check: 10% of 6 is 0.6, so 30% is three of those, 1.8."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Kabir's family spends 12% of ₹2,500 on school books. Use the multiplier 0.12: ₹___",
+      "accepted": [
+        "300"
+      ],
+      "explain": "0.12 × 2,500 = **₹300**. Check with blocks: 10% is ₹250 and 2% is ₹50, so 12% is ₹300."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Before computing, pin down roughly what the answer *should* be. Asked for 48% of 210? That is nearly 50%, or about half, so expect something close to 105. If your calculation returns 10.08 or 1008, a decimal point has clearly wandered."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "This ten-second habit catches the vast majority of percentage errors, because most of them are misplaced decimal points — and an estimate spots those instantly."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Sensible or slipped?",
+      "instructions": "Estimate each one in your head, then sort it: is the answer sensible, or has a decimal point wandered?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ok",
+            "label": "Sensible"
+          },
+          {
+            "id": "slip",
+            "label": "Decimal point wandered"
+          }
+        ],
+        "items": [
+          {
+            "text": "51% of ₹400 = ₹204",
+            "group": "ok"
+          },
+          {
+            "text": "24% of ₹800 = ₹19.20",
+            "group": "slip"
+          },
+          {
+            "text": "9% of ₹500 = ₹45",
+            "group": "ok"
+          },
+          {
+            "text": "52% of 90 kg = 468 kg",
+            "group": "slip"
+          },
+          {
+            "text": "11% of ₹3,000 = ₹330",
+            "group": "ok"
+          },
+          {
+            "text": "76% of 40 litres = 3.04 litres",
+            "group": "slip"
+          }
+        ]
+      },
+      "explain": "24% is about a quarter of ₹800, so expect about ₹200 (it is ₹192), not ₹19.20. 52% of 90 is about half, roughly 45 (it is 46.8), and 468 is more than the whole 90. 76% of 40 is about three quarters, near 30 (it is 30.4), not 3.04. The other three sit right where the estimate says."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Round to a friendly percentage",
+      "body": "For a quick estimate, swap the percentage for a friendly one nearby: 48% → 50% (halve), 26% → 25% (quarter), 9% → 10% (÷ 10), 33% → a third. Also remember: under 100% must give less than the whole amount."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Ananya's calculator says 23% of ₹600 is ₹1,380. A quick estimate shows this must be wrong.",
+      "answer": true,
+      "why": "23% is a little under a quarter, and a quarter of ₹600 is ₹150, so expect about ₹140. ₹1,380 is even more than the whole ₹600: a decimal point has wandered. The real answer is ₹138.",
+      "explain": "Any percentage under 100% must give less than the whole amount. That one check catches answers that are ten times too big."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Your phone reports its battery as a percentage. Sales promise 30% off. Exam results, weather forecasts, screen brightness, loading bars, nutrition labels and football possession stats — all percentages."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/percentages-of-amounts/nutrition-label.png",
+        "width": 500,
+        "height": 960,
+        "alt": "A Nutrition Facts food label. One serving has 230 calories. A column headed % Daily Value lists total fat 8 g at 10%, sodium 7%, total carbohydrate 13%, calcium 20% and iron 45%. The small print says 2,000 calories a day is used for general advice.",
+        "caption": "A real food label: every nutrient is shown as a percentage of what a person needs in a whole day.",
+        "credit": {
+          "title": "File:FDA Nutrition Facts Label 2016.png",
+          "author": "U.S. Food and Drug Administration",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the label: one serving has **230 calories**, and the label's daily guide is **2,000 calories**. Roughly what percentage of the day's calories is one serving?",
+      "options": [
+        "About 2%",
+        "About 23%",
+        "About 12%",
+        "About 50%"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "1% of 2,000 is 20 calories, so 2% is only 40. 230 is much more than that.",
+        "23% of 2,000 would be 460 calories, double the serving. The 230 is not itself a percentage.",
+        null,
+        "50% of 2,000 is 1,000 calories. One serving is far less than half a day's food."
+      ],
+      "explain": "Use blocks: 10% of 2,000 is 200 and 1% is 20. 230 = 200 + 20 + 10, so a serving is about 11-12% of the day's calories, **about 12%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "They dominate because they put everything on the same 0-to-100 scale, making wildly different things instantly comparable. Knowing that 40% of a 20-hour battery is 8 hours, or that 30% off £50 saves £15, turns you from a reader of numbers into someone the numbers cannot mislead."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "A tablet's full charge lasts 15 hours, and it shows 60%. About how long is left? ___ hours",
+      "accepted": [
+        "9",
+        "nine"
+      ],
+      "explain": "10% of 15 hours is 1.5 hours, so 60% is 6 × 1.5 = **9 hours**. Or with the multiplier: 0.6 × 15 = 9."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: which sale saves you more money, **30% off a ₹500 bag** or **20% off a ₹700 bag**?",
+      "options": [
+        "20% off ₹700, because ₹700 is the bigger price",
+        "30% off ₹500, because 30% is the bigger percentage",
+        "30% off ₹500: it saves ₹150, and the other saves ₹140"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A bigger price doesn't settle it on its own. Work out each saving: 20% of ₹700 is ₹140.",
+        "The right bag, but not for that reason: a bigger percentage of a smaller amount can save less. Here you have to work out both savings.",
+        null
+      ],
+      "explain": "30% of ₹500 = 3 × ₹50 = ₹150. 20% of ₹700 = 2 × ₹70 = ₹140. So **30% off ₹500** saves more, but only just. Always turn percentages into amounts before comparing."
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **random experiment** is a process whose outcome cannot be predicted with certainty, even though all possible outcomes are known — tossing a coin, rolling a die, drawing a card. The set of all possible outcomes is the **sample space** `S`, and any subset of `S` is an **event**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Rahul draws one token from a bag of tokens numbered 1 to 8. Which of these is the **event** 'the number is odd'?",
+      "options": [
+        "{1, 3, 5, 7}",
+        "{1, 2, 3, 4, 5, 6, 7, 8}",
+        "4",
+        "{1, 3, 5, 7, 9}"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is every possible outcome: the whole sample space S. An event is just the part of S you are interested in.",
+        "4 is how many odd numbers there are. An event is a set of outcomes, not a count.",
+        "9 is not on any token, so it is not in the sample space. An event only contains outcomes from S."
+      ],
+      "explain": "The sample space is S = {1, 2, …, 8}. The event 'odd' is the subset **{1, 3, 5, 7}**. Every event is a subset of S."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The oldest definition, the *classical* (Laplace) rule, says that when outcomes are **equally likely**,\n`P(E) = (number of favourable outcomes) / (total number of outcomes)`.\nThis works beautifully for fair dice and cards, but it breaks down when outcomes are *not* equally likely (a biased coin) or when the sample space is infinite. We therefore build probability on a small set of rules — **axioms** — that every probability must obey, whatever its source."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l1/two-red-dice.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "Two red dice with white spots lying on a dark grey table, one showing three spots on top and the other showing three spots on its side face.",
+        "caption": "Two ordinary dice. On a fair die, each face 1 to 6 is equally likely, so the classical rule works.",
+        "credit": {
+          "title": "File:Two red dice (2513762373).jpg",
+          "author": "srgpicker from Spain",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_red_dice_(2513762373).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. One of these fair dice is rolled. What is P(a number greater than 4)?",
+      "options": [
+        "1/2",
+        "1/6",
+        "1/3",
+        "2/5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "1/2 would need 3 favourable faces. Only 5 and 6 are greater than 4.",
+        "1/6 counts only one face. Both 5 and 6 are greater than 4.",
+        null,
+        "The total is all 6 faces, not 5. Use favourable over total: 2 out of 6."
+      ],
+      "explain": "The favourable outcomes are 5 and 6, and all 6 faces are equally likely: P = 2/6 = **1/3**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A coin is bent so that it lands heads 70% of the time. By the classical rule, P(heads) = 1/2.",
+      "answer": false,
+      "why": "The classical rule only works when the outcomes are equally likely. For this bent coin heads and tails are not, so 'one favourable out of two' gives the wrong answer: P(heads) = 0.7.",
+      "explain": "This is exactly why probability is built on axioms instead: they work whether or not the outcomes are equally likely."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Kolmogorov's axioms.** A probability function `P` assigns to each event a real number such that:\n- **Axiom 1 (Non-negativity):** `P(A) >= 0` for every event A.\n- **Axiom 2 (Normalisation):** `P(S) = 1` — something in the sample space must happen.\n- **Axiom 3 (Additivity):** if A and B are **mutually exclusive** (`A ∩ B = ∅`), then `P(A ∪ B) = P(A) + P(B)`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Does it obey the axioms?",
+      "instructions": "Each line describes a probability someone has written down. Sort them: does it obey Kolmogorov's three axioms, or break one?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ok",
+            "label": "Obeys the axioms"
+          },
+          {
+            "id": "bad",
+            "label": "Breaks an axiom"
+          }
+        ],
+        "items": [
+          {
+            "text": "P(train is late) = 0.35",
+            "group": "ok"
+          },
+          {
+            "text": "P(team wins) = −0.2",
+            "group": "bad"
+          },
+          {
+            "text": "P(S) = 0.9",
+            "group": "bad"
+          },
+          {
+            "text": "P(no rain today) = 0",
+            "group": "ok"
+          },
+          {
+            "text": "A, B mutually exclusive: P(A) = 0.3, P(B) = 0.4, P(A ∪ B) = 0.7",
+            "group": "ok"
+          },
+          {
+            "text": "A, B mutually exclusive: P(A) = 0.3, P(B) = 0.4, P(A ∪ B) = 0.5",
+            "group": "bad"
+          }
+        ]
+      },
+      "explain": "A probability of −0.2 breaks Axiom 1 (never negative). P(S) = 0.9 breaks Axiom 2: something in S must happen, so P(S) = 1. For mutually exclusive A and B, Axiom 3 forces P(A ∪ B) = 0.3 + 0.4 = 0.7, so 0.5 breaks it. A probability of 0 is allowed."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Never negative, total one, separate parts add",
+      "body": "Say the axioms as a chant: **never negative**, **the total is one**, **separate parts add**. 'Separate' is the key word in Axiom 3: you may only add the probabilities when the events cannot happen together."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l1/kolmogorov-lecture.jpg",
+        "width": 800,
+        "height": 490,
+        "alt": "A black-and-white photo of a man in a suit speaking at a wooden lectern with a microphone, while an audience sits listening in the hall.",
+        "caption": "The Russian mathematician Andrey Kolmogorov giving a lecture. In 1933 he built probability on three axioms.",
+        "credit": {
+          "title": "File:Математик Андрей Колмогоров в аудитории.jpg",
+          "author": "Vsevolod Tarasevich",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9A%D0%BE%D0%BB%D0%BC%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B2_%D0%B2_%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A weather app says: P(rain tomorrow) = 60% and P(no rain tomorrow) = 50%. Which of Kolmogorov's axioms does this break?",
+      "options": [
+        "Axiom 1: non-negativity",
+        "None: both numbers are between 0 and 1",
+        "Axiom 2: normalisation",
+        "Axiom 3 does not apply, so nothing is broken"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Neither number is negative, so Axiom 1 is fine.",
+        "Each number is fine on its own. The problem is what they add up to.",
+        null,
+        "Axiom 3 does apply: 'rain' and 'no rain' can't both happen, so their probabilities add. Look at what they add up to."
+      ],
+      "explain": "'Rain' and 'no rain' are mutually exclusive and together make up the whole sample space. By Axiom 3, P(S) = 0.6 + 0.5 = 1.1, but **Axiom 2** says P(S) must be exactly 1."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "uzkc-qNVoOk",
+        "title": "Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 498,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "uzkc-qNVoOk",
+          "title": "Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the chance of rolling a 1 or a 6, why rolling a 2 and a 3 on one roll has probability 0, and the chance of rolling an even number."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the chance of rolling a 2 **and** a 3 on a single roll of one die is 0. In this lesson's words, the events 'roll a 2' and 'roll a 3' are…",
+      "options": [
+        "independent",
+        "mutually exclusive",
+        "equally likely, so they add to 1",
+        "the whole sample space"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Independent means one doesn't affect the other. Here one happening makes the other impossible.",
+        null,
+        "They are equally likely (1/6 each), but they add to 2/6, not 1.",
+        "Together they are only two of the six faces, not all of S."
+      ],
+      "explain": "A single roll can't show 2 and 3 at once: A ∩ B = ∅, so they are **mutually exclusive**. That is when Axiom 3 lets you add: P(2 or 3) = 1/6 + 1/6 = 1/3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "From just these three, every other rule follows:\n- `P(∅) = 0`\n- `P(A') = 1 − P(A)` (complement rule)\n- `0 <= P(A) <= 1`\n- if `A ⊆ B` then `P(A) <= P(B)` (monotonicity)\n- **General addition rule:** `P(A ∪ B) = P(A) + P(B) − P(A ∩ B)`.\n\nThis axiomatic view is the one examined in CBSE XI, ISC, IB DP and Cambridge A Level: probability is *any* measure obeying these axioms, and 'equally likely' is merely one convenient model."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "The probability that a Mumbai local train is late is 0.35. Using the complement rule, the probability that it is **not** late is ___",
+      "accepted": [
+        "0.65",
+        "65%",
+        "13/20"
+      ],
+      "explain": "P(A') = 1 − P(A) = 1 − 0.35 = **0.65**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "For two events, P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. Use the general addition rule to find P(A ∪ B).",
+      "options": [
+        "0.9",
+        "0.7",
+        "0.2",
+        "1.1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "0.5 + 0.4 counts the overlap twice. Subtract P(A ∩ B) once.",
+        null,
+        "0.2 is only the overlap, the part in both. The union is everything in A or B.",
+        "That adds the overlap instead of subtracting it, and gives a probability above 1, which is impossible."
+      ],
+      "explain": "P(A ∪ B) = 0.5 + 0.4 − 0.2 = **0.7**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "The overlap gets counted twice",
+      "body": "When you add P(A) + P(B), every outcome in both A and B has been counted once in A and again in B. Take it away **once** and the count is right. Only when the events can't overlap is there nothing to take away."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two fair dice (one red, one blue) are rolled.\n\n**Sample space.** Each die shows 1–6 independently, so `|S| = 6 × 6 = 36` equally likely ordered pairs."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Event A = 'sum is 9'. We have 36 equally likely ordered pairs. What's the next step?",
+      "options": [
+        "Divide 9 by 36",
+        "List the ordered pairs that add up to 9 and count them",
+        "Count (3,6) and (4,5) only, because (6,3) is the same as (3,6)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "9 is the sum we want, not the number of ways to get it. Count the favourable pairs first.",
+        null,
+        "The dice are different colours, so red 3 with blue 6 is a different outcome from red 6 with blue 3. Both count."
+      ],
+      "reveal": "**Event A = 'sum is 9'.** Favourable pairs: (3,6), (4,5), (5,4), (6,3) → 4 outcomes.\n`P(A) = 4/36 = 1/9 ≈ 0.111`.",
+      "explain": "Favourable over total: 4 pairs out of 36, so P(A) = 1/9. Counting (3,6) and (6,3) separately is what keeps all 36 outcomes equally likely."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "With the same two dice, P(the sum is 4) = ___ (as a fraction)",
+      "accepted": [
+        "1/12",
+        "3/36"
+      ],
+      "explain": "The pairs are (1,3), (2,2) and (3,1): 3 outcomes out of 36, so P = 3/36 = **1/12**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Event B = 'a doublet' (both dice equal).** Outcomes (1,1)…(6,6) → 6 outcomes, so `P(B) = 6/36 = 1/6`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "P(A) = 1/9 (sum is 9) and P(B) = 1/6 (a doublet). We want P(A ∪ B). What's the next step?",
+      "options": [
+        "Multiply: 1/9 × 1/6",
+        "Subtract: 1/6 − 1/9",
+        "Check that A and B can't happen together, then add them"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Multiplying is for 'and', not 'or'. A ∪ B means A or B.",
+        "Taking one away from the other gives neither 'A or B' nor 'A and B'.",
+        null
+      ],
+      "reveal": "**A and B are mutually exclusive** (a doublet can never sum to 9), so by Axiom 3\n`P(A ∪ B) = 1/9 + 1/6 = 2/18 + 3/18 = 5/18 ≈ 0.278`.",
+      "explain": "A doublet sums to an even number (2, 4, …, 12), never 9, so A ∩ B = ∅ and Axiom 3 lets us add."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Complement.** `P(not a doublet) = 1 − 1/6 = 5/6`. Notice we never listed the 30 non-doublet outcomes — the complement rule saved the work."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Not a 9",
+      "instructions": "Use the complement rule: what is P(the sum is **not** 9) for the two dice? Put the dot on the line where it belongs.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 9,
+        "target": 8,
+        "format": "fraction"
+      },
+      "explain": "P(sum is 9) = 1/9, so P(not 9) = 1 − 1/9 = **8/9**. No need to list the 32 other pairs."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Draw the 6 by 6 grid",
+      "body": "Write 1 to 6 across for the red die and 1 to 6 down for the blue one: 36 cells. Equal sums run along the diagonals that slope up to the right, and the doublets sit on the main diagonal. Counting cells beats listing pairs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "An insurer cannot list 'equally likely' outcomes for whether your house floods, so it uses the axiomatic view directly: it estimates `P` from historical data and demands only that the numbers obey Kolmogorov's rules. Weather forecasts ('70% chance of rain'), reliability ratings for aircraft parts, and the credit-risk models behind your bank's lending all rest on the same three axioms. The power of the axiomatic approach is precisely that it never requires the outcomes to be equally likely — it works for any consistent assignment of probabilities."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "From years of records, an insurer estimates P(a house in a low-lying part of Guwahati floods this year) = 0.04. What must P(it does not flood) be?",
+      "options": [
+        "0.04",
+        "0.96",
+        "1.04",
+        "It can't be found without equally likely outcomes"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the chance it does flood. The two must add up to 1.",
+        null,
+        "Probabilities never go above 1. Subtract from 1 instead of adding.",
+        "The axioms don't need equally likely outcomes: the complement rule works for any probability that obeys them."
+      ],
+      "explain": "Flooding and not flooding are complements, so P(no flood) = 1 − 0.04 = **0.96**. The axioms work with any estimated probability."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- Before using `favourable/total`, ask: *are the outcomes equally likely?* If not, the classical formula is invalid.\n- 'At least one' problems are almost always fastest via the complement: `P(at least one) = 1 − P(none)`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Three fair coins are tossed. What is P(at least one head)?",
+      "options": [
+        "3/8",
+        "1/2",
+        "1/8",
+        "7/8"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "3/8 is the chance of exactly one head. 'At least one' also includes two and three heads.",
+        "1/2 is the chance of a head on one coin. With three coins a head is more likely.",
+        "1/8 is P(no heads), the complement. Subtract it from 1.",
+        null
+      ],
+      "explain": "P(none) = P(TTT) = 1/2 × 1/2 × 1/2 = 1/8, so P(at least one head) = 1 − 1/8 = **7/8**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Probabilities live in `[0, 1]`; a value above 1 or below 0 signals an arithmetic error.\n- Keep answers as exact fractions while working and convert to decimals only at the very end."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Priya works out a probability and gets 1.2. What should she conclude?",
+      "options": [
+        "The event is very likely to happen",
+        "She has made an arithmetic error somewhere",
+        "The event is certain",
+        "The outcomes were not equally likely"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Very likely events have probabilities close to 1, but never above it.",
+        null,
+        "A certain event has probability exactly 1, not 1.2.",
+        "Even when outcomes aren't equally likely, every probability stays between 0 and 1."
+      ],
+      "explain": "Every probability lies in [0, 1]. A value of 1.2 is impossible, so **something went wrong in the working**, often an overlap counted twice."
+    }
+  ]
+}

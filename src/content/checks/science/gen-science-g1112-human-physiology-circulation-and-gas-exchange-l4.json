@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Air travels: nasal cavity → pharynx → larynx → **trachea** → two **bronchi** → many **bronchioles** → **alveoli**."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "On a smoggy morning in Delhi, Kabir breathes in through his nose. Put the places the air passes through in order, ending where gas exchange happens.",
+      "items": [
+        "Nasal cavity",
+        "Pharynx",
+        "Larynx",
+        "Trachea",
+        "Bronchus",
+        "Bronchiole",
+        "Alveolus"
+      ],
+      "explain": "Nasal cavity → pharynx → larynx → **trachea** → **bronchi** → **bronchioles** → **alveoli**. The tubes keep branching and getting narrower until they end in the tiny air sacs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Adaptations of the airways:\n- **Cartilage** forms C-shaped rings in the trachea and plates in the bronchi. It holds the airways **open** against the pressure drop during inspiration, so they do not collapse. Being incomplete rings, they also let the oesophagus behind expand during swallowing."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l4/respiratory-system.png",
+        "width": 500,
+        "height": 533,
+        "alt": "A labelled drawing of the human respiratory system: the nose and pharynx at the top, the larynx and a striped trachea leading down to two branching main bronchi inside the pink left and right lungs, the dome-shaped diaphragm underneath, and a close-up in the top right of grape-like alveolar sacs wrapped in blood capillaries.",
+        "caption": "The airways from nose to alveoli. The trachea and bronchi are drawn with their rings of cartilage; the close-up shows alveoli covered in capillaries.",
+        "credit": {
+          "title": "File:Respiratory system complete en.svg",
+          "author": "LadyofHats, Jmarchn",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_en.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the trachea has rings of cartilage, and the oesophagus (food pipe) runs just behind it. Why are the rings C-shaped instead of full circles?",
+      "options": [
+        "So the trachea can collapse when you breathe in",
+        "So the oesophagus behind can expand when you swallow",
+        "So mucus can drain out through the gap",
+        "So gases can be exchanged through the gap"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The cartilage is there to stop the trachea collapsing, not to let it.",
+        null,
+        "Mucus is swept up to the throat by cilia; it doesn't drain through the rings.",
+        "No gas exchange happens in the trachea; that is the job of the alveoli."
+      ],
+      "explain": "The cartilage holds the trachea **open** against the pressure drop of inspiration. Because the rings are incomplete, the **oesophagus** behind can bulge when you swallow a mouthful of roti."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Ciliated epithelium and goblet cells** line the airways. **Goblet cells** secrete **mucus** that traps dust and microbes; the beating **cilia** sweep this mucus up towards the throat to be swallowed — the *mucociliary escalator*. (Smoking paralyses cilia, causing 'smoker's cough'.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Delhi's winter smog is full of soot. What happens to soot that lands on the lining of Kabir's trachea?",
+      "options": [
+        "Cartilage absorbs it",
+        "It dissolves and diffuses into the blood",
+        "Smooth muscle squeezes it back out of the nose",
+        "Mucus from goblet cells traps it and cilia sweep it up to the throat"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Cartilage is a support; it doesn't trap or absorb anything.",
+        "The airways are lined with mucus to stop particles getting that far.",
+        "Smooth muscle changes the width of bronchioles; it doesn't move mucus.",
+        null
+      ],
+      "explain": "**Goblet cells** make mucus that traps dust and microbes, and **cilia** sweep it up towards the throat to be swallowed: the *mucociliary escalator*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Smooth muscle** in the walls of bronchioles can contract or relax to adjust airflow; it has no cartilage, which is why bronchioles can narrow (as in asthma).\n- **Elastic fibres** allow the airways and alveoli to stretch on inspiration and recoil on expiration."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Who does which job?",
+      "instructions": "Tap each job into the part of the airway wall that does it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "cart",
+            "label": "Cartilage"
+          },
+          {
+            "id": "muc",
+            "label": "Goblet cells and cilia"
+          },
+          {
+            "id": "sm",
+            "label": "Smooth muscle"
+          }
+        ],
+        "items": [
+          {
+            "text": "Holds the trachea open when the pressure inside falls",
+            "group": "cart"
+          },
+          {
+            "text": "Forms C-shaped rings and plates",
+            "group": "cart"
+          },
+          {
+            "text": "Makes a sticky layer that traps dust",
+            "group": "muc"
+          },
+          {
+            "text": "Sweeps the trapped dust up to the throat",
+            "group": "muc"
+          },
+          {
+            "text": "Is paralysed by cigarette smoke",
+            "group": "muc"
+          },
+          {
+            "text": "Narrows the bronchioles in an asthma attack",
+            "group": "sm"
+          },
+          {
+            "text": "Adjusts how much air flows through a bronchiole",
+            "group": "sm"
+          }
+        ]
+      },
+      "explain": "**Cartilage** keeps the big airways open. **Goblet cells** make mucus and **cilia** sweep it away (smoking paralyses them). **Smooth muscle** in the bronchioles, which have no cartilage, can contract and narrow them, as in asthma."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "bHZsvBdUC2I",
+        "title": "Respiratory System, Part 1: Crash Course Anatomy & Physiology #31",
+        "channel": "CrashCourse",
+        "duration": 562,
+        "verified": {
+          "at": "2026-11-25",
+          "method": "oembed",
+          "id": "bHZsvBdUC2I",
+          "title": "Respiratory System, Part 1: Crash Course Anatomy & Physiology #31",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "the path air takes from your nose to your alveoli, how mucus and cilia clean it, and how changing the chest's volume makes air flow."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video follows air down the branching airways. Which airways have smooth muscle but no cartilage, so they can narrow?",
+      "options": [
+        "The trachea",
+        "The main bronchi",
+        "The bronchioles",
+        "The larynx"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The trachea is held open by C-shaped rings of cartilage.",
+        "The bronchi still have plates of cartilage.",
+        null,
+        "The larynx is supported by cartilage too."
+      ],
+      "explain": "**Bronchioles** have smooth muscle but no cartilage, which is why they can narrow, as in asthma."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "When you breathe in, how does the air get into your lungs?",
+      "options": [
+        "Your muscles pump the air in",
+        "Your muscles make your chest bigger, and the air flows in by itself",
+        "Your lungs use energy to suck oxygen in"
+      ],
+      "answer": 1,
+      "reveal": "The muscles only change the **volume** of the chest. That changes the **pressure**, and the air flows in on its own.",
+      "explain": "Air always moves from higher to lower pressure. Breathing works by changing the chest's volume."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Ventilation moves air in and out by changing the **volume**, and therefore the **pressure**, of the thoracic cavity. This follows **Boyle's law**: at constant temperature, pressure is inversely proportional to volume."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You seal the tip of a syringe with your finger and pull the plunger out until the air inside has twice its volume. What happens to the pressure inside?",
+      "options": [
+        "It falls to about half",
+        "It doubles",
+        "It stays the same",
+        "It falls to zero"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That is the wrong way round: more volume means less pressure.",
+        "Boyle's law says pressure and volume change together, in opposite directions.",
+        "The air is still there, just spread out: the pressure drops, but not to zero."
+      ],
+      "explain": "**Boyle's law**: at constant temperature, pressure is inversely proportional to volume. Double the volume, halve the pressure. Your chest does the same thing when you breathe in."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Inspiration (active):**\n- The **external intercostal muscles** contract, pulling the ribcage *up and out*.\n- The **diaphragm** contracts and **flattens**, moving down.\n- Thoracic volume **increases**, so the pressure inside falls **below atmospheric pressure**.\n- Air flows *down the pressure gradient* into the lungs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Expiration (passive at rest):**\n- The external intercostals and diaphragm **relax**; the diaphragm domes upward.\n- **Elastic recoil** of the lungs and thorax reduces the volume.\n- Pressure rises **above atmospheric**, so air flows out."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the events of breathing in (inspiration) in order.",
+      "items": [
+        "The external intercostals and the diaphragm contract",
+        "The ribcage moves up and out and the diaphragm flattens",
+        "The volume of the thorax increases",
+        "The pressure inside falls below atmospheric pressure",
+        "Air flows down the pressure gradient into the lungs"
+      ],
+      "explain": "Muscles contract → the thorax gets bigger → the pressure falls below atmospheric → air flows in. Breathing out at rest is the reverse, driven by **elastic recoil**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "While Priya sits quietly reading, she needs to contract her internal intercostal muscles every time she breathes out.",
+      "answer": false,
+      "why": "At rest, breathing out is **passive**: the diaphragm and external intercostals relax and the stretched lungs **recoil**. The internal intercostals only join in for forced breathing out.",
+      "explain": "Expiration at rest needs no extra muscle contraction; elastic recoil does the work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Forced expiration** (e.g. during exercise) is active: the **internal intercostal muscles** contract, pulling the ribs down and in, and abdominal muscles push the diaphragm up. The external and internal intercostals are **antagonistic** — they produce opposite movements of the ribcage."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Ananya blows out all twelve candles on her birthday cake in one long, hard breath. Which muscles push the air out?",
+      "options": [
+        "Only the external intercostals",
+        "The diaphragm, which contracts and flattens",
+        "None: elastic recoil alone",
+        "The internal intercostals and the abdominal muscles"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The external intercostals pull the ribs up and out: that is for breathing in.",
+        "A contracting, flattening diaphragm makes the chest bigger, which draws air in.",
+        "Recoil is enough for a gentle breath out, not a forceful blow.",
+        null
+      ],
+      "explain": "**Forced expiration** is active: the **internal intercostals** pull the ribs down and in, and the abdominal muscles push the diaphragm up."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "External expands, internal pulls in",
+      "body": "**Ex**ternal intercostals **ex**pand the chest (breathing in). **In**ternal intercostals pull the ribs **in** (forced breathing out). They are an antagonistic pair: one undoes what the other does."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Lung volumes are measured with a **spirometer**:\n- **Tidal volume (TV):** volume moved in one normal breath, ~0.5 dm³.\n- **Inspiratory reserve volume (IRV):** extra air that can be inhaled beyond a normal breath.\n- **Expiratory reserve volume (ERV):** extra air that can be forcibly exhaled.\n- **Vital capacity (VC):** the maximum volume exhaled after a maximum inhalation; VC = TV + IRV + ERV.\n- **Residual volume:** air that always remains, keeping alveoli open (cannot be exhaled)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l4/lung-volumes.png",
+        "width": 960,
+        "height": 653,
+        "alt": "A spirometer trace: a wavy line shows four small normal breaths, then one very deep breath in and a very deep breath out, then normal breaths again. Boxes on the right name the volumes: inspiratory reserve volume at the top, tidal volume, expiratory reserve volume, and residual volume at the bottom, with vital capacity spanning the top three and total lung capacity spanning all four.",
+        "caption": "A spirometer trace with the lung volumes marked. The small waves are normal breaths (tidal volume); the big swing is one maximum breath in and out.",
+        "credit": {
+          "title": "File:Lungvolumes.svg",
+          "author": "LungVolume.jpg: The original uploader was Vihsadas at English Wikipedia. derivative work: rscottweekly",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lungvolumes.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. Even the deepest breath out never takes the line down to zero. Which volume is the gap that is always left?",
+      "options": [
+        "Tidal volume",
+        "Expiratory reserve volume",
+        "Residual volume",
+        "Vital capacity"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Tidal volume is the size of one normal breath: the small waves.",
+        "The expiratory reserve volume is the extra air you CAN force out, so the line does reach below it.",
+        null,
+        "Vital capacity is the biggest volume you can breathe out after a maximum breath in."
+      ],
+      "explain": "The **residual volume** can never be breathed out. It keeps the alveoli open. That's why vital capacity = TV + IRV + ERV, without it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Pulmonary ventilation rate** is the volume of air breathed per minute:\n\n`Ventilation rate = tidal volume × breathing rate`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Worked example — TV = 0.5 dm³, breathing rate = 15 breaths min⁻¹:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Tidal volume = 0.5 dm³ and the breathing rate is 15 breaths per minute. What's the next step?",
+      "options": [
+        "Multiply: 0.5 × 15",
+        "Divide: 15 ÷ 0.5",
+        "Add: 0.5 + 15"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Ventilation rate = tidal volume × breathing rate, so the two are multiplied.",
+        "Adding a volume to a number of breaths gives nothing meaningful."
+      ],
+      "reveal": "- Ventilation rate = 0.5 × 15 = **7.5 dm³ min⁻¹**.",
+      "explain": "Each breath moves 0.5 dm³, and there are 15 breaths a minute: 0.5 × 15 = **7.5 dm³ min⁻¹**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Worked example (vital capacity) — TV = 0.5 dm³, IRV = 3.0 dm³, ERV = 1.1 dm³:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "TV = 0.5 dm³, IRV = 3.0 dm³, ERV = 1.1 dm³. What's the next step to find vital capacity?",
+      "options": [
+        "Multiply TV by IRV, then add ERV",
+        "Add the three volumes: TV + IRV + ERV",
+        "Add the three volumes and the residual volume"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Vital capacity is a total volume, so the volumes are added, not multiplied.",
+        null,
+        "The residual volume can never be breathed out, so it is not part of vital capacity."
+      ],
+      "reveal": "- VC = 0.5 + 3.0 + 1.1 = **4.6 dm³**.",
+      "explain": "VC = TV + IRV + ERV = 0.5 + 3.0 + 1.1 = **4.6 dm³**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Batting in a hot afternoon match, Rohan takes breaths of 1.2 dm³, 30 times a minute. His pulmonary ventilation rate is ___ dm³ min⁻¹.",
+      "accepted": [
+        "36"
+      ],
+      "explain": "Ventilation rate = tidal volume × breathing rate = 1.2 × 30 = **36 dm³ min⁻¹**, nearly five times his resting rate."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Deeper or faster?",
+      "instructions": "Drag the breathing rate and compare the air moved each minute with shallow breaths and with deep breaths.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Breathing rate (breaths per minute)",
+          "min": 10,
+          "max": 40,
+          "step": 1,
+          "start": 15
+        },
+        "bars": [
+          {
+            "label": "Shallow breaths (0.5 dm³)",
+            "per": 0.5
+          },
+          {
+            "label": "Deep breaths (1.5 dm³)",
+            "per": 1.5
+          }
+        ],
+        "unit": "dm³/min",
+        "readout": "At {x} breaths a minute: {0} dm³ with shallow breaths, {1} dm³ with deep breaths."
+      },
+      "challenge": {
+        "scenario": "Just after a 400 m race, an athlete takes deep breaths of 1.5 dm³ each, and a spirometer shows a ventilation rate of 45 dm³ per minute.",
+        "target": {
+          "x": 30
+        },
+        "ask": {
+          "prompt": "Use the slider to reach 45 dm³/min with deep breaths. How many breaths a minute is the athlete taking?",
+          "answer": 30,
+          "unit": "breaths per minute",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Breathing rate slider and watch the Deep breaths bar. Stop when it shows 45 dm³/min.",
+          "Ventilation rate = tidal volume × breathing rate, so divide 45 by 1.5."
+        ],
+        "explain": "Breathing rate = 45 ÷ 1.5 = **30 breaths per minute**. Shallow 0.5 dm³ breaths at that rate would move only 15 dm³ a minute.",
+        "hi": {
+          "scenario": "400 m दौड़ के ठीक बाद एक खिलाड़ी 1.5 dm³ की गहरी साँसें लेता है, और स्पाइरोमीटर 45 dm³ प्रति मिनट की वेंटिलेशन दर दिखाता है।",
+          "prompt": "स्लाइडर से गहरी साँसों के साथ 45 dm³/min तक पहुँचिए। खिलाड़ी एक मिनट में कितनी साँसें ले रहा है?",
+          "unit": "साँसें प्रति मिनट",
+          "hints": [
+            "Breathing rate स्लाइडर को खिसकाइए और Deep breaths वाली पट्टी देखिए। जब वह 45 dm³/min दिखाए, तब रुकिए।",
+            "वेंटिलेशन दर = ज्वारीय आयतन × श्वास दर, तो 45 को 1.5 से भाग दीजिए।"
+          ],
+          "explain": "श्वास दर = 45 ÷ 1.5 = **30 साँसें प्रति मिनट**। उसी दर पर 0.5 dm³ की उथली साँसें हर मिनट सिर्फ़ 15 dm³ हवा ले जातीं।"
+        }
+      },
+      "question": {
+        "prompt": "At 20 breaths a minute, how much MORE air per minute do the deep breaths move than the shallow ones?",
+        "options": [
+          "10 dm³",
+          "20 dm³",
+          "30 dm³",
+          "1 dm³"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "10 dm³ is what the shallow breaths move on their own (0.5 × 20).",
+          null,
+          "30 dm³ is the total for the deep breaths (1.5 × 20). The question asks for the difference.",
+          "1 dm³ is the difference for a single breath; there are 20 breaths a minute."
+        ],
+        "explain": "Deep: 1.5 × 20 = 30 dm³. Shallow: 0.5 × 20 = 10 dm³. Difference = **20 dm³** a minute. Ventilation rate depends on both the size and the number of breaths."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In exams you are often asked to *extract* values from a spirometer trace rather than recall them.\n- **Breathing rate** = count the number of peaks in one minute (or scale up from the time axis).\n- **Tidal volume** = the height (volume) of a single normal breath, peak to trough."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A spirometer trace shows 6 peaks in 20 seconds. What is the breathing rate?",
+      "options": [
+        "6 breaths per minute",
+        "3 breaths per minute",
+        "120 breaths per minute",
+        "18 breaths per minute"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "6 is the count in 20 seconds, not in a whole minute.",
+        "Scale UP to a minute: a minute is three times as long as 20 seconds.",
+        "That multiplies 6 by 20, but the time axis is in seconds, not breaths.",
+        null
+      ],
+      "explain": "A minute is 60 s, three times 20 s, so 6 × 3 = **18 breaths per minute**. Always check the time axis before counting."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- If the closed-circuit spirometer uses **soda lime** to absorb the exhaled CO₂, the baseline of the trace slowly drifts downward. The *gradient* of that downward drift gives the rate of **oxygen uptake** by the person.\n- Always check the axis units: volumes may be in dm³ or cm³, and time in seconds or minutes — convert before using `ventilation rate = TV × breathing rate`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In a closed spirometer with soda lime, the trace slowly drifts downward. Why?",
+      "options": [
+        "The person uses up oxygen, and the CO₂ they breathe out is absorbed, so the gas volume shrinks",
+        "The person is breathing more slowly",
+        "Soda lime gives out oxygen",
+        "The person's tidal volume is getting bigger"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A slower breathing rate spreads the peaks out; it doesn't make the baseline drift.",
+        "Soda lime absorbs carbon dioxide; it doesn't make oxygen.",
+        "Bigger breaths make taller peaks, not a falling baseline."
+      ],
+      "explain": "Oxygen is taken up and the exhaled CO₂ is soaked up by the **soda lime**, so the total volume falls. The gradient of the drift gives the rate of **oxygen uptake**."
+    }
+  ]
+}

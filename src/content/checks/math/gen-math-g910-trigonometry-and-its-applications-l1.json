@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "How tall is a mountain you cannot climb? How wide is a river you cannot cross? How high is a kite on its string? Surveyors, architects, pilots and navigators answer questions like these every day *without* stretching a tape measure across the gap."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l1/gts-index-chart.jpg",
+        "width": 500,
+        "height": 496,
+        "alt": "An old printed map of India covered in long chains of small triangles running north to south and east to west across the whole country, with the title Index Chart of the Great Trigonometrical Survey of India.",
+        "caption": "The Great Trigonometrical Survey mapped India in the 1800s as a web of triangles, measured from hilltop to hilltop.",
+        "credit": {
+          "title": "File:Index chart of the Great Trigonometrical Survey of India.jpg",
+          "author": "Office of the Trigonometrical Survey of India",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Index_chart_of_the_Great_Trigonometrical_Survey_of_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Their secret is **trigonometry** (from the Greek *trigonon*, 'triangle', and *metron*, 'measure'). In a right-angled triangle the three sides are locked together with the angles in fixed proportions. Measure one angle and one side, and every other length is determined. This lesson builds the six ratios that make that possible."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the map: the survey covered India in chains of triangles. The word **trigonometry** comes from two Greek words. What do they mean?",
+      "options": [
+        "Triangle + measure",
+        "Three + angles",
+        "Earth + measure",
+        "Star + measure"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Close, a triangle does have three angles, but *trigonon* is the Greek for the whole triangle, and *metron* means measure.",
+        "Earth + measure is *geometry*. Trigonometry is *trigonon* (triangle) + *metron* (measure).",
+        "Measuring the stars is astronomy. Trigonometry is *trigonon* (triangle) + *metron* (measure)."
+      ],
+      "explain": "*Trigonon* means triangle and *metron* means measure: **trigonometry is triangle measuring**. That is exactly what the surveyors did across India."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l1/theodolite.jpg",
+        "width": 960,
+        "height": 1379,
+        "alt": "A huge old theodolite in a glass museum case: a telescope mounted on a tall metal frame above a wide circular base, standing on a heavy wooden stand.",
+        "caption": "A great theodolite of the Survey of India. Instruments like this measured the angles used to work out the heights of Himalayan peaks.",
+        "credit": {
+          "title": "File:Theodolite 1.jpg",
+          "author": "Brahmavadini",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodolite_1.jpg"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "To find the height of a Himalayan peak with trigonometry, surveyors first had to climb it and measure its height with a tape.",
+      "answer": false,
+      "why": "In a right-angled triangle, one measured angle and one measured side fix every other length. Surveyors measured angles from far away, with instruments like the theodolite, and a distance on the ground.",
+      "explain": "That is the whole point of trigonometry: measure an angle and one side you *can* reach, and work out the side you can't."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Take a right triangle and focus on one acute angle, which we call *theta* (**θ**). The three sides then get names *relative to θ*:\n\n- **Hypotenuse** — the longest side, always opposite the right angle. Its name never changes.\n- **Opposite** — the side facing θ (it does not touch θ).\n- **Adjacent** — the side next to θ that is *not* the hypotenuse."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Name the sides",
+      "instructions": "This time θ is at the TOP corner, and the little square marks the right angle. Put each name on its side.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 260\"><polygon class=\"a1\" points=\"60,220 400,220 400,40\"/><path class=\"line\" d=\"M 380 220 v -20 h 20\"/><path class=\"line\" d=\"M 400 80 A 40 40 0 0 1 364.6 58.7\"/><text x=\"370\" y=\"104\" font-size=\"22\">θ</text></svg>",
+          "alt": "A right-angled triangle. The right angle, marked with a small square, is at the bottom-right corner; the angle θ is at the top-right corner. Marker 1 is on the long sloping side, marker 2 on the bottom side, and marker 3 on the upright right-hand side.",
+          "caption": "A right triangle, looked at from the angle θ at the top."
+        },
+        "hotspots": [
+          {
+            "x": 50,
+            "y": 50,
+            "label": "Hypotenuse"
+          },
+          {
+            "x": 50,
+            "y": 84.6,
+            "label": "Opposite"
+          },
+          {
+            "x": 87,
+            "y": 50,
+            "label": "Adjacent"
+          }
+        ]
+      },
+      "explain": "The **hypotenuse** is the sloping side, across from the right angle. Standing at θ at the top, the bottom side is across the triangle from you, so it is the **opposite**. The upright side touches θ and is not the hypotenuse, so it is the **adjacent**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Warning:* 'opposite' and 'adjacent' are not fixed labels for a triangle — they swap if you switch your attention to the other acute angle. Always decide which angle you are working with **first**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Triangle ABC has its right angle at **B**. Looking from the angle at **C**, which side is the **adjacent**?",
+      "options": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "AB does not touch C at all, so it is the opposite side for angle C.",
+        "AC is across from the right angle at B, so it is the hypotenuse, whichever acute angle you pick.",
+        null
+      ],
+      "explain": "Two sides touch C: AC and BC. AC is the hypotenuse (it faces the right angle at B), so the adjacent is **BC**. AB, which does not touch C, is the opposite."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Hypotenuse first",
+      "body": "Name the hypotenuse first: it is across from the little square. Then stand at θ. Two sides touch θ, and one of them is the hypotenuse, so the **other** one is the adjacent. The side left over, across from θ, is the opposite."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For an acute angle θ in a right triangle, define the three **primary ratios**:\n\n- **sin θ** = opposite / hypotenuse\n- **cos θ** = adjacent / hypotenuse\n- **tan θ** = opposite / adjacent"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A right triangle has opposite = 8, adjacent = 15 and hypotenuse = 17. Write cos θ as a fraction: ___",
+      "accepted": [
+        "15/17"
+      ],
+      "explain": "Cosine is adjacent over hypotenuse: cos θ = **15/17**. (8/17 would be sin θ, and 8/15 would be tan θ.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Each has a **reciprocal ratio**:\n\n- **cosec θ** (cosecant) = 1 / sin θ = hypotenuse / opposite\n- **sec θ** (secant) = 1 / cos θ = hypotenuse / adjacent\n- **cot θ** (cotangent) = 1 / tan θ = adjacent / opposite"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "For an angle θ, sin θ = **7/25**. What is cosec θ?",
+      "options": [
+        "25/7",
+        "24/25",
+        "7/24",
+        "25/24"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "24/25 would be cos θ in a 7-24-25 triangle. Cosec is the reciprocal of sin: flip 7/25 over.",
+        "7/24 would be tan θ in a 7-24-25 triangle. Cosec is the reciprocal of sin: flip 7/25 over.",
+        "25/24 would be sec θ, the reciprocal of cos. Cosec goes with sin."
+      ],
+      "explain": "cosec θ = 1 / sin θ = hypotenuse / opposite, so flip 7/25 to get **25/7**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Where is the hypotenuse?",
+      "instructions": "Sort each ratio by where the hypotenuse sits in its fraction: on the bottom, on top, or not in it at all.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "bottom",
+            "label": "Hypotenuse on the bottom"
+          },
+          {
+            "id": "top",
+            "label": "Hypotenuse on top"
+          },
+          {
+            "id": "none",
+            "label": "No hypotenuse"
+          }
+        ],
+        "items": [
+          {
+            "text": "sin θ",
+            "group": "bottom"
+          },
+          {
+            "text": "cos θ",
+            "group": "bottom"
+          },
+          {
+            "text": "tan θ",
+            "group": "none"
+          },
+          {
+            "text": "cosec θ",
+            "group": "top"
+          },
+          {
+            "text": "sec θ",
+            "group": "top"
+          },
+          {
+            "text": "cot θ",
+            "group": "none"
+          }
+        ]
+      },
+      "explain": "sin and cos are something over the **hypotenuse**; their reciprocals cosec and sec turn that upside down, so the hypotenuse goes on top. tan and cot only use the opposite and adjacent sides. That is also why sin and cos are never bigger than 1: the hypotenuse is the longest side."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Note the pairing: sine ↔ cosecant, cosine ↔ secant, tangent ↔ cotangent. Also `tan θ = sin θ / cos θ`, a relationship we will use constantly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "For an angle θ, sin θ = 7/25 and cos θ = 24/25. Use tan θ = sin θ / cos θ to find tan θ.",
+      "options": [
+        "168/625",
+        "24/7",
+        "7/24",
+        "31/25"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That multiplies the two fractions. tan θ is sin θ **divided by** cos θ.",
+        "24/7 is cos θ / sin θ, which is cot θ. Keep sin on top.",
+        null,
+        "31/25 adds them. tan θ is sin θ **divided by** cos θ."
+      ],
+      "explain": "(7/25) ÷ (24/25) = 7/24, because the 25s cancel. So **tan θ = 7/24**, which is opposite / adjacent, as it should be."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "One 'co' per pair",
+      "body": "Each pair has exactly one 'co': sine ↔ **co**secant, **co**sine ↔ secant, tangent ↔ **co**tangent. So cosec is NOT 1 / cos. If a pair has two 'co's (cos and cosec) or none (sin and sec), it is the wrong pair."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "sec θ = 1 / sin θ",
+      "answer": false,
+      "why": "sec θ = 1 / cos θ = hypotenuse / adjacent. It is cosec θ that equals 1 / sin θ.",
+      "explain": "Use the one-'co' rule: secant has no 'co', so its partner is **co**sine."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Memorise the three primary ratios with **SOH-CAH-TOA**:\n\n- **S**in = **O**pposite / **H**ypotenuse\n- **C**os = **A**djacent / **H**ypotenuse\n- **T**an = **O**pposite / **A**djacent"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "Jsiy4TxgIME",
+        "end": 480,
+        "duration": 557,
+        "title": "Basic trigonometry | Basic trigonometry | Trigonometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "Jsiy4TxgIME",
+          "title": "Basic trigonometry | Basic trigonometry | Trigonometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the opposite, adjacent and hypotenuse are labelled from the angle, and how SOH CAH TOA turns them into sine, cosine and tangent."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, SOH CAH TOA is used to remember the ratios. What does the **CAH** part tell you?",
+      "options": [
+        "cos θ = hypotenuse / adjacent",
+        "cot θ = adjacent / hypotenuse",
+        "cos θ = adjacent / hypotenuse",
+        "cos θ = opposite / hypotenuse"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is upside down: hypotenuse / adjacent is sec θ. The letters read in order: C = A over H.",
+        "The C stands for cos, not cot. cot is adjacent / opposite.",
+        null,
+        "Opposite / hypotenuse is SOH, the sine. CAH has an A for adjacent."
+      ],
+      "explain": "**C**os = **A**djacent / **H**ypotenuse. Read the three letters in order: the first is the ratio, the second goes on top, the third on the bottom."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A deeper point: if you draw two right triangles with the *same* angle θ but different sizes, they are **similar**, so their sides are all in the same proportion. That means sin θ, cos θ and tan θ come out identical. A trigonometric ratio is a property of the **angle alone** — this is exactly what lets us build one universal table of values (next lesson)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Grow the triangle",
+      "instructions": "This right triangle starts with opposite 8 cm and hypotenuse 17 cm. Drag to make it bigger without changing its angles.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Scale factor",
+          "min": 1,
+          "max": 5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Opposite",
+            "per": 8
+          },
+          {
+            "label": "Hypotenuse",
+            "per": 17
+          }
+        ],
+        "unit": "cm",
+        "readout": "Every side is {x} times as long: opposite {0} cm, hypotenuse {1} cm. Divide them and sin θ is still 8/17."
+      },
+      "challenge": {
+        "scenario": "A carpenter builds a playground slide whose side frame is a right triangle with the same angles as this one. The sloping side, the hypotenuse, is 68 cm long.",
+        "target": {
+          "x": 4
+        },
+        "ask": {
+          "prompt": "Use the slider to make the hypotenuse 68 cm. How long is the opposite side?",
+          "answer": 32,
+          "unit": "cm",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Scale factor and watch the Hypotenuse bar. Stop when it shows 68 cm.",
+          "68 ÷ 17 gives the scale factor. Multiply the opposite side, 8 cm, by it."
+        ],
+        "explain": "68 ÷ 17 = 4, so every side is 4 times as long: the opposite side is 4 × 8 = **32 cm**. Check: 32/68 = 8/17, so sin θ has not changed.",
+        "hi": {
+          "scenario": "एक बढ़ई खेल के मैदान की फिसलपट्टी बनाते हैं, जिसका साइड-फ़्रेम इसी त्रिभुज जैसे कोणों वाला समकोण त्रिभुज है। ढलान वाली भुजा, यानी कर्ण, 68 cm लंबा है।",
+          "prompt": "स्लाइडर से कर्ण 68 cm बनाइए। सामने वाली भुजा (opposite) कितनी लंबी है?",
+          "unit": "cm",
+          "hints": [
+            "Scale factor को खिसकाइए और Hypotenuse वाली पट्टी देखिए। जब वह 68 cm दिखाए, तब रुकिए।",
+            "68 ÷ 17 से स्केल फ़ैक्टर मिलता है। सामने वाली भुजा, 8 cm, को उससे गुणा कीजिए।"
+          ],
+          "explain": "68 ÷ 17 = 4, तो हर भुजा 4 गुना है: सामने वाली भुजा 4 × 8 = **32 cm**। जाँच: 32/68 = 8/17, यानी sin θ नहीं बदला।"
+        }
+      },
+      "question": {
+        "prompt": "At scale factor 3 the opposite is 24 cm and the hypotenuse is 51 cm. What is sin θ for this bigger triangle?",
+        "options": [
+          "24/17",
+          "8/17",
+          "3 times the old sin θ",
+          "8/51"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That grows the opposite but not the hypotenuse. Both sides grew 3 times: 24/51.",
+          null,
+          "If sin θ grew with the triangle, there could be no table of values. 24/51 simplifies back to 8/17.",
+          "That keeps the old opposite with the new hypotenuse. Use 24 and 51 together."
+        ],
+        "explain": "sin θ = 24/51, and dividing both by 3 gives **8/17**, the same as before. The triangles are similar, so the ratio belongs to the angle, not to the size."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Right triangles only",
+      "body": "SOH-CAH-TOA only works in a **right-angled** triangle, and only after you have chosen θ. Mark the right angle and θ first, then label: H across from the square, O across from θ, A next to θ."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A right triangle with a 40° angle drawn in a notebook and a right triangle with a 40° angle marked out on a cricket ground have the same tan 40°.",
+      "answer": true,
+      "why": "Same angle means similar triangles, so the sides are in the same proportion. tan 40° depends only on the angle, not on the size.",
+      "explain": "This is why one table of values works for every triangle, from a notebook sketch to a mountain."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: in triangle PQR the right angle is at **Q**, PQ = 9, QR = 12 and PR = 15. Looking from the angle at **R**, what is **cosec R**?",
+      "options": [
+        "3/5",
+        "5/4",
+        "4/3",
+        "5/3"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "3/5 is 9/15, which is sin R. cosec is its reciprocal: flip it.",
+        "5/4 is 15/12, hypotenuse over adjacent, which is sec R.",
+        "4/3 is 12/9, adjacent over opposite, which is cot R.",
+        null
+      ],
+      "explain": "From R, the opposite side is PQ = 9 and the hypotenuse is PR = 15. sin R = 9/15 = 3/5, so cosec R = hypotenuse / opposite = 15/9 = **5/3**."
+    }
+  ]
+}

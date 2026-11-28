@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "To increase £50 by 20% you could find the 20% (£10) and add it on — two steps. The professional shortcut does it in one: after a 20% increase you have 100% + 20% = **120%** of the original, so multiply by **1.20**. Indeed 50 × 1.2 = 60."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A school's ₹400 monthly bus fee rises by 10%. To get the new fee in one step, multiply 400 by ___",
+      "accepted": [
+        "1.1",
+        "1.10"
+      ],
+      "explain": "After a 10% rise you pay 100% + 10% = 110% of the old fee, and 110% = **1.1**. So the new fee is 400 × 1.1 = ₹440."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Decreases work the same way in reverse. A 15% decrease leaves 100% − 15% = 85%, so multiply by **0.85**. The multiplier tells its own story at a glance: bigger than 1 means the amount grew, smaller than 1 means it shrank."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Start from 100%",
+      "body": "Always ask *what percentage do I have now?* Up 20% → 120% → **1.2**. Down 15% → 85% → **0.85**. Down 3% → 97% → **0.97**. The multiplier is never just the change itself: 0.03 would keep only 3%."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Grows or shrinks?",
+      "instructions": "Each card multiplies an amount. Sort them: does the amount grow or shrink?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "grow",
+            "label": "Amount grows"
+          },
+          {
+            "id": "shrink",
+            "label": "Amount shrinks"
+          }
+        ],
+        "items": [
+          {
+            "text": "× 1.3",
+            "group": "grow"
+          },
+          {
+            "text": "× 0.7",
+            "group": "shrink"
+          },
+          {
+            "text": "× 1.05",
+            "group": "grow"
+          },
+          {
+            "text": "× 0.95",
+            "group": "shrink"
+          },
+          {
+            "text": "× 2",
+            "group": "grow"
+          },
+          {
+            "text": "× 0.5",
+            "group": "shrink"
+          },
+          {
+            "text": "× 1.01",
+            "group": "grow"
+          },
+          {
+            "text": "× 0.99",
+            "group": "shrink"
+          }
+        ]
+      },
+      "explain": "Bigger than 1 grows the amount: 1.3 is +30%, 1.05 is +5%, 2 is +100% (double) and 1.01 is +1%. Smaller than 1 shrinks it: 0.7 is −30%, 0.95 is −5%, 0.5 is −50% (half) and 0.99 is −1%."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A ₹1,200 electricity bill drops by 25%. Which multiplier gives the new bill in one step?",
+      "options": [
+        "0.25",
+        "1.25",
+        "0.75",
+        "0.52"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "× 0.25 keeps only 25% of the bill, a 75% drop. A 25% drop leaves 75%.",
+        "1.25 is bigger than 1, so it would make the bill grow by 25%.",
+        null,
+        "0.52 just jumbles the digits. Work it out: 100% − 25% = 75%."
+      ],
+      "explain": "A 25% decrease leaves 100% − 25% = 75%, so multiply by **0.75**: 1,200 × 0.75 = ₹900."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "kjSQSBne0wg",
+        "duration": 122,
+        "title": "Expressing a percent decrease as a percentage of the original | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "kjSQSBne0wg",
+          "title": "Expressing a percent decrease as a percentage of the original | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "a library that lends 28% fewer books this week than last week. Watch how 1 − 0.28 turns the decrease into what is left."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, a library lends **28% fewer** books this week than last week. This week's books are what percentage of last week's?",
+      "options": [
+        "28%",
+        "128%",
+        "82%",
+        "72%"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "28% is the part that went missing. Ask what is left: 100% − 28%.",
+        "128% would mean 28% *more* books. Fewer books needs a multiplier below 1.",
+        "82% swaps the digits. Work it out: 100 − 28.",
+        null
+      ],
+      "explain": "28% fewer leaves 100% − 28% = **72%**, so the multiplier is 1 − 0.28 = 0.72. If 500 books went out last week, this week it was 500 × 0.72 = 360."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Watch a price rise",
+      "instructions": "Drag the percentage increase and watch ₹200 grow. The new amount is always (100 + the increase)% of the old one.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Increase (%)",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "start": 20
+        },
+        "bars": [
+          {
+            "label": "Before",
+            "per": 0,
+            "plus": 200
+          },
+          {
+            "label": "After",
+            "per": 2,
+            "plus": 200
+          }
+        ],
+        "readout": "A {x}% rise takes ₹200 to ₹{1}, which is (100 + {x})% of the original."
+      },
+      "challenge": {
+        "scenario": "Last year a school bag cost ₹200. This year the same bag costs ₹290 at the shop near the school.",
+        "target": {
+          "x": 45
+        },
+        "ask": {
+          "prompt": "Use the slider to take ₹200 to ₹290. What was the percentage increase?",
+          "answer": 45,
+          "unit": "%",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Increase slider and watch the After bar. Stop when it shows ₹290.",
+          "The price went up by ₹90. What percentage of the old ₹200 is that?"
+        ],
+        "explain": "The rise is ₹290 − ₹200 = ₹90, and 90 ÷ 200 × 100 = **45%**. As a multiplier: 200 × 1.45 = 290.",
+        "hi": {
+          "scenario": "पिछले साल एक स्कूल बैग ₹200 का था। इस साल स्कूल के पास वाली दुकान पर वही बैग ₹290 का है।",
+          "prompt": "स्लाइडर से ₹200 को ₹290 तक ले जाइए। कितने प्रतिशत की बढ़ोतरी हुई?",
+          "unit": "%",
+          "hints": [
+            "Increase स्लाइडर को खिसकाइए और After वाली पट्टी देखिए। जब वह ₹290 दिखाए, तब रुकिए।",
+            "क़ीमत ₹90 बढ़ी। यह पुराने ₹200 का कितना प्रतिशत है?"
+          ],
+          "explain": "बढ़ोतरी ₹290 − ₹200 = ₹90 है, और 90 ÷ 200 × 100 = **45%**। गुणक के रूप में: 200 × 1.45 = 290।"
+        }
+      },
+      "question": {
+        "prompt": "Set the increase to 35%. Which single multiplier turns ₹200 into the new amount?",
+        "options": [
+          "1.35",
+          "0.35",
+          "1.035",
+          "3.5"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "× 0.35 finds just the 35% (₹70), not the new total. You keep the whole 100% as well.",
+          "1.035 is a 3.5% rise. 35% as a decimal is 0.35, so the total is 1 + 0.35.",
+          "× 3.5 would make ₹200 into ₹700, a 250% rise."
+        ],
+        "explain": "After a 35% rise you have 135% of the original, and 135% = **1.35**. Check on the slider: 200 × 1.35 = ₹270."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A £50 jacket rises in price by 20%. New price: 50 × 1.20 = **£60**. Check the long way: 20% of 50 is 10, and 50 + 10 = 60. Same answer, half the work.\n\nA £80 pair of trainers is reduced by 15% in a sale."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The £80 trainers are reduced by 15%. What's the next step?",
+      "options": [
+        "Multiplier: 0.15",
+        "Multiplier: 1 + 0.15 = 1.15",
+        "Multiplier: 1 − 0.15 = 0.85"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "0.15 would keep only 15% of the price. After a 15% cut you still pay most of it.",
+        "1.15 is for a 15% increase. A reduction needs a multiplier smaller than 1.",
+        null
+      ],
+      "reveal": "Multiplier: 1 − 0.15 = 0.85.",
+      "explain": "A 15% decrease leaves 85% of the price, so the multiplier is 1 − 0.15 = 0.85."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The multiplier is 0.85. What's the next step?",
+      "options": [
+        "New price: 80 × 0.85",
+        "New price: 80 − 0.85",
+        "New price: 80 × 0.15"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A multiplier multiplies. 80 − 0.85 takes away less than one pound.",
+        "80 × 0.15 = £12 is the amount taken off, not the new price."
+      ],
+      "reveal": "New price: 80 × 0.85 = **£68**.",
+      "explain": "Multiply the original by the multiplier: 80 × 0.85 = £68."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Long way: 10% of 80 is 8, and 5% is 4, so the reduction is £12, leaving 80 − 12 = 68. The multiplier method matters most when changes get stacked — as they will, very soon."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A ₹650 cricket bat is reduced by 20% in a Diwali sale. Use the multiplier 0.8: new price ₹___",
+      "accepted": [
+        "520"
+      ],
+      "explain": "650 × 0.8 = **₹520**. Long way: 10% of 650 is 65, so 20% is 130, and 650 − 130 = 520."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Buy a skateboard for £40, sell it for £50, and the **profit** is £10. But is that a good deal? Percentages give the honest answer: **percentage change = change ÷ original × 100**. Here 10 ÷ 40 × 100 = **25%** profit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Meera buys a second-hand cycle for ₹2,000 and sells it for ₹2,300. What is her percentage profit?",
+      "options": [
+        "About 13%",
+        "15%",
+        "300%",
+        "3%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "About 13% comes from dividing by the selling price, ₹2,300. Divide by what she paid.",
+        null,
+        "₹300 is the profit in rupees, not a percentage. Divide it by the original ₹2,000.",
+        "3% would be a profit of only ₹60. Check: 10% of ₹2,000 is ₹200."
+      ],
+      "explain": "Profit = 2,300 − 2,000 = ₹300. Percentage profit = 300 ÷ 2,000 × 100 = **15%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Sell for less than you paid and the difference is a **loss**, computed the same way. The one non-negotiable rule: divide by the **original** value — what it was *before* the change. Dividing £10 by the selling price of £50 would give 20%, which sounds plausible and is simply wrong."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Change Over Original",
+      "body": "Remember **C.O.O.**: *Change Over Original*. Put the change on top and the original (the cost price) underneath, then × 100. Profit and loss both follow it; only the word changes."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Arjun bought a ₹500 board game and later sold it for ₹400. His loss is 25%.",
+      "answer": false,
+      "why": "The loss is ₹100, and it must be divided by the original ₹500: 100 ÷ 500 × 100 = 20%. The 25% comes from dividing by the selling price, ₹400.",
+      "explain": "Change Over Original: the original is what Arjun paid, ₹500. So his loss is 20%."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In every change problem, pause and ask: *what was the value before anything happened?* That is the original, and it is always the bottom of the fraction."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An auto fare goes up from ₹40 to ₹50. Next month it goes back down from ₹50 to ₹40. Which is true?",
+      "options": [
+        "Both changes are 25%",
+        "The rise is 25% and the fall is 20%",
+        "Both changes are 20%",
+        "The rise is 20% and the fall is 25%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The ₹10 is the same, but the originals differ: ₹40 for the rise, ₹50 for the fall.",
+        null,
+        "20% is right for the fall (10 ÷ 50), but the rise starts from ₹40: 10 ÷ 40.",
+        "That swaps them round. The rise starts at ₹40 (10 ÷ 40 = 25%); the fall starts at ₹50 (10 ÷ 50 = 20%)."
+      ],
+      "explain": "Both changes are ₹10, but each is measured against its own *before*: 10 ÷ 40 = **25%** up, then 10 ÷ 50 = **20%** down. Same rupees, different percentages."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A price going from £25 to £30 is a change of £5 measured against the original £25 — a 20% increase. The same £5 against the new £30 would give 16.7%, a different (and incorrect) number. When an answer to a percentage-change question looks slightly off from what you expected, dividing by the wrong value is the first suspect."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Up then down doesn't cancel",
+      "body": "Up 10% then down 10% does **not** take you back. Multiply: 1.1 × 0.9 = 0.99, so you end 1% below where you started. The fall is a percentage of a bigger number than the rise was."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Sneaker resellers, market traders and online shops live on percentage change. A reseller buying trainers at £80 and selling at £100 makes 20 ÷ 80 × 100 = 25% profit; a rival buying at £90 and selling at £108 makes 18 ÷ 90 × 100 = 20%. Percentage profit reveals who ran the sharper trade, even when the pound amounts differ."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/percentage-change-profit-loss/vegetable-vendor-hyderabad.jpg",
+        "width": 822,
+        "height": 550,
+        "alt": "A vegetable seller in Hyderabad arranging baskets of leafy greens, cucumbers, tomatoes and onions on the street outside an old stone shopfront.",
+        "caption": "A vegetable seller at Mir Alam Mandi, Hyderabad. Traders buy stock at one price and sell it at another, and the difference is their profit.",
+        "credit": {
+          "title": "File:Vegetable vendor at Mir Alam Mandi, Hyderabad.JPG",
+          "author": "LASZLO ILYES",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_vendor_at_Mir_Alam_Mandi%2C_Hyderabad.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo. Suppose this seller buys a crate of tomatoes at the wholesale market for **₹800** and sells all of them for **₹1,000**. What is his percentage profit?",
+      "options": [
+        "20%",
+        "25%",
+        "200%",
+        "2.5%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "20% divides the ₹200 profit by the selling price, ₹1,000. Divide by what he paid.",
+        null,
+        "₹200 is the profit in rupees. As a percentage of ₹800 it is much smaller.",
+        "2.5% would be a profit of only ₹20. Check: 10% of ₹800 is ₹80."
+      ],
+      "explain": "Profit = 1,000 − 800 = ₹200. Percentage profit = 200 ÷ 800 × 100 = **25%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "News headlines use the same tool — *house prices up 3%*, *game downloads fall 12%* — because percentages compare fairly across completely different sizes. Understanding them means understanding most of the numbers in the news."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "A town's population grows from 50,000 to 53,000. What is the percentage increase? ___%",
+      "accepted": [
+        "6"
+      ],
+      "explain": "The change is 3,000. Against the original: 3,000 ÷ 50,000 × 100 = **6%**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Sana buys a stock of kites for ₹120 and sells them for ₹150. Ravi buys some for ₹200 and sells them for ₹240. Who ran the sharper trade?",
+      "options": [
+        "Ravi, because he made ₹40 and Sana made only ₹30",
+        "They did equally well",
+        "Sana: her profit is 25%, and Ravi's is 20%"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Ravi made more rupees, but he also spent more. Compare percentages: 40 ÷ 200 and 30 ÷ 120.",
+        "Their profits are different both in rupees and as percentages. Work out each one against what they paid.",
+        null
+      ],
+      "explain": "Sana: 30 ÷ 120 × 100 = **25%**. Ravi: 40 ÷ 200 × 100 = **20%**. Ravi earned more rupees, but Sana got more out of every rupee she spent."
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Conditional probability** measures how the chance of A changes once we know B has happened. For `P(B) > 0`,\n`P(A | B) = P(A ∩ B) / P(B)`.\nIntuitively we have *shrunk the sample space* to B: we count only the part of A lying inside B, as a fraction of B. Rearranging gives the multiplication rule `P(A ∩ B) = P(B) · P(A | B)`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A fair die is rolled. You're told the number is **even**. What is P(it is a 6 | it is even)?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "1/6 ignores the clue. Once you know it's even, only 2, 4 and 6 are left.",
+        null,
+        "1/2 is P(even) itself. Now shrink the sample space to the even numbers and count the 6s.",
+        "2/3 counts the other even numbers, 2 and 4. The question asks for the 6 itself."
+      ],
+      "explain": "The sample space shrinks to {2, 4, 6}, and 6 is one of those three: **1/3**. By the formula: P(6 ∩ even) / P(even) = (1/6) / (1/2) = 1/3."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "P(A ∩ B) = 0.12 and P(B) = 0.4. So P(A | B) = ___",
+      "accepted": [
+        "0.3",
+        "3/10",
+        "30%"
+      ],
+      "explain": "P(A | B) = P(A ∩ B) / P(B) = 0.12 / 0.4 = **0.3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Independence, revisited.** A and B are independent exactly when `P(A | B) = P(A)` — conditioning on B tells us nothing new."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "P(A) = 0.3, and after learning that B happened, P(A | B) is still 0.3. So A and B are independent.",
+      "answer": true,
+      "why": "Knowing B didn't change the chance of A at all: P(A | B) = P(A). That is exactly what independence means.",
+      "explain": "If P(A | B) had been different from 0.3, B would carry information about A and the events would be dependent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Law of total probability.** Suppose `B1, B2, …, Bn` form a **partition** (mutually exclusive and exhaustive). Then for any event A,\n`P(A) = P(B1)P(A | B1) + P(B2)P(A | B2) + … + P(Bn)P(A | Bn)`.\nWe reach A through each possible 'route' Bi and sum the routes."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l3/bayes-tree-diagrams.png",
+        "width": 960,
+        "height": 1585,
+        "alt": "Two probability tree diagrams, one above the other. The top tree branches first into A and not-A, then into B and not-B, with the ends labelled P(A ∩ B) and so on. The bottom tree branches first into B and then into A. A box between them says P(α|β)P(β) = P(α ∩ β) = P(β|α)P(α).",
+        "caption": "Two tree diagrams for the same two events, branching in opposite orders. Bayes' theorem converts one tree into the other.",
+        "credit": {
+          "title": "File:Bayes theorem tree diagrams.svg",
+          "author": "Gnathan87",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayes_theorem_tree_diagrams.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture's top tree. How do you get the probability at the end of the top path, P(A ∩ B)?",
+      "options": [
+        "P(A) + P(B | A)",
+        "P(A) × P(B)",
+        "P(B | A) ÷ P(A)",
+        "P(A) × P(B | A)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Along a path both things happen (an AND), so multiply, don't add.",
+        "That only works if A and B are independent. The second branch is labelled P(B | A), and that's the one to use.",
+        "Rearranging P(B | A) = P(A ∩ B) / P(A) gives a multiplication, not this division.",
+        null
+      ],
+      "explain": "Multiply along the branches: P(A ∩ B) = **P(A) × P(B | A)**. It's the multiplication rule, written as a path."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Meera goes to school by bus on 60% of days and walks on the rest. She is late with probability 0.1 by bus and 0.3 when walking. P(Meera is late) = ___",
+      "accepted": [
+        "0.18",
+        "18%",
+        "9/50"
+      ],
+      "explain": "The two routes partition her days: P(late) = 0.6 × 0.1 + 0.4 × 0.3 = 0.06 + 0.12 = **0.18**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Along, then across",
+      "body": "On a tree diagram, walking **along** a path means 'this AND then that', so multiply. Collecting the ends of **several** paths means 'this route OR that one', so add. Total probability is just: multiply along each route to A, then add across the routes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Bayes' theorem** reverses the conditioning. Knowing the routes but *observing* A, the probability we arrived via Bi is\n`P(Bi | A) = [P(Bi)P(A | Bi)] / [ Σ P(Bj)P(A | Bj) ]`.\nHere `P(Bi)` is the **prior** (before evidence) and `P(Bi | A)` the **posterior** (after evidence). Bayes' theorem is nothing more than the definition of conditional probability with the total-probability expansion in the denominator."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-probability-and-statistics-from-axioms-to-random-l3/bayes-plaque.jpg",
+        "width": 500,
+        "height": 500,
+        "alt": "A round maroon plaque on a brick wall reading: Royal Tunbridge Wells, Thomas Bayes, 1702 - 1761, Nonconformist minister and mathematician, originator of the statistical theory of probability, lived here 1731 - 1761.",
+        "caption": "A plaque on the house in Tunbridge Wells, England, where Thomas Bayes lived. His theorem was published after his death.",
+        "credit": {
+          "title": "File:Thomas Bayes Plaque at Inner London Road, Tunbridge Wells (August 2021).jpg",
+          "author": "User:Hassocks5489",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Bayes_Plaque_at_Inner_London_Road%2C_Tunbridge_Wells_(August_2021).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Meera was late today (60% bus, 40% walk; late 0.1 by bus, 0.3 walking; P(late) = 0.18). Using Bayes' theorem, what is P(she walked | late)?",
+      "options": [
+        "0.4",
+        "2/3",
+        "0.12",
+        "1/3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "0.4 is the prior, before we knew she was late. Being late is evidence, so update it.",
+        null,
+        "0.12 is P(walked ∩ late), the top of the fraction. Divide it by P(late).",
+        "1/3 is P(bus | late) = 0.06 / 0.18. The question asks about walking."
+      ],
+      "explain": "P(walk | late) = P(walk)P(late | walk) / P(late) = 0.12 / 0.18 = **2/3**. Lateness raised the chance she walked from the prior 0.4 to the posterior 2/3."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Guess first. A disease affects 1% of people. A test catches 99% of people who have it, but also wrongly flags 5% of healthy people. You test positive. Roughly what is the chance you have the disease?",
+      "options": [
+        "About 99%",
+        "About 50%",
+        "About 17%"
+      ],
+      "answer": 2,
+      "reveal": "Only about **17%**. Most people guess 99%. The next cards show where the other 83% of positive results come from.",
+      "explain": "Because the disease is rare, the healthy group is huge, and 5% of a huge group is more people than 99% of a tiny one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A disease affects **1%** of a population. A test is **99%** sensitive (`P(+ | disease) = 0.99`) with a **5%** false-positive rate (`P(+ | no disease) = 0.05`). You test positive — what is `P(disease | +)`?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want P(disease | +). What's the next step?",
+      "options": [
+        "Answer 0.99: that's how accurate the test is",
+        "Find P(+), the total probability of a positive test, over both routes",
+        "Multiply 0.01 × 0.99 and stop there"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "0.99 is P(+ | disease), the other direction. We need P(disease | +).",
+        null,
+        "0.01 × 0.99 is P(disease ∩ +), only one route to a positive. Bayes divides it by all the routes to a positive."
+      ],
+      "reveal": "**Total probability of a positive test:**\n`P(+) = P(D)P(+|D) + P(D')P(+|D')`\n`     = 0.01×0.99 + 0.99×0.05 = 0.0099 + 0.0495 = 0.0594`.",
+      "explain": "The denominator of Bayes is always the total probability of the evidence, so compute P(+) first: one route through 'disease', one through 'no disease'."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "P(+) = 0.0594, of which the 'disease' route gives 0.0099. What's the next step?",
+      "options": [
+        "Work out 0.0594 ÷ 0.0099",
+        "Work out 1 − 0.0594",
+        "Work out 0.0099 ÷ 0.0594"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is upside down and gives 6, more than 1. The disease route goes on top.",
+        "That is P(negative test), not what we want.",
+        null
+      ],
+      "reveal": "**Bayes' theorem:**\n`P(D | +) = 0.0099 / 0.0594 ≈ 0.167`.",
+      "explain": "Bayes: the route through 'disease' divided by all routes to a positive. 0.0099 / 0.0594 ≈ 0.167."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Despite a '99% accurate' test, a positive result gives only about a **17%** chance of actually having the disease — because the disease is rare, most positives are false positives from the large healthy majority. Overlooking this **base rate** is one of the most common errors in real decision-making."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "oZCskBpHWyk",
+        "title": "Probability Part 2: Updating Your Beliefs with Bayes: Crash Course Statistics #14",
+        "channel": "CrashCourse",
+        "duration": 726,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "oZCskBpHWyk",
+          "title": "Probability Part 2: Updating Your Beliefs with Bayes: Crash Course Statistics #14",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "a screening test where 5% of people have the condition, the test catches 90% of them, and 5% of the rest test positive by mistake. How many positives are real?"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video's screening example, 5% of 10,000 people have the condition, the test catches 90% of them, and 5% of everyone else tests positive by mistake. About how many true and false positives are there?",
+      "options": [
+        "450 true positives and 475 false positives",
+        "450 true positives and 25 false positives",
+        "500 true positives and 500 false positives",
+        "9,000 true positives and 475 false positives"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "25 is 5% of the 500 people with the condition. False positives come from the 9,500 people without it.",
+        "Only 90% of the 500 test positive, and false positives are 5% of 9,500, not of 10,000.",
+        "90% applies to the 500 people with the condition, not to all 10,000."
+      ],
+      "explain": "True positives: 90% of 500 = 450. False positives: 5% of 9,500 = 475. So P(condition | +) = 450 / 925 ≈ **49%**: worse than a coin toss, even with a good test."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Don't flip the bar",
+      "body": "P(+ | disease) asks 'among the ill, how many test positive?'. P(disease | +) asks 'among the positives, how many are ill?'. Read the part after the bar as 'among…' and you'll never mix them up."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "How common is the disease?",
+      "instructions": "10,000 people take the same test (it catches 99% of the ill, and flags 5% of the healthy). Drag to change how many people have the disease, and watch the true and false positives.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Percent who have the disease",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "True positives",
+            "per": 99
+          },
+          {
+            "label": "False positives",
+            "per": -5,
+            "plus": 500
+          }
+        ],
+        "readout": "With {x}% ill: **{0}** true positives and **{1}** false positives out of 10,000 people."
+      },
+      "challenge": {
+        "scenario": "During a flu season, a town health camp tests 10,000 people with the same test. About 10% of the town really has the flu.",
+        "target": {
+          "x": 10
+        },
+        "ask": {
+          "prompt": "Set the slider for this town. How many healthy people will wrongly test positive?",
+          "answer": 450,
+          "unit": "people",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Set the Percent who have the disease slider to the town's percent, then read the False positives bar.",
+          "10% ill means 9,000 of the 10,000 people are healthy, and the test flags 5% of the healthy."
+        ],
+        "explain": "With 10% ill, 9,000 people are healthy. The test flags 5% of them: 0.05 × 9,000 = **450** false positives (alongside 990 true positives).",
+        "hi": {
+          "scenario": "फ़्लू के मौसम में एक कस्बे का स्वास्थ्य शिविर उसी जाँच से 10,000 लोगों की जाँच करता है। कस्बे के लगभग 10% लोगों को सचमुच फ़्लू है।",
+          "prompt": "इस कस्बे के लिए स्लाइडर सेट कीजिए। कितने स्वस्थ लोग ग़लती से पॉज़िटिव आएँगे?",
+          "unit": "लोग",
+          "hints": [
+            "Percent who have the disease स्लाइडर को कस्बे के प्रतिशत पर रखिए, फिर False positives वाली पट्टी पढ़िए।",
+            "10% बीमार का मतलब 10,000 में से 9,000 लोग स्वस्थ हैं, और जाँच स्वस्थ लोगों में से 5% को पॉज़िटिव बताती है।"
+          ],
+          "explain": "10% बीमार होने पर 9,000 लोग स्वस्थ हैं। जाँच उनमें से 5% को पॉज़िटिव बताती है: 0.05 × 9,000 = **450** झूठे पॉज़िटिव (और साथ में 990 सच्चे पॉज़िटिव)।"
+        }
+      },
+      "question": {
+        "prompt": "Set the slider to 5%. Which group of positive results is now bigger?",
+        "options": [
+          "False positives, as at 1%",
+          "True positives",
+          "They are exactly equal"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "At 1% the false positives win (495 to 99), but slide to 5% and look again.",
+          null,
+          "Close, but not equal: 495 against 475."
+        ],
+        "explain": "At 5%: 99% of 500 = 495 true positives, and 5% of 9,500 = 475 false ones. Now a positive is right just over half the time (495 / 970 ≈ 51%). The base rate changes everything."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Bayes' theorem is everywhere. Spam filters update the probability an email is spam from the words it contains; clinical guidelines combine test results with disease prevalence; search-and-rescue teams revise the probable location of a lost vessel as each area is swept; and machine-learning classifiers are, at their core, Bayesian updaters. Whenever new evidence should revise a belief, Bayes tells you *exactly* how much to revise it — no more, no less."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A search team thinks a lost fishing boat off the Kerala coast is in Zone 1 with probability 0.6. They search Zone 1 carefully and find nothing. What should happen to P(boat is in Zone 1)?",
+      "options": [
+        "It stays 0.6: the prior doesn't change",
+        "It goes up",
+        "It goes down, but not to zero",
+        "It drops to exactly 0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "New evidence should revise a belief. Finding nothing is evidence.",
+        "Finding nothing in Zone 1 makes Zone 1 less likely, not more.",
+        null,
+        "A search can miss a boat, so Zone 1 is less likely, but not ruled out."
+      ],
+      "explain": "The posterior for Zone 1 **goes down** (and the other zones go up). A search can miss, so it doesn't reach zero. Bayes says exactly how far it drops."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- Draw a **tree diagram**: first branches are the partition `Bi` (labelled with priors), second branches are A given each `Bi`. Multiply along a path, add across paths.\n- The denominator of Bayes is *always* the total probability `P(A)` — compute it first.\n- Watch the **direction**: `P(+ | disease)` and `P(disease | +)` are different numbers; Bayes converts one into the other.\n- Small priors (rare events) make posteriors far lower than intuition suggests — always respect the base rate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "'Of the players in the school cricket team, 90% are right-handed.' Which probability is this?",
+      "options": [
+        "P(in the team | right-handed)",
+        "P(right-handed ∩ in the team)",
+        "P(right-handed | in the team)",
+        "P(in the team)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would be 'of the right-handed students, how many are in the team?'. Read 'of the players in the team' as the condition.",
+        "This isn't about all students: it already restricts to the team.",
+        null,
+        "That would be the fraction of all students who are in the team."
+      ],
+      "explain": "'Among the team, 90% are right-handed' is **P(right-handed | in the team)**. The group you're looking inside goes after the bar."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "If a disease is very rare, a positive result from a fairly accurate test means you very likely have it.",
+      "answer": false,
+      "why": "With a small prior, most positives come from the large healthy group. In the worked example a '99% accurate' test gave only about a 17% chance of disease.",
+      "explain": "Always respect the base rate: rare events make posteriors much lower than intuition suggests."
+    }
+  ]
+}

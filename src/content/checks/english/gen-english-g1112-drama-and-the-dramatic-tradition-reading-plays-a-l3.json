@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "At senior level 'comedy' must mean far more than 'a play that is funny'. Structurally, **comedy** is a dramatic form that moves from an initial state of **disorder or blockage** toward **resolution, reconciliation, and a renewed social order**, classically sealed by *marriage*. Its emotional trajectory is the mirror image of tragedy's fall."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A play only counts as a comedy if it makes the audience laugh a lot.",
+      "answer": false,
+      "why": "Structurally, comedy is a form that moves from **disorder or blockage** to **resolution, reconciliation and a renewed social order**, classically sealed by marriage. Being funny is not the definition.",
+      "explain": "Think shape, not jokes: tragedy falls, comedy rises towards harmony."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Critics distinguish several **comic modes**:\n- **Romantic comedy** — centres on lovers who overcome obstacles (parental opposition, mistaken identity, disguise) to be united; e.g. *As You Like It*, *A Midsummer Night's Dream*.\n- **Satiric comedy** — ridicules folly and vice to expose and correct them; e.g. Ben Jonson's *Volpone*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Comedy of manners** — satirises the sophisticated codes, wit, and affectations of a fashionable social class; e.g. Congreve's *The Way of the World*, Wilde's *The Importance of Being Earnest*.\n- **Farce** — relies on improbable situations, mistaken identity, and exaggerated physical action rather than verbal wit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a new play, a bridegroom gets locked in a cupboard, a cousin is mistaken for a cook, and three people fall into the same wedding cake. There is hardly a clever line in it. Which comic mode is this?",
+      "options": [
+        "Comedy of manners",
+        "Farce",
+        "Satiric comedy",
+        "Romantic comedy"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A comedy of manners depends on wit and targets a fashionable social class. This play has almost no clever lines.",
+        null,
+        "Satiric comedy ridicules folly and vice to correct them. This play is about the chaos itself.",
+        "There may be a wedding, but the play centres on improbable situations and physical action, not on lovers overcoming obstacles."
+      ],
+      "explain": "Improbable situations, mistaken identity and exaggerated physical action rather than verbal wit: that is **farce**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which kind of comedy?",
+      "instructions": "Tap each play into its comic mode.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "rom",
+            "label": "Romantic comedy"
+          },
+          {
+            "id": "sat",
+            "label": "Satiric comedy"
+          },
+          {
+            "id": "man",
+            "label": "Comedy of manners"
+          }
+        ],
+        "items": [
+          {
+            "text": "A princess disguised as a boy wins the man she loves",
+            "group": "rom"
+          },
+          {
+            "text": "Two lovers, kept apart by their parents, are finally married",
+            "group": "rom"
+          },
+          {
+            "text": "*As You Like It*",
+            "group": "rom"
+          },
+          {
+            "text": "A greedy official who takes bribes from everyone is exposed and mocked",
+            "group": "sat"
+          },
+          {
+            "text": "*Volpone*",
+            "group": "sat"
+          },
+          {
+            "text": "Witty guests at a fashionable party mock each other's snobbery",
+            "group": "man"
+          },
+          {
+            "text": "*The Importance of Being Earnest*",
+            "group": "man"
+          }
+        ]
+      },
+      "explain": "**Romantic comedy** unites lovers past obstacles. **Satiric comedy** ridicules folly and vice to correct them. A **comedy of manners** satirises the codes, wit and affectations of a fashionable social class."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The critic **Northrop Frye** (*Anatomy of Criticism*, 1957) placed comedy within a system of **four** archetypal genres or *mythoi* — comedy (spring), romance (summer), tragedy (autumn), and irony/satire (winter). For Frye, comedy characteristically drives an old, repressive society (dominated by 'blocking figures') toward a new, freer one."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Comedy is spring",
+      "body": "Frye matched the four *mythoi* to the seasons: **comedy is spring**, romance summer, tragedy autumn, irony and satire winter. Spring means new life, so comedy ends with new couples and a new, freer society after the 'blocking figures' have been pushed aside."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a comedy, a strict grandfather forbids his granddaughter to marry the boy she loves, and by the end he is won over. In Northrop Frye's terms, what is the grandfather?",
+      "options": [
+        "A green world",
+        "A blocking figure",
+        "An epigram",
+        "A mythos"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The green world is a *place*, such as the wood in *A Midsummer Night's Dream*, not a person.",
+        null,
+        "An epigram is a short, witty saying, not a character.",
+        "A mythos is one of Frye's four genres, such as comedy itself."
+      ],
+      "explain": "He stands for the old, repressive order that blocks the lovers. Frye calls such characters **blocking figures**, and comedy drives past them to a new, freer society."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Frye's concept of the **green world** illuminates Shakespearean comedy. In *A Midsummer Night's Dream*, the lovers flee the rigid, law-bound city of Athens (where a father can demand his daughter's death for disobedience) into the **Athenian wood** — a magical, natural space where identities blur, desires are rearranged by Puck's love-juice, and confusion reigns."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l3/titania-and-bottom.jpg",
+        "width": 960,
+        "height": 581,
+        "alt": "A painting set in a dark wood: a fairy queen in a pale, star-patterned gown leans lovingly against a man who has a donkey's head crowned with pink flowers, holding a small rose. A little winged fairy peeps out from behind her.",
+        "caption": "A detail from Edwin Landseer's painting of Titania and Bottom in the wood of A Midsummer Night's Dream: under the spell of Puck's love-juice, the fairy queen dotes on a weaver with a donkey's head.",
+        "credit": {
+          "title": "File:Edwin Landseer - Scene from A Midsummer Night's Dream. Titania and Bottom - Google Art Project.jpg",
+          "author": "Edwin Landseer",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edwin_Landseer_-_Scene_from_A_Midsummer_Night's_Dream._Titania_and_Bottom_-_Google_Art_Project.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: a fairy queen in love with a man wearing a donkey's head. Why can such a thing happen in the wood but not in the city of Athens?",
+      "options": [
+        "The wood is the green world, a magical space where identities blur and desires are rearranged.",
+        "The wood is where the play's tragedy takes place.",
+        "Athens has no laws, so nothing strange happens there.",
+        "The wood is where the lovers are married at the end."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*A Midsummer Night's Dream* is a comedy. The wood is where confusion reigns before it is resolved.",
+        "The opposite: Athens is rigid and law-bound. That is why the lovers flee from it.",
+        "The lovers *return* to Athens to be married. The wood is where things get tangled first."
+      ],
+      "explain": "Frye calls the wood the **green world**: a magical, natural space where the old order's rigid rules dissolve, so confusion can reign before a new order is born."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "They *return* to Athens transformed, their tangles resolved into three harmonious marriages. The green world is where the old order's rigidity is dissolved so a new order can be born."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "ZjAqfh9aY9Y",
+        "title": "Comedies, Romances, and Shakespeare's Heroines: Crash Course Theater #16",
+        "channel": "CrashCourse",
+        "duration": 681,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "ZjAqfh9aY9Y",
+          "title": "Comedies, Romances, and Shakespeare's Heroines: Crash Course Theater #16",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "Shakespeare's comedies and romances, the characters who escape to the forest, and the heroines who drive these plays."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, Shakespeare's characters escape to the forest. What do they do at the end of *A Midsummer Night's Dream*, according to this lesson?",
+      "options": [
+        "They stay in the wood for ever.",
+        "They return to Athens transformed, and their tangles end in three marriages.",
+        "They are punished by the law of Athens.",
+        "They forget everything and the play ends in confusion."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The green world is a temporary escape. The lovers go back.",
+        null,
+        "The harsh law is what they fled from. By the end, it no longer rules them.",
+        "Comedy moves from confusion to resolution. The tangles are sorted out."
+      ],
+      "explain": "The lovers **return** to Athens transformed, and their tangles resolve into three harmonious marriages: the old order's rigidity has dissolved, so a new order can be born."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Contrast the **comedy of manners** in Wilde's *The Importance of Being Earnest*, whose comedy is chiefly *verbal*. When Lady Bracknell interrogates Jack about his origins and he confesses he was found in a handbag at Victoria Station, the humour skewers the Victorian upper class's obsession with pedigree. Wilde's **epigrams** ('The truth is rarely pure and never simple') expose the affectations of a whole social class — that satirical target is what makes it a comedy of *manners* rather than mere farce."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l3/earnest-1895-production.jpg",
+        "width": 500,
+        "height": 665,
+        "alt": "An old black-and-white photograph of two Victorian gentlemen in formal suits; one strikes a pose with a flower in his buttonhole, the other looks on, unimpressed.",
+        "caption": "Two actors from the first production of The Importance of Being Earnest in 1895, dressed as the fashionable young gentlemen the play mocks.",
+        "credit": {
+          "title": "File:Aynesworth-and-Peile-Importance-of-Being-Earnest-1895.jpg",
+          "author": "Alfred Ellis",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aynesworth-and-Peile-Importance-of-Being-Earnest-1895.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo from the first production of *The Importance of Being Earnest*. What makes Wilde's play a comedy of **manners** rather than mere farce?",
+      "options": [
+        "It has a lot of people running in and out of doors.",
+        "Its lovers overcome a parent's opposition.",
+        "Its wit exposes the affectations of a whole social class, such as the obsession with pedigree.",
+        "It ends in a death."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Physical chaos is farce. Wilde's comedy is chiefly *verbal*.",
+        "That could be any romantic comedy. Think about who and what the play laughs at.",
+        null,
+        "It is a comedy and it ends happily."
+      ],
+      "explain": "Wilde's comedy is chiefly **verbal**, and its target is the Victorian upper class's obsession with pedigree. That satirical target is what makes it a comedy of **manners**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "*Analytical move:* identify not just *that* a play is comic but *what kind* of comic and *what* it laughs at — folly, love's confusions, or a social class's pretensions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The commonest weak claim is that 'comedy is just for entertainment'. Senior examiners reward students who see comedy's *critical* work. Frame it thus: *'By laughing at Lady Bracknell, the audience is invited to judge the snobbery she embodies — comedy here is a mode of social critique, not mere amusement.'*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A student writes: *'Lady Bracknell's questions about the handbag are just there to make us laugh.'* What is the best way to improve this claim?",
+      "options": [
+        "Add more jokes from the play.",
+        "Show that laughing at her invites the audience to judge the snobbery she embodies.",
+        "Say that the play is not really funny.",
+        "Retell what happens in Act 1."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "More examples of jokes still treat comedy as just entertainment.",
+        null,
+        "The play is funny. The point is what the laughter *does*.",
+        "Retelling the plot is summary, not analysis."
+      ],
+      "explain": "Senior examiners reward seeing comedy's **critical** work: the laughter turns into a judgement on the snobbery Lady Bracknell embodies."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Board note: IB DP and A-Level explicitly value discussion of a text's engagement with its social/cultural context; comedy is a superb vehicle for AO3-style contextual analysis. For CBSE/ISC, be precise with the *type* of comedy and support with quotation."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Ask: who is the joke on?",
+      "body": "Before you write about a comedy, ask **who or what the joke is on**: a fool, lovers in a muddle, or a whole social class? Your answer tells you the comic mode, and it gives you the social point the play is making."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The modern situation comedy is direct heir to festive comedy. An episode establishes a stable community, introduces a disruption (a misunderstanding, a scheme, a mistaken identity), spins it into escalating confusion, and restores harmony by the end — the group reunited, the lesson learned, order renewed for next week. The 'will-they-won't-they' couple is romantic comedy's obstructed lovers; the workplace ensemble is the green world's temporary community. When you analyse Shakespearean comedy you are learning the deep grammar of every feel-good ensemble show you have ever binged."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In a sitcom about a housing society in Pune, a misunderstanding about a missing parcel spins into chaos until, by the end, the neighbours are friends again. Which part of comedy's shape is the happy ending?",
+      "options": [
+        "The blocking figure",
+        "The disruption",
+        "The restored harmony, a renewed order",
+        "The catastrophe"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A blocking figure is a character who stands in the way, not the ending.",
+        "The disruption is the missing parcel at the start of the trouble.",
+        null,
+        "A catastrophe ends a tragedy. Comedy ends in harmony."
+      ],
+      "explain": "Like festive comedy, the sitcom moves from a stable community, through disruption and escalating confusion, to **restored harmony**, the order renewed for next week."
+    }
+  ]
+}

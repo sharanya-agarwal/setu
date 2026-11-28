@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Spanish greetings change with the time of day. **Buenos días** means *good morning*, **buenas tardes** *good afternoon*, and **buenas noches** *good evening/night*. A simple **hola** (*hi*) works any time."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ishaan video-calls his cousin in Madrid at **10 p.m.**, just before bed. Which greeting fits the time?",
+      "options": [
+        "Buenos días",
+        "Buenas tardes",
+        "Buenas noches",
+        "Mucho gusto"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Buenos días is *good morning*. At 10 p.m. the morning is long gone.",
+        "Buenas tardes is *good afternoon*. Late at night calls for the evening/night greeting.",
+        null,
+        "Mucho gusto means *nice to meet you*. It isn't a time-of-day greeting, and Ishaan already knows his cousin."
+      ],
+      "explain": "Late in the evening, just before bed, the greeting is **buenas noches** (*good evening/night*). A simple **hola** would also work, because hola fits any time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Notice that *días* is masculine (buenos) while *tardes* and *noches* are feminine (buenas) — the greeting word agrees with the noun."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Why do we say **buenas** tardes but **buenos** días?",
+      "options": [
+        "Buenas is more polite than buenos",
+        "Tardes is feminine and días is masculine, so the greeting word agrees",
+        "Buenos is only used before noon",
+        "Buenas is the plural and buenos is the singular"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both are equally polite. The ending changes to match the noun, not the level of respect.",
+        null,
+        "It's about the noun, not the clock: buenas noches is late at night and still uses buenas, because noches is feminine.",
+        "Both are plural (they end in -s). The difference is masculine (-os) versus feminine (-as)."
+      ],
+      "explain": "*Días* is masculine, so it takes **buenos**; *tardes* and *noches* are feminine, so they take **buenas**. The greeting word agrees with the noun."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Días is the odd one out",
+      "body": "*Días* looks feminine because it ends in -as, but it is masculine. So remember just one: **buenOs días**. Afternoons and nights are both **buenAs**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/greetings-introductions/spanish-speaking-world.png",
+        "width": 960,
+        "height": 487,
+        "alt": "A world map. Spain, Mexico, Central America and most of South America are dark blue; the United States is a medium blue; Brazil is grey; other countries are grey or light blue.",
+        "caption": "Where people say hola. The darkest blue marks countries where Spanish is an official language: Spain, Mexico and most of Central and South America. Brazil, in grey, speaks Portuguese.",
+        "credit": {
+          "title": "File:Detailed SVG map of the Hispanophone World v3.png",
+          "author": "Wporedits",
+          "licence": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detailed_SVG_map_of_the_Hispanophone_World_v3.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the map. Your new pen-friend writes **¡Hola!** and lives in a dark-blue country in South America. Which country could it be?",
+      "options": [
+        "Brazil",
+        "China",
+        "Argentina",
+        "Russia"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Brazil is in South America, but it is grey on the map: people there speak Portuguese.",
+        "China is grey on the map and in Asia, not South America.",
+        null,
+        "Russia is grey on the map and is not in South America."
+      ],
+      "explain": "**Argentina** is dark blue: Spanish is its official language. Brazil is the big exception in South America, where people speak Portuguese."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "To say your name: **Me llamo Ana** (*I call myself Ana*) or **Soy Ana** (*I am Ana*). To ask someone's name: **¿Cómo te llamas?** (*What's your name?*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kabir is introducing himself to a new classmate in Bogotá. Which sentence tells her his name?",
+      "options": [
+        "¿Cómo te llamas, Kabir?",
+        "Te llamas Kabir.",
+        "Mucho gusto, Kabir.",
+        "Soy Kabir."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That asks *what's your name?*, which is the question, not the answer.",
+        "*Te llamas* means *you are called*. To talk about yourself, use *me llamo* or *soy*.",
+        "Mucho gusto means *nice to meet you*. It doesn't give his name.",
+        null
+      ],
+      "explain": "**Soy Kabir** means *I am Kabir*. **Me llamo Kabir** (*I call myself Kabir*) would work just as well."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "-o is me, -s is you",
+      "body": "Look at the last letter. **llamo** ends in -o: it's *me* (*me llamo*). **llamas** ends in -s: you're asking someone else (*¿cómo te llamas?*)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A friendly first exchange: — Hola, ¿cómo te llamas?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Diego has just been asked his name. What does he say next?",
+      "options": [
+        "— ¿Cómo te llamas?",
+        "— Me llamo Diego. ¿Y tú?",
+        "— Adiós, Diego."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That repeats the question without answering it. First give your own name.",
+        null,
+        "Adiós means *goodbye*. The conversation has only just started."
+      ],
+      "reveal": "— Me llamo Diego. ¿Y tú?",
+      "explain": "He answers with **Me llamo Diego**, then passes the question back politely with **¿Y tú?** (*and you?*)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Diego has asked Ana **¿Y tú?** What does Ana say?",
+      "options": [
+        "— Buenas noches. ¿Y tú?",
+        "— Te llamas Ana.",
+        "— Me llamo Ana. Mucho gusto."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is a greeting, and it asks the question back again. Ana needs to give her name.",
+        "*Te llamas* means *you are called*. Ana is talking about herself, so she needs *me llamo*.",
+        null
+      ],
+      "reveal": "— Me llamo Ana. Mucho gusto (*nice to meet you*).",
+      "explain": "Ana gives her name with **me llamo** and finishes with **mucho gusto**, *nice to meet you*, once both names are out."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Arjun meets Meera on the first day at a school in Mexico. Put their conversation in order.",
+      "items": [
+        "Hola, ¿cómo te llamas?",
+        "Me llamo Meera. ¿Y tú?",
+        "Me llamo Arjun.",
+        "Mucho gusto."
+      ],
+      "explain": "Question first, then an answer with **¿Y tú?**, then the second name, and **mucho gusto** once both names are known."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Spanish writes the question *how are you?* as **¿Cómo estás?** Why do you think there is an upside-down **¿** at the start?",
+      "options": [
+        "It warns the reader that a question is coming",
+        "It is a printing mistake",
+        "It shows the question is very formal"
+      ],
+      "answer": 0,
+      "reveal": "It is a signal at the start of the sentence: get ready, this is a question. Exclamations get one too: **¡Hola!**",
+      "explain": "The opening mark tells you how to read the sentence before you reach the end."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Spanish opens questions with **¿** and exclamations with **¡**. They warn the reader what's coming: *¿Cómo estás?* / *¡Hola!* Always use both the opening and closing marks."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which question is punctuated correctly?",
+      "options": [
+        "Cómo te llamas?",
+        "¿Cómo te llamas¿",
+        "¿Cómo te llamas?",
+        "?Cómo te llamas?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The opening mark is missing. Spanish questions start with ¿.",
+        "The closing mark is the normal ?, not another upside-down one.",
+        null,
+        "The opening mark is upside down: ¿, not ?."
+      ],
+      "explain": "**¿Cómo te llamas?** opens with the upside-down **¿** and closes with the normal **?**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "When you write *¡Buenos días!*, you need an exclamation mark at the start and at the end.",
+      "answer": true,
+      "why": "Exclamations open with ¡ and close with !, just as questions open with ¿ and close with ?.",
+      "explain": "Always use both the opening and the closing mark."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Find ¿ and ¡ on a phone",
+      "body": "On most phone keyboards, press and hold **?** or **!** and the upside-down version pops up to choose."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Spanish has two words for *you*. **Tú** is the friendly form for family, friends and classmates; **usted** is the respectful form for teachers, shopkeepers and adults you don't know well. The question changes with it: **¿Cómo estás?** (*how are you?* — friendly) becomes **¿Cómo está usted?** (formal). Among friends you can simply say **¿Qué tal?** (*how's it going?*)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Tú or usted?",
+      "instructions": "Who would you speak to with friendly tú, and who with respectful usted? Tap each person into a group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "tu",
+            "label": "Tú (friendly)"
+          },
+          {
+            "id": "usted",
+            "label": "Usted (respectful)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Your cousin",
+            "group": "tu"
+          },
+          {
+            "text": "A classmate",
+            "group": "tu"
+          },
+          {
+            "text": "Your best friend",
+            "group": "tu"
+          },
+          {
+            "text": "Your science teacher",
+            "group": "usted"
+          },
+          {
+            "text": "A shopkeeper at the market",
+            "group": "usted"
+          },
+          {
+            "text": "An adult you have just met",
+            "group": "usted"
+          }
+        ]
+      },
+      "explain": "Family, friends and classmates get **tú**. Teachers, shopkeepers and adults you don't know well get **usted**: it shows respect."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You meet your friend's grandmother for the first time. Which question fits best?",
+      "options": [
+        "¿Qué tal?",
+        "¿Cómo está usted?",
+        "¿Cómo estás?",
+        "¿Cómo te llamas?"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "¿Qué tal? is for friends. An adult you have just met gets the respectful form.",
+        null,
+        "¿Cómo estás? uses friendly tú. For an adult you don't know well, switch to usted.",
+        "That asks her name with friendly tú. It is also not a polite *how are you?*."
+      ],
+      "explain": "She is an adult you don't know well, so use the respectful **usted**: **¿Cómo está usted?**"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Don't mix the two",
+      "body": "*¿Cómo estás usted?* is a mix-up. The verb changes with the word for *you*: **estás** goes with tú, **está** goes with usted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Leaving matters as much as arriving. **Adiós** means *goodbye*, and **hasta luego** (*see you later*) is what you'll actually hear most in Spain — often a cheerful *¡hasta luego!* called out on the way through the door."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "School is over and you'll see your friend Pablo again tomorrow. What do you call out as you leave?",
+      "options": [
+        "¡Buenos días!",
+        "Mucho gusto.",
+        "¿Qué tal?",
+        "¡Hasta luego!"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Buenos días is a morning greeting for arriving, not for leaving.",
+        "Mucho gusto is for when you first meet someone. You already know Pablo.",
+        "¿Qué tal? asks *how's it going?*. It starts a chat rather than ending one.",
+        null
+      ],
+      "explain": "**¡Hasta luego!** (*see you later*) is the cheerful everyday goodbye. **Adiós** would be fine too."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: it's **3 p.m.** and you walk into a post office in Seville. Which opening is best?",
+      "options": [
+        "Buenas tardes. ¿Cómo está usted?",
+        "Buenas noches. ¿Qué tal?",
+        "Buenos días. ¿Cómo estás?",
+        "Hola. Adiós."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It's the afternoon, not night, and ¿Qué tal? is for friends, not the person behind the counter.",
+        "Buenos días is for the morning, and ¿Cómo estás? is the friendly form. Here you need afternoon and usted.",
+        "Adiós is goodbye. You have only just arrived."
+      ],
+      "explain": "Afternoon means **buenas tardes**, and a stranger behind a counter gets the respectful **¿Cómo está usted?**"
+    }
+  ]
+}

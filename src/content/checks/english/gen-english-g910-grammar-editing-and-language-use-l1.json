@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "English verbs carry two separate pieces of information at once: **time** (when) and **aspect** (how the action is being viewed). Three times multiplied by four aspects gives the twelve forms every board syllabus expects you to control."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The four aspects, in plain terms:\n- **Simple** — the action as a whole fact or a habit: *She writes for the school magazine.* / *The train left at six.*\n- **Continuous (progressive)** — the action seen from inside, unfinished at a reference point: *She was writing when the bell rang.*\n- **Perfect** — the action seen from a later point, with its result still relevant: *She has written three articles.* / *By Friday she had written three articles.*\n- **Perfect continuous** — duration up to a reference point: *She has been writing since morning.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*Ananya **was cooking** dinner when the lights went out.* Which aspect is *was cooking*?",
+      "options": [
+        "Simple",
+        "Continuous (progressive)",
+        "Perfect",
+        "Perfect continuous"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Simple would be *cooked*, the whole action as one fact. *was cooking* shows it unfinished.",
+        null,
+        "Perfect needs *have / has / had*: *had cooked*. There is no *have* here.",
+        "Perfect continuous needs *had been cooking*. Here there is only *was* + *-ing*."
+      ],
+      "explain": "*was* + *cooking* is the **past continuous**: we see the cooking from inside, unfinished, at the moment the lights went out (the reference point)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Aspect is the camera angle",
+      "body": "**Simple** = a photo of the whole action. **Continuous** = a camera *inside* the action while it runs. **Perfect** = looking back at it from later. **Perfect continuous** = a stopwatch running right up to a moment. Time says *when*; the camera says *how you look at it*."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "858npSa0rgc",
+        "duration": 150,
+        "title": "Perfect Aspect | The parts of speech | Grammar | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "858npSa0rgc",
+          "title": "Perfect Aspect | The parts of speech | Grammar | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the perfect aspect uses *have*, *has* or *had* to look back at an action from a later point in time."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the perfect aspect is built from a helper verb plus the past participle. Which helper verb?",
+      "options": [
+        "*be* (am, is, was)",
+        "*do* (do, does, did)",
+        "*will*",
+        "*have* (have, has, had)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*be* + *-ing* makes the continuous (*was writing*), not the perfect.",
+        "*do* helps with questions and negatives (*Did she write?*), not with aspect.",
+        "*will* marks future time. It can sit in front of the perfect (*will have written*), but the perfect itself needs another helper.",
+        null
+      ],
+      "explain": "The perfect is **have / has / had + past participle**: *She **has written** three articles*, *She **had written** three articles*. The lesson's examples show the same pattern."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The reference point is the key idea. **Present perfect** links the past to *now*; **past perfect** links an earlier past to a *later past*. This is why *The bus had already left when we reached the stop* is correct and *The bus already left when we reached* is not — two past events need the earlier one marked."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Two past events, and the earlier one must be marked: *By the time the ambulance arrived, a crowd ___ (gather) round the scooter.*",
+      "accepted": [
+        "had gathered",
+        "had already gathered"
+      ],
+      "explain": "The crowd gathered **before** the ambulance arrived, so the earlier event takes the past perfect: **had gathered**. The later event, *arrived*, stays in the simple past."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "A second control on tense is the **stative verb**. Verbs of thinking, feeling, possessing and perceiving (*know, believe, understand, own, belong, contain, seem, prefer*) normally reject the continuous: *I know the answer*, never *I am knowing the answer*. A handful shift meaning when forced into the continuous — *I am thinking of joining the choir* (deliberating) versus *I think it is unfair* (opinion)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "*This old trunk **is containing** my grandfather's letters* is correct English.",
+      "answer": false,
+      "why": "*contain* is a stative verb (it describes a state, not an action), so it normally rejects the continuous. Say *This old trunk **contains** my grandfather's letters.*",
+      "explain": "Verbs of possessing, thinking, feeling and perceiving (*know, own, belong, contain, seem, prefer*) normally stay simple: *contains*, not *is containing*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Action or state?",
+      "instructions": "Sort each verb: can it happily take the continuous (*-ing*), or does it normally reject it?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "action",
+            "label": "Fine in the continuous"
+          },
+          {
+            "id": "state",
+            "label": "Normally rejects the continuous"
+          }
+        ],
+        "items": [
+          {
+            "text": "cook",
+            "group": "action"
+          },
+          {
+            "text": "run",
+            "group": "action"
+          },
+          {
+            "text": "write",
+            "group": "action"
+          },
+          {
+            "text": "travel",
+            "group": "action"
+          },
+          {
+            "text": "know",
+            "group": "state"
+          },
+          {
+            "text": "belong",
+            "group": "state"
+          },
+          {
+            "text": "prefer",
+            "group": "state"
+          },
+          {
+            "text": "own",
+            "group": "state"
+          }
+        ]
+      },
+      "explain": "*cook, run, write, travel* are actions you can watch in progress: *She is cooking.* *know, belong, prefer, own* are states, so we say *I know*, *It belongs to me*, *She prefers tea*, *They own a shop*, never *I am knowing*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Question:** Complete the passage with the correct form of the verb in brackets.\n\n*Ravi (1) _____ (wait) at the counter for twenty minutes when the clerk finally (2) _____ (call) his number. He (3) _____ (visit) the passport office three times that month, and each time the same file (4) _____ (go) missing. By the time he reached home that evening, he (5) _____ (decide) to write a formal complaint.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Blank (1): *Ravi ___ (wait) at the counter for twenty minutes when the clerk finally called his number.* Which form fits?",
+      "options": [
+        "waited",
+        "was waiting",
+        "had been waiting"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*waited* treats the waiting as a plain past fact, but it ran **up to** another past moment (the call). That needs a form that shows duration up to a point.",
+        "*was waiting* shows he was in the middle of waiting, but not that the waiting had lasted twenty minutes up to the call.",
+        null
+      ],
+      "reveal": "**Reasoning, blank by blank:**\n- (1) **had been waiting** — duration *up to* a past moment (the clerk calling). \"For twenty minutes\" plus a later past event is the classic past-perfect-continuous trigger.",
+      "explain": "*for twenty minutes* (a duration) + a later past event (*called*) = **past perfect continuous**: *had been waiting*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Blank (2): *... when the clerk finally ___ (call) his number.* Which form fits?",
+      "options": [
+        "called",
+        "had called",
+        "had been calling"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*had called* would put the call **before** the waiting. The call is the later moment the waiting leads up to.",
+        "Calling a number is one short event, not something that lasted up to another moment."
+      ],
+      "reveal": "- (2) **called** — the later past event itself; simple past.",
+      "explain": "The call is the later past moment itself, so it is a plain **simple past**: *called*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Blank (3): *He ___ (visit) the passport office three times that month.* The story's 'now' is the day of the clerk's call. Which form fits?",
+      "options": [
+        "has visited",
+        "had visited",
+        "visits"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*has visited* links the past to **now**, the time of speaking. This whole story sits in the past, so the visits link to a **past** moment.",
+        null,
+        "*visits* is present simple, a habit now. The passage is a past narrative."
+      ],
+      "reveal": "- (3) **had visited** — three completed visits *before* the moment of the story.",
+      "explain": "Visits completed **before** a past moment take the **past perfect**: *had visited*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Blank (4): *... and each time the same file ___ (go) missing.* Does *each time* make it a present habit?",
+      "options": [
+        "No: *had gone*, the same earlier-past frame",
+        "Yes: *goes*, because *each time* means a habit",
+        "No: *was going*, because it happened repeatedly"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*each time* does suggest repetition, but the whole passage is in the past, so a present tense would break the time-line.",
+        "*was going* would mean the file was in the middle of disappearing. The file had already disappeared before each visit ended."
+      ],
+      "reveal": "- (4) **had gone** — same earlier-past frame; \"each time\" does not make it a present habit because the whole passage sits in the past.",
+      "explain": "The file went missing before the moment of the story, just like the visits, so it is **had gone**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- (5) **had decided** — \"By the time he reached home\" fixes a past reference point, and the decision precedes it.\n\nNotice that only one verb, *called*, is a plain simple past. In narrative paragraphs the examiner is nearly always testing whether you can see the **layers** of past time, not whether you know the past tense of a verb.",
+      "hi": "- (5) **had decided** — \"By the time he reached home\" एक भूतकालीन संदर्भ-बिंदु तय करता है, और निर्णय उससे पहले हुआ।\n\nध्यान दीजिए कि केवल एक क्रिया, *called*, सादा simple past है। कथात्मक अनुच्छेदों में परीक्षक लगभग हमेशा यही जाँचता है कि आप भूत समय की **परतें** देख पा रहे हैं या नहीं, न कि यह कि आपको किसी क्रिया का past tense आता है या नहीं।"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "When did the waiting start?",
+      "instructions": "Priya *had been waiting* at the bus stop for **35 minutes** when the bus came at **7:50**. The line shows minutes after 7:00. Put the dot where her waiting began.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 60,
+        "divisions": 12,
+        "target": 3,
+        "format": "integer"
+      },
+      "explain": "The bus came at 50 minutes after 7:00, and the waiting ran for 35 minutes **up to** that moment: 50 − 35 = **15**, so she started at **7:15**. That is exactly what the past perfect continuous shows: a duration that ends at a later past moment."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Train your eye on the words that give the tense away:\n- **since / for + present perfect (continuous)** — *since 2019*, *for six months*\n- **already / just / yet / so far / recently + present perfect** — *She has just left.*",
+      "hi": "उन शब्दों पर नज़र पक्की कीजिए जो काल की चुगली कर देते हैं:\n- **since / for + present perfect (continuous)** — *since 2019*, *for six months*\n- **already / just / yet / so far / recently + present perfect** — *She has just left.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Pick the sentence that gets the signal word right.",
+      "options": [
+        "Tanvi has joined the school band in 2023.",
+        "Tanvi joined the school band since 2023.",
+        "Tanvi has been in the school band since 2023.",
+        "Tanvi is in the school band since 2023."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*in 2023* is a finished time, and finished times take the simple past: *Tanvi joined the band in 2023.*",
+        "*since* needs the present perfect, linking 2023 to now. *joined* is simple past.",
+        null,
+        "*since 2023* runs up to now, so it needs the present perfect (*has been*), not the present simple. *is ... since* is a common error."
+      ],
+      "explain": "*since* + a starting point goes with the **present perfect**: *has been in the band since 2023*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **by the time / before / after / no sooner + past perfect** — *By the time we arrived, the film had started.*\n- **last week / in 2019 / ago / yesterday + simple past** — never present perfect. *I have met him last week* is one of the most heavily penalised errors in board papers.\n- **while / as + past continuous** for the background action, simple past for the interrupting one.",
+      "hi": "- **by the time / before / after / no sooner + past perfect** — *By the time we arrived, the film had started.*\n- **last week / in 2019 / ago / yesterday + simple past** — यहाँ present perfect कभी नहीं। *I have met him last week* बोर्ड की कॉपियों में सबसे भारी कटौती पाने वाली गलतियों में से एक है।\n- पृष्ठभूमि की क्रिया के लिए **while / as + past continuous**, और बीच में आ टपकने वाली क्रिया के लिए simple past।"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Use the signal word: *By the time we found our seats, the match ___ (begin).*",
+      "accepted": [
+        "had begun",
+        "had already begun"
+      ],
+      "explain": "*By the time* points to an earlier past event, so we use the **past perfect**: *had begun*. It began first, then we found our seats."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Finished time locks out *have*",
+      "body": "If the sentence names a finished time (*yesterday, last week, in 2019, two days ago*), the present perfect is out. *I have met him last week* is wrong; *I met him last week* is right. *have* means the time is still open up to now."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Sequence of tenses:** if the main clause is past, subordinate clauses normally move into the past family — *He said that he was unwell.* Three standard exceptions survive in the present:\n- universal truths and scientific facts: *The teacher explained that water boils at 100 degrees Celsius.*\n- permanent situations still true: *She told me that her uncle lives in Kochi.*\n- habitual present facts framed as still valid."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*Our science teacher told us that the Earth ___ round the Sun once a year.*",
+      "options": [
+        "moves",
+        "moved",
+        "had moved",
+        "was moving"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Usually a past reporting verb moves the next clause into the past, but this is a scientific fact, one of the exceptions that stays in the present.",
+        "*had moved* would mean it no longer does. A scientific fact stays in the present.",
+        "*was moving* suggests something temporary in the past. This is a permanent scientific fact."
+      ],
+      "explain": "After *told*, the clause would normally go past, but **universal truths and scientific facts** stay present: *the Earth **moves** round the Sun*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Board note: CBSE Class IX-X tests this mainly through gap-fill and editing items; ICSE often sets full transformation sentences; Cambridge IGCSE and MYP assess it inside continuous writing, where a single unexplained tense shift can cost you an accuracy band."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Tense is not decoration; it decides meaning in documents that matter.\n\nA witness statement that reads *When the police arrived, the driver left the scene* says the driver left **after** the police came. Change one word — *had left* — and the driver was already gone before they arrived. Lawyers argue over exactly this difference."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "*When the principal walked in, the students **had stopped** talking.* What does this tell you?",
+      "options": [
+        "They stopped talking as soon as she walked in.",
+        "They were already quiet before she walked in.",
+        "They kept talking after she walked in."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That would be *When the principal walked in, the students stopped talking*, the simple past, one event straight after the other.",
+        null,
+        "*had stopped* shows the talking was already over by then."
+      ],
+      "explain": "The past perfect puts *stopped talking* **before** *walked in*. Change it to *stopped* and the order flips: she walked in, then they stopped. One word, a different story, just like the witness statement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Scientific writing has its own conventions: **method in the simple past** (*The solution was heated to 60 degrees Celsius*), **established fact in the simple present** (*Enzymes denature above 45 degrees Celsius*), **findings in the past** (*The rate of reaction increased*). IB MYP Sciences and IGCSE Coursework both mark this consistency."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In the method section of a lab report, the usual convention is the simple present: *The beaker is filled with 50 ml of water.*",
+      "answer": false,
+      "why": "The method is written in the **simple past**: *The beaker was filled with 50 ml of water.* The simple present is kept for established facts.",
+      "explain": "Method in the simple past, established fact in the simple present, findings in the past."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Journalism uses the **present perfect** for breaking news (*Floods have displaced 4,000 families*) because the consequences are ongoing, then switches to the simple past for the detail (*The river breached its embankment at dawn*). Reading a news report and labelling every tense change is one of the fastest ways to internalise the grid."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-grammar-editing-and-language-use-l1/kerala-flood-2018.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Brown floodwater fills a road in Kerala up to the top of a gate. A house and palm trees stand behind the water.",
+        "caption": "Floodwater in Kerala, August 2018. A news report written while the water is still standing starts with the present perfect.",
+        "credit": {
+          "title": "File:Kerala flood 2018.jpg",
+          "author": "Smibinozone",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_flood_2018.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the water is still standing. You are writing the **first line** of a breaking-news report. Which opening follows the journalists' convention?",
+      "options": [
+        "Floods cut off hundreds of homes near Thrissur in 2018.",
+        "Floods have cut off hundreds of homes near Thrissur.",
+        "Floods had cut off hundreds of homes near Thrissur.",
+        "Floods are cutting off hundreds of homes near Thrissur since Tuesday."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The simple past with *in 2018* reports a finished event. Breaking news uses the present perfect because the consequences are still going on.",
+        null,
+        "*had cut off* needs a later past moment to look back from. A breaking-news line looks back from **now**.",
+        "*since Tuesday* needs the present perfect (continuous), not *are cutting*."
+      ],
+      "explain": "Breaking news opens with the **present perfect** (*have cut off*) because the result still matters now. The details then follow in the simple past: *The river rose two metres overnight.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which sentence has **no** tense error?",
+      "options": [
+        "I am knowing the answer since this morning.",
+        "She has finished her project yesterday.",
+        "When we reached the station, the train already left.",
+        "He has been learning the tabla for three years."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*know* is stative, so no *-ing*, and *since this morning* needs the present perfect: *I have known the answer since this morning.*",
+        "*yesterday* is a finished time, so the simple past: *She finished her project yesterday.*",
+        "Two past events: the earlier one needs the past perfect: *the train **had** already **left**.*",
+        null
+      ],
+      "explain": "*for three years* + an action still going on now = **present perfect continuous**: *has been learning*. Every other sentence breaks a rule from this lesson."
+    }
+  ]
+}

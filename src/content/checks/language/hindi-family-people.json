@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The Hindi word for *family* is **परिवार** (*parivār*), and the four people you will name first are **माता** (*mātā* — *mother*), **पिता** (*pitā* — *father*), **भाई** (*bhāī* — *brother*) and **बहन** (*bahan* — *sister*). Two of them are masculine (भाई, पिता) and two feminine (बहन, माता) — Hindi gives every noun a gender, and that gender decides the shape of the words you attach to it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Meera draws her family tree and colours the **feminine** words pink. Which two words are pink?",
+      "options": [
+        "भाई and पिता",
+        "बहन and माता",
+        "पिता and माता",
+        "भाई and बहन"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "भाई (brother) and पिता (father) are the two masculine words. Look for the two women in the family.",
+        null,
+        "पिता is the father, so it is masculine, even though it ends in -ā like माता.",
+        "भाई is the brother, a masculine word. Only one of these two is feminine."
+      ],
+      "explain": "**बहन** (sister) and **माता** (mother) are feminine; **भाई** (brother) and **पिता** (father) are masculine. For family words, the gender simply follows the person."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Same ending, different gender",
+      "body": "माता and पिता both end in the same *-ā* sound, but माता is feminine and पिता is masculine. Don't guess a family word's gender from its ending: ask *is this person a woman or a man?* and the gender follows."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/hindi-family-people/rakhi.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Close-up of a woman's hands tying a colourful rakhi, a decorated thread with red, green and gold beads, around a man's wrist.",
+        "caption": "On Raksha Bandhan, a sister ties a rakhi on her brother's wrist: a बहन and her भाई.",
+        "credit": {
+          "title": "File:A sister tying rakhi thread on the wrist of a brother on Hindu festival of Raksha Bandhan.jpg",
+          "author": "Diabolic Preacher",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_sister_tying_rakhi_thread_on_the_wrist_of_a_brother_on_Hindu_festival_of_Raksha_Bandhan.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: on Raksha Bandhan a sister ties a rakhi on her brother's wrist. Which two Hindi words name these two people?",
+      "options": [
+        "माता and पिता",
+        "बहन and माता",
+        "बहन and भाई",
+        "पिता and भाई"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "माता and पिता are the mother and the father. Raksha Bandhan is the festival of sisters and brothers.",
+        "बहन is right for the sister, but माता is the mother. Who gets the rakhi?",
+        null,
+        "भाई is right for the brother, but पिता is the father. Who ties the rakhi?"
+      ],
+      "explain": "The sister is the **बहन** and the brother is the **भाई**. Together, brothers and sisters are **भाई-बहन**, which is what Raksha Bandhan celebrates."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "At home most families actually say **माँ** (*māṁ* — *mum*) and **पापा** (*pāpā* — *dad*); माता and पिता are the respectful, written forms, usually with **जी** (*jī*) added — माता जी, पिता जी. Joined together they make a single word for *parents*: **माता-पिता** (*mātā-pitā*)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Riya from Lucknow is chatting at the dinner table. She is most likely to call her father **पिता जी** there, and **पापा** only on a school form.",
+      "answer": false,
+      "why": "It is the other way round. At home most children say **पापा**; **पिता** (with **जी**) is the respectful, written word you would see on a school form.",
+      "explain": "Home words: **माँ** and **पापा**. Respectful, written words: **माता जी** and **पिता जी**. Both pairs name the same people."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Masculine or feminine?",
+      "instructions": "Tap each family word into the right group. Think about the person, not the spelling.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "m", "label": "Masculine" },
+          { "id": "f", "label": "Feminine" }
+        ],
+        "items": [
+          { "text": "भाई (brother)", "group": "m" },
+          { "text": "पिता (father)", "group": "m" },
+          { "text": "पापा (dad)", "group": "m" },
+          { "text": "बहन (sister)", "group": "f" },
+          { "text": "माता (mother)", "group": "f" },
+          { "text": "माँ (mum)", "group": "f" }
+        ]
+      },
+      "explain": "The men of the family, **भाई**, **पिता** and **पापा**, are masculine; the women, **बहन**, **माता** and **माँ**, are feminine. Notice that पिता and पापा end in *-ā* and are still masculine."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**होना** (*honā*) is the verb *to be*, and it takes a different shape for each person: **मैं हूँ** (*maiṁ hūṁ* — *I am*), **तुम हो** (*tum ho* — *you are*, to a friend), **आप हैं** (*āp haiṁ* — *you are*, respectful) and **वह है** (*vah hai* — *he / she is*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You tell your best friend Kabir, *You are clever.* (होशियार = clever) Complete: तुम होशियार ___ ।",
+      "options": [
+        "हूँ",
+        "है",
+        "हैं",
+        "हो"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "हूँ belongs only to मैं (I). This sentence is about तुम.",
+        "है goes with वह (he / she). You are talking *to* Kabir, so the person is तुम.",
+        "हैं is the respectful form that goes with आप. With a best friend you use तुम.",
+        null
+      ],
+      "explain": "**तुम** always takes **हो**: *तुम होशियार हो।* Each person has its own form: मैं हूँ, तुम हो, आप हैं, वह है."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Hindi puts the verb at the **end**, so the order is person + description + verb: **मैं आरव हूँ।** (*maiṁ Ārav hūṁ* — *I am Aarav.*), **यह मेरी बहन है।** (*yah merī bahan hai* — *This is my sister.*), **तुम मेरे दोस्त हो।** (*tum mere dost ho* — *You are my friend.*)"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the words in Hindi order to say *This is my brother.*",
+      "items": [
+        "यह",
+        "मेरा",
+        "भाई",
+        "है"
+      ],
+      "explain": "**यह मेरा भाई है।** Person first (यह, *this*), then the description (मेरा भाई, *my brother*), and the verb **है** right at the end."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Move the verb to the end",
+      "body": "Say the English, then slide *am / is / are* to the very end: *I am Kabir* becomes *I Kabir am*, which is **मैं कबीर हूँ**. *She is my sister* becomes *she my sister is*: **वह मेरी बहन है**. The verb works like a full stop."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Kabir is a boy. When he talks about his sister, which do you think he says?",
+      "options": [
+        "मेरा बहन, because Kabir is a boy",
+        "मेरी बहन, because बहन is feminine",
+        "Either one is fine"
+      ],
+      "answer": 1,
+      "reveal": "He says **मेरी बहन**. The word for *my* matches the sister, not Kabir, so every boy and every girl says मेरी बहन.",
+      "explain": "मेरा and मेरी look at the person being described. The next card shows the rule."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The word for *my* shifts with the person you are talking about, not with you: **मेरा भाई** (*merā bhāī*, masculine) but **मेरी बहन** (*merī bahan*, feminine). A boy and a girl both say मेरी बहन."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Zoya is a girl. She points at her brother and says *This is my brother.* Which sentence is right?",
+      "options": [
+        "यह मेरी भाई है।",
+        "यह मेरा भाई है।",
+        "यह मेरा भाई हूँ।",
+        "यह मेरा भाई हो।"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "मेरी matches Zoya, but *my* matches the person described. भाई is masculine, so it is मेरा.",
+        null,
+        "मेरा is right, but हूँ belongs only to मैं. With यह the verb is है.",
+        "मेरा is right, but हो belongs to तुम. With यह the verb is है."
+      ],
+      "explain": "**यह मेरा भाई है।** मेरा matches masculine **भाई**, whoever is speaking, and यह takes **है**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Look right, not left",
+      "body": "To choose मेरा or मेरी, look at the word that comes *after* it, never at the speaker. मेरा भाई, मेरी बहन, मेरी माँ, मेरे पापा (respect makes it मेरे). The noun on the right decides."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Hindi has more than one word for *you*. **तुम** (*tum*) is for friends, classmates and younger cousins; **आप** (*āp*) is the respectful form for teachers, elders and people you have just met; **तू** (*tū*) is very intimate and is safest left alone until you know a family well."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "तुम or आप?",
+      "instructions": "Tap each person into the group you would use to say *you* to them.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "tum", "label": "तुम (friendly)" },
+          { "id": "aap", "label": "आप (respectful)" }
+        ],
+        "items": [
+          { "text": "Your classmate Arjun", "group": "tum" },
+          { "text": "Your younger cousin", "group": "tum" },
+          { "text": "Your best friend", "group": "tum" },
+          { "text": "Your class teacher", "group": "aap" },
+          { "text": "Your grandmother", "group": "aap" },
+          { "text": "A shopkeeper you have just met", "group": "aap" }
+        ]
+      },
+      "explain": "Friends, classmates and younger cousins get **तुम**. Teachers, elders and people you have just met get **आप**. When you are not sure, आप is the safe choice: nobody is upset by too much respect."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Respect stretches the verb as well. When you speak *about* an elder, Hindi uses the plural **हैं** even for one person: **मेरे पिता जी डॉक्टर हैं।** (*mere pitā jī ḍākṭar haiṁ* — *My father is a doctor.*) Writing *पिता जी डॉक्टर है* is less a grammar mistake than a manners one."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Your grandmother, **दादी जी**, is a doctor. Which sentence says *My grandmother is a doctor* with the right respect?",
+      "options": [
+        "मेरी दादी जी डॉक्टर है।",
+        "मेरी दादी जी डॉक्टर हो।",
+        "मेरी दादी जी डॉक्टर हैं।",
+        "मेरा दादी जी डॉक्टर हैं।"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This is grammatical for one person, but it sounds rude about an elder. Respect makes the verb plural.",
+        "हो belongs to तुम. It has nothing to do with an elder.",
+        null,
+        "हैं is right, but दादी is a woman, so *my* is मेरी, not मेरा."
+      ],
+      "explain": "**मेरी दादी जी डॉक्टर हैं।** मेरी matches the grandmother, and the elder takes the respectful plural **हैं**, even though she is one person."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "आप हैं is used only when you are speaking to more than one person.",
+      "answer": false,
+      "why": "आप is the respectful *you*, used for one teacher or one elder too. Respect, not the number of people, is what brings in **हैं**.",
+      "explain": "With आप, and when talking about an elder, Hindi uses **हैं** even for a single person. That is how the language shows respect."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The first real test of these words is usually a phone call from an aunt or a grandmother. She asks **तुम कैसे हो?** (*tum kaise ho?* — *how are you?*, to a boy; **कैसी हो?** *kaisī ho?* to a girl), and you answer **मैं ठीक हूँ।** (*maiṁ ṭhīk hūṁ* — *I am fine.*)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Nani phones and asks Zoya, a girl, how she is. Which question does Nani use?",
+      "options": [
+        "तुम कैसी हो?",
+        "तुम कैसे हो?",
+        "तुम कैसी हूँ?",
+        "आप कैसे हैं?"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "कैसे is what Nani would ask a boy. Zoya is a girl.",
+        "हूँ belongs only to मैं. Nani is speaking to Zoya, so the verb goes with तुम: हो.",
+        "आप is the respectful you. A grandmother speaking to her granddaughter uses the friendly तुम."
+      ],
+      "explain": "**तुम कैसी हो?** The word for *how* matches the child being asked: कैसी for a girl, कैसे for a boy. Zoya answers **मैं ठीक हूँ।**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Then comes the question almost every such call contains: **माता जी कहाँ हैं?** (*mātā jī kahāṁ haiṁ?* — *where is your mother?*). Answer with the honorific plural — **वे बाहर हैं।** (*ve bāhar haiṁ* — *she is out*) — and you have done the polite thing without stopping to think about grammar at all."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Your aunt asks **पिता जी कहाँ हैं?** Your father is at home (घर पर = at home). Which is the polite answer?",
+      "options": [
+        "वह घर पर है।",
+        "वे घर पर हो।",
+        "वे घर पर हैं।",
+        "मैं घर पर हूँ।"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This would be fine for a friend or a younger cousin, but पिता जी is an elder. Respect makes it plural: वे … हैं.",
+        "वे is right, but हो belongs to तुम. वे takes हैं.",
+        null,
+        "That says where *you* are. Your aunt asked about your father."
+      ],
+      "explain": "**वे घर पर हैं।** Your father is an elder, so he takes the respectful plural **हैं**, just like *वे बाहर हैं*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Elder in the sentence? Reach for हैं",
+      "body": "If the sentence is about माता जी, पिता जी, दादी जी or a teacher, the verb is **हैं** and the *my* word becomes मेरे or stays मेरी. A **जी** in the sentence is your reminder."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: on Teachers' Day you say *You are my teacher* to your class teacher, Mrs Iyer. Which sentence is right?",
+      "options": [
+        "तुम मेरी अध्यापिका हो।",
+        "आप मेरी अध्यापिका है।",
+        "आप मेरा अध्यापिका हैं।",
+        "आप मेरी अध्यापिका हैं।"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "तुम is for friends and classmates. A teacher gets the respectful आप.",
+        "आप is right, but आप always takes हैं, never है.",
+        "अध्यापिका is a female teacher, a feminine word, so *my* is मेरी.",
+        null
+      ],
+      "explain": "**आप मेरी अध्यापिका हैं।** Three choices at once: **आप** for a teacher, **मेरी** to match feminine अध्यापिका, and **हैं** because आप always takes it."
+    }
+  ]
+}

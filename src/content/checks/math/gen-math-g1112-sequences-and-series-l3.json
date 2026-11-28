@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **geometric progression (GP)** is a sequence in which each term is the previous term multiplied by a *constant*, the **common ratio** `r = aₙ / aₙ₋₁`.\n\nWith first term `a`, the terms are\n`a, ar, ar², ar³, …`\nso the **nth term** is\n`aₙ = a · r^(n − 1)`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A GP starts 2, 10, 50, … What is its 5th term? ___",
+      "accepted": [
+        "1250"
+      ],
+      "explain": "a = 2 and r = 5, so a₅ = 2 × 5⁴ = 2 × 625 = **1250**. The power is n − 1 = 4, one less than the position."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The common ratio sets the character:\n- `r > 1`: growth (e.g. 3, 6, 12, 24, … with a = 3, r = 2)\n- `0 < r < 1`: decay (e.g. 16, 8, 4, 2, …)\n- `r < 0`: signs alternate (e.g. 2, −6, 18, −54, …)\n\n**Test for a GP:** the ratio `aₙ / aₙ₋₁` must be the same for every pair."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Growth, decay or zig-zag?",
+      "instructions": "Find the common ratio of each GP, then sort it by what r does.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "grow",
+            "label": "Growth (r > 1)"
+          },
+          {
+            "id": "decay",
+            "label": "Decay (0 < r < 1)"
+          },
+          {
+            "id": "alt",
+            "label": "Signs alternate (r < 0)"
+          }
+        ],
+        "items": [
+          {
+            "text": "5, 15, 45, 135",
+            "group": "grow"
+          },
+          {
+            "text": "1, 1.1, 1.21, 1.331",
+            "group": "grow"
+          },
+          {
+            "text": "1000, 100, 10, 1",
+            "group": "decay"
+          },
+          {
+            "text": "64, 48, 36, 27",
+            "group": "decay"
+          },
+          {
+            "text": "3, −12, 48, −192",
+            "group": "alt"
+          },
+          {
+            "text": "−2, 4, −8, 16",
+            "group": "alt"
+          }
+        ]
+      },
+      "explain": "Divide a term by the one before. r = 3 and r = 1.1 grow; r = 0.1 and r = ¾ shrink; r = −4 and r = −2 flip the sign every step."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which list is a geometric progression?",
+      "options": [
+        "2, 6, 10, 14",
+        "1, 4, 9, 16",
+        "2, 4, 8, 14",
+        "2, 6, 18, 54"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This adds 4 each time: it is an AP, not a GP.",
+        "6/2 test: 4/1 = 4 but 9/4 = 2.25. The ratio changes, so these are square numbers, not a GP.",
+        "4/2 = 2 and 8/4 = 2, but 14/8 is not 2. The ratio must hold for every pair.",
+        null
+      ],
+      "explain": "6/2 = 18/6 = 54/18 = 3: the ratio is the same every time, so **2, 6, 18, 54** is a GP with r = 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Geometric mean.** If `a, b, c` are in GP then `b/a = c/b`, so `b² = ac`, giving `b = √(ac)`, the **geometric mean (GM)** of a and c. The essential contrast: an AP *adds* a constant, a GP *multiplies* by a constant."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Halfway by adding, halfway by multiplying",
+      "body": "Between 2 and 18: the **AM** is halfway by adding, (2 + 18)/2 = 10. The **GM** is halfway by multiplying, √(2 × 18) = 6, because 2 × 3 = 6 and 6 × 3 = 18. Same two numbers, two different middles."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the geometric mean of 3 and 27. ___",
+      "accepted": [
+        "9"
+      ],
+      "explain": "GM = √(3 × 27) = √81 = **9**. Check: 3, 9, 27 is a GP with r = 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "To sum `Sₙ = a + ar + ar² + … + ar^(n−1)`, use a clever subtraction. Multiply the whole sum by r:\n`r·Sₙ = ar + ar² + … + arⁿ`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "You have Sₙ on one line and r·Sₙ on the line below. What should you do next?",
+      "options": [
+        "Add the two lines together",
+        "Subtract one line from the other, so the middle terms cancel",
+        "Divide both lines by r"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding doubles most terms instead of removing them.",
+        null,
+        "Dividing by r just undoes the multiplying; nothing new is learned."
+      ],
+      "explain": "Both lines share ar, ar², … , ar^(n−1), so subtracting wipes them all out and leaves only a and arⁿ."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Subtracting the first line from the second, almost everything cancels:\n`Sₙ − r·Sₙ = a − arⁿ`, so `Sₙ(1 − r) = a(1 − rⁿ)`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Hence, for `r ≠ 1`:\n`Sₙ = a(1 − rⁿ)/(1 − r) = a(rⁿ − 1)/(r − 1)`."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "i8THsl3AYFI",
+        "duration": 578,
+        "title": "Formula for a finite geometric series | Sequences, series and induction | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "i8THsl3AYFI",
+          "title": "Formula for a finite geometric series | Sequences, series and induction | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "the same trick on the board: write the sum, multiply every term by r, then subtract so that almost every term cancels and the formula drops out."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video's trick leaves only two terms after subtracting. Try it: S = 1 + 2 + 4 + 8 + 16 and 2S = 2 + 4 + 8 + 16 + 32. What is 2S − S?",
+      "options": [
+        "31",
+        "32",
+        "15",
+        "30"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "32 is the last term of 2S. The 1 at the start of S is still left over: 32 − 1.",
+        "That is S without its last term. Line the two sums up and cancel the matching terms.",
+        "Only 2, 4, 8 and 16 cancel. What's left is 32 − 1."
+      ],
+      "explain": "2, 4, 8 and 16 cancel, leaving 32 − 1 = **31**. And 2S − S = S, so the sum is 31. Check: 1 + 2 + 4 + 8 + 16 = 31."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "The two forms are identical — use `(rⁿ − 1)/(r − 1)` when `r > 1` to keep the numbers positive, and `(1 − rⁿ)/(1 − r)` when `0 < r < 1`.\n\n*Special case:* if `r = 1` every term equals a, so `Sₙ = na`."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "rⁿ in the sum, r^(n−1) in the term",
+      "body": "The nth **term** uses r^(n−1); the **sum** of n terms uses rⁿ. Mix them up and every answer is off. Quick test with n = 1: S₁ = a(r¹ − 1)/(r − 1) = a. If your formula doesn't give a, fix the power."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Find 4 + 2 + 1 + ½ (four terms of a GP with r = ½).",
+      "options": [
+        "8",
+        "7.5",
+        "3.75",
+        "7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "8 is what the sum would reach if it went on forever. Four terms fall a little short.",
+        null,
+        "That is a(1 − rⁿ) = 4 × 15/16, but you still have to divide by 1 − r = ½.",
+        "That leaves off the last term, ½."
+      ],
+      "explain": "Since r < 1, use a(1 − rⁿ)/(1 − r) = 4(1 − 1/16)/(½) = 8 × 15/16 = **7.5**. Check: 4 + 2 + 1 + 0.5 = 7.5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**(a) A term.** 6th term of 5, 10, 20, …: `a = 5, r = 2`, so `a₆ = 5 · 2⁵ = 5 × 32 = 160`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Find the 7th term of the GP 1, −2, 4, … ___",
+      "accepted": [
+        "64"
+      ],
+      "explain": "a = 1 and r = −2, so a₇ = 1 × (−2)⁶ = **64**. An even power makes the sign positive: odd-numbered terms are positive here."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**(b) A sum.** Sum of the first 8 terms of 1, 3, 9, 27, …: `a = 1, r = 3`,"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Sum of the first 8 terms of 1, 3, 9, 27, … with a = 1 and r = 3. What's the next step?",
+      "options": [
+        "Use aₙ = a · r^(n−1) with n = 8",
+        "Use Sₙ = na, because a = 1",
+        "Use Sₙ = a(rⁿ − 1)/(r − 1), since r > 1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That gives only the 8th term, 2187, not the sum of all eight.",
+        "Sₙ = na is only for r = 1, when every term is the same.",
+        null
+      ],
+      "reveal": "`S₈ = (3⁸ − 1)/(3 − 1) = (6561 − 1)/2 = 3280`.",
+      "explain": "With r > 1 the (rⁿ − 1)/(r − 1) form keeps every number positive: (6561 − 1)/2 = 3280."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**(c) Finding r.** If `a = 2` and the 4th term is 54, then `ar³ = 54 ⇒ 2r³ = 54 ⇒ r³ = 27 ⇒ r = 3`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A GP of positive numbers has a = 5 and 3rd term 45. What is r?",
+      "options": [
+        "9",
+        "40",
+        "3",
+        "4.5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "9 is r², not r. The 3rd term is ar², so take the square root.",
+        "That treats it as an AP, adding 40. A GP multiplies.",
+        null,
+        "45 ÷ 10? The 3rd term is ar², so divide by a first: r² = 45 ÷ 5."
+      ],
+      "explain": "ar² = 45, so 5r² = 45, r² = 9 and **r = 3** (the terms are positive). Check: 5, 15, 45."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**(d) Geometric mean.** GM of 4 and 25 is `√(4 × 25) = √100 = 10`, and indeed 4, 10, 25 form a GP with r = 2.5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A GP is the mathematics of *repeated percentage change* — arguably the most important sequence in finance and science.\n\n- **Compound interest:** money multiplies by (1 + i) each period, so successive balances form a GP. This single idea underlies loans, investments and pensions.\n- **Population and viral spread:** each generation multiplies by a growth factor (R₀ in epidemics)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "₹10,000 is invested at 10% compound interest, so it multiplies by 1.1 each year. What is the balance after 2 years? ₹___",
+      "accepted": [
+        "12100",
+        "12,100"
+      ],
+      "explain": "10,000 × 1.1 = 11,000, then 11,000 × 1.1 = **₹12,100**. Simple interest would give only ₹12,000: compounding earns interest on the interest."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Radioactive and drug decay:** a fixed fraction remains each period (a half-life is r = ½).\n- **Reducing-balance depreciation:** an asset loses a fixed percentage of its *current* value each year.\n- **Music:** the equal-tempered scale is a GP of frequencies with r = 2^(1/12) — twelve steps double the pitch (an octave).\n\nWhenever a quantity is multiplied by the same factor each step, it is a GP."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sequences-and-series-l3/half-life-graph.jpg",
+        "width": 960,
+        "height": 538,
+        "alt": "A graph of N, in thousands, against time t in minutes. The curve starts at 1.0 at t = 0, falls to 0.5 at t = 2, 0.25 at t = 4, and keeps halving, getting closer and closer to zero by t = 14.",
+        "caption": "A real decay graph. The amount halves every 2 minutes, so the readings at t = 0, 2, 4, 6, … form a GP with r = ½.",
+        "credit": {
+          "title": "File:Half-life example graph.jpg",
+          "author": "Pradana Aumars",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Half-life_example_graph.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the graph: N starts at 1000 and halves every 2 minutes. What is N at t = 8 minutes?",
+      "options": [
+        "125",
+        "0",
+        "62.5",
+        "250"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "125 is at t = 6. One more halving takes it to t = 8.",
+        "A GP with r = ½ never reaches 0: it only gets closer and closer.",
+        null,
+        "250 is at t = 4. Count the halvings: 8 minutes is four of them."
+      ],
+      "explain": "8 minutes is 4 half-lives: 1000 × (½)⁴ = 1000 ÷ 16 = **62.5**. The terms 1000, 500, 250, 125, 62.5 are a GP."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sequences-and-series-l3/piano-octaves.png",
+        "width": 420,
+        "height": 86,
+        "alt": "A long piano keyboard with brackets above and below marking the octaves, numbered 0 to 8. Each octave contains 12 keys, white and black together.",
+        "caption": "A piano keyboard split into numbered octaves. Each octave has 12 keys, and going up one octave doubles the frequency.",
+        "credit": {
+          "title": "File:PianoKeysWithOctavesNumbered.png",
+          "author": "Cyndaquazy",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PianoKeysWithOctavesNumbered.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the keyboard picture. A note has frequency 220 Hz. What is the same note three octaves higher?",
+      "options": [
+        "880 Hz",
+        "1760 Hz",
+        "660 Hz",
+        "2640 Hz"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "880 Hz is two octaves up: 220 × 2 × 2. Double once more.",
+        null,
+        "That adds 220 three times. Each octave multiplies by 2: it is a GP, not an AP.",
+        "That multiplies by 12, the number of keys in one octave. Each octave just doubles."
+      ],
+      "explain": "Each octave multiplies by 2: 220 × 2³ = 220 × 8 = **1760 Hz**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A car that loses 15% of its current value each year loses the same number of rupees every year.",
+      "answer": false,
+      "why": "15% of a smaller value is a smaller amount. The value is multiplied by 0.85 each year, a GP, so the rupee loss shrinks year by year.",
+      "explain": "Same **amount** each step is an AP; same **percentage** each step is a GP. Reducing-balance depreciation is a GP."
+    }
+  ]
+}

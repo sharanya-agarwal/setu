@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Meet the family: **la madre** (*mother*), **el padre** (*father*), **el hermano / la hermana** (*brother / sister*), **el abuelo / la abuela** (*grandfather / grandmother*) and **el tío / la tía** (*uncle / aunt*). Notice the pattern — the **-o** ending is usually masculine and **-a** feminine, with *el* or *la* to match."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Riya is showing a photo of her mother's brother to a friend in Madrid. Which words does she use for him?",
+      "options": [
+        "la tía",
+        "el abuelo",
+        "el tío",
+        "el hermano"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "La tía is *aunt*: the -a ending and *la* tell you it is a woman.",
+        "El abuelo is *grandfather*. Her mother's brother is one generation younger than that.",
+        null,
+        "El hermano is *brother*: that would be Riya's own brother, not her mother's."
+      ],
+      "explain": "Your mother's brother is your *uncle*: **el tío**. His partner word, with the feminine -a ending, is **la tía** (*aunt*)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Learn one, get two",
+      "body": "Most family words come in pairs: learn **hermano**, **abuelo** or **tío** and just swap -o for -a to get the woman. Watch out for **madre** and **padre**: they both end in -e, so learn them with *la* and *el*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "El or la?",
+      "instructions": "Each family word needs its little partner word. Tap each one into the el group (masculine) or the la group (feminine).",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "el",
+            "label": "el (masculine)"
+          },
+          {
+            "id": "la",
+            "label": "la (feminine)"
+          }
+        ],
+        "items": [
+          {
+            "text": "padre",
+            "group": "el"
+          },
+          {
+            "text": "abuelo",
+            "group": "el"
+          },
+          {
+            "text": "tío",
+            "group": "el"
+          },
+          {
+            "text": "hermano",
+            "group": "el"
+          },
+          {
+            "text": "madre",
+            "group": "la"
+          },
+          {
+            "text": "abuela",
+            "group": "la"
+          },
+          {
+            "text": "tía",
+            "group": "la"
+          },
+          {
+            "text": "hermana",
+            "group": "la"
+          }
+        ]
+      },
+      "explain": "Words ending in **-o** take **el**; words ending in **-a** take **la**. **Padre** and **madre** both end in -e, so you have to know them: **el padre**, **la madre**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "One surprise: the masculine plural covers a mixed group. **Mis hermanos** can mean *my brothers* or *my brothers and sisters*, and **mis padres** means *my parents*, not 'my fathers'. Context tells you which is meant."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir writes: *Tengo dos hermanos: Arjun y Meera.* Arjun is a boy and Meera is a girl. What does **hermanos** mean here?",
+      "options": [
+        "Two brothers",
+        "A brother and a sister",
+        "Two sisters",
+        "Two cousins"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Meera is a girl, so they can't both be brothers. The masculine plural also covers a mixed group.",
+        null,
+        "Sisters would be *hermanas*. Arjun is a boy, so the group is mixed.",
+        "Hermanos is from *hermano*, brother. It is about siblings, not cousins."
+      ],
+      "explain": "The masculine plural **hermanos** covers a mixed group, so here it means *a brother and a sister*. The names tell you which meaning is right."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Padres are parents",
+      "body": "Don't translate **mis padres** as *my fathers*. Almost always it means *my parents*: your mother and father together."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/family-friends/familia-carlos-iv.jpg",
+        "width": 960,
+        "height": 801,
+        "alt": "A large painting of about thirteen people in fine clothes standing in a palace room. A king with a sash and medals and a queen in a gold dress stand in the middle with young children; other relatives stand on both sides, and a woman on the right holds a baby.",
+        "caption": "*La familia de Carlos IV*, painted by the Spanish artist Francisco de Goya in 1800-1801. King Carlos IV and Queen María Luisa stand in the middle with their children, surrounded by other relatives, including a baby grandson.",
+        "credit": {
+          "title": "File:La familia de Carlos IV, por Francisco de Goya.jpg",
+          "author": "Francisco Goya",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV%2C_por_Francisco_de_Goya.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. The king and queen in the middle are the mother and father of the young children. In Spanish, the children would call the two of them…",
+      "options": [
+        "mis abuelos",
+        "mis tíos",
+        "mis hermanos",
+        "mis padres"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Mis abuelos are grandparents. In the painting, the king and queen would be *abuelos* to the baby grandson, not to their own children.",
+        "Mis tíos are uncles and aunts: your parents' brothers and sisters.",
+        "Mis hermanos are brothers and sisters: the children are *hermanos* to each other.",
+        null
+      ],
+      "explain": "A mother and father together are **mis padres**, *my parents*. The masculine plural covers the mixed pair, just as **mis hermanos** can cover brothers and sisters."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Guess before you read: how do you think a Spanish speaker says *I am twelve years old*?",
+      "options": [
+        "Soy doce años",
+        "Tengo doce años",
+        "Estoy doce"
+      ],
+      "answer": 1,
+      "reveal": "Spanish says **Tengo doce años**, literally *I have twelve years*. Age is something you *have*, not something you *are*.",
+      "explain": "The next card shows which verb describes people and which one does the job for age."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two little verbs do most of the work when you talk about people. **Ser** (*to be*) describes what someone is like: **soy** (*I am*), **eres** (*you are*), **es** (*he/she is*) — *Mi prima es inteligente*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Aarav is describing his cousin to a pen-friend in Mexico. Complete: *Mi primo ___ inteligente.*",
+      "options": [
+        "soy",
+        "eres",
+        "es",
+        "tengo"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Soy means *I am*. Aarav is talking about his cousin, not himself.",
+        "Eres means *you are*: it is for talking to someone.",
+        null,
+        "Tengo means *I have*. To say what someone is like, use *ser*."
+      ],
+      "explain": "Talking about one other person, *he is* is **es**: *Mi primo es inteligente*. **Ser** describes what someone is like."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Tener** (*to have*) — **tengo, tienes, tiene** — is for possessions… and, surprisingly, for age. Spanish speakers don't say 'I am twelve'; they say **Tengo doce años** (*I have twelve years*). Using *ser* for age is the classic beginner slip, so drill the real pattern early: *¿Cuántos años tienes? — Tengo trece años.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Isha's grandfather has just turned seventy. Which sentence says so correctly?",
+      "options": [
+        "Mi abuelo es setenta años.",
+        "Mi abuelo tiene setenta años.",
+        "Mi abuelo tienes setenta años.",
+        "Mi abuelo soy setenta años."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the classic slip: age takes *tener*, not *ser*.",
+        null,
+        "Right verb, wrong person: *tienes* means *you have*. For *he*, use *tiene*.",
+        "Soy means *I am*, and age doesn't use *ser* at all."
+      ],
+      "explain": "Age uses **tener**, and for *he/she* the form is **tiene**: *Mi abuelo tiene setenta años* (literally *my grandfather has seventy years*)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "You have your candles",
+      "body": "Picture your birthday cake: you **have** the candles on it. That's why age uses **tener**: *tengo trece años*, I have thirteen years."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "*Soy trece años* is a correct way to say *I am thirteen* in Spanish.",
+      "answer": false,
+      "why": "Age takes tener, so it is *Tengo trece años*. *Soy trece años* copies the English word for word.",
+      "explain": "Using **ser** for age is the classic beginner slip. Say **Tengo trece años**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Ser or tener?",
+      "instructions": "Your friend Sara is describing her sister. Which verb does each ending need? Tap each phrase into the ser group (what she is like) or the tener group (what she has, or her age).",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ser",
+            "label": "Ser: es…"
+          },
+          {
+            "id": "tener",
+            "label": "Tener: tiene…"
+          }
+        ],
+        "items": [
+          {
+            "text": "…inteligente",
+            "group": "ser"
+          },
+          {
+            "text": "…simpática",
+            "group": "ser"
+          },
+          {
+            "text": "…alta",
+            "group": "ser"
+          },
+          {
+            "text": "…once años",
+            "group": "tener"
+          },
+          {
+            "text": "…quince años",
+            "group": "tener"
+          },
+          {
+            "text": "…una bicicleta",
+            "group": "tener"
+          }
+        ]
+      },
+      "explain": "What someone is like takes **ser**: *es inteligente, es simpática, es alta*. Ages and possessions take **tener**: *tiene once años, tiene una bicicleta*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Adjectives agree with the person they describe. A tall boy is **alto**; a tall girl is **alta**: *Mi hermano es alto, mi hermana es alta*. Adjectives ending in **-e**, like **inteligente**, stay the same for everyone."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Priya is the tallest girl in her class in Pune. Complete: *Priya es ___.*",
+      "options": [
+        "alto",
+        "alta",
+        "altos",
+        "alte"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Alto is for a boy. Priya is a girl, so the ending changes to -a.",
+        null,
+        "Altos is plural, for more than one person.",
+        "There is no form *alte*. Only adjectives that already end in -e, like *inteligente*, use -e."
+      ],
+      "explain": "The adjective agrees with Priya, a girl: **alta**. For a boy it would be **alto**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "-e words never change",
+      "body": "Before you change an ending, look at it. If the adjective ends in **-o**, switch to **-a** for a girl. If it ends in **-e**, like **inteligente**, leave it alone: it fits everyone."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "To describe a clever girl, you write *Mi hermana es inteligenta*.",
+      "answer": false,
+      "why": "Inteligente ends in -e, so it stays the same for everyone: *Mi hermana es inteligente*.",
+      "explain": "Only **-o** adjectives change to **-a**. Adjectives ending in **-e** stay the same for boys and girls."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "For hair and eyes, Spanish reaches for *tener* again: **Tiene el pelo castaño** (*he/she has brown hair*), **Tiene los ojos verdes** (*green eyes*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Meera has green eyes. Complete: *Meera ___ los ojos verdes.*",
+      "options": [
+        "es",
+        "soy",
+        "tiene"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "English says *her eyes are green*, but Spanish uses *tener* for hair and eyes.",
+        "Soy means *I am*, and hair and eyes don't use *ser* anyway.",
+        null
+      ],
+      "explain": "Hair and eyes take **tener**: *Meera tiene los ojos verdes*, literally *Meera has the green eyes*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now paint a whole portrait. Your friend Elena is short and kind, with black hair and brown eyes. Which description gets every verb and ending right?",
+      "options": [
+        "Mi amiga Elena es bajo y simpático. Tiene el pelo negro y los ojos marrones.",
+        "Mi amiga Elena es baja y simpática. Es el pelo negro y los ojos marrones.",
+        "Mi amiga Elena es baja y simpática. Tiene el pelo negro y los ojos marrones."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Elena is a girl, so the adjectives need -a endings: *baja* and *simpática*.",
+        "Hair and eyes take *tener*, not *ser*: *tiene el pelo negro*.",
+        null
+      ],
+      "reveal": "Put it all together and you can paint a portrait in words: *Mi amiga Elena es baja y simpática. Tiene el pelo negro y los ojos marrones.*",
+      "explain": "**Ser** with feminine adjectives for what Elena is like (*es baja y simpática*), then **tener** for her hair and eyes (*tiene el pelo negro y los ojos marrones*)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Reading tasks often hand you a short text and ask you to pull out details. Try this one:\n\n*Me llamo Lucía y tengo trece años. Mi madre se llama Carmen. Tengo un hermano, Pablo, que tiene ocho años. Mi abuela vive con nosotros — es muy divertida.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In Lucía's text, how old is her brother Pablo?",
+      "options": [
+        "Thirteen",
+        "Three",
+        "Eight",
+        "We aren't told"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Thirteen (*trece*) is Lucía's own age: *tengo trece años*.",
+        "Look for *tiene … años* right after Pablo's name.",
+        null,
+        "We are told: *Pablo, que tiene ocho años*."
+      ],
+      "explain": "*Pablo, que tiene **ocho** años*: Pablo is **eight**. The word **años** right after a number is your signal that an age is coming."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Who is Carmen?",
+      "options": [
+        "Lucía's mother",
+        "Lucía's sister",
+        "Lucía's grandmother",
+        "Lucía's friend"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Lucía has a brother, Pablo. Look at the sentence with Carmen's name.",
+        "The grandmother is mentioned, but not by name.",
+        "Carmen is family: *Mi madre se llama Carmen*."
+      ],
+      "explain": "*Mi **madre** se llama Carmen*: Carmen is Lucía's **mother**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In Lucía's text, her grandmother lives with the family.",
+      "answer": true,
+      "why": "*Mi abuela vive con nosotros* means *my grandmother lives with us*.",
+      "explain": "**Mi abuela** is *my grandmother*, and she *vive con nosotros*, lives with us."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "How old is Pablo? Who lives with the family? Hunting for names, ages and relationships is exactly the skill examiners reward — and it works even when you don't know every single word."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Hunt the signal words",
+      "body": "Scan for signal words before you read every line: **se llama** or **me llamo** points to a name, a number before **años** is an age, and **madre, hermano, abuela** tell you who's who."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check. Aditi writes: *Tengo doce años. Mi hermana Kavya es alta y tiene el pelo castaño.* Which statement is true?",
+      "options": [
+        "Kavya is twelve and short.",
+        "Aditi is twelve, and Kavya is tall with brown hair.",
+        "Aditi is tall with brown hair.",
+        "Kavya is Aditi's brother."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Tengo doce años* is about the writer, Aditi. And *alta* means tall.",
+        null,
+        "The description *es alta y tiene el pelo castaño* comes after *mi hermana Kavya*: it is about Kavya.",
+        "*Mi hermana* means *my sister*, and *alta* has the feminine -a ending."
+      ],
+      "explain": "*Tengo doce años* tells you **Aditi is twelve**. *Mi hermana Kavya es alta y tiene el pelo castaño* tells you her **sister** is **tall** (ser) with **brown hair** (tener)."
+    }
+  ]
+}

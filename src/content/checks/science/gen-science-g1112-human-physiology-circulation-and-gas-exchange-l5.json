@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The lungs contain roughly 300–500 million **alveoli**, giving a total gas-exchange surface area of about **70 m²**. Each alveolus is adapted so that oxygen loads into the blood and carbon dioxide leaves as fast as possible:\n- **Large surface area** — many alveoli provide a huge area for diffusion."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Why do your lungs hold hundreds of millions of tiny alveoli instead of one big air bag of the same volume?",
+      "options": [
+        "Tiny sacs hold more air in total",
+        "Many tiny sacs give a far larger surface area for diffusion",
+        "Tiny sacs are easier for the heart to pump through",
+        "Tiny sacs keep the air warmer"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The total volume is the same in both cases; what changes is the surface area.",
+        null,
+        "The heart pumps blood, not air. The sacs matter for the exchange surface.",
+        "Warming the air happens in the nose and airways; that isn't why alveoli are tiny."
+      ],
+      "explain": "Splitting the same volume into many tiny sacs gives a huge **surface area**: about **70 m²** in total, which lets gases diffuse fast."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Thin walls** — the alveolar wall is a single layer of flattened **squamous epithelium**, and the capillary wall is a single layer of endothelium. Together the diffusion distance is only about **0.5 µm**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l5/alveolus.png",
+        "width": 960,
+        "height": 721,
+        "alt": "A diagram of one round alveolus, wrapped by a capillary that is blue on the left (deoxygenated blood coming from the heart) and red on the right (oxygenated blood going to the heart). Its wall is made of thin, flat type I pneumocytes with a few rounder orange type II pneumocytes. Green arrows show oxygen moving from the alveolus into the blood, and grey arrows show carbon dioxide moving from the blood into the alveolus.",
+        "caption": "One alveolus and its capillary. Oxygen (green arrows) diffuses into the blood and carbon dioxide (grey arrows) diffuses out, across a wall of thin, flat cells.",
+        "credit": {
+          "title": "File:An annotated diagram of an alveolus.svg",
+          "author": "Katherinebutler1331",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_annotated_diagram_of_an_alveolus.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Oxygen crosses from the alveolus into the capillary through the thin, flat cells of the wall. Why does it matter that they are so flat?",
+      "options": [
+        "Flat cells make more surfactant",
+        "Flat cells let more blood flow past",
+        "Together with the one-cell capillary wall, they make the diffusion distance only about 0.5 µm",
+        "Flat cells pump oxygen across using ATP"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "In the picture, surfactant comes from the rounder type II cells, not the flat ones.",
+        "Blood flow depends on the capillaries, not the shape of the alveolar cells.",
+        null,
+        "Gas exchange is diffusion: no ATP and no pumping."
+      ],
+      "explain": "A single layer of flattened **squamous epithelium** next to a one-cell-thick capillary wall gives a diffusion distance of only about **0.5 µm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Dense capillary network** — surrounding capillaries carry blood close to every alveolus and constantly remove oxygenated blood, **maintaining the concentration gradient**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Moist lining with surfactant** — a film of fluid lets gases dissolve; **surfactant** (a phospholipid) lowers surface tension so alveoli do not collapse and less effort is needed to inflate them. (Premature babies may lack surfactant, causing respiratory distress syndrome.)\n- **Ventilation** — breathing constantly replaces alveolar air, keeping alveolar pO₂ high and pCO₂ low."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "What does each feature do?",
+      "instructions": "Tap each feature of the lungs into the way it speeds up gas exchange.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "area",
+            "label": "Bigger surface area"
+          },
+          {
+            "id": "dist",
+            "label": "Shorter distance"
+          },
+          {
+            "id": "grad",
+            "label": "Keeps the gradient steep"
+          }
+        ],
+        "items": [
+          {
+            "text": "300–500 million alveoli",
+            "group": "area"
+          },
+          {
+            "text": "About 70 m² of exchange surface",
+            "group": "area"
+          },
+          {
+            "text": "Alveolar wall is one layer of flattened cells",
+            "group": "dist"
+          },
+          {
+            "text": "Capillary wall is one cell thick",
+            "group": "dist"
+          },
+          {
+            "text": "Blood constantly carries oxygenated blood away",
+            "group": "grad"
+          },
+          {
+            "text": "Breathing keeps replacing the air in the alveoli",
+            "group": "grad"
+          }
+        ]
+      },
+      "explain": "Many alveoli give a **large area**; thin walls give a **short distance**; blood flow and ventilation keep the **concentration gradient** steep. Each one speeds up diffusion."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A baby born very early, at 28 weeks, may struggle to breathe because her alveoli don't yet have enough surfactant and tend to collapse.",
+      "answer": true,
+      "why": "**Surfactant** lowers surface tension so alveoli don't collapse. Premature babies may not make enough yet, which causes respiratory distress syndrome.",
+      "explain": "Surfactant is a phospholipid in the moist lining of the alveoli; without it, every breath takes much more effort."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "8NUxvJS-_0k",
+        "title": "How do lungs work? - Emma Bryce",
+        "channel": "TED-Ed",
+        "duration": 201,
+        "verified": {
+          "at": "2026-11-25",
+          "method": "oembed",
+          "id": "8NUxvJS-_0k",
+          "title": "How do lungs work? - Emma Bryce",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how air reaches the alveoli, what the capillaries around them do, and why the lungs need such an enormous surface."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows the alveoli wrapped in tiny blood vessels. What do those capillaries do for gas exchange?",
+      "options": [
+        "They keep carrying oxygenated blood away, so the oxygen gradient stays steep",
+        "They make surfactant",
+        "They push air into the alveoli",
+        "They make the alveolar wall thicker and stronger"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Surfactant is made by cells of the alveolar wall, not by the blood vessels.",
+        "Air moves in because of the pressure changes of breathing, not because of the capillaries.",
+        "A thicker wall would slow diffusion. The capillary wall is just one cell thick."
+      ],
+      "explain": "The **dense capillary network** brings blood close to every alveolus and constantly removes oxygenated blood, **maintaining the concentration gradient**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Blood arriving at the lungs is full of carbon dioxide from the body. Which way do you think the CO₂ moves?",
+      "options": [
+        "From the blood into the alveolus",
+        "From the alveolus into the blood",
+        "It doesn't move: only oxygen crosses"
+      ],
+      "answer": 0,
+      "reveal": "CO₂ moves from the blood (higher partial pressure) into the alveolus (lower partial pressure), while O₂ moves the other way.",
+      "explain": "Each gas moves down **its own** partial-pressure gradient, so the two gases can cross in opposite directions at the same time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Gases diffuse from a region of **higher partial pressure** to one of **lower partial pressure**. Typical values (in kPa):\n\n**At the alveoli:**\n- Alveolar air: pO₂ ≈ 13.3 kPa, pCO₂ ≈ 5.3 kPa.\n- Deoxygenated blood arriving: pO₂ ≈ 5.3 kPa, pCO₂ ≈ 6.1 kPa.\n- So **O₂ diffuses from alveolus → blood** (13.3 → 5.3) and **CO₂ diffuses from blood → alveolus** (6.1 → 5.3)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A patient in hospital breathes extra oxygen, so the pO₂ in her alveoli rises to 20 kPa. Blood arrives at her lungs with a pO₂ of 5.3 kPa. The oxygen gradient is now ___ kPa.",
+      "accepted": [
+        "14.7"
+      ],
+      "explain": "Gradient = 20 − 5.3 = **14.7 kPa**, steeper than the usual 13.3 − 5.3 = 8 kPa, so oxygen diffuses into her blood faster."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**At the respiring tissues:**\n- Blood arriving: pO₂ ≈ 13.3 kPa; tissue pO₂ ≈ 4 kPa or lower.\n- So **O₂ diffuses from blood → tissue cells**, and **CO₂ diffuses from cells → blood** (tissue pCO₂ is high)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In Meera's calf muscle during a long run, the tissue pO₂ drops to 2 kPa and the tissue pCO₂ is high. Blood arrives with a pO₂ of 13.3 kPa. What happens?",
+      "options": [
+        "O₂ moves from the cells into the blood; CO₂ moves from the blood into the cells",
+        "Both gases move into the cells",
+        "Nothing, because muscles don't take part in gas exchange",
+        "O₂ moves from the blood into the cells; CO₂ moves from the cells into the blood"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is backwards: the blood's pO₂ (13.3 kPa) is far higher than the muscle's (2 kPa).",
+        "CO₂ is high in the cells, so it moves out of them, down its own gradient.",
+        "Gas exchange happens at every respiring tissue, not just the lungs.",
+        null
+      ],
+      "explain": "Each gas goes from higher to lower partial pressure: **O₂** from blood (13.3) to cells (2), **CO₂** from cells (high) to blood."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "In every case the gas moves *down its own partial-pressure gradient*. The lungs and tissues are simply opposite ends of these gradients, which is why the same haemoglobin can load oxygen in one place and unload it in another."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Gas rolls downhill",
+      "body": "To find which way a gas moves, compare its two partial pressures. It always goes from the **bigger number to the smaller** one. Do it separately for O₂ and for CO₂; they often go opposite ways."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The rate of diffusion across a surface is summarised by **Fick's law**:\n\n`rate of diffusion ∝ (surface area × difference in partial pressure) ÷ diffusion distance`"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Area and distance",
+      "instructions": "Drag the surface area and compare the diffusion rate across a thin barrier and a barrier twice as thick.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Surface area (m²)",
+          "min": 10,
+          "max": 100,
+          "step": 5,
+          "start": 70
+        },
+        "bars": [
+          {
+            "label": "Thin barrier (0.5 µm)",
+            "per": 2
+          },
+          {
+            "label": "Thick barrier (1 µm)",
+            "per": 1
+          }
+        ],
+        "unit": "units",
+        "readout": "With {x} m² of surface: a rate of {0} through the thin barrier and {1} through the thick one."
+      },
+      "challenge": {
+        "scenario": "Engineers testing an artificial lung use a thin 0.5 µm membrane, like the thin barrier on the widget. They need a diffusion rate of 130 units.",
+        "target": {
+          "x": 65
+        },
+        "ask": {
+          "prompt": "Use the slider to reach a rate of 130 through the thin barrier. How much surface area do they need?",
+          "answer": 65,
+          "unit": "m²",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Surface area slider and watch the Thin barrier bar. Stop when it shows 130.",
+          "Through the thin barrier, each m² gives a rate of 2 units, so divide 130 by 2."
+        ],
+        "explain": "The rate is proportional to the area: 130 ÷ 2 = **65 m²**. Through the thick barrier, the same area would give only 65 units.",
+        "hi": {
+          "scenario": "कृत्रिम फेफड़े का परीक्षण कर रहे इंजीनियर 0.5 µm की पतली झिल्ली इस्तेमाल करते हैं, बिल्कुल विजेट की पतली परत जैसी। उन्हें 130 इकाई की विसरण दर चाहिए।",
+          "prompt": "स्लाइडर से पतली परत में 130 की दर तक पहुँचिए। उन्हें कितना पृष्ठ क्षेत्रफल चाहिए?",
+          "unit": "m²",
+          "hints": [
+            "Surface area स्लाइडर को खिसकाइए और Thin barrier वाली पट्टी देखिए। जब वह 130 दिखाए, तब रुकिए।",
+            "पतली परत में हर m² से 2 इकाई की दर मिलती है, तो 130 को 2 से भाग दीजिए।"
+          ],
+          "explain": "दर क्षेत्रफल के समानुपाती है: 130 ÷ 2 = **65 m²**। मोटी परत में उतने ही क्षेत्रफल से सिर्फ़ 65 इकाई मिलतीं।"
+        }
+      },
+      "question": {
+        "prompt": "Set the area to 70 m², then to 35 m². What happens to the rate through the thin barrier when the area is halved?",
+        "options": [
+          "It doubles",
+          "It stays the same",
+          "It halves",
+          "It drops to a quarter"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "Less area means slower diffusion, not faster.",
+          "Area is in the top of Fick's law, so changing it changes the rate.",
+          null,
+          "A quarter would need BOTH the area halved and the distance doubled."
+        ],
+        "explain": "Rate is **proportional** to surface area: halve the area and the rate halves (140 → 70). The thick barrier is always half the thin one, because distance is on the **bottom** of the fraction."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Every alveolar adaptation maps onto a term:\n- **Large surface area** → increases the numerator → faster diffusion.\n- **Steep partial-pressure difference** (kept steep by ventilation and blood flow) → increases the numerator → faster diffusion.\n- **Short diffusion distance** (thin walls) → smaller denominator → faster diffusion."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Worked reasoning:** Suppose a treatment doubles the effective surface area and, at the same time, halves the diffusion distance. The factor change in rate is:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The surface area doubles (×2) and the diffusion distance halves (×0.5). What's the next step?",
+      "options": [
+        "Multiply the factors: 2 × 0.5 = 1, so no change",
+        "Divide the area factor by the distance factor: 2 ÷ 0.5",
+        "Add them: 2 + 0.5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Distance is on the BOTTOM of Fick's law, so its factor divides, not multiplies.",
+        null,
+        "Factors in a proportion are multiplied or divided, never added."
+      ],
+      "reveal": "- factor = (surface area factor) ÷ (distance factor) = 2 ÷ 0.5 = **4** times faster.",
+      "explain": "Area is on top and distance is on the bottom, so the factor is 2 ÷ 0.5 = **4**: four times faster."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Conversely, a disease that reduces surface area or thickens the barrier will slow gas exchange — see the real-world section."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A lung disease halves the surface area AND doubles the diffusion distance. As a fraction, the rate of diffusion becomes ___ of what it was.",
+      "accepted": [
+        "1/4",
+        "0.25",
+        "a quarter",
+        "one quarter",
+        "quarter"
+      ],
+      "explain": "Factor = area factor ÷ distance factor = 0.5 ÷ 2 = **1/4**. Gas exchange runs at a quarter of its normal rate."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Fick's law explains real lung disease:\n- **Emphysema** (often from smoking) destroys the walls between alveoli, merging them into fewer, larger sacs. This drastically **reduces the total surface area**, so the numerator in Fick's law falls and gas exchange slows — patients become breathless even at rest."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l5/emphysema-lung.jpg",
+        "width": 500,
+        "height": 745,
+        "alt": "A chest X-ray on a light box, with a hand holding a pen pointing at the lower part of one lung. The ribs and the dark, air-filled lungs show clearly.",
+        "caption": "A 1970s chest X-ray of a person with emphysema. Lungs damaged by emphysema become over-inflated and larger than normal lungs.",
+        "credit": {
+          "title": "File:A LUNG DAMAGED BY EMPHYSEMA IS MUCH LARGER THAN A NORMAL LUNG - NARA - 545476.jpg",
+          "author": "LeRoy Woodson",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_LUNG_DAMAGED_BY_EMPHYSEMA_IS_MUCH_LARGER_THAN_A_NORMAL_LUNG_-_NARA_-_545476.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the lungs of this person with emphysema are bigger than normal. Why are they still worse at gas exchange?",
+      "options": [
+        "Bigger lungs have thicker walls",
+        "The alveoli have merged into fewer, larger sacs, so the total surface area is much smaller",
+        "Bigger lungs hold air with a higher pO₂",
+        "The blood can't reach bigger lungs"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Thicker walls describe fibrosis. In emphysema the walls between alveoli are destroyed.",
+        null,
+        "A higher alveolar pO₂ would actually help. The problem is the area.",
+        "Blood still reaches the lungs; it is the exchange surface that has shrunk."
+      ],
+      "explain": "Emphysema destroys the walls between alveoli. Fewer, bigger sacs have **much less total surface area**, so by Fick's law gas exchange slows."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Pulmonary fibrosis** thickens the alveolar walls with scar tissue, **increasing the diffusion distance** (the denominator), which also slows exchange.\n- **Pneumonia** fills alveoli with fluid, lengthening the path oxygen must travel and reducing the effective surface area."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which part of Fick's law suffers?",
+      "instructions": "Tap each change to the lungs into the Fick's law term it makes worse.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "area",
+            "label": "Less surface area"
+          },
+          {
+            "id": "dist",
+            "label": "Longer diffusion distance"
+          }
+        ],
+        "items": [
+          {
+            "text": "Walls between alveoli break down (emphysema)",
+            "group": "area"
+          },
+          {
+            "text": "A surgeon removes one lobe of a lung",
+            "group": "area"
+          },
+          {
+            "text": "Scar tissue thickens the alveolar walls (fibrosis)",
+            "group": "dist"
+          },
+          {
+            "text": "A thick layer of fluid builds up on the alveolar lining",
+            "group": "dist"
+          }
+        ]
+      },
+      "explain": "Losing alveoli or lung tissue shrinks the **surface area** (top of the fraction). Scar tissue or fluid between air and blood lengthens the **diffusion distance** (bottom of the fraction). Either way, exchange slows."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "At **high altitude** the alveolar pO₂ is lower, so the partial-pressure gradient for oxygen is smaller and less O₂ loads per breath. The body compensates over weeks by making more red blood cells, restoring oxygen delivery — the basis of altitude training for athletes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An Indian runner trains for six weeks in Leh, about 3500 m up, before a race in Delhi. How does this help?",
+      "options": [
+        "Her body makes more red blood cells, so her blood can carry more oxygen",
+        "The thin air makes her alveoli larger",
+        "The high pO₂ in Leh trains her lungs to absorb more",
+        "Her body stops needing as much oxygen"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Altitude doesn't change the size of the alveoli.",
+        "At altitude the alveolar pO₂ is LOWER, not higher.",
+        "Her muscles still need the same oxygen; the body improves delivery instead."
+      ],
+      "explain": "At **high altitude** the alveolar pO₂ is lower, so less O₂ loads per breath. Over weeks the body makes **more red blood cells**, which is the idea behind altitude training."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Bigger is not better",
+      "body": "Don't confuse lung **volume** with exchange **area**. In emphysema the lungs get bigger, but the exchange surface gets much smaller. Fick's law cares about surface area, not how much air the lungs hold."
+    }
+  ]
+}

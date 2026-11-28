@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Sometimes order matters. The **ordered pair** (a, b) is different from (b, a) unless a = b — the coordinate (2, 5) is not the point (5, 2). Two ordered pairs are equal if and only if their first components match *and* their second components match."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "(3, 7) = (7, 3), because both pairs use the numbers 3 and 7.",
+      "answer": false,
+      "why": "Ordered pairs are equal only if the first components match and the second components match. 3 ≠ 7, so the pairs are different.",
+      "explain": "In an ordered pair, position carries meaning: (3, 7) and (7, 3) are different points on a graph."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "If (x + 1, 5) = (4, y − 2), what are x and y?",
+      "options": [
+        "x = 3, y = 7",
+        "x = 5, y = 3",
+        "x = 3, y = 3",
+        "x = 4, y = 5"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That adds 1 to 4 and takes 2 from 5. Solve x + 1 = 4 and y − 2 = 5 instead.",
+        "x is right, but y − 2 = 5 means y = 7, not 3.",
+        "That copies the numbers across. Match the components: x + 1 = 4 and 5 = y − 2."
+      ],
+      "explain": "Equal pairs mean equal first components and equal second components: x + 1 = 4 gives **x = 3**, and y − 2 = 5 gives **y = 7**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **Cartesian product** A × B is the set of *all* ordered pairs whose first element comes from A and second from B:\nA × B = {(a, b) : a ∈ A and b ∈ B}.\nIf n(A) = p and n(B) = q then n(A × B) = p × q. The coordinate plane R × R = R² is the most famous Cartesian product of all."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l2/cartesian-product.png",
+        "width": 960,
+        "height": 730,
+        "alt": "A diagram: set A = {x, y, z} drawn down the left, set B = {1, 2, 3} across the top, and a 3 by 3 grid of the pairs (x,1), (x,2), (x,3), (y,1) and so on, labelled A×B.",
+        "caption": "The Cartesian product A × B drawn as a grid: each row is an element of A, each column an element of B.",
+        "credit": {
+          "title": "File:Cartesian Product qtl1.svg",
+          "author": "Quartl",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartesian_Product_qtl1.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Which of these is NOT an element of A × B?",
+      "options": [
+        "(y, 2)",
+        "(z, 1)",
+        "(2, y)",
+        "(x, 3)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "(y, 2) is in the middle of the grid: y from A first, 2 from B second.",
+        "(z, 1) is in the bottom-left square of the grid.",
+        null,
+        "(x, 3) is in the top-right square of the grid."
+      ],
+      "explain": "Every pair in A × B has its first component from A and its second from B. **(2, y)** has them the wrong way round, so it belongs to B × A instead."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Rows times columns",
+      "body": "Picture A × B as a grid: one row for each element of A, one column for each element of B. Every square is one ordered pair, so the count is rows × columns. The grid also shows why A × B and B × A differ: swapping them swaps every pair."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A school canteen has 4 snacks (set A) and 5 drinks (set B). How many ordered pairs (snack, drink) are in A × B? ___",
+      "accepted": [
+        "20"
+      ],
+      "explain": "n(A × B) = n(A) × n(B) = 4 × 5 = **20**: one pair for every square of a 4 by 5 grid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **relation** R from A to B is simply a *subset* of A × B. If (a, b) ∈ R we say 'a is related to b', written a R b.\n- The **domain** of R is the set of all first components that actually appear.\n- The **range** of R is the set of all second components that actually appear.\n- The **codomain** is the whole target set B, whether or not every element of it is used."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "R = {(1, 4), (2, 5), (3, 4)} is a relation from A = {1, 2, 3} to B = {4, 5, 6}. What is the range of R?",
+      "options": [
+        "{4, 5, 6}",
+        "{4, 5}",
+        "{1, 2, 3}",
+        "{4, 4, 5}"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "{4, 5, 6} is the codomain, the whole target set. 6 never appears as a second component.",
+        null,
+        "{1, 2, 3} is the domain, the first components.",
+        "A set never lists an element twice: 4 is written once."
+      ],
+      "explain": "The range is the set of second components that actually appear: 4, 5 and 4 again, so the range is **{4, 5}**. The codomain {4, 5, 6} is bigger."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "g3LrOw1JMi8",
+        "title": "Domain and range of a relation | Functions and their graphs | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 163,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "g3LrOw1JMi8",
+          "title": "Domain and range of a relation | Functions and their graphs | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how to read the domain (the first components) and the range (the second components) straight from a relation's list of pairs."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "As in the video, read the domain from the pairs. For R = {(−2, 6), (0, 6), (5, 1)}, what is the domain of R?",
+      "options": [
+        "{6, 1}",
+        "{−2, 0, 5}",
+        "{−2, 0, 5, 6, 1}",
+        "{−2, 5}"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "{6, 1} is the range, the second components.",
+        null,
+        "That mixes both components. The domain uses only the first one of each pair.",
+        "0 is a first component too: the pair (0, 6) puts it in the domain."
+      ],
+      "explain": "The domain is the set of first components that appear: **{−2, 0, 5}**. The range is {1, 6}."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Because a relation is *any* subset of A × B, and A × B has pq elements, the number of possible relations from A to B is 2^(pq)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A = {p, q} and B = {r, s}. How many different relations are there from A to B?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "256"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "4 is n(A × B), the number of ordered pairs. A relation is any subset of those pairs.",
+        "8 = 2 × 4. Each of the 4 pairs is either in or out, so multiply 2 by itself 4 times.",
+        null,
+        "256 = 2⁸. A × B has 2 × 2 = 4 pairs, not 8."
+      ],
+      "explain": "A × B has 2 × 2 = 4 ordered pairs, and a relation is any subset of them, so there are 2⁴ = **16** relations (including the empty relation)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "In or out?",
+      "body": "To count relations, picture every pair of A × B with a switch: in the relation, or out. pq pairs, each with 2 choices, gives 2^(pq). It is the same idea as counting the 2ⁿ subsets of a set."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For a relation R on a single set A (so R ⊆ A × A):\n- **Reflexive**: a R a for *every* a ∈ A.\n- **Symmetric**: whenever a R b, also b R a.\n- **Transitive**: whenever a R b and b R c, also a R c."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "On A = {1, 2, 3}, the relation R = {(1, 1), (2, 2), (3, 3), (1, 2)} is symmetric.",
+      "answer": false,
+      "why": "(1, 2) ∈ R, but (2, 1) ∉ R. Symmetric needs the swapped pair every time.",
+      "explain": "R is reflexive (all of (1, 1), (2, 2), (3, 3) are there) but not symmetric. Adding (2, 1) would fix that."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "On a group of people, R is 'is older than'. Which property does R have?",
+      "options": [
+        "Reflexive",
+        "Symmetric",
+        "Transitive only",
+        "All three"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nobody is older than themselves, so a R a fails.",
+        "If Asha is older than Ravi, Ravi is not older than Asha.",
+        null,
+        "It fails reflexive and symmetric, so it cannot be an equivalence relation."
+      ],
+      "explain": "If Asha is older than Ravi and Ravi is older than Meena, then Asha is older than Meena, so R is **transitive**. It is neither reflexive nor symmetric."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Self, swap, chain",
+      "body": "**R**eflexive: every element relates to its *self*. **S**ymmetric: every pair works after a *swap*. **T**ransitive: links *chain* together, a to b to c gives a to c. All three together (RST) make an equivalence relation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "A relation with all three properties is an **equivalence relation**. It splits A into disjoint **equivalence classes** — bundles of mutually related elements.\n\n*Worked example.* On Z, define a R b when (a − b) is divisible by 3."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "First, is R reflexive? What's the next step?",
+      "options": [
+        "Check that a − a is divisible by 3 for every integer a",
+        "Check one pair such as 4 R 1",
+        "Check that 3 − 0 is divisible by 3"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "One example does not prove 'for every a'. Reflexive is about a R a.",
+        "That checks one pair. Reflexive needs a R a for every integer a."
+      ],
+      "reveal": "Reflexive: a − a = 0 is divisible by 3.",
+      "explain": "a − a = 0 for every a, and 0 = 3 × 0 is divisible by 3, so every integer is related to itself."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Next, symmetric. Suppose 3 divides a − b. What's the next step?",
+      "options": [
+        "Note that a − b must be positive",
+        "Note that b − a = −(a − b), and the negative of a multiple of 3 is still a multiple of 3",
+        "Add 3 to both a and b"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "a − b can be negative (say a = 1, b = 4). That is fine: −3 is a multiple of 3.",
+        null,
+        "That changes the numbers. Symmetric asks about b − a for the same a and b."
+      ],
+      "reveal": "Symmetric: if 3 | (a − b) then 3 | (b − a).",
+      "explain": "If a − b = 3k, then b − a = 3(−k), so 3 divides b − a as well."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Finally, transitive. 3 divides a − b and 3 divides b − c. What's the next step?",
+      "options": [
+        "Multiply (a − b) by (b − c)",
+        "Check that a = c",
+        "Add them: (a − b) + (b − c) = a − c, a sum of two multiples of 3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The product is a multiple of 3, but it is not a − c. You need a − c itself.",
+        "a and c do not have to be equal: 1 R 4 and 4 R 7, but 1 ≠ 7.",
+        null
+      ],
+      "reveal": "Transitive: if 3 | (a − b) and 3 | (b − c) then 3 | (a − c).",
+      "explain": "If a − b = 3k and b − c = 3m, then a − c = 3(k + m), which is divisible by 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "So R is an equivalence relation, splitting Z into three classes by remainder: {…, −3, 0, 3, …}, {…, −2, 1, 4, …} and {…, −1, 2, 5, …}."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Under the same relation (a − b divisible by 3), which class does 14 belong to?",
+      "options": [
+        "{…, −3, 0, 3, …}",
+        "{…, −2, 1, 4, …}",
+        "{…, −1, 2, 5, …}",
+        "A class of its own"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "14 is not a multiple of 3: 14 = 3 × 4 + 2.",
+        "That class has remainder 1. 14 ÷ 3 leaves remainder 2.",
+        null,
+        "Every integer is in one of the three classes, sorted by its remainder when divided by 3."
+      ],
+      "explain": "14 = 3 × 4 + 2 leaves remainder 2, and 14 − 2 = 12 is divisible by 3, so 14 R 2: it sits in **{…, −1, 2, 5, …}**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Equivalence or not?",
+      "instructions": "Test each relation for all three properties: reflexive, symmetric and transitive. Tap it into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "eq",
+            "label": "Equivalence relation"
+          },
+          {
+            "id": "not",
+            "label": "Not an equivalence relation"
+          }
+        ],
+        "items": [
+          {
+            "text": "'Was born in the same year as', on people",
+            "group": "eq"
+          },
+          {
+            "text": "'Leaves the same remainder when divided by 5 as', on integers",
+            "group": "eq"
+          },
+          {
+            "text": "'Has the same number of letters as', on words",
+            "group": "eq"
+          },
+          {
+            "text": "'Is less than', on integers",
+            "group": "not"
+          },
+          {
+            "text": "'Is a factor of', on natural numbers",
+            "group": "not"
+          },
+          {
+            "text": "'Lives within 1 km of', on people",
+            "group": "not"
+          }
+        ]
+      },
+      "explain": "'Same year', 'same remainder' and 'same number of letters' all compare one feature, so they pass all three tests. 'Is less than' fails reflexive (3 < 3 is false). 'Is a factor of' fails symmetric (2 is a factor of 6, but 6 is not a factor of 2). 'Within 1 km' fails transitive: A can be 0.8 km from B and B 0.8 km from C, with A and C 1.6 km apart."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Equivalence relations are how we *classify*. 'Has the same blood group as' partitions a population into groups; 'was minted in the same year as' sorts coins; the 12-hour clock ('same time, ignoring AM/PM') is congruence modulo 12. In computing, a hash function sends every key to a bucket — an equivalence class by hash value. Whenever you catch yourself saying 'these count as the same for our purposes', you are using an equivalence relation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l2/railway-station-clock.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A black-and-white photo of a large round clock with 12 hour marks hanging from the ceiling of a busy underground station in India, with passengers walking below.",
+        "caption": "A station clock in India. Its face has only 12 hour marks, so 3 in the afternoon and 3 at night point the same way.",
+        "credit": {
+          "title": "File:Clock inside a railway station in India.jpg",
+          "author": "Oekddkssi",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clock_inside_a_railway_station_in_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: the clock has only 12 hour marks. A train leaves at 20:00 on the 24-hour timetable. Where does the hour hand point?",
+      "options": [
+        "8",
+        "10",
+        "20",
+        "4"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "10 is 20 ÷ 2. The clock repeats every 12 hours, so take 12 away instead.",
+        "There is no 20 on a 12-hour face. Subtract 12 until the number fits.",
+        "4 would be 16:00. Work out 20 − 12."
+      ],
+      "explain": "'Same time on a 12-hour clock' is congruence modulo 12: 20 − 12 = **8**, so 20:00 and 8:00 fall in the same class."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "'Has the same blood group as' splits the people of a city into groups that do not overlap.",
+      "answer": true,
+      "why": "It is reflexive, symmetric and transitive, so it is an equivalence relation, and an equivalence relation always splits a set into disjoint classes.",
+      "explain": "Each person has exactly one blood group, so each person lands in exactly one class: no overlaps, nobody left out."
+    }
+  ]
+}

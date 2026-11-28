@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Working muscles need **oxygen** to release energy from food. The **lungs** take oxygen from the air into the blood, and the **heart** pumps that oxygen-rich blood out through **arteries** to the muscles. **Veins** carry the used blood back."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/heart-lungs-oxygen/heart-diagram.png",
+        "width": 500,
+        "height": 492,
+        "alt": "A labelled diagram of the inside of the human heart. Blue blood comes in through two large veins on the heart's right side, which is the left of the picture, called the superior and inferior vena cava. Red blood leaves through a big arched tube at the top labelled Aorta. White arrows show the direction the blood flows. The four chambers, the valves and the pulmonary artery and veins are labelled.",
+        "caption": "Inside the heart. Red shows oxygen-rich blood, blue shows used blood, and the arrows show which way it flows.",
+        "credit": {
+          "title": "File:Diagram of the human heart (cropped).svg",
+          "author": "Wapcaplet",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart_(cropped).svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the diagram: the **aorta** carries red, oxygen-rich blood **out of** the heart, on its way to the muscles. What kind of blood vessel is it?",
+      "options": [
+        "A vein",
+        "An artery",
+        "A lung",
+        "A tendon"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Veins carry the used blood **back** to the heart. The aorta carries blood away from it.",
+        null,
+        "The lungs load oxygen into the blood. The aorta is a tube that carries blood.",
+        "A tendon joins muscle to bone. It doesn't carry blood at all."
+      ],
+      "explain": "Blood pumped **out** of the heart to the muscles travels in **arteries**, and the aorta is the biggest artery in the body. The blue vessels bringing used blood back in are **veins**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "A for away",
+      "body": "**A**rteries carry blood **a**way from the heart. Veins bring it back again. If you can remember just the A, the other one sorts itself out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The oxygen itself is carried by **red blood cells**. At the same time, the blood collects the waste gas **carbon dioxide** and returns it to the lungs to be breathed out."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/heart-lungs-oxygen/blood-cells.jpg",
+        "width": 500,
+        "height": 326,
+        "alt": "A very highly magnified picture of three blood cells, coloured in. On the left, a smooth red disc with a dip in the middle. On the right, a round blue cell covered in tiny bumps. Between them, a small spiky yellow piece.",
+        "caption": "Blood under an electron microscope: a red blood cell (left), a white blood cell (right) and a platelet (yellow).",
+        "credit": {
+          "title": "File:Red White Blood cells.jpg",
+          "author": "Electron Microscopy Facility at The National Cancer Institute at Frederick (NCI-Frederick)",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Which of these cells carries **oxygen** from the lungs to your leg muscles during a run?",
+      "options": [
+        "The smooth red disc",
+        "The bumpy white cell",
+        "The small spiky platelet",
+        "None of them: oxygen travels on its own"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "White blood cells fight germs. Oxygen is the job of the red blood cells.",
+        "Platelets help blood clot when you cut yourself. They don't carry oxygen.",
+        "Oxygen needs a carrier in the blood: the red blood cells."
+      ],
+      "explain": "**Red blood cells** carry the oxygen. Their dipped, disc shape gives them lots of surface for picking oxygen up in the lungs and handing it over in the muscles."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the journey of oxygen from the air to a footballer's leg muscle in order.",
+      "items": [
+        "Air is breathed into the lungs",
+        "Oxygen passes into the blood and is picked up by red blood cells",
+        "The heart pumps the oxygen-rich blood out through the arteries",
+        "The leg muscle uses the oxygen to release energy from food"
+      ],
+      "explain": "Lungs first (oxygen gets **into** the blood), then the heart (pumps it **out** through arteries), then the muscle (**uses** it). The used blood then comes back in the veins, carrying carbon dioxide to be breathed out."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "ruM4Xxhx32U",
+        "title": "How the heart actually pumps blood - Edmond Hui",
+        "channel": "TED-Ed",
+        "duration": 267,
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "ruM4Xxhx32U",
+          "title": "How the heart actually pumps blood - Edmond Hui",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the route blood takes between the heart, the lungs and the body, and how the heart's chambers squeeze blood out through the big arteries."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, blood is pumped from one side of the heart to the **lungs**, comes back, and is then pumped out to the body. What does the blood pick up in the lungs?",
+      "options": [
+        "Carbon dioxide",
+        "Energy from food",
+        "Oxygen",
+        "Nothing: it only passes through"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Carbon dioxide is what the blood **drops off** in the lungs, to be breathed out.",
+        "Energy is released inside the muscles, using oxygen. The lungs don't add energy.",
+        null,
+        "The trip to the lungs is the whole point: the blood swaps gases there."
+      ],
+      "explain": "In the lungs the blood **picks up oxygen** and drops off carbon dioxide. Then the heart pumps that oxygen-rich blood through the arteries to the muscles."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "The whistle blows and you start sprinting. What do you think happens to your heart and breathing? Guess before you read.",
+      "options": [
+        "The heart slows down to save energy",
+        "Heart rate rises, and breathing gets deeper and faster",
+        "Nothing changes until you have been running for 10 minutes"
+      ],
+      "answer": 1,
+      "reveal": "Your body responds **fast**: the heart beats more often and you breathe deeper and faster, almost from the first stride.",
+      "explain": "Working muscles suddenly need more oxygen and make more carbon dioxide, so the heart and lungs both speed up to keep up."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "As soon as you start exercising, your muscles demand more oxygen and produce more carbon dioxide. Your body responds fast: **heart rate rises** so blood is pumped more often, and **breathing becomes deeper and faster** to take in more oxygen and remove more carbon dioxide."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "During a 400 m race, Meera breathes faster mainly to get rid of the extra oxygen in her body.",
+      "answer": false,
+      "why": "It's the other way round: her muscles are **using up** more oxygen, so she breathes faster to take **in** more oxygen and to get rid of extra **carbon dioxide**.",
+      "explain": "Faster, deeper breathing does two jobs at once: more oxygen in, more carbon dioxide out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The amount of blood pumped each minute — the **cardiac output** — goes up sharply, delivering fuel exactly where it is needed."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Speed up the heart",
+      "instructions": "Suppose each heartbeat pumps about 70 ml of blood. Drag the heart rate up and watch how much blood is pumped each minute.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Heart rate (beats per minute)",
+          "min": 60,
+          "max": 180,
+          "step": 10,
+          "start": 70
+        },
+        "bars": [
+          {
+            "label": "Blood pumped each minute",
+            "per": 70
+          }
+        ],
+        "unit": "ml",
+        "readout": "At {x} beats per minute, with 70 ml in each beat, the cardiac output is {0} ml of blood every minute."
+      },
+      "challenge": {
+        "scenario": "In the last minutes of a kabaddi match, a player's heart is pumping about 11200 ml of blood every minute, still with about 70 ml in each beat.",
+        "target": {
+          "x": 160
+        },
+        "ask": {
+          "prompt": "Use the slider to match 11200 ml a minute. What is the player's heart rate?",
+          "answer": 160,
+          "unit": "beats per minute",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the heart rate up and watch the blood bar. Stop when it shows 11200 ml.",
+          "Each beat pumps 70 ml, so the beats each minute are 11200 ÷ 70. Try the settings near the top of the slider."
+        ],
+        "explain": "Heart rate = 11200 ÷ 70 = **160 beats per minute**. That is more than double the resting 70, which is how the heart gets so much more oxygen to working muscles.",
+        "hi": {
+          "scenario": "कबड्डी मैच के आख़िरी मिनटों में एक खिलाड़ी का दिल हर मिनट लगभग 11200 ml ख़ून पंप कर रहा है, हर धड़कन में अब भी लगभग 70 ml।",
+          "prompt": "स्लाइडर से हर मिनट 11200 ml तक पहुँचिए। खिलाड़ी की हृदय गति क्या है?",
+          "unit": "धड़कन प्रति मिनट",
+          "hints": [
+            "हृदय गति बढ़ाइए और ख़ून वाली पट्टी देखिए। जब वह 11200 ml दिखाए, तब रुकिए।",
+            "हर धड़कन 70 ml पंप करती है, तो हर मिनट की धड़कनें = 11200 ÷ 70। स्लाइडर के ऊपरी हिस्से की सेटिंग आज़माइए।"
+          ],
+          "explain": "हृदय गति = 11200 ÷ 70 = **160 धड़कन प्रति मिनट**। यह आराम वाली 70 के दुगुने से भी ज़्यादा है, और इसी तरह दिल काम करती मांसपेशियों तक कहीं ज़्यादा ऑक्सीजन पहुँचाता है।"
+        }
+      },
+      "question": {
+        "prompt": "At 70 beats per minute the heart pumps 4,900 ml each minute. In a football match it reaches **140** beats per minute. With the same 70 ml per beat, what is the cardiac output now?",
+        "options": [
+          "4,970 ml",
+          "9,800 ml",
+          "140 ml",
+          "2,450 ml"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "That adds 70 once. Each extra beat adds another 70 ml, and there are 70 extra beats every minute.",
+          null,
+          "140 is the heart rate, the number of beats. Cardiac output is the amount of blood: beats × ml per beat.",
+          "That halves it. A faster heart pumps more blood each minute, not less."
+        ],
+        "explain": "140 × 70 = **9,800 ml**, double the resting 4,900 ml, because the heart is beating twice as often. In real exercise each beat also pumps a bit more, so cardiac output climbs even higher."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Beats are not blood",
+      "body": "Heart rate counts **beats** each minute. Cardiac output measures **blood** each minute, in millilitres or litres. A heart rate of 140 does not mean 140 ml of blood: multiply the beats by the blood in each beat."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "You can estimate your **maximum heart rate** with a simple rule: **220 minus your age**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Ishaan is 14. We want his maximum heart rate. What's the next step?",
+      "options": [
+        "Work out 220 + 14",
+        "Work out 220 − 14",
+        "Work out 14 × 220"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding would make the maximum go **up** as you get older. The rule takes your age away.",
+        null,
+        "That gives over 3,000 beats a minute, which no heart could manage. The rule is a subtraction."
+      ],
+      "reveal": "So a 14-year-old has a maximum of about 206 beats per minute (bpm).",
+      "explain": "220 − 14 = **206 bpm**. It is only an estimate: real people vary a little either side."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Ishaan's aunt is 40. Estimate her maximum heart rate. ___ bpm",
+      "accepted": [
+        "180"
+      ],
+      "explain": "220 − 40 = **180 bpm**. The older you are, the lower the estimated maximum."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Training 'zones' are set as a percentage of that maximum. Steady **aerobic** exercise sits roughly at 60–80% of maximum — hard enough to improve fitness, but sustainable. Knowing your zones lets you *plan for performance* rather than just guessing how hard to push."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Coach Sunita is 30, so her maximum heart rate is about 190 bpm. Which heart rate is inside her **aerobic zone** (60–80% of maximum)?",
+      "options": [
+        "100 bpm",
+        "170 bpm",
+        "190 bpm",
+        "130 bpm"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "60% of 190 is 114, so 100 bpm is below the zone: too easy to build much fitness.",
+        "80% of 190 is 152, so 170 bpm is above the zone: too hard to keep going for long.",
+        "190 bpm is her maximum, 100%. That is far above a steady aerobic pace.",
+        null
+      ],
+      "explain": "60% of 190 = 0.6 × 190 = 114, and 80% of 190 = 0.8 × 190 = 152. So her aerobic zone is about **114–152 bpm**, and only **130 bpm** is inside it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Find 10% first",
+      "body": "To find a zone fast, find **10%** of the maximum by dividing by 10. Then 60% is 6 lots of it and 80% is 8 lots. Maximum 190: 10% is 19, so 60% is 6 × 19 = 114 and 80% is 8 × 19 = 152."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Dadaji's walking zone",
+      "instructions": "Dadaji is 60 and goes for brisk walks to stay fit. Work out the **top** of his aerobic zone (80% of his maximum heart rate), then put the marker there.",
+      "widget": {
+        "type": "number-line",
+        "min": 80,
+        "max": 160,
+        "divisions": 20,
+        "target": 12,
+        "format": "integer",
+        "labelEvery": 5
+      },
+      "explain": "His maximum is 220 − 60 = 160 bpm. 10% of 160 is 16, so 80% is 8 × 16 = **128 bpm**. Each tick on this line is 4 bpm, so 128 is two ticks past 120."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Your **recovery rate** is how quickly your heart rate drops back towards its resting level after exercise. A **fitter** person's heart is stronger and more efficient, so it recovers *faster*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Zoya and Arjun both finish the same 1 km run with a heart rate of about 170 bpm. Two minutes later, Zoya's is **95** and Arjun's is **140**. What does this suggest?",
+      "options": [
+        "Arjun is fitter, because his heart is still working hard",
+        "Zoya is fitter, because her heart rate dropped back faster",
+        "They are equally fit, because they started at the same rate",
+        "Nothing, because heart rate has nothing to do with fitness"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A heart that stays high for longer is recovering **slowly**. That points to less fitness, not more.",
+        null,
+        "Their starting rates match, but the recovery is what reveals fitness, and Zoya's is much faster.",
+        "Recovery rate is one of the simplest signs of fitness there is."
+      ],
+      "explain": "A faster **recovery rate** shows a stronger, more efficient heart, so **Zoya** is likely the fitter runner."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Fit people also tend to have a lower **resting heart rate**, because each beat pumps more blood. Tracking how fast you recover from the same exercise, week to week, is a simple way to measure improving fitness."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A low resting heart rate is usually a sign of a weak heart.",
+      "answer": false,
+      "why": "A fit heart pumps **more blood with each beat**, so it needs fewer beats a minute at rest. A low resting heart rate usually goes with good fitness.",
+      "explain": "Fitness shows up twice: a **lower resting heart rate** and a **faster recovery** after exercise."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "You can feel your pulse at the wrist or the neck. Count the beats for 15 seconds and multiply by four to get beats per minute."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/heart-lungs-oxygen/radial-pulse.jpg",
+        "width": 960,
+        "height": 626,
+        "alt": "Close-up of hands at a medical check. One person's hand lies palm up, and another person presses the tips of two fingers on the inside of the wrist, just below the thumb.",
+        "caption": "Feeling the pulse at the wrist with two fingertips, on the thumb side of the inside of the wrist.",
+        "credit": {
+          "title": "File:Radial pulse.jpg",
+          "author": "U.S. Air Force Staff Sgt. Jeanette Copeland",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radial_pulse.jpg"
+        }
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: two fingers on the wrist. You feel **22 beats in 15 seconds**. What is the heart rate? ___ bpm",
+      "accepted": [
+        "88"
+      ],
+      "explain": "15 seconds is a quarter of a minute, so multiply by four: 22 × 4 = **88 bpm**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "mistake",
+      "title": "Fingers, not thumb",
+      "body": "Take a pulse with your first two fingertips, as in the photo, never your thumb. Your thumb has a pulse of its own, so you might end up counting your own heartbeat instead of your partner's."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Measure it at rest, straight after exercise, and one minute later. Comparing those three numbers over a training block is exactly the kind of evidence you need when *reflecting on and improving performance*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Neha takes her pulse before and after the same skipping workout. Which result shows her fitness has **improved** over six weeks?",
+      "options": [
+        "Week 1: one minute after, 110 bpm. Week 6: one minute after, 125 bpm",
+        "Week 1: resting 72 bpm. Week 6: resting 80 bpm",
+        "Week 1: one minute after, 110 bpm. Week 6: one minute after, 95 bpm",
+        "Week 1: straight after, 160 bpm. Week 6: straight after, 160 bpm"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Her heart rate is higher a minute later, so she is recovering more **slowly**: that's the wrong way.",
+        "A resting heart rate going **up** points the wrong way. Fitter hearts rest lower.",
+        null,
+        "The same number straight after the same workout doesn't show a change. Look at how fast she recovers."
+      ],
+      "explain": "One minute after the same workout her heart rate is now **lower** (95 instead of 110), so it is dropping back faster. A faster **recovery rate** is the sign of a fitter heart."
+    }
+  ]
+}

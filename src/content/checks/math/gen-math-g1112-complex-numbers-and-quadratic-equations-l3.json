@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Multiplying by `i` rotates a point 90° anticlockwise about the origin — no rotation matrix, no messy trig. This is why complex numbers are the natural language of anything that spins: the arms of a robot, the phase of an AC voltage (a *phasor*), the orientation of a drone. Engineers store a rotation as a single complex number and *multiply* to combine rotations. Seeing complex numbers as points and directions in a plane, rather than just algebra, is the idea that unlocks all of this."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l3/multiply-by-i.png",
+        "width": 960,
+        "height": 877,
+        "alt": "Axes labelled Re and Im, marked from -3 to 3. A cross marks 3 + i, a red arc turns anticlockwise through a right angle marked 90 degrees, and a second cross marks -1 + 3i.",
+        "caption": "Multiplying 3 + i by i moves it to -1 + 3i: a quarter-turn (90°) anticlockwise about 0.",
+        "credit": {
+          "title": "File:Multiplication of a complex number with i.svg",
+          "author": "Stefanhuber1993",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Multiplication_of_a_complex_number_with_i.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: 3 + i, multiplied by i, lands on -1 + 3i. Check it with algebra. What is **i(3 + i)**?",
+      "options": [
+        "1 + 3i",
+        "3i + i",
+        "-1 + 3i",
+        "1 - 3i"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That used i² = +1. In fact i · i = i² = -1.",
+        "i · i is i², which is the real number -1, not i.",
+        null,
+        "Multiply each term by i: 3 × i = 3i and i × i = i²."
+      ],
+      "explain": "i(3 + i) = 3i + i² = 3i - 1 = **-1 + 3i**, exactly the point in the picture."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Start at the real number 2 and multiply by i **twice**. Where do you end up?",
+      "options": [
+        "-2",
+        "2i",
+        "2"
+      ],
+      "answer": 0,
+      "reveal": "2 × i × i = 2i² = **-2**. Two quarter-turns make a half-turn, so 2 swings round to the opposite side of 0.",
+      "explain": "Each multiplication by i is one quarter-turn anticlockwise, so multiplying by i² = -1 is a half-turn."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **Argand plane** plots z = a + bi as the point (a, b): the horizontal axis is the real axis, the vertical axis the imaginary axis. Then:\n- the **modulus** r = |z| = √(a² + b²) is the distance from the origin,\n- the **argument** θ = arg(z) is the angle the line from 0 to z makes with the positive real axis, with tan θ = b/a."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Name the parts",
+      "instructions": "This diagram shows z = x + yi on the Argand plane. Put each label on the part of the diagram it names.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l3/modulus-argument.png",
+          "width": 960,
+          "height": 960,
+          "alt": "An Argand diagram: axes labelled Re and Im, a blue arrow from the origin O to the point z = x + yi, an orange bracket marked r along the arrow, a red arc marked phi between the positive Re axis and the arrow, and dotted lines down to x on the Re axis and across to y on the Im axis. Marker 1 is on r, marker 2 on the angle, marker 3 on x and marker 4 on y.",
+          "caption": "z = x + yi plotted as the point (x, y), with its distance r from 0 and its angle φ.",
+          "credit": {
+            "title": "File:Complex number illustration modarg.svg",
+            "author": "‍Kan8eDie",
+            "licence": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complex_number_illustration_modarg.svg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 37,
+            "y": 48,
+            "label": "modulus |z|"
+          },
+          {
+            "x": 46,
+            "y": 73,
+            "label": "argument arg(z)"
+          },
+          {
+            "x": 67,
+            "y": 89,
+            "label": "real part Re(z)"
+          },
+          {
+            "x": 19,
+            "y": 26,
+            "label": "imaginary part Im(z)"
+          }
+        ],
+        "distractors": [
+          "conjugate z̄"
+        ]
+      },
+      "explain": "The length r from 0 to z is the **modulus** |z| = √(x² + y²). The angle φ from the positive real axis is the **argument**. Across the horizontal axis you read the real part x, and up the vertical axis the imaginary part y. The conjugate would be the mirror image below the axis, which is not drawn here."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "On the Argand plane, z = 4 - 7i is the point:",
+      "options": [
+        "(4, -7i)",
+        "(-7, 4)",
+        "(4, 7)",
+        "(4, -7)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Coordinates are real numbers: the imaginary part of 4 - 7i is -7, not -7i.",
+        "The real part goes first, on the horizontal axis.",
+        "That is the conjugate 4 + 7i. Keep the minus sign.",
+        null
+      ],
+      "explain": "a + bi is plotted at (a, b). Here a = 4 and b = -7, so the point is **(4, -7)**, below the real axis."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the modulus of z = 8 + 15i. r = ___",
+      "accepted": [
+        "17"
+      ],
+      "explain": "r = √(8² + 15²) = √(64 + 225) = √289 = **17**: the distance from 0 to the point (8, 15)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "The point (0, -3) on the Argand plane is the real number -3.",
+      "answer": false,
+      "why": "(0, -3) has real part 0 and imaginary part -3, so it is the purely imaginary number -3i. The real number -3 is the point (-3, 0).",
+      "explain": "Points on the horizontal axis are real numbers; points on the vertical axis are purely imaginary."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Because tan repeats every 180°, arg(z) is many-valued; the **principal argument** is the unique value in the range (-180°, 180°] (or (-π, π] in radians). You must use the **quadrant** of (a, b) to choose the correct angle — the calculator's arctan alone is not enough."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "The principal argument of a complex number is always between 0° and 360°.",
+      "answer": false,
+      "why": "The principal argument lies in (-180°, 180°]. A point below the real axis has a negative principal argument, such as -90° for -i.",
+      "explain": "Use the range (-180°, 180°], and the quadrant of the point, to pick the one principal value."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Write z = 1 + √3 i in polar form.\n- Modulus: r = √(1² + (√3)²) = √(1 + 3) = 2."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "z = 1 + √3 i has r = 2. What's the next step?",
+      "options": [
+        "Find the angle: tan θ = √3/1 = √3, and (1, √3) is in the first quadrant, so θ = 60°",
+        "Use θ = 2, the modulus",
+        "tan θ = 1/√3, so θ = 30°"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The modulus is a length, not an angle. The angle comes from tan θ = b/a.",
+        "That is a/b, upside down. tan θ = b/a = √3/1."
+      ],
+      "reveal": "- Reference angle: tan θ = √3/1 = √3, so the reference angle is 60°. Since (1, √3) is in the **first quadrant**, θ = 60°.",
+      "explain": "tan θ = b/a = √3, which gives 60°. The point (1, √3) has a > 0 and b > 0, so it is in the first quadrant and θ = 60° needs no fixing."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "For z = 1 + √3 i, r = 2 and θ = 60°. What's the next step?",
+      "options": [
+        "Write z = 60(cos 2 + i sin 2)",
+        "Write z = 2(cos 60° + i sin 60°)",
+        "Write z = 2 + 60i"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Polar form is not a + bi with new numbers: it is r(cos θ + i sin θ).",
+        "r goes in front and θ goes inside cos and sin, not the other way round.",
+        null
+      ],
+      "reveal": "- Polar form: `z = r(cos θ + i sin θ) = 2(cos 60° + i sin 60°)`.",
+      "explain": "Polar form is r(cos θ + i sin θ) = **2(cos 60° + i sin 60°)**. Check: 2 cos 60° = 1 and 2 sin 60° = √3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Multiplication is beautiful in polar form:** moduli multiply and arguments add.\n- If z₁ = r₁(cos α + i sin α) and z₂ = r₂(cos β + i sin β), then z₁z₂ = r₁r₂(cos(α+β) + i sin(α+β))."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "z₁ = 3(cos 40° + i sin 40°) and z₂ = 2(cos 50° + i sin 50°). Then z₁z₂ = 6(cos θ + i sin θ), where θ = ___°",
+      "accepted": [
+        "90"
+      ],
+      "explain": "Moduli multiply (3 × 2 = 6) and arguments add: 40° + 50° = **90°**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "So z₁z₂ = 6(cos 90° + i sin 90°). In a + bi form, that is:",
+      "options": [
+        "6",
+        "-6",
+        "5i",
+        "6i"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "cos 90° = 0, so there is no real part. sin 90° = 1 gives the i-part.",
+        "That is the angle 180°. At 90° you are on the positive imaginary axis.",
+        "The moduli multiply: 3 × 2 = 6, not 3 + 2 = 5.",
+        null
+      ],
+      "explain": "cos 90° = 0 and sin 90° = 1, so z₁z₂ = 6(0 + i) = **6i**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Scale, then turn",
+      "body": "Multiplying complex numbers = **scale and turn**: lengths multiply, angles add. i has length 1 and angle 90°, so multiplying by i changes no lengths and just turns a quarter-turn."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "8RasCV_Lggg",
+        "start": 220,
+        "end": 600,
+        "duration": 736,
+        "title": "Rectangular to polar form of complex number | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "8RasCV_Lggg",
+          "title": "Rectangular to polar form of complex number | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "Sal converts z = -3 + 2i to polar form. Watch how he finds r with Pythagoras, and why the calculator's angle is not the right θ for this point."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, z = -3 + 2i. Which quadrant is it in, and what is r?",
+      "options": [
+        "Fourth quadrant, r = √13",
+        "Second quadrant, r = √13",
+        "Second quadrant, r = 5",
+        "First quadrant, r = √5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The fourth quadrant has a > 0 and b < 0. Here a = -3 < 0 and b = 2 > 0.",
+        null,
+        "r is not -3 + 2 or 3 + 2. Square, add, root: √(9 + 4).",
+        "a = -3 is negative, so the point is to the left of the imaginary axis; and (-3)² = 9, not -9."
+      ],
+      "explain": "a = -3 < 0 and b = 2 > 0, so the point is in the **second quadrant**, and r = √((-3)² + 2²) = **√13**. That is why the calculator's arctan needs fixing for it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Fix the quadrant first.** For z = -1 + i, arctan(1/(-1)) = -45° on a calculator, but the point (-1, 1) is in the **second quadrant**, so the principal argument is -45° + 180° = **135°**. Always sketch the point."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Left half? Fix the angle",
+      "body": "The calculator's arctan only gives angles between -90° and 90°, the right half of the plane. If a < 0, the point is on the left: add 180° when b ≥ 0, subtract 180° when b < 0. That keeps the answer inside (-180°, 180°]."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Does the calculator angle need fixing?",
+      "instructions": "For each number, picture the point (a, b). Sort it by what you must do to arctan(b/a) to get the principal argument.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "keep",
+            "label": "Keep it (a > 0)"
+          },
+          {
+            "id": "add",
+            "label": "Add 180° (a < 0, b ≥ 0)"
+          },
+          {
+            "id": "sub",
+            "label": "Subtract 180° (a < 0, b < 0)"
+          }
+        ],
+        "items": [
+          {
+            "text": "2 + 2i",
+            "group": "keep"
+          },
+          {
+            "text": "3 - i",
+            "group": "keep"
+          },
+          {
+            "text": "5 - 5i",
+            "group": "keep"
+          },
+          {
+            "text": "-1 + √3 i",
+            "group": "add"
+          },
+          {
+            "text": "-4 + i",
+            "group": "add"
+          },
+          {
+            "text": "-2 - 2i",
+            "group": "sub"
+          },
+          {
+            "text": "-1 - √3 i",
+            "group": "sub"
+          }
+        ]
+      },
+      "explain": "Only the sign of a decides whether arctan is already right. For -2 - 2i, arctan(-2/-2) = 45°, but the point is down and to the left, so θ = 45° - 180° = -135°. Adding 180° would give 225°, outside the principal range."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Find the principal argument of **z = -√3 + i**.",
+      "options": [
+        "-30°",
+        "30°",
+        "150°",
+        "210°"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "-30° is what arctan(1/(-√3)) gives, but that points into the fourth quadrant. (-√3, 1) is in the second.",
+        "30° is the reference angle. The point is to the left of the imaginary axis, so the angle is bigger than 90°.",
+        null,
+        "210° is outside (-180°, 180°] and points into the third quadrant."
+      ],
+      "explain": "arctan(1/(-√3)) = -30°, but (-√3, 1) is in the **second quadrant**, so θ = -30° + 180° = **150°**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**For IB DP and Cambridge A Level**, the polar form is often written with Euler's formula:\n- `z = r·e^{iθ}` (this is r(cos θ + i sin θ) in compact form),\nand **de Moivre's theorem** gives powers cheaply: (r(cos θ + i sin θ))ⁿ = rⁿ(cos nθ + i sin nθ). CBSE Class 11 focuses on the trigonometric form; the exponential form and de Moivre appear in Class 12 / DP / A Level."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "By de Moivre, (2(cos 15° + i sin 15°))⁴ = 16(cos θ + i sin θ), where θ = ___°",
+      "accepted": [
+        "60"
+      ],
+      "explain": "The modulus is raised to the power: 2⁴ = 16. The angle is multiplied by the power: 4 × 15° = **60°**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "By de Moivre's theorem, (cos 30° + i sin 30°)³ = i.",
+      "answer": true,
+      "why": "(cos 30° + i sin 30°)³ = cos 90° + i sin 90° = 0 + 1 · i = i.",
+      "explain": "de Moivre: raise the modulus to the power (1³ = 1) and multiply the angle (3 × 30° = 90°). Three 30° turns make one quarter-turn, which is i."
+    }
+  ]
+}

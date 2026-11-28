@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Imagery** is language that appeals to the senses, creating a mental picture or sensation. It is not only visual — analyse all five senses plus movement:\n- *visual* (sight), *auditory* (sound), *tactile* (touch), *olfactory* (smell), *gustatory* (taste), and *kinaesthetic* (movement and bodily tension)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem describes *'the smell of wet earth after the first monsoon rain'*. Which kind of imagery is this?",
+      "options": [
+        "Visual",
+        "Auditory",
+        "Olfactory",
+        "Gustatory"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Visual imagery appeals to sight. This line is about a smell.",
+        "Auditory imagery appeals to sound. Nothing is heard here.",
+        null,
+        "Gustatory imagery is about taste, not smell."
+      ],
+      "explain": "Smell is the **olfactory** sense. Strong answers notice imagery beyond sight: smell, sound, touch, taste and movement."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Figurative language** goes further: it means one thing in terms of another. The core devices:\n- **Simile** — an explicit comparison using *like* or *as* ('my love is like a red, red rose').\n- **Metaphor** — an implicit comparison stating one thing *is* another ('my love is a red rose'; 'hope is a bird').\n- **Personification** — attributing human qualities to a non-human thing ('the wind sighed')."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Simile, metaphor or personification?",
+      "instructions": "Sort each line by the device it uses.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "sim",
+            "label": "Simile"
+          },
+          {
+            "id": "met",
+            "label": "Metaphor"
+          },
+          {
+            "id": "per",
+            "label": "Personification"
+          }
+        ],
+        "items": [
+          {
+            "text": "He ran like a cheetah across the maidan.",
+            "group": "sim"
+          },
+          {
+            "text": "The classroom was as quiet as a library at midnight.",
+            "group": "sim"
+          },
+          {
+            "text": "Her voice is honey.",
+            "group": "met"
+          },
+          {
+            "text": "The city is a hungry mouth.",
+            "group": "met"
+          },
+          {
+            "text": "The old ceiling fan groaned all night.",
+            "group": "per"
+          },
+          {
+            "text": "The mountains watched over the sleeping village.",
+            "group": "per"
+          }
+        ]
+      },
+      "explain": "**Similes** compare with *like* or *as*. **Metaphors** say one thing *is* another. **Personification** gives human actions to non-human things: fans can't groan and mountains can't watch."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Metonymy** — substituting something closely associated for the thing itself ('the *Crown* decided' for the monarchy; 'the *White House* announced').\n- **Synecdoche** — a special metonymy where a *part* stands for the whole ('all *hands* on deck'; 'wheels' for a car)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A teacher says: *'We have some new faces in class this year.'* Which device is 'faces'?",
+      "options": [
+        "Simile",
+        "Synecdoche",
+        "Onomatopoeia",
+        "Conceit"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There's no 'like' or 'as' here, and no comparison.",
+        null,
+        "'Faces' doesn't imitate a sound.",
+        "A conceit is a long, sustained metaphor. This is a single word standing in."
+      ],
+      "explain": "A **part** (faces) stands for the **whole** (new students): that is **synecdoche**, the special kind of metonymy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Symbol** — a concrete thing that carries a larger, often unstable meaning (a rose = love; a road = life's choices).\n- **Conceit** — an elaborate, sustained, often surprising metaphor, associated with the Metaphysical poets (Donne comparing two lovers to the legs of a compass)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem compares a friendship to a train journey across India for all twenty lines: stations are quarrels, tunnels are silences, the last stop is goodbye. What is this?",
+      "options": [
+        "A simile",
+        "Metonymy",
+        "A conceit",
+        "Onomatopoeia"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A simile is one comparison with like or as. This one is sustained across the whole poem.",
+        "Metonymy swaps in a closely associated thing. This is an elaborate comparison.",
+        null,
+        "Nothing here imitates a sound."
+      ],
+      "explain": "An elaborate, **sustained**, surprising metaphor that runs through a whole poem is a **conceit**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "A crucial analytical toolkit from I. A. Richards: every comparison has a **tenor** (the subject being described), a **vehicle** (the image it is compared to), and a **ground** (the shared quality that makes the comparison work). In 'hope is a bird', *hope* is the tenor, *bird* the vehicle, and the ground is their shared lightness, persistence, and capacity to lift or fly."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*'My grandmother is a banyan tree.'* Which of these is the **ground** of this metaphor?",
+      "options": [
+        "The grandmother",
+        "The banyan tree",
+        "Shelter, deep roots and a long life",
+        "The tree's green leaves"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The grandmother is the tenor: the subject being described.",
+        "The banyan tree is the vehicle: the image she is compared to.",
+        null,
+        "Green leaves belong to the tree only. The ground is what the two share."
+      ],
+      "explain": "The **ground** is the shared quality: a banyan gives wide shade, has deep roots and lives for centuries, and so, the poem suggests, does the grandmother."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Topic, vehicle, common ground",
+      "body": "**T**enor = the **T**opic. **V**ehicle = what carries the image to you. **G**round = their **common ground**. Ask three questions: what is described, what is it compared to, and what do they share?"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "A0edKgL9EgM",
+        "duration": 338,
+        "title": "The art of the metaphor - Jane Hirshfield",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "A0edKgL9EgM",
+          "title": "The art of the metaphor - Jane Hirshfield",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what a metaphor is, why writers use them, and what makes a comparison between two different things feel fresh and true."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and this lesson both explain what makes a metaphor work. What must the two things being compared share?",
+      "options": [
+        "The same spelling",
+        "A quality: the ground",
+        "The same colour",
+        "Nothing: any two words work equally well"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Spelling has nothing to do with it.",
+        null,
+        "Colour can be part of a ground, but the point is a shared quality of any kind.",
+        "A comparison only works when tenor and vehicle share something."
+      ],
+      "explain": "A comparison works because the tenor and vehicle share a quality: the **ground**. Hope and a bird share lightness, persistence and the power to lift."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Emily Dickinson opens: *'Hope is the thing with feathers — / That perches in the soul —'*. This is not a passing metaphor but a **conceit**: an extended comparison sustained across the whole poem."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-poetry-close-reading-and-unseen-analysis-l4/emily-dickinson.jpg",
+        "width": 296,
+        "height": 376,
+        "alt": "A black-and-white early photograph of a young woman with dark hair parted in the middle, wearing a dark dress with a ribbon at the neck.",
+        "caption": "Emily Dickinson in about 1847, in the only confirmed photograph of her. She wrote nearly 1,800 poems.",
+        "credit": {
+          "title": "File:Emily Dickinson daguerreotype (Restored and cropped).jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emily_Dickinson_daguerreotype_(Restored_and_cropped).jpg"
+        }
+      }
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have Dickinson's opening: 'Hope is the thing with feathers'. What's the first step in analysing the comparison?",
+      "options": [
+        "Decide the poem's theme straight away",
+        "Work out what is being described and what it is compared to",
+        "Count the syllables in the line"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The theme comes from the analysis. First pin down the comparison itself.",
+        null,
+        "Rhythm may matter later, but the question is about the comparison."
+      ],
+      "reveal": "**Identify tenor and vehicle.** *Tenor* = hope (the abstract subject). *Vehicle* = a bird (the concrete image). Dickinson never says 'bird', only 'the thing with feathers', which makes the comparison feel discovered rather than stated.",
+      "explain": "Start by naming the **tenor** (hope) and the **vehicle** (a bird). Leaving out the word 'bird' makes the reader discover the comparison."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Tenor: hope. Vehicle: a bird. What's the next step?",
+      "options": [
+        "Stop: the metaphor has been labelled",
+        "Look for a different metaphor in each line",
+        "Find the ground: the qualities hope and a bird share"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Labelling is identification, not analysis. Examiners want the why.",
+        "The poem sustains ONE image. Follow it rather than hunting for new ones.",
+        null
+      ],
+      "reveal": "**Find the ground.** Why compare hope to a bird? The shared qualities — the *ground* — accumulate: it *perches* (hope settles quietly within us), it *sings* 'without the words' (hope needs no reason), it endures 'in the Gale' and 'in the chillest land' (hope survives adversity). Each new detail extends the single controlling image.",
+      "explain": "The **ground** builds up detail by detail: it perches, it sings without words, it survives the gale. Each detail extends the single image."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-poetry-close-reading-and-unseen-analysis-l4/magpie-robin.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "A small dark bird with a white patch on its wing perched quietly on a thin, bare branch, with leafy twigs above and a blurred green forest behind.",
+        "caption": "An Oriental magpie robin, a common Indian garden bird, perching on a branch.",
+        "credit": {
+          "title": "File:Oriental Magpie Robin (41673031102).jpg",
+          "author": "Hari K Patibanda",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Magpie_Robin_(41673031102).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the bird perching. Dickinson says hope 'perches in the soul'. What does the verb *perches* suggest about hope?",
+      "options": [
+        "Hope settles quietly inside us",
+        "Hope is loud and demanding",
+        "Hope is dangerous",
+        "Hope leaves and never returns"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A perching bird sits still and quiet. Loudness comes from nowhere in the verb.",
+        "Nothing in 'perches' carries danger.",
+        "A perching bird has settled, not flown away."
+      ],
+      "explain": "A perching bird sits lightly and quietly, so hope **settles quietly within us**. That is one strand of the ground."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have tracked the ground through the perching, the singing and the gale. What's the next step?",
+      "options": [
+        "Evaluate what the whole sustained image adds up to",
+        "Write that line one contains a metaphor",
+        "Paraphrase the first line again"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That's labelling: exactly the move the lesson warns against.",
+        "Paraphrase comes first. Now judge the effect of the whole image."
+      ],
+      "reveal": "**Evaluate the cumulative effect.** Because the metaphor is *sustained*, the poem builds a complete argument about hope's resilience through one image. The analytical payoff: a strong response traces how the vehicle *develops*, rather than merely labelling 'this is a metaphor' at line one. Track the motif across the whole poem — that is what turns identification into analysis.",
+      "explain": "Because the metaphor is **sustained**, the poem builds a whole argument about hope's resilience. Tracing how the vehicle develops turns identification into analysis."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Follow the vehicle",
+      "body": "Underline the vehicle's first appearance, then highlight every later word that belongs to the same picture (feathers, perches, sings, gale). That trail of words is your paragraph, already in order."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The single most powerful move in analysing figurative language is to name the **ground**: *what quality do the tenor and vehicle share, and why did the poet choose this vehicle over another?* Comparing a soldier to a lion versus to a machine grounds the comparison in courage versus cold efficiency — opposite meanings. Weak answers say 'this is a metaphor comparing X to Y'; strong answers say '*by* comparing X to Y, the poet suggests [shared quality], which implies [meaning]'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "One commentator calls a fast bowler 'a machine'; another calls him 'a tiger'. What does 'machine' suggest that 'tiger' doesn't?",
+      "options": [
+        "Wild, fierce courage",
+        "Cold, tireless efficiency",
+        "That he is an animal",
+        "Nothing: both mean the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the ground of 'tiger', not 'machine'.",
+        null,
+        "Neither commentator means he is literally an animal or a machine: ask what quality is shared.",
+        "Different vehicles give different grounds, and so opposite meanings."
+      ],
+      "explain": "The choice of vehicle changes the **ground**: a tiger suggests fierce courage, a machine suggests **cold, tireless efficiency**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Second, treat **symbols as unstable and multiple**, not as a fixed code. A rose can mean love, beauty, England, transience, or the female body depending on context. Resist one-to-one 'symbol = X' decoding; instead argue for a reading the poem's details support, and acknowledge productive ambiguity. Examiners reward a student who says 'the light *may* symbolise both hope and surveillance' over one who flatly asserts a single meaning."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In every poem, a rose symbolises love, so you can decode it straight away.",
+      "answer": false,
+      "why": "Symbols are unstable and multiple: a rose can mean love, beauty, England, transience or the body, depending on context.",
+      "explain": "Argue for a reading the poem's details support, and acknowledge ambiguity. 'May symbolise both…' is rewarded over a flat one-to-one code."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Never write 'definitely symbolises'",
+      "body": "Swap 'X symbolises Y' for 'X **may** symbolise Y, and perhaps also Z'. Then point to the detail in the poem that supports each reading."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Figurative substitution is not decorative — it is how compressed public language works. Headlines say 'Downing Street denies' (metonymy: the building for the government), 'Silicon Valley is worried' (a place for an industry), 'boots on the ground' (synecdoche: footwear for soldiers)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A news report says: *'Bollywood is celebrating the film's record box-office.'* Which device is 'Bollywood'?",
+      "options": [
+        "Simile",
+        "Metonymy: a name for the place stands for the film industry",
+        "Personification of a building",
+        "Onomatopoeia"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There's no 'like' or 'as' comparison.",
+        null,
+        "Bollywood isn't a building, and the point is the substitution of the name for the people in the industry.",
+        "The word doesn't imitate a sound."
+      ],
+      "explain": "'Bollywood' stands in for the Mumbai film industry, the way 'Silicon Valley' stands for the tech industry: **metonymy**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A brand logo is a visual metaphor engineered to transfer a feeling; a national flag is a symbol whose meaning shifts with who is waving it. Emojis are miniature figurative language — a single flame can mean fire, attractiveness, or a winning streak, its meaning as unstable as any literary symbol. Learning to unpack tenor, vehicle, and ground makes you a sharper reader of advertising, propaganda, and the news, not just of poems."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why does the lesson compare a single flame emoji to a literary symbol?",
+      "options": [
+        "Both are always about fire",
+        "Its meaning shifts with context, just like a symbol's",
+        "Emojis are a kind of rhyme",
+        "Neither has any meaning"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The lesson's point is that a flame can mean fire, attractiveness or a winning streak.",
+        null,
+        "Rhyme is about sound; this is about meaning.",
+        "They carry meaning; it just changes with context."
+      ],
+      "explain": "Like any symbol, the flame's meaning is **unstable**: fire, attractiveness or a winning streak, depending on who sends it and why."
+    }
+  ]
+}

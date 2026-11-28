@@ -1,0 +1,502 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Carbon dominates the chemistry of life for two structural reasons: it is *tetravalent* (forms four covalent bonds) and it undergoes **catenation** (self-linking into chains and rings). Bonding geometry follows hybridisation:\n- `sp3` carbon (as in alkanes) → tetrahedral, ~109.5°, four sigma bonds.\n- `sp2` carbon (as in alkenes) → trigonal planar, ~120°, one pi bond present.\n- `sp` carbon (as in alkynes) → linear, 180°, two pi bonds present."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l1/methane-model.png",
+        "width": 960,
+        "height": 968,
+        "alt": "A ball-and-stick model of methane: one black carbon ball in the middle joined to four white hydrogen balls that point to the corners of a tetrahedron.",
+        "caption": "Methane, CH4: an sp3 carbon with four single bonds pointing as far apart as possible.",
+        "credit": {
+          "title": "File:Methane-3D-balls.png",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Methane-3D-balls.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of methane. Its carbon has four single bonds and no pi bond. What is the angle between any two of its bonds?",
+      "options": [
+        "About 109.5°",
+        "About 90°",
+        "About 120°",
+        "180°"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "90° is what you get if you draw CH4 flat on paper as a cross. In 3D the four bonds spread out further, to the corners of a tetrahedron.",
+        "120° belongs to an sp2 carbon, which has a pi bond and only three groups around it.",
+        "180° is the straight line of an sp carbon, as in an alkyne."
+      ],
+      "explain": "Four single bonds and no pi bond means an **sp3** carbon: tetrahedral, about **109.5°**. That is the shape of every carbon in an alkane."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l1/ethene-model.png",
+        "width": 960,
+        "height": 794,
+        "alt": "A ball-and-stick model of ethene: two black carbon balls joined by a double bond, each also joined to two white hydrogen balls, all lying flat in one plane.",
+        "caption": "Ethene, C2H4: each carbon is sp2, with three groups around it in a flat triangle.",
+        "credit": {
+          "title": "File:Ethylene-3D-balls.png",
+          "author": "Benjah-bmm27",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethylene-3D-balls.png"
+        }
+      }
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l1/ethyne-model.png",
+        "width": 960,
+        "height": 263,
+        "alt": "A ball-and-stick model of ethyne: hydrogen, carbon, carbon and hydrogen balls in one straight line, with a triple bond between the two carbons.",
+        "caption": "Ethyne, C2H2: each carbon is sp, so the whole molecule is a straight line.",
+        "credit": {
+          "title": "File:Acetylene-3D-balls.png",
+          "author": "Benjah-bmm27",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acetylene-3D-balls.png"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort the carbons",
+      "instructions": "Tap each carbon into its hybridisation. Count its single, double and triple bonds first.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "sp3",
+            "label": "sp3 (tetrahedral, 109.5°)"
+          },
+          {
+            "id": "sp2",
+            "label": "sp2 (trigonal planar, 120°)"
+          },
+          {
+            "id": "sp",
+            "label": "sp (linear, 180°)"
+          }
+        ],
+        "items": [
+          {
+            "text": "The carbon in methane, CH4",
+            "group": "sp3"
+          },
+          {
+            "text": "Either carbon in ethane, C2H6",
+            "group": "sp3"
+          },
+          {
+            "text": "The CH3 carbon in propene, CH3-CH=CH2",
+            "group": "sp3"
+          },
+          {
+            "text": "Either carbon in ethene, C2H4",
+            "group": "sp2"
+          },
+          {
+            "text": "The middle carbon in propene, CH3-CH=CH2",
+            "group": "sp2"
+          },
+          {
+            "text": "Either carbon in ethyne, C2H2",
+            "group": "sp"
+          },
+          {
+            "text": "A carbon in the C≡C of propyne",
+            "group": "sp"
+          }
+        ]
+      },
+      "explain": "Four single bonds means **sp3**. A carbon in a C=C has one pi bond and three groups, so it is **sp2**. A carbon in a C≡C has two pi bonds and two groups, so it is **sp**. A CH3 carbon is sp3 even when the carbon next door has a double bond."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Count the neighbours",
+      "body": "Count the atoms joined to a carbon. **4** neighbours → sp3 (s + 3 p = four orbitals). **3** neighbours → sp2. **2** neighbours → sp. The number of orbitals mixed always equals the number of neighbours."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **homologous series** is a family of compounds sharing one general formula, differing by a `-CH2-` unit (relative mass 14), showing a gradual gradation of physical properties and similar chemical behaviour. The three basic hydrocarbon series:\n- Alkanes (saturated): `CnH2n+2` — methane, ethane, propane…\n- Alkenes (one C=C): `CnH2n`\n- Alkynes (one C≡C): `CnH2n-2`\n\nAcross boards the vocabulary is shared, though A-Level tends to emphasise *bonding and shape* while CBSE/ISC emphasise the naming rules directly."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Grow the chain",
+      "instructions": "Drag to add carbons and watch how many hydrogens each family has. Every step adds one more CH2.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Carbons (n)",
+          "min": 2,
+          "max": 10,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "Alkane H",
+            "per": 2,
+            "plus": 2
+          },
+          {
+            "label": "Alkene H",
+            "per": 2
+          },
+          {
+            "label": "Alkyne H",
+            "per": 2,
+            "plus": -2
+          }
+        ],
+        "readout": "With {x} carbons: alkane C{x}H{0}, alkene C{x}H{1}, alkyne C{x}H{2}."
+      },
+      "challenge": {
+        "scenario": "Petrol contains an alkane with 18 hydrogen atoms in each molecule. A chemist wants the alkyne with the same number of carbons.",
+        "target": {
+          "x": 8
+        },
+        "ask": {
+          "prompt": "Use the slider to find the alkane with 18 hydrogens. How many hydrogens does the alkyne with the same carbons have?",
+          "answer": 14,
+          "unit": "atoms",
+          "reads": "bar:2"
+        },
+        "hints": [
+          "Drag Carbons (n) and watch the Alkane H bar. Stop when it shows 18, then read the Alkyne H bar.",
+          "Alkanes are CnH2n+2 and alkynes CnH2n-2: same carbons, 4 fewer hydrogens."
+        ],
+        "explain": "2n + 2 = 18 gives n = 8 (octane, C8H18). The alkyne with 8 carbons is C8H(2 × 8 − 2), so it has **14** hydrogens: C8H14.",
+        "hi": {
+          "scenario": "पेट्रोल में एक ऐल्केन होता है जिसके हर अणु में 18 हाइड्रोजन परमाणु हैं। एक रसायनज्ञ को उतने ही कार्बन वाला ऐल्काइन चाहिए।",
+          "prompt": "स्लाइडर से 18 हाइड्रोजन वाला ऐल्केन ढूँढिए। उतने ही कार्बन वाले ऐल्काइन में कितने हाइड्रोजन हैं?",
+          "unit": "परमाणु",
+          "hints": [
+            "Carbons (n) को खिसकाइए और Alkane H वाली पट्टी देखिए। जब वह 18 दिखाए, तब रुकिए और Alkyne H वाली पट्टी पढ़िए।",
+            "ऐल्केन CnH2n+2 और ऐल्काइन CnH2n-2 होते हैं: कार्बन उतने ही, हाइड्रोजन 4 कम।"
+          ],
+          "explain": "2n + 2 = 18 से n = 8 (ऑक्टेन, C8H18)। 8 कार्बन वाला ऐल्काइन C8H(2 × 8 − 2) है, यानी उसमें **14** हाइड्रोजन हैं: C8H14।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at 10 carbons. Using the same pattern, what is the formula of the alkyne with 12 carbons?",
+        "options": [
+          "C12H24",
+          "C12H26",
+          "C12H22",
+          "C12H20"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "C12H24 is the alkene, CnH2n. An alkyne has two fewer hydrogens.",
+          "C12H26 is the alkane, CnH2n+2, with no multiple bond at all.",
+          null,
+          "That takes away 4 hydrogens from 2n. The alkyne formula is CnH2n-2: take away just 2."
+        ],
+        "explain": "Alkynes are CnH2n-2: 2 × 12 − 2 = **22**, so **C12H22**. Each family's bar goes up by 2 hydrogens for every extra carbon, because each step adds one -CH2-."
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A straight-chain alkane has 8 carbon atoms. Complete its formula: C8H___",
+      "accepted": [
+        "18"
+      ],
+      "explain": "Alkanes are CnH2n+2: 2 × 8 + 2 = **18**, so octane, a main part of petrol, is **C8H18**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Butane, C4H10, and pentane, C5H12, differ by one -CH2- unit, so their relative masses differ by 14.",
+      "answer": true,
+      "why": "Pentane has one more carbon and two more hydrogens: CH2 = 12 + 2 = 14. That is exactly the step between neighbours in a homologous series.",
+      "explain": "Neighbours in a series always differ by **-CH2-** (mass 14), which is why their boiling points change gradually from one member to the next."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Each pi bond costs 2 H",
+      "body": "Start from the alkane, CnH2n+2. One C=C takes away 2 hydrogens (CnH2n). A C≡C has two pi bonds, so it takes away 4 (CnH2n-2)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "An IUPAC name is built as: *substituent prefixes* + *word root* + *primary suffix* (+ secondary suffix for a functional group).\n- **Word root** gives the carbon count: meth-(1), eth-(2), prop-(3), but-(4), pent-(5), hex-(6), hept-(7), oct-(8).\n- **Primary suffix** gives saturation: `-ane`, `-ene`, `-yne`."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "NRFPvLp3r3g",
+        "title": "Naming simple alkanes | Organic chemistry | Khan Academy",
+        "channel": "Khan Academy",
+        "end": 480,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "NRFPvLp3r3g",
+          "title": "Naming simple alkanes | Organic chemistry | Khan Academy",
+          "channel": "Khan Academy"
+        },
+        "duration": 568
+      },
+      "caption": "how the number of carbons gives the word root (meth-, eth-, prop-, but-…), and how -ane is added to name a straight-chain alkane."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "The video names alkanes from their word roots. A straight-chain alkane with 7 carbon atoms is called ___.",
+      "accepted": [
+        "heptane"
+      ],
+      "explain": "7 carbons is **hept-**, and a saturated chain takes **-ane**: **heptane**, C7H16."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which compound is **propyne**?",
+      "options": [
+        "A 3-carbon chain with only single bonds",
+        "A 3-carbon chain with one C≡C triple bond",
+        "A 4-carbon chain with one C≡C triple bond",
+        "A 3-carbon chain with one C=C double bond"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Only single bonds would take -ane: that is propane.",
+        null,
+        "4 carbons would be but-, not prop-.",
+        "One C=C takes -ene: that is propene."
+      ],
+      "explain": "**prop-** means 3 carbons and **-yne** means a triple bond, so propyne is HC≡C-CH3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Steps:\n1. Identify the **longest continuous chain** that contains the maximum number of multiple bonds (or the principal functional group).\n2. **Number** the chain from the end that gives the *lowest locants* to the multiple bond / functional group first, then to substituents.\n3. Name side chains as substituent prefixes (methyl, ethyl…), each with its locant."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the first four naming steps in the right order.",
+      "items": [
+        "Find the longest chain that holds the multiple bonds or main group",
+        "Number the chain to give the lowest locants",
+        "Name each side chain with its locant",
+        "Write the side chains in alphabetical order"
+      ],
+      "explain": "Chain first, then numbering, then the side chains, then their order. You cannot give a side chain a number before you know where the chain starts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "4. Cite substituents in **alphabetical order** (ethyl before methyl); multiplying prefixes di-, tri-, tetra- are *not* counted when alphabetising.\n5. If two numbering schemes tie, choose the **lowest set of locants** at the first point of difference.\n\nExample skeleton: `CH2=C(CH3)-CH2-CH3` → longest chain of 4 carbons with the C=C given lowest locant → **2-methylbut-1-ene**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A hexane chain carries two methyl groups on C3 and an ethyl group on C4. Which name is written correctly?",
+      "options": [
+        "3,3-dimethyl-4-ethylhexane",
+        "4-ethyl-3,3-dimethylhexane",
+        "3,3,4-ethyldimethylhexane",
+        "4-ethyl-3-dimethylhexane"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That alphabetises by the 'd' of di-. Prefixes like di- are ignored, so dimethyl files under m, after ethyl.",
+        null,
+        "Each kind of side chain keeps its own locants next to its own name.",
+        "Two methyl groups need two locants, 3,3: one for each group."
+      ],
+      "explain": "Ignore **di-** when alphabetising: e(thyl) comes before m(ethyl). Each side chain keeps its own locants: **4-ethyl-3,3-dimethylhexane**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "di- and tri- are invisible",
+      "body": "When you put side chains in order, cover up di-, tri- and tetra- with your thumb. Triethyl still files under e; dimethyl still files under m."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Name `CH3-CH2-CH(CH3)-CH2-CH3`.\n1. Longest chain: 5 carbons? Trace the horizontal chain: `CH3-CH2-CH-CH2-CH3` = 5 carbons → pent. The `CH3` hanging off the middle carbon is a substituent."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The main chain has 5 carbons (pentane) and one CH3 hangs off it. What's the next step?",
+      "options": [
+        "Count the CH3 as part of the chain to make it hexane",
+        "Number the chain to find the branch's locant",
+        "Call it methylbutane"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The CH3 hangs off the middle carbon, so it cannot extend one continuous chain to 6.",
+        null,
+        "The longest chain has 5 carbons, not 4, so the parent is pentane."
+      ],
+      "reveal": "2. Number from either end: the branch sits on carbon 3 either way. Locant = 3.",
+      "explain": "After choosing the chain, number it. Here both ends give carbon 3, so the locant is 3."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "There is one methyl group, and it is on carbon 3. What's the next step?",
+      "options": [
+        "Write the locant, side chain and parent chain together",
+        "Number it again, starting from the branch",
+        "Add di- because the methyl has two neighbours"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The numbering is settled: carbon 3 either way.",
+        "di- counts identical side chains. There is only one methyl here."
+      ],
+      "reveal": "3. One methyl substituent at C3.\n4. Name: **3-methylpentane**.",
+      "explain": "Locant + side chain + parent: **3-methylpentane**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Now a subtler one: `CH3-CH2-CH(CH3)-CH2-CH2-CH3`.\n1. Longest chain = 6 carbons → hexane."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The parent chain is hexane, and the methyl sits on C3 from one end but C4 from the other. What's the next step?",
+      "options": [
+        "Always number from the left",
+        "Number from the right, the longer side",
+        "Number from the end that gives the branch the lower number"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Which end is 'left' depends only on how it is drawn. The rule is lowest locants.",
+        "Numbering never depends on which side looks longer: choose the lowest locant.",
+        null
+      ],
+      "reveal": "2. Numbering from the left puts the methyl on C3; from the right on C4. Choose the lower → **3**.",
+      "explain": "Lowest locants win, so the methyl is on **C3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "3. Name: **3-methylhexane**. (Do not misname it as 2-ethylpentane by choosing a shorter parent chain — the rule is *longest* chain first.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Name CH3-CH(CH3)-CH2-CH2-CH2-CH3.",
+      "options": [
+        "5-methylhexane",
+        "2-methylpentane",
+        "2-methylhexane",
+        "1,1-dimethylpentane"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Right chain, wrong end: number from the end nearer the branch.",
+        "Count again: CH3-CH-CH2-CH2-CH2-CH3 is 6 carbons, not 5.",
+        null,
+        "A methyl on C1 would just make the chain longer. Find the longest chain first."
+      ],
+      "explain": "The longest chain has **6** carbons (hexane). Numbering from the branched end puts the methyl on **C2**: **2-methylhexane**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- The longest chain is often *not* drawn in a straight horizontal line — trace every path.\n- Number to give the *multiple bond / functional group* the lowest locant, even if that makes a substituent's number larger.\n- Alphabetise by the substituent name, ignoring di/tri: `4-ethyl-3-methyloctane`, not `3-methyl-4-ethyl…`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Name CH2=CH-CH(CH3)-CH3.",
+      "options": [
+        "2-methylbut-3-ene",
+        "3-methylbut-2-ene",
+        "2-methylbutane",
+        "3-methylbut-1-ene"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That numbers from the methyl's end. The double bond gets the lowest locant first.",
+        "The C=C is between C1 and C2, not between C2 and C3.",
+        "There is a C=C, so the suffix must be -ene.",
+        null
+      ],
+      "explain": "Number from the C=C end: the double bond starts at **C1** and the methyl is on **C3**, giving **3-methylbut-1-ene**. The double bond wins the low number even though the methyl ends up with 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Degree of unsaturation** (index of hydrogen deficiency) for a formula containing only C and H is `DoU = (2C + 2 − H) / 2`. Each ring or pi bond contributes 1. This is a fast check on a proposed structure: benzene `C6H6` gives `(12+2−6)/2 = 4` (one ring + three C=C)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Find the degree of unsaturation of C5H6. DoU = ___",
+      "accepted": [
+        "3"
+      ],
+      "explain": "DoU = (2 × 5 + 2 − 6) ÷ 2 = 6 ÷ 2 = **3**. So C5H6 has three rings or pi bonds in total, for example cyclopenta-1,3-diene: one ring plus two C=C."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Missing hydrogens, halved",
+      "body": "Work out the alkane's hydrogens, 2C + 2. Take away the hydrogens you actually have, then halve. Every ring or pi bond is one pair of missing hydrogens."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A hydrocarbon with a degree of unsaturation of 0 must be an alkane.",
+      "answer": true,
+      "why": "DoU = 0 means no rings and no pi bonds, so the formula is CnH2n+2: a saturated alkane.",
+      "explain": "For example, C5H12 gives (10 + 2 − 12) ÷ 2 = **0**: pentane or one of its branched isomers."
+    }
+  ]
+}

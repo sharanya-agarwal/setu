@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "You walk straight towards a tall tower, looking at its top. What happens to the angle of elevation?",
+      "options": [
+        "It gets bigger",
+        "It gets smaller",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "reveal": "It gets bigger: the closer you are, the more steeply you look up. Right at the foot of the tower you would be looking almost straight up, close to 90°.",
+      "explain": "Two readings from two points give two right triangles that share the same height. That pair of triangles is what this lesson is about."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Harder heights-and-distances questions involve **two right triangles that share the vertical height** (or share a horizontal base). A reliable method:\n\n- Draw one clear diagram containing *both* triangles.\n- Let the height be **h** and any unknown horizontal distance be **x**.\n- Write a `tan` equation for each triangle: one linking h to x, one linking h to (x ± given distance).\n- You now have two equations in two unknowns — **eliminate x** to solve for h."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because the vertical side is common to both triangles, it is the natural quantity to solve for. Keep answers exact until the final step, then substitute √3 = 1.73."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Meera writes **tan 60° = h / x** for the nearer point. She took her other reading **30 m further back**, at 30°. Which equation goes with that far point?",
+      "options": [
+        "tan 30° = h / (x − 30)",
+        "tan 30° = (h + 30) / x",
+        "tan 30° = h / (x + 30)",
+        "tan 30° = x / (h + 30)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Further back means a longer base, so add the 30 m, don't take it away.",
+        "The height of the tower doesn't change when you walk. It is the horizontal distance that grows.",
+        null,
+        "tan is opposite over adjacent: height on top, distance on the bottom."
+      ],
+      "explain": "Both triangles share the height h. The far point is 30 m further away, so its base is **x + 30**: tan 30° = h / (x + 30)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the method for a two-triangle problem in order.",
+      "items": [
+        "Draw one diagram with both triangles",
+        "Call the height h and the unknown distance x",
+        "Write a tan equation for each triangle",
+        "Eliminate x and solve for h",
+        "Substitute √3 = 1.73 at the very end"
+      ],
+      "explain": "Diagram, names, one tan equation per triangle, eliminate x, and only then put in 1.73. Keeping √3 exact until the last line stops rounding errors from piling up."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Bigger angle, nearer point",
+      "body": "The **bigger** angle of elevation always belongs to the **nearer** point. So the near triangle gets x and the far one gets x + d. If your nearer point has the smaller angle, you have swapped them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*The angle of elevation of the top of a tower from a point is 30°. Walking 20 m directly towards the tower, the elevation becomes 60°. Find the tower's height. (Take √3 = 1.73.)*\n\nLet height = h and the nearer distance = x.\n\n- Near triangle: `tan 60° = h / x` → `x = h / √3`.\n- Far triangle: `tan 30° = h / (x + 20)` → `x + 20 = h√3`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have x = h/√3 and x + 20 = h√3. What's the next step?",
+      "options": [
+        "Set h/√3 equal to h√3",
+        "Add the two equations",
+        "Subtract the first equation from the second, so x disappears"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would mean the two distances are equal, but the far one is 20 m longer.",
+        "Adding gives 2x + 20, so x is still there. Subtract to make x cancel.",
+        null
+      ],
+      "reveal": "Subtract the first from the second:\n`20 = h√3 − h/√3 = h(3 − 1)/√3 = 2h/√3`.\nSo `h = 20√3 / 2 = 10√3 = 10 × 1.73 = 17.3 m`.",
+      "explain": "(x + 20) − x = 20, so subtracting leaves an equation with **only h** in it. Then h = 10√3 ≈ **17.3 m**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Same set-up (30°, then 60° after walking towards the tower), but the walk is **30 m**. Then h = 15√3. Taking √3 = 1.73, h ≈ ___ m",
+      "accepted": [
+        "25.95",
+        "25.9",
+        "26"
+      ],
+      "tolerance": 0.1,
+      "explain": "The walk went from 20 m to 30 m, 1.5 times as far, so h = 1.5 × 10√3 = 15√3 = 15 × 1.73 = **25.95 m**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "In the 'observer walks closer' problem, the near triangle and the far triangle share the same horizontal base.",
+      "answer": false,
+      "why": "Their bases are different: x for the near point and x + 20 for the far one. What they share is the vertical height h of the tower.",
+      "explain": "The shared side is the one you solve for. Here that is the height, which is why both tan equations have h on top."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "How far did they walk?",
+      "instructions": "Drag the tower's height. The bars show the distances where its top is at 60° (near) and at 30° (far), and the walk between them.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Height of the tower (m)",
+          "min": 10,
+          "max": 50,
+          "step": 5,
+          "start": 10
+        },
+        "bars": [
+          {
+            "label": "Near point (60°)",
+            "per": 0.577
+          },
+          {
+            "label": "Far point (30°)",
+            "per": 1.732
+          },
+          {
+            "label": "Walk between them",
+            "per": 1.155
+          }
+        ],
+        "unit": "m",
+        "readout": "A {x} m tower: the 60° point is {0} m away, the 30° point {1} m away, so the walk is {2} m."
+      },
+      "challenge": {
+        "scenario": "A lighthouse on the Konkan coast is 30 m tall. From a fishing boat, the top of the lighthouse is at an angle of elevation of 60°.",
+        "target": {
+          "x": 30
+        },
+        "ask": {
+          "prompt": "Set the tower to 30 m. About how far is the boat from the foot of the lighthouse?",
+          "answer": 17.31,
+          "unit": "m",
+          "tolerance": 0.5,
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Set the height to the lighthouse's height and read the Near point (60°) bar.",
+          "At 60°, distance = height ÷ tan 60° = height ÷ √3."
+        ],
+        "explain": "tan 60° = height ÷ distance, so distance = 30 ÷ √3 = 30 ÷ 1.732 ≈ **17.3 m**.",
+        "hi": {
+          "scenario": "कोंकण तट पर एक प्रकाश-स्तंभ 30 m ऊँचा है। मछली पकड़ने वाली एक नाव से प्रकाश-स्तंभ की चोटी का उन्नयन कोण 60° है।",
+          "prompt": "टावर को 30 m पर रखिए। नाव प्रकाश-स्तंभ के आधार से लगभग कितनी दूर है?",
+          "unit": "m",
+          "hints": [
+            "ऊँचाई को प्रकाश-स्तंभ की ऊँचाई पर रखिए और Near point (60°) वाली पट्टी पढ़िए।",
+            "60° पर दूरी = ऊँचाई ÷ tan 60° = ऊँचाई ÷ √3।"
+          ],
+          "explain": "tan 60° = ऊँचाई ÷ दूरी, तो दूरी = 30 ÷ √3 = 30 ÷ 1.732 ≈ **17.3 m**।"
+        }
+      },
+      "question": {
+        "prompt": "The walk is always about 1.155 times the height. An observer walked **23.1 m** between the 30° and 60° readings. About how tall is the tower?",
+        "options": [
+          "23.1 m",
+          "20 m",
+          "40 m",
+          "13.3 m"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "The walk is not the height: at these angles it is about 1.155 times the height.",
+          null,
+          "That doubles the height. Divide the walk by 1.155 instead.",
+          "13.3 m is the near distance for 23.1 m tall, using 0.577. Divide the walk by 1.155."
+        ],
+        "explain": "h = 23.1 ÷ 1.155 = **20 m**. Check with the example: a 20 m walk gave 17.3 m, and 17.3 × 1.155 ≈ 20."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Round at the very end",
+      "body": "Keep √3 as √3 right up to the last line. Rounding 1/√3 to 0.58 early, then multiplying by big distances, lets small errors grow and can change your final answer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "*Two people stand on opposite sides of a 50 m tower on level ground. They measure angles of elevation of the top of 45° and 30°. How far apart are they? (Take √3 = 1.73.)*\n\nHere the two triangles share the **height** (50 m) but sit on opposite sides, so their bases add."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Opposite sides of a 50 m tower, elevations 45° and 30°. What's the next step?",
+      "options": [
+        "Add the angles to get one triangle with 75°",
+        "Find each observer's distance from the tower with tan",
+        "Use sin, because the 50 m is opposite the angles"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The two angles are at different points, so they don't make one 75° angle. Treat each triangle on its own.",
+        null,
+        "sin needs the line of sight (the hypotenuse), which we don't know. Height and distance together means tan."
+      ],
+      "reveal": "- Side A: `tan 45° = 50 / d₁` → d₁ = 50 m.\n- Side B: `tan 30° = 50 / d₂` → d₂ = 50√3 = 86.5 m.",
+      "explain": "Each observer has a right triangle with the 50 m tower as the opposite side and their distance as the adjacent side, so use **tan** in each."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Distance between them = d₁ + d₂ = 50 + 86.5 = **136.5 m**. (If they were on the *same* side you would subtract instead of add.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Same 50 m tower, same angles 45° and 30°, but now both people stand on the **same side**. How far apart are they? (Take √3 = 1.73.)",
+      "options": [
+        "136.5 m",
+        "36.5 m",
+        "86.5 m",
+        "50 m"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "136.5 m is for opposite sides. On the same side, one distance sits inside the other, so subtract.",
+        null,
+        "86.5 m is how far the 30° person is from the tower, not from the other person.",
+        "50 m is how far the 45° person is from the tower."
+      ],
+      "explain": "The distances are still 50 m and 86.5 m, but now on the same side, so the gap is 86.5 − 50 = **36.5 m**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Add or subtract?",
+      "instructions": "Two distances from the same tower (or pole, or lighthouse). Sort each situation: do you add the distances or subtract them?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "add",
+            "label": "Add the distances"
+          },
+          {
+            "id": "sub",
+            "label": "Subtract the distances"
+          }
+        ],
+        "items": [
+          {
+            "text": "Two people on opposite sides of a tower",
+            "group": "add"
+          },
+          {
+            "text": "Two boats seen from a lighthouse, one on each side of it",
+            "group": "add"
+          },
+          {
+            "text": "A kite seen by two children standing on either side of it",
+            "group": "add"
+          },
+          {
+            "text": "An observer walks towards a tower and measures twice",
+            "group": "sub"
+          },
+          {
+            "text": "Two boats seen from a lighthouse, one behind the other",
+            "group": "sub"
+          },
+          {
+            "text": "A pole's shadow measured at two times of day",
+            "group": "sub"
+          }
+        ]
+      },
+      "explain": "On **opposite sides**, the two bases point away from each other, so the total distance is their sum. On the **same side**, one base sits inside the other, so the gap between the points is their difference. A pole's two shadows both lie on the side away from the Sun."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Draw a quick line",
+      "body": "Before any trig, draw a line with the tower as a dot and each observer as a cross. Crosses on **both sides** of the dot: add. Crosses on **one side**: subtract. Five seconds, and you never pick the wrong one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A pilot on approach knows her altitude and reads the angle of depression to the runway threshold, giving her exact distance to touchdown. A surveyor who cannot walk to a cliff base takes elevation readings from two marked points a known distance apart — precisely the 'observer walks closer' set-up — and computes the cliff height from the pair of equations."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l5/plane-landing.jpg",
+        "width": 960,
+        "height": 541,
+        "alt": "A white and red passenger jet with its wheels down, flying low over green hills covered in coconut palms.",
+        "caption": "An Air India Express jet coming in to land at Kozhikode airport in Kerala. Its height and its angle down to the runway fix how far it still has to go.",
+        "credit": {
+          "title": "File:AirIndia Express Landing Calicut.JPG",
+          "author": "Dhruvarahjs",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirIndia_Express_Landing_Calicut.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the landing jet. Suppose the pilot is **300 m** up and sees the start of the runway at an angle of depression of **30°**. How far away is it, measured along the ground? (Take √3 = 1.73.)",
+      "options": [
+        "173 m",
+        "600 m",
+        "519 m",
+        "150 m"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "173 m is 300 ÷ 1.73, which uses tan 60°. Move the 30° down to the runway: tan 30° = 300 / d.",
+        "600 m is the line of sight, the hypotenuse (sin 30° = 300 / 600). The question asks for the ground distance.",
+        null,
+        "150 m is half of 300. That would be a steeper angle than 45°, not 30°."
+      ],
+      "explain": "The depression angle equals the elevation from the runway: 30°. tan 30° = 300 / d, so d = 300√3 = 300 × 1.73 = **519 m**. (Real airliners come in much more gently, at about 3°, so they start their descent many kilometres out.)"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l5/land-surveyor.jpg",
+        "width": 500,
+        "height": 347,
+        "alt": "A surveyor in a cap looks through a blue and white electronic surveying instrument mounted on a yellow tripod, in a patch of woodland.",
+        "caption": "A surveyor sighting through a total station, a modern instrument that measures angles very precisely, like the old theodolites.",
+        "credit": {
+          "title": "File:Land Surveyor.jpg",
+          "author": "Random Guy of the Century",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Land_Surveyor.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The same two-triangle reasoning powers rangefinders, radar, and even how astronomers estimated distances long before lasers existed. Master these set-ups and you own the practical heart of the whole unit."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A surveyor who cannot reach the base of a cliff can still find its height, by taking elevation readings from two points a known distance apart.",
+      "answer": true,
+      "why": "That is the 'observer walks closer' set-up: two tan equations share the height h, and the unknown distance to the base, x, is eliminated.",
+      "explain": "The base distance x never needs to be measured. The known gap between the two points is enough."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a hilltop temple is at an elevation of 45°. After walking 60 m straight towards it, the elevation is 60°. With h = height and x = the nearer distance, which pair of equations is right?",
+      "options": [
+        "h = x√3 and h = x + 60",
+        "h = x√3 and h = x − 60",
+        "h = x and h = (x + 60)√3",
+        "h = x/√3 and h = x + 60"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The far point is further away, so its base is x + 60, not x − 60.",
+        "That gives the 45° to the near point. The bigger angle, 60°, belongs to the nearer point.",
+        "tan 60° = √3, so tan 60° = h / x gives h = x√3, not x/√3."
+      ],
+      "explain": "Near point: tan 60° = h / x, so **h = x√3**. Far point: tan 45° = h / (x + 60), and tan 45° = 1, so **h = x + 60**. Set them equal to eliminate h, or solve for x first: x√3 = x + 60."
+    }
+  ]
+}

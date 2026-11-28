@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "When you need to find somewhere, one question does almost all the work: **¿dónde está…?** (*where is…?*). Add the place with its article — **¿Dónde está la estación?** (*where is the station?*), **¿Dónde está el mercado?** (*where is the market?*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "You are on holiday in Málaga and want the beach, **la playa**. Which question asks where it is?",
+      "options": [
+        "¿Dónde la playa?",
+        "¿Qué está la playa?",
+        "¿Dónde está la playa?",
+        "¿Dónde está playa?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Spanish needs the verb as well: *where **is** the beach?* Put **está** between the question word and the place.",
+        "**¿Qué?** means *what?*. To ask *where?*, start with **¿Dónde?**.",
+        null,
+        "Close, but the place keeps its article: **la** playa, just like *la estación* and *el mercado*."
+      ],
+      "explain": "**¿Dónde está la playa?** follows the same pattern as *¿Dónde está la estación?*: question word, **está**, then the place with its article."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The verb is **estar**, and for location Spanish never swaps it for *ser*. Its six forms are **estoy, estás, está, estamos, estáis, están** — one thing takes **está**, more than one takes **están**: *¿Dónde **están** los servicios?* (*where are the toilets?*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Arjun is looking for the shops. Choose the right verb: '¿Dónde ____ las tiendas?'",
+      "options": [
+        "está",
+        "están",
+        "son",
+        "es"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "**Está** is for one thing. *Las tiendas* are more than one shop.",
+        null,
+        "**Son** comes from *ser*, and *ser* never does location. You need a form of **estar**.",
+        "**Es** comes from *ser*, and it is singular too. Location takes **estar**, and *las tiendas* is plural."
+      ],
+      "explain": "Location takes **estar**, and *las tiendas* (the shops) is plural, so the form is **están**: *¿Dónde están las tiendas?*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Where you are needs estar",
+      "body": "Learn the rhyme: *How you feel and where you are, that is when you use* **estar**. Then count the places: one place, **está**; two or more, **están**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Places worth knowing before you arrive: **la estación de tren** (*train station*), **la parada de autobús** (*bus stop*), **el mercado** (*market*), **la farmacia** (*chemist's*) and **el ayuntamiento** (*town hall*)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Está or están?",
+      "instructions": "Tap each place into the question it belongs to: one place takes ¿Dónde está…?, more than one takes ¿Dónde están…?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "one", "label": "¿Dónde está…?" },
+          { "id": "many", "label": "¿Dónde están…?" }
+        ],
+        "items": [
+          { "text": "la parada de autobús", "group": "one" },
+          { "text": "los servicios", "group": "many" },
+          { "text": "el ayuntamiento", "group": "one" },
+          { "text": "las farmacias", "group": "many" },
+          { "text": "la estación de tren", "group": "one" },
+          { "text": "los mercados", "group": "many" },
+          { "text": "el mercado", "group": "one" },
+          { "text": "mis amigos", "group": "many" }
+        ]
+      },
+      "explain": "Look at the article: **el** and **la** mean one, so **está**; **los** and **las** (and *mis*, my) mean more than one, so **están**. *Los servicios* always takes **están**, even when it is one room."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Diya's little brother has a bad cough and she needs cough syrup. Which place should she ask for?",
+      "options": [
+        "el ayuntamiento",
+        "la parada de autobús",
+        "el mercado",
+        "la farmacia"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "**El ayuntamiento** is the town hall, where the council works. It doesn't sell medicine.",
+        "**La parada de autobús** is the bus stop. Useful for getting there, but it sells nothing.",
+        "**El mercado** is the market: fruit, fish and bread, not medicine.",
+        null
+      ],
+      "explain": "**La farmacia** is the chemist's, so Diya asks: *Perdone, ¿dónde está la farmacia?*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Directions come in short, repeatable chunks: **todo recto** (*straight on*), **a la derecha** (*to the right*), **a la izquierda** (*to the left*), **la primera calle** (*the first street*), **la segunda calle** (*the second street*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Your Spanish pen-friend Lucía texts you the way to her house: 'Toma la primera calle a la izquierda.' What do you do?",
+      "options": [
+        "Take the first street on the left",
+        "Take the first street on the right",
+        "Take the second street on the left",
+        "Go straight on past the first street"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "**A la derecha** would be *right*. Lucía wrote **a la izquierda**: left.",
+        "**Primera** is *first*; *second* would be **segunda**.",
+        "**Todo recto** would mean straight on. Here she names a street and a side, so you turn."
+      ],
+      "explain": "**La primera calle** = the first street, **a la izquierda** = on the left. So you take the first turning on the left."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "To pin a place down exactly, Spanish uses phrases that end in *de*: **al lado de** (*next to*), **enfrente de** (*opposite*), **detrás de** (*behind*), **entre… y…** (*between… and…*). Remember that *de + el* always squeezes into **del**: *La farmacia está **enfrente del** mercado.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which sentence correctly says *The bus stop is behind the town hall*?",
+      "options": [
+        "La parada está detrás de el ayuntamiento.",
+        "La parada está detrás el ayuntamiento.",
+        "La parada está detrás del ayuntamiento.",
+        "La parada es detrás del ayuntamiento."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Spanish never lets *de* and *el* sit side by side: they squeeze into **del**.",
+        "**Detrás** needs its **de**: *detrás de* + *el ayuntamiento*.",
+        null,
+        "The preposition is right, but location takes **estar**: *está*, not *es*."
+      ],
+      "explain": "**Detrás de** + **el ayuntamiento** becomes **detrás del ayuntamiento**, and location takes **está**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Only el gets squeezed",
+      "body": "**de + el → del** (and **a + el → al**), but nothing else merges: *enfrente **de la** farmacia*, *al lado **de los** servicios*. If you write *de el*, squeeze it; if you see *de la*, leave it alone."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/asking-directions/gijon-signpost.jpg",
+        "width": 960,
+        "height": 429,
+        "alt": "A street signpost in Gijón, Spain. Two signs point left: Termas Romanas de Campo Valdés, 3 min, and Playa de San Lorenzo, 3 min. Four signs point right, including Casco Histórico, 4 min, and Cerro de Sta. Catalina, 9 min. Each sign has a small walking-person symbol.",
+        "caption": "A walking signpost in Gijón, northern Spain: each arrow gives a place and how many minutes it takes on foot.",
+        "credit": {
+          "title": "File:Señalización turística en Gijón (Asturias).jpg",
+          "author": "Martín Andariego",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Se%C3%B1alizaci%C3%B3n_tur%C3%ADstica_en_Gij%C3%B3n_(Asturias).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. The arrow for **Playa de San Lorenzo** (the beach) points to the **left**. Standing at the signpost, which direction would a local give you?",
+      "options": [
+        "Todo recto.",
+        "A la derecha.",
+        "La segunda calle a la derecha.",
+        "A la izquierda."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "**Todo recto** means straight on, but the arrow points to one side.",
+        "**A la derecha** is to the right. The beach arrow points the other way.",
+        "Nothing on the sign mentions a second street, and the arrow points left, not right.",
+        null
+      ],
+      "explain": "The beach arrow points left, so the direction is **a la izquierda**. The *Casco Histórico* (old town) arrows point **a la derecha**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A whole exchange: — Perdone, ¿dónde está la estación? — Siga todo recto y tome la segunda calle a la derecha; está al lado del mercado."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "You have your directions to the station. Now you ask: **¿Está lejos?** (*Is it far?*). Which reply fits the conversation?",
+      "options": [
+        "Sí, es la estación.",
+        "No, está a cinco minutos andando.",
+        "Gire a la izquierda, por favor."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That just names the place again. You asked *how far*, so the reply should give a distance or a time.",
+        null,
+        "That is another direction, not an answer to *is it far?*"
+      ],
+      "reveal": "— ¿Está lejos? — No, está a cinco minutos andando.",
+      "explain": "**Está a cinco minutos andando** means *it's five minutes' walk*. It uses **está** again, because it is still about where the station is. The Gijón signpost says the same thing in numbers: *3 min* to the beach."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A stranger in the street gets **usted**, so the directions come back as usted commands: **siga** (*carry on*), **gire** (*turn*), **cruce** (*cross*), **tome** (*take*). A friend would say **sigue, gira, cruza, toma** — the same verbs with a different final letter, and that letter is the politeness."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Stranger or friend?",
+      "instructions": "Tap each instruction into the right group: what a polite stranger (usted) says, or what a friend (tú) says.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "usted", "label": "A stranger (usted)" },
+          { "id": "tu", "label": "A friend (tú)" }
+        ],
+        "items": [
+          { "text": "Gire a la derecha.", "group": "usted" },
+          { "text": "Sigue todo recto.", "group": "tu" },
+          { "text": "Cruce la calle.", "group": "usted" },
+          { "text": "Toma la primera calle.", "group": "tu" },
+          { "text": "Siga todo recto.", "group": "usted" },
+          { "text": "Gira a la izquierda.", "group": "tu" },
+          { "text": "Tome la segunda calle.", "group": "usted" },
+          { "text": "Cruza la plaza.", "group": "tu" }
+        ]
+      },
+      "explain": "Watch the last letter. **Gire, cruce, siga, tome** are the polite *usted* forms a stranger uses; **gira, cruza, sigue, toma** are what a friend says."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Your classmate Kabir is showing you the way to the canteen. Which instruction is he most likely to give?",
+      "options": [
+        "Cruce el patio.",
+        "Cruza el patio.",
+        "Cruzas el patio, por favor, usted.",
+        "Crucé el patio."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "**Cruce** is the polite *usted* form, for a stranger. Kabir is a friend.",
+        null,
+        "That mixes a friendly verb with *usted*. A friend just says **cruza**.",
+        "**Crucé** with an accent means *I crossed*: it is about the past, not an instruction."
+      ],
+      "explain": "Between friends, the command is the *tú* form: **cruza** (*cross*), just like *gira, sigue, toma*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Polite commands swap the vowel",
+      "body": "For a stranger, the command wears the 'other' vowel: gir**a**r → gir**e**, tom**a**r → tom**e**, cruz**a**r → cruc**e** (z becomes c before e). Hear an **-e** on an -ar verb, and someone is being polite to you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Watch one trap: **la derecha** is *the right*, but **derecho** means *straight ahead*. Across much of Latin America you will hear **siga derecho** where Spain says **siga todo recto** — so *derecho* is not an error, it simply is not 'right'."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In Mexico City, a passer-by tells you 'Siga derecho dos calles.' You should turn right.",
+      "answer": false,
+      "why": "**Derecho** means *straight ahead*, so you keep going straight for two streets. *Right* would be **a la derecha**, with *la*.",
+      "explain": "**Siga derecho** is the Latin American way of saying *siga todo recto*. The word that means right is **la derecha**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You will meet this on the first afternoon of an exchange trip, standing in a Spanish station with a suitcase and a phone that will not connect. Stations label everything, so read before you ask: **la entrada** (*entrance*), **la salida** (*exit*), **el andén** (*platform*), **los servicios** (*toilets*)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/asking-directions/santa-justa-anden.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A white high-speed train with the words renfe and AVE on its nose, waiting beside a long, empty platform under the arched roof of a station.",
+        "caption": "Santa Justa station in Seville: a high-speed AVE train waits beside the platform, el andén.",
+        "credit": {
+          "title": "File:AVE en Sevilla, en la estación de Santa Justa, tren Serie 100 de Renfe.JPG",
+          "author": "CARLOS TEIXIDOR CADENAS",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla%2C_en_la_estaci%C3%B3n_de_Santa_Justa%2C_tren_Serie_100_de_Renfe.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: the train stands beside the long platform where passengers get on. Which sign in the station would lead you there?",
+      "options": [
+        "La salida",
+        "La entrada",
+        "Los servicios",
+        "El andén"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "**La salida** is the exit: the way out of the station, away from the trains.",
+        "**La entrada** is the entrance to the station building, not the platform itself.",
+        "**Los servicios** are the toilets.",
+        null
+      ],
+      "explain": "The platform is **el andén**. Follow that sign to reach your train; follow **la salida** when you want to leave the station."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Your train has just arrived in Madrid and your host family is waiting outside on the street. Which sign do you follow?",
+      "options": [
+        "El andén",
+        "La salida",
+        "La entrada",
+        "La parada de autobús"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "You are already on **el andén**, the platform. You want the way out.",
+        null,
+        "**La entrada** is how people come in. To go out, follow the exit.",
+        "That is a bus stop, not the way out of the station."
+      ],
+      "explain": "**La salida** is the exit. Reading signs first often means you don't need to ask at all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The other place it happens is an errand. Your host mother sends you to **el mercado** for bread, you lose the street, and you stop someone with **Perdone, ¿dónde está el mercado, por favor?** Half a sentence of Spanish, said politely, and a stranger will walk you to the corner."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "You are lost on the way to the chemist's. Put your polite question to a stranger in order.",
+      "items": [
+        "Perdone,",
+        "¿dónde está",
+        "la farmacia,",
+        "por favor?"
+      ],
+      "explain": "**Perdone, ¿dónde está la farmacia, por favor?** Open politely with *perdone*, ask with *¿dónde está…?*, name the place, and finish with *por favor*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You ask for the market and hear: 'Cruce la plaza. El mercado está entre la farmacia y el ayuntamiento.' Where is the market?",
+      "options": [
+        "Behind the chemist's, across the square",
+        "Opposite the town hall",
+        "Across the square, between the chemist's and the town hall",
+        "Next to the bus stop, on the right"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Behind* would be **detrás de**. Here you heard **entre… y…**.",
+        "*Opposite* would be **enfrente de**. **Entre… y…** puts it in the middle of two places.",
+        null,
+        "Nobody mentioned a bus stop or a right turn. Listen for the place words."
+      ],
+      "explain": "**Cruce la plaza** = cross the square (a polite *usted* command), and **entre la farmacia y el ayuntamiento** = *between* the chemist's and the town hall."
+    }
+  ]
+}

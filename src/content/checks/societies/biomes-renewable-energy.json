@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **renewable** energy source naturally replenishes and will not run out — for example solar, wind, hydro and geothermal power."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A school in Ladakh wants an energy source that will never run out. Which should it choose?",
+      "options": [
+        "Diesel for a generator",
+        "Coal delivered by truck",
+        "Bottled gas",
+        "Solar panels on the roof"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Diesel is made from oil, a fossil fuel. Once it is burned it is gone.",
+        "Coal is a fossil fuel: it took millions of years to form and will run out.",
+        "Bottled cooking gas comes from oil and natural gas, which are fossil fuels.",
+        null
+      ],
+      "explain": "Sunlight arrives again every day, so **solar** power naturally replenishes and will not run out. That is what makes it renewable."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **non-renewable** source, such as coal, oil and natural gas, is a **fossil fuel** that formed over millions of years. Once burned it is gone, and it cannot be replaced within a human lifetime. This difference is at the heart of the debate about how we should power our societies."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "RnvCbquYeIM",
+        "duration": 354,
+        "title": "Can 100% renewable energy power the world? - Federico Rosei and Renzo Rosei",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "RnvCbquYeIM",
+          "title": "Can 100% renewable energy power the world? - Federico Rosei and Renzo Rosei",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "which energy sources are renewable, how much of the world's energy still comes from fossil fuels, and why switching completely to renewables is not simple."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video talks about powering the world with sun and wind. Why are fossil fuels **not** a forever answer?",
+      "options": [
+        "They formed over millions of years, so once burned they cannot be replaced in a human lifetime",
+        "They only work in sunny countries",
+        "They are too new to be trusted",
+        "They replenish too quickly"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That describes solar power, not fossil fuels. Coal, oil and gas burn the same anywhere.",
+        "Fossil fuels are not new at all: they took millions of years to form.",
+        "It's the opposite: fossil fuels hardly replenish at all on a human timescale."
+      ],
+      "explain": "Coal, oil and natural gas are **fossil fuels** that formed over millions of years. Once burned they are gone, so they cannot power the world forever."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Renewable or not?",
+      "instructions": "Tap each energy source into the right group. Ask: does nature make it again, or did it take millions of years to form?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "renew",
+            "label": "Renewable"
+          },
+          {
+            "id": "fossil",
+            "label": "Non-renewable"
+          }
+        ],
+        "items": [
+          {
+            "text": "Sunlight on rooftop panels",
+            "group": "renew"
+          },
+          {
+            "text": "Wind turning a turbine",
+            "group": "renew"
+          },
+          {
+            "text": "River water flowing through a dam (hydro)",
+            "group": "renew"
+          },
+          {
+            "text": "Heat from deep underground (geothermal)",
+            "group": "renew"
+          },
+          {
+            "text": "Coal burned in a power station",
+            "group": "fossil"
+          },
+          {
+            "text": "Petrol (made from oil) in a scooter",
+            "group": "fossil"
+          },
+          {
+            "text": "Natural gas piped to a factory",
+            "group": "fossil"
+          }
+        ]
+      },
+      "explain": "Sun, wind, flowing water and underground heat **naturally replenish**, so they are renewable. Coal, oil (and the petrol made from it) and natural gas are **fossil fuels**: once burned, they are gone."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Re-NEW-able vs fossil",
+      "body": "**Re-new-able**: nature makes it *new* again, every day the sun rises, the wind blows and rivers flow. **Fossil** fuels are as old as fossils: millions of years to make, minutes to burn."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Follow the chain carefully. First, burning fossil fuels releases **carbon dioxide** and other **greenhouse gases**. Next, these gases trap more heat in the atmosphere (the greenhouse effect). As a result, global temperatures rise. Finally, warming changes rainfall and habitats, so some biomes shift, shrink or become stressed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/biomes-renewable-energy/coal-power-station.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A coal-fired power station across a wide river: tall striped chimneys and round cooling towers, with white smoke and steam rising into a cloudy sky and hills behind.",
+        "caption": "Dr Narla Tata Rao Thermal Power Station near Vijayawada, Andhra Pradesh, which burns coal to make electricity.",
+        "credit": {
+          "title": "File:Narla Tata Rao Thermal Power Station IMG 1236.jpg",
+          "author": "PJeganathan",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narla_Tata_Rao_Thermal_Power_Station_IMG_1236.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the coal power station. When it burns coal, what is the **first** link in the chain?",
+      "options": [
+        "Some biomes shrink",
+        "Carbon dioxide and other greenhouse gases are released",
+        "Global temperatures rise",
+        "More heat is trapped in the atmosphere"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the last link. Biomes only change after the planet has warmed.",
+        null,
+        "Temperatures rise only after the gases have trapped extra heat. Something has to happen before that.",
+        "Gases can only trap heat once they are in the air. What puts them there?"
+      ],
+      "explain": "First, burning fossil fuels **releases carbon dioxide** and other greenhouse gases. Only then can they trap heat, warm the planet and change biomes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The order matters: the gas must be *released* before it can trap heat and warm the planet. Getting cause before consequence is the whole point of the reasoning."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "A power station in India burns coal every day. Put what follows in order, from cause to consequence.",
+      "items": [
+        "Carbon dioxide goes up the chimneys into the air",
+        "The extra gas traps more heat in the atmosphere",
+        "Average temperatures around the world go up",
+        "Rainfall and habitats change, and some biomes become stressed"
+      ],
+      "explain": "Released, then trapped, then warmer, then biomes change. The gas must be **released** before it can trap heat, and the planet must **warm** before biomes shift."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Use the linking words",
+      "body": "Write a chain with **First → Next → As a result → Finally**. If a step needs something that hasn't happened yet (heat trapped before the gas is released), your order is wrong. Each link must be caused by the one before it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Imagine a town that closes a coal plant emitting 500 tonnes of CO2 a year and replaces it with solar panels that emit none, while keeping one gas plant emitting 200 tonnes."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The coal plant (500 tonnes) is swapped for solar (0 tonnes); the gas plant (200 tonnes) stays. What's the next step?",
+      "options": [
+        "Add all three: 500 + 0 + 200",
+        "Add up what is still running: 0 + 200",
+        "Take the solar away from the coal: 500 − 0"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The coal plant has closed, so its 500 tonnes no longer count.",
+        null,
+        "That only tells you how much the coal plant made. You need the town's new total."
+      ],
+      "reveal": "Its new emissions are 0 + 200 = 200 tonnes — a fall of 500 tonnes.",
+      "explain": "Only count what is still running: solar (0) plus gas (200) = **200 tonnes**. Before, it was 500 + 200 = 700, so the fall is 500 tonnes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Simple calculations like this turn a vague claim (*'renewables are cleaner'*) into hard *evidence* you can use in an argument."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Switch the plants",
+      "instructions": "A city has 5 coal plants (500 tonnes of CO2 a year each) and 1 gas plant (200 tonnes). Drag to switch coal plants to solar and watch the emissions.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Coal plants switched to solar",
+          "min": 0,
+          "max": 5,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "CO2 still made",
+            "per": -500,
+            "plus": 2700
+          },
+          {
+            "label": "CO2 saved",
+            "per": 500
+          }
+        ],
+        "unit": "t",
+        "readout": "{x} coal plants switched: the city now makes **{0} tonnes** of CO2 a year, and saves {1} tonnes."
+      },
+      "challenge": {
+        "scenario": "The city council promises that its power plants will make less than 1000 tonnes of CO2 a year. Switching costs money, so it wants to switch as few coal plants to solar as it can.",
+        "target": {
+          "x": 4
+        },
+        "ask": {
+          "prompt": "Use the slider to keep the promise. What is the fewest coal plants the city must switch to solar?",
+          "answer": 4,
+          "unit": "plants",
+          "reads": "x"
+        },
+        "hints": [
+          "Move the slider one plant at a time and watch the CO2 still made bar. Stop at the first setting below 1000 tonnes.",
+          "Each switch cuts 500 tonnes from 2700. With three switched the city still makes 1200 tonnes, so keep going."
+        ],
+        "explain": "With 3 plants switched the city still makes 1200 tonnes, above the promise. With **4 plants** switched it makes 700 tonnes (one coal plant at 500 plus the gas plant at 200), safely under 1000.",
+        "hi": {
+          "scenario": "शहर की परिषद वादा करती है कि उसके बिजलीघर साल में 1000 टन से कम CO2 बनाएँगे। बदलने में पैसे लगते हैं, इसलिए वह जितने कम हो सकें उतने कोयला संयंत्र सौर में बदलना चाहती है।",
+          "prompt": "स्लाइडर से वादा पूरा कीजिए। शहर को कम से कम कितने कोयला संयंत्र सौर में बदलने होंगे?",
+          "unit": "संयंत्र",
+          "hints": [
+            "स्लाइडर को एक-एक संयंत्र करके खिसकाइए और CO2 still made वाली पट्टी देखिए। जहाँ पहली बार 1000 टन से कम हो, वहाँ रुकिए।",
+            "हर बदलाव 2700 में से 500 टन घटाता है। तीन बदलने पर भी शहर 1200 टन बनाता है, तो आगे बढ़िए।"
+          ],
+          "explain": "3 संयंत्र बदलने पर शहर अब भी 1200 टन बनाता है, जो वादे से ज़्यादा है। **4 संयंत्र** बदलने पर वह 700 टन बनाता है (एक कोयला संयंत्र के 500 और गैस संयंत्र के 200), यानी आराम से 1000 से कम।"
+        }
+      },
+      "question": {
+        "prompt": "With 3 of the 5 coal plants switched to solar, what are the city's yearly emissions?",
+        "options": [
+          "1500 tonnes",
+          "2200 tonnes",
+          "200 tonnes",
+          "1200 tonnes"
+        ],
+        "answer": 3,
+        "perOptionFeedback": [
+          "1500 tonnes is what was saved (3 × 500). The question asks what is still made.",
+          "2200 tonnes is after switching only 1 plant.",
+          "200 tonnes is only the gas plant. Two coal plants are still running.",
+          null
+        ],
+        "explain": "Still running: 2 coal plants (2 × 500 = 1000) plus the gas plant (200) = **1200 tonnes**. Before, it was 2700, so 1500 tonnes were saved."
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A city has 3 coal plants that each emit 400 tonnes of CO2 a year. It replaces 2 of them with wind turbines that emit none. Its emissions fall by ___ tonnes a year.",
+      "accepted": [
+        "800"
+      ],
+      "explain": "Before: 3 × 400 = 1200 tonnes. After: one coal plant, 400 tonnes. The fall is 1200 − 400 = **800 tonnes**, the 2 plants that closed."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Before minus after",
+      "body": "Asked for the *fall*? Work out **before**, then **after**, then subtract: before − after. Or take the shortcut: the fall is just what you switched off, because the new sources emit nothing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Energy decisions affect many groups, called **stakeholders**. A proposed wind farm might benefit the global climate and create jobs, yet worry local residents about the view or the risk to birds, while a company focuses on cost and a government weighs national targets."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/biomes-renewable-energy/wind-turbines-tamil-nadu.jpg",
+        "width": 960,
+        "height": 636,
+        "alt": "A wide ploughed farm field with small plants and people working in rows, and many tall white wind turbines standing across the flat land in the hazy distance.",
+        "caption": "Wind turbines beside a farm field in Tamil Nadu, where people grow crops on the same land.",
+        "credit": {
+          "title": "File:Wind turbines and chickpea field in Tamil Nadu JEG6248.jpg",
+          "author": "PJeganathan",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_turbines_and_chickpea_field_in_Tamil_Nadu_JEG6248.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: farmers work in a field next to the wind turbines. In a decision about building more turbines here, what are the farmers?",
+      "options": [
+        "Stakeholders, because the decision affects them",
+        "Not involved, because they don't own the turbines",
+        "Fossil fuels",
+        "The government"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "You don't have to own something to be affected by it. Anyone affected by a decision is a stakeholder.",
+        "Fossil fuels are energy sources like coal, not people.",
+        "The government is a different stakeholder. The farmers are a separate group with their own view."
+      ],
+      "explain": "Anyone affected by an energy decision is a **stakeholder**. The farmers share the land with the turbines, so their view counts alongside residents, companies and the government."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Thinking about **multiple perspectives** means weighing all these viewpoints, not just one. A strong answer balances several stakeholders rather than picking a single side."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A company plans a solar park on grazing land in Gujarat. Which answer shows **multiple perspectives**?",
+      "options": [
+        "Build it, because solar is good for the climate.",
+        "Don't build it, because shepherds need the land.",
+        "It cuts emissions and brings jobs, but shepherds lose grazing land; the company wants low costs and the state wants to meet its targets.",
+        "The company should decide, because it is paying."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That gives only the climate side. Who else is affected?",
+        "That gives only the shepherds' side. What about the climate, jobs and the government?",
+        null,
+        "That listens to one stakeholder only. A strong answer weighs several."
+      ],
+      "explain": "A strong answer **weighs several stakeholders**: the climate, local workers, shepherds, the company and the government, not just one side."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Who wins, who worries?",
+      "body": "For any energy plan, ask two questions: **who wins?** and **who worries?** List at least two of each, such as the climate, workers, residents, wildlife, the company and the government, before you decide."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "When you evaluate an energy choice, list the benefits *and* the drawbacks, back each with a figure or fact, then reach a judgement. Avoid the trap of deciding first and only looking for evidence that agrees. Good geographers let the evidence — and the range of perspectives — shape their conclusion."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Kabir decides wind power is best, then searches only for facts that agree with him. This is a good way to evaluate an energy choice.",
+      "answer": false,
+      "why": "Deciding first and only looking for agreeing evidence is the trap. The evidence, both benefits and drawbacks, should shape the conclusion.",
+      "explain": "List benefits **and** drawbacks, back each with a figure or fact, and only then reach a judgement."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Final check: put the steps for evaluating an energy choice in order.",
+      "items": [
+        "List the benefits and the drawbacks",
+        "Back each point with a figure or fact",
+        "Weigh the evidence and the different perspectives",
+        "Reach a judgement"
+      ],
+      "explain": "The judgement comes **last**. Benefits and drawbacks first, then figures or facts for each, then weigh them, and only then decide."
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **function** f from A to B, written f: A → B, is a *special* relation in which **every** element of A is paired with **exactly one** element of B. Two failures are forbidden: no element of A may be left unpaired, and no element may map to two different outputs."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Function or not?",
+      "instructions": "Each relation goes from A = {1, 2, 3} to B = {a, b, c}. Check both rules: every element of A is used, and none has two outputs. Tap each into its group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "fn",
+            "label": "A function from A to B"
+          },
+          {
+            "id": "no",
+            "label": "Not a function"
+          }
+        ],
+        "items": [
+          {
+            "text": "{(1, a), (2, b), (3, a)}",
+            "group": "fn"
+          },
+          {
+            "text": "{(1, c), (2, c), (3, c)}",
+            "group": "fn"
+          },
+          {
+            "text": "{(1, b), (2, c), (3, a)}",
+            "group": "fn"
+          },
+          {
+            "text": "{(1, a), (1, b), (2, a), (3, c)}",
+            "group": "no"
+          },
+          {
+            "text": "{(1, a), (2, a)}",
+            "group": "no"
+          },
+          {
+            "text": "{(2, a), (3, b), (1, b), (2, c)}",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "Two inputs may share an output (1 and 3 can both go to a), and that is fine. What breaks a function is an input with two outputs, like 1 going to both a and b, or 2 going to a and c, or an input left out, like 3 in {(1, a), (2, a)}."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Language: if f(a) = b, then b is the **image** of a, and a is a **pre-image** of b. Here A is the **domain**, B is the **codomain**, and the set of actual outputs {f(a) : a ∈ A} is the **range**, always a subset of the codomain."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "f: {1, 2, 3, 4} → {1, 2, …, 20} is given by f(x) = x². What is the range of f?",
+      "options": [
+        "{1, 2, …, 20}",
+        "{1, 2, 3, 4}",
+        "{1, 4, 9, 16}",
+        "{1, 4, 9, 16, 20}"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the codomain, the whole target set. The range is only the outputs that actually happen.",
+        "That is the domain, the inputs.",
+        null,
+        "20 is in the codomain, but no input gives 20 as an output."
+      ],
+      "explain": "The outputs are 1² = 1, 2² = 4, 3² = 9 and 4² = 16, so the range is **{1, 4, 9, 16}**, a subset of the codomain."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "f(x) = 2x + 1. Which number is a pre-image of 11? x = ___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "We need f(x) = 11: 2x + 1 = 11 gives 2x = 10, so x = **5**. 5 is a pre-image of 11, and 11 is the image of 5."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "kvGsIo1TmsM",
+        "title": "What is a function? | Functions and their graphs | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 476,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "kvGsIo1TmsM",
+          "title": "What is a function? | Functions and their graphs | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a function takes each input to exactly one output, and the different ways a function can be written down."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "As the video says, a function gives each input exactly one output. Which rule, on the students of a class, is NOT a function?",
+      "options": [
+        "Each student → their roll number",
+        "Each student → their date of birth",
+        "Each student → their class teacher",
+        "Each student → the phone numbers of their parents"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Every student has exactly one roll number, so this is a function.",
+        "Every student has exactly one date of birth, so this is a function (two students may share one, which is allowed).",
+        "Every student has exactly one class teacher, so this is a function.",
+        null
+      ],
+      "explain": "A student can have two parents with two different phone numbers, so one input could have **two outputs**. That breaks the rule of a function."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Graphically, the **vertical line test** captures the rule: a graph represents a function if and only if every vertical line meets it at most once."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "One x, one y",
+      "body": "A vertical line is the set of points with one fixed x. If it cuts the graph twice, that x has two y-values, so the graph is not a function. Slide a ruler held upright across the graph: one touch at most, every time."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The circle x² + y² = 25 is the graph of a function of x.",
+      "answer": false,
+      "why": "The vertical line x = 0 meets the circle twice, at (0, 5) and (0, −5). So x = 0 would have two outputs.",
+      "explain": "A circle fails the vertical line test. Its top half on its own (y = √(25 − x²)) would pass."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "- **One-one (injective)**: different inputs give different outputs — f(x₁) = f(x₂) forces x₁ = x₂. For real functions it passes the **horizontal line test**.\n- **Onto (surjective)**: every element of the codomain is hit — the range equals the codomain.\n- **Bijective**: both one-one and onto.\n\n*Worked example.* f: R → R, f(x) = x²."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l3/injection.png",
+        "width": 960,
+        "height": 960,
+        "alt": "An arrow diagram: set X = {1, 2, 3} on the left, set Y = {D, B, C, A} on the right. Arrows go 1 to D, 2 to B and 3 to A. C has no arrow.",
+        "caption": "An arrow diagram of a function from X to Y. Every element of X sends exactly one arrow.",
+        "credit": {
+          "title": "File:Injection.svg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Injection.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: 1 → D, 2 → B, 3 → A, and nothing goes to C. Which describes this function?",
+      "options": [
+        "One-one and onto",
+        "One-one but not onto",
+        "Onto but not one-one",
+        "Neither one-one nor onto"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "C is in the codomain but no arrow reaches it, so the function is not onto.",
+        null,
+        "No two arrows land on the same letter, so it is one-one. And C is missed, so it is not onto.",
+        "Different inputs give different outputs here, so it is one-one."
+      ],
+      "explain": "Different inputs go to different outputs, so it is **one-one**. C is never hit, so the range {D, B, A} is not the whole codomain: **not onto**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l3/surjection.png",
+        "width": 960,
+        "height": 960,
+        "alt": "An arrow diagram: set X = {1, 2, 3, 4} on the left, set Y = {D, B, C} on the right. Arrows go 1 to D, 2 to B, and both 3 and 4 to C.",
+        "caption": "Another function from X to Y. This time two arrows land on the same element.",
+        "credit": {
+          "title": "File:Surjection.svg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surjection.svg"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Look at the picture: the function with 3 → C and 4 → C is onto but not one-one.",
+      "answer": true,
+      "why": "Every element D, B and C of the codomain is hit, so it is onto. But 3 and 4 share the output C, so it is not one-one.",
+      "explain": "Onto asks 'is every target hit?'. One-one asks 'does any target get hit twice?'. Here the answers are yes and yes, so onto, not one-one."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Is f(x) = x² on R one-one? What's the next step?",
+      "options": [
+        "Check that f(0) = 0",
+        "Look for two different inputs with the same output",
+        "Draw a vertical line through the graph"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One value says nothing about whether two inputs share an output.",
+        null,
+        "The vertical line test checks whether it is a function at all. One-one uses the horizontal line test."
+      ],
+      "reveal": "Not one-one, since f(2) = f(−2) = 4.",
+      "explain": "One clash is enough: 2 and −2 are different inputs with the same output 4, so x² is not one-one."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Is f(x) = x² from R onto R? What's the next step?",
+      "options": [
+        "Ask whether a negative number, such as −4, is ever an output",
+        "Check that 4 is an output",
+        "Check that the domain is R"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "4 is an output, but onto needs every element of the codomain R to be hit, negatives included.",
+        "Onto is about the codomain, not the domain. Look for an output that never happens."
+      ],
+      "reveal": "Not onto, since negative numbers are never outputs (range = [0, ∞) ≠ R). Hence x² is *neither*.",
+      "explain": "A square is never negative, so −4 is never an output. The range [0, ∞) misses part of R, so x² is not onto R."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "But g: R → R, g(x) = 2x + 3 is one-one (2x₁ + 3 = 2x₂ + 3 ⟹ x₁ = x₂) and onto (any y comes from x = (y − 3)/2), so it is bijective."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "f: R → R is given by f(x) = 5 − 3x. What kind of function is it?",
+      "options": [
+        "One-one only",
+        "Onto only",
+        "Neither",
+        "Bijective"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "It is onto too: any y comes from x = (5 − y)/3.",
+        "It is one-one too: 5 − 3x₁ = 5 − 3x₂ forces x₁ = x₂.",
+        "Unlike x², a straight line with non-zero slope never repeats an output and reaches every height.",
+        null
+      ],
+      "explain": "5 − 3x₁ = 5 − 3x₂ gives x₁ = x₂, so it is one-one. Any y comes from x = (5 − y)/3, so it is onto. Both together: **bijective**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Onto depends on the codomain",
+      "body": "x² from R to R is not onto, but the same rule from R to [0, ∞) is onto: every target now gets hit. Before you answer 'onto?', read the codomain written after the arrow, not just the formula."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For a **real-valued function** given only by a formula, the **natural (implied) domain** is the largest set of real x for which the output is a real number. Two rules handle most cases:\n- **No division by zero** — exclude any value making a denominator 0.\n- **No square root of a negative** — a factor √(expression) requires expression ≥ 0."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which value must be left out of the natural domain of f(x) = 7/(x + 2)?",
+      "options": [
+        "x = 2",
+        "x = 0",
+        "x = −2",
+        "x = 7"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "At x = 2 the denominator is 4, which is fine. Find where x + 2 = 0.",
+        "At x = 0 the output is 7/2, a real number.",
+        null,
+        "7 is the numerator. Only a zero denominator causes trouble."
+      ],
+      "explain": "The denominator x + 2 is 0 when **x = −2**, so the domain is R − {−2}."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "For example, f(x) = √(x − 4) needs x ≥ 4, so domain = [4, ∞); and f(x) = 1/(x − 3) excludes x = 3, so domain = R − {3}. Combining both rules, √(x − 2)/(x − 5) needs x ≥ 2 *and* x ≠ 5."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Where does the domain start?",
+      "instructions": "f(x) = √(x + 3). Work out the smallest x that keeps the square root real, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": -5,
+        "max": 5,
+        "divisions": 10,
+        "target": 2,
+        "format": "integer"
+      },
+      "explain": "The root needs x + 3 ≥ 0, so x ≥ **−3**: the domain is [−3, ∞). At x = −4 you would need √(−1), which is not real."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "f(x) = √(x − 1)/(x − 6). The domain is x ≥ 1 with one value removed: x ≠ ___",
+      "accepted": [
+        "6"
+      ],
+      "explain": "The root needs x ≥ 1, and the denominator x − 6 must not be 0, so x ≠ **6**. Domain: [1, ∞) − {6}."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Roots and bottoms",
+      "body": "Two quick questions for any formula: *what is under a square root?* Make it ≥ 0. *What is on the bottom?* Make it ≠ 0. Then keep only the x-values that pass both."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "These formulas appear in every board's objective sections. If n(A) = m and n(B) = n:\n- number of functions A → B = nᵐ (each of the m inputs independently picks one of n outputs).\n- number of one-one functions = n × (n − 1) × … × (n − m + 1) (a permutation; it is 0 if m > n).\n- a bijection A → B exists only when m = n, and then there are m! of them.\nTip: the base of the power nᵐ is the *codomain* size, not the domain size."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A = {p, q} and B = {1, 2, 3, 4, 5}. How many functions are there from A to B?",
+      "options": [
+        "32",
+        "25",
+        "10",
+        "7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "32 = 2⁵ uses the domain size as the base. The base is the codomain size: each input picks one of 5 outputs.",
+        null,
+        "10 = 2 × 5 adds up choices wrongly. Each of the 2 inputs independently picks from 5, so multiply 5 × 5.",
+        "7 = 2 + 5. The choices multiply, they do not add."
+      ],
+      "explain": "Each of the 2 inputs picks one of 5 outputs: 5 × 5 = 5² = **25** functions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "How many one-one functions are there from a set of 3 elements to a set of 5 elements?",
+      "options": [
+        "125",
+        "60",
+        "10",
+        "15"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "125 = 5³ counts all functions. One-one functions cannot reuse an output.",
+        null,
+        "10 counts which 3 outputs are used, but not which input goes where.",
+        "15 = 3 × 5. Choices for one-one functions shrink by one each time: 5, then 4, then 3."
+      ],
+      "explain": "The first input has 5 choices, the second 4 (it cannot reuse the first output), the third 3: 5 × 4 × 3 = **60**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "There is a bijection from {1, 2, 3} to {a, b, c, d}.",
+      "answer": false,
+      "why": "A bijection exists only when both sets have the same size. With 3 inputs, at least one of the 4 outputs is always missed, so no function here is onto.",
+      "explain": "m = 3 and n = 4 are different, so there are one-one functions (4 × 3 × 2 = 24 of them) but no bijections."
+    }
+  ]
+}

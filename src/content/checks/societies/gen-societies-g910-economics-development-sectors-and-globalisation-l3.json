@@ -1,0 +1,490 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Before money, exchange was **barter** — goods traded directly for goods. Barter requires a **double coincidence of wants**: what one person wishes to sell must be exactly what the other wishes to buy, *and vice versa*. A shoemaker who wants wheat must find a wheat-grower who happens to want shoes. This makes exchange slow, costly and often impossible."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir makes clay pots and needs rice. With no money, only barter, whom must he find?",
+      "options": [
+        "Anyone who has rice",
+        "Anyone who wants pots",
+        "A rice grower who also wants pots",
+        "A shop that sells pots"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A rice owner who does not want pots will not swap. Both sides must want what the other has.",
+        "Someone who wants pots but has no rice cannot give Kabir what he needs.",
+        null,
+        "A shop selling pots is a rival, not a trading partner, and it has no rice to give."
+      ],
+      "explain": "Barter needs a **double coincidence of wants**: Kabir must find someone who has rice *and* wants pots. That is why barter is slow and often impossible."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Money solves this because it acts as a **medium of exchange**. The shoemaker sells shoes **for money** to anyone, then uses that money to buy wheat from anyone. The transaction is split into two independent halves, so no coincidence of wants is needed."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "With money, Kabir no longer needs a rice grower who wants pots. Put his two-step exchange in order.",
+      "items": [
+        "Kabir sells pots to a teacher who needs them",
+        "The teacher pays Kabir ₹300 in money",
+        "Kabir pays the ₹300 to a rice seller who has no use for pots",
+        "The rice seller can spend the ₹300 on anything she wants"
+      ],
+      "explain": "Money splits one swap into **two independent halves**: sell to anyone who wants pots, then buy from anyone who has rice. That is money working as a **medium of exchange**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "What has served as money has changed over time: grain and cattle, then metallic coins of gold, silver and copper, and finally **modern currency** — paper notes and coins."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l3/punch-marked-coins.jpg",
+        "width": 736,
+        "height": 736,
+        "alt": "A dark silver coin, roughly rectangular, stamped with small symbols including a sun with rays, displayed in a museum.",
+        "caption": "An ancient Indian punch-marked silver coin, over 2,000 years old. Its value came partly from the silver it was made of.",
+        "credit": {
+          "title": "File:Series II of Imperial Punch marked Coins, INHCRF, Nashik.jpg",
+          "author": "SpeakingArch",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Series_II_of_Imperial_Punch_marked_Coins%2C_INHCRF%2C_Nashik.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The crucial point about modern currency is that it is **not made of precious metal and has no value of its own**. It is **fiat money**, accepted for two reasons:\n\n- It is authorised by the **government** of the country.\n- In India, the **Reserve Bank of India** issues currency notes **on behalf of the central government**, and the law declares the rupee to be **legal tender** — no individual in India can legally refuse a payment made in rupees."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of the ancient silver coin. Why is a ₹500 note accepted, even though its paper is worth almost nothing?",
+      "options": [
+        "Because it contains a thin strip of silver",
+        "Because the government authorises it, and the law makes the rupee legal tender",
+        "Because each note can be swapped for gold at any bank",
+        "Because shopkeepers trust the person paying"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Modern currency has no value of its own. A security thread stops forgery; it does not give the note its value.",
+        null,
+        "Modern currency is not made of, or swapped for, precious metal. It is fiat money.",
+        "Trust in one person is not enough. The rupee is accepted because of the government and the law."
+      ],
+      "explain": "Unlike the silver coin, a rupee note is **fiat money**. The RBI issues it on behalf of the central government, and as **legal tender** no one in India can legally refuse it."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "XNu5ppFZbHo",
+        "title": "What gives a dollar bill its value? - Doug Levinson",
+        "channel": "TED-Ed",
+        "duration": 231,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "XNu5ppFZbHo",
+          "title": "What gives a dollar bill its value? - Doug Levinson",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how the US dollar stopped being linked to gold and became fiat money, and why a central bank must control how much money is printed."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the US dollar becomes fiat money. Using this lesson's meaning, what is fiat money?",
+      "options": [
+        "Money that can always be exchanged for gold",
+        "Coins made of silver or copper",
+        "Money issued by any private bank",
+        "Money with no value of its own, accepted because the government authorises it"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Fiat money is exactly the opposite: it is not linked to gold.",
+        "Metal coins of gold, silver and copper were an older kind of money whose metal had value.",
+        "In India only the RBI issues currency notes, on behalf of the central government.",
+        null
+      ],
+      "explain": "Fiat money is **not made of precious metal and has no value of its own**. The rupee works the same way as the dollar: it is money because the government says so and the law backs it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Fiat means 'let it be'",
+      "body": "*Fiat* is Latin for **let it be done**. The government says *let this paper be money*, and the law makes everyone accept it. The paper itself is worth almost nothing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "Modern money also exists as **deposits with banks**. Payments made by cheque, demand draft or digital transfer settle without any cash changing hands — the bank simply reduces one account and raises another. This is why bank deposits are counted as money."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When Priya pays a shop ₹2,000 through UPI, no money has changed hands, because no cash moved.",
+      "answer": false,
+      "why": "Bank deposits are money too. The bank lowered Priya's account by ₹2,000 and raised the shop's account by ₹2,000.",
+      "explain": "Payments by cheque, demand draft or digital transfer move **deposits**, which are counted as money, even though no notes or coins are handed over."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "People deposit surplus money in banks because it is safe, earns **interest**, and can be withdrawn **on demand** — hence the name **demand deposits**.\n\nBanks know from experience that depositors do **not** all withdraw at once. In India banks keep only a small fraction of deposits as cash — the **cash reserve** required by the RBI, held to meet day-to-day withdrawals. The remaining deposits are used to **extend loans**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A bank in Indore holds ₹100 crore of deposits but keeps only a small part as cash. Why is that usually safe?",
+      "options": [
+        "Depositors are not allowed to withdraw their money",
+        "Depositors do not all withdraw at once, and the cash reserve covers daily withdrawals",
+        "The bank can print more notes if it runs short",
+        "Loans are repaid the same day they are given"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Demand deposits can be withdrawn on demand. That is where the name comes from.",
+        null,
+        "Banks cannot print money. Only the RBI issues notes, on behalf of the central government.",
+        "Loans are repaid over months or years, which is why the bank must keep a cash reserve."
+      ],
+      "explain": "Experience shows only a few depositors withdraw on any day, so a **cash reserve** (set by the RBI) covers them and the rest of the deposits can be **lent out**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "This is the bank's core business, and its income comes from the **interest spread**:\n\n`Bank's income = interest received from borrowers − interest paid to depositors`\n\n*Worked example.* A bank holds deposits of **₹500 crore** on which it pays depositors **5% per annum**. It lends out **₹400 crore** at **12% per annum**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Start with what the bank earns from its borrowers. What's the next step?",
+      "options": [
+        "Interest received = 500 × 12%",
+        "Interest received = 400 × 5%",
+        "Interest received = 400 × 12%"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The bank lends ₹400 crore, not ₹500 crore. Interest is earned only on what is lent out.",
+        "5% is what the bank pays depositors. Borrowers pay 12%.",
+        null
+      ],
+      "reveal": "- Interest received = 400 × 12% = **₹48 crore**",
+      "explain": "Borrowers pay 12% on the ₹400 crore that was lent: **₹48 crore**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The bank receives ₹48 crore. What's the next step?",
+      "options": [
+        "Find interest paid = 500 × 5%, then subtract it from 48",
+        "Add 48 to 400 to get the bank's income",
+        "Find interest paid = 400 × 5%, then subtract it from 48"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "₹400 crore is the loan itself, which borrowers pay back. Income is the interest spread.",
+        "The bank pays interest on all ₹500 crore of deposits, not just the part it lent."
+      ],
+      "reveal": "- Interest paid = 500 × 5% = **₹25 crore**\n- **Net income = 48 − 25 = ₹23 crore**",
+      "explain": "Depositors earn 5% on all ₹500 crore, which is ₹25 crore. Income = 48 − 25 = **₹23 crore**: the interest spread."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The wider social role is even more important. Banks act as **mediators between those who have surplus funds and those who need them**, channelling idle savings into productive investment — a farmer buying seeds, a weaver buying yarn, a family building a house."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A cooperative bank pays 4% a year on ₹200 crore of deposits and lends ₹150 crore at 10% a year. Its income from the interest spread is ₹___ crore.",
+      "accepted": [
+        "7"
+      ],
+      "explain": "Interest received = 150 × 10% = ₹15 crore. Interest paid = 200 × 4% = ₹8 crore. Income = 15 − 8 = **₹7 crore**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Two amounts, two rates",
+      "body": "Pair each rate with its own amount: the **lending** rate goes with the amount **lent**, the **deposit** rate with **all the deposits**. Mixing them (500 × 12%, say) is the commonest slip in this sum."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Credit (loan)** is an agreement in which the lender supplies money, goods or services in return for a promise of **future repayment**. Every loan carries a set of **terms of credit**:\n\n- **Principal** — the amount borrowed\n- **Rate of interest** — the cost of the loan"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Collateral** — an asset (land, building, vehicle, deposits, jewellery) the borrower owns and pledges as security until the loan is repaid; the lender can sell it if the borrower defaults\n- **Documentation** — the paperwork required\n- **Mode of repayment** — instalments, lump sum, or repayment at harvest"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Farida borrows ₹2 lakh from a bank to start a tailoring unit and pledges her gold bangles. Later she cannot repay. What can the bank do?",
+      "options": [
+        "Nothing, because the bangles still belong to her",
+        "Sell the bangles to recover the loan",
+        "Take her house, even though she did not pledge it",
+        "Raise her interest rate to 50%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "She pledged the bangles as security exactly for this case.",
+        null,
+        "Only the asset pledged as collateral can be sold for this loan.",
+        "The rate is part of the agreed terms of credit. The security for a default is the collateral."
+      ],
+      "explain": "The bangles are **collateral**: an asset pledged as security that the lender may sell if the borrower **defaults**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Terms vary enormously with the **source** of credit.\n\n- **Formal sources** — banks and cooperatives. Interest rates are lower, and the **RBI supervises** their functioning: it monitors the cash they hold, and requires periodic reports on *whom* they have lent to, at what interest rate and for what purpose. Crucially, formal lenders are supposed to lend also to small borrowers.\n- **Informal sources** — moneylenders, traders, employers, relatives and friends. **No one supervises their lending activities.** They can charge whatever interest they like, use unfair means to recover loans, and demand no documentation."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Formal or informal?",
+      "instructions": "Sort each lender: is it supervised (formal), or does no one check its lending (informal)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "f",
+            "label": "Formal source"
+          },
+          {
+            "id": "i",
+            "label": "Informal source"
+          }
+        ],
+        "items": [
+          {
+            "text": "A State Bank of India branch",
+            "group": "f"
+          },
+          {
+            "text": "A village credit cooperative",
+            "group": "f"
+          },
+          {
+            "text": "A regional rural bank",
+            "group": "f"
+          },
+          {
+            "text": "The village moneylender",
+            "group": "i"
+          },
+          {
+            "text": "A trader who lends against the next harvest",
+            "group": "i"
+          },
+          {
+            "text": "A factory owner lending to his workers",
+            "group": "i"
+          },
+          {
+            "text": "An uncle in Delhi",
+            "group": "i"
+          }
+        ]
+      },
+      "explain": "Banks and cooperatives are **formal**: the RBI supervises them. Moneylenders, traders, employers and relatives are **informal**: no one supervises their lending, so they can charge whatever they like."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "The outcome is unjust: the **rich** obtain most of their credit from cheap formal sources, while the **poor** — who lack collateral and paperwork — are pushed to expensive informal lenders. High interest can mean the borrower's entire income goes into repayment, forcing a fresh loan to repay the old one — a **debt trap**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "The cost of a ₹10,000 loan",
+      "instructions": "Two people each borrow ₹10,000: one from a moneylender at 3% a month, one from a bank at 1% a month. Drag the months and compare the interest.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Months",
+          "min": 1,
+          "max": 24,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Moneylender, 3% a month (₹)",
+            "per": 300
+          },
+          {
+            "label": "Bank, 1% a month (₹)",
+            "per": 100
+          }
+        ],
+        "readout": "After {x} months the moneylender's interest is ₹{0}, and the bank's is ₹{1}."
+      },
+      "challenge": {
+        "scenario": "A tailor borrowed ₹10,000 from a moneylender at 3% a month. So far, the interest alone has reached ₹5400.",
+        "target": {
+          "x": 18
+        },
+        "ask": {
+          "prompt": "Use the slider to find how many months that took. What would the bank's interest have been over the same months?",
+          "answer": 1800,
+          "unit": "rupees",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the months and watch the Moneylender bar. Stop when it shows ₹5400.",
+          "The moneylender charges ₹300 a month, so the months are 5400 ÷ 300. Now read the Bank bar at that setting."
+        ],
+        "explain": "₹5400 ÷ ₹300 = 18 months. Over 18 months the bank would have charged 18 × ₹100 = **₹1,800**, so the moneylender's loan cost ₹3,600 more for exactly the same ₹10,000.",
+        "hi": {
+          "scenario": "एक दर्ज़ी ने एक साहूकार से 3% महीने पर ₹10,000 उधार लिए। अब तक सिर्फ़ ब्याज ही ₹5400 हो चुका है।",
+          "prompt": "स्लाइडर से पता कीजिए कि इसमें कितने महीने लगे। उतने ही महीनों में बैंक का ब्याज कितना होता?",
+          "unit": "रुपये",
+          "hints": [
+            "महीने खिसकाइए और Moneylender वाली पट्टी देखिए। जब वह ₹5400 दिखाए, तब रुकिए।",
+            "साहूकार हर महीने ₹300 लेता है, तो महीने = 5400 ÷ 300। अब उसी सेटिंग पर Bank वाली पट्टी पढ़िए।"
+          ],
+          "explain": "₹5400 ÷ ₹300 = 18 महीने। 18 महीनों में बैंक 18 × ₹100 = **₹1,800** लेता, यानी उसी ₹10,000 के लिए साहूकार का ऋण ₹3,600 ज़्यादा महँगा पड़ा।"
+        }
+      },
+      "question": {
+        "prompt": "Set the slider to 12 months. How much **more** interest does the moneylender's loan cost than the bank's?",
+        "options": [
+          "₹200",
+          "₹3,600",
+          "₹2,400",
+          "₹1,200"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "₹200 is the gap after just one month. Read the bars at 12 months.",
+          "₹3,600 is the moneylender's whole interest. Subtract the bank's interest.",
+          null,
+          "₹1,200 is the bank's interest. The question asks for the difference."
+        ],
+        "explain": "After 12 months: moneylender ₹3,600, bank ₹1,200. The informal loan costs **₹2,400 more**, almost a quarter of the loan itself. That gap is how debt traps begin."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Per month or per year?",
+      "body": "Moneylenders often quote a rate **per month**. 2% a month sounds small, but over 12 months it is 24% a year, double a 12% bank loan. Always turn both rates into the same period before comparing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The single biggest barrier keeping the rural poor out of bank credit is the **absence of collateral**. **Self-Help Groups (SHGs)** were designed to remove it.\n\nHow they work:\n\n- A group of **15-20 members**, usually women, from one neighbourhood meets and **saves regularly** — anywhere from ₹25 to ₹100 or more per member per month.\n- Members can borrow **from the group's own pooled savings** for small needs, at interest lower than a moneylender's."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l3/shg-meeting.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A large group of smiling women in bright saris sitting together on the floor of a village hall, with a blackboard behind them.",
+        "caption": "Rural women meeting as a group in India. Self-help groups like this save together and can borrow from a bank without collateral.",
+        "credit": {
+          "title": "File:India - Faces - Rural women driving their own change 1 (2229752965).jpg",
+          "author": "McKay Savage from London, UK",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_-_Faces_-_Rural_women_driving_their_own_change_1_(2229752965).jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Once the group shows a **regular record of savings and repayment**, a bank lends to the **group** — not to individuals — with **no collateral required**.\n- The group itself decides who gets a loan, for what purpose, at what rate and on what repayment schedule; it also handles recovery. **Peer pressure and mutual responsibility replace collateral.**"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo of the women's group. Suppose these 18 women have saved every month for a year and repaid every small loan. A bank now lends to the group. What takes the place of collateral?",
+      "options": [
+        "Each woman's land papers",
+        "A guarantee from the local moneylender",
+        "The group's savings record and the members' responsibility for each other",
+        "Nothing, because the bank never expects repayment"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Most members have no land or assets to pledge. That is the very problem SHGs solve.",
+        "SHGs exist to free members from moneylenders, not to depend on them.",
+        null,
+        "The bank expects repayment; the group itself handles recovery."
+      ],
+      "explain": "The bank lends to the **group**, not to individuals. A regular record of savings and repayment, plus **peer pressure and mutual responsibility**, replaces collateral."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "SHGs also become a forum where women discuss health, nutrition, violence and land rights — an organisational benefit as valuable as the credit itself. The model traces back to the **Grameen Bank of Bangladesh**, founded by **Muhammad Yunus**, which pioneered lending to the poor, especially poor women, and is the origin of modern **microfinance**.\n\nThe examinable conclusion: **cheap and affordable credit is essential for development**, and expanding **formal-sector credit to the poor** — through cooperatives, SHGs and priority-sector lending — is the way to break the moneylender's grip."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: which change would do most to free poor farmers from a moneylender's debt trap?",
+      "options": [
+        "Banks asking for more collateral before lending",
+        "Cheap formal credit reaching the poor through cooperatives and SHGs",
+        "Moneylenders charging per month instead of per year",
+        "Farmers borrowing again to repay old loans"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The poor lack collateral, so this would push them back to moneylenders.",
+        null,
+        "That only changes how the rate is quoted, not how high it is.",
+        "Borrowing to repay old loans is the debt trap itself."
+      ],
+      "explain": "**Cheap and affordable credit is essential for development.** Expanding formal-sector credit to the poor, through cooperatives, SHGs and priority-sector lending, breaks the moneylender's grip."
+    }
+  ]
+}

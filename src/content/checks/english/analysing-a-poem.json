@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Form** is the shape a poem takes on the page. A **stanza** is a group of lines, the poem's equivalent of a paragraph. Poems may **rhyme** or be written in **free verse** (no fixed rhyme or rhythm). We describe rhyme with a **rhyme scheme**, using letters for the sound at the end of each line: a four-line stanza rhyming *day / night / play / light* has the scheme *ABAB*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/analysing-a-poem/blake-the-tyger.jpg",
+        "width": 263,
+        "height": 443,
+        "alt": "A hand-coloured page from 1795: the title The Tyger, then six four-line stanzas of handwritten-style text separated by small gaps, with a tree up the right side and a striped tiger walking along the bottom.",
+        "caption": "William Blake's poem The Tyger, printed and coloured by Blake himself in 1795. It is built from six stanzas of four lines each.",
+        "credit": {
+          "title": "File:Songs of Innocence and of Experience, copy A, 1795 (British Museum) object 37 The Tyger.jpg",
+          "author": "William Blake",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Songs_of_Innocence_and_of_Experience%2C_copy_A%2C_1795_(British_Museum)_object_37_The_Tyger.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of Blake's poem. Its fifth stanza ends its lines with *spears / tears / see / thee*. What is the rhyme scheme of that stanza?",
+      "options": [
+        "ABAB",
+        "AABB",
+        "ABBA",
+        "ABCD"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "ABAB would need line 1 to rhyme with line 3. But *spears* rhymes with *tears*, the line straight after it.",
+        null,
+        "ABBA would need the first and last lines to rhyme. *Spears* and *thee* do not.",
+        "ABCD means no lines rhyme at all, but *spears / tears* and *see / thee* are clear rhymes."
+      ],
+      "explain": "*Spears* = A, *tears* rhymes with it = A, *see* is a new sound = B, *thee* rhymes with *see* = B. So the stanza is **AABB**: two pairs of rhyming lines, one after the other."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A stanza's lines end with *gate / sky / fly / late*. Write its rhyme scheme in four letters. ___",
+      "accepted": [
+        "abba"
+      ],
+      "explain": "*Gate* = A, *sky* = B, *fly* rhymes with *sky* = B, *late* rhymes with *gate* = A. That gives **ABBA**: the outer lines rhyme and wrap around the inner pair."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "New sound, new letter",
+      "body": "Start at A. Every time a line ends in a sound you have **not** heard yet, give it the next letter. Every time a sound comes back, reuse its old letter. Write the letters in the margin as you go and the scheme spells itself out."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Form is never just decoration. A tight, regular form can feel controlled or trapped; free verse can feel natural, breathless or chaotic. When you analyse, always ask what the *choice* of form does — not just what the form is."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem about a child stuck in a strict hostel routine is written in perfectly regular stanzas with a rhyme that never changes. What might that choice of form suggest?",
+      "options": [
+        "Nothing: form is only decoration",
+        "That the child feels free and relaxed",
+        "That the poem is free verse",
+        "That the child's days feel controlled, even trapped, with no room to break the pattern"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The lesson's key point is that form is never just decoration. Ask what the choice of form does.",
+        "A loose, free form would suggest freedom better. Here the pattern never breaks.",
+        "Free verse has no fixed rhyme or rhythm. This poem has a rhyme that never changes.",
+        null
+      ],
+      "explain": "A tight, regular form can feel **controlled or trapped**, which mirrors a routine the child cannot escape. That is the kind of link to make: what does the *choice* of form do?"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "JwhouCNq-Fc",
+        "duration": 320,
+        "title": "What makes a poem … a poem? - Melissa Kovacs",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "JwhouCNq-Fc",
+          "title": "What makes a poem … a poem? - Melissa Kovacs",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the musical qualities of poems (rhyme and rhythm), why line breaks matter, and E.E. Cummings' poem shaped like a single falling leaf."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, E.E. Cummings sets out a poem so that its shape on the page looks like a single leaf falling. Which part of a poem is he using to make meaning?",
+      "options": [
+        "Its form: the shape the poem takes on the page",
+        "Its rhyme scheme: the pattern of end sounds",
+        "Its evidence: a quotation from another poem"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Rhyme is about sounds at the ends of lines. Here the meaning comes from how the poem looks.",
+        "Evidence is something you quote when you write about a poem. The poet is shaping his own words on the page."
+      ],
+      "explain": "**Form** is the shape a poem takes on the page. Cummings makes the shape itself part of the meaning: the lonely, drifting layout feels like one leaf falling."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "A poem's first three stanzas describe a noisy, colourful Holi party. The last stanza shows the empty street the next morning, still stained with colour. Where is the poem's meaning most likely to be found?",
+      "options": [
+        "In the first stanza only",
+        "In the change from the party to the empty street",
+        "In how many lines each stanza has"
+      ],
+      "answer": 1,
+      "reveal": "The shift from crowded joy to an empty, stained street is where the poem says something: perhaps that happy moments pass, leaving only traces behind. The next card names this kind of shift.",
+      "explain": "When a poem changes direction, the contrast on either side of the change usually carries its meaning."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Structure** is the order in which a poem unfolds — how it begins, develops and ends. Look for a **turn** (sometimes called a *volta*), a point where the poem changes direction: the mood darkens, the argument flips, or the speaker realises something. A poem that opens in sunshine and closes in shadow has used structure to carry meaning."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Here are four lines of a poem. Which line is the **turn**? *The kite climbed high above the rooftops, / and the whole mohalla cheered it on, / but then the string went slack in my hand, / and the sky was suddenly empty.*",
+      "options": [
+        "The kite climbed high above the rooftops,",
+        "and the whole mohalla cheered it on,",
+        "but then the string went slack in my hand,",
+        "and the sky was suddenly empty."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This line sets up the happy mood. A turn is where that mood changes direction.",
+        "The cheering keeps the mood rising. Nothing has turned yet.",
+        null,
+        "This line shows the result of the change. The change itself happens one line earlier."
+      ],
+      "explain": "*But then* signals the change of direction: the joy of the climbing kite flips into loss. That line is the **turn** (volta). The last line only shows what is left after it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Useful questions: where does the poem's energy rise or fall? Does the last line answer the first, or undercut it? Structure works like the plot of a story — the journey from the first word to the last is part of what the poem *means*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Blake's *The Tyger* ends by repeating its first stanza, with one word changed: *Could frame thy fearful symmetry?* becomes *Dare frame thy fearful symmetry?* What does this structure do?",
+      "options": [
+        "The poem returns to where it began, but *dare* makes the final question bolder and more awed than the first",
+        "Nothing: repeating a stanza just fills space",
+        "It shows the poet ran out of ideas",
+        "It turns the poem into free verse"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "In a poem every choice counts. Ask whether the last line answers the first or changes it.",
+        "A one-word change in a repeated stanza is a deliberate choice, and a famous one.",
+        "Free verse means no fixed rhyme or rhythm. Repeating a rhyming stanza keeps the form regular."
+      ],
+      "explain": "Ending where it began makes the poem feel like a circle, and the change from *could* to *dare* sharpens the question: not just *was anyone able* to make the tiger, but *who would be brave enough*? The journey from the first stanza to the last is part of what the poem means."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "First line, last line",
+      "body": "Before anything else, read the first and last lines side by side. If the mood is different, the poem has turned somewhere in between. Hunt for the hinge words: *but*, *yet*, *then*, *now*, *until*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Just as in prose, **tone** is the speaker's attitude (bitter, tender, defiant) and **mood** is the feeling created in the reader (peaceful, uneasy, hopeful). In a poem these are built from **diction** — the poet's precise word choices — and their **connotations**, the feelings words carry beyond their literal meaning."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A speaker says: *Go on, laugh at me. I will still be here tomorrow, and the day after that.* Which word best names the speaker's **tone**?",
+      "options": [
+        "Peaceful",
+        "Tender",
+        "Defiant",
+        "Cheerful"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Go on, laugh at me* is a challenge, not a calm moment.",
+        "Tender means gentle and loving. This speaker is standing up to someone.",
+        null,
+        "Nobody is happy here: the speaker is being laughed at and refuses to give up."
+      ],
+      "explain": "The speaker dares others to laugh and promises to keep going anyway. That attitude is **defiant**. Tone is the speaker's attitude; the mood is what *you* feel reading it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Because poems are short, a single word can tip the whole mood. Swap *the light faded* for *the light died* and a gentle dusk turns ominous. When you write about mood and tone, always point to the exact words doing the work, and name the feeling precisely — *wistful* or *menacing* beats a vague *sad* or *scary*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Gentle or menacing?",
+      "instructions": "Each word could describe evening light or a river at night. Tap each one into the group its connotations fit.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "gentle",
+            "label": "Gentle"
+          },
+          {
+            "id": "menacing",
+            "label": "Menacing"
+          }
+        ],
+        "items": [
+          {
+            "text": "faded",
+            "group": "gentle"
+          },
+          {
+            "text": "glowed",
+            "group": "gentle"
+          },
+          {
+            "text": "drifted",
+            "group": "gentle"
+          },
+          {
+            "text": "murmured",
+            "group": "gentle"
+          },
+          {
+            "text": "died",
+            "group": "menacing"
+          },
+          {
+            "text": "lurked",
+            "group": "menacing"
+          },
+          {
+            "text": "snarled",
+            "group": "menacing"
+          },
+          {
+            "text": "clawed",
+            "group": "menacing"
+          }
+        ]
+      },
+      "explain": "*Faded*, *glowed*, *drifted* and *murmured* are soft and slow. *Died*, *lurked*, *snarled* and *clawed* carry death, hiding and attack: swap one into a line and a calm evening turns **menacing**. That is connotation at work."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*The river ___ past the village at dusk.* Which verb makes the mood most peaceful?",
+      "options": [
+        "raged",
+        "wandered",
+        "smashed",
+        "clawed"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Raged* carries anger and danger. The mood becomes stormy, not peaceful.",
+        null,
+        "*Smashed* suggests violence and damage.",
+        "*Clawed* suggests an animal attacking. That makes the river threatening."
+      ],
+      "explain": "*Wandered* suggests something slow, unhurried and harmless, so the mood becomes **peaceful**. Each of the other verbs would tip the same line into danger: one word can change the whole mood."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Sad is a bucket, not a word",
+      "body": "*Sad* and *scary* hold many different feelings. Pick the exact one: is it **wistful** (missing something gently), **gloomy**, **lonely**, **grief-stricken**? Is it **eerie**, **tense** or **menacing**? The precise word earns the credit."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Mood is the speaker's attitude, and tone is the feeling created in the reader.",
+      "answer": false,
+      "why": "It is the other way round: tone is the speaker's attitude, and mood is the feeling created in the reader.",
+      "explain": "**Tone** belongs to the speaker (bitter, tender, defiant). **Mood** belongs to the reader (peaceful, uneasy, hopeful)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**PEE** stands for **Point**, **Evidence** and **Explanation** (PEEL adds a **Link** back to the question). Here is a model paragraph on an imagined line, *the streetlamp stooped like a tired old man*:"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put this PEEL paragraph about *the river wandered lazily past the village* in order.",
+      "items": [
+        "The poet presents the village as calm and unhurried.",
+        "The river is described as having 'wandered lazily' past it.",
+        "The verb 'wandered' suggests water with nowhere to be, and 'lazily' slows the whole scene down.",
+        "So the village feels like a place of rest, which answers the question about its atmosphere."
+      ],
+      "explain": "**Point** (the claim), **Evidence** (the quotation), **Explanation** (zooming in on single words), **Link** (back to the question). The explanation does the real work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "*The poet presents the city as weary and worn down (**Point**). This is clear when the streetlamp is described as stooping 'like a tired old man' (**Evidence**). The simile lends the lamp the exhaustion of old age, suggesting the whole city is ageing and drained of energy; the verb 'stooped' adds a sense of something bent under a weight it can no longer carry (**Explanation**).* Notice how the explanation zooms in on single words and never just retells the line."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the model, the sentence part *the verb 'stooped' adds a sense of something bent under a weight* is doing which job?",
+      "options": [
+        "Point",
+        "Evidence",
+        "Explanation",
+        "Link"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The point is the opening claim that the city is weary and worn down.",
+        "The evidence is the quotation itself, 'like a tired old man'.",
+        null,
+        "A link goes back to the question. This sentence zooms in on one word instead."
+      ],
+      "explain": "It zooms in on one word, *stooped*, and says what it suggests. That is **Explanation**: the part that unpacks how the evidence works."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "*The streetlamp was bent over like an old man* would make a good Explanation sentence.",
+      "answer": false,
+      "why": "It just retells the line in other words. It names no device and says nothing about the effect on the reader.",
+      "explain": "Explanation must zoom in on a word or device and say what it suggests, as the model does with *stooped*. Saying the line again in your own words adds nothing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "When you meet an unseen poem, annotate before you write: circle strong words, mark the rhyme scheme, and note where the mood shifts. Then turn those notes into PEE paragraphs — each strong annotation is really a *point* waiting for its evidence and explanation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "You are annotating an unseen poem and circle the word *shrieked* in *the wind shrieked through the broken window*. What does this annotation become in your answer?",
+      "options": [
+        "A point waiting for its evidence and explanation",
+        "The title of the poem",
+        "Proof that the poem is free verse"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Annotations are your notes on the poem's language, not its title.",
+        "One word tells you nothing about rhyme or rhythm. Think about what you do with a strong annotation."
+      ],
+      "explain": "Each strong annotation is really a **point** waiting for its evidence and explanation: for example, the wind is made frightening, *shrieked* is the evidence, and its scream of pain or terror is the explanation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The commonest weakness is **retelling** — saying what a line means in your own words instead of analysing *how* it works. A quick test: does your explanation name a device or a specific word and state its effect? If you could have written it without reading the poem closely, it is retelling, not analysis."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Retelling or analysis?",
+      "instructions": "All of these are about one line: *the last bus coughed and limped out of the depot*. Tap each sentence into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "retell",
+            "label": "Retelling"
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis"
+          }
+        ],
+        "items": [
+          {
+            "text": "The bus was old and left the depot slowly.",
+            "group": "retell"
+          },
+          {
+            "text": "The poet describes a bus leaving at night.",
+            "group": "retell"
+          },
+          {
+            "text": "This line is about the last bus of the day.",
+            "group": "retell"
+          },
+          {
+            "text": "Personifying the bus with 'coughed' makes it sound sick and worn out.",
+            "group": "analysis"
+          },
+          {
+            "text": "The verb 'limped' suggests the bus is injured, so its journey feels slow and painful.",
+            "group": "analysis"
+          },
+          {
+            "text": "The word 'last' adds a lonely note, as if everyone else has already gone home.",
+            "group": "analysis"
+          }
+        ]
+      },
+      "explain": "Use the lesson's test: the analysis sentences name a device or a specific word **and** state its effect. The retelling sentences could be written after a quick glance at the line; they only say what happens."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "shortcut",
+      "title": "Start with the word",
+      "body": "Begin your explanation with *The word '...' suggests...* It forces you to name an exact word and say what it does, which is the opposite of retelling."
+    }
+  ]
+}

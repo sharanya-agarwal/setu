@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Before a cricket match a coin is tossed for who bats first. Both captains accept this as *fair* — each believes they have an equal chance. Probability is the branch of mathematics that turns this intuition of 'fairness' into a number."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-statistics-and-probability-l5/coin-toss.jpg",
+        "width": 949,
+        "height": 964,
+        "alt": "A black-and-white photo of two women cricket captains in blazers and white skirts standing on a cricket ground, both looking up at a small coin high in the sky. A pavilion and houses are behind them.",
+        "caption": "Captains Mary Duggan of England and Rona McKenzie of New Zealand watch the toss in Wellington, 1957. The coin is the small dot in the sky.",
+        "credit": {
+          "title": "File:Mary Duggan and Rona McKenzie, tossing a coin, 1957.jpg",
+          "author": "Unknown (for the Evening Post of Wellington)",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Duggan_and_Rona_McKenzie%2C_tossing_a_coin%2C_1957.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **classical (theoretical) model**, developed for games of chance, applies whenever the outcomes of an experiment are *equally likely* — a fair coin, a balanced die, a well-shuffled deck. We don't need to run the experiment thousands of times; we can reason out the probability in advance simply by counting outcomes. That is the power of theoretical probability."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the coin is in the air and one captain has called 'heads'. If the coin is fair, what is the probability that the call is right?",
+      "options": [
+        "1",
+        "1/3",
+        "1/2",
+        "0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "1 would mean the call is certain to be right. A fair coin could still land tails.",
+        "There are only two outcomes, heads and tails, not three.",
+        null,
+        "0 would mean the call can never be right."
+      ],
+      "explain": "A fair coin has **2 equally likely outcomes**, heads and tails, and 1 of them is heads, so P(heads) = **1/2**. That is why both captains accept the toss as fair."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "To find the probability of rolling a 6 on a fair die, you have to roll it thousands of times first.",
+      "answer": false,
+      "why": "For equally likely outcomes, the classical model works it out in advance by counting: 1 six out of 6 faces gives 1/6.",
+      "explain": "That is the power of theoretical probability: no experiment needed, just **count the outcomes**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "- A **random experiment** has more than one possible outcome and we cannot predict which will occur (tossing a coin, rolling a die).\n- The **sample space** S is the set of *all* possible outcomes. Its size is the total number of outcomes.\n- An **event** E is any collection of outcomes we are interested in (e.g. 'rolling an even number').\n- Outcomes are **equally likely** if none is favoured over another (a *fair* coin or die)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Meera rolls a die. Which of these is an **event**, not the whole sample space?",
+      "options": [
+        "{1, 2, 3, 4, 5, 6}",
+        "Rolling a number greater than 4",
+        "Rolling the die itself",
+        "All the possible outcomes"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is every outcome: the sample space S.",
+        null,
+        "Rolling the die is the random experiment.",
+        "All the possible outcomes together make the sample space."
+      ],
+      "explain": "An **event** is a collection of outcomes we are interested in: 'greater than 4' is {5, 6}. The sample space is all six outcomes, and rolling the die is the experiment."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Classical definition of probability:**\n`P(E) = (number of outcomes favourable to E) / (total number of equally likely outcomes)`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A whole number is chosen at random from 1 to 20. What is the probability that it is a multiple of 5? Give a decimal. ___",
+      "accepted": [
+        "0.2",
+        "1/5",
+        "4/20"
+      ],
+      "explain": "Favourable: 5, 10, 15, 20, so **4** outcomes. Total: **20**. P = 4/20 = 1/5 = **0.2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Consequences:\n- `0 <= P(E) <= 1` for every event.\n- P(impossible event) = 0; P(sure/certain event) = 1.\n- The larger the number of favourable outcomes, the closer P(E) is to 1."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "On the probability scale",
+      "instructions": "A jar holds 10 sweets and 7 of them are mango-flavoured. Aarav takes one at random. Put the marker on P(mango).",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 10,
+        "target": 7,
+        "format": "decimal"
+      },
+      "explain": "7 favourable out of 10 equally likely: P(mango) = 7/10 = **0.7**. It sits between 0 (impossible) and 1 (certain), closer to 1 because most of the sweets are mango."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "An impossible event, like rolling a 7 on an ordinary die, has probability −1.",
+      "answer": false,
+      "why": "An impossible event has 0 favourable outcomes, so P = 0 / 6 = 0. A probability can never be negative.",
+      "explain": "Every probability lies from **0** to **1**: 0 means impossible, 1 means certain."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Part over whole",
+      "body": "Favourable outcomes are a **part** of all the outcomes, so the top can never beat the bottom. If you ever get 6/4 or 7/6, you have flipped the fraction or counted something twice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**A fair die.** Sample space S = {1, 2, 3, 4, 5, 6}, so 6 outcomes.\n- P(getting a 4) = 1/6.\n- P(an even number) = favourable {2, 4, 6} = 3, so 3/6 = 1/2."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A fair die is rolled. What is the probability of getting a number greater than 4? Give it as a fraction in lowest terms. ___",
+      "accepted": [
+        "1/3",
+        "2/6"
+      ],
+      "explain": "Greater than 4 means {5, 6}: **2** favourable out of **6**. P = 2/6 = **1/3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**A bag of balls.** 3 red and 2 blue balls, one drawn at random. Total = 5 equally likely balls.\n- P(red) = 3/5 = 0.6."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A bag holds 4 red and 6 green marbles. Kavya picks one at random. What is P(green)?",
+      "options": [
+        "6/4",
+        "3/5",
+        "4/10",
+        "1/6"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "6/4 is more than 1, which a probability can never be. Divide by the **total**, 10.",
+        null,
+        "4/10 is P(red).",
+        "1/6 treats the marbles as one object. There are 6 green out of 10 in all."
+      ],
+      "explain": "Total = 4 + 6 = 10 equally likely marbles; favourable (green) = 6. P(green) = 6/10 = **3/5**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "uzkc-qNVoOk",
+        "duration": 498,
+        "end": 480,
+        "title": "Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "uzkc-qNVoOk",
+          "title": "Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "a coin flip and a dice roll worked out by counting. Watch what goes on top of the fraction and what goes underneath."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, the probability of rolling a 1 on a die is written as a fraction. What goes **underneath**?",
+      "options": [
+        "The number of times you roll the die",
+        "The number of outcomes you want",
+        "The number of equally likely outcomes, 6"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "No rolling is needed: the classical model counts outcomes instead.",
+        "The outcomes you want go on **top**.",
+        null
+      ],
+      "explain": "P(E) = favourable / **total equally likely outcomes**. For a 1 on a die that is 1/6."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**A deck of 52 cards.** One card drawn.\n- P(a spade) = 13/52 = 1/4 = 0.25 (there are 13 spades)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A deck has 4 suits of 13 cards, and each suit has one king. One card is drawn at random. P(a king) as a fraction in lowest terms = ___",
+      "accepted": [
+        "1/13",
+        "4/52"
+      ],
+      "explain": "There are 4 kings among 52 cards: P = 4/52 = **1/13**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "In every case the recipe is the same: **count the favourable outcomes, count the total outcomes, divide.**"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the recipe for a classical probability in order.",
+      "items": [
+        "Check the outcomes are equally likely",
+        "Count the favourable outcomes",
+        "Count the total outcomes",
+        "Divide favourable by total and simplify"
+      ],
+      "explain": "Make sure the classical model applies (a fair coin, a balanced die, a random draw), then **count favourable, count total, divide**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **List or size the sample space first.** Most probability errors are counting errors, not formula errors.\n- Make sure outcomes really are equally likely before using the classical formula. Two coins give outcomes HH, HT, TH, TT — four equally likely outcomes, not three (getting 'one head' is *two* of them)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Two fair coins are tossed together. What is P(exactly one head)?",
+      "options": [
+        "1/3",
+        "1/4",
+        "2/3",
+        "1/2"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "1/3 counts only HH, 'one head' and TT. But 'one head' happens two ways, HT and TH.",
+        "1/4 is the chance of one particular outcome, like HT on its own.",
+        "There are 4 outcomes, not 3. List them.",
+        null
+      ],
+      "explain": "The sample space is HH, HT, TH, TT: **4** equally likely outcomes. Exactly one head is HT or TH, so P = 2/4 = **1/2**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Give the coins names",
+      "body": "Call them the ₹1 coin and the ₹2 coin. Now 'heads on the ₹1, tails on the ₹2' is obviously different from the other way round, and you won't merge HT and TH by mistake."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- A probability can be written as a fraction, decimal or percentage, but it can **never** be negative or greater than 1. If you get 7/6, recheck your counting.\n- 'At random' and 'fair' and 'unbiased' are the signal words that tell you the outcomes are equally likely.\n- Reduce fractions to lowest terms unless a decimal is requested."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Ishaan works out a probability and gets 7/6. That just means the event is very likely.",
+      "answer": false,
+      "why": "A probability can never be greater than 1. Getting 7/6 means a counting error.",
+      "explain": "Recheck the counting: the favourable outcomes must be part of the total, so P(E) always lies from 0 to 1."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which phrase in a question tells you the outcomes are equally likely?",
+      "options": [
+        "'a biased die'",
+        "'drawn at random'",
+        "'the most popular choice'"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A biased die favours some faces, so the classical formula doesn't apply.",
+        null,
+        "Popularity says nothing about every outcome having the same chance."
+      ],
+      "explain": "'At random', 'fair' and 'unbiased' are the signal words for equally likely outcomes, so you can use favourable / total."
+    }
+  ]
+}

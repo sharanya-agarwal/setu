@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "After the Second World War ended in 1945, the wartime allies split into two hostile camps. On one side stood the **United States**, championing **capitalism** and liberal democracy; on the other, the **Soviet Union (USSR)**, championing **communism** and one-party rule. Each believed its system should shape the world, and each feared the other."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Imagine a country in 1950 where the state owns the factories and farms, and only one party is allowed to stand in elections. Which superpower's system is that closest to?",
+      "options": [
+        "The United States",
+        "The Soviet Union",
+        "Both equally",
+        "Neither: it sounds like a monarchy"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The US championed capitalism (private ownership) and liberal democracy, with many parties competing in elections.",
+        null,
+        "The two systems were opposites, which is why they became rivals.",
+        "There is no king here. Collective ownership with one-party rule is a description of communism."
+      ],
+      "explain": "Collective ownership and **one-party rule** were the marks of **communism**, championed by the **USSR**. The US stood for **capitalism** and liberal democracy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "This rivalry, lasting roughly **1945 to 1991**, became known as the **Cold War**. Europe was divided by what Churchill in 1946 called an **'Iron Curtain'** — the line between the Soviet-controlled east and the democratic west."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When Churchill spoke of an 'Iron Curtain' in 1946, he meant a real metal wall built across Europe.",
+      "answer": false,
+      "why": "It was a figure of speech for the line dividing the Soviet-controlled east from the democratic west. The best-known real barrier, the Berlin Wall, was only built in 1961.",
+      "explain": "The 'Iron Curtain' was a **metaphor** for a divided continent: borders, guards and politics that cut Europe in two."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The two sides built rival alliances: **NATO** (the West, 1949) and the **Warsaw Pact** (the Soviet bloc, 1955), turning a rivalry of ideas into two armed blocs facing each other across a divided continent."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "NATO first, then the reply",
+      "body": "**N**ATO came **first** (1949); the Warsaw Pact was the Soviet **reply** six years later (1955). And the names give the sides away: NATO is the North **Atlantic** Treaty, so the West; Warsaw is a city in Poland, in the Soviet bloc."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Read the map of a divided Europe",
+      "instructions": "This map shows Europe during the Cold War: blue countries were in NATO, red countries in the Warsaw Pact, grey countries in neither. Put each label on the right marker.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/the-cold-war/nato-warsaw-map.png",
+          "width": 300,
+          "height": 200,
+          "alt": "A map of Europe. Western countries such as Britain, France, West Germany, Norway, Italy and Turkey are blue. The Soviet Union and the countries of eastern Europe are red. Sweden, Finland, Switzerland, Austria, Ireland and Yugoslavia are grey. Marker 1 is on France, marker 2 on the Soviet Union, marker 3 on Sweden, and marker 4 on the border between the blue and red parts of Germany.",
+          "caption": "Europe's two armed blocs: NATO in blue, the Warsaw Pact in red, countries in neither in grey.",
+          "credit": {
+            "title": "File:NATO vs Warsaw in Europe.png",
+            "author": "Glycerinester at English Wikipedia",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NATO_vs_Warsaw_in_Europe.png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 43,
+            "y": 63,
+            "label": "NATO"
+          },
+          {
+            "x": 80,
+            "y": 30,
+            "label": "Warsaw Pact"
+          },
+          {
+            "x": 54,
+            "y": 26,
+            "label": "Neutral"
+          },
+          {
+            "x": 50,
+            "y": 47,
+            "label": "Iron Curtain"
+          }
+        ],
+        "distractors": [
+          "Axis Powers"
+        ]
+      },
+      "explain": "France was in **NATO**, the Western alliance. The Soviet Union led the **Warsaw Pact**. Sweden stayed **neutral**. And the line where blue meets red, right through the middle of Germany, is the **Iron Curtain**. The Axis Powers were Germany's side in the Second World War, not a Cold War bloc."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Make a guess: between 1945 and 1991, did the armies of the USA and the USSR ever fight each other in a full-scale war?",
+      "options": [
+        "Yes, several times",
+        "Yes, once, in 1962",
+        "No, never directly"
+      ],
+      "answer": 2,
+      "reveal": "**Never directly.** The two superpowers came close, but they never fought each other in open, large-scale war. That is exactly why it is called the *Cold* War.",
+      "explain": "The next card explains what held them back."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "It is called the Cold War because the two superpowers **never fought each other directly** in open, large-scale war. A direct clash was too dangerous: both sides possessed **nuclear weapons**, and an all-out war risked destroying both — a standoff later called **Mutually Assured Destruction (MAD)**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Under MAD, why would neither superpower dare to launch a nuclear attack first?",
+      "options": [
+        "Because the other side would strike back, and both would be destroyed",
+        "Because nuclear weapons were banned by law",
+        "Because the attacker was sure to win easily",
+        "Because only one side had nuclear weapons"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "No law stopped them. The brake was fear of what would happen next.",
+        "If winning were easy, someone might have tried. MAD means the opposite: no one could win.",
+        "Both sides had nuclear weapons. That is what made the destruction *mutual*."
+      ],
+      "explain": "**Mutually Assured Destruction**: whoever attacked first would be hit back, and both would be destroyed. That terror kept the superpowers from fighting directly."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Instead, the conflict was fought through other means: an **arms race** and **space race**, **espionage**, propaganda, economic pressure, and **proxy wars** in which the superpowers backed opposite sides in *other* countries' conflicts — as in **Korea** and **Vietnam**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "How was a 'cold' war fought?",
+      "instructions": "Each card is something that happened during the Cold War. Sort it into the kind of contest it was.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "proxy",
+            "label": "Proxy war"
+          },
+          {
+            "id": "race",
+            "label": "Arms or space race"
+          },
+          {
+            "id": "spy",
+            "label": "Espionage or propaganda"
+          }
+        ],
+        "items": [
+          {
+            "text": "The US and USSR back opposite sides in the war in Korea",
+            "group": "proxy"
+          },
+          {
+            "text": "The superpowers support rival sides fighting in Vietnam",
+            "group": "proxy"
+          },
+          {
+            "text": "Each side builds more and bigger nuclear missiles",
+            "group": "race"
+          },
+          {
+            "text": "Astronauts land on the Moon in 1969",
+            "group": "race"
+          },
+          {
+            "text": "Agents secretly steal the other side's military plans",
+            "group": "spy"
+          },
+          {
+            "text": "Radio stations beam out programmes praising one system and mocking the other",
+            "group": "spy"
+          }
+        ]
+      },
+      "explain": "Korea and Vietnam were **proxy wars**: the superpowers backed opposite sides in *other* countries' conflicts. Missiles and Moon landings were the **arms race** and **space race**. Stealing plans is **espionage**, and one-sided broadcasts are **propaganda**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "So 'cold' does not mean quiet: millions died in proxy conflicts. It means the two principals avoided firing directly on each other, held back by the terror of nuclear annihilation."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Cold does not mean peaceful",
+      "body": "Don't write that the Cold War was bloodless. 'Cold' describes only the **US and USSR**: they never fired on each other directly. Around them, wars in Korea, Vietnam and elsewhere were very hot, and millions died."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "y9HjvHZfCUI",
+        "start": 243,
+        "end": 380,
+        "title": "USA vs USSR Fight! The Cold War: Crash Course World History #39",
+        "channel": "CrashCourse",
+        "duration": 736,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "y9HjvHZfCUI",
+          "title": "USA vs USSR Fight! The Cold War: Crash Course World History #39",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how the USA and the USSR competed for power after 1945 without ever fighting each other head-on."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Both sides built so many nuclear weapons that an all-out war would ruin them both, a standoff called MAD. What does MAD stand for?",
+      "options": [
+        "Military Alliance for Defence",
+        "Mutually Assured Destruction",
+        "Missiles Aimed at Disarmament",
+        "Massive Atomic Deterrent"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That sounds like NATO's job, but MAD is about what a nuclear war would do to both sides.",
+        null,
+        "Disarmament means getting rid of weapons. MAD was about having so many that war meant ruin for both.",
+        "Close in spirit, but the D stands for what both sides were sure to suffer."
+      ],
+      "explain": "**Mutually Assured Destruction**: any all-out war would destroy both sides, so neither dared to start one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Two crises show how close the world came to catastrophe. **Berlin**, deep inside Soviet-controlled East Germany, was itself split west and east. In 1961 the Soviets built the **Berlin Wall** to stop East Germans fleeing to the free West — it became the physical symbol of the whole Cold War."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/the-cold-war/berlin-wall-1961.jpg",
+        "width": 960,
+        "height": 665,
+        "alt": "A black-and-white photo of workers in coats and hats standing on top of a new concrete wall, with cranes lifting blocks into place and a lorry parked beside it, on a misty winter day.",
+        "caption": "East German workers building the Berlin Wall, 20 November 1961.",
+        "credit": {
+          "title": "File:Berlin Wall 1961-11-20.jpg",
+          "author": "National Archives",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the Wall going up in 1961. Why did the Soviet side build it?",
+      "options": [
+        "To keep West German soldiers from invading the East",
+        "To mark the end of the Second World War",
+        "To stop East Germans fleeing to the West",
+        "To protect Berlin from nuclear missiles"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The Wall was built by the East, and its guards faced inward. It was about people leaving, not soldiers arriving.",
+        "The war had ended in 1945, sixteen years earlier.",
+        null,
+        "A wall cannot stop a missile. It was built to stop people."
+      ],
+      "explain": "Thousands of East Germans were escaping to the free West through Berlin, so in **1961** the Soviets built the **Berlin Wall** to stop them. It became the symbol of a divided world."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The most dangerous moment was the **Cuban Missile Crisis of 1962**. The USSR began placing nuclear missiles in Cuba, 150 km from the US coast. For thirteen days the world stood on the brink of nuclear war until the Soviets agreed to withdraw the missiles in exchange for US assurances."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Why were Soviet missiles in **Cuba** so much more alarming to the US than missiles inside the USSR?",
+      "options": [
+        "Cuba was only about 150 km from the US coast, so missiles could strike with almost no warning",
+        "Cuba had a bigger army than the USSR",
+        "Missiles in Cuba were not nuclear",
+        "Cuba was a member of NATO"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Cuba is a small island. The danger was the Soviet weapons, not Cuba's own army.",
+        "They were nuclear missiles: that is what put the world on the brink.",
+        "Cuba was on the Soviet side, which is why the USSR could place missiles there."
+      ],
+      "explain": "At about **150 km** from the US coast, missiles in Cuba could hit American cities in minutes. For thirteen days the world stood on the brink, until the USSR agreed to withdraw them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "These flashpoints show the pattern: repeated confrontations that flared hot, then were pulled back from the edge because neither side dared start a nuclear war."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The Cuban Missile Crisis ended with the Soviets agreeing to take their missiles out of Cuba.",
+      "answer": true,
+      "why": "After thirteen days, the USSR agreed to withdraw the missiles in exchange for US assurances. Both sides pulled back from the edge.",
+      "explain": "This is the Cold War pattern: a crisis flares hot, then both sides step back because neither dares to start a nuclear war."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The Cold War ended not with a battle but with the **collapse of the Soviet system**. By the 1980s the USSR's economy was failing, and reformist leader **Mikhail Gorbachev** introduced openness (*glasnost*) and restructuring (*perestroika*)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Glass and restructure",
+      "body": "**Glas**nost sounds like **glass**: you can see through it, so it means *openness*. **Perestroika** has *stroika*, Russian for 'building work', in it: re-building, or *restructuring*, the economy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Under Gorbachev, newspapers were allowed to criticise the government for the first time in decades. Which of his policies is that?",
+      "options": [
+        "Perestroika",
+        "Mutually Assured Destruction",
+        "Containment",
+        "Glasnost"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Perestroika is restructuring, especially of the failing economy. Freer speech is about openness.",
+        "MAD was the nuclear standoff, not a reform.",
+        "Containment was a US policy for stopping the spread of communism.",
+        null
+      ],
+      "explain": "Letting people speak and write more freely is **glasnost**, openness. **Perestroika** was restructuring the economy."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Soviet control over Eastern Europe crumbled, and in **1989 the Berlin Wall fell** — East and West Germans tearing it down together. Communist governments across Eastern Europe collapsed, and in **1991 the Soviet Union itself dissolved** into separate nations."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/the-cold-war/berlin-wall-1989.jpg",
+        "width": 500,
+        "height": 597,
+        "alt": "A crowd of people standing on top of a graffiti-covered section of the Berlin Wall, with more people gathered below. In front is a sign in German reading Achtung! Sie verlassen jetzt West-Berlin, meaning Attention! You are now leaving West Berlin.",
+        "caption": "People standing on the Berlin Wall near the Brandenburg Gate on the night it opened, November 1989.",
+        "credit": {
+          "title": "File:Berlin Wall Collapse (cropped).jpg",
+          "author": "Sue Ream, photographer (San Francisco, California)",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Collapse_(cropped).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: crowds stand on top of the Wall that guards once shot people for crossing. What had changed by November 1989?",
+      "options": [
+        "The USSR had just won the Cold War",
+        "Soviet control over Eastern Europe was crumbling",
+        "NATO's army had knocked the Wall down",
+        "The Wall had only just been built"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It was the Soviet system that was collapsing, not winning.",
+        null,
+        "No army attacked. The Cold War ended without a battle: East and West Germans tore the Wall down together.",
+        "The Wall went up in 1961. In 1989 it was coming down."
+      ],
+      "explain": "With the Soviet economy failing and Gorbachev's reforms loosening control, **Soviet control over Eastern Europe crumbled**. In 1989 the Wall fell, and two years later the USSR itself dissolved."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The key dates to anchor: **1945** (start), **1961** (Berlin Wall built), **1962** (Cuban Missile Crisis), **1989** (Wall falls), **1991** (USSR dissolves). The United States emerged as the world's sole superpower."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put these Cold War events in the order they happened, earliest first.",
+      "items": [
+        "NATO is formed",
+        "The Warsaw Pact is formed",
+        "The Berlin Wall is built",
+        "The Cuban Missile Crisis",
+        "The Berlin Wall falls",
+        "The Soviet Union dissolves"
+      ],
+      "explain": "NATO **1949**, the Warsaw Pact **1955**, the Wall built **1961**, Cuba **1962**, the Wall falls **1989**, the USSR dissolves **1991**. Notice the Wall stood for 28 years."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The Cold War still shapes today's world. Its **nuclear arsenals** and arms-control treaties remain central to global security. Its **proxy wars** left lasting divisions — a still-divided **Korea**, tensions across the Middle East and Latin America. The competition even drove the **space race**, putting humans on the Moon in 1969."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Today North Korea and South Korea are still two separate countries. How does the Cold War help explain this?",
+      "options": [
+        "Korea was split by the Berlin Wall",
+        "Korea was a NATO founding member",
+        "The Korean War was a proxy war, with each superpower backing a different side, and the division never healed",
+        "The Cuban Missile Crisis happened in Korea"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The Berlin Wall divided Berlin, in Germany, not Korea.",
+        "NATO was a Western alliance of North Atlantic countries. Korea is in East Asia.",
+        null,
+        "The Cuban Missile Crisis was about Cuba, near the US coast."
+      ],
+      "explain": "In Korea the superpowers backed opposite sides in a **proxy war**. The split it left behind is one of the Cold War's most lasting divisions."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Many current rivalries — between Russia and NATO, or debates over spheres of influence — are read through a Cold War lens. Understanding this period explains why certain alliances exist, why some borders sit where they do, and why the fear of great-power confrontation never entirely went away. It is recent enough that its consequences are still unfolding in the headlines."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a classmate says, \"The Cold War was cold because nobody died in it.\" What is the best correction?",
+      "options": [
+        "Correct: it was a peaceful rivalry of ideas",
+        "It was cold because it was fought mainly in Russia's winters",
+        "It was cold because the US and USSR never fought each other directly, though millions died in proxy wars",
+        "It was cold because it ended without anyone winning"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Millions died in proxy wars such as Korea and Vietnam. It was not peaceful.",
+        "'Cold' is not about the weather.",
+        null,
+        "It did end, with the Soviet system collapsing and the US as the sole superpower. And that is not where the name comes from."
+      ],
+      "explain": "'Cold' means the two superpowers **never fought each other directly**, held back by the terror of nuclear war. It does **not** mean quiet: proxy wars killed millions."
+    }
+  ]
+}

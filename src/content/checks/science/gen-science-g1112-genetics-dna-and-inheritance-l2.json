@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **dihybrid** cross follows two genes at once, e.g. seed shape (round `R` dominant, wrinkled `r`) and seed colour (yellow `Y` dominant, green `y`). Mendel's **Law of Independent Assortment** states that alleles of *different* genes segregate independently of one another during gamete formation — provided the genes are on **different chromosomes** (unlinked)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The genes for seed shape and seed colour lie on different chromosomes. A gamete has just received the `R` allele. What can you say about its colour allele?",
+      "options": [
+        "It must be `Y`, because dominant alleles travel together",
+        "It is equally likely to be `Y` or `y`",
+        "It must be `y`, to balance the dominant `R`"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Dominant alleles don't stick together. Unlinked genes separate independently of each other.",
+        null,
+        "There is no balancing rule. Which colour allele goes in has nothing to do with the shape allele."
+      ],
+      "explain": "That is the **Law of Independent Assortment**: for unlinked genes, getting `R` makes no difference to whether the gamete gets `Y` or `y`. Each is a 1/2 chance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A dihybrid `RrYy` therefore produces four equally frequent gamete types: `RY`, `Ry`, `rY`, `ry` (each 1/4). Crossing two dihybrids (`RrYy × RrYy`) fills a 4×4 (16-box) Punnett square, giving the classic **9:3:3:1** phenotypic ratio:\n- 9 round yellow\n- 3 round green\n- 3 wrinkled yellow\n- 1 wrinkled green"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "ZkyX3TmmMag",
+        "title": "Dihybrid cross and the Law of Independent Assortment | High school biology | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 547,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "ZkyX3TmmMag",
+          "title": "Dihybrid cross and the Law of Independent Assortment | High school biology | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a dihybrid cross follows two genes at once in pea plants, and where the 9:3:3:1 ratio comes from."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A third gene, for height (`T`/`t`), sits on yet another chromosome. How many different kinds of gamete can a plant with genotype `RrYyTt` make? ___",
+      "accepted": [
+        "8",
+        "eight"
+      ],
+      "explain": "Each heterozygous gene gives 2 choices, and they sort independently, so multiply: 2 × 2 × 2 = **8** kinds (for example `RYT`, `RYt`, `ryt`...). A homozygous gene like `YY` gives only 1 choice, so `RrYY` would make just 2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Shortcut — the product rule:** treat each gene as an independent monohybrid cross (each gives 3/4 dominant : 1/4 recessive) and multiply. For example, `P(round yellow) = 3/4 × 3/4 = 9/16`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Place the probability",
+      "instructions": "From `RrYy × RrYy`, work out the chance of a **round green** seed with the product rule, then drag the dot to it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 16,
+        "target": 3,
+        "format": "fraction",
+        "labelEvery": 4
+      },
+      "explain": "Round is 3/4 and green is 1/4, so round **and** green = 3/4 × 1/4 = **3/16**. That matches the '3' for round green in 9:3:3:1."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Split, solve, multiply",
+      "body": "Never draw 16 boxes if you don't have to. **Split** the cross into one gene at a time, **solve** each as a 3/4 : 1/4 monohybrid, then **multiply** the parts you want. 'And' means multiply."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Exception — linkage:** genes on the *same* chromosome tend to be inherited together and do **not** assort independently. T. H. Morgan's work on *Drosophila* established linkage and recombination, refining Mendel's law."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Two genes that sit very close together on the same chromosome will still give the 9:3:3:1 ratio.",
+      "answer": false,
+      "why": "Genes on the same chromosome are **linked**: they tend to be inherited together, so they don't assort independently and the ratio is not 9:3:3:1.",
+      "explain": "9:3:3:1 needs independent assortment, which needs the genes to be unlinked, usually on different chromosomes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Cross `RrYy × RrYy` (round yellow × round yellow, both dihybrid). Instead of drawing 16 boxes, split into two monohybrid crosses:\n- Shape: `Rr × Rr` → 3/4 round : 1/4 wrinkled.\n- Colour: `Yy × Yy` → 3/4 yellow : 1/4 green."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Shape gives 3/4 round and colour gives 3/4 yellow. What's the next step to find the chance of round **and** yellow?",
+      "options": [
+        "Add them: 3/4 + 3/4 = 6/4",
+        "Multiply the independent probabilities for each pair of traits",
+        "Take the average: 3/4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A probability can't be more than 1. 'And' for independent events means multiply, not add.",
+        null,
+        "Averaging ignores that **both** things must happen at once, which is less likely than either alone."
+      ],
+      "reveal": "Multiply the independent probabilities:\n- Round **and** yellow = 3/4 × 3/4 = **9/16**\n- Round **and** green = 3/4 × 1/4 = **3/16**\n- Wrinkled **and** yellow = 1/4 × 3/4 = **3/16**\n- Wrinkled **and** green = 1/4 × 1/4 = **1/16**",
+      "explain": "Two independent events both happening: multiply. 3/4 × 3/4 = 9/16, and the other three classes follow the same way."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "These give the **9:3:3:1** ratio. The probability of the double-recessive (`rryy`, wrinkled green) offspring is `1/16 = 0.0625`. The product method is faster and far less error-prone than a 16-box grid — and it generalises to three or more genes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video fills a 16-box square for two pea plants that are heterozygous for both genes. How many of the 16 boxes show **both** dominant traits?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "9"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "3 is the number for each of the mixed classes, like round green.",
+        "1 is the double recessive box, wrinkled green.",
+        "4 is the number of gamete types from each parent, not the number of boxes.",
+        null
+      ],
+      "explain": "Both dominant traits: 3/4 × 3/4 = 9/16, so **9** of the 16 boxes, the '9' in 9:3:3:1."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Cross `RrYy × Rryy`. What is the chance of a **round green** seed?",
+      "options": [
+        "3/16",
+        "3/8",
+        "1/4",
+        "9/16"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "3/16 is the answer for `RrYy × RrYy`. Here the colour cross is `Yy × yy`, which gives green 1/2 of the time.",
+        null,
+        "1/4 would be right if green were 1/4 and round 1. Work out each gene: round 3/4, green 1/2.",
+        "9/16 is round yellow from two dihybrids. Do each gene of this cross separately."
+      ],
+      "explain": "Shape: `Rr × Rr` gives round 3/4. Colour: `Yy × yy` gives green 1/2. Multiply: 3/4 × 1/2 = **3/8**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Three unlinked genes: `AaBbCc × AaBbCc`. What is the chance an offspring shows all three dominant traits? Write a fraction. ___",
+      "accepted": [
+        "27/64"
+      ],
+      "explain": "Each gene gives 3/4 dominant, so 3/4 × 3/4 × 3/4 = **27/64**. A 64-box grid would take ages; the product rule takes one line."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Not all alleles show clean dominant/recessive behaviour.\n\n**Incomplete dominance:** the heterozygote shows an *intermediate* phenotype. In snapdragon (*Antirrhinum*) and *Mirabilis jalapa* (four o'clock), red (`RR`) × white (`rr`) gives **pink** `Rr` in F₁. Selfing gives F₂ of **1 red : 2 pink : 1 white** — here the phenotypic ratio equals the genotypic ratio (1:2:1) because each genotype is distinguishable."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l2/snapdragon-incomplete-dominance.png",
+        "width": 500,
+        "height": 233,
+        "alt": "A chart of snapdragon flowers. On the left, a dark pink parent and a white parent give four light pink F1 flowers. On the right, two light pink F1 flowers give F2 flowers: one dark pink, two light pink and one white.",
+        "caption": "Snapdragons (Antirrhinum majus) show incomplete dominance: dark pink × white gives light pink, and light pink × light pink gives all three colours back in a 1:2:1 ratio.",
+        "credit": {
+          "title": "File:Incomplete dominance - Antirrhinum majus.png",
+          "author": "Jacek Halicki, I am Jim, Crochet.david and Sciencia58",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incomplete_dominance_-_Antirrhinum_majus.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: a gardener in Ooty crosses two **pink** snapdragons and raises 80 seedlings. About how many will have **white** flowers?",
+      "options": [
+        "20",
+        "40",
+        "0",
+        "60"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "40 is the number of **pink** flowers (half are `Rr`).",
+        "White comes back: two `Rr` parents can each pass on `r`, giving `rr`.",
+        "60 would be a 3:1 ratio, but here pink is its own colour, so the ratio is 1:2:1."
+      ],
+      "explain": "`Rr × Rr` gives 1 `RR` red : 2 `Rr` pink : 1 `rr` white. White is 1/4 of 80 = **20**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Codominance:** *both* alleles are fully and simultaneously expressed in the heterozygote (not blended). In human ABO blood groups, alleles `Iᴬ` and `Iᴮ` are codominant, so genotype `IᴬIᴮ` gives blood group **AB** — both A and B antigens appear on the red cells. The MN blood group is another example."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "In-between or both?",
+      "body": "**In**complete dominance gives an **in**-between: red and white make pink. **Co**dominance is like two **co**-captains: both show in full, side by side, as in blood group AB. Blending into a new shade means incomplete; both showing clearly means co."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Multiple alleles:** a gene may have more than two alleles in the population. The **ABO** gene has three alleles — `Iᴬ`, `Iᴮ` and `i`. `Iᴬ` and `Iᴮ` are each dominant to `i`. This yields **6 genotypes** (IᴬIᴬ, Iᴬi, IᴮIᴮ, Iᴮi, IᴬIᴮ, ii) but only **4 phenotypes** (A, B, AB, O). Any one diploid individual still carries only two alleles."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Which pattern is it?",
+      "instructions": "Sort each example into incomplete dominance, codominance or multiple alleles.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "inc",
+            "label": "Incomplete dominance"
+          },
+          {
+            "id": "co",
+            "label": "Codominance"
+          },
+          {
+            "id": "mul",
+            "label": "Multiple alleles"
+          }
+        ],
+        "items": [
+          {
+            "text": "Red × white snapdragon gives pink flowers",
+            "group": "inc"
+          },
+          {
+            "text": "Red × white four o'clock (Mirabilis) gives pink flowers",
+            "group": "inc"
+          },
+          {
+            "text": "An IᴬIᴮ person has both A and B antigens on their red cells",
+            "group": "co"
+          },
+          {
+            "text": "An MN person shows both M and N blood-group antigens",
+            "group": "co"
+          },
+          {
+            "text": "The ABO gene has three alleles in the population",
+            "group": "mul"
+          },
+          {
+            "text": "Six genotypes give only four blood groups",
+            "group": "mul"
+          }
+        ]
+      },
+      "explain": "A new middle colour is **incomplete dominance**. Both alleles fully showing (AB, MN) is **codominance**. More than two alleles in the population, like `Iᴬ`, `Iᴮ` and `i`, is **multiple alleles**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kavya's mother is blood group A (`Iᴬi`) and her father is group B (`Iᴮi`). Could Kavya be group **O**?",
+      "options": [
+        "No: an O child needs O parents",
+        "Yes, with a chance of 1/2",
+        "Only through a mutation",
+        "Yes, with a chance of 1/4"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Both parents carry a hidden `i`, which is recessive. They can each pass it on.",
+        "To be O she needs `i` from **both** parents: 1/2 × 1/2.",
+        "No mutation is needed: both parents carry `i`.",
+        null
+      ],
+      "explain": "Each parent passes `i` with chance 1/2, so `ii` (group O) = 1/2 × 1/2 = **1/4**. This cross can actually give all four blood groups: A, B, AB and O."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Genes on the **X chromosome** show **sex-linked** inheritance. Because males are **hemizygous** (`XY` — one X only), a single recessive X-linked allele is expressed in males, making X-linked recessive conditions — **haemophilia**, **red-green colour blindness**, **Duchenne muscular dystrophy** — far commoner in males."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why is red-green colour blindness much more common in boys than in girls?",
+      "options": [
+        "Boys have one X, so a single recessive allele on it is always expressed",
+        "The allele is on the Y chromosome",
+        "Girls have stronger eyes",
+        "The allele is dominant in boys but recessive in girls"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It is on the **X** chromosome. A Y-linked trait would never appear in girls at all.",
+        "It is about chromosomes, not eye strength. A girl needs the allele on **both** X chromosomes to be affected.",
+        "An allele is recessive in everyone. Boys simply have no second X to mask it."
+      ],
+      "explain": "Males are **hemizygous** (`XY`): there is no second X to carry a normal allele, so one recessive allele shows. A girl needs two copies."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Example cross: a **carrier** mother `XᴴXʰ` × unaffected father `XᴴY`.\n- Daughters: 1/2 `XᴴXᴴ` (unaffected) : 1/2 `XᴴXʰ` (carriers) — none affected.\n- Sons: 1/2 `XᴴY` (unaffected) : 1/2 `XʰY` (haemophilic)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "So half the sons are affected. **Queen Victoria** was a carrier of haemophilia B, and the allele spread through Europe's royal houses — a famous illustration of **criss-cross inheritance** (an affected male passes the allele to grandsons via unaffected carrier daughters). In a **pedigree**, squares = males, circles = females, shaded = affected; you can often infer whether a trait is dominant/recessive and autosomal/X-linked from the pattern."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A colour-blind father (`XᵇY`) and a mother with two normal alleles (`XᴮXᴮ`) have sons. What fraction of the sons will be colour-blind?",
+      "options": [
+        "1/2",
+        "All of them",
+        "1/4",
+        "None"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Half would be right for a carrier mother. Here the mother has two normal alleles.",
+        "Sons don't get their father's X: they get his Y.",
+        "Think about where a son's X comes from: always the mother.",
+        null
+      ],
+      "explain": "A son gets **Y** from his father and **X** from his mother. This mother can only give `Xᴮ`, so **no** sons are colour-blind. All the daughters, though, will be carriers."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Dad's X goes to daughters",
+      "body": "A father gives his **X** to every daughter and his **Y** to every son. So an affected man never passes an X-linked allele to his sons, but all his daughters carry it. That is the zig-zag of criss-cross inheritance."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A man with haemophilia passes the haemophilia allele to all of his sons.",
+      "answer": false,
+      "why": "The allele is on his X, and sons get his **Y**, not his X. It goes to all his daughters instead, who become carriers.",
+      "explain": "Affected male → carrier daughters → possibly affected grandsons: the pattern seen in the European royal families."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A family tree shows a trait in several men but no women. Affected men have unaffected daughters, and some of those daughters' sons are affected. What is the most likely pattern?",
+      "options": [
+        "Autosomal dominant",
+        "X-linked recessive",
+        "Y-linked",
+        "Autosomal recessive"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A dominant trait would show in the daughters who carry it.",
+        null,
+        "A Y-linked trait goes from father to **son**, but here it skips through daughters.",
+        "Autosomal traits affect males and females about equally."
+      ],
+      "explain": "Mostly males, passed through unaffected carrier daughters to grandsons: that is **X-linked recessive**, exactly like haemophilia in Queen Victoria's descendants."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For z = a + bi:\n- The **conjugate** is `z̄ = a - bi` (flip the sign of the imaginary part).\n- The **modulus** (absolute value) is `|z| = √(a² + b²)`, always a non-negative real number."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What is the conjugate of **-4 - 7i**?",
+      "options": [
+        "4 + 7i",
+        "4 - 7i",
+        "-4 + 7i",
+        "7 - 4i"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That flipped both signs. The conjugate flips only the sign of the imaginary part.",
+        "That flipped the real part instead. Keep a = -4 and flip the sign of the i-term.",
+        null,
+        "The conjugate never swaps the parts round. Keep -4 and change -7i to +7i."
+      ],
+      "explain": "Keep the real part, flip the sign of the imaginary part: the conjugate of -4 - 7i is **-4 + 7i**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the modulus of z = 7 + 24i. |z| = ___",
+      "accepted": [
+        "25"
+      ],
+      "explain": "|z| = √(7² + 24²) = √(49 + 576) = √625 = **25**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l2/complex-conjugate.png",
+        "width": 960,
+        "height": 1351,
+        "alt": "A diagram with a vertical axis labelled Im and a horizontal axis labelled Re. The point z = x + iy sits above the horizontal axis and the point z-bar = x - iy sits directly below it at the same distance. Both are joined to 0 by lines of length r, at equal angles above and below the axis.",
+        "caption": "A number z and its conjugate z̄ are mirror images in the horizontal (real) axis, and both are the same distance r from 0.",
+        "credit": {
+          "title": "File:Complex conjugate picture.svg",
+          "author": "Oleg Alexandrov",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complex_conjugate_picture.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: z̄ is z reflected in the horizontal axis, so only one part changes. If z = 3 + 5i, what is z̄?",
+      "options": [
+        "3 - 5i",
+        "-3 + 5i",
+        "-3 - 5i",
+        "5 + 3i"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That changed the real part. A reflection in the horizontal axis keeps a and flips the sign of b.",
+        "That flips both parts, which is a half-turn about 0, not a mirror image.",
+        "Swapping the parts is a different reflection altogether."
+      ],
+      "explain": "The mirror keeps the real part 3 and flips the imaginary part: z̄ = **3 - 5i**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The real axis is a mirror",
+      "body": "Picture the horizontal axis as a mirror: z̄ is z's reflection. A mirror image is the same distance from 0, so |z̄| = |z| every time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The key link between them is\n- `z · z̄ = (a + bi)(a - bi) = a² - (bi)² = a² + b² = |z|².`"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "For z = 5 - 2i, work out z · z̄ = ___",
+      "accepted": [
+        "29"
+      ],
+      "explain": "z · z̄ = a² + b² = 5² + (-2)² = 25 + 4 = **29**. The i-terms cancel, so the answer is always a real number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "This product is always real and non-negative — which is exactly what makes division possible. Useful properties (real coefficients):\n- conjugate of a sum = sum of conjugates; conjugate of a product = product of conjugates,\n- |z₁z₂| = |z₁||z₂| and |z₁/z₂| = |z₁|/|z₂|."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "If |z₁| = 3 and |z₂| = 4, then |z₁z₂| = 7.",
+      "answer": false,
+      "why": "Moduli multiply, they do not add: |z₁z₂| = |z₁||z₂| = 3 × 4 = 12.",
+      "explain": "|z₁z₂| = |z₁||z₂| and |z₁/z₂| = |z₁|/|z₂|. Sizes multiply and divide just like the numbers do."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "What kind of answer?",
+      "instructions": "Take any z = a + bi with b ≠ 0. Work out each expression in terms of a and b, then sort it by the kind of number you always get.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "real",
+            "label": "Always real"
+          },
+          {
+            "id": "imag",
+            "label": "Always purely imaginary"
+          },
+          {
+            "id": "both",
+            "label": "Can have both parts"
+          }
+        ],
+        "items": [
+          {
+            "text": "z + z̄",
+            "group": "real"
+          },
+          {
+            "text": "z · z̄",
+            "group": "real"
+          },
+          {
+            "text": "|z|",
+            "group": "real"
+          },
+          {
+            "text": "z - z̄",
+            "group": "imag"
+          },
+          {
+            "text": "z̄ - z",
+            "group": "imag"
+          },
+          {
+            "text": "z²",
+            "group": "both"
+          },
+          {
+            "text": "z + 1",
+            "group": "both"
+          },
+          {
+            "text": "i · z",
+            "group": "both"
+          }
+        ]
+      },
+      "explain": "z + z̄ = 2a and z · z̄ = a² + b² are real, and |z| is a real distance. z - z̄ = 2bi and z̄ - z = -2bi are purely imaginary. z² = (a² - b²) + 2abi, z + 1 = (a + 1) + bi and i · z = -b + ai usually have both parts."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Place the modulus",
+      "instructions": "z = -9 + 12i. Work out |z|, then move the dot to it on the number line.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 20,
+        "divisions": 20,
+        "target": 15,
+        "format": "integer",
+        "labelEvery": 5
+      },
+      "explain": "|z| = √((-9)² + 12²) = √(81 + 144) = √225 = **15**. The minus sign disappears when you square, so the modulus is never negative. A dot at 21 adds 9 + 12, which forgets the squares and the root."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "To divide, **multiply top and bottom by the conjugate of the denominator** — this turns the denominator into a real number.\n\nCompute (3 + 2i)/(1 - i):"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Compute (3 + 2i)/(1 - i). What's the next step?",
+      "options": [
+        "Multiply top and bottom by (1 + i)",
+        "Divide 3 by 1 and 2i by -i separately",
+        "Multiply top and bottom by (1 - i)"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Fractions do not split like that: the whole numerator is divided by the whole denominator.",
+        "(1 - i)(1 - i) = 1 - 2i + i² = -2i, which still has an i. Use the conjugate, with the sign flipped."
+      ],
+      "reveal": "- Multiply by (1 + i)/(1 + i).",
+      "explain": "The conjugate of the denominator 1 - i is 1 + i. Multiplying top and bottom by the same thing keeps the value, and makes the bottom real."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The numerator is (3 + 2i)(1 + i). Expanding gives 3 + 3i + 2i + 2i². What's the next step?",
+      "options": [
+        "Use i² = -1: 3 + 5i - 2 = 1 + 5i",
+        "Use i² = 1: 3 + 5i + 2 = 5 + 5i",
+        "Add all the numbers: 3 + 3 + 2 + 2 = 10"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "i² is -1, not 1, so +2i² is -2.",
+        null,
+        "Real parts and imaginary parts are kept apart: 3i and 2i are not ordinary numbers to add to 3."
+      ],
+      "reveal": "- Numerator: (3 + 2i)(1 + i) = 3 + 3i + 2i + 2i² = 3 + 5i - 2 = 1 + 5i.",
+      "explain": "2i² = 2 × (-1) = -2, so 3 + 5i - 2 = **1 + 5i**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now the denominator: (1 - i)(1 + i). What's the next step?",
+      "options": [
+        "It is 1 + i², which still has an i",
+        "It is 1 - i² = 1 + 1 = 2",
+        "It is 1 - i² = 1 - 1 = 0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "-i² = -(-1) = +1, so the bottom is 1 + 1, not 1 - 1. If it were 0 you could not divide at all.",
+        "The middle terms -i and +i cancel, leaving 1 - i², and i² is just the real number -1.",
+        null
+      ],
+      "reveal": "- Denominator: (1 - i)(1 + i) = 1 - i² = 1 + 1 = 2.",
+      "explain": "(1 - i)(1 + i) = 1 - i² = 1 + 1 = **2**: a real number, as promised. That is why we used the conjugate."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- Result: (1 + 5i)/2 = **1/2 + 5/2 i**.\n\nThe **multiplicative inverse** of z is the same idea with numerator 1:\n- 1/z = z̄ / |z|². For example 1/(2 + 3i) = (2 - 3i)/(4 + 9) = **2/13 - 3/13 i**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Write 1/(1 + 2i) as a + bi. Find a. a = ___",
+      "accepted": [
+        "1/5",
+        "0.2"
+      ],
+      "explain": "1/z = z̄/|z|² = (1 - 2i)/(1² + 2²) = (1 - 2i)/5 = 1/5 - 2/5 i. So **a = 1/5**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "Z8j5RDOibV4",
+        "duration": 298,
+        "title": "Dividing complex numbers | Imaginary and complex numbers | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "Z8j5RDOibV4",
+          "title": "Dividing complex numbers | Imaginary and complex numbers | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how Sal divides 6 + 3i by 7 - 5i: he multiplies top and bottom by the conjugate 7 + 5i, so the denominator becomes the real number 74."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video the denominator is 7 - 5i. What is **(7 - 5i)(7 + 5i)**?",
+      "options": [
+        "24",
+        "74",
+        "49",
+        "74i"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "49 - 25 = 24 uses i² = +1. In fact -25i² = +25, so it is 49 + 25.",
+        null,
+        "That is only 7 × 7. The -5i × 5i term adds another 25.",
+        "z · z̄ is always real: the i-terms cancel."
+      ],
+      "explain": "z · z̄ = a² + b² = 7² + 5² = 49 + 25 = **74**, a real number."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Top AND bottom, by the bottom's conjugate",
+      "body": "Use the conjugate of the **denominator**, not the numerator, and multiply **both** top and bottom by it. Multiplying only the bottom changes the value of the fraction."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A fraction is not in standard form while it has `i` in the denominator. Always rationalise.\n\nA quick special case worth memorising:\n- 1/i = i/i² = i/(-1) = **-i**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Write 5/i in the form bi. ___",
+      "accepted": [
+        "-5i",
+        "0-5i",
+        "0 - 5i",
+        "- 5i"
+      ],
+      "explain": "5/i = 5 × (1/i) = 5 × (-i) = **-5i**. Check: -5i × i = -5i² = 5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "And because z·z̄ = |z|², you can read off |z|² instantly without expanding: for z = 2 + 7i, z·z̄ = 2² + 7² = 4 + 49 = 53. There is no i-term to worry about — the answer is always the sum of the squares."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Without expanding, what is z · z̄ for **z = -3 + 6i**?",
+      "options": [
+        "27",
+        "-27",
+        "45",
+        "45 - 36i"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That used -3² = -9. Square the whole part: (-3)² = +9.",
+        "Both squares are positive: 9 + 36.",
+        null,
+        "z · z̄ never has an i-term; it is the sum of the squares."
+      ],
+      "explain": "z · z̄ = (-3)² + 6² = 9 + 36 = **45**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The modulus measures **how big** a complex number is — its distance from 0 in the plane. In electrical engineering the modulus of the complex impedance is the actual magnitude of the opposition to current; in signal processing |z| is the *amplitude* of a frequency component (how loud that pitch is), while the conjugate appears whenever you compute signal power, because power depends on z·z̄ = |z|². So conjugate and modulus are not abstract bookkeeping — they are how the physical size of a signal is calculated."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Two pitches in a song have components z₁ = 6 + 8i and z₂ = 9 + 2i. Which is louder (bigger amplitude)?",
+      "options": [
+        "z₂, because its real part is bigger",
+        "z₁, because |z₁| = 10",
+        "z₂, because |z₂| = 11"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Amplitude is the modulus, which uses both parts: |z₂| = √(81 + 4) = √85, about 9.2.",
+        null,
+        "Adding the parts (9 + 2) is not the modulus. Square, add, then take the root."
+      ],
+      "explain": "|z₁| = √(36 + 64) = √100 = 10 and |z₂| = √(81 + 4) = √85 ≈ 9.2. So **z₁** is louder."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Power depends on z · z̄, so a component z = 3 + 4i carries the same power as the real component z = 5.",
+      "answer": true,
+      "why": "(3 + 4i)(3 - 4i) = 9 + 16 = 25, and 5 × 5 = 25. Same z · z̄, same power: both have modulus 5.",
+      "explain": "z · z̄ = |z|², so two signals with the same modulus carry the same power, whatever their direction."
+    }
+  ]
+}

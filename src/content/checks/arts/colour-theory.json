@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The three **primary** colours — red, yellow, blue — can't be mixed from others. Mixing two primaries makes a **secondary**: red+yellow=orange, yellow+blue=green, blue+red=purple."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "-PgMk1EzVkk",
+        "duration": 231,
+        "title": "Mixing Colors!",
+        "channel": "SciShow Kids",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "-PgMk1EzVkk",
+          "title": "Mixing Colors!",
+          "channel": "SciShow Kids"
+        }
+      },
+      "caption": "which colours can't be made by mixing, and what new colour appears each time two of them are mixed together."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "After the video, try it in your head. Zoya wants purple paint for a peacock feather but has only the three primaries. Which two should she mix?",
+      "options": [
+        "Red and yellow",
+        "Yellow and blue",
+        "Blue and red",
+        "She can't: purple is a primary"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Red and yellow make orange, a warm colour like a marigold.",
+        "Yellow and blue make green, like a fresh leaf.",
+        null,
+        "The primaries are only red, yellow and blue. Purple is a secondary, so it can be mixed."
+      ],
+      "explain": "**Blue + red = purple.** Purple is a secondary colour, so Zoya can mix it from two primaries. The other secondaries are orange (red + yellow) and green (yellow + blue)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Green is a primary colour, because you can buy it ready-made in a paint tube.",
+      "answer": false,
+      "why": "Being sold in a tube doesn't make a colour primary. Green can be mixed from yellow and blue, so it is a secondary colour.",
+      "explain": "A primary is a colour that **can't** be mixed from others: only red, yellow and blue. Anything you can mix from two primaries, like green, is a secondary."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Parents and children",
+      "body": "Think of the primaries as parents and the secondaries as their children. Each child has two parents: orange comes from red and yellow, green from yellow and blue, purple from blue and red. The parents themselves have no parents: nothing mixes to make them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Complementary** colours sit opposite each other on the colour wheel (red↔green, blue↔orange, yellow↔purple). Placed side by side they make each other look brighter and create strong contrast."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/colour-theory/ryb-colour-wheel.png",
+        "width": 500,
+        "height": 500,
+        "alt": "A round colour wheel on a black background. The middle ring names six colours in order: Red at the top, then Orange, Yellow, Green, Blue and Purple going clockwise. A ring of twelve coloured blocks sits around it, and each block is labelled with a computer colour code.",
+        "caption": "A red-yellow-blue colour wheel. Colours directly opposite each other across the centre are complementary.",
+        "credit": {
+          "title": "File:Simple RYB Color Wheel without Title.png",
+          "author": "Revulo.Studio",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_RYB_Color_Wheel_without_Title.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the wheel: yellow sits on the right-hand side. Which colour sits directly opposite it, across the centre?",
+      "options": [
+        "Orange",
+        "Purple",
+        "Green",
+        "Red"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Orange is right next to yellow. Neighbours blend in; you need the colour straight across the wheel.",
+        null,
+        "Green is a neighbour of yellow too. Go straight across the centre instead.",
+        "Red is opposite green, not yellow. Draw a line from yellow through the middle."
+      ],
+      "explain": "Straight across from yellow is **purple**, so yellow and purple are complementary. The three pairs are red and green, blue and orange, yellow and purple."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Find a complement without a wheel",
+      "body": "The complement of a primary is the mix of the other two primaries. Blue's partner? Mix the other two, red and yellow: **orange**. Red's partner? Yellow and blue: **green**. Yellow's partner? Blue and red: **purple**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/colour-theory/cafe-terrace-at-night.jpg",
+        "width": 500,
+        "height": 627,
+        "alt": "A painting of a cafe at night. A glowing yellow and orange awning and terrace fill the left side, with people at small round tables. Above and to the right is a deep blue night sky full of stars, above a cobbled street.",
+        "caption": "Vincent van Gogh, Cafe Terrace at Night (1888): glowing yellow-orange against deep blue.",
+        "credit": {
+          "title": "File:Vincent Willem van Gogh - Cafe Terrace at Night (Yorck).jpg",
+          "author": "Vincent van Gogh",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the painting: Van Gogh put a glowing yellow-orange cafe right against a deep blue night sky. What does that pairing do?",
+      "options": [
+        "The two colours blend together into a soft, quiet scene",
+        "Both colours look brighter, so the cafe glows against the sky",
+        "The blue makes the yellow look dull and grey",
+        "It makes the painting look like a black-and-white print"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Colours that sit close together on the wheel blend. Blue and orange sit opposite each other, so they do the reverse.",
+        null,
+        "Complementary colours do the opposite: each makes the other look brighter.",
+        "The painting is full of strong colour. Think about what opposite colours do to each other."
+      ],
+      "explain": "Blue and orange are **complementary**. Placed side by side they make each other look **brighter** and create strong contrast, which is why the cafe seems to shine out of the night."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Mix a primary with the secondary sitting next to it on the wheel and you get a **tertiary colour**: red-orange, yellow-orange, yellow-green, blue-green, blue-violet and red-violet. Their double-barrelled names always put the primary first."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Primary first, always",
+      "body": "It's tempting to say *green-yellow* or *orange-red*. Those names are back to front. A tertiary name always starts with its primary: **yellow**-green, **red**-orange. If the first word is orange, green or violet, swap the words round."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Find the tertiaries",
+      "instructions": "Each numbered block sits between a primary and a secondary on the wheel. Use the names in the middle ring to work out which two it is between, then tap on its tertiary name.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/colour-theory/ryb-colour-wheel.png",
+          "width": 500,
+          "height": 500,
+          "alt": "The same colour wheel. Numbered markers sit on four of the twelve outer blocks: between Red and Orange at the top right, between Yellow and Green at the bottom right, between Green and Blue at the bottom left, and between Blue and Purple on the left.",
+          "caption": "Twelve steps: 3 primaries, 3 secondaries and 6 tertiaries.",
+          "credit": {
+            "title": "File:Simple RYB Color Wheel without Title.png",
+            "author": "Revulo.Studio",
+            "licence": "CC0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_RYB_Color_Wheel_without_Title.png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 62.6,
+            "y": 28.4,
+            "label": "red-orange"
+          },
+          {
+            "x": 62.6,
+            "y": 71.6,
+            "label": "yellow-green"
+          },
+          {
+            "x": 37.6,
+            "y": 71.6,
+            "label": "blue-green"
+          },
+          {
+            "x": 25,
+            "y": 50,
+            "label": "blue-violet"
+          }
+        ],
+        "distractors": [
+          "orange-red",
+          "green-yellow"
+        ]
+      },
+      "explain": "Each tertiary sits between its two parents and is named **primary first**: red-orange (top right), yellow-green (bottom right), blue-green (bottom left) and blue-violet (left). *Orange-red* and *green-yellow* are back to front, so they belong nowhere."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "With primaries, secondaries and tertiaries in place, the classic colour wheel has twelve steps — enough to plan almost any colour scheme."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Ananya has just three tubes of paint: red, yellow and blue. She wants to mix **blue-green**. What is her first step?",
+      "options": [
+        "Mix red and blue",
+        "Mix yellow and blue to make green",
+        "Mix all three tubes together"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Red and blue make purple. Blue-green needs green, the secondary next to blue.",
+        null,
+        "Mixing all three primaries gives a muddy brown, not a clear tertiary."
+      ],
+      "reveal": "Try mixing all six tertiaries from just three tubes of paint: it is the fastest way to discover what your colours can really do.",
+      "explain": "First she mixes the secondary, **green** (yellow + blue). Then she mixes that green with more **blue**, the primary next to it, to get **blue-green**. Every tertiary can be made this way from just three tubes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Pure colours straight from the tube are surprisingly rare in finished artwork. Add **white** to a colour and you make a **tint** (red becomes pink); add **black** and you make a **shade** (red becomes maroon); add grey and you make a **tone**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Dev is painting a forest. He adds a little black to his green to make a deep bottle green for the shadows. What has he made?",
+      "options": [
+        "A tint of green",
+        "A tone of green",
+        "A tertiary colour",
+        "A shade of green"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A tint uses white, which makes a colour paler. Dev added black.",
+        "A tone uses grey. Dev added black.",
+        "A tertiary mixes a primary with a secondary. Black is neither.",
+        null
+      ],
+      "explain": "Adding **black** makes a **shade**, so bottle green is a shade of green. White would make a tint (mint green), and grey would make a tone."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Tint, shade or tone?",
+      "instructions": "Each colour was made by adding white, black or grey to a pure colour. Tap each one into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "tint",
+            "label": "Tint (white added)"
+          },
+          {
+            "id": "shade",
+            "label": "Shade (black added)"
+          },
+          {
+            "id": "tone",
+            "label": "Tone (grey added)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Pink (red + white)",
+            "group": "tint"
+          },
+          {
+            "text": "Sky blue (blue + white)",
+            "group": "tint"
+          },
+          {
+            "text": "Lemon cream (yellow + white)",
+            "group": "tint"
+          },
+          {
+            "text": "Maroon (red + black)",
+            "group": "shade"
+          },
+          {
+            "text": "Navy (blue + black)",
+            "group": "shade"
+          },
+          {
+            "text": "Dusty rose (red + grey)",
+            "group": "tone"
+          },
+          {
+            "text": "Slate blue (blue + grey)",
+            "group": "tone"
+          }
+        ]
+      },
+      "explain": "Look only at what was added. **White** makes a tint (pink, sky blue, lemon cream), **black** makes a shade (maroon, navy), and **grey** makes a tone (dusty rose, slate blue)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A common slip is calling every version of a colour a 'shade'. In art, *shade* specifically means black was added. Knowing the difference lets you follow — and give — much more precise instructions in the studio."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Baby pink is a shade of red.",
+      "answer": false,
+      "why": "Baby pink is red with white added, so it is a tint of red. A shade always means black was added.",
+      "explain": "In everyday talk people say \"a shade of pink\" for any version of a colour, but in art **shade** means black was added. Pale versions made with white are **tints**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Shade is shadowy",
+      "body": "A **shade** is darker, like standing in the shade of a tree: black was added. A **tint** is a tiny bit of white that makes it paler. A **tone** sits in the middle, toned down with grey."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "**Warm** colours (red, orange, yellow) feel energetic and seem to come forward. **Cool** colours (blue, green, purple) feel calm and seem to recede. Designers use this to guide the viewer's eye."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/colour-theory/holi-colours.jpg",
+        "width": 500,
+        "height": 357,
+        "alt": "A huge crowd at a Holi celebration seen from above, almost everyone covered in red and pink colour powder, while a splash of yellow coloured water flies through the air from a bucket.",
+        "caption": "Holi in India: a crowd covered in red, pink and splashes of yellow.",
+        "credit": {
+          "title": "File:Colour celebration in Holi festival.jpg",
+          "author": "Avra10",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colour_celebration_in_Holi_festival.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo: the Holi crowd is covered almost entirely in reds, pinks and yellow. What feeling do those colours give the scene?",
+      "options": [
+        "Calm and still, because the colours recede",
+        "Cold and quiet, like a winter night",
+        "Energetic, because they are warm colours",
+        "No feeling: colours don't change the mood"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Calm, receding colours are the cool ones: blue, green, purple. Red and yellow are the opposite.",
+        "Cold and quiet suits blues and greens. These are fire and sunshine colours.",
+        null,
+        "Designers choose colours on purpose because they do change the mood."
+      ],
+      "explain": "Red, orange and yellow are **warm** colours: they feel **energetic** and seem to come forward, which fits a loud, joyful festival like Holi."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "memory",
+      "title": "Fire and water",
+      "body": "Warm colours are the colours of fire and the sun: red, orange, yellow. Cool colours are the colours of water, sky and leaves: blue, green, purple. Fire jumps out at you; the sea stretches away."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a shop's Diwali poster has the word **SALE** in bright orange. Which background makes SALE leap forward the most?",
+      "options": [
+        "Deep blue",
+        "Light orange",
+        "Red",
+        "Yellow-orange"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Light orange is a tint of the same colour, so the word would melt into it.",
+        "Red is a warm neighbour of orange: both come forward, so the word has nothing to stand out from.",
+        "Yellow-orange sits right next to orange on the wheel, so they blend instead of contrasting."
+      ],
+      "explain": "Deep blue does two jobs. It is **cool**, so it seems to recede while the **warm** orange comes forward, and it is orange's **complementary** colour, so each makes the other look brighter."
+    }
+  ]
+}

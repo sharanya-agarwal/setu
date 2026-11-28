@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An **acid** is a substance that produces **hydrogen ions, H⁺(aq)**, when dissolved in water. A **base** is a substance that reacts with an acid to give a salt and water only; a base that is *soluble in water* is called an **alkali** and produces **hydroxide ions, OH⁻(aq)**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Copper(II) oxide is a black powder that is a **base**, but it does not dissolve in water. Is it an **alkali**?",
+      "options": [
+        "Yes: every base is an alkali",
+        "No: an alkali is a base that dissolves in water",
+        "Yes: it makes hydroxide ions in any liquid",
+        "No: it is actually an acid"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "All alkalis are bases, but not all bases are alkalis. The alkali label needs one more thing: the base must dissolve in water.",
+        null,
+        "It can only make OH⁻(aq) ions if it dissolves in water, and copper(II) oxide does not.",
+        "It reacts with an acid to give a salt and water, which is exactly what a base does."
+      ],
+      "explain": "A base reacts with an acid to give a salt and water. An **alkali** is the special kind of base that is *soluble in water*, so it releases OH⁻(aq) ions. Copper(II) oxide is insoluble, so it is a base but **not** an alkali."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "This is the **Arrhenius model**, and it is the one CBSE and ICSE build on:\n- `HCl(aq) → H⁺(aq) + Cl⁻(aq)`\n- `NaOH(aq) → Na⁺(aq) + OH⁻(aq)`\n\nA bare proton (H⁺) is far too small and highly charged to exist alone in water. It immediately attaches to a water molecule to form the **hydronium ion (hydroxonium ion), H₃O⁺**:\n- `HCl(g) + H₂O(l) → H₃O⁺(aq) + Cl⁻(aq)`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "This explains a classic experiment. **Dry HCl gas has no effect on dry blue litmus paper**, but the moment you introduce a drop of water — or use *moist* litmus — the paper turns red. No water, no ionisation, no H⁺, no acidity. *Acidic character is a property of the aqueous solution, not of the molecule sitting in a dry gas jar.*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l1/litmus-in-acid.jpg",
+        "width": 960,
+        "height": 1280,
+        "alt": "A red strip and a blue strip of litmus paper standing in a glass dish of acid. The lower, wet part of the blue strip has turned red; the dry top part is still blue. The red strip stays red.",
+        "caption": "Red and blue litmus paper dipped in an acid. Only the wet part of the blue strip has turned red.",
+        "credit": {
+          "title": "File:Blue and Red litmus papers in acid solution.jpg",
+          "author": "Kanesskong",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_and_Red_litmus_papers_in_acid_solution.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the blue litmus turned red only where it was **wet**. Why did the dry top part stay blue?",
+      "options": [
+        "Litmus only works at the bottom of a strip",
+        "The dry part would turn red too if you waited an hour",
+        "The acid's smell cannot reach the top",
+        "Without water the acid cannot ionise, so there are no H⁺ ions there"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Every part of the paper carries the same dye. What differs is whether the paper is wet.",
+        "Waiting does not help: dry HCl gas left on dry litmus causes no change at all.",
+        "Litmus responds to H⁺ ions, not to a smell.",
+        null
+      ],
+      "explain": "Acidity needs water. No water, no ionisation, no H⁺, no colour change. That is why dry HCl gas does nothing to dry blue litmus, but turns *moist* litmus red at once."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "B-R-A",
+      "body": "**B**lue turns **R**ed in **A**cid. Red litmus turning blue means a base. And when you test a gas with litmus, always **wet the paper first**: no water, no H⁺, no colour change."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Cambridge IGCSE and IB MYP prefer the wider **Brønsted-Lowry model**:\n- an **acid is a proton (H⁺) donor**\n- a **base is a proton (H⁺) acceptor**\n\nThis handles cases water cannot, for example ammonia gas reacting with hydrogen chloride gas with no solvent present:\n- `NH₃(g) + HCl(g) → NH₄Cl(s)` — HCl donates the proton, NH₃ accepts it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When ammonia dissolves in water, NH₃ + H₂O → NH₄⁺ + OH⁻. In this reaction **water** is acting as a Brønsted-Lowry acid.",
+      "answer": true,
+      "why": "Water gives a proton (H⁺) to NH₃, turning it into NH₄⁺ and leaving OH⁻ behind. A proton donor is a Brønsted-Lowry acid.",
+      "explain": "In the Brønsted-Lowry model, *who gives the proton* decides the label. Here water is the donor (acid) and ammonia is the acceptor (base)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "Oxides follow the same logic:\n- **Basic oxides** are metal oxides such as `CuO`, `MgO`, `Na₂O`. They neutralise acids.\n- **Acidic oxides** are non-metal oxides such as `CO₂`, `SO₂`, `SO₃`. They dissolve in alkalis and, in water, form acids (`SO₂ + H₂O → H₂SO₃`).\n- **Amphoteric oxides** — chiefly `ZnO` and `Al₂O₃` — react with *both* acids and alkalis. This is a favourite one-mark question in every board."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort the oxides",
+      "instructions": "Tap each oxide into its group. Metal oxides are basic, non-metal oxides are acidic, and a special few are both.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "basic",
+            "label": "Basic oxide"
+          },
+          {
+            "id": "acidic",
+            "label": "Acidic oxide"
+          },
+          {
+            "id": "amph",
+            "label": "Amphoteric oxide"
+          }
+        ],
+        "items": [
+          {
+            "text": "CaO (calcium oxide)",
+            "group": "basic"
+          },
+          {
+            "text": "K₂O (potassium oxide)",
+            "group": "basic"
+          },
+          {
+            "text": "CuO (copper(II) oxide)",
+            "group": "basic"
+          },
+          {
+            "text": "SO₃ (sulfur trioxide)",
+            "group": "acidic"
+          },
+          {
+            "text": "CO₂ (carbon dioxide)",
+            "group": "acidic"
+          },
+          {
+            "text": "P₄O₁₀ (phosphorus oxide)",
+            "group": "acidic"
+          },
+          {
+            "text": "ZnO (zinc oxide)",
+            "group": "amph"
+          },
+          {
+            "text": "Al₂O₃ (aluminium oxide)",
+            "group": "amph"
+          }
+        ]
+      },
+      "explain": "Calcium, potassium and copper are metals, so their oxides are **basic**. Sulfur, carbon and phosphorus are non-metals, so their oxides are **acidic**. Zinc oxide and aluminium oxide react with both acids and alkalis: **amphoteric**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Learn these as *patterns*, then substitute. All equations are balanced, with state symbols.\n\n**1. Acid + reactive metal → salt + hydrogen**\n- `Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)`\n- `Mg(s) + H₂SO₄(aq) → MgSO₄(aq) + H₂(g)`"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l1/zinc-in-acid.jpg",
+        "width": 500,
+        "height": 444,
+        "alt": "A hand holding a test tube with pieces of grey zinc in a clear liquid. Small gas bubbles cling to the zinc and rise through the liquid.",
+        "caption": "Zinc in dilute hydrochloric acid. The bubbles are hydrogen gas.",
+        "credit": {
+          "title": "File:Zn reaction with HCl.JPG",
+          "author": "Chemicalinterest",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zn_reaction_with_HCl.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: zinc fizzes in dilute **hydrochloric** acid. Which salt is left dissolved in the tube?",
+      "options": [
+        "Zinc sulfate, ZnSO₄",
+        "Zinc chloride, ZnCl₂",
+        "Zinc oxide, ZnO",
+        "Zinc hydroxide, Zn(OH)₂"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Sulfates come from sulfuric acid. This acid is hydrochloric, so the salt is a chloride.",
+        null,
+        "An oxide is not a salt made by an acid. Acid + metal gives a salt + hydrogen.",
+        "Hydroxides are bases. The acid's anion, Cl⁻, ends up in the salt."
+      ],
+      "explain": "Acid + metal → salt + hydrogen: Zn + 2HCl → **ZnCl₂** + H₂. The salt takes its name from the acid: hydrochloric acid makes chlorides."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Worked example.* 0.05 mol of zinc is added to excess dilute hydrochloric acid. What volume of hydrogen is collected at STP?\n- Mole ratio Zn : H₂ = 1 : 1, so n(H₂) = 0.05 mol"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We know n(H₂) = 0.05 mol, and 1 mol of gas fills 22.4 dm³ at STP. What's the next step?",
+      "options": [
+        "Divide: 0.05 ÷ 22.4",
+        "Multiply: V = 0.05 × 22.4",
+        "Double it first, because H₂ has two atoms"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Dividing gives a tiny number with no meaning here. Each mole fills 22.4 dm³, so more moles means more volume: multiply.",
+        null,
+        "The 22.4 dm³ is per mole of H₂ *molecules*, so there is nothing to double."
+      ],
+      "reveal": "- V = n × 22.4 dm³/mol = 0.05 × 22.4 = **1.12 dm³**",
+      "explain": "Volume = moles × molar volume: 0.05 × 22.4 = **1.12 dm³** of hydrogen."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "0.2 mol of magnesium reacts with excess dilute sulfuric acid. What volume of hydrogen forms at STP? ___ dm³",
+      "accepted": [
+        "4.48"
+      ],
+      "tolerance": 0.01,
+      "explain": "Mg + H₂SO₄ → MgSO₄ + H₂, so Mg : H₂ = 1 : 1 and n(H₂) = 0.2 mol. V = 0.2 × 22.4 = **4.48 dm³**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Note the exceptions: copper, silver and gold lie below hydrogen in the reactivity series and give **no** hydrogen with dilute acids. Nitric acid is an oxidising acid and normally gives oxides of nitrogen instead of H₂ (very dilute HNO₃ with Mg or Mn is the only school-level exception)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**2. Acid + metal carbonate or hydrogencarbonate → salt + water + carbon dioxide**\n- `Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)`\n- `NaHCO₃(s) + HCl(aq) → NaCl(aq) + H₂O(l) + CO₂(g)`\n- `CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)`"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Carbonate means CO₂",
+      "body": "See *carbonate* or *hydrogencarbonate* among the reactants? Then the products are **salt + water + carbon dioxide**, every time. The fizz you see is the CO₂."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A piece of chalk, CaCO₃, is dropped into dilute nitric acid. What are the products?",
+      "options": [
+        "Calcium nitrate + hydrogen",
+        "Calcium oxide + carbon dioxide",
+        "Calcium nitrate + water only",
+        "Calcium nitrate + water + carbon dioxide"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Hydrogen comes from acid + metal. Chalk is a carbonate, so the gas is CO₂.",
+        "Calcium oxide forms when chalk is *heated*, not when it meets an acid.",
+        "That leaves out the gas: carbonates always fizz with acids.",
+        null
+      ],
+      "explain": "Acid + carbonate → salt + water + carbon dioxide: CaCO₃ + 2HNO₃ → **Ca(NO₃)₂ + H₂O + CO₂**. Nitric acid makes a nitrate."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**3. Acid + metal oxide (base) → salt + water**\n- `CuO(s) + 2HCl(aq) → CuCl₂(aq) + H₂O(l)` — the black powder dissolves to a blue-green solution.\n\n**4. Alkali + non-metal oxide → salt + water**\n- `2NaOH(aq) + CO₂(g) → Na₂CO₃(aq) + H₂O(l)`\n- `Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)` — this is the limewater test."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 5,
+      "body": "**The amphoteric special case.** Zinc metal reacts with hot concentrated alkali:\n- `Zn(s) + 2NaOH(aq) → Na₂ZnO₂(aq) + H₂(g)` (sodium zincate)\n- `2Al(s) + 2NaOH(aq) + 2H₂O(l) → 2NaAlO₂(aq) + 3H₂(g)` (sodium aluminate)"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "CPrZmOoxAT4",
+        "duration": 451,
+        "title": "Reaction of acids and bases with metals | Acids, bases, and salts | Chemistry | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "CPrZmOoxAT4",
+          "title": "Reaction of acids and bases with metals | Acids, bases, and salts | Chemistry | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how metals react with acids, and how zinc can also react with a base such as sodium hydroxide."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, zinc reacts with sodium hydroxide as well as with acids. Which gas is given off when zinc reacts with sodium hydroxide?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Chlorine"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Oxygen would relight a glowing splint. Look at the equation: Zn + 2NaOH → Na₂ZnO₂ + ?",
+        "There is no carbon anywhere in zinc or sodium hydroxide.",
+        null,
+        "There is no chlorine in either reactant."
+      ],
+      "explain": "Zn + 2NaOH → Na₂ZnO₂ + **H₂**. Zinc is amphoteric, so it reacts with hot concentrated alkali too, making sodium zincate and hydrogen."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A red ant sting hurts because the insect injects **methanoic acid (formic acid, HCOOH)**. Rubbing on baking soda paste — sodium hydrogencarbonate, a mild base — neutralises it. A nettle sting is treated in the same way with a dock leaf, which is mildly basic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kabir is stung by a red ant on a school trip. Which of these would be best to rub on the sting?",
+      "options": [
+        "Lemon juice",
+        "Vinegar",
+        "A paste of baking soda and water",
+        "Nothing works on ant stings"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Lemon juice is acidic. Adding more acid to an acid sting makes nothing better.",
+        "Vinegar is an acid too. The sting needs a mild base.",
+        null,
+        "The sting is methanoic acid, so a mild base can neutralise it."
+      ],
+      "explain": "The ant injects **methanoic acid**. Baking soda (sodium hydrogencarbonate) is a mild base, so it neutralises the acid and eases the pain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Your stomach secretes **hydrochloric acid** at a concentration near 0.03-0.1 mol/dm³ to activate pepsin and kill microbes. Excess acid causes indigestion, and an **antacid** such as milk of magnesia, `Mg(OH)₂`, works by pattern 3 above:\n- `Mg(OH)₂(s) + 2HCl(aq) → MgCl₂(aq) + 2H₂O(l)`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "When a cake batter containing baking soda meets the acidic curd or lemon juice, pattern 2 releases CO₂ gas, which expands on baking and makes the cake rise. The same chemistry is why a bottle of vinegar poured on marble floor tiles (calcium carbonate) leaves them etched and dull — an argument used in every court case about acid rain damage to the Taj Mahal, where `SO₂` and `NO₂` from industry dissolve in rain and attack the marble."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Squeezing lime juice on a marble table top and leaving it could slowly make the marble dull.",
+      "answer": true,
+      "why": "Marble is calcium carbonate. Lime juice is acidic, and acid + carbonate → salt + water + carbon dioxide, which eats into the surface.",
+      "explain": "This is pattern 2 again, the same chemistry that lets acid rain attack the marble of the Taj Mahal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Test for hydrogen.** Bring a **burning splint** to the mouth of the tube. The gas burns with a **squeaky pop** sound. (Not a glowing splint — that is oxygen, which *relights* it.)\n\n**Test for carbon dioxide.** Pass the gas through **limewater**, `Ca(OH)₂(aq)`. It turns **milky/cloudy** because insoluble calcium carbonate forms:\n- `Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera adds marble chips to dilute hydrochloric acid. How can she prove the gas is carbon dioxide?",
+      "options": [
+        "Bubble it through limewater: it turns milky",
+        "Hold a burning splint at the tube: it pops",
+        "Hold a glowing splint in it: it relights",
+        "Hold damp blue litmus in it: it turns red"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The squeaky pop is the test for hydrogen.",
+        "A glowing splint relighting is the test for oxygen.",
+        "Several gases turn damp litmus red, so that does not prove it is CO₂."
+      ],
+      "explain": "The test for CO₂ is **limewater turning milky**, because insoluble calcium carbonate forms: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "If you keep bubbling CO₂ in **excess**, the milkiness *disappears* because the insoluble carbonate is converted to soluble calcium hydrogencarbonate:\n- `CaCO₃(s) + H₂O(l) + CO₂(g) → Ca(HCO₃)₂(aq)`\n\nThis reversible pair is exactly what forms stalactites and stalagmites in limestone caves, and what makes water 'temporarily hard'."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Carbon dioxide is bubbled through limewater for a long time. Put what you see in order.",
+      "items": [
+        "Clear limewater",
+        "It turns milky as calcium carbonate forms",
+        "The milkiness disappears as soluble calcium hydrogencarbonate forms"
+      ],
+      "explain": "First CaCO₃ forms (milky). With CO₂ in excess, CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂, which dissolves, so the liquid clears again."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Three traps examiners set:**\n- Writing `H₂SO₄ + Zn → ZnSO₄ + H` — hydrogen is **diatomic**, `H₂`.\n- Forgetting that sulfuric acid gives **sulfates** (`MgSO₄`), nitric acid gives **nitrates**, and hydrochloric acid gives **chlorides**. The salt is named from the acid's anion and the base's cation.\n- Saying 'all bases are alkalis'. Only the **soluble** ones are: NaOH, KOH, Ca(OH)₂ (slightly), and NH₄OH/aqueous ammonia. CuO and Fe₂O₃ are bases but *not* alkalis."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Name it from both parents",
+      "body": "Metal (from the base) first, the acid's *surname* second: hydrochloric → **chloride**, sulfuric → **sulfate**, nitric → **nitrate**. And hydrogen gas is always **H₂**, never H."
+    }
+  ]
+}

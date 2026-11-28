@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "*Close reading* is the disciplined attention to the words on the page — the assumption that in a good poem nothing is accidental, and that meaning is built from choices of sound, image, syntax and rhythm. The method descends from I. A. Richards' *Practical Criticism* (1929), in which Cambridge students analysed poems stripped of author and date."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poet writes that the evening sky was *crimson*, not simply *red*. How does a close reader treat that choice?",
+      "options": [
+        "As a mistake the poet forgot to fix",
+        "As a deliberate choice worth asking about",
+        "As unimportant, because only the poem's story matters",
+        "As proof that the poet likes long words"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Close reading starts from the opposite assumption: in a good poem nothing is accidental.",
+        null,
+        "Close reading says meaning is *built* from choices of sound, image and word. The story is only part of it.",
+        "That guesses at the poet's taste. Close reading asks what the word does in the poem, not what the poet likes."
+      ],
+      "explain": "Close reading assumes that in a good poem **nothing is accidental**. *Crimson* carries a different feel from *red*, so a close reader asks what that choice adds."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "That is exactly the challenge of the **unseen**: CBSE and ISC comprehension-of-poetry questions, IB DP Paper 1 (the *guided literary analysis*), and Cambridge A-Level unseen passages all hand you a text with no context and ask you to make meaning from it alone."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "In an unseen poetry question, you are usually given the poet's life story so that you can use it to explain the poem.",
+      "answer": false,
+      "why": "An unseen hands you the text with no context at all, just as Richards' students read poems stripped of author and date.",
+      "explain": "The whole challenge of the **unseen** is to make meaning from the words on the page alone. Everything you say must come from the poem itself."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Begin with three separations that beginners routinely blur:\n\n- **Poet vs. speaker.** The 'I' of a poem is the *speaker* or *persona*, a voice the poet constructs — not necessarily the poet. When Robert Browning writes a murderer's confession, Browning is not confessing. Always write 'the speaker', not 'the poet feels', unless you have reason to collapse them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem by a 60-year-old woman begins: *I am nine, and the monsoon has flooded my school.* How should your essay refer to the 'I'?",
+      "options": [
+        "The poet, because she wrote it",
+        "The reader",
+        "The speaker",
+        "The poet when she was nine"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The poet is 60, but the voice is nine. The 'I' is a voice she has constructed, so call it the speaker.",
+        "The reader is you, listening. The 'I' is the one talking inside the poem.",
+        null,
+        "Nothing in the poem tells you this is her own memory. It may be invented, so stick with 'the speaker'."
+      ],
+      "explain": "The 'I' is the **speaker** (or persona), a voice the poet builds. Here the speaker is a nine-year-old, while the poet is 60, which is exactly why the two must be kept apart."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Subject vs. theme.** The *subject* is what the poem is literally about (a rose, a train journey, autumn). The *theme* is the idea it explores through that subject (mortality, the loss of faith, the cost of love). A poem about a wheelbarrow may have change and dependence as its theme."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Subject or theme?",
+      "instructions": "Sort each phrase. Is it what a poem is literally about, or the bigger idea it explores?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "subject",
+            "label": "Subject: what it is literally about"
+          },
+          {
+            "id": "theme",
+            "label": "Theme: the idea it explores"
+          }
+        ],
+        "items": [
+          {
+            "text": "a mango tree in a courtyard",
+            "group": "subject"
+          },
+          {
+            "text": "a train journey from Delhi to Kolkata",
+            "group": "subject"
+          },
+          {
+            "text": "a grandmother's old silk sari",
+            "group": "subject"
+          },
+          {
+            "text": "a kite caught on a wire",
+            "group": "subject"
+          },
+          {
+            "text": "the passing of time",
+            "group": "theme"
+          },
+          {
+            "text": "the loss of childhood innocence",
+            "group": "theme"
+          },
+          {
+            "text": "belonging and exile",
+            "group": "theme"
+          },
+          {
+            "text": "the cost of love",
+            "group": "theme"
+          }
+        ]
+      },
+      "explain": "Subjects are concrete things you could point at: a tree, a train, a sari, a kite. Themes are ideas: time, innocence, belonging, love. A poem about a grandmother's sari might explore the passing of time as its theme."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Denotation vs. connotation.** *Denotation* is a word's dictionary meaning; *connotation* is the cloud of associations it carries. 'Worm' denotes an invertebrate but connotes decay, the grave, corruption, the serpent of Eden."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The word *snake* denotes a legless reptile. Which of these is one of its **connotations**?",
+      "options": [
+        "A reptile with no legs",
+        "An animal with scales",
+        "A member of the group Serpentes",
+        "Treachery and hidden danger"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is the dictionary meaning: the denotation, not the associations.",
+        "Still a plain fact about the animal, so it belongs to the denotation.",
+        "That is the scientific name: a definition, not an association.",
+        null
+      ],
+      "explain": "A connotation is the **cloud of associations** a word carries. Calling someone 'a snake' doesn't mean they are a reptile: it borrows the snake's associations of treachery and danger."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "D for dictionary, C for cloud",
+      "body": "**D**enotation = **D**ictionary: what the word plainly means. **C**onnotation = **C**loud: the feelings and associations that float around it. 'Mother' and 'female parent' share a denotation; only one carries a warm cloud."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "A reliable first-pass routine: read the poem twice, *paraphrase* it (restate the literal sense in your own words) to be sure you understand it, then ask 'What is the speaker's situation, and what has changed by the end?'"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "You turn over an unseen poem in an exam. Put the first-pass routine in order.",
+      "items": [
+        "Read the poem once",
+        "Read it a second time",
+        "Paraphrase the literal sense in your own words",
+        "Ask what the speaker's situation is and what has changed by the end"
+      ],
+      "explain": "Read twice, **paraphrase** to be sure of the literal sense, and only then ask about the speaker's situation and what has changed. Interpretation is built on top of understanding, never instead of it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The whole poem: *'O Rose thou art sick. / The invisible worm / That flies in the night / In the howling storm / Has found out thy bed / Of crimson joy: / And his dark secret love / Does thy life destroy.'*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-poetry-close-reading-and-unseen-analysis-l1/the-sick-rose-plate.jpg",
+        "width": 500,
+        "height": 755,
+        "alt": "A hand-coloured page by William Blake: the title The SICK ROSE and eight short lines of the poem, framed by thorny rose stems. A caterpillar eats a leaf at the top, and at the bottom a drooping pink rose has a small figure inside it.",
+        "caption": "Blake printed and hand-coloured 'The Sick Rose' himself, framing the poem with thorny stems and a drooping flower.",
+        "credit": {
+          "title": "File:William Blake - Songs of Innocence and of Experience, Plate 48, \"The Sick Rose\" (Bentley 39) - Google Art Project.jpg",
+          "author": "William Blake",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Songs_of_Innocence_and_of_Experience%2C_Plate_48%2C_%22The_Sick_Rose%22_(Bentley_39)_-_Google_Art_Project.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of Blake's page. The poem opens *'O Rose thou art sick.'* Who is the speaker talking to?",
+      "options": [
+        "The worm",
+        "The rose",
+        "The reader",
+        "Blake himself"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The worm is talked *about* ('his dark secret love'), not talked *to*.",
+        null,
+        "The poem never says 'you, reader'. The 'thou' is named in the first two words.",
+        "Keep poet and speaker apart. The 'thou' is named in the first line: 'O Rose'."
+      ],
+      "explain": "'O Rose… thou art sick': the speaker speaks directly **to the rose**, a non-human thing that cannot answer."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have read 'The Sick Rose' twice. What's the next step?",
+      "options": [
+        "List every device in the poem",
+        "Look up the year Blake wrote it",
+        "Work out the situation: who is speaking, and to whom"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A list of devices is feature-spotting. First understand who is speaking and why.",
+        "An unseen gives you no context to look up. Work from the page.",
+        null
+      ],
+      "explain": "Start with the **situation and speaker**. Spotting that the speaker addresses the rose leads straight to a named device, apostrophe, and to its effect: urgency.",
+      "reveal": "**Step 1 — situation and speaker.** The speaker directly *addresses* the rose ('O Rose'). Addressing an absent or non-human thing is **apostrophe**; it gives the poem urgency, as though we overhear a warning delivered too late."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The speaker addresses the rose directly: apostrophe. What's the next step?",
+      "options": [
+        "Paraphrase what literally happens",
+        "Decide the theme straight away",
+        "Count the syllables in each line"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Jumping to a theme before you know the literal story is how misreadings start. Paraphrase first.",
+        "Rhythm can matter later, but first make sure you understand the literal sense."
+      ],
+      "explain": "**Paraphrase** before you interpret: a rose is dying because a worm got into it during a storm. Only once the literal sense is clear does interpretation begin.",
+      "reveal": "**Step 2 — paraphrase.** Literally: a rose is dying because an unseen worm has burrowed into it during a storm. Simple. Now the interpretation begins."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Step 3 — connotation.** Notice how loaded the *denotations* become:\n- 'worm' — decay, the grave, the Edenic serpent, and (in Blake's period) 'worm' could mean a serpent or even a phallic threat.\n- 'crimson joy' — 'crimson' fuses the red of the rose, of blood, and of sexual passion; 'joy' makes the bed a place of pleasure.\n- 'dark secret love' — love that must hide is love corrupted; secrecy, not the worm alone, seems to do the killing."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Suppose Blake had written *'Of happy joy'* instead of *'Of crimson joy'*. What would be lost?",
+      "options": [
+        "The rhyme with 'destroy'",
+        "The apostrophe to the rose",
+        "Nothing: 'happy' means much the same",
+        "The link between the rose's red, blood and passion"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The rhyme word is 'joy', and that would still be there. The loss is in the word that changed.",
+        "The apostrophe is 'O Rose' in line 1, and that would be untouched.",
+        "The denotation might be close, but the connotations are not. That gap is the point of the lesson.",
+        null
+      ],
+      "explain": "'Crimson' fuses the red of the rose, of **blood** and of **passion**. 'Happy' keeps the pleasure but loses the danger and the body, which is the whole menace of the poem."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have paraphrased and unpacked the connotations. What's the next step?",
+      "options": [
+        "Retell the story of the rose in more detail",
+        "Write one working sentence that links the choices to an effect and a meaning",
+        "Stop here: naming the devices is enough"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "More retelling is still paraphrase. Now turn your notes into an argument.",
+        null,
+        "Naming devices without effects is exactly what examiners penalise."
+      ],
+      "explain": "A **provisional thesis** pulls everything together: the hidden worm becomes a symbol for how secrecy and possessive desire corrupt love. Each device is tied to an effect, and that link is the whole game.",
+      "reveal": "**Step 4 — provisional thesis.** A defensible working reading: *the poem uses the destruction of a rose by a hidden worm as a symbol for how concealment and possessive desire corrupt love from within.* Notice we did not merely *spot* the apostrophe or the imagery — we tied each choice to an effect. That link is the whole game."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Some Poems Carry Truths",
+      "body": "The four annotation steps in order: **S**ituation, **P**araphrase, **C**onnotation, **T**hesis. Remember them as *Some Poems Carry Truths*, and use them on any unseen poem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Weak answers *list* devices ('There is a metaphor. There is alliteration.'). Examiners across every board penalise this 'feature-spotting'. Every time you name a technique, immediately apply the **'so what?' test**: *what effect does it create, and how does that serve the poem's meaning?*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A poem describes rain on a Mumbai roof as 'drumming drops'. Which sentence passes the **'so what?' test**?",
+      "options": [
+        "There is alliteration in 'drumming drops'.",
+        "The poet uses lots of devices, such as alliteration and metaphor.",
+        "The alliteration of 'drumming drops' enacts the rain's relentless beat, which develops the poem's concern with the city's endurance.",
+        "The poem is about rain falling on a roof in Mumbai."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That names the device but stops. So what? Say what effect it creates.",
+        "A list of devices with no effect: the classic feature-spotting answer.",
+        null,
+        "That is a summary of the subject. It names no device and no effect."
+      ],
+      "explain": "The strong sentence names the device, quotes it, gives its **effect** (the relentless beat) and links it to the **meaning** of the poem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Use a sentence frame until it becomes instinct: *'The [device] of \"[quotation]\" suggests / enacts / intensifies [effect], which develops the poem's concern with [theme].'* The verb matters — prefer analytical verbs ('suggests', 'enacts', 'undercuts', 'juxtaposes') over flat ones ('shows', 'says')."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which verb makes this sentence most analytical? *'The image of the empty swing ___ the child's absence.'*",
+      "options": [
+        "shows",
+        "says",
+        "is about",
+        "suggests"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "'Shows' is one of the flat verbs the lesson warns against.",
+        "'Says' treats the image as a plain statement, not an effect.",
+        "'Is about' describes the subject without analysing anything.",
+        null
+      ],
+      "explain": "**Suggests** is an analytical verb: it treats the image as doing work on the reader, rather than flatly stating a fact. 'Enacts' or 'evokes' would also work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Hedge your claims with 'perhaps', 'seems to', 'invites us to read' — interpretive tentativeness is a mark of sophistication, not weakness, and it is explicitly rewarded in IB and A-Level rubrics."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Writing 'perhaps' or 'seems to' in an exam essay makes your analysis look weak, so it's better to avoid them.",
+      "answer": false,
+      "why": "Tentative language is a mark of sophistication, not weakness: it shows you are weighing a reading rather than announcing the only possible one.",
+      "explain": "Hedged claims like 'perhaps' and 'invites us to read' show you know a poem can mean more than one thing. That is rewarded, not penalised."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Never stop at the name",
+      "body": "Each time you write a device's name, your pen isn't allowed to stop until you have written **which** or **so that**. 'The metaphor of the cage, *which* suggests…' forces the effect onto the page."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "eREopphW5Bw",
+        "duration": 252,
+        "title": "Mining literature for deeper meanings - Amy E. Harter",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "eREopphW5Bw",
+          "title": "Mining literature for deeper meanings - Amy E. Harter",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how a careful reader notices small details in a text, asks why the writer chose them, and builds a reading from that evidence."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video and this lesson agree on one habit of strong readers. Which one?",
+      "options": [
+        "Asking why the writer made a choice and what effect it has",
+        "Reading only a summary before writing",
+        "Deciding the meaning first, then finding quotations",
+        "Counting how many devices a text uses"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A summary throws away the small choices that close reading depends on.",
+        "Meaning is built from the evidence, not the other way round.",
+        "Counting devices is feature-spotting. The number doesn't matter; the effect does."
+      ],
+      "explain": "Both say the same thing: notice a choice, then ask **so what?** What effect does it create, and how does it serve the meaning?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The machinery of connotation runs the world outside the exam hall. Advertisers choose 'artisan' over 'handmade' and 'pre-owned' over 'used' because the denotation is identical but the connotation sells. A politician who calls a policy 'common-sense reform' versus 'radical overhaul' is scanning your associations, not the facts."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An advert for a small flat in Pune calls it *cosy*, never *cramped*. What is the advertiser relying on?",
+      "options": [
+        "Two words with different denotations",
+        "Apostrophe",
+        "The same denotation but a warmer connotation",
+        "A paraphrase of the flat"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Both words describe a small space, so the dictionary meanings are close. What differs is the feeling.",
+        "Apostrophe is speaking to something absent or non-human. Nobody is being addressed here.",
+        null,
+        "A paraphrase restates meaning in other words. The advertiser is choosing a word for its feeling."
+      ],
+      "explain": "*Cosy* and *cramped* both mean small, but *cosy* connotes warmth and comfort. Like 'pre-owned' for 'used', the denotation is the same and the **connotation sells**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Song lyrics compress a whole relationship into one loaded image; a passive-aggressive text message means the opposite of what it denotes. Close reading is simply the trained, conscious version of a decoding you perform unconsciously all day — which is why it transfers to law, journalism, diplomacy, and design long after the last exam."
+    }
+  ]
+}

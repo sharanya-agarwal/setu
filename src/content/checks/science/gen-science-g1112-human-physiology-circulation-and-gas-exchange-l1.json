@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The heart is a **double pump**: the right side serves the lungs (pulmonary circuit) and the left side serves the rest of the body (systemic circuit). Each side has a thin-walled **atrium** that receives blood and a thick-walled **ventricle** that pumps it out."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A red blood cell has just picked up oxygen in the lungs. Which side of the heart does it go into next, and which circuit will that side send it round?",
+      "options": [
+        "Right side, then the pulmonary circuit",
+        "Left side, then the systemic circuit",
+        "Left side, then the pulmonary circuit",
+        "Right side, then the systemic circuit"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The right side serves the lungs: it sends blood that has *lost* its oxygen to the lungs. This cell has just been to the lungs.",
+        null,
+        "The left side does receive it, but the pulmonary circuit only goes to the lungs, where the cell has just been.",
+        "The right side never sends blood to the body; it only pumps to the lungs."
+      ],
+      "explain": "Blood coming back from the lungs enters the **left** side, which serves the rest of the body: the **systemic circuit**. The right side handles the lungs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Key structures, following the blood:\n- **Right atrium** receives deoxygenated blood from the *vena cava* (superior and inferior).\n- **Right ventricle** pumps blood through the *pulmonary artery* to the lungs.\n- **Left atrium** receives oxygenated blood from the *pulmonary veins*.\n- **Left ventricle** pumps blood into the *aorta*. Its wall is the thickest because it generates the high pressure needed to drive blood around the whole body against greater resistance."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l1/heart-diagram.png",
+        "width": 500,
+        "height": 492,
+        "alt": "A labelled cut-away diagram of the human heart. Blue chambers and vessels on the left of the picture (the heart's right side) carry deoxygenated blood; red ones on the right carry oxygenated blood. White arrows show blood flowing from the venae cavae into the right atrium and ventricle, out through the pulmonary artery, back through the pulmonary veins to the left atrium and ventricle, and out through the aorta.",
+        "caption": "A cut-away heart, drawn as if you are facing the person: the heart's right side appears on the left of the picture. Follow the white arrows to trace the blood.",
+        "credit": {
+          "title": "File:Diagram of the human heart (cropped).svg",
+          "author": "Wapcaplet",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart_(cropped).svg"
+        }
+      }
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture and follow the arrows. Put the blood's path in order, starting where it enters from the body.",
+      "items": [
+        "Vena cava",
+        "Right atrium",
+        "Right ventricle",
+        "Pulmonary artery",
+        "Lungs",
+        "Pulmonary veins",
+        "Left atrium",
+        "Left ventricle",
+        "Aorta"
+      ],
+      "explain": "Body → **vena cava → right atrium → right ventricle → pulmonary artery** → lungs → **pulmonary veins → left atrium → left ventricle → aorta** → body. Each side of the heart has an atrium that receives and a ventricle that pumps out."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Arteries go Away",
+      "body": "**A**rteries carry blood **a**way from a ventricle; **v**eins bring blood back into an atrium. That is why the *pulmonary artery* carries deoxygenated blood and the *pulmonary veins* carry oxygenated blood: the name tells you the direction, not the oxygen."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The right ventricle has the thickest wall in the heart, because the lungs need blood pumped at the highest pressure.",
+      "answer": false,
+      "why": "The **left** ventricle has the thickest wall. It drives blood around the whole body against greater resistance, which needs a much higher pressure than the short trip to the lungs.",
+      "explain": "Wall thickness matches the job: thin atria (they only push blood next door), a thicker right ventricle (lungs), and the thickest left ventricle (whole body)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Valves ensure one-way flow:\n- **Atrioventricular (AV) valves** lie between atria and ventricles — the *tricuspid* on the right and the *bicuspid (mitral)* on the left. They are anchored by **tendinous cords (chordae tendineae)** attached to **papillary muscles**, which stop the valves turning inside-out (everting) under high ventricular pressure.\n- **Semilunar valves** (the *aortic* and *pulmonary* valves) sit at the exits of the ventricles and prevent backflow from the arteries during diastole."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a patient, some tendinous cords attached to the bicuspid (mitral) valve have torn. What is most likely to happen when the left ventricle contracts?",
+      "options": [
+        "The aortic valve stays shut, so no blood reaches the aorta",
+        "The septum lets blood leak into the right ventricle",
+        "The mitral valve flaps turn inside-out and blood leaks back into the left atrium",
+        "The coronary arteries become blocked"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The tendinous cords hold the AV valves, not the semilunar (aortic) valve.",
+        "The septum is a wall of muscle; the cords don't hold it.",
+        null,
+        "Coronary arteries supply the heart muscle; torn cords don't block them."
+      ],
+      "explain": "The cords, anchored to papillary muscles, stop the AV valves **everting** under high ventricular pressure. Without them the mitral valve can flip back, and blood leaks **back into the left atrium** instead of all going into the aorta."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The muscular **septum** separates the two sides so oxygenated and deoxygenated blood do not mix. The heart muscle itself is supplied with oxygen by the **coronary arteries**; their blockage causes a heart attack (myocardial infarction)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which blood is where?",
+      "instructions": "Thanks to the septum, the two sides never mix. Tap each part into the side that carries oxygenated or deoxygenated blood.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "deox",
+            "label": "Deoxygenated blood"
+          },
+          {
+            "id": "ox",
+            "label": "Oxygenated blood"
+          }
+        ],
+        "items": [
+          {
+            "text": "Vena cava",
+            "group": "deox"
+          },
+          {
+            "text": "Right atrium",
+            "group": "deox"
+          },
+          {
+            "text": "Right ventricle",
+            "group": "deox"
+          },
+          {
+            "text": "Pulmonary artery",
+            "group": "deox"
+          },
+          {
+            "text": "Pulmonary veins",
+            "group": "ox"
+          },
+          {
+            "text": "Left atrium",
+            "group": "ox"
+          },
+          {
+            "text": "Left ventricle",
+            "group": "ox"
+          },
+          {
+            "text": "Aorta",
+            "group": "ox"
+          }
+        ]
+      },
+      "explain": "The right side (vena cava, right atrium, right ventricle, pulmonary artery) carries **deoxygenated** blood to the lungs. The left side (pulmonary veins, left atrium, left ventricle, aorta) carries **oxygenated** blood to the body. The pulmonary artery and veins are the classic traps."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "In a heart transplant, the nerves to the donor heart are cut and are not reconnected. Yet the new heart beats on its own. Why?",
+      "options": [
+        "Heart muscle starts each beat itself, without a nerve impulse",
+        "The nerves grow back within a few minutes",
+        "Every transplanted heart is fitted with a battery pacemaker"
+      ],
+      "answer": 0,
+      "reveal": "Cardiac muscle is **myogenic**: its own built-in pacemaker starts every beat. Nerves only speed it up or slow it down.",
+      "explain": "That is why a transplanted heart beats even though its nerve supply has been cut. The next card shows where the beat starts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Cardiac muscle is **myogenic**: it contracts and relaxes on its own without needing a nerve impulse to start each beat. The rhythm is set by a natural pacemaker.\n\nThe sequence of electrical excitation:\n- The **sinoatrial node (SAN)** in the wall of the right atrium fires spontaneously and sends a wave of depolarisation across both atria, causing **atrial systole**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- The wave reaches the **atrioventricular node (AVN)**, which imposes a short **delay**. This delay lets the atria finish emptying into the ventricles before the ventricles contract.\n- The impulse then travels down the **bundle of His** in the septum and out along the **Purkinje fibres** in the ventricle walls, so the ventricles contract from the **apex upwards** — squeezing blood up towards the arteries."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Imagine the AVN passed the impulse on instantly, with no delay. What would go wrong?",
+      "options": [
+        "The ventricles would contract before the atria had finished emptying into them",
+        "The SAN would stop firing",
+        "Blood would flow from the aorta back into the ventricles",
+        "The atria would contract from the apex upwards"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The SAN fires on its own; the AVN doesn't control it.",
+        "Backflow from the aorta is stopped by the semilunar valves, not by the AVN delay.",
+        "The atria have no apex; it is the ventricles that contract from the apex upwards."
+      ],
+      "explain": "The AVN's short **delay** gives the atria time to finish emptying into the ventricles. Without it the ventricles would squeeze while still part-empty and pump less blood each beat."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l1/conduction-system.png",
+        "width": 554,
+        "height": 600,
+        "alt": "A drawing of a heart cut open, with the conduction system in yellow: the SA node in the wall of the upper right chamber, the AV node lower down near the centre, the His bundle running down the septum, and the left and right bundle branches running down to the bottom of the heart and up the outer walls.",
+        "caption": "The heart's wiring: the SA node starts the beat, the AV node delays it, then the His bundle and its branches carry it down to the apex.",
+        "credit": {
+          "title": "File:Conduction system en (CardioNetworks ECGpedia).png",
+          "author": "Rob Kreuger, medical illustrator, AMC, The Netherlands",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conduction_system_en_(CardioNetworks_ECGpedia).png"
+        }
+      }
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture. Put the stops of the electrical signal in order, from where it starts to where it makes the ventricles contract.",
+      "items": [
+        "Sinoatrial node (SAN)",
+        "Atrioventricular node (AVN)",
+        "Bundle of His in the septum",
+        "Purkinje fibres in the ventricle walls"
+      ],
+      "explain": "**SAN → AVN → bundle of His → Purkinje fibres.** The picture labels the branches of the His bundle; they end in the Purkinje fibres that spread through the ventricle walls."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Like a toothpaste tube",
+      "body": "You squeeze toothpaste from the bottom so it comes out of the top. The Purkinje fibres make the ventricles contract from the **apex upwards** for the same reason: the arteries leave from the *top* of the ventricles."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "FLBMwcvOaEo",
+        "duration": 574,
+        "title": "The Heart, Part 2 - Heart Throbs: Crash Course Anatomy & Physiology #26",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "FLBMwcvOaEo",
+          "title": "The Heart, Part 2 - Heart Throbs: Crash Course Anatomy & Physiology #26",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how pacemaker cells make their own electrical signal, the path that signal takes through the heart, and what a defibrillator does."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, the beat starts in special pacemaker cells. Where is the group of these cells that sets the heart's rhythm?",
+      "options": [
+        "In the septum, as the bundle of His",
+        "In the brain's medulla oblongata",
+        "At the apex of the left ventricle",
+        "In the wall of the right atrium, as the SAN"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The bundle of His only carries the signal on; it doesn't set the rhythm.",
+        "The medulla changes the rate, but it does not start each beat: the heart is myogenic.",
+        "The apex is where ventricular contraction *starts*, but the signal gets there last.",
+        null
+      ],
+      "explain": "The **sinoatrial node** in the wall of the right atrium is the natural pacemaker: it fires on its own and sets the rhythm."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The rate is *modulated* (not initiated) by the autonomic nervous system from the **medulla oblongata**: sympathetic nerves (and adrenaline) speed the SAN up, the vagus (parasympathetic) nerve slows it down. *Board note:* CBSE and A-Level expect the full SAN → AVN → bundle of His → Purkinje pathway; IB DP focuses on the SAN as pacemaker plus nervous and hormonal control."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Last over of a tense India–Australia match: a fan's heart rate jumps from 70 to 110 beats per minute. What made the SAN fire faster?",
+      "options": [
+        "Impulses in the vagus nerve",
+        "Sympathetic nerves and adrenaline",
+        "The AVN starting extra beats of its own",
+        "The Purkinje fibres speeding up"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The vagus (parasympathetic) nerve *slows* the SAN down.",
+        null,
+        "The AVN delays and passes on the SAN's signal; the rate is set at the SAN.",
+        "The Purkinje fibres conduct the signal; they don't set the rate."
+      ],
+      "explain": "Excitement triggers **sympathetic nerves and adrenaline**, which speed up the SAN. The nervous system *modulates* the rate; it never starts each beat."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**The cardiac cycle** at a resting rate of 75 beats per minute lasts about 0.8 s and has three stages:\n- **Atrial systole (~0.1 s):** atria contract; AV valves open; ventricles fill completely.\n- **Ventricular systole (~0.3 s):** ventricles contract; ventricular pressure rises above atrial pressure so **AV valves snap shut** ('lubb'); when it exceeds arterial pressure the **semilunar valves open** and blood is ejected.\n- **Diastole (~0.4 s):** all muscle relaxes; ventricular pressure falls below arterial pressure so **semilunar valves close** ('dupp'); atria refill."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A doctor listening with a stethoscope hears the first sound, 'lubb'. What has just happened?",
+      "options": [
+        "Ventricular pressure fell below arterial pressure, closing the semilunar valves",
+        "The atria contracted, opening the AV valves",
+        "Ventricular pressure rose above atrial pressure, snapping the AV valves shut",
+        "The SAN fired"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the second sound, 'dupp', at the start of diastole.",
+        "Atrial systole is quiet: valves opening make no heart sound.",
+        null,
+        "The SAN's electrical signal makes no sound; the sounds come from valves closing."
+      ],
+      "explain": "'Lubb' is the **AV valves** slamming shut at the start of ventricular systole, when ventricular pressure rises above atrial pressure. 'Dupp' is the semilunar valves closing at the start of diastole."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Golden rule:* a valve opens or closes purely because of the **pressure difference** across it — never think of valves as 'deciding' to open.\n\n**Cardiac output (CO)** is the volume of blood pumped by one ventricle per minute:\n\n`CO = heart rate (HR) × stroke volume (SV)`"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "A before S",
+      "body": "The heart sounds follow the alphabet: **A**V valves close first ('lubb', ventricles start to squeeze), then **S**emilunar valves close ('dupp', ventricles relax). And every valve just follows the pressure: higher behind it, it opens; higher in front, it shuts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Worked calculation — if HR = 72 beats min⁻¹ and SV = 70 cm³:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "HR = 72 beats min⁻¹ and SV = 70 cm³. What's the next step?",
+      "options": [
+        "Add them: 72 + 70",
+        "Multiply them: CO = 72 × 70",
+        "Divide them: 72 ÷ 70"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding a number of beats to a volume gives no meaningful quantity. Each beat pumps 70 cm³, so 72 beats pump 72 lots of 70.",
+        null,
+        "Dividing is what you do to find SV or HR from CO. Here you want the total volume per minute."
+      ],
+      "reveal": "- CO = 72 × 70 = 5040 cm³ min⁻¹",
+      "explain": "Cardiac output = heart rate × stroke volume: 72 beats, each pumping 70 cm³, gives **5040 cm³ per minute**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "CO = 5040 cm³ min⁻¹. Convert it to dm³ min⁻¹. What's the next step?",
+      "options": [
+        "Multiply by 1000",
+        "Divide by 100",
+        "Divide by 1000"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Going from small units (cm³) to big units (dm³) makes the number smaller, so divide.",
+        "1 dm³ is 1000 cm³, not 100.",
+        null
+      ],
+      "reveal": "- = **5.04 dm³ min⁻¹** (about 5 litres per minute at rest).",
+      "explain": "1 dm³ = 1000 cm³, so 5040 ÷ 1000 = **5.04 dm³ min⁻¹**, about 5 litres every minute."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Rearranged, SV = CO ÷ HR and HR = CO ÷ SV."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Riya's cardiac output is 6.3 dm³ min⁻¹ and her heart rate is 90 beats min⁻¹. What is her stroke volume? ___ cm³",
+      "accepted": [
+        "70"
+      ],
+      "explain": "Change CO to cm³ first: 6.3 dm³ = 6300 cm³. Then SV = CO ÷ HR = 6300 ÷ 90 = **70 cm³**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A trained endurance athlete can have a resting heart rate near 45 beats min⁻¹, yet still deliver a normal resting cardiac output of about 5 dm³ min⁻¹. Training thickens the ventricle wall and increases the volume the heart fills with, so each beat ejects a much larger **stroke volume**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Because `CO = HR × SV`, a bigger SV lets HR fall while CO stays the same — this is *athlete's bradycardia*. During maximal exercise the same enlarged heart can push cardiac output to 30–35 dm³ min⁻¹, several times higher than an untrained person, which is exactly what the same equation predicts when both HR and SV rise together."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Trained versus untrained heart",
+      "instructions": "Drag the heart rate and compare how much blood each heart pumps per minute. The untrained heart pumps 70 cm³ per beat; the trained heart pumps 110 cm³.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Heart rate (beats per minute)",
+          "min": 40,
+          "max": 180,
+          "step": 5,
+          "start": 70
+        },
+        "bars": [
+          {
+            "label": "Untrained heart (SV 70 cm³)",
+            "per": 70
+          },
+          {
+            "label": "Trained heart (SV 110 cm³)",
+            "per": 110
+          }
+        ],
+        "unit": "cm³",
+        "readout": "At {x} beats per minute: the untrained heart pumps {0} cm³ per minute and the trained heart {1} cm³ per minute."
+      },
+      "challenge": {
+        "scenario": "During a steady jog, a trained runner's heart pumps 13 200 cm³ of blood per minute. An untrained jogger's heart beats at exactly the same rate.",
+        "target": {
+          "x": 120
+        },
+        "ask": {
+          "prompt": "Use the slider to find the runner's heart rate. How much blood per minute does the untrained heart pump at that rate?",
+          "answer": 8400,
+          "unit": "cm³",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Heart rate slider and watch the Trained heart bar. Stop when it shows 13 200 cm³, then read the Untrained heart bar.",
+          "CO = HR × SV, so the heart rate is 13 200 ÷ 110. Multiply that rate by the untrained stroke volume, 70 cm³."
+        ],
+        "explain": "HR = 13 200 ÷ 110 = 120 beats per minute. The untrained heart then pumps 120 × 70 = **8400 cm³** per minute, much less than the trained heart at the same rate.",
+        "hi": {
+          "scenario": "धीमी दौड़ के दौरान एक प्रशिक्षित धावक का हृदय हर मिनट 13 200 cm³ रक्त पंप करता है। एक अप्रशिक्षित धावक का हृदय भी ठीक उसी दर से धड़कता है।",
+          "prompt": "स्लाइडर से धावक की हृदय-दर ढूँढिए। उस दर पर अप्रशिक्षित हृदय हर मिनट कितना रक्त पंप करता है?",
+          "unit": "cm³",
+          "hints": [
+            "Heart rate स्लाइडर को खिसकाइए और Trained heart वाली पट्टी देखिए। जब वह 13 200 cm³ दिखाए, तब रुकिए और Untrained heart वाली पट्टी पढ़िए।",
+            "CO = HR × SV, तो हृदय-दर 13 200 ÷ 110 है। उस दर को अप्रशिक्षित स्ट्रोक आयतन, 70 cm³, से गुणा कीजिए।"
+          ],
+          "explain": "HR = 13 200 ÷ 110 = 120 धड़कन प्रति मिनट। तब अप्रशिक्षित हृदय 120 × 70 = **8400 cm³** प्रति मिनट पंप करता है, जो उसी दर पर प्रशिक्षित हृदय से काफ़ी कम है।"
+        }
+      },
+      "question": {
+        "prompt": "At rest, the body needs about 5000 cm³ of blood per minute. Roughly what heart rate gives the trained heart that output?",
+        "options": [
+          "70 beats per minute",
+          "110 beats per minute",
+          "45 beats per minute",
+          "30 beats per minute"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "At 70, the trained heart pumps 70 × 110 = 7700 cm³ per minute: more than it needs at rest.",
+          "110 beats per minute would be 12 100 cm³: an exercise output, not a resting one.",
+          null,
+          "30 × 110 = 3300 cm³: too little."
+        ],
+        "explain": "HR = CO ÷ SV = 5000 ÷ 110 ≈ **45 beats per minute**: exactly the athlete's bradycardia described in the lesson. The untrained heart needs about 5000 ÷ 70 ≈ 71."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: during a race, an athlete's heart rate is 180 beats min⁻¹ and stroke volume is 180 cm³. What is the cardiac output?",
+      "options": [
+        "3.24 dm³ min⁻¹",
+        "32.4 dm³ min⁻¹",
+        "360 dm³ min⁻¹",
+        "1 dm³ min⁻¹"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "180 × 180 = 32 400 cm³, and 32 400 ÷ 1000 = 32.4, not 3.24. Check the conversion.",
+        null,
+        "That adds 180 + 180 instead of multiplying, and the units are wrong too.",
+        "That divides HR by SV. Cardiac output multiplies them."
+      ],
+      "explain": "CO = 180 × 180 = 32 400 cm³ min⁻¹ = **32.4 dm³ min⁻¹**: inside the 30–35 dm³ min⁻¹ the lesson gives for a trained heart at maximal exercise."
+    }
+  ]
+}

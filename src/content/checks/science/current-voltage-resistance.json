@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Current** is the flow of electric charge around a circuit, carried by electrons moving through the wires. It is measured in **amperes** (amps, A) using an ammeter connected in the loop."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/current-voltage-resistance/circuit-with-meters.jpg",
+        "width": 500,
+        "height": 373,
+        "alt": "A school science circuit on a bench: a row of batteries on a board, a small switch on a wooden block, red and blue wires, and two meters with needle dials.",
+        "caption": "A real school circuit: batteries, a switch, wires and two meters. One meter is an ammeter, wired into the loop to measure the current.",
+        "credit": {
+          "title": "File:Electric circuit with voltmeter and ammeter.JPG",
+          "author": "Meganbeckett27",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electric_circuit_with_voltmeter_and_ammeter.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. Riya wants to measure how much charge flows round her torch circuit. Which meter does she use, and what unit will it show?",
+      "options": [
+        "A voltmeter, reading in amperes",
+        "An ammeter, reading in volts (V)",
+        "An ammeter, reading in amperes (A)",
+        "A voltmeter, reading in ohms (Ω)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Amperes is the right unit, but a voltmeter measures voltage. The flow of charge is current, and current is measured with an AMmeter.",
+        "An ammeter is right, but volts are the unit of voltage. An ammeter reads current in amperes.",
+        null,
+        "Ohms measure resistance, and a voltmeter measures voltage. Neither measures the flow of charge."
+      ],
+      "explain": "The flow of charge is **current**. It is measured with an **ammeter** connected in the loop, and its unit is the **ampere** (amp, A). The name helps: AMmeter measures AMps."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A toy car's motor is running. An ammeter just before the motor reads 0.25 A. Guess: what does an ammeter just after the motor read?",
+      "options": [
+        "Exactly 0.25 A",
+        "Less than 0.25 A, because the motor used some current",
+        "0 A, because the motor used it all"
+      ],
+      "answer": 0,
+      "reveal": "It reads **exactly 0.25 A**. The charge that flows into the motor flows out at the same rate, so the two ammeters agree. The next card explains why.",
+      "explain": "Current is not used up. The motor takes something else from the circuit, and the next card names it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Here is the crucial idea, and the most famous misconception in electricity: **current is not used up**. The charge that flows *into* a bulb flows *out* the other side at exactly the same rate — an ammeter placed before the bulb and one placed after it always agree. Think of a bicycle chain: every link keeps moving; none of the chain is consumed. What the bulb *does* take from the circuit is **energy**, which it transfers to light and heat as the charge passes through."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "A chain, not a glass of juice",
+      "body": "Juice in a glass gets drunk up. A bicycle chain just goes round and round. Current is the **chain**: the same number of links pass every point each second. The only thing the bulb takes is the **energy** the chain carries."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "8Wjs7OGIQJ8",
+        "duration": 290,
+        "title": "Electric current and circuit | Electricity | Class 10 Physics | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "8Wjs7OGIQJ8",
+          "title": "Electric current and circuit | Electricity | Class 10 Physics | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what makes a circuit complete, and why current is described as the rate of flow of charge."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video describes current as the *rate of flow of charge*. Which unit is that measured in?",
+      "options": [
+        "Volts (V)",
+        "Ohms (Ω)",
+        "Amperes (A)",
+        "Kilograms (kg)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Volts measure voltage, the push from the battery, not the flow itself.",
+        "Ohms measure resistance, the opposition to the flow.",
+        null,
+        "Kilograms measure mass. The flow of charge has its own electrical unit."
+      ],
+      "explain": "Current, the flow of charge, is measured in **amperes** (amps, A) with an ammeter connected in the loop."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Voltage** is the push. A battery gives energy to the charge, and the voltage (measured in **volts**, V, with a voltmeter) tells you how much energy the battery hands to each unit of charge. A bigger voltage means each parcel of charge carries more energy to spend in the circuit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kabir compares a 3 V battery with a 12 V battery. What does the bigger voltage tell him?",
+      "options": [
+        "The 12 V battery's electrons race round 4 times faster",
+        "The 12 V battery gives each unit of charge 4 times as much energy",
+        "The 12 V battery holds 4 times as much charge inside it",
+        "The 12 V battery has 4 times the resistance"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Voltage is not a speed. It tells you how much energy each unit of charge is given.",
+        null,
+        "Voltage is not an amount of stored charge. It is the energy handed to each unit of charge.",
+        "Resistance is the opposition to flow in the circuit, not a property the voltage describes."
+      ],
+      "explain": "Voltage is the **energy given to each unit of charge**. 12 is 4 × 3, so each unit of charge leaves the 12 V battery carrying 4 times as much energy to spend in the circuit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Resistance** is the opposition to the flow, measured in **ohms** (Ω). Inside a component, moving electrons collide with the atoms of the material, which slows the flow and transfers energy — often as heat. Long, thin wires resist more than short, thick ones, and components such as lamps and resistors are deliberately built with resistance to do useful jobs."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/current-voltage-resistance/resistors.jpg",
+        "width": 960,
+        "height": 672,
+        "alt": "Six small cream-coloured resistors standing in a row, each with a wire coming out of both ends and painted bands of colour such as red, yellow, violet, brown and gold.",
+        "caption": "Resistors: tiny parts built to have a set resistance. The coloured bands are a code for how many ohms each one has.",
+        "credit": {
+          "title": "File:Electronic-Axial-Lead-Resistors-Array.jpg",
+          "author": "Evan-Amos",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of resistors. What job is a resistor built to do in a circuit?",
+      "options": [
+        "Oppose the flow of charge by a set amount",
+        "Store extra charge for later",
+        "Push charge round, like a small battery",
+        "Measure the current in amperes"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Resistors don't store charge. They resist the flow of it.",
+        "The push comes from the battery (its voltage). A resistor works against the flow.",
+        "Measuring current is the ammeter's job."
+      ],
+      "explain": "A resistor is **deliberately built with resistance**, measured in ohms (Ω). It opposes the flow by a set amount, which lets designers control the current in each part of a circuit."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Push, flow, fight back",
+      "body": "Voltage is the **push** (volts, V). Current is the **flow** (amps, A). Resistance is the **fight back** (ohms, Ω). Say it in order, push, flow, fight back, and the three units line up behind them."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Current, voltage or resistance?",
+      "instructions": "Tap each card into the quantity it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "current",
+            "label": "Current"
+          },
+          {
+            "id": "voltage",
+            "label": "Voltage"
+          },
+          {
+            "id": "resistance",
+            "label": "Resistance"
+          }
+        ],
+        "items": [
+          {
+            "text": "Measured in amperes (A)",
+            "group": "current"
+          },
+          {
+            "text": "Read on an ammeter placed in the loop",
+            "group": "current"
+          },
+          {
+            "text": "The flow of charge round the circuit",
+            "group": "current"
+          },
+          {
+            "text": "Measured in volts (V)",
+            "group": "voltage"
+          },
+          {
+            "text": "The energy the battery gives each unit of charge",
+            "group": "voltage"
+          },
+          {
+            "text": "Measured in ohms (Ω)",
+            "group": "resistance"
+          },
+          {
+            "text": "Bigger in a long, thin wire than a short, thick one",
+            "group": "resistance"
+          },
+          {
+            "text": "Electrons bumping into atoms, turning energy into heat",
+            "group": "resistance"
+          }
+        ]
+      },
+      "explain": "**Current** is the flow (amperes, ammeter). **Voltage** is the push: the energy each unit of charge is given (volts, voltmeter). **Resistance** is the opposition, caused by electrons colliding with atoms (ohms), and it grows when a wire is longer or thinner."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "An electrician in Jaipur has two copper wires. Wire A is 1 m long and thick. Wire B is 5 m long and thin. Which has more resistance?",
+      "options": [
+        "Wire A, because it is thicker",
+        "Wire B, because it is longer and thinner",
+        "Neither: they are both copper, so the resistance is the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A thicker wire gives the charge more room, so it resists less, not more.",
+        null,
+        "The material matters, but so does the shape. Length and thickness change the resistance too."
+      ],
+      "explain": "Long, thin wires resist more than short, thick ones. Wire B is both longer and thinner, so it has **more resistance**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The three quantities are locked together by one tidy relationship: **V = I × R** (voltage = current × resistance). Know any two, and you can find the third.\n\n*Example:* a 6 V battery is connected to a resistor of 3 Ω. What current flows?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "A 6 V battery, a 3 Ω resistor, and we want the current I. What's the next step?",
+      "options": [
+        "Multiply: I = 6 × 3 = 18 A",
+        "Add: I = 6 + 3 = 9 A",
+        "Rearrange V = I × R to I = V / R, then divide 6 by 3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "6 × 3 would be V × R. V = I × R means you get V by multiplying I and R, so to find I you divide V by R.",
+        "V, I and R are linked by multiplying and dividing, never by adding.",
+        null
+      ],
+      "reveal": "Rearranging gives I = V / R, so I = 6 / 3 = **2 A**.",
+      "explain": "We know V and R, so we rearrange V = I × R to make I the subject: **I = V / R** = 6 / 3 = **2 A**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "With 6 V and 3 Ω, the current is 2 A. Now keep the same 6 V battery but swap in a 6 Ω resistor. What happens to the current?",
+      "options": [
+        "It halves to 1 A",
+        "It doubles to 4 A",
+        "It stays at 2 A, because the battery is the same"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "More resistance means more opposition, so the flow gets smaller, not bigger. Work out 6 / 6.",
+        "The push is the same, but the opposition has doubled. Work out 6 / 6."
+      ],
+      "reveal": "*Check the logic:* if we swapped in a 6 Ω resistor (double the resistance), the current would halve to 1 A.",
+      "explain": "I = V / R = 6 / 6 = **1 A**. Double the resistance with the same voltage, and the current halves."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Same push, more opposition, less flow — the maths and the physical story should always agree, so use one to check the other."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The V-I-R triangle",
+      "body": "Draw a triangle with **V** on top and **I** and **R** side by side underneath. Cover the one you want. Cover V: you see I and R side by side, so multiply. Cover I: you see V over R, so divide. Cover R: V over I."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Turn up the push",
+      "instructions": "Drag the battery voltage. Watch the current through a 5 Ω resistor and through a 10 Ω resistor.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Battery voltage (V)",
+          "min": 1,
+          "max": 20,
+          "start": 5
+        },
+        "bars": [
+          {
+            "label": "Current through 5 Ω",
+            "per": 0.2
+          },
+          {
+            "label": "Current through 10 Ω",
+            "per": 0.1
+          }
+        ],
+        "unit": "A",
+        "readout": "Battery: {x} V. Through 5 Ω the current is {0} A. Through 10 Ω, double the resistance, it is {1} A: exactly half."
+      },
+      "challenge": {
+        "scenario": "For the science fair, a small fan motor behaves like a 5 Ω resistor. It needs a current of 2.4 A to spin properly.",
+        "target": {
+          "x": 12
+        },
+        "ask": {
+          "prompt": "Use the slider to send 2.4 A through 5 Ω. What battery voltage do you need?",
+          "answer": 12,
+          "unit": "V",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Battery voltage slider and watch the Current through 5 Ω bar. Stop when it shows 2.4 A.",
+          "V = I × R: multiply the current by the resistance."
+        ],
+        "explain": "V = I × R = 2.4 A × 5 Ω = **12 V**. The same 12 V would push only 1.2 A through 10 Ω.",
+        "hi": {
+          "scenario": "विज्ञान मेले के लिए एक छोटी पंखा-मोटर 5 Ω के प्रतिरोधक जैसा व्यवहार करती है। ठीक से घूमने के लिए उसे 2.4 A धारा चाहिए।",
+          "prompt": "स्लाइडर से 5 Ω में 2.4 A भेजिए। कितने वोल्ट की बैटरी चाहिए?",
+          "unit": "V",
+          "hints": [
+            "Battery voltage स्लाइडर को खिसकाइए और Current through 5 Ω वाली पट्टी देखिए। जब वह 2.4 A दिखाए, तब रुकिए।",
+            "V = I × R: धारा को प्रतिरोध से गुणा कीजिए।"
+          ],
+          "explain": "V = I × R = 2.4 A × 5 Ω = **12 V**। यही 12 V, 10 Ω में सिर्फ़ 1.2 A भेज पाता।"
+        }
+      },
+      "question": {
+        "prompt": "Set the battery to 15 V. What current flows through the 10 Ω resistor?",
+        "options": [
+          "150 A",
+          "3 A",
+          "1.5 A",
+          "0.67 A"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "150 is 15 × 10, which is V × R. To find the current, divide: I = V / R.",
+          "3 A is the current through the 5 Ω resistor. The 10 Ω one has double the resistance, so half the current.",
+          null,
+          "0.67 is 10 / 15, which is R / V, upside down. Use I = V / R."
+        ],
+        "explain": "I = V / R = 15 / 10 = **1.5 A**. The 5 Ω resistor gets 15 / 5 = 3 A, twice as much, because it has half the resistance."
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "The bulb in Ananya's torch has 3 V across it and carries 0.5 A. What is its resistance? ___ Ω",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Rearrange V = I × R to make R the subject: R = V / I = 3 / 0.5 = **6 Ω**. Check: 0.5 × 6 = 3 V."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "A bulb glows in a circuit. Guess: what does the bulb really take out of the circuit?",
+      "options": [
+        "Some of the current",
+        "Energy",
+        "Some of the charge"
+      ],
+      "answer": 1,
+      "reveal": "The bulb takes **energy**. The current and the charge come out of the bulb exactly as they went in.",
+      "explain": "Read on for the picture that makes this easy to remember."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "If you place an ammeter on each side of a glowing bulb, many students predict the second reading will be smaller — surely the bulb *uses some current up*? Every experiment says no: **both ammeters read exactly the same**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "So what does the bulb take? *Energy.* The charge is like a fleet of delivery vans on a circular route: the battery loads each van with energy, the bulb is where the parcels are dropped off, and the empty vans drive back to the battery to reload. Vans (charge) are never consumed; parcels (energy) are delivered. If an exam answer ever says *the current gets used up*, it loses the mark."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put one trip of a delivery van (a bit of charge) round the circuit in order, starting at the battery.",
+      "items": [
+        "The battery loads the van with energy",
+        "The van travels along the wire to the bulb",
+        "The bulb takes the parcels: the energy becomes light and heat",
+        "The empty van drives back to the battery to reload"
+      ],
+      "explain": "The battery loads energy, the bulb unloads it as light and heat, and the same vans go round again. **No van is ever used up**: that is why the current is the same all the way round."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Swap one word",
+      "body": "Never write that current is *used up*, *lost* or *eaten* by a bulb. Write that the bulb **transfers energy** to light and heat. Swap the word *current* for *energy* and a wrong answer becomes a right one."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In a circuit with one loop, the current coming back into the battery is smaller than the current leaving it, because the bulb has used some up.",
+      "answer": false,
+      "why": "Charge is never consumed: every van that leaves the battery comes back to it. The current returning to the battery is exactly the same as the current leaving it. Only the energy has been dropped off.",
+      "explain": "Current is not used up anywhere in the loop. What changes is how much **energy** each bit of charge is carrying."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "A dimmer switch is really a variable resistor: sliding it increases the resistance in the loop, which reduces the current through the bulb and dims the light. No charge is destroyed — the flow is simply throttled, like gently squeezing a water hose."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Arjun turns the dimmer in his living room so the resistance goes **down**. The mains voltage stays the same. What happens?",
+      "options": [
+        "The current falls and the light gets dimmer",
+        "Nothing changes, because the voltage is the same",
+        "Charge is destroyed, so the light flickers",
+        "The current rises and the light gets brighter"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That happens when the resistance goes UP. Here it goes down: less opposition, so more flow.",
+        "The push is the same, but the opposition has changed, so the flow changes too.",
+        "No charge is ever destroyed. A dimmer only throttles the flow.",
+        null
+      ],
+      "explain": "Same push, **less opposition**, so **more current** flows and the bulb glows brighter. I = V / R: a smaller R gives a bigger I."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Your phone charger plays with voltage instead. Mains electricity arrives at 230 V, far too big a push for a phone, so the charger steps it down to about 5 V. And a fuse uses resistance ideas for safety: too much current makes its thin wire overheat and melt, breaking the circuit before anything catches fire."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/current-voltage-resistance/fuses-ok-and-melted.jpg",
+        "width": 960,
+        "height": 481,
+        "alt": "Two pink plug-in blade fuses side by side, each with two metal legs and a small window at the top. Through the left window a thin metal strip is whole; in the right window the strip has melted away, leaving a gap.",
+        "caption": "Two fuses of the same kind. The left one is fine. In the right one, too much current made the thin metal strip overheat and melt.",
+        "credit": {
+          "title": "File:4 A insert fuses - OK and melted.jpg",
+          "author": "Cjp24",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:4_A_insert_fuses_-_OK_and_melted.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo: the right-hand fuse has melted. What has happened to the circuit it was protecting?",
+      "options": [
+        "It carries extra current now, to make up",
+        "It is broken, so no current flows in it",
+        "It still works, just more slowly",
+        "Its voltage has gone up to 230 V"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A melted fuse leaves a gap in the wire, and charge cannot jump across it.",
+        null,
+        "There is no 'slow' current through a gap: the loop is broken, so the flow stops completely.",
+        "The fuse doesn't change the supply voltage. Its job is to break the loop when the current is too big."
+      ],
+      "explain": "Too much current made the thin wire overheat and melt, leaving a gap. That **breaks the circuit**, so the current stops before anything can catch fire."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 4,
+      "prompt": "A charger takes the 230 V mains and steps it down to 5 V. How many times smaller is the push the phone gets? ___ times",
+      "accepted": [
+        "46"
+      ],
+      "explain": "230 ÷ 5 = **46**. The phone gets a push 46 times smaller than the mains, which is why it must never be plugged straight into 230 V."
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Alkanes are relatively unreactive (only strong nonpolar C–C and C–H bonds), often called *paraffins* ('little affinity'). Their two main reactions:\n\n**Free-radical substitution (halogenation):** requires UV light or heat.\n`CH4 + Cl2 → CH3Cl + HCl` (and further to CH2Cl2, CHCl3, CCl4).\nA mixture forms because each substituted product still has C–H bonds."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Methane and chlorine are mixed in a sealed jar kept in a dark cupboard at room temperature. What happens?",
+      "options": [
+        "They react at once to give CH3Cl and HCl",
+        "Almost nothing: the reaction needs UV light or heat",
+        "They explode, because alkanes are very reactive",
+        "They add together to give CH4Cl2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The substitution needs UV light or heat to start. In the dark at room temperature the mixture barely changes.",
+        null,
+        "Alkanes are the opposite of reactive: 'paraffin' means little affinity.",
+        "Alkanes have no pi bond to add across: they substitute, swapping an H for a Cl."
+      ],
+      "explain": "Free-radical substitution needs **UV light or heat** to get going. Put the jar in sunlight and the chlorine's colour fades as CH3Cl and HCl form."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Paraffin = little affinity",
+      "body": "*Parum affinis* is Latin for 'little affinity'. Alkanes only have strong, nonpolar C–C and C–H bonds, so they need a push, UV light or a flame, before they react."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Combustion:** complete combustion in excess O2 gives CO2 and H2O with much energy release:\n`C3H8 + 5O2 → 3CO2 + 4H2O`.\nIncomplete combustion (limited O2) gives CO and/or soot (C).\n\nThe number of *monosubstitution* products equals the number of chemically distinct hydrogen environments in the alkane."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l3/bunsen-flames.jpg",
+        "width": 960,
+        "height": 863,
+        "alt": "Four Bunsen burner flames side by side, numbered 1 to 4. Flame 1 is tall, yellow and flickering; flames 2 and 3 become paler and bluer; flame 4 is small and blue with a bright blue-green cone.",
+        "caption": "The same gas burning with the air hole closed (1) up to fully open (4). More oxygen gives a cleaner, hotter, blue flame.",
+        "credit": {
+          "title": "File:Bunsen burner flame types.jpg",
+          "author": "Arthur Jan Fijałkowski",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunsen_burner_flame_types.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: flame 1 has the air hole closed and is yellow and smoky; flame 4 has it fully open and is blue. Which flame shows incomplete combustion?",
+      "options": [
+        "Flame 4",
+        "Flame 3",
+        "Flame 1",
+        "None of them: a gas always burns completely"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The blue flame gets plenty of oxygen, so its carbon ends up as CO2.",
+        "Flame 3 is already mostly blue: it is getting a good supply of air.",
+        null,
+        "Combustion is only complete when there is excess oxygen. Close the air hole and it is not."
+      ],
+      "explain": "Flame 1 is starved of oxygen, so some carbon is left as glowing **soot** (that is the yellow colour) and some becomes CO. With the air hole open, the gas burns completely to CO2 and H2O."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "If the air supply of an LPG stove is blocked, the flame can turn yellow and give off carbon monoxide.",
+      "answer": true,
+      "why": "LPG is mostly propane and butane. With limited O2 they burn incompletely, giving soot (the yellow colour) and poisonous CO.",
+      "explain": "A healthy LPG flame is **blue**. A yellow, sooty flame means incomplete combustion, which is why kitchens need good ventilation."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Balance the complete combustion of butane: 2C4H10 + ___O2 → 8CO2 + 10H2O",
+      "accepted": [
+        "13"
+      ],
+      "explain": "Oxygen atoms on the right: 8 × 2 + 10 × 1 = 26. That needs 26 ÷ 2 = **13** O2."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "How many different monochloro products can propane, CH3-CH2-CH3, give?",
+      "options": [
+        "1",
+        "3",
+        "8",
+        "2"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The end H atoms and the middle H atoms are in different environments, so there are two choices.",
+        "The two CH3 groups are identical, so swapping an H on either end gives the same product.",
+        "Propane has 8 hydrogens, but many are in identical environments.",
+        null
+      ],
+      "explain": "There are **2** hydrogen environments: the six H on the two identical CH3 ends, and the two H on the middle CH2. So you get 1-chloropropane and 2-chloropropane."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The C=C pi bond is a region of high electron density, so alkenes undergo **electrophilic addition**:\n- **Hydrogenation** (H2, Ni/Pt catalyst) → alkane.\n- **Halogenation** (Br2) → vicinal dihalide. Bromine water is *decolourised* — the classic test for unsaturation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-organic-chemistry-hydrocarbons-and-functional-gr-l3/bromine-water.jpg",
+        "width": 480,
+        "height": 640,
+        "alt": "A glass-stoppered lab bottle full of orange-brown liquid, labelled 'bromine water' with toxic and corrosive hazard symbols.",
+        "caption": "Bromine water is orange-brown. Shake it with an alkene and the colour disappears.",
+        "credit": {
+          "title": "File:Bromine water.jpg",
+          "author": "Matthew Sergei Perrin from Auckland, New Zealand",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bromine_water.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of bromine water. A few drops are shaken with hex-1-ene. What do you see?",
+      "options": [
+        "It stays orange-brown",
+        "It turns colourless",
+        "It turns purple",
+        "A silver mirror forms"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is what happens with an alkane such as hexane, which has no C=C.",
+        null,
+        "Purple is the colour of KMnO4, not bromine water.",
+        "A silver mirror is a test for aldehydes, not for C=C."
+      ],
+      "explain": "Hex-1-ene has a C=C, so Br2 adds across it and the orange-brown colour **disappears**: the test for unsaturation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Hydrohalogenation** (HX) → haloalkane, following **Markovnikov's rule**: the H adds to the carbon already bearing more H atoms, so the halogen goes to the more substituted carbon.\n- **Acid-catalysed hydration** (H2O / H2SO4) → alcohol (Markovnikov), e.g. propene → propan-2-ol."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "B8qaENT_k0A",
+        "start": 260,
+        "end": 500,
+        "duration": 841,
+        "title": "E/Z Alkenes, Electrophilic Addition, & Carbocations: Crash Course Organic Chemistry #14",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "B8qaENT_k0A",
+          "title": "E/Z Alkenes, Electrophilic Addition, & Carbocations: Crash Course Organic Chemistry #14",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "why alkenes do addition reactions (the pi electrons attract electrophiles), and the pattern called Markovnikov's rule when HBr adds."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video says that with HBr, the H adds to the carbon of the double bond that already has more hydrogens. What is the main product from but-1-ene, CH2=CH-CH2-CH3?",
+      "options": [
+        "1-bromobutane",
+        "Butane",
+        "2-bromobutane",
+        "1,2-dibromobutane"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That puts Br on the CH2 end, the carbon with more H. That is the anti-Markovnikov product, which needs peroxides.",
+        "Butane would need H2 and a catalyst.",
+        null,
+        "Two Br atoms come from Br2, not from HBr."
+      ],
+      "explain": "The H goes to the =CH2 carbon (more H already), so the Br goes to C2: **2-bromobutane**, CH3-CHBr-CH2-CH3."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "The rich get richer",
+      "body": "In Markovnikov addition the carbon that is already **rich in hydrogen** gets the new H. The other part, Br or OH, goes to the carbon with more carbon groups."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "2-methylpropene, (CH3)2C=CH2, is warmed with water and a little H2SO4. What is the main product?",
+      "options": [
+        "2-methylpropan-1-ol",
+        "2-methylpropan-2-ol",
+        "Butan-2-ol",
+        "2-methylpropane"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That puts the OH on the =CH2 end, the carbon that already has more H. Markovnikov sends the H there instead.",
+        null,
+        "Hydration adds H and OH; it never changes the carbon skeleton from branched to straight.",
+        "That would need H2 and a nickel catalyst, not water."
+      ],
+      "explain": "Water adds the Markovnikov way: H to the =CH2 end, OH to the carbon carrying the two CH3 groups, giving **2-methylpropan-2-ol**, (CH3)3COH."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- **Oxidation** with cold dilute alkaline KMnO4 (**Baeyer's reagent**) → vicinal diol, decolourising purple KMnO4 (another unsaturation test).\n- **Polymerisation**: many ethene units → poly(ethene)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Test for a C=C",
+      "instructions": "Tap each test into what you would see. Decide first whether the compound has a C=C.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yes",
+            "label": "Colour disappears"
+          },
+          {
+            "id": "no",
+            "label": "No change"
+          }
+        ],
+        "items": [
+          {
+            "text": "Bromine water shaken with pent-1-ene",
+            "group": "yes"
+          },
+          {
+            "text": "Bromine water shaken with cyclohexene",
+            "group": "yes"
+          },
+          {
+            "text": "Baeyer's reagent shaken with propene",
+            "group": "yes"
+          },
+          {
+            "text": "Bromine water shaken with hexane",
+            "group": "no"
+          },
+          {
+            "text": "Baeyer's reagent shaken with propane",
+            "group": "no"
+          },
+          {
+            "text": "Bromine water shaken with octane",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "Only a C=C decolourises **orange bromine water** or **purple Baeyer's reagent**. Cyclohexene counts: its ring contains a C=C. Alkanes such as hexane, propane and octane leave the colour unchanged."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Alkynes undergo electrophilic addition **twice** (two pi bonds), e.g. HBr adds once to a bromoalkene, then again.\n\nA distinctive feature: the **hydrogen on a terminal alkyne carbon is weakly acidic**. Because the carbon is `sp` hybridised (50% s-character), it holds bonding electrons closer to the nucleus, stabilising the resulting carbanion. Acidity order: `ethyne > ethene > ethane`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Why is the H on ethyne's carbon more acidic than an H on ethane's carbon?",
+      "options": [
+        "Ethyne's carbon is sp: with 50% s-character it holds electrons closer to the nucleus",
+        "Ethyne has more hydrogen atoms than ethane",
+        "Ethane's carbon has a pi bond that holds on to the H",
+        "Ethyne contains oxygen"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Ethyne, C2H2, has fewer H atoms than ethane, C2H6, and the number of H atoms does not decide acidity.",
+        "Ethane has only single bonds: no pi bond at all.",
+        "Ethyne is a hydrocarbon: only C and H."
+      ],
+      "explain": "More s-character pulls the bonding electrons closer to the nucleus, so the carbanion left behind is more stable. sp (50%) > sp2 (33%) > sp3 (25%), giving **ethyne > ethene > ethane**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- Terminal alkynes react with sodium (`H2` evolved) and with ammoniacal AgNO3 or Cu2Cl2 to give coloured metal acetylides — a **test for a terminal ≡C–H**.\n\nInternal alkynes (no terminal H) do not give these acetylide tests."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which compound gives a coloured precipitate with ammoniacal AgNO3?",
+      "options": [
+        "But-2-yne, CH3-C≡C-CH3",
+        "Propene, CH3-CH=CH2",
+        "Ethane, CH3-CH3",
+        "Propyne, CH3-C≡CH"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Its triple bond is in the middle of the chain, so there is no ≡C–H to react.",
+        "Alkenes do not form acetylides: the acidic H belongs only to a terminal alkyne.",
+        "Ethane has no triple bond at all.",
+        null
+      ],
+      "explain": "Propyne has a **terminal ≡C–H**, so it forms a metal acetylide. But-2-yne is an internal alkyne and gives no precipitate."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Find the end first",
+      "body": "Before using an acetylide test, look at where the triple bond is. At the end of the chain (≡C–H): it reacts. In the middle, like CH3-C≡C-CH3: no H on those carbons, so nothing happens."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**(a) HBr + propene (no peroxide).** Propene is `CH3-CH=CH2`. By Markovnikov's rule the H adds to the terminal CH2 (more H already), and Br goes to the middle carbon → **2-bromopropane** (`CH3-CHBr-CH3`)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Adding HCl to 2-methylpropene, (CH3)2C=CH2, gives mainly 2-chloro-2-methylpropane.",
+      "answer": true,
+      "why": "The H goes to the =CH2 end (more H already), so the Cl goes to the carbon carrying the two CH3 groups.",
+      "explain": "Markovnikov again: the Cl ends up on the more substituted carbon, giving **(CH3)3CCl**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**(b) With peroxides**, HBr adds by a radical mechanism giving the *anti*-Markovnikov product **1-bromopropane** (the Kharasch peroxide effect — unique to HBr)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Propene reacts with **HCl** in the presence of a peroxide. What is the main product?",
+      "options": [
+        "1-chloropropane",
+        "2-chloropropane",
+        "1,2-dichloropropane",
+        "Propane"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The anti-Markovnikov peroxide effect works only for HBr, not HCl.",
+        null,
+        "One HCl adds only one Cl atom.",
+        "Adding H2 would give propane. HCl adds an H and a Cl."
+      ],
+      "explain": "The Kharasch peroxide effect is **unique to HBr**. With HCl, peroxide or not, addition follows Markovnikov's rule: **2-chloropropane**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**(c) Combustion of propane.** Balance `C3H8 + O2 → CO2 + H2O`:\n- Carbon: 3 CO2. Hydrogen: 4 H2O."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Carbon gives 3 CO2 and hydrogen gives 4 H2O. What's the next step?",
+      "options": [
+        "Count the O atoms on the right, then halve to get O2",
+        "Use 3 O2, one for each carbon",
+        "Add more C3H8 to the left"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That only supplies the carbon dioxide's oxygen. The water needs oxygen too.",
+        "Propane is already balanced at 1. Only O2 is left to balance."
+      ],
+      "reveal": "- Oxygen on the right: `3×2 + 4×1 = 10` → need `10/2 = 5` O2.",
+      "explain": "Oxygen is balanced last, because O2 appears in only one place on the left."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "10 oxygen atoms are needed, so 5 O2. What's the next step?",
+      "options": [
+        "Use 10 O2, one for each O atom",
+        "Write the balanced equation and check every element",
+        "Double every number"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Each O2 brings two O atoms, so 10 atoms need only 5 molecules.",
+        null,
+        "Every number is already whole, so there is no need to double."
+      ],
+      "reveal": "- `C3H8 + 5O2 → 3CO2 + 4H2O`. Five moles of O2 per mole of propane.",
+      "explain": "Check: C 3 = 3, H 8 = 8, O 10 = 10. One mole of propane needs **5** moles of O2."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Balance the complete combustion of pentane: C5H12 + ___O2 → 5CO2 + 6H2O",
+      "accepted": [
+        "8",
+        "eight"
+      ],
+      "explain": "Oxygen atoms on the right: 5 × 2 + 6 × 1 = 16. That needs 16 ÷ 2 = **8** O2."
+    }
+  ]
+}

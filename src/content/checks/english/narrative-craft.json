@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Which sentence makes you more sure that Priya is nervous before her dance performance?",
+      "options": [
+        "Priya was very, very nervous.",
+        "Priya kept checking her ghungroo bells, and her mouth was too dry to swallow."
+      ],
+      "answer": 1,
+      "reveal": "Most readers pick the second one, even though it never uses the word *nervous*. Clues you work out for yourself are more convincing than a label.",
+      "explain": "The second sentence **shows** the nerves through what Priya does and feels. The first just **tells** us, and adding *very, very* doesn't make it more believable."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Telling** states a fact flatly: *Sam was nervous.* **Showing** lets the reader work it out from evidence: *Sam's knee bounced under the desk, and he read the same line four times without taking it in.* We never say *nervous*, yet the reader feels it — which is far more convincing than being told."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence **shows** that Arjun is angry, without telling us?",
+      "options": [
+        "Arjun was really angry with his brother.",
+        "Arjun felt furious and very annoyed.",
+        "Arjun slammed his tiffin box on the table and refused to look at his brother.",
+        "It was an angry moment for Arjun."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Angry* is the label itself, so this tells.",
+        "*Furious* and *annoyed* are still emotion labels. Swapping in a stronger word is still telling.",
+        null,
+        "This names the emotion (*angry*), so it tells."
+      ],
+      "explain": "Slamming the tiffin box and refusing to look at someone are **evidence**: the reader works out that Arjun is angry without ever being told."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Showing works because it trusts the reader and makes them do a little detective work. The trick is to turn an emotion into its **symptoms**: what would a nervous person's hands, breathing, eyes or thoughts actually do? Show the big emotional moments and tell the small linking ones, so your writing never slows to a crawl."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Hunt for the emotion word",
+      "body": "Reread your sentence. If it contains the feeling's name, like *nervous*, *happy* or *scared*, it is telling. Delete the word, then ask: what are the hands, breath, eyes and thoughts doing?"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Showing or telling?",
+      "instructions": "Tap each sentence into the right group: does it show the feeling, or tell it?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "show", "label": "Showing" },
+          { "id": "tell", "label": "Telling" }
+        ],
+        "items": [
+          { "text": "Rohan was tired after the match.", "group": "tell" },
+          { "text": "Nani was happy to see us.", "group": "tell" },
+          { "text": "The puppy was scared of the thunder.", "group": "tell" },
+          { "text": "Rohan's legs dragged up the stairs, and he fell asleep with his shoes still on.", "group": "show" },
+          { "text": "Nani threw open the gate and pulled us into a hug before we had even put the bags down.", "group": "show" },
+          { "text": "The puppy squeezed under the bed and shook at every rumble.", "group": "show" }
+        ]
+      },
+      "explain": "The telling sentences each name the feeling: *tired*, *happy*, *scared*. The showing ones give **symptoms** instead (dragging legs, a hug at the gate, shaking under the bed), and the reader works out the feeling."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A good story shows every single moment in detail, even walking from the gate to the front door.",
+      "answer": false,
+      "why": "Show the big emotional moments and tell the small linking ones. Showing every step would slow the story to a crawl.",
+      "explain": "Spend your showing on the moments that matter. *We walked home* is fine for a linking moment."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Start with a flat telling sentence: *The room was messy.* Now show it: *Clothes spilled off the chair, a half-eaten toast crust balanced on a stack of comics, and the carpet had not seen daylight in weeks.* The reader pictures the mess instead of being handed a label.\n\nDo the same with feelings."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now turn the feeling *She was excited* into showing. What's the next step?",
+      "options": [
+        "Swap in a stronger label: *She was extremely thrilled.*",
+        "Describe what her body and words do: she can't keep still, and her words rush out",
+        "Explain the reason: *She was excited because it was her birthday.*"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Thrilled* is still the name of a feeling, so this is still telling, just louder.",
+        null,
+        "A reason can help, but the sentence still tells us she was excited. Show the symptoms instead."
+      ],
+      "reveal": "*She was excited* becomes *She could not keep still, and the words tumbled out faster than she could shape them.*",
+      "explain": "Turn the emotion into its **symptoms**: restless body, words tumbling out. The reader feels the excitement without the word *excited*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Notice you often need a few more words to show than to tell — that is the trade. You spend words to buy the reader a vivid, believable picture."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which is the best **showing** version of *The station was crowded*?",
+      "options": [
+        "The station was extremely crowded and busy.",
+        "There were a lot of people at the station.",
+        "Elbows pushed from every side, a porter balanced three suitcases on his head, and we could not see the platform for heads.",
+        "The station was so crowded that it was really very crowded."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding *extremely* and *busy* is still telling. Give the reader things to see and feel instead.",
+        "*A lot of people* is another label. What would you actually see, hear or feel on that platform?",
+        null,
+        "Repeating the label doesn't paint a picture."
+      ],
+      "explain": "Pushing elbows, a porter with suitcases on his head and a sea of heads let us **picture** the crowd. It takes more words, and that is the trade: spend words to buy a vivid picture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Most narratives follow a five-part arc. **Exposition** introduces the characters and setting. **Rising action** stacks up complications and tension. The **climax** is the turning point — the moment of highest tension, where everything tips. **Falling action** deals with the aftermath, and the **resolution** settles the story into its new normal."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/narrative-craft/freytag-pyramid.png",
+        "width": 960,
+        "height": 720,
+        "alt": "A triangle-shaped diagram: a line rises from introduction, through rise, to climax at the top, then falls through return or fall to catastrophe at the bottom right.",
+        "caption": "Freytag's pyramid: in the 1800s, the German writer Gustav Freytag drew the shape of a play as a rise to a peak and a fall.",
+        "credit": {
+          "title": "File:Freytag's Pyramid with English text.svg",
+          "author": "SinjoroFoster",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freytag's_Pyramid_with_English_text.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the diagram. Freytag studied tragedies, so he called the final point *catastrophe*. In the five-part arc on the card, which part sits at that point, where the story settles into its new normal?",
+      "options": [
+        "Exposition",
+        "Climax",
+        "Falling action",
+        "Resolution"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Exposition is at the start (Freytag's *introduction*), where we meet the characters and setting.",
+        "The climax is the peak, the turning point of highest tension, not the end.",
+        "Falling action is the slope on the way down, dealing with the aftermath. The end point comes after it.",
+        null
+      ],
+      "explain": "The last point is the **resolution**, where the story settles into its new normal. In a tragedy that new normal is a disaster, which is why Freytag called it *catastrophe*."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "These events come from a story about Diya and her kite. Put them in the order of the five-part arc.",
+      "items": [
+        "Diya lives in Ahmedabad and has made her own kite for the Uttarayan festival.",
+        "On festival morning the string tangles, and her cousin's kite keeps cutting across hers.",
+        "In the last battle of the day, Diya's kite cuts her cousin's string and soars free.",
+        "Her cousin laughs, and they climb down from the roof to share sweets.",
+        "Next year, the cousins build one giant kite together."
+      ],
+      "explain": "Exposition (Diya, Ahmedabad, her kite), rising action (tangles and a rival), climax (the last battle, the turning point), falling action (the aftermath on the roof), resolution (a new normal: they fly together)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Think of it as a mountain: you climb through the rising action, stand at the peak (climax), then come down the other side. A common mistake is spending too long in exposition and rushing the climax. Get to the mountain quickly, and give the peak the space it deserves."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Label the story mountain",
+      "instructions": "Put each part of the arc on the story mountain, from the flat start to the flat finish.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 300\"><path class=\"line\" d=\"M 30 260 H 150 L 330 50 L 460 190 H 570\" fill=\"none\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle class=\"a1\" cx=\"90\" cy=\"260\" r=\"7\"/><circle class=\"a1\" cx=\"240\" cy=\"155\" r=\"7\"/><circle class=\"a2\" cx=\"330\" cy=\"50\" r=\"9\"/><circle class=\"a1\" cx=\"395\" cy=\"120\" r=\"7\"/><circle class=\"a1\" cx=\"515\" cy=\"190\" r=\"7\"/></svg>",
+          "alt": "A story mountain: a flat line on the left, a long slope up to a sharp peak, a shorter slope down, and a flat line on the right. Marker 1 is on the flat start, 2 on the way up, 3 on the peak, 4 on the way down and 5 on the flat finish.",
+          "caption": "The shape of a story, drawn as a mountain."
+        },
+        "hotspots": [
+          { "x": 15, "y": 86.7, "label": "Exposition" },
+          { "x": 40, "y": 51.7, "label": "Rising action" },
+          { "x": 55, "y": 16.7, "label": "Climax" },
+          { "x": 65.8, "y": 40, "label": "Falling action" },
+          { "x": 85.8, "y": 63.3, "label": "Resolution" }
+        ],
+        "distractors": [
+          "Opening hook"
+        ]
+      },
+      "explain": "You meet the characters on the flat start (**exposition**), climb through the **rising action**, stand on the peak (**climax**), come down through the **falling action** and reach the flat ground of the **resolution**. The opening hook is the first line of the story, not a part of the arc."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't spend the trip at base camp",
+      "body": "Set the scene in a few sentences, not a few pages, and let readers learn the rest on the way up. Then slow down at the peak: the climax deserves the most detail."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Vikram's story about a lost dog spends two pages on his morning routine, then finds the dog in one line. What is the best advice for his next draft?",
+      "options": [
+        "Add even more about the morning so readers know him well",
+        "Cut the opening short and give the search and the finding more space",
+        "Remove the climax so the story stays calm",
+        "Add a second dog so there is more exposition"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the common mistake: too long in exposition. Readers want to get to the mountain.",
+        null,
+        "Without a climax there is no turning point, and the story falls flat.",
+        "More characters means more exposition, which is already too long."
+      ],
+      "explain": "Vikram has made the common mistake: too long in **exposition**, and a rushed **climax**. Get to the mountain quickly, and give the peak the space it deserves."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Direct speech follows firm rules. Put **speech marks** around the exact words spoken, and start a **new paragraph each time a new person speaks**. The punctuation that ends the speech goes **inside** the closing speech marks: *\"Watch out!\" she yelled.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which line is punctuated correctly?",
+      "options": [
+        "\"Is the train late?\" asked Meena.",
+        "\"Is the train late\"? asked Meena.",
+        "Is the train late? asked Meena.",
+        "\"Is the train late? asked Meena.\""
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The question mark ends the spoken words, so it goes **inside** the closing speech marks.",
+        "Speech marks must go around the exact words spoken.",
+        "*asked Meena* is not part of what she said, so the speech marks close before it."
+      ],
+      "explain": "The speech marks wrap only the words Meena says, and the question mark ending her speech sits **inside** them: *\"Is the train late?\" asked Meena.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "When a speech tag such as *he said* follows, the speech ends with a comma (inside the marks) rather than a full stop: *\"I'm not going,\" he muttered.* If the speech carries on after the tag, it picks up again with a lower-case letter: *\"I'm not going,\" he muttered, \"until you say sorry.\"* Getting these small details right instantly makes writing look controlled and professional."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "This line is punctuated correctly: \"We're going to miss the bus.\" said Dad.",
+      "answer": false,
+      "why": "A speech tag (*said Dad*) follows, so the speech should end with a comma inside the marks: \"We're going to miss the bus,\" said Dad.",
+      "explain": "Full stop inside the marks only when the sentence ends there. If a tag follows, use a comma."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Punctuation lives inside",
+      "body": "Think of speech marks as a house: the punctuation that ends the speech lives indoors. Then ask: does a tag like *said Dad* follow? If yes, a full stop turns into a comma."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Zoya and her brother Ali are arguing about the TV remote. When should the writer start a new paragraph?",
+      "options": [
+        "Only when the scene changes to a new place",
+        "Every time the speaker switches between Zoya and Ali",
+        "After every five lines, to keep paragraphs short",
+        "Never; a whole conversation goes in one paragraph"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A new place does need a new paragraph, but so does every change of speaker.",
+        null,
+        "Paragraph length isn't the rule here. The rule is about who is speaking.",
+        "One block of conversation makes it hard to tell who said what."
+      ],
+      "explain": "Start a **new paragraph each time a new person speaks**, so the reader always knows whether Zoya or Ali is talking."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Readers decide fast, so an **opening hook** must earn the second sentence. Strong hooks drop us straight into a moment (*The lift stopped between floors at 3 a.m.*), raise a question (*Nobody warned me the house came with a thirteenth room.*), or unsettle an everyday image (*My grandmother kept her secrets in the freezer.*). Avoid slow warm-ups about waking up and eating breakfast."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/narrative-craft/child-reading.jpg",
+        "width": 780,
+        "height": 1050,
+        "alt": "A black-and-white photo of a young boy in a striped T-shirt holding open a Hindi storybook called Khatta Meetha, reading closely.",
+        "caption": "A young reader with a Pratham Books story. Every reader decides in the first few lines whether to keep going.",
+        "credit": {
+          "title": "File:A child reading a book by Pratham Books - Flickr - Pratham Books.jpg",
+          "author": "Pratham Books from India",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_child_reading_a_book_by_Pratham_Books_-_Flickr_-_Pratham_Books.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo: a reader like this will turn the page only if the first line grabs him. Which opening is the strongest hook?",
+      "options": [
+        "I woke up at seven o'clock and had idli for breakfast.",
+        "This is a story about a boy called Kunal and his school.",
+        "The day the monkeys stole Kunal's homework, nobody believed him.",
+        "It was a normal day, like every other day."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This is the slow warm-up about waking up and eating breakfast that the card warns against.",
+        "Announcing what the story is about gives the reader no question to chase.",
+        null,
+        "A normal day gives the reader no reason to keep going."
+      ],
+      "explain": "*The day the monkeys stole Kunal's homework* drops us into a moment and raises questions (how? why did nobody believe him?), so it **earns the second sentence**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Once you have drafted, read your work aloud. Your ear catches clumsy dialogue, missing showing and a limp opening far better than your eye does — the same read-aloud test that catches punctuation errors also catches flat storytelling."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "shortcut",
+      "title": "Start late",
+      "body": "Draft your story, then cover the first paragraph with your hand. If the story still makes sense from the second paragraph, that is probably your real opening."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Sana has finished her first draft. Which is the best way to find clumsy dialogue and a limp opening?",
+      "options": [
+        "Count the words to make sure it is long enough",
+        "Read it aloud and listen for parts that sound flat or awkward",
+        "Add more adjectives to every sentence",
+        "Check the spelling only"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Length tells you nothing about whether the dialogue or opening works.",
+        null,
+        "More adjectives don't fix flat storytelling, and too many can make it worse.",
+        "Spelling matters, but it won't reveal a limp opening or clumsy dialogue."
+      ],
+      "explain": "Your **ear** catches clumsy dialogue, missing showing and a limp opening far better than your eye, so reading aloud is the best test."
+    }
+  ]
+}

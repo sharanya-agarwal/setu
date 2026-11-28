@@ -1,0 +1,496 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **matrix** is a rectangular array of numbers arranged in rows and columns. Its **order** (or dimension) is written *rows × columns*: a matrix with 2 rows and 3 columns is a **2 × 3** matrix. Each number inside is an **element**, located by its row and column position."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/matrices-determinants/matrix-rows-columns.png",
+        "width": 960,
+        "height": 812,
+        "alt": "An m-by-n matrix inside square brackets. Its elements are written a with two small numbers: a 1,1, a 1,2, a 1,3 along the first row, a 2,1, a 2,2, a 2,3 along the second, and so on. A blue arrow pointing down is labelled m rows, i changes; a red arrow pointing right is labelled n columns, j changes.",
+        "caption": "Every element gets an address: the first small number is its row, the second is its column.",
+        "credit": {
+          "title": "File:Matrix.svg",
+          "author": "Lakeworks",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matrix.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: each element is labelled with its row number first, then its column number. Where is the element labelled **a₂,₃**?",
+      "options": [
+        "Row 3, column 2",
+        "Row 2, column 3",
+        "Row 2, column 2",
+        "In the 23rd place"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That reads the label backwards. The first number is always the row.",
+        null,
+        "The row is right, but the second number, 3, is the column.",
+        "The two small numbers are separate: one for the row and one for the column."
+      ],
+      "explain": "Rows come first, then columns, so a₂,₃ is in **row 2, column 3**: go down to the second row, then across to the third column."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A teacher's mark sheet has 4 students (one per row) and their marks in 3 subjects (one per column). Write its order like 2×3. ___",
+      "accepted": [
+        "4×3",
+        "4x3",
+        "4 x 3",
+        "4 × 3",
+        "4 by 3",
+        "4*3"
+      ],
+      "explain": "4 rows and 3 columns, rows first: the order is **4 × 3**. Writing 3 × 4 would describe a sheet with 3 rows and 4 columns."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Matrices let us handle a whole block of numbers as a single object — a table of sales, the pixels of an image, the coefficients of many equations at once. Two matrices are **equal** only if they have the same order *and* every matching element is equal.\n\nGetting the order right is the first habit to build, because it decides which operations are even allowed."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A matrix with one row (1, 2, 3) is equal to a matrix with one column holding 1, 2 and 3, because they contain the same numbers.",
+      "answer": false,
+      "why": "The first is 1 × 3 and the second is 3 × 1. Equal matrices need the same order as well as the same matching elements.",
+      "explain": "Same numbers are not enough: the **order** must match too, and here 1 × 3 is not 3 × 1."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "R before C",
+      "body": "**R**ows before **C**olumns, just as R comes before C in the alphabet. Rows run across, like rows of seats in a cinema hall; columns stand up, like the pillars holding up the roof."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Addition** is straightforward but has one rule: you can only add matrices of the **same order**, and you add matching elements. So the element in row 1, column 1 of A adds to row 1, column 1 of B, and so on. If the orders differ, addition is simply *not defined*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A has rows (1, 2) and (3, 4). B has rows (5, 0) and (−1, 2). What is the element in **row 2, column 1** of A + B?",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "7"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That subtracts. In A + B, the matching elements are added: 3 + (−1).",
+        "6 is row 1, column 1 (1 + 5). Row 2, column 1 holds 3 in A and −1 in B.",
+        null,
+        "That adds 3 and 4 from the same row of A. Add the matching elements of A and B instead."
+      ],
+      "explain": "Row 2, column 1 holds 3 in A and −1 in B, so in A + B it is 3 + (−1) = **2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Scalar multiplication** means multiplying every element by a single number (a 'scalar'). To find 3A, multiply each element of A by 3. This scales the whole matrix up uniformly."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A has rows (2, −1) and (0, 5). What is the element in row 1, column 2 of 4A? ___",
+      "accepted": [
+        "-4",
+        "−4"
+      ],
+      "explain": "Row 1, column 2 of A is −1, and every element is multiplied by 4: 4 × (−1) = **−4**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Scale a matrix",
+      "instructions": "A has rows (2, 1) and (3, 4). Drag the scalar k and watch every element of kA grow together.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "k",
+          "min": 1,
+          "max": 5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Row 1, column 1",
+            "per": 2
+          },
+          {
+            "label": "Row 1, column 2",
+            "per": 1
+          },
+          {
+            "label": "Row 2, column 1",
+            "per": 3
+          },
+          {
+            "label": "Row 2, column 2",
+            "per": 4
+          }
+        ],
+        "readout": "{x}A has rows ({0}, {1}) and ({2}, {3})."
+      },
+      "challenge": {
+        "scenario": "A fruit seller records crates of mangoes sold as a matrix A with rows (2, 1) and (3, 4). In the festival week, every entry is multiplied by the same number k, and the bottom-right entry becomes 12.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to make the bottom-right entry 12. What is the top-left entry of kA then?",
+          "answer": 6,
+          "unit": "crates",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag k and watch the Row 2, column 2 bar. Stop when it shows 12.",
+          "4 × k = 12 tells you k. Every entry is multiplied by the same k, including the 2 in the top left."
+        ],
+        "explain": "4k = 12 gives k = 3, so the matrix is 3A, with rows (6, 3) and (9, 12). The top-left entry is 3 × 2 = **6**.",
+        "hi": {
+          "scenario": "एक फल-विक्रेता बिके आमों के क्रेट को आव्यूह A के रूप में लिखते हैं, जिसकी पंक्तियाँ (2, 1) और (3, 4) हैं। त्योहार वाले हफ़्ते में हर प्रविष्टि को एक ही संख्या k से गुणा किया जाता है, और नीचे-दाईं प्रविष्टि 12 हो जाती है।",
+          "prompt": "स्लाइडर से नीचे-दाईं प्रविष्टि 12 बनाइए। तब kA की ऊपर-बाईं प्रविष्टि क्या है?",
+          "unit": "क्रेट",
+          "hints": [
+            "k को खिसकाइए और Row 2, column 2 वाली पट्टी देखिए। जब वह 12 दिखाए, तब रुकिए।",
+            "4 × k = 12 से k मिलता है। हर प्रविष्टि उसी k से गुणा होती है, ऊपर-बाईं ओर वाला 2 भी।"
+          ],
+          "explain": "4k = 12 से k = 3, तो आव्यूह 3A है, जिसकी पंक्तियाँ (6, 3) और (9, 12) हैं। ऊपर-बाईं प्रविष्टि 3 × 2 = **6** है।"
+        }
+      },
+      "question": {
+        "prompt": "The slider stops at 5. What would 10A be?",
+        "options": [
+          "Rows (20, 1) and (3, 4)",
+          "Rows (12, 11) and (13, 14)",
+          "Rows (20, 10) and (30, 40)",
+          "Rows (20, 10) and (3, 4)"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "Only the first element was multiplied. A scalar multiplies every element.",
+          "That adds 10 to each element. Scalar multiplication multiplies.",
+          null,
+          "Only the first row was multiplied. Every element, in every row, is scaled."
+        ],
+        "explain": "Multiply every element by 10: 10A has rows **(20, 10) and (30, 40)**. It is still a 2 × 2 matrix."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Both operations keep the order unchanged: adding or scaling a 2 × 2 matrix gives another 2 × 2 matrix. These are the gentle operations — matrix *multiplication* is where the real subtlety lies."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "The scalar visits everyone",
+      "body": "When you multiply a matrix by a number, that number reaches **every** element, in every row and column. A common slip is multiplying only the first row, or only the first element, and copying the rest."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "To multiply two matrices A × B, the **number of columns in A must equal the number of rows in B**. If A is m × n and B is n × p, the product exists and has order **m × p** — the 'inner' numbers must match and the 'outer' numbers give the result's size."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Try two cases: (2 × 3) times (3 × 2), and (2 × 3) times (2 × 3). What's the next step?",
+      "options": [
+        "Both work, because both matrices have 6 elements",
+        "The first works and gives 2 × 2; the second doesn't, because 3 ≠ 2",
+        "The second works and gives 2 × 3; the first doesn't, because the orders differ"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The number of elements doesn't decide it. Compare the inner numbers: columns of A with rows of B.",
+        null,
+        "That is the rule for addition. For multiplication, the inner numbers must match."
+      ],
+      "reveal": "So a (2 × 3) times a (3 × 2) works and gives a 2 × 2 matrix; but a (2 × 3) times a (2 × 3) does *not* — 3 ≠ 2.",
+      "explain": "Inner numbers 3 and 3 match, so the first product exists, with the outer numbers 2 × 2. In the second, the inner numbers are 3 and 2, which don't match."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Each element of the product comes from a 'row-times-column' operation: multiply corresponding entries and add."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/matrices-determinants/matrix-multiplication.png",
+        "width": 960,
+        "height": 845,
+        "alt": "Matrix A with 4 rows and 2 columns on the left, matrix B with 2 rows and 3 columns at the top, and their product, a grid of 4 rows and 3 columns. Row 1 of A and column 2 of B are highlighted in yellow, with arrows meeting at the element in row 1, column 2 of the product. Row 3 of A and column 3 of B are highlighted in green, meeting at row 3, column 3.",
+        "caption": "Row 1 of A meets column 2 of B to make the element in row 1, column 2 of the product.",
+        "credit": {
+          "title": "File:Matrix multiplication diagram 2.svg",
+          "author": "Lakeworks",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matrix_multiplication_diagram_2.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: A is 4 × 2 and B is 2 × 3. What is the order of the product A × B?",
+      "options": [
+        "4 × 3",
+        "2 × 2",
+        "4 × 2",
+        "2 × 3"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "2 and 2 are the inner numbers: they only tell you the product exists. The size comes from the outer numbers.",
+        "That is A's own order. The product takes A's rows and B's columns.",
+        "That is B's own order. The product takes A's rows and B's columns."
+      ],
+      "explain": "Inner numbers 2 and 2 match, so the product exists, and its order is the outer numbers: **4 × 3**. Count the grid in the picture: 4 rows, 3 columns."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Row-times-column: row (1, 2) of A meets column (3, 4) of B. The element they make is ___",
+      "accepted": [
+        "11"
+      ],
+      "explain": "Multiply corresponding entries and add: 1 × 3 + 2 × 4 = 3 + 8 = **11**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Unlike ordinary numbers, matrix multiplication is **not commutative** — A × B is usually not the same as B × A, and one may exist while the other does not."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A is 2 × 3 and B is 3 × 4. A × B exists, so B × A must exist too.",
+      "answer": false,
+      "why": "A × B is (2 × 3)(3 × 4): the inner 3s match. B × A is (3 × 4)(2 × 3): the inner numbers are 4 and 2, which don't match, so B × A does not exist.",
+      "explain": "Order matters in matrix multiplication: one product can exist while the other does not."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Can you multiply them?",
+      "instructions": "Check the inner numbers of each pair, then sort it: does A × B exist or not?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yes",
+            "label": "A × B exists"
+          },
+          {
+            "id": "no",
+            "label": "A × B is not defined"
+          }
+        ],
+        "items": [
+          {
+            "text": "A is 2 × 3, B is 3 × 4",
+            "group": "yes"
+          },
+          {
+            "text": "A is 1 × 2, B is 2 × 1",
+            "group": "yes"
+          },
+          {
+            "text": "A is 3 × 3, B is 3 × 1",
+            "group": "yes"
+          },
+          {
+            "text": "A is 4 × 2, B is 2 × 2",
+            "group": "yes"
+          },
+          {
+            "text": "A is 2 × 3, B is 2 × 3",
+            "group": "no"
+          },
+          {
+            "text": "A is 3 × 1, B is 3 × 1",
+            "group": "no"
+          },
+          {
+            "text": "A is 2 × 2, B is 3 × 2",
+            "group": "no"
+          },
+          {
+            "text": "A is 1 × 4, B is 1 × 4",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "Only the inner numbers decide: columns of A must equal rows of B. (2 × 3)(3 × 4) works because 3 = 3; (2 × 3)(2 × 3) doesn't, because 3 ≠ 2. Same-order matrices can always be added, but they can only be multiplied when they are square."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Inner match, outer size",
+      "body": "Write the two orders side by side: (2 × **3**)(**3** × 4). If the two middle numbers match, the product exists, and the two outside numbers give its size: 2 × 4. If the middle numbers differ, stop: there is no product."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every square matrix has a single number called its **determinant** that captures key information about it. For a 2 × 2 matrix with rows (a, b) and (c, d):\n\n`det = ad − bc`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Multiply the main diagonal (a × d), subtract the other diagonal (b × c). For example, the matrix with rows (3, 1) and (2, 4) has determinant 3 × 4 − 1 × 2 = 12 − 2 = 10."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "ZAkmBOCiNqU",
+        "title": "Intro to determinant notation and computation | Matrices | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 206,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "ZAkmBOCiNqU",
+          "title": "Intro to determinant notation and computation | Matrices | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a determinant is written with straight bars, and a worked example with a negative number in it: multiply one diagonal, then subtract the other."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video's example has a negative element, like this one: rows (1, −2) and (3, 5). What is its determinant?",
+      "options": [
+        "−1",
+        "11",
+        "−11",
+        "7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is 5 − 6. Here b × c = (−2) × 3 = −6, and subtracting a negative adds: 5 − (−6).",
+        null,
+        "That is bc − ad, the wrong way round. Start with the main diagonal: a × d = 1 × 5.",
+        "That adds the elements of the main diagonal and the other one. Multiply along each diagonal first."
+      ],
+      "explain": "ad − bc = 1 × 5 − (−2) × 3 = 5 − (−6) = **11**. Watch the signs: taking away a negative adds."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Down first, then minus",
+      "body": "Start with the diagonal that runs **down** from top-left (a × d), then **subtract** the one that runs up (b × c). Adding them, or doing bc − ad, are the two classic slips: 12 + 2 or 2 − 12 instead of 12 − 2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The determinant matters because a matrix can be 'inverted' (undone) only if its determinant is **not zero**. A determinant of 0 signals a matrix that squashes information and cannot be reversed — crucial when solving systems of equations."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which of these matrices can **not** be inverted?",
+      "options": [
+        "Rows (3, 1) and (1, 2)",
+        "Rows (4, 0) and (0, 4)",
+        "Rows (1, 2) and (3, 4)",
+        "Rows (3, 6) and (1, 2)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "det = 3 × 2 − 1 × 1 = 5, which is not zero, so it can be inverted.",
+        "det = 4 × 4 − 0 × 0 = 16, which is not zero, so it can be inverted.",
+        "det = 1 × 4 − 2 × 3 = −2. Negative is fine: only a determinant of 0 blocks the inverse.",
+        null
+      ],
+      "explain": "For rows (3, 6) and (1, 2), det = 3 × 2 − 6 × 1 = 6 − 6 = **0**, so it squashes information and has no inverse. Notice its first row is just 3 times the second."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Place the determinant",
+      "instructions": "Work out the determinant of the matrix with rows (1, 4) and (3, 2), then put the dot on its value.",
+      "widget": {
+        "type": "number-line",
+        "min": -12,
+        "max": 12,
+        "divisions": 24,
+        "target": 2,
+        "format": "integer",
+        "labelEvery": 2
+      },
+      "explain": "ad − bc = 1 × 2 − 4 × 3 = 2 − 12 = **−10**. A determinant can be negative; it is not zero, so this matrix can still be inverted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Matrices are everywhere in computing. Every rotation, scaling and movement in a **video game or 3D animation** is a matrix multiplying the coordinates of every point on screen, many times a second. **Image filters**, from blur to edge-detection, are matrices sweeping across pixels."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Google's original **PageRank** ranked the whole web using a giant matrix; modern **machine learning** and neural networks are, underneath, oceans of matrix multiplications running on GPUs. Even solving several linear equations at once — in economics, engineering or logistics — is done by manipulating one matrix. Learning matrices now is learning the data structure that quietly powers most modern technology."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: A has rows (4, 1) and (2, 3). What is the determinant of **2A**?",
+      "options": [
+        "20",
+        "40",
+        "10",
+        "80"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That doubles det(A) = 10. But 2A doubles every element, and each diagonal product multiplies two doubled numbers.",
+        null,
+        "10 is the determinant of A itself. Scale every element by 2 first.",
+        "Check the second diagonal: 2A has rows (8, 2) and (4, 6), so b × c = 2 × 4 = 8."
+      ],
+      "explain": "2A has rows (8, 2) and (4, 6). det = 8 × 6 − 2 × 4 = 48 − 8 = **40**, which is 4 times det(A) = 10, because each diagonal product picks up a 2 twice."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Imagery** is not simply 'description', and it is not confined to what can be seen. It is any language that appeals to the senses or that creates a mental picture concrete enough for the reader to inhabit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Categories examiners expect you to name**\n- **Visual** — sight: colour, light, shape. The most common, and the easiest to write about lazily.\n- **Auditory** — sound: \"the murmurous haunt of flies on summer eves\" (Keats).\n- **Tactile** — touch and temperature: clamminess, grit, the chill of a doorknob.\n- **Olfactory** — smell. Rare, and therefore powerful; smell is the sense most bound to memory.\n- **Gustatory** — taste.\n- **Kinaesthetic** — movement and bodily effort: trudging, flinching, the strain of a limb.\n- **Organic** — internal bodily sensation: nausea, thirst, breathlessness, a lurch in the chest."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which sense?",
+      "instructions": "Sort each image by the sense it appeals to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "aud",
+            "label": "Auditory: sound"
+          },
+          {
+            "id": "olf",
+            "label": "Olfactory: smell"
+          },
+          {
+            "id": "tac",
+            "label": "Tactile: touch and temperature"
+          }
+        ],
+        "items": [
+          {
+            "text": "the clatter of steel tiffin boxes",
+            "group": "aud"
+          },
+          {
+            "text": "a pressure cooker whistling next door",
+            "group": "aud"
+          },
+          {
+            "text": "the smell of wet earth after the first rain",
+            "group": "olf"
+          },
+          {
+            "text": "jasmine drifting from the temple steps",
+            "group": "olf"
+          },
+          {
+            "text": "the chill of the marble floor at dawn",
+            "group": "tac"
+          },
+          {
+            "text": "gritty sand between bare toes",
+            "group": "tac"
+          }
+        ]
+      },
+      "explain": "Clatter and whistling are **auditory**; wet earth and jasmine are **olfactory** (smell is rare in poems, and powerful because it is bound to memory); the cold floor and gritty sand are **tactile**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Figurative language** is the machinery that makes imagery do more than depict.\n- **Simile** — an explicit comparison using *like* or *as*. The word 'like' keeps the two things visibly separate.\n- **Metaphor** — an implicit identification: one thing *is* another. Metaphor is stronger because it collapses the distance.",
+      "hi": "**Figurative language** (आलंकारिक भाषा) वह मशीनरी है जिससे बिम्ब केवल चित्र खींचने से आगे बढ़कर काम करने लगता है।\n- **Simile** — *like* या *as* से की गई स्पष्ट तुलना। 'like' शब्द दोनों चीज़ों को साफ़ अलग-अलग दिखता रहने देता है।\n- **Metaphor** — अप्रत्यक्ष पहचान: एक चीज़ दूसरी *है*। यह अधिक सशक्त है, क्योंकि यह दोनों के बीच की दूरी ही मिटा देता है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "\"Before exams, my brother is a volcano.\" Which figure is this?",
+      "options": [
+        "A simile",
+        "A metaphor",
+        "Onomatopoeia",
+        "An oxymoron"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A simile needs *like* or *as*. There is neither here.",
+        null,
+        "No word here imitates a sound.",
+        "An oxymoron yokes two opposite words, like *sweet sorrow*."
+      ],
+      "explain": "The brother *is* a volcano: an implicit identification, a **metaphor**. \"My brother is *like* a volcano\" would be a simile, keeping the two apart."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Tenor and vehicle** — I. A. Richards's indispensable pair. In \"Hope is the thing with feathers\", the **tenor** is *hope* (the real subject) and the **vehicle** is *the bird* (the image used to carry meaning across). Good analysis asks: *what does the vehicle import that a plain word would not?* A bird brings fragility, song, flight, wildness, and the fact that it can leave.",
+      "hi": "- **Tenor and vehicle** — I. A. Richards की दी हुई अनिवार्य जोड़ी। \"Hope is the thing with feathers\" में **tenor** है *hope* (असली विषय) और **vehicle** है *the bird* (वह बिम्ब जो अर्थ को ढोकर लाता है)। अच्छा विश्लेषण यह पूछता है: *vehicle ऐसा क्या साथ लाता है जो कोई सादा शब्द नहीं ला पाता?* पक्षी अपने साथ नाज़ुकपन, गीत, उड़ान, जंगलीपन और यह तथ्य लाता है कि वह छोड़कर जा भी सकता है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In \"Exam season is a pressure cooker\", which is the **tenor**?",
+      "options": [
+        "The pressure cooker",
+        "The steam",
+        "Exam season",
+        "The kitchen"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The pressure cooker is the image that carries the meaning: the vehicle.",
+        "Steam is one association the vehicle brings in, not the real subject.",
+        null,
+        "The kitchen isn't mentioned. Ask: what is the sentence really about?"
+      ],
+      "explain": "The **tenor** is the real subject, *exam season*. The **vehicle** is the pressure cooker, and it imports heat, building pressure and the threat of a whistle or a burst."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "A0edKgL9EgM",
+        "duration": 338,
+        "title": "The art of the metaphor - Jane Hirshfield",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "A0edKgL9EgM",
+          "title": "The art of the metaphor - Jane Hirshfield",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how a metaphor lets you see one thing as another, and what makes a metaphor work."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows how a metaphor lets us see one thing as another. In \"Chandni Chowk is a beehive\", what does the vehicle import?",
+      "options": [
+        "Honey and sweetness",
+        "Crowds, buzzing noise and non-stop busy movement",
+        "Danger from stings",
+        "The colour yellow"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Honey is part of a beehive, but it isn't what the comparison brings to a busy market.",
+        null,
+        "A beehive can sting, but nothing about the market suggests danger here. Context decides which associations count.",
+        "Colour isn't what this comparison is about. Think of what a beehive sounds and feels like."
+      ],
+      "explain": "The vehicle, a beehive, brings **crowds, buzzing and constant motion** into the tenor, the market. Good analysis asks which associations *this* context activates."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Extended metaphor (conceit)** — a single vehicle sustained across a stanza or whole poem.\n- **Personification** — attributing human qualities to a non-human thing.\n- **Symbol** — a concrete object that stands for an abstract idea by convention or by accumulated use within the text (a road for choice, a scar for memory).\n- **Synaesthesia** — describing one sense in terms of another: \"loud perfume\", Keats's wine \"tasting of Flora and the country green\".",
+      "hi": "- **Extended metaphor (conceit)** — एक ही vehicle, जो पूरे छंद या पूरी कविता भर टिका रहता है।\n- **Personification** — किसी अमानवीय वस्तु को मानवीय गुण देना (मानवीकरण)।\n- **Symbol** — कोई ठोस वस्तु, जो परंपरा से या पाठ के भीतर बार-बार प्रयोग से किसी अमूर्त विचार के लिए खड़ी हो जाती है (चुनाव के लिए सड़क, स्मृति के लिए कोई निशान)।\n- **Synaesthesia** — एक इंद्रिय का वर्णन दूसरी इंद्रिय की भाषा में: \"loud perfume\"; Keats की वह wine जो \"tasting of Flora and the country green\" है।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "- **Transferred epithet (hypallage)** — an adjective attached to the 'wrong' noun: Gray's \"the ploughman homeward plods his **weary way**\" — the ploughman is weary, not the road.\n- **Metonymy** — substitution by association (*the Crown* for monarchy). **Synecdoche** — part for whole (*all hands on deck*).\n- **Oxymoron** — two contradictory terms yoked together (*sweet sorrow*); **paradox** — a statement that seems self-contradictory yet reveals a truth.",
+      "hi": "- **Transferred epithet (hypallage)** — विशेषण का 'ग़लत' संज्ञा से जुड़ जाना: Gray की पंक्ति \"the ploughman homeward plods his **weary way**\" — थका हुआ किसान है, रास्ता नहीं।\n- **Metonymy** — संबंध के आधार पर प्रतिस्थापन (*the Crown* यानी राजतंत्र)। **Synecdoche** — अंश से पूर्ण (*all hands on deck*)।\n- **Oxymoron** — दो परस्पर विरोधी शब्दों को साथ जोत देना (*sweet sorrow*); **paradox** — ऐसा कथन जो स्वयं-विरोधी लगे, फिर भी सत्य उजागर करे।"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-poetry-analysis-and-appreciation-l3/ploughing-raichur.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "Farmers in a dry brown field: two pairs of white bullocks pull ploughs while women in bright saris walk behind, sowing seed in the furrows.",
+        "caption": "Ploughing and sowing with bullocks near Raichur, Karnataka. A long day behind a plough is the kind of tiredness Gray writes about.",
+        "credit": {
+          "title": "File:Bullock ploughing sowing groundnut blackeyed peas Raichur Karnataka India.jp.jpg",
+          "author": "Nanditha Gogate, WELL Labs",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullock_ploughing_sowing_groundnut_blackeyed_peas_Raichur_Karnataka_India.jp.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. A poet writes that at sunset the farmer \"walked his aching road back to the village\". The road isn't aching: the farmer is. What is this figure?",
+      "options": [
+        "Personification",
+        "A transferred epithet",
+        "Synaesthesia",
+        "Metonymy"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Personification would make the road act like a person. Here an adjective has simply moved from the farmer to the road.",
+        null,
+        "Synaesthesia mixes the senses, like *loud perfume*. Nothing here does that.",
+        "Metonymy swaps a thing for something associated with it, like *the Crown* for the monarchy."
+      ],
+      "explain": "The adjective *aching* belongs to the farmer but is attached to the road: a **transferred epithet**, just like Gray's \"weary way\"."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The adjective moved house",
+      "body": "In a **transferred epithet** the adjective has moved house: it sits next to the wrong noun. Ask *who or what really feels this?* If the answer is a different noun in the sentence, the epithet has been transferred."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Take Emily Dickinson's opening: **\"Hope is the thing with feathers\"**.\n\n**Move 1 — Identify tenor and vehicle.**\n- Tenor (the real subject): *hope*.\n- Vehicle (the image): *a bird* (the 'little Bird' that keeps so many warm)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Move 2 — List what the vehicle imports.** Do not stop at one association; brainstorm at least four.\n- Lightness and fragility — feathers weigh almost nothing.\n- Song without words — birds sing regardless of audience.\n- Flight — hope can rise, but also depart.\n- Wildness — a bird is not owned; it perches, it is not installed.\n- Warmth — feathers insulate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Try Move 2 on a new metaphor: \"Grief is a monsoon cloud.\" Which is **not** something the vehicle imports?",
+      "options": [
+        "Heaviness",
+        "Darkness that blocks the light",
+        "A sweet taste",
+        "The promise that it will break in rain"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Clouds hang heavy before the rain, so heaviness is a fair association.",
+        "A monsoon cloud does darken the sky, so this one is imported.",
+        null,
+        "Rain breaking from the cloud is a strong association: grief that will at last be cried out."
+      ],
+      "explain": "Heaviness, darkness and the coming rain all come from a monsoon cloud. **A sweet taste** has nothing to do with it. Brainstorm at least four associations, then keep the ones the poem uses."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Move 3 — Notice what is withheld.** Dickinson writes \"the **thing** with feathers\", not \"the bird\". 'Thing' is vague, almost clinical. The effect is uncanny: hope is recognisable by its feathers but is not quite an animal we can name. That refusal makes hope stranger and less domesticated than the comfortable greeting-card reading suggests."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A poet writes \"Fear is the thing with claws\" instead of \"Fear is a cat\". Using Move 3, what does *thing* do?",
+      "options": [
+        "It makes the line rhyme",
+        "It leaves fear unnamed and uncanny, recognisable by its claws but never tamed",
+        "It shows the poet didn't know the word for the animal",
+        "It makes fear sound cute and friendly"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing here rhymes. Think about what the vague word withholds.",
+        null,
+        "Treat it as a choice, the way Dickinson's *thing* is a choice.",
+        "\"Cat\" might sound cute. \"Thing\" does the opposite: it is vague, almost clinical."
+      ],
+      "explain": "Like Dickinson's *thing*, the vague word **withholds the comfort of naming**: we recognise fear by its claws, but it is stranger and less tame than any animal we could name."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Move 4 — Link to the poem's argument.** Because the vehicle can fly away, the metaphor carries its own fragility; because it \"never stops at all\", the poem insists it does not. The metaphor and the claim are in productive tension, which is far more interesting than 'the poet compares hope to a bird'."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Model paragraph sentence:** *By choosing feathers as her vehicle, Dickinson imports both the persistence of birdsong and the constant possibility of flight, so that hope is defined by the very lightness that makes it liable to leave; her substitution of \"thing\" for \"bird\" withholds the comfort of naming, leaving hope recognisable but never quite tamed.*"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the four moves for unpacking a metaphor in order.",
+      "items": [
+        "Identify the tenor and the vehicle",
+        "List what the vehicle imports",
+        "Notice what is withheld",
+        "Link it to the poem's argument"
+      ],
+      "explain": "Tenor and vehicle → what the vehicle imports → what is withheld → the link to the poem's argument. That takes you far beyond \"the poet compares hope to a bird\"."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Error 1 — Listing devices.** \"The poet uses a simile, a metaphor and personification.\" This is a shopping list. Choose *one* image and go three sentences deep instead of nine images one sentence deep. Depth always outscores coverage in IGCSE AO2, IB MYP Criterion B/C, and the top band of CBSE and ICSE literature descriptors."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Error 2 — Paraphrase in disguise.** \"The poet says the fog rubs its back on the windows, which means the fog is near the windows.\" You have restated, not analysed. Test yourself: does your sentence contain a word about *effect* — *suggests*, *implies*, *unsettles*, *reduces*, *elevates*, *makes the reader feel*? If not, it is paraphrase."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which sentence is **paraphrase in disguise**?",
+      "options": [
+        "The poet says the river swallowed the boats, which means the boats sank.",
+        "The verb \"swallowed\" makes the river a hungry animal, so the boats seem eaten rather than lost.",
+        "By giving the river a mouth, the poet makes the flood feel deliberate and cruel."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This one has an effect-word idea in it: the river becomes an animal, and the boats seem *eaten*. That is analysis.",
+        "This says what the image does to the reader (deliberate, cruel). That is analysis, not paraphrase."
+      ],
+      "explain": "\"Which means the boats sank\" just restates the line. There is no word about **effect**. The other two say what the image *does*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Error 3 — Generic connotation.** \"Red symbolises danger and passion.\" Only if the poem makes it so. Always anchor connotation in *this* text: red is danger in a poem about traffic, and marriage in a poem about a bride's *sindoor*. Context governs."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In a poem about a bride's red *sindoor*, it is safe to write \"red symbolises danger\".",
+      "answer": false,
+      "why": "Connotation must be anchored in this text. Here red points to marriage, not danger.",
+      "explain": "Red is danger in a poem about traffic, and marriage in a poem about *sindoor*. **Context governs.**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**A reliable analytical sentence frame**\n`By describing X as Y, the poet imports the associations of A and B, which recasts X as C and therefore makes the reader feel D.`\n\nWorked into practice with Eliot's fog: *By describing the fog as something that \"rubs its back upon the window-panes\", Eliot imports the associations of a cat — stealth, indifference, self-absorption — which recasts the industrial evening as a creature that touches the city without caring about it, and leaves the reader with the sense of a world that is animate but unconcerned.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Use the sentence frame on \"The classroom was a cage\": *By describing the classroom as a cage, the poet imports the associations of…*",
+      "options": [
+        "school uniforms and timetables",
+        "confinement and lost freedom",
+        "the colour of the classroom walls",
+        "friendship and fun"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Those belong to the tenor, the classroom. The frame asks what the vehicle, the cage, brings in.",
+        null,
+        "Nothing about a cage suggests a colour. Ask what a cage is for.",
+        "A cage brings the opposite associations."
+      ],
+      "explain": "A cage imports **confinement and lost freedom**, which recasts the classroom as a trap and makes the reader feel the pupils' restlessness."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The effect-word test",
+      "body": "Reread each sentence you write. Does it contain an effect word: *suggests, implies, unsettles, reduces, elevates, makes the reader feel*? If not, it is probably paraphrase. Add one, then explain *why*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Metaphor is not decoration; it decides what people believe. Studies in cognitive linguistics have shown that describing crime as a *beast* stalking a city leads readers to propose more policing, while describing the same statistics as a *virus* infecting a city leads the same readers to propose social reform. The facts did not change; the vehicle did."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Readers who saw crime called a *beast* wanted more policing; readers who saw it called a *virus* wanted social reform. What had changed?",
+      "options": [
+        "The crime statistics",
+        "Only the vehicle",
+        "The readers' ages",
+        "The tenor"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The statistics were the same in both versions.",
+        null,
+        "Nothing in the study is about age. Look at what was different in the wording.",
+        "The tenor, crime in the city, stayed the same."
+      ],
+      "explain": "The facts didn't change; **the vehicle did**. A beast is fought, a virus is treated, and readers followed the metaphor."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "You meet this daily.\n- Public health during epidemics is described as a *war*, complete with *frontline* workers and *battles* — which valorises sacrifice and quietly makes questioning strategy sound like disloyalty.\n- Immigration is described in *fluid* metaphors — *waves*, *floods*, *influx* — which imports the associations of a natural disaster requiring barriers rather than of people requiring processes.",
+      "hi": "यह आपको रोज़ मिलता है।\n- महामारी के समय जन-स्वास्थ्य को *war* बताया जाता है, *frontline* कर्मियों और *battles* समेत — इससे बलिदान महिमामंडित होता है और रणनीति पर सवाल उठाना चुपचाप बेवफ़ाई-सा लगने लगता है।\n- प्रवास को तरल (*fluid*) रूपकों में कहा जाता है — *waves*, *floods*, *influx* — जो साथ लाते हैं किसी प्राकृतिक आपदा के भाव, जिसके लिए दीवारें चाहिए; न कि उन लोगों के भाव, जिनके लिए प्रक्रियाएँ चाहिए।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- The economy is described as a *body* that must not be *shocked*, or a *household* that must *balance its books*, and each vehicle licenses entirely different policies.\n- Advertising sells the vehicle, not the product: a car is *freedom*, a phone is *a window*, an insurance policy is *an umbrella*.\n\nThe skill you practise on Keats is a defence. Once you habitually ask *what is the tenor, what is the vehicle, and what is the vehicle smuggling in?*, headlines and campaign slogans become legible as arguments rather than descriptions. That is close reading working as citizenship.",
+      "hi": "- अर्थव्यवस्था को कभी ऐसा *body* कहा जाता है जिसे *shocked* नहीं करना, तो कभी ऐसा *household* जिसे *balance its books* करना ही है — और हर vehicle बिल्कुल अलग नीतियों को जायज़ ठहरा देता है।\n- विज्ञापन उत्पाद नहीं, vehicle बेचता है: कार है *freedom*, फ़ोन है *a window*, बीमा पॉलिसी है *an umbrella*।\n\nKeats पर आप जो कौशल साधते हैं, वही आपका बचाव है। जब आप आदतन पूछने लगें कि *tenor क्या है, vehicle क्या है, और vehicle चुपके से भीतर क्या ले आ रहा है?*, तब सुर्ख़ियाँ और नारे वर्णन नहीं, तर्क की तरह पढ़े जाने लगते हैं। यही निकट-पठन (close reading) का नागरिकता के रूप में काम करना है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "An advert says: \"This phone is your window to the world.\" What is the advert really selling?",
+      "options": [
+        "The phone's screen size",
+        "The associations of the vehicle: openness, a view, a way out",
+        "A new kind of window",
+        "Nothing: it's just a description"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Screen size is a fact about the product. The advert is selling a feeling.",
+        null,
+        "*Window* is the vehicle, not the product.",
+        "Metaphor is never just description: the vehicle smuggles in associations."
+      ],
+      "explain": "Advertising sells the vehicle, not the product. A window imports **openness and a view of the world**, which the phone borrows."
+    }
+  ]
+}

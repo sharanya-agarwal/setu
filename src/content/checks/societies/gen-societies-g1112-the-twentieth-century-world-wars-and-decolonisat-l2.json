@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The victors met at Paris in 1919 with clashing aims. The **'Big Three'** were Woodrow Wilson (USA, idealist — his *Fourteen Points* stressed *self-determination* and a League of Nations), David Lloyd George (Britain, pragmatic), and Georges Clemenceau (France, determined to weaken Germany permanently)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l2/big-four-paris-1919.jpg",
+        "width": 960,
+        "height": 677,
+        "alt": "A black-and-white photo of four older men in dark suits sitting in armchairs in a room full of books and paintings, with three younger men standing behind them.",
+        "caption": "The leaders at the Paris Peace Conference, 1919. Seated from left: Vittorio Orlando (Italy), David Lloyd George (Britain), Georges Clemenceau (France) and Woodrow Wilson (USA).",
+        "credit": {
+          "title": "File:Big Four (World War I) in 1919.jpg",
+          "author": "Unknown authorUnknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Four_(World_War_I)_in_1919.jpg"
+        }
+      },
+      "say": "Here are the peacemakers in Paris in 1919. Three of them are the Big Three."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of the leaders in Paris. Which demand would Clemenceau, the man second from the right, most likely make?",
+      "options": [
+        "Every people should choose its own government",
+        "Germany must be weakened so it can never attack France again",
+        "A League of Nations is more important than punishing Germany"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Self-determination was Woodrow Wilson's idea, from his Fourteen Points.",
+        null,
+        "The League was Wilson's great hope. Clemenceau wanted security for France first."
+      ],
+      "explain": "Clemenceau led France, which had been invaded twice in fifty years. He was **determined to weaken Germany permanently**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **Treaty of Versailles** (28 June 1919) imposed on Germany:\n\n- **Territorial loss** — Alsace-Lorraine returned to France; the Polish Corridor and Danzig separated East Prussia; the Saar and colonies placed under League *mandates*.\n- **Military limits** — army capped at 100,000, no air force or submarines, and a *demilitarised Rhineland*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Article 231** — the 'war guilt' clause forcing Germany to accept responsibility.\n- **Reparations** — fixed in 1921 at **132 billion gold marks**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "LAMB",
+      "body": "Remember the Treaty of Versailles as **LAMB**: **L**and lost, **A**rmy cut to 100,000, **M**oney (reparations of 132 billion gold marks), **B**lame (Article 231). Four letters, four kinds of term."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort the terms",
+      "instructions": "Tap each term of the Treaty of Versailles into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "land",
+            "label": "Land lost"
+          },
+          {
+            "id": "army",
+            "label": "Military limits"
+          },
+          {
+            "id": "money",
+            "label": "Money and blame"
+          }
+        ],
+        "items": [
+          {
+            "text": "Alsace-Lorraine returned to France",
+            "group": "land"
+          },
+          {
+            "text": "The Polish Corridor cuts off East Prussia",
+            "group": "land"
+          },
+          {
+            "text": "Colonies placed under League mandates",
+            "group": "land"
+          },
+          {
+            "text": "Army capped at 100,000 men",
+            "group": "army"
+          },
+          {
+            "text": "No air force or submarines",
+            "group": "army"
+          },
+          {
+            "text": "The Rhineland demilitarised",
+            "group": "army"
+          },
+          {
+            "text": "Article 231, the 'war guilt' clause",
+            "group": "money"
+          },
+          {
+            "text": "132 billion gold marks in reparations",
+            "group": "money"
+          }
+        ]
+      },
+      "explain": "Land: Alsace-Lorraine, the Polish Corridor and Danzig, the colonies. Military: 100,000 men, no air force or submarines, a demilitarised Rhineland. Money and blame: **reparations** and **Article 231**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Germans across the political spectrum condemned the treaty as a *Diktat* (dictated peace). Crucially, the US Senate then rejected the treaty and the League, so the new **League of Nations** lacked its most powerful potential member from the start."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The USA, whose president first called for a League of Nations, became its most powerful member.",
+      "answer": false,
+      "why": "The US Senate rejected both the treaty and the League, so the League lacked its most powerful potential member from the start.",
+      "explain": "Wilson proposed the League, but his own Senate refused to join. The League began without the USA."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Trace how economic shocks fed political collapse in Germany — a model of *structural* causation.\n\n- **1923** — hyperinflation destroyed savings after France occupied the Ruhr over missed reparations."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l2/billion-mark-note-1923.jpg",
+        "width": 500,
+        "height": 336,
+        "alt": "An old, creased German banknote marked 1000 Mark, with a portrait of a bearded man, stamped across in red with a new value: one billion marks.",
+        "caption": "A German 1000-mark note from December 1922, overprinted in red in 1923 to make it worth one billion (eine Milliarde) marks.",
+        "credit": {
+          "title": "File:Eintausend Mark Reichsbanknote 15. Dezember 1922 Eine Milliarde Mark German Weimar Republic 1000 marks bill overprinted overstamped 1 billion inflation period 1923 Portrait mintmaster J Herz (Holocaust exhibition HL-senteret Oslo 20.jpg",
+          "author": "Wolfmann",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eintausend_Mark_Reichsbanknote_15._Dezember_1922_Eine_Milliarde_Mark_German_Weimar_Republic_1000_marks_bill_overprinted_overstamped_1_billion_inflation_period_1923_Portrait_mintmaster_J_Herz_(Holocaust_exhibition_HL-senteret_Oslo_20.jpg"
+        }
+      },
+      "say": "Prices rose so fast in 1923 that old notes were simply stamped with a bigger number."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the banknote: in a few months a 1000-mark note had to be restamped as one billion marks. A German family had saved 10,000 marks before the war. What happened to their savings in 1923?",
+      "options": [
+        "They became worth a fortune",
+        "They became almost worthless",
+        "They stayed exactly the same",
+        "The government paid them back in gold"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Prices soared, not savings. 10,000 marks still said 10,000 marks.",
+        null,
+        "The number on the savings stayed the same, but what it could buy collapsed.",
+        "There was no such repayment. Hyperinflation destroyed savings."
+      ],
+      "explain": "**Hyperinflation destroyed savings**: when a loaf costs billions of marks, 10,000 marks buys nothing. Families who lost everything stopped trusting the Weimar Republic."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "It is 1924 and Germany's money has been reset. What helps the economy recover?",
+      "options": [
+        "Germany stops paying all reparations for good",
+        "Reparations are rescheduled and US loans fund a recovery",
+        "Germany wins back its colonies"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Reparations were rescheduled, not cancelled, in the 1920s.",
+        null,
+        "The colonies stayed under League mandates."
+      ],
+      "reveal": "- **1924-1929** — the Dawes (1924) and Young (1929) plans rescheduled reparations and US loans funded a fragile recovery, the 'Golden Twenties'.",
+      "explain": "The **Dawes** (1924) and **Young** (1929) plans made reparations easier to pay, and **American loans** paid for the recovery. That made Germany depend on the USA."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Germany's recovery runs on American loans. What happens next, in October 1929?",
+      "options": [
+        "The Wall Street Crash ends American lending",
+        "The USA cancels all of Germany's debts",
+        "Germany joins the USA in the League of Nations"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The opposite: American banks wanted their money back.",
+        "The USA never joined the League."
+      ],
+      "reveal": "- **October 1929** — the **Wall Street Crash** ended American lending and triggered the Great Depression.",
+      "explain": "When the **Wall Street Crash** hit, American lending stopped and the **Great Depression** spread to Germany."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **1930-1933** — German unemployment climbed past **6 million**; coalition government collapsed; presidents ruled by emergency decree (Article 48); the Nazi vote surged from 2.6% (1928) to 37% (July 1932)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The Nazi vote rose from 2.6% in 1928 to 37% in July 1932. Roughly how many times bigger was it?",
+      "options": [
+        "About 3 times",
+        "About 14 times",
+        "About 35 times",
+        "About 1.4 times"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "3 × 2.6 is under 8%. The vote grew far more than that.",
+        null,
+        "That is the difference in percentage points (37 − 2.6 ≈ 34), not how many times bigger.",
+        "37 is not just a little more than 2.6. Divide 37 by 2.6."
+      ],
+      "explain": "37 ÷ 2.6 ≈ **14**. In four years of Depression the Nazis went from a fringe party to the largest party in the Reichstag."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The Nazis are now the largest party. What's the next step in Hitler's road to power?",
+      "options": [
+        "He wins over half the votes and is elected president",
+        "He seizes Berlin in an army coup",
+        "He is appointed Chancellor, then the Enabling Act lets him rule by decree"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The Nazis never won a majority in a free election; their best was 37%.",
+        "Hitler came to power legally, by appointment, not by a coup.",
+        null
+      ],
+      "reveal": "- **30 January 1933** — Hitler is appointed Chancellor; the **Enabling Act** (March 1933) then lets him rule by decree.",
+      "explain": "Hitler was **appointed** Chancellor on 30 January 1933. The **Enabling Act** of March 1933 then let him make laws without parliament."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The sequence shows a general lesson: *economic despair can hollow out democracies from within*. Without the Depression, the Nazi breakthrough is very hard to explain."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "jFICRFKtAc4",
+        "duration": 337,
+        "title": "How did Hitler rise to power? - Alex Gendler and Anthony Hazard",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "jFICRFKtAc4",
+          "title": "How did Hitler rise to power? - Alex Gendler and Anthony Hazard",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how anger at the peace of 1919, hyperinflation and the Depression helped the Nazis, and how a democracy was dismantled from inside."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video and the lesson both stress economic shocks. Which shock does the lesson say best explains the Nazi breakthrough of 1930-1933?",
+      "options": [
+        "The Great Depression after the Wall Street Crash",
+        "The Dawes Plan of 1924",
+        "The 'Golden Twenties' recovery"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The Dawes Plan helped Germany recover; in those years the Nazis were weak.",
+        "In the good years the Nazis won only 2.6% (1928). Their surge came with the slump."
+      ],
+      "explain": "Unemployment past **6 million** after the Crash made voters desperate. Without the **Depression**, the Nazi breakthrough is very hard to explain."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Fascism** is an ultranationalist, anti-democratic and anti-Marxist ideology built around a totalitarian one-party state, a cult of the leader, and expansion through force. It rose first in Mussolini's Italy (1922) and was radicalised by Hitler's racial Nazism."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which of these is NOT a feature of fascism?",
+      "options": [
+        "A cult of the leader",
+        "Expansion through force",
+        "Free elections between many parties",
+        "Hostility to Marxism"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A cult of the leader is a core feature: think of Mussolini and Hitler.",
+        "Expansion through force is a core feature of fascism.",
+        null,
+        "Fascism is anti-Marxist, so this is one of its features."
+      ],
+      "explain": "Fascism builds a **totalitarian one-party state**. Free, competitive elections are exactly what it destroys."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The League of Nations was supposed to keep peace through **collective security** — the idea that aggression against one member is met by all. It failed its major tests:\n\n- **Manchuria (1931)** — Japan seized Chinese Manchuria; the League condemned but could not act, and Japan simply walked out.\n- **Abyssinia/Ethiopia (1935)** — Italy invaded; League sanctions were weak and excluded oil, and the aggression succeeded."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "When Japan seized Manchuria in 1931, League of Nations forces made Japan withdraw.",
+      "answer": false,
+      "why": "The League condemned Japan but could not act, and Japan simply walked out of the League.",
+      "explain": "The League had no army of its own. Words without force did not stop Japan, or Italy in Abyssinia four years later."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Each failure showed dictators that the League was toothless without great-power will and armed force behind it. Collective security *on paper* proved no substitute for a credible willingness to fight."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Faced with Hitler's serial treaty-breaking, Britain and France chose **appeasement** — making concessions to avoid war. The steps:\n\n- **March 1936** — remilitarisation of the Rhineland (no Allied response).\n- **March 1938** — *Anschluss*, the union with Austria."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Place the first step",
+      "instructions": "Put the dot on the year German troops marched into the demilitarised Rhineland.",
+      "widget": {
+        "type": "number-line",
+        "min": 1930,
+        "max": 1940,
+        "divisions": 10,
+        "target": 6,
+        "format": "integer"
+      },
+      "explain": "The Rhineland was remilitarised in **March 1936**, breaking Versailles. Britain and France did nothing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **September 1938** — the **Munich Agreement** handed Germany the Sudetenland; Chamberlain claimed 'peace for our time'.\n- **March 1939** — Hitler seized the *rest* of Czechoslovakia, exposing appeasement's failure."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l2/chamberlain-munich-1938.jpg",
+        "width": 500,
+        "height": 371,
+        "alt": "A black-and-white photo of a large crowd of men in hats at an airfield, gathered round a man in a dark coat who holds up a sheet of paper beside microphones and cameras. The tail of an aeroplane is behind him.",
+        "caption": "Neville Chamberlain back in Britain from Munich, 30 September 1938, holding up the paper he signed with Hitler.",
+        "credit": {
+          "title": "File:MunichAgreement.jpg",
+          "author": "Ministry of Information official photographer",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MunichAgreement.jpg"
+        }
+      },
+      "say": "Chamberlain holds up the agreement he signed with Hitler at Munich."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: Chamberlain holds up the Munich paper and promises peace. What happened about six months later that exposed appeasement's failure?",
+      "options": [
+        "Hitler handed the Sudetenland back",
+        "Hitler seized the rest of Czechoslovakia",
+        "Britain and France declared war straight away",
+        "The USA joined the League of Nations"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "He did the opposite: he took even more land.",
+        null,
+        "War came in September 1939, after Poland was invaded, not in March.",
+        "The USA never joined the League."
+      ],
+      "explain": "In **March 1939** Hitler took the rest of Czechoslovakia, land that was not German-speaking at all. His promises could not be trusted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **23 August 1939** — the **Nazi-Soviet Pact** secretly divided Poland and freed Hitler from a two-front war.\n- **1 September 1939** — Germany invaded Poland; Britain and France declared war on **3 September 1939**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why did the Nazi-Soviet Pact of August 1939 make Hitler confident enough to invade Poland?",
+      "options": [
+        "It made Britain promise not to fight",
+        "It freed him from the risk of a two-front war",
+        "It gave him the whole of Poland without fighting"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Britain was not part of the pact, and it declared war on 3 September.",
+        null,
+        "The pact secretly divided Poland between Germany and the USSR; it still had to be invaded."
+      ],
+      "explain": "With the USSR on his side, Hitler would not face Russia in the east while fighting in the west: the **two-front war** Germany had feared since 1914."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "The debate is genuine: defenders say appeasement bought time to rearm and reflected public revulsion at another war; critics say it emboldened Hitler and squandered chances to stop him cheaply. A strong answer avoids treating 1939 as caused by Versailles *alone* — it weaves together Versailles grievances, the Depression, ideology, and diplomatic miscalculation."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Not Versailles alone",
+      "body": "A common trap: *Versailles caused the Second World War.* Use four strands instead: **Versailles** grievances, the **Depression**, Nazi **ideology**, and **diplomatic miscalculation** such as appeasement. Show how they combined."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Aarav says, 'Appeasement was simply cowardice.' Which reply shows the strongest historical thinking?",
+      "options": [
+        "He is right; there is nothing more to say.",
+        "Appeasement had nothing to do with the war.",
+        "Defenders say it bought time to rearm and matched public horror of another war; critics say it emboldened Hitler. Weigh both."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That takes one side without weighing the evidence. The debate is genuine.",
+        "Appeasement shaped the road to 1939 directly, from the Rhineland to Munich.",
+        null
+      ],
+      "explain": "Strong answers weigh both sides of the **appeasement** debate and connect it to the other causes of 1939."
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **force** is simply a push or a pull. You cannot see a force, but you can always see what it *does*: forces can make an object speed up, slow down, change direction or change shape. Forces are measured in **newtons** (N) using a device called a newton meter."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Usually several forces act on an object at once, and what matters is whether they are balanced. When the forces are **balanced**, they cancel out and the object's motion does not change: a stationary object stays still, and a moving object keeps going at a steady speed in a straight line. When the forces are **unbalanced**, there is an overall push in one direction, and the object's motion *changes* — it speeds up, slows down or turns."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Balanced is boring",
+      "body": "**Balanced = boring**: nothing about the motion changes. Still things stay still; moving things keep the same speed in the same straight line. **Unbalanced = change**: faster, slower or turning. If anything about the motion changes, an unbalanced force is at work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Picture a tug-of-war. While both teams pull equally hard, the rope does not move: the forces are balanced. The moment one team pulls harder, the forces become unbalanced and the rope shoots towards the stronger side. Every change in motion, anywhere, is the fingerprint of an unbalanced force."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/forces-motion/tug-of-war-pushkar.jpg",
+        "width": 350,
+        "height": 245,
+        "alt": "Women in bright orange and red saris and head-scarves lean back as they pull hard on a thick rope in a tug-of-war.",
+        "caption": "A tug-of-war at the Pushkar Fair in Rajasthan. Each team pulls the rope towards itself.",
+        "credit": {
+          "title": "File:Tug of war, at Pushkar Fair, Rajasthan.jpg",
+          "author": "Sumith Meher from Sydney, Australia",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tug_of_war%2C_at_Pushkar_Fair%2C_Rajasthan.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: this team leans back and pulls the rope to the left with **650 N**. The other team, out of the picture on the right, pulls with **500 N**. What happens to the rope?",
+      "options": [
+        "It doesn't move, because both teams are pulling",
+        "It moves towards the right-hand team",
+        "It moves towards the left-hand team",
+        "It moves left, then right, then stops"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The rope stays still only when both pulls are equal. 650 N and 500 N are not equal, so the forces are unbalanced.",
+        "The right-hand team pulls with the smaller force. The rope moves towards the stronger pull.",
+        null,
+        "While one side keeps pulling harder, the overall push stays in one direction, so the rope keeps moving that way."
+      ],
+      "explain": "650 N is bigger than 500 N, so the forces are **unbalanced** and the rope moves towards the **left-hand team**, the stronger side. The overall push is 650 − 500 = 150 N to the left."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "emZftp_UBKs",
+        "duration": 433,
+        "title": "Forces | Middle school physics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "emZftp_UBKs",
+          "title": "Forces | Middle school physics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what a force is, some different types of force, and what happens when two forces act on one object in the same direction or in opposite directions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "As in the video, two forces act on a box in opposite directions: **10 N to the right** and **4 N to the left**. What is the overall force on the box?",
+      "options": [
+        "6 N to the right",
+        "14 N to the right",
+        "6 N to the left",
+        "0 N, because the forces are balanced"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Adding works when the forces point the same way. These point in opposite directions, so one cancels out part of the other.",
+        "The overall force points the same way as the bigger force, and 10 N is to the right.",
+        "Balanced forces are equal and opposite. 10 N and 4 N are not equal, so there is an overall push left over."
+      ],
+      "explain": "Opposite forces cancel each other out as far as they can: 10 − 4 = **6 N**, pointing the way of the bigger force, **to the right**. Because the forces are unbalanced, the box's motion will change, just like the rope in a tug-of-war."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Balanced or unbalanced?",
+      "instructions": "Ask yourself: is the motion changing? Tap each situation into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "balanced",
+            "label": "Balanced forces"
+          },
+          {
+            "id": "unbalanced",
+            "label": "Unbalanced forces"
+          }
+        ],
+        "items": [
+          {
+            "text": "A school bag lying still on a desk",
+            "group": "balanced"
+          },
+          {
+            "text": "A car cruising at a steady 60 km/h on a straight road",
+            "group": "balanced"
+          },
+          {
+            "text": "A tug-of-war rope that isn't moving",
+            "group": "balanced"
+          },
+          {
+            "text": "A lift going up at a steady speed",
+            "group": "balanced"
+          },
+          {
+            "text": "A bus pulling away from a bus stop",
+            "group": "unbalanced"
+          },
+          {
+            "text": "A cyclist braking at a red light",
+            "group": "unbalanced"
+          },
+          {
+            "text": "An auto-rickshaw going round a bend",
+            "group": "unbalanced"
+          },
+          {
+            "text": "A mango falling faster and faster from a tree",
+            "group": "unbalanced"
+          }
+        ]
+      },
+      "explain": "Balanced forces leave motion unchanged: the bag stays still, and the car, the lift and the rope keep doing exactly what they were doing. The bus speeds up, the cyclist slows down, the mango falls faster and faster, and the auto-rickshaw changes direction, so each of those has an **unbalanced** force on it. A steady speed in a straight line still counts as balanced."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two forces shape almost everything you do. **Friction** acts between surfaces that rub together, and it always acts to *oppose* motion — it tries to slow moving things down. Friction can be a nuisance, wearing out shoes and machine parts, but it is also essential: without it your feet could not grip the ground and a car's brakes would not work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Gravity** is a force of attraction that pulls objects towards each other. On Earth, gravity pulls everything downwards towards the centre of the planet, and the size of this pull on an object is called its **weight**. It is gravity that makes a dropped ball fall and keeps you pressed into your chair."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A coconut drops from a tall palm tree in Kerala. Which force pulls it down, and what is that pull on the coconut called?",
+      "options": [
+        "Friction, and the pull is called its speed",
+        "Gravity, and the pull is called its weight",
+        "Gravity, and the pull is called its friction",
+        "Air resistance, and the pull is called its weight"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Friction acts between surfaces rubbing together, and it slows things down. Nothing is rubbing on a falling coconut to pull it down.",
+        null,
+        "Gravity is right, but friction is a different force. The size of gravity's pull on an object has its own name.",
+        "Air resistance pushes against a falling object, so it slows the fall. The downward pull comes from somewhere else."
+      ],
+      "explain": "**Gravity** pulls the coconut down towards the centre of the Earth, and the size of that pull is the coconut's **weight**. Friction and air resistance both oppose motion: they slow things down, they don't pull them down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A close relative is **air resistance**, a kind of friction between an object and the air it moves through. It is why a feather drifts down slowly while a stone plummets, and why parachutes work: a large parachute catches a lot of air, greatly increasing the air resistance and slowing a skydiver to a safe landing speed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/forces-motion/parachute-landing.jpg",
+        "width": 500,
+        "height": 582,
+        "alt": "A skydiver hangs beneath a wide purple and yellow parachute, floating down towards a grassy field at sunset, with a second parachute further away in the sky.",
+        "caption": "A skydiver drifting down under an open parachute, just before landing in a field.",
+        "credit": {
+          "title": "File:Parachute Landing at Sunset Over Open Field.jpg",
+          "author": "Rstpch",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parachute_Landing_at_Sunset_Over_Open_Field.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the parachute is wide open and the skydiver is drifting down slowly. Which force has the open parachute made much bigger?",
+      "options": [
+        "Gravity",
+        "The skydiver's weight",
+        "Friction with the ground",
+        "Air resistance"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A parachute can't switch gravity off or turn it up. Gravity pulls the skydiver down just as hard as before.",
+        "The skydiver weighs exactly the same with the parachute open. Something else is pushing up against that weight.",
+        "The skydiver is still in the air, so nothing is rubbing on the ground yet.",
+        null
+      ],
+      "explain": "The wide parachute catches a lot of air, so it greatly increases the upward **air resistance**. Gravity and the skydiver's weight don't change at all. The bigger push from the air works against the weight and slows the fall to a safe landing speed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Speed** tells you how quickly something moves — how much distance it covers in a certain time. It is calculated with one of the most useful relationships in physics:\n\n**speed = distance ÷ time**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "If distance is measured in metres and time in seconds, speed comes out in **metres per second** (m/s). For example, a cyclist who covers 100 metres in 20 seconds is travelling at 100 ÷ 20 = 5 m/s. The same relationship can be rearranged: distance = speed × time, and time = distance ÷ speed, so knowing any two quantities lets you find the third."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Priya runs 240 metres around the school ground in 30 seconds. Her speed is ___ m/s.",
+      "accepted": [
+        "8"
+      ],
+      "explain": "speed = distance ÷ time = 240 ÷ 30 = **8 m/s**. She covers 8 metres in every second of the run."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "The speed triangle",
+      "body": "Draw a triangle with **D** (distance) on top and **S** (speed) and **T** (time) side by side underneath. Cover the one you want. D over S and T says divide; S next to T says multiply. Cover S: D ÷ T. Cover T: D ÷ S. Cover D: S × T."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Race the clock",
+      "instructions": "A cyclist rides at 5 m/s and a car drives at 15 m/s. Drag the time and watch how far each one goes.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Time (seconds)",
+          "min": 0,
+          "max": 20,
+          "start": 4
+        },
+        "bars": [
+          {
+            "label": "Cyclist, 5 m/s",
+            "per": 5
+          },
+          {
+            "label": "Car, 15 m/s",
+            "per": 15
+          }
+        ],
+        "unit": "m",
+        "readout": "After {x} seconds the cyclist has gone {0} m and the car {1} m. The car is 3 times faster, so it always goes 3 times as far."
+      },
+      "challenge": {
+        "scenario": "A car at 15 m/s and a cyclist at 5 m/s set off together from the school gate along the same road. The road crossing is 150 m away.",
+        "target": {
+          "x": 10
+        },
+        "ask": {
+          "prompt": "Use the slider to get the car to the crossing. How far has the cyclist gone at that moment?",
+          "answer": 50,
+          "unit": "m",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the Time slider and watch the Car bar. Stop when it shows 150 m, then read the Cyclist bar.",
+          "For the car, time = distance ÷ speed. Then for the cyclist, distance = speed × that time."
+        ],
+        "explain": "The car takes 150 m ÷ 15 m/s = 10 s. In 10 s the cyclist covers 5 m/s × 10 s = **50 m**, a third of the car's distance.",
+        "hi": {
+          "scenario": "15 m/s वाली एक कार और 5 m/s वाला एक साइकिल सवार स्कूल गेट से एक ही सड़क पर साथ निकलते हैं। सड़क का चौराहा 150 m दूर है।",
+          "prompt": "स्लाइडर से कार को चौराहे तक पहुँचाइए। उस पल साइकिल सवार कितनी दूर गया है?",
+          "unit": "m",
+          "hints": [
+            "Time स्लाइडर को खिसकाइए और Car वाली पट्टी देखिए। जब वह 150 m दिखाए, तब रुकिए और Cyclist वाली पट्टी पढ़िए।",
+            "कार के लिए समय = दूरी ÷ चाल। फिर साइकिल सवार के लिए दूरी = चाल × वही समय।"
+          ],
+          "explain": "कार को 150 m ÷ 15 m/s = 10 s लगते हैं। 10 s में साइकिल सवार 5 m/s × 10 s = **50 m** जाता है, यानी कार की दूरी का एक-तिहाई।"
+        }
+      },
+      "question": {
+        "prompt": "Set the time to 12 seconds. How far has the cyclist gone, and which relationship is the widget using?",
+        "options": [
+          "2.4 m, using distance = time ÷ speed",
+          "60 m, using distance = speed × time",
+          "17 m, using distance = speed + time"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "Dividing makes the distance shrink as time goes on. A longer ride must cover more ground, so multiply.",
+          null,
+          "Speed and time are never added. 5 m in every second, for 12 seconds, is 12 lots of 5 m."
+        ],
+        "explain": "5 m every second for 12 seconds is 5 × 12 = **60 m**: distance = speed × time. In the same 12 seconds the car covers 15 × 12 = 180 m."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Everyday speeds are often given in kilometres per hour (km/h) instead — a car's speedometer, for instance. Whatever the units, the idea is identical: a bigger speed means more distance covered in every second of travel."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A train travels 3000 metres in 120 seconds. First, what is its speed?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "The train covers 3000 m in 120 s and we want its speed. What's the next step?",
+      "options": [
+        "Multiply 3000 by 120",
+        "Divide 120 by 3000",
+        "Use speed = distance ÷ time: divide 3000 by 120"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Multiplying gives 360,000, far too fast for a train. Speed is distance shared out over the time, so divide.",
+        "That's the right two numbers the wrong way round: it gives seconds per metre. Distance goes on top.",
+        null
+      ],
+      "reveal": "Using speed = distance ÷ time, speed = 3000 ÷ 120 = **25 m/s**.",
+      "explain": "Write the relationship first, then put the numbers in: speed = distance ÷ time = 3000 ÷ 120 = **25 m/s**. Writing it out first stops you dividing the wrong way round."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Now suppose you know a car travels at 15 m/s and you want the *distance* it covers in 8 seconds."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "The car goes at 15 m/s for 8 s and we want the distance. What's the next step?",
+      "options": [
+        "Rearrange so distance is on its own, then multiply 15 by 8",
+        "Divide 15 by 8, because speed = distance ÷ time",
+        "Divide 8 by 15"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That relationship is for finding a speed. Here the speed is already known: the distance is what's missing, so it must be on its own.",
+        "Dividing gives a tiny number, less than 1 m. A car going 15 m every second for 8 seconds covers much more than that."
+      ],
+      "reveal": "Rearrange the relationship so distance is on its own: distance = speed × time = 15 × 8 = **120 m**.",
+      "explain": "The unknown is the distance, so rearrange to get it by itself: distance = speed × time = 15 × 8 = **120 m**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "And to find a *time*, rearrange once more: time = distance ÷ speed.\n\nThe method is always the same three steps: write the relationship, rearrange it so the unknown is by itself, then substitute the numbers. Doing it in that order stops you mixing up which quantity to divide by — a mistake that is easy to make under exam pressure."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A Delhi Metro train runs at a steady 20 m/s. How long does it take to travel 1000 metres between two stations? ___ seconds",
+      "accepted": [
+        "50"
+      ],
+      "explain": "The time is unknown, so rearrange: time = distance ÷ speed = 1000 ÷ 20 = **50 seconds**. Check: 20 m every second for 50 seconds is 20 × 50 = 1000 m."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 4,
+      "prompt": "Guess first: you flick a carrom striker across a board that is perfectly smooth, with no friction and no air at all. What happens once it leaves your finger?",
+      "options": [
+        "It slows down and stops when the push from your finger runs out",
+        "It keeps going at the same speed in a straight line",
+        "It keeps speeding up"
+      ],
+      "answer": 1,
+      "reveal": "With nothing pushing back on it, the striker **keeps going at the same speed in a straight line**. On a real carrom board it stops only because friction pushes back on it.",
+      "explain": "A force is needed to *change* motion, not to keep it going. The next cards explain why this feels so wrong."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "It feels obvious that a moving object needs a continuous force to keep it moving — push a book across a table and it soon stops. But this idea is wrong, and seeing why will sharpen your thinking about forces."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The book stops only because **friction** pushes back on it. Remove the friction and the story changes completely. A puck on smooth ice glides a long way; a spacecraft coasting through the near-emptiness of space, with almost no friction, keeps moving at a steady speed for years with its engines switched off. When the forces on a moving object are balanced (or there are no forces at all), it does not stop — it simply carries on at constant speed."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/forces-motion/air-hockey.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "An air hockey table in a garage: a smooth white playing surface dotted with tiny holes, with a red puck in the middle and a red striker at each end.",
+        "caption": "An air hockey table blows air up through hundreds of tiny holes, so the puck floats on a thin cushion of air.",
+        "credit": {
+          "title": "File:Air hockey table with puck and paddles.jpg",
+          "author": "N734LQ",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_hockey_table_with_puck_and_paddles.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the puck floats on a cushion of air. Why does one tap send it gliding right across the table?",
+      "options": [
+        "The air pushes it forward all the way",
+        "There is almost no friction, so almost nothing slows it down",
+        "The puck is too light for gravity to pull on",
+        "The tap keeps pushing it after the striker has left it"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The air blows straight up, lifting the puck. Nothing pushes it along once it is moving, and nothing needs to.",
+        null,
+        "Gravity pulls on every object, light or heavy. The air cushion lifts the puck so it doesn't rub on the table.",
+        "A push only acts while the striker is touching the puck. After that, the puck keeps moving on its own."
+      ],
+      "explain": "The air cushion stops the puck rubbing on the table, so there is almost no **friction** to push back on it. With almost no unbalanced force, it keeps moving at nearly the same speed, just like the puck on smooth ice in the lesson."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "So the correct idea is this: a force is needed to *change* motion, not to *maintain* it. Whenever you see something slowing down, look for the unbalanced force — usually friction or air resistance — that is causing the change."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "mistake",
+      "title": "Hunt for the brake, not the engine",
+      "body": "When something slows down, don't say its push *ran out*. Ask instead: *what is pushing back?* A rolling ball has friction from the ground; a cyclist who stops pedalling has friction and air resistance. Find that force and you have found the cause."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A space probe far out in space switches its engines off. It will slowly come to a stop because nothing is pushing it any more.",
+      "answer": false,
+      "why": "In near-empty space there is almost no friction or air resistance to push back on the probe, so the forces on it are (almost) zero. It keeps moving at a steady speed for years without its engines.",
+      "explain": "A force is needed to *change* motion, not to keep it. The probe would only slow down if something pushed back on it."
+    }
+  ]
+}

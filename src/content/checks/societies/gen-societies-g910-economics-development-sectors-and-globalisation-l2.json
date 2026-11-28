@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every economic activity can be placed in one of three sectors, classified by **the nature of the activity**.\n\n- **Primary sector** — production that exploits **natural resources** directly. Agriculture, dairy, fishing, forestry, mining. Also called the **agriculture and related sector**. The product is natural; human effort merely gathers or grows it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Secondary sector** — **manufacturing**: natural products are transformed into other, more useful forms through a process. Sugarcane → sugar; cotton → cloth; iron ore → steel. Also called the **industrial sector**.\n- **Tertiary sector** — activities that **help the first two** and produce **services** rather than goods: transport, storage, communication, banking, insurance, trade, education, health, administration, IT. Also called the **service sector**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l2/paddy-transplanting.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Women bending in a flooded paddy field, planting rows of rice seedlings by hand, with coconut palms reflected in the water.",
+        "caption": "Transplanting paddy seedlings by hand in Tamil Nadu: rice growing is primary-sector work.",
+        "credit": {
+          "title": "File:\"Paddy transplantation in Tamil Nadu\".jpg",
+          "author": "Thamizhpparithi Maari",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Paddy_transplantation_in_Tamil_Nadu%22.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. The rice from this field goes to a mill that husks, polishes and packs it, and a truck then carries the bags to shops. Which sector is the **mill** in?",
+      "options": [
+        "Primary, because rice is a natural product",
+        "Tertiary, because it helps the farmer",
+        "Secondary, because it turns paddy into a more useful product",
+        "Primary, because it is in a village"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Growing the paddy is primary. The mill does something different: it processes the natural product.",
+        "The truck that carries the bags gives a service, so that is tertiary. The mill makes a product.",
+        null,
+        "Sectors depend on the nature of the activity, not on where it happens."
+      ],
+      "explain": "The farmers in the field are **primary**, the mill that transforms paddy into packed rice is **secondary**, and the truck carrying it to shops is **tertiary**. One bag of rice passes through all three sectors."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Pick it, make it, serve it",
+      "body": "**Primary**: *pick* it from nature (grow, catch, mine). **Secondary**: *make* it into something new in a process (cane to sugar). **Tertiary**: *serve* people and the other two sectors (transport, banking, teaching). Ask: is the worker picking, making or serving?"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Pick, make or serve?",
+      "instructions": "Sort each job into the sector it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "p",
+            "label": "Primary"
+          },
+          {
+            "id": "s",
+            "label": "Secondary"
+          },
+          {
+            "id": "t",
+            "label": "Tertiary"
+          }
+        ],
+        "items": [
+          {
+            "text": "A dairy farmer in Anand milking cows",
+            "group": "p"
+          },
+          {
+            "text": "Mining coal in Jharkhand",
+            "group": "p"
+          },
+          {
+            "text": "A sugar mill crushing cane",
+            "group": "s"
+          },
+          {
+            "text": "A workshop making steel almirahs",
+            "group": "s"
+          },
+          {
+            "text": "A potter shaping clay into pots",
+            "group": "s"
+          },
+          {
+            "text": "A bus conductor in Pune",
+            "group": "t"
+          },
+          {
+            "text": "A clerk in a bank",
+            "group": "t"
+          },
+          {
+            "text": "A courier delivering parcels",
+            "group": "t"
+          }
+        ]
+      },
+      "explain": "Milking and mining take from nature (**primary**). Crushing cane, making almirahs and shaping clay transform materials (**secondary**). Conductors, bank clerks and couriers give a service (**tertiary**)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "A second, cross-cutting classification asks *who owns the enterprise*:\n\n- **Public sector** — owned by government; purpose is public welfare, not profit (Indian Railways, government schools, NTPC).\n- **Private sector** — owned by individuals or companies; purpose is profit (TISCO, Reliance)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The bus company MSRTC is owned by the Maharashtra state government. How is it classified by ownership, and what is its main purpose?",
+      "options": [
+        "Private sector: to earn profit",
+        "Public sector: public welfare, not profit",
+        "Public sector: to earn profit",
+        "Private sector: public welfare"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A company owned by individuals or companies is private. MSRTC is owned by the government.",
+        null,
+        "It is public, but the aim of a public-sector enterprise is public welfare, not profit.",
+        "Owned by the government means public, not private."
+      ],
+      "explain": "Government ownership makes it **public sector**, and its purpose is **public welfare**: running buses to villages even where the route makes little money."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "A third asks *whether employment is regulated*:\n\n- **Organised sector** — registered enterprises, formal terms of employment, fixed hours, paid leave, provident fund, gratuity, job security.\n- **Unorganised sector** — small, scattered units largely outside government control; low pay, no leave, no security, employment can end without notice.\n\nAn activity therefore has three labels at once. A government-owned steel plant is *secondary + public + organised*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Sunita stitches blouses at home for a local tailor. She is paid per piece, gets no leave, and can be dropped any day. Which three labels fit her work?",
+      "options": [
+        "Tertiary + public + organised",
+        "Primary + private + unorganised",
+        "Secondary + public + organised",
+        "Secondary + private + unorganised"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Stitching makes a product from cloth, so it is not a service, and no government owns it.",
+        "Stitching does not take anything from nature. It transforms cloth into blouses.",
+        "The tailor's business is not owned by government, and there is no paid leave or job security.",
+        null
+      ],
+      "explain": "Stitching cloth into blouses is **secondary**, a small tailor's business is **private**, and no leave or job security means **unorganised**. Every job has all three labels at once."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "How do we measure the size of an economy? Not by counting every transaction — that would count the same thing many times.\n\n**The rule: count only the value of FINAL goods and services.** Goods used up as raw material within the year are **intermediate goods**, and their value is already contained in the final good."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A car maker in Chennai buys a set of tyres for ₹20,000 and sells the finished car for ₹6,00,000. What should be counted towards GDP?",
+      "options": [
+        "₹6,20,000, the car plus the tyres",
+        "₹6,00,000, the finished car only",
+        "₹20,000, the tyres only",
+        "₹5,80,000, the car minus the tyres"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The tyres are already inside the car's price. Adding them again counts them twice.",
+        null,
+        "The tyres are an intermediate good used up in making the car. The final good is the car.",
+        "₹5,80,000 is the value the car maker added, but it leaves out the tyre maker's work. Count the final good's whole value."
+      ],
+      "explain": "Tyres fitted to the car are an **intermediate good**: their value is already part of the car's price. Count only the **final good**, ₹6,00,000."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Worked example — the bread chain.*\n\n- A farmer grows wheat and sells it to a flour mill for **₹8,000**\n- The mill grinds it and sells flour to a baker for **₹11,000**\n- The baker bakes bread and sells it to consumers for **₹16,000**\n\nIf we added 8,000 + 11,000 + 16,000 = ₹35,000, we would be counting the wheat three times. The correct contribution to GDP is the value of the **final good** — the bread — namely **₹16,000**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The same total is obtained by summing **value added** at each stage:\n\n- Farmer: 8,000 − 0 = **8,000**"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The farmer added ₹8,000. The mill bought wheat for ₹8,000 and sold flour for ₹11,000. What's the next step?",
+      "options": [
+        "The mill added ₹11,000",
+        "The mill added 11,000 − 8,000",
+        "The mill added 11,000 + 8,000"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "₹11,000 includes the ₹8,000 of wheat the farmer produced. The mill did not make that part.",
+        null,
+        "Adding would count the wheat twice. Value added is what the mill sells for minus what it paid for its inputs."
+      ],
+      "reveal": "- Mill: 11,000 − 8,000 = **3,000**",
+      "explain": "Value added = selling price − cost of inputs. The mill turned ₹8,000 of wheat into ₹11,000 of flour, so it added **₹3,000**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The baker bought flour for ₹11,000 and sold bread for ₹16,000. What's the next step?",
+      "options": [
+        "The baker added 16,000 − 11,000, then add all three stages",
+        "The baker added ₹16,000, so the total is 8,000 + 3,000 + 16,000",
+        "The baker added 16,000 − 8,000"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "₹16,000 includes the flour the baker bought. Subtract the ₹11,000 first.",
+        "The baker paid ₹11,000 for flour, not ₹8,000. Subtract what this stage paid."
+      ],
+      "reveal": "- Baker: 16,000 − 11,000 = **5,000**\n- Total value added = 8,000 + 3,000 + 5,000 = **₹16,000**",
+      "explain": "The baker added ₹5,000. 8,000 + 3,000 + 5,000 = **₹16,000**, exactly the price of the bread, the final good."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**GDP** is the value of all final goods and services produced **within a country during a particular year**, and in India it is calculated by the **Central Statistics Office (CSO)** using figures collected from all three sectors."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "9G7ZWwlR_tQ",
+        "title": "Value added approach to calculating GDP | AP Macroeconomics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 315,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "9G7ZWwlR_tQ",
+          "title": "Value added approach to calculating GDP | AP Macroeconomics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how adding up the value each producer adds gives the same GDP as counting only the final good."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "As in the video, add up the value added at each stage. A cotton farmer sells cotton for ₹2,000, a mill turns it into cloth sold for ₹5,000, and a tailor makes shirts sold for ₹9,000. What is the total value added?",
+      "options": [
+        "₹16,000",
+        "₹7,000",
+        "₹9,000",
+        "₹4,000"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That adds every sale price, which counts the cotton three times and the cloth twice.",
+        "That adds the cotton and the cloth but leaves out the shirts, the final good.",
+        null,
+        "₹4,000 is only what the tailor added. Add the farmer's and the mill's value added too."
+      ],
+      "explain": "Farmer 2,000 + mill (5,000 − 2,000) 3,000 + tailor (9,000 − 5,000) 4,000 = **₹9,000**, the price of the final good, the shirts."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Check against the last price",
+      "body": "Total value added always equals the price of the **final** good. After adding up each stage, compare your total with the last sale price in the chain. If they differ, you have counted an intermediate good twice or left a stage out."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Guess first: in India today, which sector gives work to the largest share of workers?",
+      "options": [
+        "Primary (farming and related work)",
+        "Secondary (manufacturing)",
+        "Tertiary (services)"
+      ],
+      "answer": 0,
+      "reveal": "The **primary** sector still employs the largest share of workers, even though the tertiary sector now produces the largest share of output.",
+      "explain": "Output and jobs tell different stories in India. The next cards explain why services grew so fast, and why so many people still work on farms."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Historically, economies pass through a broad pattern: the **primary** sector dominates first, then the **secondary** sector rises as manufacturing methods develop, and finally the **tertiary** sector becomes largest.\n\nIndia followed the sequence only partly. Over the last four decades the **tertiary sector has become the largest producer of output (GDP)** — but the **primary sector still employs the largest share of workers**. Four reasons the service sector grew so fast:"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- Basic services — hospitals, schools, police, administration, defence — are a government responsibility and expand with population.\n- Development of primary and secondary sectors *creates demand* for transport, trade, storage and banking.\n- Rising incomes create demand for restaurants, tourism, private schools and hospitals.\n- New **information and communication technology** services grew explosively."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A new steel plant opens near Raipur. Soon trucking firms, warehouses and bank branches spring up around it. Which reason for the growth of services does this show?",
+      "options": [
+        "Basic services are a government responsibility",
+        "Rising incomes create demand for restaurants and tourism",
+        "Development of other sectors creates demand for transport, storage and banking",
+        "New information technology services grew"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Trucking firms, warehouses and private banks are not run as a government duty here. Look at what caused them: the steel plant.",
+        "Restaurants and tourism come from people spending more. These new services serve the plant itself.",
+        null,
+        "Nothing here is about computers or the internet."
+      ],
+      "explain": "A secondary-sector plant needs its raw materials and steel moved, stored and paid for, so its growth **creates demand** for transport, storage and banking in the tertiary sector."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The result is a **mismatch**: agriculture produces a small share of GDP but supports the largest share of workers. Too many people work on the same plot of land, and if some of them were removed **total output would not fall**. This is **disguised unemployment**, also called **underemployment** — the work is shared, so unemployment is hidden rather than open. It also exists in urban areas: a small shop run by five family members when two would suffice, or casual workers who find work only some days of the month."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A family of 7 works on a small plot. The same crop could be grown with just 4 of them. The number of family members in disguised unemployment is ___",
+      "accepted": [
+        "3",
+        "three"
+      ],
+      "explain": "Output would not fall if 7 − 4 = **3** members left, so 3 are disguisedly unemployed: they look busy but add nothing to output."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "It looks like work",
+      "body": "Disguised unemployment is hard to spot because everyone **seems** busy. The test is not *is this person working?* but *would output fall if this person left?* If the answer is no, the work is just being shared."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "To attack rural underemployment directly, Parliament passed the **Mahatma Gandhi National Rural Employment Guarantee Act (NREGA 2005)**, implementing a partial **'Right to Work'**.\n\n- All those able to work and in need of work in **rural areas** are guaranteed **100 days of wage employment in a year** by the government.\n- If the government fails to provide the work, it must pay an **unemployment allowance**.\n- Preference is given to work that raises **land productivity** — water conservation, drought-proofing, rural connectivity — so the asset created also reduces future underemployment."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-economics-development-sectors-and-globalisation-l2/mgnrega-pond-work.jpg",
+        "width": 500,
+        "height": 500,
+        "alt": "A man lifts a basin of wet mud onto a woman's head in a dried-up village pond with cracked earth, while many other workers dig in the background.",
+        "caption": "MGNREGA workers removing mud from a dry village pond, so it can hold more rainwater.",
+        "credit": {
+          "title": "File:MGNREGA workers removing mud from a dry pond.jpg",
+          "author": "Mulkh Singh",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MGNREGA_workers_removing_mud_from_a_dry_pond.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: workers are deepening a dry village pond. Why does the Act prefer work like this to, say, painting the same wall again every year?",
+      "options": [
+        "It pays more than any other kind of work",
+        "It needs no workers from the village",
+        "It is the only work allowed in cities",
+        "The pond stores water, raising land productivity and so reducing future underemployment"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Wages are set by the scheme, not by the kind of work. The reason is what the work leaves behind.",
+        "The point is to employ village workers. Look at what the finished pond does for farming.",
+        "MGNREGA guarantees work in rural areas, not cities.",
+        null
+      ],
+      "explain": "A deeper pond holds rainwater for irrigation, so farms produce more. The work pays wages **now** and leaves an asset that creates more farm work **later**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Ramesh, a farm worker in a village in Odisha, asks for MGNREGA work, but the government provides none. What is he entitled to?",
+      "options": [
+        "Nothing, because work is not guaranteed",
+        "A free plot of land",
+        "An unemployment allowance",
+        "A job in a city factory"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The Act guarantees 100 days of wage work a year in rural areas. That guarantee has to mean something when work is not given.",
+        "The Act is about wage work, not land.",
+        null,
+        "MGNREGA does not place people in factories."
+      ],
+      "explain": "If the government fails to provide the work, it must pay an **unemployment allowance**. That is what makes MGNREGA a partial *right to work*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The deeper problem is the **unorganised sector**, where the overwhelming majority of India's workers earn their living: small farmers, landless labourers, artisans, weavers, street vendors, rag pickers, casual construction workers, and workers in tiny manufacturing units. They face **low and irregular wages, no paid leave, no provident fund, no medical cover and no job security**. Employment can be terminated without notice."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Organised or unorganised?",
+      "instructions": "Sort each worker: do they have formal terms, paid leave and job security, or not?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "o",
+            "label": "Organised"
+          },
+          {
+            "id": "u",
+            "label": "Unorganised"
+          }
+        ],
+        "items": [
+          {
+            "text": "A bank clerk with paid leave and provident fund",
+            "group": "o"
+          },
+          {
+            "text": "A teacher in a government school",
+            "group": "o"
+          },
+          {
+            "text": "A worker with fixed hours at a registered car factory",
+            "group": "o"
+          },
+          {
+            "text": "A street vendor selling vada pav",
+            "group": "u"
+          },
+          {
+            "text": "A rag picker",
+            "group": "u"
+          },
+          {
+            "text": "A construction labourer hired by the day",
+            "group": "u"
+          },
+          {
+            "text": "A weaver working at home for a trader",
+            "group": "u"
+          }
+        ]
+      },
+      "explain": "Registered employers with fixed hours, leave and provident fund make jobs **organised**. Vendors, rag pickers, daily-wage labourers and home-based weavers have no such protection: they are **unorganised**, like most of India's workers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Protection means: small farmers need timely seeds, credit and marketing support; small-scale industry needs cheap credit and raw material; casual workers need enforcement of minimum wages and social security. Note also the strong **social dimension** — Scheduled Castes, Scheduled Tribes and Other Backward Class families form a large share of unorganised-sector workers, so economic vulnerability and social discrimination reinforce each other."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Lakshmi grows cotton on one acre and sells to a trader who pays her late and cheaply. Which help would protect her best?",
+      "options": [
+        "Timely seeds, cheap credit and help to market her cotton",
+        "A rule that only big companies may buy cotton",
+        "Higher taxes on small farms",
+        "Closing the local market"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That would leave her with even fewer buyers and less bargaining power.",
+        "Taxing small farms makes an unorganised worker worse off, not safer.",
+        "Without a market she cannot sell at all."
+      ],
+      "explain": "Small farmers need **timely seeds, credit and marketing support** so they are not at the mercy of one trader. Protection for the unorganised sector means giving small producers and workers what the organised sector already has."
+    }
+  ]
+}

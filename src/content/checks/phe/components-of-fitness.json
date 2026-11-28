@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Five **health-related** components of fitness: **cardiovascular endurance** (the heart and lungs supplying oxygen), **muscular strength**, **muscular endurance**, **flexibility**, and **body composition**. Different activities demand different mixes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Arjun lives on the fourth floor and is out of breath every time he climbs the stairs. Which health-related component would training improve most?",
+      "options": [
+        "Flexibility",
+        "Cardiovascular endurance",
+        "Body composition",
+        "Muscular strength"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Flexibility is about how far your joints can move. Being out of breath is about getting enough oxygen to the muscles.",
+        null,
+        "Body composition is what the body is made of. Being out of breath points to the heart and lungs.",
+        "His legs may tire too, but gasping for breath means the heart and lungs are struggling to supply oxygen."
+      ],
+      "explain": "Being out of breath means the heart and lungs can't supply oxygen fast enough. That is **cardiovascular endurance**, and regular activity like cycling, swimming or brisk walking builds it up."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Five with your morning chai",
+      "body": "**C**hai **M**akes **M**ornings **F**eel **B**etter: **C**ardiovascular endurance, **M**uscular strength, **M**uscular endurance, **F**lexibility, **B**ody composition. Five words, five health-related components."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Speed is one of the five health-related components of fitness.",
+      "answer": false,
+      "why": "The five health-related components are cardiovascular endurance, muscular strength, muscular endurance, flexibility and body composition. Speed is not on that list.",
+      "explain": "Speed matters in lots of sports, but it belongs to a second family of components, coming up next: **skill-related** fitness."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Beyond staying healthy, many sports need **skill-related** fitness: **agility** (changing direction quickly), **balance**, **coordination**, **power** (strength used fast), **reaction time**, and **speed**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Light a SPARC, then Balance",
+      "body": "Skill-related fitness is **SPARC + B**: **S**peed, **P**ower, **A**gility, **R**eaction time, **C**oordination, **B**alance. Quick test: if it's about *how well you move*, it's skill-related; if it's about *how healthy your body is*, it's health-related."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Health or skill?",
+      "instructions": "Tap each component of fitness into its family: health-related or skill-related.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "health",
+            "label": "Health-related"
+          },
+          {
+            "id": "skill",
+            "label": "Skill-related"
+          }
+        ],
+        "items": [
+          {
+            "text": "Flexibility",
+            "group": "health"
+          },
+          {
+            "text": "Agility",
+            "group": "skill"
+          },
+          {
+            "text": "Body composition",
+            "group": "health"
+          },
+          {
+            "text": "Reaction time",
+            "group": "skill"
+          },
+          {
+            "text": "Muscular endurance",
+            "group": "health"
+          },
+          {
+            "text": "Power",
+            "group": "skill"
+          },
+          {
+            "text": "Cardiovascular endurance",
+            "group": "health"
+          },
+          {
+            "text": "Balance",
+            "group": "skill"
+          }
+        ]
+      },
+      "explain": "The five health-related components keep the body healthy: cardiovascular endurance, muscular strength, muscular endurance, flexibility and body composition. The six skill-related ones help you move well in sport: agility, balance, coordination, power, reaction time and speed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A netball player dodging a defender leans on agility and reaction time far more than a marathon runner does. Naming which components a sport demands is the first step to *planning for performance*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/components-of-fitness/kabaddi-match.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "An outdoor kabaddi match on a dusty school ground. A raider in a yellow shirt numbered 5 lies on the ground, caught by defenders, while other players and a crowd watch from the edge of the court.",
+        "caption": "A kabaddi raid: the raider has only seconds to touch a defender and twist back to his own half before he is caught.",
+        "credit": {
+          "title": "File:Kabaddi match.jpg",
+          "author": "Sumathiraju",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabaddi_match.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the kabaddi picture. A raider must dodge the instant a defender lunges at him. Which two skill-related components matter most?",
+      "options": [
+        "Flexibility and body composition",
+        "Cardiovascular endurance and muscular strength",
+        "Agility and reaction time",
+        "Balance and body composition"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "These are both health-related components, not skill-related ones. Think about what dodging a lunge needs.",
+        "These are both health-related. The question asks about dodging quickly, which is a skill.",
+        null,
+        "Balance helps, but body composition is health-related. Dodging a sudden lunge is about changing direction and reacting fast."
+      ],
+      "explain": "Spotting the lunge needs **reaction time**, and twisting away needs **agility**, changing direction quickly. Just like the netball player dodging a defender, a raider leans on these far more than a marathon runner does."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A **marathon runner** relies on cardiovascular and muscular *endurance*. A **weightlifter** needs muscular *strength*. A **gymnast** needs *flexibility* and strength. Analysing a sport's demands is the first step to training for it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/components-of-fitness/rhythmic-gymnast.jpg",
+        "width": 548,
+        "height": 548,
+        "alt": "A rhythmic gymnast in a pink leotard leaping through the air with her legs stretched out in a full split, a long pink ribbon looping above her.",
+        "caption": "A rhythmic gymnast at the 2010 Commonwealth Games in Delhi, legs opened into a full split in mid-air.",
+        "credit": {
+          "title": "File:JONES Francesca - Rythmic Gymnastics Delhi 2010 (cropped).jpg",
+          "author": "mohit_k",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JONES_Francesca_-_Rythmic_Gymnastics_Delhi_2010_(cropped).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the gymnast's leap. Her legs open into a full split while she pushes herself high off the floor. Which pair of components is she using?",
+      "options": [
+        "Flexibility and strength",
+        "Cardiovascular endurance and body composition",
+        "Reaction time and balance only",
+        "Muscular endurance only"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A leap lasts about a second, so oxygen supply over a long time isn't the key. Think about the split, and the push off the floor.",
+        "She does need balance to land, but a full split needs a big range of movement at the hips.",
+        "A single leap is one short effort, not a long or repeated one."
+      ],
+      "explain": "The full split needs **flexibility**, a big range of movement at the hips, and leaping high needs **strength**. That is exactly the gymnast's mix from the lesson."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Strength or endurance?",
+      "body": "Ask: *one big effort, or lots of them?* One maximum lift is **strength**. Keeping going, many repeats or a long time, is **endurance**. A weightlifter's single lift and a marathon runner's three hours sit at opposite ends."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which athlete relies **most** on muscular endurance?",
+      "options": [
+        "A powerlifter making one maximum lift",
+        "A sprinter reacting to the starting gun",
+        "A gymnast holding a split for a photo",
+        "A rower pulling 240 strokes in one race"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "One maximum lift is a single big effort: that is muscular strength.",
+        "Reacting to the gun is reaction time, a skill-related component.",
+        "Holding a split is mostly about flexibility.",
+        null
+      ],
+      "explain": "Pulling hard again and again, 240 times, without the muscles giving up is **muscular endurance**. Lots of repeats means endurance; one big effort means strength."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Your school football match starts in 20 minutes. How should your warm-up **begin**?",
+      "options": [
+        "Deep stretches held for a minute, while your muscles are still cold",
+        "A gentle jog",
+        "A flat-out sprint to get going"
+      ],
+      "answer": 1,
+      "reveal": "Start gently. A **gentle jog** raises your heart rate bit by bit and sends more blood to the muscles. Deep stretches on cold muscles, or a sudden sprint, are exactly what a warm-up is meant to avoid.",
+      "explain": "A warm-up builds up gradually, from easy to sport-like. The next card shows the three stages."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A **warm-up** raises your heart rate gradually, increases blood flow to muscles, and reduces injury risk. It usually moves from gentle cardio (jogging) to dynamic stretches to sport-specific movements."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put Sana's warm-up before a badminton match in the right order.",
+      "items": [
+        "Two minutes of gentle jogging round the court",
+        "Dynamic stretches: arm circles and walking lunges",
+        "Sport-specific movements: shadow footwork and a few practice smashes",
+        "The match begins"
+      ],
+      "explain": "Gentle cardio first raises the heart rate, then dynamic stretches move the joints, then sport-specific movements rehearse the real thing, and only then the match. Each stage is a bit closer to full effort than the one before."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "g1pb2aK2we4",
+        "duration": 303,
+        "title": "How stretching actually changes your muscles - Malachy McHugh",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "g1pb2aK2we4",
+          "title": "How stretching actually changes your muscles - Malachy McHugh",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the difference between dynamic stretching (moving) and static stretching (holding still), and why warm muscles stretch more easily."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, dynamic stretching means stretching *while you move*, such as leg swings. In a warm-up, where do dynamic stretches belong?",
+      "options": [
+        "First, before any jogging",
+        "After gentle cardio, before sport-specific movements",
+        "Instead of the gentle cardio",
+        "After the match, when you cool down"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Stretching comes after the muscles are warm. Jogging first raises the heart rate and blood flow.",
+        null,
+        "Dynamic stretches move the joints, but they don't replace the gentle cardio that raises your heart rate first.",
+        "That would be a cool-down. A warm-up happens before the activity."
+      ],
+      "explain": "The order is gentle cardio → **dynamic stretches** → sport-specific movements. Jogging first warms the muscles, and warm muscles stretch more easily."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Raise, Move, Rehearse",
+      "body": "A warm-up has three verbs: **Raise** the pulse (jog), **Move** the joints (dynamic stretches), **Rehearse** the sport (its own movements). Easy to hard, never the other way round."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Coaches measure fitness with simple tests: the **multi-stage fitness test** (the 'bleep test') for cardiovascular endurance, the **sit-and-reach** for flexibility, and a **grip dynamometer** for strength."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/components-of-fitness/grip-dynamometer.jpg",
+        "width": 960,
+        "height": 1280,
+        "alt": "A hand gripping the grey handle of a hand-grip dynamometer. A round dial with a needle sits on top of the handle to show how hard it is being squeezed.",
+        "caption": "A grip dynamometer: squeeze the handle as hard as you can and the needle on the dial records your grip strength.",
+        "credit": {
+          "title": "File:Hand dynamometer.jpg",
+          "author": "Ashashyou",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hand_dynamometer.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "The picture shows a grip dynamometer, which tests strength. Kavya has done yoga for a month and wants to know if her **flexibility** improved. Which test should she use instead?",
+      "options": [
+        "The grip dynamometer",
+        "The multi-stage fitness test (bleep test)",
+        "The sit-and-reach",
+        "A 100 m sprint"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The dynamometer measures strength, not how far her joints can move.",
+        "The bleep test measures cardiovascular endurance.",
+        null,
+        "A sprint measures speed, not flexibility."
+      ],
+      "explain": "The **sit-and-reach** measures flexibility: how far you can reach past your toes while sitting with straight legs. Pick the test that matches the component you want to check."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Match the test",
+      "instructions": "Each fitness test measures one component. Tap each test into the component it measures.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "cardio",
+            "label": "Cardiovascular endurance"
+          },
+          {
+            "id": "flex",
+            "label": "Flexibility"
+          },
+          {
+            "id": "strength",
+            "label": "Strength"
+          }
+        ],
+        "items": [
+          {
+            "text": "Multi-stage fitness test (bleep test)",
+            "group": "cardio"
+          },
+          {
+            "text": "12-minute run: how far can you go?",
+            "group": "cardio"
+          },
+          {
+            "text": "Sit-and-reach",
+            "group": "flex"
+          },
+          {
+            "text": "Reaching behind your back to touch your fingertips",
+            "group": "flex"
+          },
+          {
+            "text": "Grip dynamometer",
+            "group": "strength"
+          },
+          {
+            "text": "Heaviest weight you can lift once",
+            "group": "strength"
+          }
+        ]
+      },
+      "explain": "Long, steady running tests the heart and lungs (**cardiovascular endurance**). Reaching tests tell you how far your joints move (**flexibility**). One maximum squeeze or lift tests **strength**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Running the same test before and after a block of training shows whether the training actually worked. Collecting and comparing that evidence is exactly what *reflecting on performance* means."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Aman's sit-and-reach score was 18 cm in June. After six weeks of daily stretching, it is 24 cm. What does comparing the two scores show?",
+      "options": [
+        "His cardiovascular endurance has improved",
+        "His stretching training improved his flexibility",
+        "He is now stronger",
+        "Nothing: one test on one day is enough"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The sit-and-reach doesn't test the heart and lungs. That is the bleep test's job.",
+        null,
+        "The sit-and-reach tests flexibility, not strength.",
+        "One score on its own can't show change. The before-and-after comparison is the evidence."
+      ],
+      "explain": "Same test, before and after: 24 − 18 = **6 cm** further, so the stretching worked and his **flexibility** improved. That before-and-after evidence is what reflecting on performance means."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "To see whether training worked, it's fine to use one test before training and a different test after it.",
+      "answer": false,
+      "why": "Only the same test, before and after, gives a fair comparison. Different tests measure different things, so the scores can't be compared.",
+      "explain": "Keep the test the same so the only thing that changed is the training. Then any difference in the score is real evidence."
+    }
+  ]
+}

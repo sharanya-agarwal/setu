@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Stand at the base of a tall building and look up at its top: your gaze tilts upward from the horizontal. Stand on the roof and look down at a car in the street: your gaze tilts downward. Those two tilts — measured from a horizontal line — are the **angle of elevation** and the **angle of depression**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l4/lighthouse-from-beach.jpg",
+        "width": 720,
+        "height": 960,
+        "alt": "A tall red and white striped lighthouse photographed from the ground near its base, against a clear blue sky, with palm trees and a low wall in front.",
+        "caption": "Poompuhar lighthouse in Tamil Nadu, seen from the ground. To see its top, your gaze tilts up from the horizontal.",
+        "credit": {
+          "title": "File:Poompuhar-Lighthouse-from-the-beach.jpg",
+          "author": "Destination8infinity",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poompuhar-Lighthouse-from-the-beach.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo: it was taken from the ground, looking up at the top of the lighthouse. Which angle does the photographer's gaze make with the horizontal?",
+      "options": [
+        "The angle of depression",
+        "The angle of elevation",
+        "A right angle",
+        "No angle: the gaze is level"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Depression is for looking **down** at something below you. Here the gaze tilts up.",
+        null,
+        "Only looking straight up would be 90°. The gaze tilts up from the horizontal by some smaller angle.",
+        "A level gaze would look at the bottom of the tower. To see the top, the gaze tilts up."
+      ],
+      "explain": "Looking **up** at an object above you, the tilt from the horizontal is the **angle of elevation**. From the top of the lighthouse, looking down, it would be the angle of depression."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Combine such an angle with one measured distance, and a single right triangle unlocks the missing height or distance. This is the everyday engine behind surveying, lighthouse navigation, air-traffic control and even estimating a tree's height from its shadow."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "To work out the height of a building with trigonometry, one angle of elevation on its own is enough, without any measured distance.",
+      "answer": false,
+      "why": "An angle fixes the shape of the right triangle but not its size. You also need one measured length, such as the distance from the building's base.",
+      "explain": "Angle plus one distance: that pair unlocks the missing height or distance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Both angles are always measured **from the horizontal line of sight**, never from the vertical.\n\n- **Angle of elevation**: the angle between the horizontal and your upward line of sight to an object *above* you.\n- **Angle of depression**: the angle between the horizontal and your downward line of sight to an object *below* you."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Meena stands near a water tank and measures the angle between the **vertical** and her line of sight to the top: 60°. What is the angle of elevation?",
+      "options": [
+        "60°",
+        "120°",
+        "30°",
+        "90°"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is measured from the vertical. Elevation is always measured from the horizontal.",
+        "120° would point backwards over her head. The horizontal and vertical make 90°, so share that out.",
+        null,
+        "90° is the angle between the horizontal and the vertical, not her line of sight."
+      ],
+      "explain": "The horizontal and the vertical are 90° apart. Her line of sight is 60° from the vertical, so it is 90° − 60° = **30°** from the horizontal. Measuring from the vertical is the classic slip: it gives the complement of the true angle."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "TgQs7k5p2Ag",
+        "end": 480,
+        "duration": 766,
+        "title": "Intro to heights and distances | Applications of trigonometry | Class 10 | Maths | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "TgQs7k5p2Ag",
+          "title": "Intro to heights and distances | Applications of trigonometry | Class 10 | Maths | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what the line of sight is, and how the angle of elevation and the angle of depression are both measured from the horizontal (the first eight minutes)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video explains the **line of sight**. What is it?",
+      "options": [
+        "The horizontal line through the observer's eye",
+        "The straight line from the observer's eye to the object",
+        "The vertical line from the object to the ground"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the horizontal: the line the angle is measured **from**. The line of sight is the one the angle is measured **to**.",
+        null,
+        "That is the height you are often trying to find. The line of sight runs from the eye to the object."
+      ],
+      "explain": "The line of sight goes **from the eye to the object**. The angle between it and the horizontal is the angle of elevation (looking up) or depression (looking down)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The **line of sight** is the straight line from the observer's eye to the object. To solve a problem: (1) draw the horizontal and vertical, (2) mark the given angle *at the correct vertex and from the horizontal*, (3) label the known side and the unknown, (4) choose the ratio (sin, cos or tan) that links them."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Label the tree diagram",
+      "instructions": "Foresters measure a tree's height with an instrument held at eye level. Put each label on its numbered spot.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l4/tree-height.png",
+          "width": 380,
+          "height": 318,
+          "alt": "A drawing of a tall tree on the left. On the right, at eye level, an observer's point. A dashed horizontal line runs from that point to the tree, a sloping line runs up to the treetop, and an angle is marked between them. A distance L along the ground is marked under the drawing, and the tree's height is split into h1 below eye level and h2 above it. A handheld angle-measuring instrument is drawn in the corner.",
+          "caption": "Measuring a tree's height: the angle is taken at the eye, between the horizontal and the line to the treetop.",
+          "credit": {
+            "title": "File:Tree height measuring-1.png",
+            "author": "Moorochs",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_height_measuring-1.png"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 52.6,
+            "y": 76.1,
+            "label": "Horizontal line"
+          },
+          {
+            "x": 60,
+            "y": 44,
+            "label": "Line of sight"
+          },
+          {
+            "x": 84.7,
+            "y": 73,
+            "label": "Angle of elevation"
+          },
+          {
+            "x": 60,
+            "y": 95.3,
+            "label": "Horizontal distance"
+          }
+        ],
+        "distractors": [
+          "Angle of depression"
+        ]
+      },
+      "explain": "The dashed level line from the eye is the **horizontal**. The sloping line up to the treetop is the **line of sight**, and the angle between them, at the eye, is the **angle of elevation** (we look up, so not depression). L along the ground is the **horizontal distance**: the side adjacent to the angle."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Don't forget eye height",
+      "body": "The angle is measured at your **eye**, not at your feet. Trig gives the height above eye level (h2 in the drawing); add your eye height (h1) for the whole tree. Textbook questions ignore eye height unless they give it to you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Picture an observer at the top of a tower looking **down** at a car, and the driver looking **up** at the observer. The observer's horizontal and the ground are parallel lines, and the line of sight is a transversal cutting them."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l4/view-from-lighthouse.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A view looking down from the top of a lighthouse onto a sandy beach with huts, a road, fishing boats along a river mouth, and the sea beyond.",
+        "caption": "The view from the top of Poompuhar lighthouse. To see the boats and huts below, the gaze tilts down from the horizontal: an angle of depression.",
+        "credit": {
+          "title": "File:Poompuhar-Kaveri-Puhum-Pattinam-View-from-Lighthouse.jpg",
+          "author": "Destination8infinity",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poompuhar-Kaveri-Puhum-Pattinam-View-from-Lighthouse.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "By **alternate interior angles**, the angle of depression (top) equals the angle of elevation (bottom). So you may freely transfer a depression angle to the ground-level triangle as an equal elevation angle. This single fact turns many 'looking down' problems into ordinary elevation problems."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo from the top of the lighthouse. The keeper sees a fishing boat at an angle of depression of **35°**. A fisher in the boat looks up at the keeper. What angle of elevation does the fisher measure?",
+      "options": [
+        "55°",
+        "35°",
+        "145°",
+        "70°"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "55° is 90° − 35°, the angle with the vertical. Elevation and depression are both measured from horizontals, so they match.",
+        null,
+        "145° doesn't fit in a right triangle. The two horizontals are parallel, so the angles are alternate angles.",
+        "Nothing doubles here. The angles are alternate angles between parallel lines, so they are equal."
+      ],
+      "explain": "The keeper's horizontal and the sea level are parallel, and the line of sight cuts both. Alternate interior angles are equal, so the fisher's angle of elevation is also **35°**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The angle of depression is the angle between the line of sight and the side of the tower.",
+      "answer": false,
+      "why": "The side of the tower is vertical. The angle of depression is measured from the observer's horizontal, so it is 90° minus the angle with the tower.",
+      "explain": "Both elevation and depression start from a horizontal line. That is what makes them equal as alternate angles."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Spot the Z",
+      "body": "Draw the observer's horizontal at the top and the ground at the bottom. The line of sight joins them in a **Z** shape. Alternate angles sit in the two corners of the Z, so they are equal: depression at the top, elevation at the bottom."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "*The angle of elevation of the top of a tower from a point 40 m from its base on level ground is 30°. Find the height of the tower. (Take √3 = 1.73.)*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Tower problem: elevation 30°, 40 m from the base, height h unknown. Which ratio links h and the 40 m?",
+      "options": [
+        "sin, because the height is opposite the angle",
+        "tan, because the height is opposite and the 40 m is adjacent",
+        "cos, because the 40 m is along the ground"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "sin needs the hypotenuse (the line of sight), which we don't know and don't want. Which ratio uses opposite and adjacent?",
+        null,
+        "cos is adjacent over hypotenuse, and we don't have the hypotenuse. Which ratio uses opposite and adjacent?"
+      ],
+      "reveal": "Let the height be h. The horizontal distance is 40 m, and the angle of elevation is 30°. Height is *opposite* the angle; distance is *adjacent* — that pairing means **tangent**:",
+      "explain": "The height is **opposite** the 30° angle and the 40 m is **adjacent** to it. Opposite and adjacent together means TOA: **tan**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "We have tan 30° = h / 40. What's the next step?",
+      "options": [
+        "Divide 40 by 30 to get h",
+        "Multiply both sides by 40, then use tan 30° = 1/√3",
+        "Use tan 30° = √3, so h = 40√3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "30 is the angle, not a length. Use the value of tan 30° from the table.",
+        null,
+        "√3 is tan 60°. For 30°, tan 30° = 1/√3."
+      ],
+      "reveal": "`tan 30° = h / 40`\n`h = 40 × tan 30° = 40 × (1/√3) = 40 / 1.73 ≈ 23.12 m`.",
+      "explain": "h = 40 × tan 30° = 40 / √3, which is about **23.12 m**. Using tan 60° by mistake would give 69.2 m, a tower three times too tall."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Always state which ratio links the *given* side to the *unknown* side — here, opposite over adjacent, so tan."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "You stand 25 m from the foot of a temple gopuram, and the angle of elevation of its top is 45°. How tall is it? ___ m",
+      "accepted": [
+        "25"
+      ],
+      "explain": "tan 45° = h / 25, and tan 45° = 1, so h = **25 m**. Whenever the elevation is 45°, the height equals the distance."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Same distance, different angles",
+      "instructions": "Drag your distance from a tower. Each bar shows how tall the tower is if its top is at that angle of elevation (height = distance × tan of the angle, √3 = 1.73).",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Distance from the tower (m)",
+          "min": 10,
+          "max": 60,
+          "step": 10,
+          "start": 10
+        },
+        "bars": [
+          {
+            "label": "Height if 30°",
+            "per": 0.577
+          },
+          {
+            "label": "Height if 45°",
+            "per": 1
+          },
+          {
+            "label": "Height if 60°",
+            "per": 1.73
+          }
+        ],
+        "unit": "m",
+        "readout": "From {x} m away: a 30° tower is {0} m tall, a 45° tower is {1} m and a 60° tower is {2} m."
+      },
+      "challenge": {
+        "scenario": "A surveyor stands 60 m from the foot of a mobile tower on level ground. Looking up, the top of the tower is at an angle of elevation of 30°.",
+        "target": {
+          "x": 60
+        },
+        "ask": {
+          "prompt": "Use the slider for a 60 m distance. About how tall is the tower, in metres?",
+          "answer": 34.62,
+          "unit": "m",
+          "tolerance": 0.5,
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Set the distance to the surveyor's distance and read the Height if 30° bar.",
+          "Height = distance × tan 30°, and tan 30° = 1/√3 ≈ 0.577."
+        ],
+        "explain": "tan 30° = height ÷ distance, so height = 60 × 0.577 ≈ **34.6 m**.",
+        "hi": {
+          "scenario": "एक सर्वेक्षक समतल ज़मीन पर एक मोबाइल टावर के आधार से 60 m दूर खड़े हैं। ऊपर देखने पर टावर की चोटी का उन्नयन कोण 30° है।",
+          "prompt": "स्लाइडर को 60 m दूरी पर रखिए। टावर लगभग कितने मीटर ऊँचा है?",
+          "unit": "m",
+          "hints": [
+            "दूरी को सर्वेक्षक की दूरी पर रखिए और Height if 30° वाली पट्टी पढ़िए।",
+            "ऊँचाई = दूरी × tan 30°, और tan 30° = 1/√3 ≈ 0.577।"
+          ],
+          "explain": "tan 30° = ऊँचाई ÷ दूरी, तो ऊँचाई = 60 × 0.577 ≈ **34.6 m**।"
+        }
+      },
+      "question": {
+        "prompt": "You stand **40 m** from a tower and its top is at an elevation of **60°**. About how tall is the tower?",
+        "options": [
+          "23.1 m",
+          "40 m",
+          "80 m",
+          "69.2 m"
+        ],
+        "answer": 3,
+        "perOptionFeedback": [
+          "23.1 m is for 30°. A steeper angle at the same distance means a taller tower.",
+          "40 m is for 45°, where height equals distance. 60° is steeper.",
+          "80 m would be 40 × 2. tan 60° is √3 ≈ 1.73, not 2.",
+          null
+        ],
+        "explain": "h = 40 × tan 60° = 40 × 1.73 = **69.2 m**. The same distance with a steeper angle always gives a taller tower."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: from the top of a 60 m sea cliff, the angle of depression of a boat is 30°. How far is the boat from the foot of the cliff? (Take √3 = 1.73.)",
+      "options": [
+        "34.6 m",
+        "103.8 m",
+        "120 m",
+        "60 m"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is 60 ÷ 1.73, which uses tan 60° instead of tan 30°. Move the 30° down to the boat first.",
+        null,
+        "120 m is the line of sight (the hypotenuse), from sin 30° = 60 / 120. The question asks for the distance along the sea.",
+        "60 m would need a 45° angle. At 30° the boat is further away than the cliff is tall."
+      ],
+      "explain": "The depression angle equals the elevation from the boat: 30°. tan 30° = 60 / d, so d = 60 / (1/√3) = 60√3 = 60 × 1.73 = **103.8 m**."
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **quadratic equation** is any equation that can be arranged into the **standard form**\n\n`ax^2 + bx + c = 0,  with a ≠ 0.`\n\nThe condition a ≠ 0 is essential — if a were 0 the x^2 term would vanish and the equation would only be linear."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "For which value of m is mx^2 + 3x - 1 = 0 NOT a quadratic equation?",
+      "options": [
+        "m = 0",
+        "m = 1",
+        "m = -2",
+        "m = 3"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "With m = 1 it is x^2 + 3x - 1 = 0, a perfectly good quadratic.",
+        "A negative a is fine: -2x^2 + 3x - 1 = 0 is still quadratic. Only a = 0 is ruled out.",
+        "3x^2 + 3x - 1 = 0 is quadratic. Which value makes the x^2 term vanish?"
+      ],
+      "explain": "With **m = 0** the x^2 term disappears and 3x - 1 = 0 is only linear. Any other value of m keeps it quadratic."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "okiOrsRie2k",
+        "duration": 335,
+        "title": "What is Standard form | Quadratic equations | Class 10 | Math | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "okiOrsRie2k",
+          "title": "What is Standard form | Quadratic equations | Class 10 | Math | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what the standard form ax^2 + bx + c = 0 is, and how to move every term to one side to get there."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, equations are rearranged into standard form. Which is 3x^2 = 7 - 2x in standard form?",
+      "options": [
+        "3x^2 - 2x - 7 = 0",
+        "3x^2 + 2x + 7 = 0",
+        "3x^2 + 2x - 7 = 0",
+        "3x^2 - 2x + 7 = 0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "-2x moved across becomes +2x. Moving a term to the other side changes its sign.",
+        "+7 on the right becomes -7 when it moves to the left.",
+        null,
+        "Both signs are flipped the wrong way. Add 2x and subtract 7 on both sides."
+      ],
+      "explain": "Add 2x and subtract 7 on both sides: **3x^2 + 2x - 7 = 0**. Now a = 3, b = 2 and c = -7."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **root** (or solution) is a value of x that satisfies the equation. Because the highest power is 2, a quadratic has **at most two** real roots."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "x^2 = 49 has exactly one root, x = 7.",
+      "answer": false,
+      "why": "(-7)^2 = 49 as well, so x = -7 is a second root. A quadratic can have up to two real roots.",
+      "explain": "x^2 = 49 has two roots: **x = 7 and x = -7**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The first method relies on the **Zero Product Property**: if a product of factors equals zero, then at least one of the factors must be zero. In symbols, if M·N = 0 then M = 0 or N = 0."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l3/brahmasphutasiddhanta-commentary.jpg",
+        "width": 960,
+        "height": 345,
+        "alt": "An old handwritten manuscript page in Sanskrit, in Devanagari script, with later notes in English written in ink in the margins and between the lines.",
+        "caption": "A manuscript of Pṛthūdhaka's commentary on Brahmagupta's Brāhmasphuṭasiddhānta (628 CE). This page is about the motion of planets; other chapters give rules for zero, negative numbers and quadratic equations.",
+        "credit": {
+          "title": "File:Pṛthūdhaka’s 10th century commentary on Brahmagupta’s Brāhmasphuṭasiddhānta.jpg",
+          "author": "Pṛthūdhaka and Brahmagaputa",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%E1%B9%9Bth%C5%ABdhaka%E2%80%99s_10th_century_commentary_on_Brahmagupta%E2%80%99s_Br%C4%81hmasphu%E1%B9%ADasiddh%C4%81nta.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: Brahmagupta's book was one of the first to give rules for calculating with zero. Which rule about zero does solving by factorising depend on?",
+      "options": [
+        "Any number divided by 0 is 0",
+        "If M × N = 0, then M = 0 or N = 0",
+        "0 is neither positive nor negative",
+        "Adding 0 changes nothing"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Dividing by 0 is not allowed at all, and factorising never needs it.",
+        null,
+        "True, but it doesn't help solve an equation. Which rule turns one equation into two simpler ones?",
+        "True, but factorising relies on a fact about multiplying to 0."
+      ],
+      "explain": "The **Zero Product Property**: if a product is 0, one of its factors is 0. That is what lets (x - a)(x - b) = 0 split into x - a = 0 or x - b = 0."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "(x - 6)(2x + 1) = 0. What are the roots?",
+      "options": [
+        "x = -6 or x = 1/2",
+        "x = 6 or x = -2",
+        "x = 6 only",
+        "x = 6 or x = -1/2"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The signs are flipped. x - 6 = 0 gives x = +6.",
+        "2x + 1 = 0 gives 2x = -1, so x = -1/2, not -2.",
+        "The second bracket can be zero too. Set 2x + 1 = 0 as well.",
+        null
+      ],
+      "explain": "x - 6 = 0 gives x = 6, and 2x + 1 = 0 gives **x = -1/2**. Each bracket gives one root."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Only zero works",
+      "body": "The Zero Product Property needs **0** on one side. If (x - 1)(x - 2) = 6 you can't say x - 1 = 6, because 2 × 3 and 1 × 6 also make 6. Expand, move the 6 across to get 0, then factorise again."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "To factorise ax^2 + bx + c, find two numbers that **multiply to a·c** and **add to b**, then split the middle term.\n\n*Worked example.* Solve 2x^2 - 5x - 3 = 0."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Solve 2x^2 - 5x - 3 = 0. What's the next step?",
+      "options": [
+        "Find two numbers that multiply to -3 and add to -5",
+        "Divide every term by x",
+        "Work out a·c = -6, then find two numbers that multiply to -6 and add to -5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That forgets a = 2. When a isn't 1, the numbers must multiply to a·c.",
+        "Dividing by x throws away information and leaves 3/x, which isn't a polynomial.",
+        null
+      ],
+      "reveal": "- a·c = 2 × (-3) = -6; we need two numbers multiplying to -6 and adding to -5: they are -6 and +1.",
+      "explain": "With a = 2, the two numbers multiply to a·c = -6 and add to b = -5: they are -6 and +1."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The numbers are -6 and +1. What's the next step?",
+      "options": [
+        "Write the answer: x = -6 or x = 1",
+        "Split -5x into -6x + x",
+        "Multiply them: -6 × 1 = -6"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The two numbers are not the roots when a isn't 1. Use them to split the middle term.",
+        null,
+        "We already know they multiply to -6. Now use them to rewrite -5x."
+      ],
+      "reveal": "- Split: 2x^2 - 6x + x - 3 = 0.",
+      "explain": "-6x + x is still -5x, so the equation hasn't changed, but now it has four terms that group in pairs."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "2x^2 - 6x + x - 3 = 0. What's the next step?",
+      "options": [
+        "Cancel -6x and +x",
+        "Add 3 to both sides",
+        "Group in pairs and take out common factors"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "They aren't opposites: -6x + x = -5x, which takes you back to the start.",
+        "That moves away from '= 0', which factorising needs.",
+        null
+      ],
+      "reveal": "- Group: 2x(x - 3) + 1(x - 3) = 0, so (2x + 1)(x - 3) = 0.",
+      "explain": "2x is common to the first pair and 1 to the second, leaving the same bracket (x - 3) twice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- Zero Product Property: 2x + 1 = 0 or x - 3 = 0, giving x = -1/2 or x = 3.\n\nAlways check: substitute x = 3 → 18 - 15 - 3 = 0. ✓"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Signs of the pair",
+      "body": "If a·c is **negative**, the two numbers have opposite signs, and the bigger one takes the sign of b. If a·c is **positive**, both numbers share the sign of b. For a·c = -6 and b = -5: opposite signs, bigger one negative, so -6 and +1."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Solve x^2 + 3x - 28 = 0. The positive root is x = ___",
+      "accepted": [
+        "4"
+      ],
+      "explain": "We need two numbers that multiply to -28 and add to 3: +7 and -4. So (x + 7)(x - 4) = 0, giving x = -7 or **x = 4**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the root",
+      "instructions": "3x^2 + x - 2 = 0 factorises as (3x - 2)(x + 1) = 0. Find the root that lies between 0 and 1 and put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 6,
+        "target": 4,
+        "format": "fraction"
+      },
+      "explain": "3x - 2 = 0 gives x = **2/3**, which is 4/6 on this line. The other bracket gives x = -1, which is off the line. Check: 3(4/9) + 2/3 - 2 = 4/3 + 2/3 - 2 = 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Many equations only *become* quadratics after tidying up.\n\n*Worked example 1.* Solve x^2 = 9x."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Solve x^2 = 9x. What's the next step?",
+      "options": [
+        "Divide both sides by x to get x = 9",
+        "Move 9x across to get x^2 - 9x = 0, then factorise",
+        "Take the square root of both sides"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That finds x = 9 but loses x = 0, because you can't divide by x when x might be 0.",
+        null,
+        "The square root of 9x isn't simple, and it can lose a root too. Get '= 0' first."
+      ],
+      "reveal": "Do NOT divide both sides by x — that throws away a root. Instead move everything to one side: x^2 - 9x = 0, factor x(x - 9) = 0, so x = 0 or x = 9.",
+      "explain": "Moving the term keeps both roots: x = 0 and x = 9."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Worked example 2.* Solve x + 6/x = 5.\nMultiply every term by x: x^2 + 6 = 5x, i.e. x^2 - 5x + 6 = 0."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "x^2 - 5x + 6 = 0. What's the next step?",
+      "options": [
+        "Divide every term by x",
+        "Write x = 6/5",
+        "Find two numbers that multiply to 6 and add to -5, then factorise"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Dividing by x brings the fraction straight back. Factorise instead.",
+        "That treats it like a linear equation and ignores the x^2 term.",
+        null
+      ],
+      "reveal": "Factor (x - 2)(x - 3) = 0, so x = 2 or x = 3.",
+      "explain": "-2 and -3 multiply to 6 and add to -5, so x^2 - 5x + 6 = (x - 2)(x - 3)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Rule of thumb: get the equation to '= 0' first, then factorise."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Solve 2x^2 = 10x. The non-zero root is x = ___",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Move 10x across: 2x^2 - 10x = 0, so 2x(x - 5) = 0. That gives x = 0 or **x = 5**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- **Never divide by the variable.** Dividing x^2 = 9x by x loses the root x = 0. Move terms instead.\n- **Check a ≠ 0** before calling something quadratic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which equation is NOT quadratic?",
+      "options": [
+        "(x + 1)^2 = x^2 + 5",
+        "x^2 = 3x",
+        "2x^2 - 8 = 0",
+        "x(x - 4) = 7"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Moving 3x across gives x^2 - 3x = 0, with a = 1. It is quadratic.",
+        "a = 2 here, so it is quadratic.",
+        "Expanding gives x^2 - 4x - 7 = 0, with a = 1. It is quadratic."
+      ],
+      "explain": "(x + 1)^2 = x^2 + 2x + 1, so the equation becomes x^2 + 2x + 1 = x^2 + 5. The x^2 terms cancel, leaving 2x - 4 = 0: a = 0, so it is **linear**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **A perfect-square equation gives equal roots.** (x - 4)^2 = 0 has the single (repeated) root x = 4, not x = ±4."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "(x + 3)^2 = 0. What are the roots?",
+      "options": [
+        "x = 3 or x = -3",
+        "x = -3, a repeated root",
+        "x = 3",
+        "x = 9"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "x = 3 gives (3 + 3)^2 = 36, not 0. Only one value makes the bracket zero.",
+        null,
+        "x = 3 makes the bracket 6. Which value makes x + 3 = 0?",
+        "9 is 3 squared, but nothing here asks for that. Set x + 3 = 0."
+      ],
+      "explain": "(x + 3)^2 = (x + 3)(x + 3) = 0, and both brackets give **x = -3**: two equal roots."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "- **Verify your roots** by substituting back — factorising slips are easy to catch this way.\n- For a monic equation x^2 + bx + c = 0, the two roots multiply to c and add to -b; use this to sanity-check your factors."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Aarav factorises x^2 - x - 20 = 0 as (x - 5)(x + 4) = 0. Use the sum-and-product check: is he right?",
+      "options": [
+        "No: the roots should add to -1",
+        "Yes: the roots 5 and -4 multiply to -20 and add to 1",
+        "No: the roots should multiply to +20"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Here b = -1, so the roots add to -b = +1. And 5 + (-4) = 1.",
+        null,
+        "c = -20, so the roots multiply to -20. And 5 × (-4) = -20."
+      ],
+      "explain": "For x^2 + bx + c = 0 the roots multiply to c = -20 and add to -b = 1. Since 5 × (-4) = -20 and 5 + (-4) = 1, **he is right**."
+    }
+  ]
+}

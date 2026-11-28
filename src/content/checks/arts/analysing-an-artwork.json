@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Standing in front of an unfamiliar artwork, most people manage 'I like it' or 'weird' and run out of words. Critics avoid that trap with a four-step method: **describe → analyse → interpret → judge**. Each step builds on the one before, and the order matters — facts first, opinions last."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the four steps of the method in the order a critic uses them.",
+      "items": [
+        "Describe: list what you can see",
+        "Analyse: how it is put together",
+        "Interpret: what it means",
+        "Judge: how well it works"
+      ],
+      "explain": "**Describe → analyse → interpret → judge.** Facts come first and opinions last, because each step needs the evidence gathered by the one before."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "D-A-I-J",
+      "body": "Remember the order with a sentence that is also the rule: **D**on't **A**lways **I**nstantly **J**udge. Describe, Analyse, Interpret, and only then Judge."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The method turns looking into a skill you can practise, and it is how you investigate an artwork and show what you know about it. Master the four steps and you will never be stuck for something intelligent to say about any image, in any gallery, ever again."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "At a gallery in Delhi, Kabir glances at a strange painting, says \"weird\" and walks on. His sister Riya stays and uses the four-step method. What does the method give Riya that Kabir doesn't have?",
+      "options": [
+        "The right answer about what the painting means",
+        "A way to keep looking and find things to say, starting from facts",
+        "Permission to skip straight to her opinion",
+        "The painting's price and the artist's fame"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The method doesn't hand out one right answer. It gives a way of building an answer from evidence.",
+        null,
+        "It is the opposite: opinions come last, after the facts.",
+        "Price and fame aren't steps in the method. It works only from what is in the artwork."
+      ],
+      "explain": "The method turns looking into a **skill**: start with facts you can see, and you always have something to say, about any image."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Describe** means taking a factual inventory: what is in the artwork, what materials and colours are used, how big it is, what is in the foreground and background. No opinions allowed yet — you are a detective listing evidence, not a judge passing sentence."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/analysing-an-artwork/there-comes-papa.jpg",
+        "width": 500,
+        "height": 782,
+        "alt": "An oil painting of a woman in a white sari with a gold border, holding a small child on her hip and looking down to the left. A black and white dog sits on the floor at the left, and a red cloth hangs over a chair on the right, against a dark brown background.",
+        "caption": "Raja Ravi Varma, There Comes Papa (1893). Practise describing it: what can you actually see?",
+        "credit": {
+          "title": "File:Raja Ravi Varma, There Comes Papa (1893).jpg",
+          "author": "Raja Ravi Varma",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma%2C_There_Comes_Papa_(1893).jpg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Describe or jump ahead?",
+      "instructions": "These sentences are about the picture. Tap each one into the right group: pure description, or a sentence that has jumped ahead to opinion or meaning.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "describe",
+            "label": "Describe: only what you can see"
+          },
+          {
+            "id": "ahead",
+            "label": "Jumps ahead: opinion or meaning"
+          }
+        ],
+        "items": [
+          {
+            "text": "A woman in a white sari holds a small child",
+            "group": "describe"
+          },
+          {
+            "text": "A black and white dog sits on the left",
+            "group": "describe"
+          },
+          {
+            "text": "A red cloth hangs over a chair on the right",
+            "group": "describe"
+          },
+          {
+            "text": "The background is dark brown",
+            "group": "describe"
+          },
+          {
+            "text": "The mother looks gentle and loving",
+            "group": "ahead"
+          },
+          {
+            "text": "This is a beautiful painting",
+            "group": "ahead"
+          },
+          {
+            "text": "The family is happily waiting for the father",
+            "group": "ahead"
+          },
+          {
+            "text": "The dog seems excited",
+            "group": "ahead"
+          }
+        ]
+      },
+      "explain": "Description lists only what anyone can point at: people, objects, colours, positions. Words like *gentle*, *beautiful*, *happily* and *excited* are opinions or guesses about meaning, so they belong to later steps."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "'A figure stands on a bridge; the sky is orange and red' is describing. 'The sky looks terrifying' is jumping ahead. The discipline of pure description forces you to *slow down and actually look* — and you will be surprised how much most people miss."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "\"The child looks bored\" is a describe sentence, because you can see the child's face.",
+      "answer": false,
+      "why": "*Bored* is a guess about a feeling, so it jumps ahead. A describe sentence would say only what is visible, such as *the child looks to the side*.",
+      "explain": "Seeing a face isn't the same as seeing a feeling. Describe what is there; save what it means for later."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Watch for feeling words",
+      "body": "If a describe sentence contains words like *beautiful, scary, sad, happy* or *boring*, it has jumped ahead. Swap each one for something you can point at: a colour, an object, a position or a size."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Analyse** means examining how the artwork is put together using the language you already have — the **elements of art** and the principles that organise them. Where does your eye go first, and what dragged it there? Are the colours warm or cool? Do the lines rest or lurch? What is the biggest contrast in the work?"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture of the mother and child again. Which sentence is **analysis**?",
+      "options": [
+        "A woman holds a small child.",
+        "The painting shows a family's love.",
+        "The bright white sari stands out against the dark background, so the eye goes straight to the mother and child.",
+        "It is the best painting in the gallery."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That lists what is there, which is description. Analysis explains how the parts work, such as where the eye goes and why.",
+        "That says what the painting means, which is interpretation. Analysis comes before meaning.",
+        null,
+        "That is a verdict, the judge step. Analysis studies how the work is organised, not whether it is the best."
+      ],
+      "explain": "Analysis explains **how** the artwork works: here the biggest contrast, bright white against dark brown, is what pulls your eye to the mother and child."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Analysis still is not about meaning. You are opening the bonnet and studying the engine: **composition**, colour choices, line direction, use of space. The meaning comes next — and it will be far easier to find once you know how the machine works."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "The squint test",
+      "body": "Half-close your eyes and look again. Small details blur away, and the biggest contrasts and main shapes jump out. Whatever you still see when squinting is usually what organises the whole picture, so start your analysis there."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/analysing-an-artwork/the-scream.jpg",
+        "width": 500,
+        "height": 621,
+        "alt": "A painting of a pale, bald figure with an open mouth holding its hands to its face on a bridge. The bridge railing runs diagonally from the left side. Above, the sky is wavy bands of orange, red and yellow over dark blue swirling water, and two dark figures stand far back on the bridge.",
+        "caption": "Edvard Munch, The Scream (1893). Next, we read it with all four steps.",
+        "credit": {
+          "title": "File:Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
+          "author": "Edvard Munch",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Take Edvard Munch's *The Scream* (1893). **Describe**: a bald figure on a bridge clutches its face, mouth open; the sky is banded orange and red; two figures walk away in the distance."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Describe The Scream",
+      "instructions": "Put each describing label on the part of the painting it describes. One label describes something that isn't in the picture.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/analysing-an-artwork/the-scream.jpg",
+          "width": 500,
+          "height": 621,
+          "alt": "The Scream: marker 1 on the wavy orange and red sky, marker 2 on the two small dark figures far back on the bridge, marker 3 on the pale figure holding its face, marker 4 on the diagonal bridge railing.",
+          "caption": "Edvard Munch, The Scream (1893).",
+          "credit": {
+            "title": "File:Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
+            "author": "Edvard Munch",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 50,
+            "y": 13,
+            "label": "Sky in bands of orange and red"
+          },
+          {
+            "x": 8,
+            "y": 43,
+            "label": "Two figures in the distance"
+          },
+          {
+            "x": 54,
+            "y": 60,
+            "label": "Bald figure clutching its face"
+          },
+          {
+            "x": 28,
+            "y": 70,
+            "label": "Bridge railing running diagonally"
+          }
+        ],
+        "distractors": [
+          "A crowd running towards us"
+        ]
+      },
+      "explain": "These are all **describe** facts: the banded sky at the top, the two figures far back on the left, the bald figure in front, and the bridge railing cutting across. Nobody is running towards us: the two distant figures are walking away."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "The Scream has been described. What's the next step?",
+      "options": [
+        "Say whether you like the painting",
+        "Explain what the painting means",
+        "Study how its lines, colours and shapes are organised"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Liking or not is the judge step, which always comes last.",
+        "Meaning is the interpret step. First find out how the picture works, so the meaning has evidence behind it.",
+        null
+      ],
+      "reveal": "**Analyse**: almost every line in the sky and water is wavy and unstable, while the bridge cuts a rigid diagonal; the figure's curves echo the swirling sky.",
+      "explain": "After describing comes **analysing**: how the elements of art, here mostly line, are organised."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Described and analysed. What's the next step?",
+      "options": [
+        "Suggest what it means, backed by the evidence found so far",
+        "Give a verdict on whether it succeeds",
+        "Describe it again in more detail"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The verdict comes last. You need a meaning first, so you can judge whether the painting achieves it.",
+        "Description is already done. It's time to use the evidence."
+      ],
+      "reveal": "**Interpret** — now meaning enters, backed by evidence: *I think the painting shows overwhelming anxiety, because the swirling lines make even the sky and landscape feel unstable, as if the figure's panic has leaked into the world.*",
+      "explain": "Interpretation is the third step: a meaning, with **because** and evidence from the analysis behind it."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "teJAmgiMVIo",
+        "title": "Why is \"The Scream\" screaming? - Noah Charney",
+        "channel": "TED-Ed",
+        "duration": 323,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "teJAmgiMVIo",
+          "title": "Why is \"The Scream\" screaming? - Noah Charney",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "the walk at sunset that gave Munch the idea for the painting, and why the figure may not be the one screaming at all."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video explores why The Scream feels so intense. In the lesson's analysis, which choice makes even the sky and landscape feel unstable?",
+      "options": [
+        "The rigid, straight diagonal of the bridge",
+        "The two calm figures walking away",
+        "The small size of the painting",
+        "The wavy, swirling lines in the sky and water"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The bridge is the one rigid, steady line: it contrasts with the instability around it.",
+        "The distant figures are a detail from the description, not the source of the unstable feeling.",
+        "Size isn't part of the analysis here. Look at the lines.",
+        null
+      ],
+      "explain": "Almost every line in the sky and water is **wavy and unstable**, and the figure's curves echo them, so the panic seems to fill the whole world."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Judge** comes last, measured against purpose: does the work achieve what it set out to do? As an expression of anxiety, *The Scream* succeeds so completely that it became a global symbol — and even an emoji."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Ananya's family makes a rangoli at the door for Diwali, meant to welcome guests with bright, joyful colour. Which is the fairest judgement of it?",
+      "options": [
+        "It fails because it doesn't look realistic",
+        "It succeeds because its bright, balanced colours make the doorway feel welcoming",
+        "It is good because my aunt made it",
+        "It is bad because it will be swept away after the festival"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A rangoli never aimed to be realistic. Judge it against what it set out to do: welcome guests.",
+        null,
+        "Who made it says nothing about whether it works. Use evidence from the rangoli itself.",
+        "Lasting a long time was never its purpose. Measure it against its aim of welcoming guests."
+      ],
+      "explain": "A fair judgement is **measured against purpose**: the rangoli set out to welcome guests, so ask whether its colours and design do that."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The most common slip in art analysis is starting with the verdict: 'I like it', 'it's boring', 'my little brother could do that'. A judgement given before description, analysis and interpretation is just a reflex — a judgement given *after* them is criticism."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "Saying \"it's boring\" in the first second, before really looking, counts as art criticism.",
+      "answer": false,
+      "why": "A verdict given before describing, analysing and interpreting is just a **reflex**. It only becomes criticism when it comes after those steps and rests on what they found.",
+      "explain": "The same words can be a reflex or criticism: what matters is the looking and evidence that come before them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Sentence stems keep you honest: *I can see…* (describe), *the artist has used…* (analyse), *I think this suggests… because…* (interpret), *it succeeds because…* (judge). Notice the word **because** — in strong art writing, every interpretation and judgement is backed by evidence."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Meera writes: \"I think this painting suggests loneliness, because one small figure is surrounded by empty grey space.\" Which step is she doing?",
+      "options": [
+        "Describe",
+        "Interpret",
+        "Analyse",
+        "Judge"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "She goes beyond listing what is there: she says what it suggests.",
+        null,
+        "The empty grey space is used as evidence, but the sentence's point is a meaning, loneliness.",
+        "She isn't saying whether the painting succeeds, only what it suggests."
+      ],
+      "explain": "*I think this suggests… because…* is the **interpret** stem: a meaning, backed by evidence from the artwork."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: which sentence about The Scream is the strongest **judgement**?",
+      "options": [
+        "I like it a lot.",
+        "It's famous, so it must be good.",
+        "It succeeds because the swirling lines make the panic seem to fill the whole world, which is just what an image of anxiety needs.",
+        "It's bad because the figure doesn't look realistic."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is personal taste with no evidence. Add *because* and point at the artwork.",
+        "Fame isn't evidence. Measure the painting against its own purpose.",
+        null,
+        "The Scream never aimed at realism, so judging it on realism misses its purpose."
+      ],
+      "explain": "A strong judgement uses **because**, points at evidence in the work, and measures it against its **purpose**, here expressing anxiety."
+    }
+  ]
+}

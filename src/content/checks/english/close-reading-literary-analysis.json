@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Senior English rewards **analysis** — explaining *how* and *why* a text works — not **summary**, which only retells *what* happens. A summary says 'the poem is about grief'; analysis says 'the poet's clipped, monosyllabic lines *enact* the numbness of grief, refusing the comfort of flowing rhythm.'"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ananya is writing about a poem on the first monsoon rain in Mumbai. Which of her sentences is **analysis**, not summary?",
+      "options": [
+        "The poem is about the first rain of the monsoon.",
+        "The poet describes people running for cover when the rain starts.",
+        "The poem has three stanzas and ends with a rhyming couplet.",
+        "The poet's long, rushing sentences copy the downpour itself, so the reader feels swept along by the rain."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This only says *what* the poem is about, like 'the poem is about grief'. It names no choice the poet made.",
+        "This retells *what happens*. Someone who skimmed the poem could write it. Where is the effect on the reader?",
+        "Counting stanzas spots a feature, but says nothing about *why* it is there or what it does.",
+        null
+      ],
+      "explain": "Only the last sentence names a **choice** (long, rushing sentences) and its **effect** (the reader feels swept along). That is the *how* and *why* that analysis is about; the others retell *what*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The move from summary to analysis is the single biggest jump in marks at this level. The test is simple: if a sentence could be written by someone who had only skimmed the plot, it is summary. If it explains a *choice the writer made* and its *effect on the reader*, it is analysis."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Summary or analysis?",
+      "instructions": "These sentences are about a short story where a girl waits at a railway station for her father. Tap each one into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "summary",
+            "label": "Summary (what happens)"
+          },
+          {
+            "id": "analysis",
+            "label": "Analysis (a choice and its effect)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Meera waits at the station all evening.",
+            "group": "summary"
+          },
+          {
+            "text": "Her father's train is three hours late.",
+            "group": "summary"
+          },
+          {
+            "text": "In the end, her father arrives and hugs her.",
+            "group": "summary"
+          },
+          {
+            "text": "The writer repeats 'still no train', so the reader feels the waiting drag on with Meera.",
+            "group": "analysis"
+          },
+          {
+            "text": "Short, broken sentences at the end mirror Meera's rising panic.",
+            "group": "analysis"
+          },
+          {
+            "text": "Describing the platform lights as 'tired' makes the whole station seem to share her exhaustion.",
+            "group": "analysis"
+          }
+        ]
+      },
+      "explain": "The summary sentences could be written by someone who only skimmed the plot. Each analysis sentence names a **writer's choice** (repetition, short sentences, the word 'tired') and its **effect on the reader**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Always keep the writer visible in your sentences — 'the author uses…', 'this creates…' — so the focus stays on craft, not events."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "The back-cover test",
+      "body": "Could your sentence be written from the blurb on the back cover alone? Then it is summary. To turn it into analysis, keep the writer in the sentence and finish with *which suggests…* or *this makes the reader…*"
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "'The writer uses the boy's silence at dinner to show how far he has drifted from his family' keeps the focus on craft, not just events.",
+      "answer": true,
+      "why": "The sentence keeps the writer visible ('the writer uses…') and explains what a choice *shows*. It is about how the story is built, not just what happens.",
+      "explain": "Starting with *the writer uses…* or *this creates…* is the habit that keeps a sentence on craft. A plot sentence would be 'the boy is silent at dinner'."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Three lenses unlock most texts. **Diction** is word choice: is it formal or colloquial, harsh or gentle, concrete or abstract? A writer who calls a soldier's death a 'waste' rather than a 'sacrifice' reveals an attitude in one word."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "One newspaper says a crowd of farmers 'gathered' outside the collector's office. Another says they 'swarmed' it. What does the word 'swarmed' reveal?",
+      "options": [
+        "Nothing: both words just mean the farmers arrived",
+        "That more farmers came in the second report",
+        "A hostile attitude: it makes the farmers sound like insects, a threat",
+        "That the second newspaper is more formal"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The basic meaning is the same, but diction is about what a word *suggests*. That is where the attitude hides.",
+        "Neither report gives a number. The difference is in how the same event is described.",
+        null,
+        "'Swarmed' is not more formal than 'gathered'. Look at what it compares the farmers to."
+      ],
+      "explain": "Like 'waste' versus 'sacrifice', one word shows an attitude. *Swarmed* is what insects do, so the farmers seem like a frightening mass. *Gathered* is neutral."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Imagery** is language that appeals to the senses, often through comparison. **Tone** is the writer's attitude toward the subject — bitter, reverent, ironic, tender — built up from diction and imagery together."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/close-reading-literary-analysis/tagore-manuscript.jpg",
+        "width": 600,
+        "height": 853,
+        "alt": "A handwritten page of a Bengali poem by Rabindranath Tagore. Several lines are crossed out with thick black ink, and the blots are joined by flowing lines into a pattern.",
+        "caption": "A page of a poem by Rabindranath Tagore, in his own hand. The thick black shapes are words he crossed out: every word that survived was chosen over another.",
+        "credit": {
+          "title": "File:Tagore manuscript6 c.jpg",
+          "author": "Rabindranath Tagore",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_manuscript6_c.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: Tagore crossed out word after word before his poem was finished. What does a page like this tell a close reader?",
+      "options": [
+        "Poets write quickly, so the exact words do not matter much",
+        "The words in a finished text are deliberate choices, so it is worth asking why each one was picked",
+        "Only the crossed-out words are worth analysing",
+        "A messy draft means the poem is weak"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The page shows the opposite: line after line was rejected until the right word was found.",
+        null,
+        "Readers analyse the finished text. The crossings-out simply prove that the words left behind were chosen.",
+        "Drafting and re-drafting is how careful writers work. It shows care, not weakness."
+      ],
+      "explain": "Every surviving word beat other options. That is why analysis can ask *why this word and not another?* That question is the heart of diction."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "l3yWmXbC36s",
+        "duration": 304,
+        "title": "Analyzing tone through word choice | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "l3yWmXbC36s",
+          "title": "Analyzing tone through word choice | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how tone shows the writer's feelings about a topic, and how readers pick it up from clues in the words the writer chooses."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video tracks tone through word choice. One writer calls her grandmother's kitchen 'cramped'; another calls the same kitchen 'cosy'. What has changed?",
+      "options": [
+        "The size of the kitchen",
+        "The tone: one sounds irritated, the other affectionate",
+        "Nothing, because the two words mean the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It is the same kitchen. Only the word describing it has changed.",
+        null,
+        "Both mean 'small', but each carries a different feeling. That feeling is the writer's attitude."
+      ],
+      "explain": "Tone is the writer's attitude toward the subject, built from diction. *Cramped* complains about the small space; *cosy* loves it. One word changes the whole tone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Strong analysis names the specific feature, quotes it briefly, and then explains its effect: *feature → evidence → effect*. That three-part habit turns a vague impression ('it feels sad') into a precise, markable point."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put this analytical point in the order *feature → evidence → effect*.",
+      "items": [
+        "The poet uses harsh, violent diction for the storm,",
+        "calling the waves 'savage' and the wind 'a whip',",
+        "which makes the sea feel cruel and makes the reader fear for the fishermen."
+      ],
+      "explain": "First name the **feature** (harsh diction), then quote the **evidence** briefly ('savage', 'a whip'), then explain the **effect** on the reader. That order turns 'it feels scary' into a markable point."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Name it, quote it, explain it",
+      "body": "Every point has three beats: **name it** (the feature), **quote it** (two or three words of evidence), **explain it** (the effect on the reader). If one beat is missing, the point is not finished."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A shared vocabulary lets you analyse efficiently. Key devices include:\n\n• **Metaphor** — a direct comparison ('the classroom was a zoo'); **simile** — a comparison using *like* or *as* ('quiet as a grave').\n• **Personification** — giving human qualities to non-human things ('the wind screamed')."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*The traffic on the Howrah Bridge crawled like a tired snail.* Which device is this?",
+      "options": [
+        "Metaphor",
+        "Simile",
+        "Personification",
+        "Alliteration"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A metaphor says one thing *is* another, with no linking word. Look for *like* or *as*.",
+        null,
+        "A snail is not human, so this does not give human qualities to the traffic. It compares two things using *like*.",
+        "Alliteration repeats the first sounds of nearby words. Here the key is the comparison word *like*."
+      ],
+      "explain": "The comparison uses **like**, so it is a **simile**. A metaphor would be *the traffic was a tired snail*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "• **Alliteration** — repeated initial sounds ('wild and windy'); **imagery** — sensory description.\n• **Irony** — a gap between what is said and what is meant, or expected and actual."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Sort the devices",
+      "instructions": "Tap each line into the device it uses.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "simile",
+            "label": "Simile"
+          },
+          {
+            "id": "metaphor",
+            "label": "Metaphor"
+          },
+          {
+            "id": "personification",
+            "label": "Personification"
+          }
+        ],
+        "items": [
+          {
+            "text": "Her voice was as sweet as a gulab jamun.",
+            "group": "simile"
+          },
+          {
+            "text": "The exam hall was silent like a library at midnight.",
+            "group": "simile"
+          },
+          {
+            "text": "My little brother is a walking alarm clock.",
+            "group": "metaphor"
+          },
+          {
+            "text": "The city was an oven in May.",
+            "group": "metaphor"
+          },
+          {
+            "text": "The old ceiling fan groaned all night.",
+            "group": "personification"
+          },
+          {
+            "text": "The flooded river swallowed the road.",
+            "group": "personification"
+          }
+        ]
+      },
+      "explain": "*As* or *like* gives away a **simile**. A **metaphor** says one thing *is* another (a brother *is* an alarm clock). **Personification** gives a human action to something non-human: fans don't groan and rivers don't swallow."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "A sweet shop hangs a banner saying 'Healthy Eating Week: everything 20% off', and every item on sale is deep-fried in ghee. That gap between what is said and what is actually true is irony.",
+      "answer": true,
+      "why": "Irony is a gap between what is said and what is meant, or between what is expected and what actually happens. 'Healthy Eating' on a shop full of fried sweets is exactly that gap.",
+      "explain": "Spotting irony means noticing the **gap**: here, between the healthy promise and the fried reality."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Naming a device is only step one, though. 'This is a metaphor' earns little; 'this metaphor casting the classroom as a zoo suggests chaos beyond the teacher's control' earns the marks. The device is the *evidence*; the *effect* is the analysis."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A poem from 1906 says *the moon was a ghostly galleon* (an old sailing ship). Which comment earns the marks?",
+      "options": [
+        "This is a metaphor.",
+        "The poet uses a metaphor about the moon.",
+        "The metaphor turns the moon into a ghostly ship drifting across the sky, giving the night an eerie, haunted feeling.",
+        "The moon is shining in the sky."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Naming the device is only step one. What does the comparison *suggest*?",
+        "Still just a label. The marks come from the **effect**: what does a 'ghostly galleon' make the reader feel?",
+        null,
+        "That is summary. It drops both the device and its effect."
+      ],
+      "explain": "The device is the evidence; the effect is the analysis. Explaining what *ghostly galleon* suggests (eerie, drifting, haunted) is what turns a label into a point."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't stop at the label",
+      "body": "'This is a simile' is a list, not an argument. Whenever you name a device, keep writing until the sentence says what it *suggests*: '…which suggests…', '…making the reader feel…'."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A reliable structure for analytical paragraphs is **PEEL**: **Point** (your claim), **Evidence** (a short quotation), **Explain** (how the evidence proves the point, naming devices and effects), **Link** (back to the question or on to the next idea). Some boards teach **PETAL**, adding **Technique** and **Analysis** explicitly."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put this paragraph about a poem on a village well into PEEL order.",
+      "items": [
+        "The poet presents the dry well as a symbol of the village's lost hope.",
+        "She describes its walls as 'cracked' and its bucket as 'forgotten'.",
+        "These words of decay and neglect suggest that the villagers have given up, so the well stands for their despair.",
+        "This sense of loss prepares for the poem's final question: will the rains ever return?"
+      ],
+      "explain": "**Point** (the claim about the well), **Evidence** ('cracked', 'forgotten'), **Explain** (how those words show despair), **Link** (on to the poem's final question). The Explain step is where the real analysis lives."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The golden rule is to **embed quotations** — weave short quotes into your own sentence rather than dropping in whole lines. Compare 'The imagery of decay (\"rotting\", \"rust\") builds a sense of neglect' with a clumsy block quotation. Tight, embedded evidence keeps the analysis flowing and shows real control of the text."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which sentence **embeds** its quotation best?",
+      "options": [
+        "The poet writes about the city. \"The streets are rivers of light, the horns a never-ending song.\" This shows the city is busy.",
+        "The poet turns the city's traffic into 'rivers of light', making even the evening rush feel beautiful.",
+        "Here is a quotation: 'rivers of light'."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A whole line is dropped in, then explained afterwards. Choose the few words that matter and weave them into your own sentence.",
+        null,
+        "The quotation is short, but it is not woven into a point. It just sits there with nothing to do."
+      ],
+      "explain": "The best answer picks three exact words, 'rivers of light', and builds them into a sentence that also explains the effect. That shows control of the text."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Five words or fewer",
+      "body": "Before you quote, underline only the words that prove your point. Most of the time that is five words or fewer. If you are copying a whole line, you have not yet found the words that matter."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Close reading is not only for exams — it is a life skill in an age drowning in text. The same attention that unpacks a poem's diction lets you spot the loaded language of an **advertisement**, the framing of a **news headline**, or the rhetorical tricks of a **political speech**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/close-reading-literary-analysis/hyderabad-billboards.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "A busy street in Hyderabad covered in billboards for computer courses, spoken English classes and opticians. On the right, a red traffic police booth reads 'Birla A1 Premium Cement', 'Drive with patience, reach safely' and 'For you, with you, always'.",
+        "caption": "Billboards on a street in Hyderabad. Every sign is a short text written to produce a response in you.",
+        "credit": {
+          "title": "File:Billboards (advertisements) in Hyderabad street.jpg",
+          "author": "Sissssou",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Billboards_(advertisements)_in_Hyderabad_street.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the red booth calls a cement 'Premium' and adds the slogan 'For you, with you, always'. What is that diction trying to do?",
+      "options": [
+        "Give the facts about how strong the cement is",
+        "Make an ordinary product feel superior, and the company feel like a loyal friend",
+        "Explain the rules of the road",
+        "Nothing: advertisements choose words at random"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "No figures or tests are given. 'Premium' is a feeling word, not a measurement.",
+        null,
+        "That is the other line on the booth, 'Drive with patience, reach safely'. The cement slogan is selling something.",
+        "Advertising words are chosen as carefully as a poet's, because every word on a billboard costs money and space."
+      ],
+      "explain": "'Premium' suggests luxury and quality without proving either, and 'For you, with you, always' sounds like a promise from a friend. Asking *why is this written this way?* reveals the response the advert wants."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Lawyers read contracts for the effect of a single word; journalists analyse what a source *chose not* to say; anyone scrolling a feed benefits from asking *why is this written this way, and what response is it trying to produce in me?* Learning to read for craft and intention is really learning not to be manipulated — a defence as valuable outside the classroom as within it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: one headline reads *'Students DEMAND shorter exams'*. Another reads *'Students ask for shorter exams'*. Which is the best close-reading comment?",
+      "options": [
+        "Both headlines report the same event, so they say the same thing.",
+        "The first headline is louder because it is longer.",
+        "The capitalised verb 'DEMAND' frames the students as aggressive, while 'ask' makes the same request sound polite.",
+        "Students want shorter exams."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The event is the same, but the framing is not. One word changes how the reader judges the students.",
+        "Both headlines are almost the same length. Look at the verbs and what each suggests.",
+        null,
+        "That is a summary of the news, not a comment on how it is written."
+      ],
+      "explain": "This comment names the **feature** (the verb, in capitals), quotes the **evidence** ('DEMAND' vs 'ask') and explains the **effect** (aggressive vs polite). That is close reading working outside the classroom."
+    }
+  ]
+}

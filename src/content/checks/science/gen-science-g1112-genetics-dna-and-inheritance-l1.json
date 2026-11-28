@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Gregor **Mendel** (published 1866) worked with the garden pea *Pisum sativum*, choosing seven contrasting characters (e.g. tall vs dwarf, round vs wrinkled seeds) and true-breeding parental lines. His results overturned the older idea of *blending inheritance*: heredity is **particulate**, carried by discrete units (Mendel's 'factors', now called **genes**) that pass unchanged from generation to generation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l1/gregor-mendel.jpg",
+        "width": 485,
+        "height": 569,
+        "alt": "An old sepia photograph of Gregor Mendel, a man with short curly hair and round glasses, wearing a dark coat with a white collar.",
+        "caption": "Gregor Mendel, the monk who worked out the rules of heredity by crossing thousands of garden pea plants.",
+        "credit": {
+          "title": "File:Gregor Mendel portrait.jpg",
+          "author": "Not Mentioned",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_portrait.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which result would show that heredity is **particulate**, not blending?",
+      "options": [
+        "A tall × dwarf cross gives medium plants, and their offspring stay medium for ever",
+        "Every offspring looks exactly halfway between its two parents",
+        "A dwarf plant turns up again among the grandchildren of a tall × dwarf cross",
+        "Traits slowly fade a little in every new generation"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is what blending predicts: once mixed, the dwarf trait could never come back out.",
+        "Halfway offspring is the blending idea. Mendel's peas were tall or dwarf, never in between.",
+        null,
+        "Fading would mean the units are being diluted. Mendel's units pass on unchanged."
+      ],
+      "explain": "If the dwarf unit had been mixed away, it could never reappear. A dwarf grandchild shows the unit was carried, **unchanged**, through a tall-looking generation: heredity comes in discrete units, now called **genes**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "Mehz7tCxjSE",
+        "title": "How Mendel's pea plants helped us understand genetics - Hortensia Jiménez Díaz",
+        "channel": "TED-Ed",
+        "duration": 186,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "Mehz7tCxjSE",
+          "title": "How Mendel's pea plants helped us understand genetics - Hortensia Jiménez Díaz",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how Mendel's pea crosses revealed dominant and recessive traits, and how a Punnett square predicts the offspring of a cross."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Key terms you must use precisely:\n- A **gene** occupies a fixed position (*locus*) on a chromosome; its alternative forms are **alleles**.\n- **Genotype** is the allelic make-up (e.g. `Tt`); **phenotype** is the observable trait (e.g. tall).\n- **Homozygous** = two identical alleles (`TT` or `tt`); **heterozygous** = two different alleles (`Tt`).\n- A **dominant** allele (written as a capital, `T`) masks a **recessive** allele (`t`) in the heterozygote."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Genotype or phenotype?",
+      "instructions": "Sort each description: is it the allelic make-up (genotype) or the trait you can actually see (phenotype)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "g",
+            "label": "Genotype"
+          },
+          {
+            "id": "p",
+            "label": "Phenotype"
+          }
+        ],
+        "items": [
+          {
+            "text": "Tt",
+            "group": "g"
+          },
+          {
+            "text": "Tall stem",
+            "group": "p"
+          },
+          {
+            "text": "rr",
+            "group": "g"
+          },
+          {
+            "text": "Wrinkled seeds",
+            "group": "p"
+          },
+          {
+            "text": "Homozygous dominant",
+            "group": "g"
+          },
+          {
+            "text": "Purple flowers",
+            "group": "p"
+          },
+          {
+            "text": "Yy",
+            "group": "g"
+          }
+        ]
+      },
+      "explain": "Letter pairs such as `Tt`, `rr` and `Yy`, and words like *homozygous*, describe the **alleles** a plant carries: its genotype. Tall, wrinkled or purple is what you see: its phenotype."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Ph for physical, G for genes",
+      "body": "**Ph**enotype starts like **ph**ysical: it is what you can see or measure. **G**enotype starts like **g**ene: it is the pair of allele letters. *Hetero* means different (`Tt`); *homo* means same (`TT`, `tt`)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A pea plant with genotype `rr` is heterozygous.",
+      "answer": false,
+      "why": "`rr` has two identical alleles, so it is **homozygous** (homozygous recessive). Heterozygous needs two different alleles, like `Rr`.",
+      "explain": "Same letters = homozygous; one capital and one small letter = heterozygous."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Mendel's two monohybrid laws:\n- **Law of Dominance:** in a heterozygote, one allele (dominant) expresses itself and masks the other (recessive).\n- **Law of Segregation:** the two alleles of a gene separate during gamete formation so that each gamete carries only one allele. This has a physical basis in **meiosis** — homologous chromosomes (and their alleles) separate at anaphase I, so each gamete is haploid.\n\nGenerations are labelled **P** (parental), **F₁** (first filial) and **F₂** (second filial)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A pea plant is `Tt`. What fraction of its pollen grains carry the `t` allele?",
+      "options": [
+        "1/4",
+        "All of them",
+        "None, because T is dominant",
+        "1/2"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "1/4 is the chance of a `tt` offspring from Tt × Tt. Here we are asking about the gametes of one plant.",
+        "Each gamete gets only **one** allele of the pair, so they cannot all carry `t`.",
+        "Dominance only affects what the plant looks like. The `t` allele is still there and still passed on.",
+        null
+      ],
+      "explain": "By the **Law of Segregation**, the two alleles separate in meiosis and each gamete gets one. So half the pollen carries `T` and half carries **`t`**: **1/2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In peas, tall (`T`) is dominant to dwarf (`t`).\n\n**P cross:** `TT` (tall) × `tt` (dwarf). Each parent is homozygous, so all gametes from one parent carry `T` and from the other carry `t`.\n**F₁:** every offspring is `Tt` — heterozygous and *tall* (Law of Dominance)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The F₁ plants (`Tt`) are now crossed with each other. What's the next step?",
+      "options": [
+        "Write each parent's gametes: `T` and `t`, in a 1:1 ratio",
+        "Write `TT` and `tt`, because those were the original parents",
+        "Say every F₂ plant is tall, because the F₁ plants were tall"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The P plants are gone. The parents now are the F₁ plants, and each of them is `Tt`.",
+        "Tall-looking parents can still pass on the hidden `t` allele. List the gametes first."
+      ],
+      "reveal": "**F₁ self-cross:** `Tt × Tt`. Each parent produces two gamete types, `T` and `t`, in a 1:1 ratio.",
+      "explain": "Each `Tt` parent makes two kinds of gamete, `T` and `t`, equally often (segregation). Those gametes go along the sides of the Punnett square."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The Punnett square:\n- `T` × `T` → `TT`\n- `T` × `t` → `Tt`\n- `t` × `T` → `Tt`\n- `t` × `t` → `tt`"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l1/tall-dwarf-peas.jpg",
+        "width": 460,
+        "height": 755,
+        "alt": "A 1911 black-and-white diagram. Two parent boxes, one with two white bars and one with two black bars, make gametes shown as circles with one bar each. Lines lead down to four F2 zygote boxes: two white bars, white and black, white and black, and two black bars.",
+        "caption": "Punnett's 1911 picture of Mendel's tall × dwarf cross. Each bar is one factor (allele); each gamete circle holds just one.",
+        "credit": {
+          "title": "File:EB1911 Mendelism - tall and dwarf pea breeding conceptualization.jpg",
+          "author": "Reginald Crundall Punnett",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:EB1911_Mendelism_-_tall_and_dwarf_pea_breeding_conceptualization.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the bottom row shows the four F₂ zygotes. How many of them carry **two identical** factors (homozygous)?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Count both kinds: two white bars **and** two black bars are each homozygous.",
+        null,
+        "Three is the number of **tall** plants. Two of the four zygotes are mixed (one white, one black bar).",
+        "The middle two zygotes have one white and one black bar: they are heterozygous."
+      ],
+      "explain": "The F₂ zygotes are like `TT`, `Tt`, `Tt`, `tt`. Two are homozygous (`TT` and `tt`) and two are heterozygous: the **1 : 2 : 1** genotypes."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The four Punnett boxes read `TT`, `Tt`, `Tt`, `tt`. What's the next step?",
+      "options": [
+        "Call it 1:1:1:1, one of each box",
+        "Count only `TT` as tall, so 1 tall : 3 dwarf",
+        "Group the same genotypes, then decide which ones look tall"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Two of the boxes are the same genotype (`Tt`), so they belong together.",
+        "`Tt` is tall too: the dominant `T` masks `t`.",
+        null
+      ],
+      "reveal": "**Genotypic ratio (F₂):** 1 `TT` : 2 `Tt` : 1 `tt`.\n**Phenotypic ratio (F₂):** 3 tall : 1 dwarf.",
+      "explain": "Group the boxes: 1 `TT` : 2 `Tt` : 1 `tt`. Then, as `T` is dominant, `TT` and `Tt` both look tall, giving **3 tall : 1 dwarf**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "As a probability, each F₂ plant has a 1/4 chance of `TT`, 1/2 of `Tt`, 1/4 of `tt` — so 3/4 tall and 1/4 dwarf."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "1:2:1 or 3:1?",
+      "body": "Read the question twice. **Genotypic** ratio counts letter pairs: 1:2:1. **Phenotypic** ratio counts looks: `TT` and `Tt` merge into one tall group, so 3:1. Quoting 1:2:1 for phenotype is the classic slip."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Grow an F₂ field",
+      "instructions": "Every 4 plants from `Tt × Tt` are expected to be 3 tall and 1 dwarf. Drag to grow a bigger field.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Groups of 4 plants",
+          "min": 1,
+          "max": 50,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Tall",
+            "per": 3
+          },
+          {
+            "label": "Dwarf",
+            "per": 1
+          }
+        ],
+        "unit": "plants",
+        "readout": "{x} groups of 4: about {0} tall and {1} dwarf, still 3:1."
+      },
+      "challenge": {
+        "scenario": "The school garden club grows an F₂ plot of peas from `Tt × Tt` and counts 96 tall plants.",
+        "target": {
+          "x": 32
+        },
+        "ask": {
+          "prompt": "Use the slider to reach 96 tall plants. About how many dwarf plants should the club expect?",
+          "answer": 32,
+          "unit": "plants",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the slider and watch the Tall bar. Stop when it shows 96 plants, then read the Dwarf bar.",
+          "Tall to dwarf is 3:1, so the dwarf count is a third of the tall count."
+        ],
+        "explain": "96 tall plants is 96 ÷ 3 groups of 4, and each group has 1 dwarf plant, so expect about **32** dwarf plants (128 plants in all, still 3:1).",
+        "hi": {
+          "scenario": "स्कूल का बागवानी क्लब `Tt × Tt` से मटर का F₂ खेत उगाता है और 96 लंबे पौधे गिनता है।",
+          "prompt": "स्लाइडर से 96 लंबे पौधों तक पहुँचिए। क्लब को लगभग कितने बौने पौधे मिलने चाहिए?",
+          "unit": "पौधे",
+          "hints": [
+            "स्लाइडर को खिसकाइए और Tall वाली पट्टी देखिए। जब वह 96 पौधे दिखाए, तब रुकिए और Dwarf वाली पट्टी पढ़िए।",
+            "लंबे और बौने का अनुपात 3:1 है, तो बौने पौधे लंबे पौधों के एक-तिहाई हैं।"
+          ],
+          "explain": "96 लंबे पौधे यानी 4-4 के 96 ÷ 3 समूह, और हर समूह में 1 बौना पौधा, तो लगभग **32** बौने पौधे (कुल 128 पौधे, अब भी 3:1)।"
+        }
+      },
+      "question": {
+        "prompt": "A farmer in Nashik grows 600 F₂ pea plants from `Tt × Tt`. About how many should be dwarf?",
+        "options": [
+          "200",
+          "150",
+          "300",
+          "450"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "200 divides by 3, as if dwarf were 1/3. The dwarf share is 1 out of 4 plants.",
+          null,
+          "300 would be half. Only `tt` plants are dwarf: 1 box in 4.",
+          "450 is the number of **tall** plants (3/4 of 600)."
+        ],
+        "explain": "Dwarf plants are `tt`: 1/4 of the field. 600 ÷ 4 = **150** dwarf, and 450 tall. Real counts wobble a little, which is why Mendel counted so many plants."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video uses a Punnett square for two parents that each carry one dominant and one recessive allele. What fraction of the offspring show the **recessive** trait?",
+      "options": [
+        "1/2",
+        "3/4",
+        "1/4",
+        "0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "1/2 is the share of heterozygous offspring, which still show the dominant trait.",
+        "3/4 is the share showing the **dominant** trait.",
+        null,
+        "The recessive trait does reappear: one box gets a recessive allele from each parent."
+      ],
+      "explain": "Only the box with two recessive alleles (like `tt`) shows the recessive trait: 1 box out of 4, so **1/4**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "You have a tall pea plant. It might be `TT` or `Tt`. Which plant should you cross it with to find out?",
+      "options": [
+        "Another tall plant",
+        "A dwarf plant (`tt`)",
+        "A `TT` plant",
+        "Any plant: the offspring always tell you"
+      ],
+      "answer": 1,
+      "reveal": "Cross it with a **dwarf** (`tt`) plant. The dwarf parent can only give `t`, so any dwarf offspring prove the unknown plant was carrying a hidden `t`.",
+      "explain": "This is called a **test cross**, and the next card shows how to read its results."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A tall pea could be `TT` **or** `Tt` — the two are phenotypically identical. To distinguish them, perform a **test cross**: cross the unknown with a **homozygous recessive** (`tt`).\n- If the plant is `TT`: all offspring are `Tt` → **all tall**.\n- If the plant is `Tt`: offspring are 1 `Tt` : 1 `tt` → **≈ 1 tall : 1 dwarf**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A tall plant is test-crossed with a dwarf. The offspring: **52 tall and 48 dwarf**. What is the tall plant's genotype?",
+      "options": [
+        "`TT` (homozygous dominant)",
+        "`Tt` (heterozygous)",
+        "`tt` (homozygous recessive)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A `TT` parent gives only `T`, so every offspring would be `Tt` and tall. Here almost half are dwarf.",
+        null,
+        "A `tt` plant would itself be dwarf, but this parent is tall."
+      ],
+      "explain": "52 : 48 is close to **1 : 1**, the result for `Tt × tt`. Dwarf offspring (`tt`) must have received a `t` from the tall parent, so it is **`Tt`**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The recessive tester contributes only `t`, so the offspring phenotypes directly reveal the gametes — and therefore the genotype — of the unknown parent. *Note:* a **back cross** is a cross with either parental genotype; a test cross is the special back cross to the recessive parent."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "One dwarf is enough",
+      "body": "In a test cross, a single recessive-looking offspring settles it: the unknown parent must carry the recessive allele, so it is heterozygous. Only if **every** offspring (from a good number) shows the dominant trait is it likely homozygous."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Crossing an unknown tall plant with a `TT` plant is a good way to find its genotype.",
+      "answer": false,
+      "why": "A `TT` parent gives only `T`, so all the offspring are tall whether the unknown is `TT` or `Tt`. The cross tells you nothing. Use the homozygous recessive (`tt`).",
+      "explain": "Only the recessive tester lets the unknown parent's gametes show directly in the offspring."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Mendel's monohybrid arithmetic is exactly what a **genetic counsellor** uses today. Many human disorders — **cystic fibrosis**, **albinism**, **Tay-Sachs disease**, **sickle-cell anaemia** — are autosomal recessive. A person with one copy of the faulty allele (`Aa`) is a healthy **carrier**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Meera is a carrier of albinism (`Aa`). What does being a **carrier** mean?",
+      "options": [
+        "She has albinism but only mildly",
+        "She has one faulty allele, is healthy, and can pass it on",
+        "She has two faulty alleles",
+        "She cannot pass albinism on"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "In a recessive condition, one faulty allele is masked: carriers have no symptoms at all.",
+        null,
+        "Two faulty alleles (`aa`) would mean she is affected, not a carrier.",
+        "Half her eggs carry `a`, so she can pass it on."
+      ],
+      "explain": "A carrier is heterozygous (`Aa`): the normal allele is dominant, so she is **healthy**, but half her gametes carry `a`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "When two carriers plan a family (`Aa × Aa`), the offspring ratio is the familiar 1 `AA` : 2 `Aa` : 1 `aa` — so there is a **1/4 (25%) chance** of an affected child and a 1/2 chance of a carrier child. Boards differ in emphasis (CBSE and A-Level foreground pedigree-based counselling; IB DP requires you to construct and interpret Punnett squares for such crosses), but the underlying model is Mendel's."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Rohan is a carrier (`Aa`) and Sana is not (`AA`). What is the chance that their child is **affected** (`aa`)? ___%",
+      "accepted": [
+        "0",
+        "0%",
+        "zero"
+      ],
+      "explain": "Sana can only pass on `A`, so no child can be `aa`: the chance is **0%**. Half their children may be carriers (`Aa`), though."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Two carriers (`Aa × Aa`) have four children. Does the 1/4 chance mean **exactly one** child will be affected?",
+      "options": [
+        "Yes, one in every four children always is",
+        "No: each child has its own 1/4 chance, so 0, 1, 2 or more could be affected",
+        "No: after one affected child the rest must be unaffected"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A ratio is a probability, not a promise. Small families often don't match it.",
+        null,
+        "Each pregnancy is independent: the chance resets to 1/4 every time."
+      ],
+      "explain": "Every child is a fresh draw of one egg and one sperm, so **each** has a 1/4 chance. A 3:1 ratio only shows up clearly in large numbers, like Mendel's hundreds of peas."
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Seven little words unlock every interview: **¿Qué?** (*what?*), **¿Quién?** (*who?*), **¿Dónde?** (*where?*), **¿Cuándo?** (*when?*), **¿Cómo?** (*how?*), **¿Por qué?** (*why?*) and **¿Cuántos? / ¿Cuántas?** (*how many?*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Aarav wants to know **how many** cousins you have. Which question word does he start with?",
+      "options": [
+        "¿Cuándo?",
+        "¿Cómo?",
+        "¿Cuántos?",
+        "¿Quién?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "¿Cuándo? asks *when?*. It looks a lot like cuántos, but it asks about time.",
+        "¿Cómo? asks *how?*, not *how many?*.",
+        null,
+        "¿Quién? asks *who?*."
+      ],
+      "explain": "**¿Cuántos?** (or **¿Cuántas?**) asks *how many?*: *¿Cuántos primos tienes?*"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which question does it answer?",
+      "instructions": "Each answer replies to one question word. Tap each answer into the group of the question it answers.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          { "id": "donde", "label": "¿Dónde? (where?)" },
+          { "id": "cuando", "label": "¿Cuándo? (when?)" },
+          { "id": "quien", "label": "¿Quién? (who?)" }
+        ],
+        "items": [
+          { "text": "In Jaipur", "group": "donde" },
+          { "text": "At the park", "group": "donde" },
+          { "text": "Tomorrow", "group": "cuando" },
+          { "text": "At five o'clock", "group": "cuando" },
+          { "text": "On Saturday", "group": "cuando" },
+          { "text": "My teacher", "group": "quien" },
+          { "text": "My brother Kabir", "group": "quien" }
+        ]
+      },
+      "explain": "Places answer **¿dónde?**, times answer **¿cuándo?** and people answer **¿quién?**. Matching the answer to the question word is how you check a conversation makes sense."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "T counts, D dates",
+      "body": "**Cuántos** has a **t**, like *total*: it counts. **Cuándo** has a **d**, like *day* or *date*: it asks about time."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Every single one carries a written **accent** — that tiny mark is part of the spelling, and it's what separates a question word from its ordinary twin."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The accent on **¿Dónde?** is just decoration, so you can leave it out when writing a question.",
+      "answer": false,
+      "why": "The accent is part of the spelling: it is what separates the question word *dónde* from its ordinary twin *donde*.",
+      "explain": "Every question word carries a written accent, and leaving it out is a spelling mistake."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/asking-questions/spanish-keyboard-layout.png",
+        "width": 960,
+        "height": 309,
+        "alt": "A diagram of a Spanish computer keyboard. The number row includes the upside-down ¡ and ¿; the home row has an Ñ key, a Ç key and a red accent key marked ´.",
+        "caption": "A Spanish keyboard layout (one of several versions). Questions and accents are so common that they sit right on the keyboard: the upside-down **¿** and **¡** in the top row, and the red **´** accent key at the end of the row with **Ñ**.",
+        "credit": {
+          "title": "File:KB Spanish Variation.png",
+          "author": "Orphneus",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KB_Spanish_Variation.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the keyboard has a key just for the accent **´**. Why would a Spanish writer need it when asking questions?",
+      "options": [
+        "Only to make writing look fancier",
+        "Every question word carries a written accent as part of its spelling",
+        "Accents are only used in names of places"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The accent is not decoration: it is part of the spelling.",
+        null,
+        "Qué, quién, dónde, cuándo, cómo, por qué and cuántos all carry one."
+      ],
+      "explain": "All seven question words have a written accent (**qué, quién, dónde, cuándo, cómo, por qué, cuántos**), so a Spanish writer types accents all the time."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "In English we say *Do you speak Spanish?* How do you think Spanish turns the statement *Hablas español.* into a question?",
+      "options": [
+        "It adds a helper word like *do* at the start",
+        "It keeps the same words, adds question marks and raises the voice at the end",
+        "It moves the verb to the very end"
+      ],
+      "answer": 1,
+      "reveal": "Spanish needs no helper word at all. The words stay exactly the same.",
+      "explain": "A yes/no question is the statement wrapped in **¿ ?** and said with a rising voice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Here's the good news: Spanish has no equivalent of English *do/does*. To turn a statement into a yes/no question, just wrap it in question marks and raise your voice at the end: **Hablas español.** → **¿Hablas español?**"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "How do you write *Do you live in Chennai?* in Spanish? (*Vives* = you live.)",
+      "options": [
+        "¿Vives en Chennai?",
+        "¿Do vives en Chennai?",
+        "Vives en Chennai?",
+        "¿Vives en Chennai."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Spanish has no word for *do* in questions. Just wrap the statement in question marks.",
+        "The opening ¿ is missing: Spanish wraps the question at both ends.",
+        "The question needs a closing ? as well as the opening ¿."
+      ],
+      "explain": "Take the statement *Vives en Chennai.* and wrap it: **¿Vives en Chennai?** Then raise your voice at the end."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "For open questions, put the question word first, then the verb: **¿Dónde vives?** (*where do you live?*), **¿Cuándo estudias?** (*when do you study?*). Word for word that's just 'where live-you?' — beautifully compact."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Build the question *When do you study maths?* Put the pieces in order.",
+      "items": [
+        "¿Cuándo",
+        "estudias",
+        "matemáticas?"
+      ],
+      "explain": "Question word first, then the verb: **¿Cuándo estudias matemáticas?**"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Meera wants to ask her new classmate **where he lives**. Which question is right?",
+      "options": [
+        "¿Cuándo vives?",
+        "¿Quién vives?",
+        "¿Dónde vives?",
+        "¿Vives dónde estudias?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "¿Cuándo? asks *when?*, not *where?*.",
+        "¿Quién? asks *who?*, not *where?*.",
+        null,
+        "This mixes two questions. Put one question word first, then the verb."
+      ],
+      "explain": "**¿Dónde vives?** = *where* + *do you live*: the question word goes first, then the verb."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Never translate do",
+      "body": "*Do* and *does* simply vanish. *Do you study?* is just **¿Estudias?**: same words as the statement, new punctuation and a rising voice."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Complete the question: *¿___ es tu profesora de español?* (Who is your Spanish teacher?)",
+      "accepted": [
+        "quién",
+        "quien"
+      ],
+      "explain": "*Who?* is **¿Quién?**, and it goes first: **¿Quién es tu profesora de español?** Remember the accent: qu**ié**n."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Por qué** (two words, with an accent) asks *why?* — **porque** (one word, no accent) answers *because*. They sound nearly identical, so the spelling carries the meaning: *¿Por qué estudias español? — Porque me gusta.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kavya is asked *¿Por qué estudias español?* How should her written answer begin?",
+      "options": [
+        "Por qué me gusta.",
+        "Porqué me gusta.",
+        "Porque me gusta.",
+        "¿Porque me gusta?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Two words with an accent is the question word *why?*. An answer needs *because*.",
+        "*Because* has no accent: porque.",
+        null,
+        "An answer is not a question, so no question marks."
+      ],
+      "explain": "*Because* is **porque**: one word, no accent. **Por qué** (two words, accent) asks; **porque** answers."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Because *por qué* and *porque* sound almost the same, the spelling is what shows which one you mean.",
+      "answer": true,
+      "why": "Spoken aloud they are nearly identical, so in writing the space and the accent carry the meaning.",
+      "explain": "Two words and an accent ask *why?*; one word, no accent, answers *because*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The same trick runs across the set: **dónde** asks, *donde* links; **qué** asks, *que* links. When you see the accent, expect a question — or an exclamation: *¡Qué bien!* (*How great!*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Your friend replies to your news with *¡Qué bien!* It isn't a question, so why does **qué** carry an accent?",
+      "options": [
+        "It's a spelling mistake",
+        "The accented qué also starts exclamations, like *How great!*",
+        "Qué only takes an accent at the start of a message"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It's correct: accented words start exclamations as well as questions.",
+        null,
+        "The position in the message doesn't matter. The accent shows a question or exclamation."
+      ],
+      "explain": "When you see the accent, expect a question **or an exclamation**: *¡Qué bien!* means *How great!*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Accent = asking",
+      "body": "Spot an accent on qué, dónde or por qué? Expect a question (or an exclamation). No accent means the word is just linking or answering: **que** and **donde** link, **porque** answers."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Complete the answer: *¿Por qué no vienes al cine? — ___ tengo un examen.* (Why aren't you coming to the cinema? — Because I have an exam.)",
+      "accepted": [
+        "porque"
+      ],
+      "explain": "The answer word is **porque**: one word, no accent, meaning *because*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Question words turn you from a phrase-repeater into a conversation-starter. Try a real interview: **¿Cómo te llamas? ¿Cuántos años tienes? ¿Dónde vives? ¿Por qué estudias español?**"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In your interview, your partner answers: **Vivo en Shillong.** Which question did you ask?",
+      "options": [
+        "¿Cómo te llamas?",
+        "¿Cuántos años tienes?",
+        "¿Por qué estudias español?",
+        "¿Dónde vives?"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That asks for a name. *Vivo en Shillong* gives a place.",
+        "That asks for an age. *Vivo en Shillong* gives a place.",
+        "That asks for a reason. *Vivo en Shillong* gives a place.",
+        null
+      ],
+      "explain": "*Vivo en Shillong* (*I live in Shillong*) gives a place, so it answers **¿Dónde vives?**"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Notice how much earlier learning snaps together — *me llamo* from your first lesson, *tengo … años* from the family unit, *vivo en* from describing your town. Interviewing someone (or being interviewed) is real, spontaneous speaking, and these four questions are your opening moves."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which question-and-answer pair actually makes sense?",
+      "options": [
+        "¿Dónde vives? — Me llamo Zoya.",
+        "¿Cuántos años tienes? — Tengo doce años.",
+        "¿Cómo te llamas? — Vivo en Lucknow.",
+        "¿Por qué estudias español? — Tengo once años."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A *where* question answered with a name: they don't match.",
+        null,
+        "A *what's your name* question answered with a place: they don't match.",
+        "A *why* question needs a reason (porque…), not an age."
+      ],
+      "explain": "**¿Cuántos años tienes?** asks *how many years*, an age, and **Tengo doce años** gives one."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Recycle the verb",
+      "body": "To answer fast, reuse the question's verb and change *you* to *I*: ¿Dónde viv**es**? → Viv**o** en… ¿Por qué estudi**as** español? → Estudi**o** español porque…"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check. Read the interview: *— ¿Dónde vives? — Vivo en Bhopal. — ¿Cuándo estudias? — Estudio por la tarde.* (*Por la tarde* = in the afternoon.) What did you find out?",
+      "options": [
+        "She lives in Bhopal and studies in the afternoon",
+        "She is twelve and lives in Bhopal",
+        "She lives in the afternoon and studies in Bhopal",
+        "She studies Spanish because she likes it"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Nobody asked ¿Cuántos años tienes?, so we don't know her age.",
+        "Match each answer to its question: dónde gets the place, cuándo gets the time.",
+        "Nobody asked ¿Por qué?, so we don't know her reason."
+      ],
+      "explain": "*Vivo en Bhopal* answers **¿dónde?** (a place) and *estudio por la tarde* answers **¿cuándo?** (a time)."
+    }
+  ]
+}

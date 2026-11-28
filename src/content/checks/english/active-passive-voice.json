@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "In the **active voice**, the subject performs the action: *Priya painted the mural.* Priya is the doer, and she stands at the front of the sentence. In the **passive voice**, the subject receives the action: *The mural was painted by Priya.* Now the mural has moved to the front, and Priya trails behind in a *by* phrase — or vanishes completely: *The mural was painted.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence is in the **passive** voice?",
+      "options": [
+        "Kavya drew the rangoli.",
+        "The rangoli was drawn by Kavya.",
+        "Kavya is drawing the rangoli.",
+        "Kavya drew a rangoli for Diwali."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Kavya, the doer, is at the front doing the drawing. That's active.",
+        null,
+        "Kavya is still the subject doing the action, so this is active too.",
+        "Kavya is the doer at the front of the sentence, so it is active."
+      ],
+      "explain": "In *The rangoli was drawn by Kavya*, the rangoli is at the front **receiving** the action, and Kavya trails behind in a *by* phrase. That is the **passive**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*The window was broken.* Who broke the window?",
+      "options": [
+        "The window",
+        "The sentence doesn't say",
+        "The writer",
+        "Somebody called *broken*"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The window is the subject, but it receives the action. It didn't break itself.",
+        null,
+        "Nothing in the sentence names the writer as the doer.",
+        "*Broken* is the verb (a past participle), not a person."
+      ],
+      "explain": "In the passive the doer can **vanish completely**. *The window was broken* never says who did it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The passive is built from a form of the verb *to be* (was, were, is, has been) plus a past participle (painted, broken, taken). Spot that pattern and you have spotted the passive."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which word completes the passive? *The letters were ___ by hand.*",
+      "options": [
+        "wrote",
+        "writing",
+        "written",
+        "write"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*Wrote* is the simple past (*She wrote*). The passive needs the past participle.",
+        "*were writing* would mean the letters were doing the writing.",
+        null,
+        "*were write* is not English. After a form of *to be*, the passive uses the past participle."
+      ],
+      "explain": "The passive = a form of *to be* (*were*) + a **past participle** (*written*): *The letters were written by hand.*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "be + -ing is not passive",
+      "body": "*Was singing* has a form of *be*, but *singing* is not a past participle, so *Asha was singing* is active. Look for *be* + a past participle like *sung*, *taken*, *cleaned*: *The song was sung by Asha* is passive."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Active or passive?",
+      "instructions": "For each sentence, ask: is the subject doing the action, or receiving it? Tap it into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "act",
+            "label": "Active (subject does it)"
+          },
+          {
+            "id": "pas",
+            "label": "Passive (subject receives it)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Nani baked a cake.",
+            "group": "act"
+          },
+          {
+            "text": "The cake was baked by Nani.",
+            "group": "pas"
+          },
+          {
+            "text": "Our team won the trophy.",
+            "group": "act"
+          },
+          {
+            "text": "The trophy has been won.",
+            "group": "pas"
+          },
+          {
+            "text": "The letters were posted yesterday.",
+            "group": "pas"
+          },
+          {
+            "text": "Aman posted the letters.",
+            "group": "act"
+          },
+          {
+            "text": "The road is swept every morning.",
+            "group": "pas"
+          },
+          {
+            "text": "The rain swept the road clean.",
+            "group": "act"
+          }
+        ]
+      },
+      "explain": "Each passive sentence has a form of *to be* + a past participle (*was baked*, *has been won*, *were posted*, *is swept*) and the subject receives the action. *The rain swept the road* is active: the rain does the sweeping."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Active: *The judges announced the winners.* To make it passive, promote the receiver of the action to the front, add a form of *to be*, and demote the doer: *The winners were announced by the judges.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Make it passive: *Smriti hit the ball over the boundary.*",
+      "options": [
+        "The ball hit Smriti over the boundary.",
+        "Smriti was hit by the ball over the boundary.",
+        "The ball was hit over the boundary by Smriti.",
+        "The ball is hitting over the boundary by Smriti."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Swapping the nouns changes the meaning: now the ball is the doer.",
+        "This is passive, but now the ball hits Smriti. The meaning has flipped: Smriti must still be the one doing the hitting.",
+        null,
+        "The passive needs a past participle (*hit*) after *was*, not *is hitting*."
+      ],
+      "explain": "Promote the receiver (*the ball*), add *was* + the past participle *hit*, and demote the doer into a *by* phrase: *The ball was hit over the boundary by Smriti.* Smriti still does the hitting."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Going the other way, take the passive *The final scene was rehearsed by the whole cast* and ask: who actually did the rehearsing?"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "*The final scene was rehearsed by the whole cast.* The doer is *the whole cast*. What's the next step to make it active?",
+      "options": [
+        "Swap *scene* and *cast* but keep *was rehearsed*",
+        "Delete *by the whole cast*",
+        "Move the cast to the front and let them do the verb"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*The whole cast was rehearsed by the final scene* means a scene rehearsed people. The roles must stay the same.",
+        "That keeps the sentence passive and loses the doer. Active needs the doer at the front.",
+        null
+      ],
+      "reveal": "Move them to the front: *The whole cast rehearsed the final scene.* The meaning stays the same — only the **spotlight** moves.",
+      "explain": "In the active voice the doer is the subject, and the *to be* helper disappears: *The whole cast rehearsed the final scene.*"
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Turn *The chef cooked the biryani* into the passive. Put the steps in order.",
+      "items": [
+        "Find the receiver of the action: *the biryani*",
+        "Move the receiver to the front",
+        "Add a form of *to be* and the past participle: *was cooked*",
+        "Put the doer in a *by* phrase: *by the chef*"
+      ],
+      "explain": "Receiver to the front, *to be* + past participle, doer into a *by* phrase: *The biryani was cooked by the chef.* The meaning stays the same; only the spotlight moves."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Not sure if a sentence is passive? Try adding *by zombies* after the verb. If the sentence still works, it is passive: *The window was broken... by zombies.* Passive confirmed. *Priya painted... by zombies* makes no sense, so that sentence is active."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Use the zombie test. Which sentence is **passive**?",
+      "options": [
+        "Ishaan finished the homework.",
+        "The homework took an hour.",
+        "The homework is on the table.",
+        "The homework was finished."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Ishaan finished by zombies the homework* makes no sense: active.",
+        "*The homework took by zombies an hour* makes no sense: active.",
+        "*is on the table* has no past participle, and *by zombies* doesn't fit.",
+        null
+      ],
+      "explain": "*The homework was finished... by zombies.* It still works, so it is **passive**: the doer's slot is empty but open."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "This works because the passive always leaves a slot open for a *by* phrase naming the doer, even when the writer chooses to leave it empty."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "*The bridge will be opened next month.* is passive, even though it has no *by* phrase.",
+      "answer": true,
+      "why": "*will be opened* is a form of *to be* + a past participle, and *by zombies* fits: *The bridge will be opened by zombies next month.* The writer has just left the *by* slot empty.",
+      "explain": "The passive always leaves a slot for a *by* phrase, even when the writer leaves it empty."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Past is not passive",
+      "body": "*The vase fell* happened in the past, but it is **active**: there's no *be* + past participle, and *fell by zombies* makes no sense. Passive is about who receives the action, not when it happened."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The passive is not an error — it is a tool. Scientists write *The mixture was heated to 100 degrees* because the experiment matters more than the person holding the beaker. News reports use it when the doer is unknown: *The shop was broken into overnight.* And people use it, sometimes sneakily, to dodge blame: *Mistakes were made* names no one at all."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/active-passive-voice/beaker-heated.jpg",
+        "width": 500,
+        "height": 651,
+        "alt": "An old pen drawing of a science experiment: a beaker of liquid with a thermometer in it sits on a ring clamped to a stand, with a Bunsen burner underneath heating it.",
+        "caption": "An old science-book drawing: a beaker of liquid is heated over a Bunsen burner while a thermometer measures its temperature.",
+        "credit": {
+          "title": "File:Bunsen Burner Heating Beaker with Thermometer.jpg",
+          "author": "Milton Wend",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunsen_Burner_Heating_Beaker_with_Thermometer.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the experiment. Which sentence sounds most like a science report?",
+      "options": [
+        "I heated the water and it was really fun.",
+        "The water heated the Bunsen burner.",
+        "The water was heated until it boiled.",
+        "Heat the water now!"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That puts the focus on the person and their feelings, not the experiment.",
+        "That swaps the roles: the burner heats the water.",
+        null,
+        "That is an instruction, not a report of what was done."
+      ],
+      "explain": "Science reports often use the passive because the **experiment** matters more than the person holding the beaker: *The water was heated until it boiled.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A news report says: *Two cars were damaged on MG Road last night.* Why might it use the passive?",
+      "options": [
+        "The passive is the only correct way to write news",
+        "Nobody may know who damaged the cars",
+        "The passive makes the sentence shorter"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "News can be written in the active voice too. The passive is a choice.",
+        null,
+        "The passive is not always shorter. Here it was chosen for another reason."
+      ],
+      "explain": "News reports use the passive when the **doer is unknown**: the cars are the news, and the sentence doesn't need to name who did it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The passive voice is a grammar mistake, so good writers never use it.",
+      "answer": false,
+      "why": "The passive is a tool, not an error. Scientists and news reporters use it when the action or its receiver matters more than the doer.",
+      "explain": "Choose the voice on purpose: active for energy and clarity, passive when the focus belongs on the action or its receiver."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "As a writer, choose actively: use the active voice for energy and clarity, and reach for the passive when you genuinely want the focus on the action or its receiver."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You're writing a lively match report. Which sentence has the most energy?",
+      "options": [
+        "The ball was smashed into the net by Priya.",
+        "The net was reached by the ball.",
+        "Priya smashed the ball into the net."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Correct grammar, but the doer trails behind in a *by* phrase, so it feels slower.",
+        "The doer has vanished, and nothing exciting seems to happen.",
+        null
+      ],
+      "explain": "The **active** voice puts Priya at the front doing the action, which gives the sentence energy and clarity."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Final check: *The school poster was designed by Zoya.* Make it active: ___ designed the school poster.",
+      "accepted": [
+        "zoya"
+      ],
+      "explain": "The *by* phrase names the doer: **Zoya**. Active: *Zoya designed the school poster.*"
+    }
+  ]
+}

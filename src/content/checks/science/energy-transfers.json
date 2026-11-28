@@ -1,0 +1,501 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Energy is what makes things happen — without it nothing could move, heat up, grow or glow. Scientists describe energy as being held in different **energy stores** and moved between them by **energy transfers**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The main stores you will meet include the **kinetic** store of any moving object, the **gravitational potential** store of anything lifted up high, the **chemical** store in fuels, food and batteries, the **thermal** store of a hot object, and the **elastic** store of a stretched or squashed spring. Energy shifts between these stores along four main pathways: *mechanically* (by a force doing work), *electrically* (by a current), *by heating*, and *by radiation* such as light or sound."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Ask one question per store",
+      "body": "Is it **moving**? Kinetic. Is it **high up**? Gravitational potential. Is it **fuel, food or a battery**? Chemical. Is it **hot**? Thermal. Is it **stretched or squashed**? Elastic. One object can answer yes to more than one question, like a kite flying high in the wind."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which store?",
+      "instructions": "Tap each thing into the energy store it mainly shows.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "kinetic",
+            "label": "Kinetic store"
+          },
+          {
+            "id": "gpe",
+            "label": "Gravitational potential store"
+          },
+          {
+            "id": "chemical",
+            "label": "Chemical store"
+          }
+        ],
+        "items": [
+          {
+            "text": "A Rajdhani Express speeding along the track",
+            "group": "kinetic"
+          },
+          {
+            "text": "A cricket ball flying to the boundary",
+            "group": "kinetic"
+          },
+          {
+            "text": "A spinning ceiling fan",
+            "group": "kinetic"
+          },
+          {
+            "text": "A full water tank on a rooftop",
+            "group": "gpe"
+          },
+          {
+            "text": "A child sitting at the top of a slide",
+            "group": "gpe"
+          },
+          {
+            "text": "A boulder resting high on a hillside",
+            "group": "gpe"
+          },
+          {
+            "text": "A plate of idli and sambar",
+            "group": "chemical"
+          },
+          {
+            "text": "A charged phone battery",
+            "group": "chemical"
+          },
+          {
+            "text": "Petrol in a scooter's tank",
+            "group": "chemical"
+          }
+        ]
+      },
+      "explain": "Things that are **moving** (the train, the ball, the fan) have energy in their kinetic store. Things that are **lifted up high** (the tank, the child, the boulder) have energy in their gravitational potential store. **Fuels, food and batteries** (petrol, idli, the phone battery) hold energy in their chemical store."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "For example, when you kick a football, the **chemical** store in your muscles is transferred to the **kinetic** store of the moving ball. As the ball rises, its kinetic store empties into a **gravitational potential** store; as it falls, the reverse happens. Tracking energy from store to store is one of the most powerful tools in physics."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Arjun pulls back the rubber of his gulel (catapult) and lets go, and a pebble shoots away. Which energy transfer happens as he lets go?",
+      "options": [
+        "Kinetic store of the pebble to elastic store of the rubber",
+        "Chemical store of the rubber to thermal store of the pebble",
+        "Gravitational potential store of the pebble to kinetic store",
+        "Elastic store of the stretched rubber to kinetic store of the pebble"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That's the right two stores the wrong way round. Before he lets go, the pebble isn't moving yet: the energy is in the stretched rubber.",
+        "Rubber isn't being used as a fuel here, and the pebble doesn't get hot. Think about what stretching the rubber did.",
+        "The pebble isn't falling from a height. The energy was stored when the rubber was stretched.",
+        null
+      ],
+      "explain": "Stretching the rubber fills its **elastic** store. When Arjun lets go, the rubber springs back and that energy is transferred mechanically to the **kinetic** store of the moving pebble. Earlier still, the energy came from the chemical store in his arm muscles."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Guess first: you spin a wooden lattu (top) and it whirls on the floor, then slowly wobbles to a stop. What has happened to the energy in its kinetic store?",
+      "options": [
+        "It has been destroyed by the floor",
+        "It has been used up, so it no longer exists",
+        "It has spread out into the floor and the air, mostly as heat and a little sound"
+      ],
+      "answer": 2,
+      "reveal": "The energy is still there: it has **spread out** into the floor and the surrounding air, mostly as heat and a little as the whirring sound. It just isn't in the top any more.",
+      "explain": "Energy is never destroyed or used up. The next cards explain the rule behind this, and why the spread-out energy is no use to us any more."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "One rule governs every energy transfer ever measured: the **principle of conservation of energy**. It states that energy cannot be created or destroyed — it can only be transferred from one store to another, or moved from place to place. The total amount of energy always stays the same."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "This raises a puzzle. If energy is never lost, why does a bouncing ball eventually stop, and why does a phone battery run down? The answer is that the energy is not destroyed but **dissipated**: it spreads out into the surroundings, usually as a **thermal** store (heat) and sometimes as sound. That spread-out energy is still there, but it is now so thinly scattered that we can no longer make use of it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/energy-transfers/bouncing-ball-strobe.jpg",
+        "width": 960,
+        "height": 618,
+        "alt": "A strobe photo of one basketball bouncing from left to right against a black background. The ball is shown at many moments, tracing two arches, and the second arch is clearly lower than the first.",
+        "caption": "One bouncing ball photographed many times a second with a flashing strobe light. Each bounce is lower than the one before.",
+        "credit": {
+          "title": "File:Bouncing ball strobe edit.jpg",
+          "author": "MichaelMaggs, edited by Richard Bartz",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg"
+        }
+      }
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "Tf4A93763Bw",
+        "duration": 429,
+        "title": "Conservation of energy | Middle school physics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "Tf4A93763Bw",
+          "title": "Conservation of energy | Middle school physics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how energy moves from the gravitational potential store to the kinetic store and back again, and the answer to \"why doesn't the ball bounce forever?\""
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the photo (and the video), each bounce of the ball is **lower** than the one before. What does that tell you about the ball at the top of its second bounce?",
+      "options": [
+        "Its gravitational potential store holds less energy than at the top of the first bounce",
+        "It has the same energy as before, because energy is conserved",
+        "Its chemical store has been used up",
+        "Its energy has been destroyed by the floor"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The *total* is conserved, but not all of it stays in the ball. Some leaves the ball at every bounce.",
+        "A bouncing ball isn't running on fuel or food. Look at how high it gets each time.",
+        "Energy is never destroyed. Ask where the missing energy went instead."
+      ],
+      "explain": "Lower height means less energy in the ball's **gravitational potential** store. The missing energy wasn't destroyed: at each bounce some is **dissipated** into the floor and the air as heat and sound, so less is left in the ball each time, until it stops."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Engineers therefore talk about *useful* and *wasted* energy. A light bulb usefully transfers some energy to light, but wastes the rest by heating the room. The wasted energy has not vanished — it has simply dissipated into a form we cannot easily put to work."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Never \"used up\" or \"lost\"",
+      "body": "In science answers, energy is never *used up*, *lost* or *gone*. Write that it is **transferred** to another store, or **dissipated** into the surroundings as heat and sound. The total always stays the same, so the energy is always somewhere."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "You switch off a ceiling fan and its blades slowly stop turning. This shows that the energy in the blades' kinetic store has been destroyed.",
+      "answer": false,
+      "why": "Energy cannot be destroyed. Friction in the fan's motor and the push of the air transfer the blades' energy to the surroundings, mostly as heat and a little sound, where it is dissipated.",
+      "explain": "The total amount of energy stays the same. When something slows down, its energy has been transferred or dissipated, never destroyed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Switch on a battery torch and trace the energy, store by store. *Step 1:* the torch begins with energy in the **chemical** store of its battery."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The energy starts in the chemical store of the battery. You close the switch. What's the next step?",
+      "options": [
+        "The energy goes straight into the kinetic store of the bulb",
+        "The energy is transferred electrically by the current in the wires",
+        "The energy is transferred by heating to the battery"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing in a torch moves along, so no kinetic store fills up. The energy has to travel from the battery to the bulb first.",
+        null,
+        "A battery may get a little warm, but that isn't how the energy reaches the bulb. Something in the wires carries it there."
+      ],
+      "reveal": "*Step 2:* when you close the switch, that energy is transferred **electrically** by the current in the wires.",
+      "explain": "Closing the switch completes the circuit, so a current flows and the energy is transferred **electrically** along the wires to the bulb."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The current has carried the energy to the bulb. What's the next step?",
+      "options": [
+        "All the energy leaves the bulb as light, with none wasted",
+        "The energy goes back into the battery's chemical store",
+        "Some energy leaves as light (useful) and some heats the bulb (wasted)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Touch a bulb that has been on for a while: it is warm. Some of the energy always ends up heating it.",
+        "The energy keeps moving on from the battery. At the bulb it leaves the circuit.",
+        null
+      ],
+      "reveal": "*Step 3:* at the bulb, the energy is transferred usefully away **by radiation** as light, and wastefully to a **thermal** store as heat.",
+      "explain": "At the bulb the energy splits: some is transferred **by radiation** as light, which is what we want, and the rest goes to a **thermal** store as heat, which is wasted."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Now apply conservation with numbers. Suppose the battery supplies 100 joules of energy. If 20 joules end up as light, where are the other 80 joules? They cannot have disappeared — conservation forbids it. They have been transferred to the thermal store of the bulb and surroundings, wasted as heat."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Balance the energy books",
+      "instructions": "The torch battery supplies 100 joules. Drag how many joules come out as light and watch where the rest goes.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Joules out as light",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "start": 20
+        },
+        "bars": [
+          {
+            "label": "Light (useful)",
+            "per": 1
+          },
+          {
+            "label": "Heat (wasted)",
+            "per": -1,
+            "plus": 100
+          },
+          {
+            "label": "Total out",
+            "per": 0,
+            "plus": 100
+          }
+        ],
+        "unit": "J",
+        "readout": "{0} J of light + {1} J of heat = **{2} J**, exactly the 100 J the battery supplied."
+      },
+      "challenge": {
+        "scenario": "A shop sells an LED torch whose battery also supplies 100 J. Its box says only 35 J of that is wasted as heat.",
+        "target": {
+          "x": 65
+        },
+        "ask": {
+          "prompt": "Use the slider so that 35 J is wasted as heat. How many joules come out as light?",
+          "answer": 65,
+          "unit": "J",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the light slider and watch the Heat (wasted) bar. Stop when it shows 35 J.",
+          "Light + heat must add up to the 100 J the battery supplied."
+        ],
+        "explain": "Energy is conserved: light = 100 J − 35 J = **65 J**. That is far more useful light than the old torch's 20 J.",
+        "hi": {
+          "scenario": "एक दुकान में LED टॉर्च मिलती है, जिसकी बैटरी भी 100 J देती है। डिब्बे पर लिखा है कि उसमें से सिर्फ़ 35 J ऊष्मा के रूप में बेकार जाता है।",
+          "prompt": "स्लाइडर ऐसे रखिए कि 35 J ऊष्मा में बेकार जाए। कितने जूल प्रकाश के रूप में निकलते हैं?",
+          "unit": "J",
+          "hints": [
+            "प्रकाश वाले स्लाइडर को खिसकाइए और Heat (wasted) वाली पट्टी देखिए। जब वह 35 J दिखाए, तब रुकिए।",
+            "प्रकाश + ऊष्मा का योग बैटरी के दिए 100 J के बराबर होना चाहिए।"
+          ],
+          "explain": "ऊर्जा संरक्षित रहती है: प्रकाश = 100 J − 35 J = **65 J**। यह पुरानी टॉर्च के 20 J से कहीं ज़्यादा उपयोगी प्रकाश है।"
+        }
+      },
+      "question": {
+        "prompt": "However you set the slider, the total stays at 100 J. Now a different torch: its battery supplies **60 J** and **15 J** come out as light. How many joules are wasted as heat?",
+        "options": [
+          "75 J",
+          "45 J",
+          "15 J",
+          "0 J"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "75 J is the two numbers added. The light and the heat together must make the 60 J that went in, so take the light away from 60.",
+          null,
+          "15 J is the light. The heat is whatever is left of the 60 J.",
+          "Some energy always heats the bulb. The light is only part of the 60 J."
+        ],
+        "explain": "Energy in = energy out, so 60 J = 15 J of light + the heat. Heat = 60 − 15 = **45 J**, wasted to the thermal store of the bulb and surroundings."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "This is why many energy questions can be answered by simple book-keeping: add up the energy in, and it must equal the energy out, spread across every store. If your numbers do not balance, you have missed a store — and it is usually the wasted heat."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "In = useful + wasted",
+      "body": "Write **energy in = useful energy out + wasted energy out**. You always know two of the three, so the missing one is a single add or take-away. Check: the two outs together must come back to the energy in."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A ceiling fan takes in 75 J of energy electrically each second. 60 J go to the kinetic store of the moving air. How much is wasted as heat and sound each second? ___ J",
+      "accepted": [
+        "15"
+      ],
+      "explain": "Energy in = useful + wasted, so wasted = 75 − 60 = **15 J** each second. It is dissipated as heat in the motor and a little sound."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Most of the energy our societies use is released from **energy resources**, and these split into two groups. **Non-renewable** resources — coal, oil and natural gas (the fossil fuels), plus nuclear fuel — took millions of years to form and are being used up far faster than they can ever be replaced. Burning fossil fuels also releases carbon dioxide, a gas that contributes to climate change."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Renewable** resources are replaced as fast as we use them, so they will not run out on any human timescale. They include solar (sunlight), wind, hydroelectric (moving water), tidal, geothermal and biomass. Most release little or no carbon dioxide while generating electricity, which is far kinder to the environment."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/energy-transfers/wind-turbine-udumalpet.jpg",
+        "width": 960,
+        "height": 1280,
+        "alt": "A tall white wind turbine with three long blades stands in green fields under a blue sky, with more wind turbines and coconut palms in the distance.",
+        "caption": "A wind turbine near Udumalpet in Tamil Nadu, one of India's windiest areas. Its blades turn in the wind to generate electricity.",
+        "credit": {
+          "title": "File:Wind Turbine-Udumalpet.jpg",
+          "author": "Marcus334",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_Turbine-Udumalpet.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the wind turbine in Tamil Nadu. Why is wind counted as a **renewable** energy resource?",
+      "options": [
+        "It took millions of years to form",
+        "It is replaced as fast as we use it, so it won't run out",
+        "It has no drawbacks at all",
+        "It is stored underground like coal"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Taking millions of years to form is what makes coal, oil and gas *non-renewable*.",
+        null,
+        "Renewable doesn't mean perfect: the wind can drop, and wind farms need a lot of land or sea. It's about whether it runs out.",
+        "Wind is moving air, not something dug up. Being dug up and burnt is what fossil fuels do."
+      ],
+      "explain": "A resource is **renewable** when it is replaced as fast as we use it. The wind keeps blowing however many turbines we build, so it will not run out on any human timescale."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Renewable or not?",
+      "instructions": "Tap each energy resource into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "renewable",
+            "label": "Renewable"
+          },
+          {
+            "id": "non",
+            "label": "Non-renewable"
+          }
+        ],
+        "items": [
+          {
+            "text": "Sunlight falling on solar panels",
+            "group": "renewable"
+          },
+          {
+            "text": "Wind",
+            "group": "renewable"
+          },
+          {
+            "text": "Water flowing through a dam",
+            "group": "renewable"
+          },
+          {
+            "text": "Biomass, such as crop waste",
+            "group": "renewable"
+          },
+          {
+            "text": "Ocean tides",
+            "group": "renewable"
+          },
+          {
+            "text": "Coal",
+            "group": "non"
+          },
+          {
+            "text": "Natural gas",
+            "group": "non"
+          },
+          {
+            "text": "Oil, which diesel and petrol are made from",
+            "group": "non"
+          },
+          {
+            "text": "Nuclear fuel",
+            "group": "non"
+          }
+        ]
+      },
+      "explain": "Sunlight, wind, flowing water (hydroelectric), biomass and tides are all **renewable**: they are replaced as fast as we use them. Coal, oil and natural gas (the fossil fuels) and nuclear fuel are **non-renewable**: they took millions of years to form and are being used up far faster than they can be replaced."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "No resource is perfect, though, and a scientist *evaluates* rather than cheers. Renewables can be unreliable — the wind drops and the sun sets — and wind and solar farms need a lot of land or sea. Fossil fuels are reliable and easy to store but polluting and finite. Sensible energy decisions weigh reliability, cost and environmental impact together."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Fossil fuels are old",
+      "body": "**Fossil** fuels are as old as fossils: coal, oil and gas formed from plants and tiny sea creatures buried millions of years ago. You can't wait millions of years for more, so they are **non-renewable**. If nature tops it up every day, like sunshine or wind, it's **renewable**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A village in Ladakh plans to get **all** its electricity from solar panels. Which is the best scientific evaluation of this plan?",
+      "options": [
+        "Perfect: solar power has no drawbacks at all",
+        "Bad: sunlight will run out within a few years",
+        "Good, but they also need stored energy or another source for the night",
+        "Bad: solar panels release more carbon dioxide than coal"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A scientist evaluates rather than cheers. Think about what happens to solar panels at night.",
+        "Sunlight is renewable: it won't run out on any human timescale.",
+        null,
+        "Solar panels release little or no carbon dioxide while generating electricity. Burning coal is what releases a lot."
+      ],
+      "explain": "A good evaluation weighs both sides. Solar is **renewable** and releases little carbon dioxide, but it is **unreliable**: the sun sets every evening. So the village also needs a way to store energy for the night, or a second source."
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "17 ÷ 5 gives quotient 3 and remainder 2, because 17 = 5 × 3 + 2. If a polynomial p(x) is divided by (x - a), what do you think the remainder can be?",
+      "options": [
+        "Always a plain number (a constant)",
+        "Something with x^2 in it",
+        "Anything at all, even a cubic"
+      ],
+      "answer": 0,
+      "reveal": "A remainder must be smaller than what you divide by. For numbers that means a smaller number; for polynomials it means a smaller degree. (x - a) has degree 1, so the remainder has degree 0: it is just a number.",
+      "explain": "Dividing by (x - a) always leaves a constant remainder r. The next card shows why."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Just as with whole numbers, one polynomial can be divided by another to give a **quotient** and a **remainder**. For a divisor of the form (x - a), the *Division Algorithm for polynomials* states:\n\n`p(x) = (x - a)·q(x) + r`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Write 23 divided by 4 in the same shape: 23 = 4 × q + r. What are q and r?",
+      "options": [
+        "q = 6, r = -1",
+        "q = 5, r = 3",
+        "q = 5, r = 4",
+        "q = 4, r = 7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "4 × 6 - 1 is 23, but a remainder is never negative here. Take as many whole 4s as fit: 5.",
+        null,
+        "A remainder of 4 is another whole 4: the quotient should be one bigger.",
+        "A remainder of 7 is bigger than 4, so another 4 still fits in."
+      ],
+      "explain": "4 × 5 = 20 and 23 - 20 = 3, so 23 = 4 × 5 + 3: **q = 5, r = 3**. Polynomials work the same way: p(x) = (x - a)·q(x) + r."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "where q(x) is the quotient and r is a constant (the **remainder**). The remainder is a constant because its degree must be less than the degree of the divisor (x - a), which is 1."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When a polynomial is divided by (x - 3), the remainder could be 2x + 1.",
+      "answer": false,
+      "why": "The remainder's degree must be less than the divisor's. (x - 3) has degree 1, so the remainder has degree 0: a constant. 2x + 1 has degree 1, so you could still divide further.",
+      "explain": "Dividing by a degree-1 divisor always leaves a **constant** remainder."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "You can find q(x) and r by long division, but for the remainder alone there is a beautiful shortcut — the Remainder Theorem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Remainder Theorem.** When a polynomial p(x) is divided by (x - a), the remainder is simply p(a)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "*Why it works.* Put x = a into p(x) = (x - a)·q(x) + r. The first term becomes (a - a)·q(a) = 0, leaving p(a) = r."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "MwG6QD352yc",
+        "duration": 402,
+        "title": "Polynomial remainder theorem | Polynomial and rational functions | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "MwG6QD352yc",
+          "title": "Polynomial remainder theorem | Polynomial and rational functions | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what the remainder theorem says, and why putting x = a into p(x) gives the remainder on dividing by (x - a)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video and the card explain why it works. When x = a is put into p(x) = (x - a)·q(x) + r, why is only r left?",
+      "options": [
+        "Because q(a) is always 0",
+        "Because (a - a) = 0 wipes out the whole (x - a)·q(x) part",
+        "Because p(a) is always 0",
+        "Because a is always the remainder"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "q(a) can be any number. It doesn't matter, because it is multiplied by something that becomes 0.",
+        null,
+        "p(a) is 0 only when (x - a) is a factor. In general p(a) = r.",
+        "a is the number in the divisor, not the remainder."
+      ],
+      "explain": "At x = a the bracket (x - a) becomes 0, and 0 times anything is 0. So p(a) = 0 + r, which means **p(a) = r**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Worked example.* Find the remainder when p(x) = x^2 + 3x + 5 is divided by (x - 1).\nInstead of long division, evaluate p(1) = 1 + 3 + 5 = 9. The remainder is 9."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the remainder when p(x) = x^2 - 2x + 7 is divided by (x - 3). Remainder = ___",
+      "accepted": [
+        "10"
+      ],
+      "explain": "The divisor (x - 3) is zero at x = 3, so the remainder is p(3) = 9 - 6 + 7 = **10**. No long division needed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Mind the divisor's form: for (x + 2), rewrite as (x - (-2)) and evaluate p(-2). For (2x - 1), the divisor is zero at x = 1/2, so the remainder is p(1/2)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "To find the remainder when p(x) is divided by (x + 5), which value of x do you substitute?",
+      "options": [
+        "x = 5",
+        "x = 1/5",
+        "x = 0",
+        "x = -5"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "x = 5 makes (x + 5) equal 10, not 0. Rewrite x + 5 as x - (-5).",
+        "1/5 doesn't make x + 5 zero. Which number plus 5 gives 0?",
+        "x = 0 gives p(0), the constant term. It is the remainder only for the divisor x.",
+        null
+      ],
+      "explain": "x + 5 = x - (-5), which is zero at **x = -5**. So the remainder is p(-5)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Make the divisor zero",
+      "body": "Whatever the divisor, ask: *which x makes it zero?* x - 3 → 3. x + 5 → -5. 3x - 2 → 2/3. Put that value into p(x), and what comes out is the remainder."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find the remainder when p(x) = 2x^2 + x - 4 is divided by (2x + 1). Remainder = ___",
+      "accepted": [
+        "-4",
+        "−4"
+      ],
+      "explain": "2x + 1 is zero at x = -1/2. p(-1/2) = 2(1/4) - 1/2 - 4 = 1/2 - 1/2 - 4 = **-4**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Factor Theorem.** (x - a) is a factor of p(x) **if and only if** p(a) = 0.\n\nThis is just the Remainder Theorem with remainder 0: if p(a) = 0 there is nothing left over, so (x - a) divides p(x) exactly."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "For p(x) = x^2 - 9, p(3) = 0. So (x - 3) is a factor of x^2 - 9.",
+      "answer": true,
+      "why": "p(3) = 9 - 9 = 0, so by the Factor Theorem (x - 3) divides exactly. Indeed x^2 - 9 = (x - 3)(x + 3).",
+      "explain": "A zero of p(x) at x = a means (x - a) is a factor: no remainder is left over."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Worked example — factorising a cubic.* Factorise p(x) = x^3 - 4x^2 + x + 6."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Factorise p(x) = x^3 - 4x^2 + x + 6. What's the next step?",
+      "options": [
+        "Try small factors of the constant 6 as values of x",
+        "Divide every term by x",
+        "Set each coefficient equal to 0"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "6 ÷ x isn't a polynomial term, and dividing doesn't find a factor. Look for a value of x that makes p(x) zero.",
+        "The coefficients are fixed numbers. We need a value of x that makes p(x) = 0."
+      ],
+      "reveal": "- Try small factors of the constant 6 (±1, ±2, ±3, ±6).",
+      "explain": "If (x - a) is a factor, a has to divide the constant term, so the factors of 6 are the only whole numbers worth trying."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The candidates are ±1, ±2, ±3, ±6. What's the next step?",
+      "options": [
+        "Multiply p(x) by 6",
+        "Add the candidates up",
+        "Put them into p(x) one at a time until one gives 0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That changes the polynomial. We want to test values of x in it.",
+        "The sum of the candidates means nothing here. Test each one in p(x).",
+        null
+      ],
+      "reveal": "- p(-1) = -1 - 4 - 1 + 6 = 0, so (x + 1) is a factor.",
+      "explain": "The first candidate that gives p(a) = 0 hands you a factor (x - a), by the Factor Theorem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- Dividing gives p(x) = (x + 1)(x^2 - 5x + 6)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now p(x) = (x + 1)(x^2 - 5x + 6). What's the next step?",
+      "options": [
+        "Stop: (x + 1) is the full answer",
+        "Factorise x^2 - 5x + 6 into two brackets",
+        "Set x^2 - 5x + 6 equal to 6"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The quadratic part may still split. 'Factorise' means break it down as far as possible.",
+        null,
+        "There is no reason to set it equal to 6. Look for two numbers multiplying to 6 and adding to -5."
+      ],
+      "reveal": "- Factor the quadratic: x^2 - 5x + 6 = (x - 2)(x - 3).",
+      "explain": "-2 and -3 multiply to 6 and add to -5, so x^2 - 5x + 6 = (x - 2)(x - 3)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "So p(x) = (x + 1)(x - 2)(x - 3), and the zeros are x = -1, 2 and 3."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l2/cubic-graph.png",
+        "width": 960,
+        "height": 960,
+        "alt": "A graph on a square grid: a red cubic curve rises from the bottom left, crosses the x-axis at -4, peaks, comes down through the x-axis at -1, dips below the axis and rises again through the x-axis at 2.",
+        "caption": "The graph of a cubic, y = p(x). It crosses the x-axis three times, so p(x) has three zeros, and each zero gives a factor.",
+        "credit": {
+          "title": "File:Polynomialdeg3.svg",
+          "author": "N.Mori",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polynomialdeg3.svg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Zeros to factors",
+      "instructions": "Each grid square is 1 unit. Read where the curve crosses the x-axis, then put the matching factor on each crossing.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g910-polynomials-and-quadratic-equations-l2/cubic-graph.png",
+          "width": 960,
+          "height": 960,
+          "alt": "A graph on a square grid: a red cubic curve rises from the bottom left, crosses the x-axis at -4, peaks, comes down through the x-axis at -1, dips below the axis and rises again through the x-axis at 2.",
+          "caption": "Where y = p(x) crosses the x-axis, p(x) = 0.",
+          "credit": {
+            "title": "File:Polynomialdeg3.svg",
+            "author": "N.Mori",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polynomialdeg3.svg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 15,
+            "y": 65,
+            "label": "(x + 4)"
+          },
+          {
+            "x": 45,
+            "y": 65,
+            "label": "(x + 1)"
+          },
+          {
+            "x": 75,
+            "y": 65,
+            "label": "(x - 2)"
+          }
+        ],
+        "distractors": [
+          "(x - 4)",
+          "(x + 2)"
+        ]
+      },
+      "explain": "The curve crosses at x = -4, -1 and 2, so p(-4) = p(-1) = p(2) = 0. By the Factor Theorem the factors are **(x + 4), (x + 1) and (x - 2)**. The sign flips: a zero at -4 gives (x + 4), not (x - 4)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The theorems let you pin down unknown constants.\n\n*Worked example.* Given that (x - 2) is a factor of p(x) = x^3 - 3x^2 + kx - 2, find k.\nBy the Factor Theorem, p(2) = 0:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "We need p(2) = 0 for p(x) = x^3 - 3x^2 + kx - 2. What's the next step?",
+      "options": [
+        "Put x = -2 into every term",
+        "Put x = 2 into every term",
+        "Set k = 2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "(x - 2) is zero at x = 2, not -2.",
+        null,
+        "k is the unknown we are solving for. First substitute x = 2."
+      ],
+      "reveal": "`p(2) = 8 - 12 + 2k - 2 = 2k - 6.`",
+      "explain": "Substituting x = 2 turns p(2) = 0 into an equation in k alone."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "p(2) = 2k - 6. What's the next step?",
+      "options": [
+        "Set 2k - 6 = 2",
+        "Write k = -6",
+        "Set 2k - 6 = 0 and solve"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "2 is the value of x, not the value of p(2). A factor means p(2) = 0.",
+        "-6 is just the constant in 2k - 6. Solve 2k - 6 = 0.",
+        null
+      ],
+      "reveal": "Set 2k - 6 = 0, so k = 3.",
+      "explain": "'Factor' means p(2) = 0, so 2k - 6 = 0 and k = 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "*A remainder condition works the same way.* If p(x) leaves remainder 8 on division by (x - 2), you instead set p(2) = 8 and solve. The rule: turn the word 'factor' into '= 0', and the word 'remainder' into '= that remainder'."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Factor means zero",
+      "body": "*(x - a) is a factor* → write p(a) = 0. *Leaves remainder 5 when divided by (x - a)* → write p(a) = 5. Either way you get a simple equation in the unknown."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "(x - 1) is a factor of x^3 + 2x^2 + mx - 4. Find m. m = ___",
+      "accepted": [
+        "1"
+      ],
+      "explain": "p(1) = 1 + 2 + m - 4 = m - 1. A factor means p(1) = 0, so **m = 1**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "p(x) = x^2 + bx + 6 leaves remainder 4 when divided by (x - 2). Find b.",
+      "options": [
+        "b = -5",
+        "b = 3",
+        "b = -3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That solves p(2) = 0, the factor condition. Here the remainder is 4, so set p(2) = 4.",
+        "Check the sign: 10 + 2b = 4 gives 2b = -6.",
+        null
+      ],
+      "explain": "p(2) = 4 + 2b + 6 = 10 + 2b. Set it equal to the remainder: 10 + 2b = 4, so 2b = -6 and **b = -3**."
+    }
+  ]
+}

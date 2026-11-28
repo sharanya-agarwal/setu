@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Most products are built from four big families. **Woods** split into *hardwoods* like oak and beech (from slow-growing broadleaf trees — dense, hard-wearing, more expensive) and *softwoods* like pine and spruce (from fast-growing conifers — lighter, cheaper, easier to cut). Manufactured boards like plywood and MDF are engineered from wood fibres or layers."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A furniture maker in Jodhpur is building a dining table that must survive decades of daily meals. The customer doesn't mind paying more. Which wood fits best?",
+      "options": [
+        "A softwood such as pine",
+        "A hardwood such as oak or beech",
+        "Spruce, because it is lighter",
+        "Any wood, because all woods behave the same"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Pine is cheap and easy to cut, but softwoods are less dense and wear faster. Here hard-wearing matters more than price.",
+        null,
+        "Spruce is a softwood: light and cheap, but not as hard-wearing. A table that must last decades needs a dense wood.",
+        "The lesson splits woods into families because they behave differently: hardwoods are denser and more hard-wearing than softwoods."
+      ],
+      "explain": "The table must be **hard-wearing**, and money is not the main worry, so a **hardwood** like oak or beech fits: dense, slow-growing and tough to wear down, though more expensive."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/materials-and-properties/plywood.jpg",
+        "width": 960,
+        "height": 718,
+        "alt": "A thick piece of board seen from its cut end, where several thin layers of wood are stacked and glued on top of each other, with the grain of neighbouring layers running different ways.",
+        "caption": "The cut edge of a board shows thin wood layers glued in a stack. That is how plywood is made.",
+        "credit": {
+          "title": "File:Plywood.jpg",
+          "author": "Rotor DB at English Wikipedia",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plywood.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the board's edge shows thin layers of wood glued on top of each other. Which material is it?",
+      "options": [
+        "Pine, a softwood",
+        "MDF, made from wood fibres",
+        "Oak, a hardwood",
+        "Plywood, a manufactured board"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A plank of pine is one solid piece of a tree. It doesn't show separate glued layers at its edge.",
+        "MDF is also a manufactured board, but it is pressed from tiny wood fibres, so its edge looks smooth and even, not layered.",
+        "A plank of oak is one solid piece of a tree. Layers glued in a stack mean someone engineered the board.",
+        null
+      ],
+      "explain": "Layers glued in a stack is the sign of **plywood**, a manufactured board engineered from layers of wood. MDF is engineered too, but from wood fibres, so it has no layers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Metals** split into *ferrous* metals, which contain iron (like steel — strong and cheap, but rusts unless protected), and *non-ferrous* metals like aluminium (light and corrosion-resistant) and copper (an excellent electrical conductor)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/materials-and-properties/rusty-chain.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "Close-up of an old metal chain lying on a dark metal surface. The links are covered in orange-brown rust, and rust patches also show on the surface below.",
+        "caption": "An unprotected chain left outdoors, covered in orange-brown rust.",
+        "credit": {
+          "title": "File:Rusty Chain.jpg",
+          "author": "Schism.07",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rusty_Chain.jpg"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The chain in the picture has rusted, so it is probably made of a non-ferrous metal such as aluminium.",
+      "answer": false,
+      "why": "Rust is what happens to metals that contain iron. A rusty chain is almost certainly steel, a ferrous metal. Aluminium is non-ferrous and resists corrosion.",
+      "explain": "Rust points to **ferrous** metal: steel is strong and cheap, but it rusts unless it is protected, for example with paint or oil."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Riya is designing a bicycle frame. It must be strong and cheap, and she plans to paint it. Which metal suits her best?",
+      "options": [
+        "Copper",
+        "Aluminium",
+        "Steel",
+        "Any metal, they are all the same"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Copper is prized as an electrical conductor, not for being strong and cheap. It would be an expensive, soft frame.",
+        "Aluminium is light and doesn't corrode, which is great, but it costs more than steel. Riya's top needs are strength and low cost.",
+        null,
+        "Ferrous and non-ferrous metals behave very differently, which is why designers sort them into families."
+      ],
+      "explain": "**Steel** is strong and cheap. Its weakness is rust, and Riya's paint protects it. Many everyday Indian bicycles have steel frames for exactly this reason."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Fe means iron",
+      "body": "*Ferrous* comes from *ferrum*, the Latin word for iron, which is why iron's chemical symbol is **Fe**. See *ferr-* and think iron, and iron means rust unless the metal is protected. *Non*-ferrous = no iron = no rust."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Plastics** split into *thermoplastics* (like PET and HDPE), which soften when heated so they can be reshaped and recycled, and *thermosetting plastics* (like melamine), which set permanently and cannot be remelted. **Fabrics** split into *natural* fibres like cotton and wool and *synthetic* fibres like polyester and nylon."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort the materials",
+      "instructions": "Tap each material into its family. Watch out for the manufactured boards and the plastics with short names.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "wood",
+            "label": "Wood"
+          },
+          {
+            "id": "metal",
+            "label": "Metal"
+          },
+          {
+            "id": "plastic",
+            "label": "Plastic"
+          }
+        ],
+        "items": [
+          {
+            "text": "Beech",
+            "group": "wood"
+          },
+          {
+            "text": "Spruce",
+            "group": "wood"
+          },
+          {
+            "text": "MDF",
+            "group": "wood"
+          },
+          {
+            "text": "Steel",
+            "group": "metal"
+          },
+          {
+            "text": "Aluminium",
+            "group": "metal"
+          },
+          {
+            "text": "Copper",
+            "group": "metal"
+          },
+          {
+            "text": "PET",
+            "group": "plastic"
+          },
+          {
+            "text": "HDPE",
+            "group": "plastic"
+          },
+          {
+            "text": "Melamine",
+            "group": "plastic"
+          }
+        ]
+      },
+      "explain": "Beech is a hardwood, spruce a softwood and **MDF** a manufactured board engineered from wood fibres, so all three belong with wood. Steel is ferrous; aluminium and copper are non-ferrous. **PET** and **HDPE** are thermoplastics, and **melamine** is a thermosetting plastic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A school canteen in Pune needs plates that keep their shape once made and will never be melted down and reshaped. Which plastic family matches?",
+      "options": [
+        "A thermoplastic such as PET",
+        "A synthetic fibre such as polyester",
+        "A thermosetting plastic such as melamine",
+        "A thermoplastic such as HDPE"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Thermoplastics like PET soften when heated so they can be reshaped. The canteen wants a plastic that sets for good.",
+        "Polyester is a fabric fibre, used for clothes, not a material for plates.",
+        null,
+        "HDPE is a thermoplastic: it softens when heated and can be reshaped. The canteen wants one that sets permanently."
+      ],
+      "explain": "**Thermosetting plastics** like melamine set permanently and cannot be remelted. That's why melamine plates are so common in Indian canteens, and also why they can't be recycled the way PET bottles can."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Glass resists scratches much better than a soft, rubbery phone case. Predict: which one survives being dropped on a stone floor better?",
+      "options": [
+        "The glass, because it is harder",
+        "The rubbery phone case",
+        "Both the same, because hard and strong mean the same thing"
+      ],
+      "answer": 1,
+      "reveal": "The rubbery case wins. Resisting scratches and surviving a drop are two different properties, and a material can be good at one and poor at the other. Read on to see how designers name them.",
+      "explain": "Glass is **hard** (it resists scratches) but not **tough** (it shatters on impact). The rubbery case is the opposite."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Designers compare materials using **properties** — words that describe how a material behaves. **Strength** is the ability to withstand force without breaking. **Hardness** is resistance to scratching and denting. **Flexibility** is the ability to bend without snapping. **Durability** is how well the material survives wear and weather over time."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A tent pole has to bend in a strong monsoon wind without snapping. Which property matters most?",
+      "options": [
+        "Hardness",
+        "Flexibility",
+        "Cost",
+        "Weight"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Hardness is about scratches and dents. Wind doesn't scratch the pole; it bends it.",
+        null,
+        "Cost always matters, but it doesn't describe how the pole behaves when the wind pushes on it.",
+        "A light pole is easier to carry, but the problem here is bending without snapping."
+      ],
+      "explain": "**Flexibility** is the ability to bend without snapping. A pole that bends and springs back survives the gust; a stiff one could crack."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Two properties are easy to confuse: a material can be *hard* but not *tough*. Glass resists scratches beautifully (hard) yet shatters when dropped (not tough). A phone case made of soft rubbery plastic scratches easily but absorbs drops — the opposite trade-off."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "tGfLhPslEjQ",
+        "duration": 276,
+        "title": "Material World: Crash Course Kids #40.1",
+        "channel": "Crash Course Kids",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "tGfLhPslEjQ",
+          "title": "Material World: Crash Course Kids #40.1",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "how material scientists improve materials we already have, and how phone screen glass went from breaking easily to being much sturdier."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video describes phone glass that used to break easily being made much sturdier. In this lesson's words, which property was improved?",
+      "options": [
+        "Hardness: it resists scratches better",
+        "Flexibility: it can now fold in half",
+        "Toughness: it survives knocks and drops better",
+        "Cost: it is now cheaper"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Glass was already hard: it resisted scratches. The problem was shattering when dropped, which is a different property.",
+        "Sturdier screen glass still doesn't fold. The change is about surviving impacts.",
+        null,
+        "Price isn't about breaking. The question is which behaviour of the material got better."
+      ],
+      "explain": "Glass was always **hard**; its weakness was being **not tough**, so it shattered when dropped. Making phone glass sturdier means making it tougher."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Two tests, two words",
+      "body": "Don't use *hard* and *tough* as if they mean the same. Picture two tests: the **key test** (drag a key across it: no mark means *hard*) and the **drop test** (drop it: no crack means *tough*). Glass passes the key test and fails the drop test."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Alongside physical behaviour, designers always weigh **cost** and **weight**. The strongest material in the world is useless for a school project if it blows the budget or makes the product too heavy to carry."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "For a school bag that Aarav carries every day, the designer should simply pick the strongest material that exists.",
+      "answer": false,
+      "why": "Designers always weigh cost and weight too. The strongest material is useless if it makes the bag too heavy to carry or too expensive to buy.",
+      "explain": "Strength is one property among several. A good choice balances how the material behaves with **cost** and **weight**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Watch the property-by-property thinking. The bottle must be **light** (carried all day), **tough** (dropped on rocks), **waterproof** (obviously) and **affordable**. Now audition the candidates."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Steel? Tough and waterproof, but heavy — a poor fit for all-day carrying, though insulated steel bottles accept the weight to keep drinks cold."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Next candidate: **glass**. It is waterproof and doesn't change the taste of the water. What's the verdict for a hiker's bottle?",
+      "options": [
+        "Accept it: waterproof is the most important need",
+        "Reject it: it shatters on rock, so it fails on toughness",
+        "Reject it: it is far too heavy to carry"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Waterproof is only one of four needs. The bottle must also be tough, because it will be dropped on rocks.",
+        null,
+        "Weight was steel's problem. Check glass against the toughness need: what happens when it hits a rock?"
+      ],
+      "reveal": "Glass? Waterproof and doesn't affect taste, but shatters on rock — rejected on toughness.",
+      "explain": "One failed need is enough to reject a candidate. Glass passes waterproof and taste, but fails **tough**, the need that matters on a rocky trail."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "HDPE plastic? Light, tough, cheap and waterproof — a strong match. Aluminium? Light and tough, slightly pricier, and needs a liner."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "The decision lands between HDPE and aluminium, and the final call might come down to sustainability or style. Notice there was no single 'best material' — only the best match for *this* product's specification."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A school cricket team in Chennai needs bottles for its kit bag: light, tough, waterproof and the **cheapest possible**. Using the same audition, which wins?",
+      "options": [
+        "Aluminium, because it is light and tough",
+        "Glass, because it doesn't affect taste",
+        "Steel, because it is the toughest",
+        "HDPE plastic, because it is cheap and needs no liner"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Aluminium passes light and tough, but it is slightly pricier and needs a liner. This spec puts cheapest first.",
+        "Glass would shatter in a kit bag full of bats and balls. It was rejected on toughness.",
+        "Steel is tough but heavy, and the spec says light.",
+        null
+      ],
+      "explain": "**HDPE** is light, tough, cheap and waterproof. With *cheapest possible* in the specification, it beats aluminium, which costs a little more and needs a liner. Change the spec and the winner can change."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The water-bottle example shows that HDPE is the best material for any bottle.",
+      "answer": false,
+      "why": "There is no single 'best material'. HDPE was the best match for that hiker's specification; an insulated steel bottle is the better match when keeping drinks cold matters more than weight.",
+      "explain": "Materials are chosen to match **a specification**, not ranked once and for all."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "A generation ago, designers chose materials mostly on strength, cost and looks. Today **sustainability** sits beside them: where did the material come from, how much energy did it take to make, and what happens to it when the product dies?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The questions have real answers. Softwood from managed forests regrows; hardwood from rainforests may not. Aluminium takes huge energy to smelt the first time, but recycling it uses around 95% less. Thermoplastics can be melted and reused, while thermosetting plastics head for landfill. Fast-fashion polyester sheds microplastics with every wash."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/materials-and-properties/crushed-cans.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A wall of tightly pressed blocks made of thousands of crushed, colourful drink cans, stacked in rows at a recycling centre.",
+        "caption": "Used drink cans crushed into blocks, ready to be melted down and made into new aluminium.",
+        "credit": {
+          "title": "File:Crushed cans (9691248780).jpg",
+          "author": "Ruth Hartnup from Vancouver, Canada",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crushed_cans_(9691248780).jpg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "New metal or recycled?",
+      "instructions": "Drag to make more batches of cans. Compare the energy for new aluminium with the energy for recycled aluminium.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Batches of cans",
+          "min": 1,
+          "max": 10,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "New aluminium",
+            "per": 20
+          },
+          {
+            "label": "Recycled aluminium",
+            "per": 1
+          }
+        ],
+        "unit": "units of energy",
+        "readout": "{x} batches: {0} units of energy from new metal, but only {1} from recycled cans."
+      },
+      "challenge": {
+        "scenario": "A drinks factory near your town has 140 units of energy to spend on making cans this week. It wants to compare new aluminium with cans collected in a school recycling drive.",
+        "target": {
+          "x": 7
+        },
+        "ask": {
+          "prompt": "Use the slider to find how many batches 140 units makes from new aluminium. How much energy would the same number of batches need from recycled cans?",
+          "answer": 7,
+          "unit": "units",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Drag the slider and watch the New aluminium bar. Stop when it shows 140 units.",
+          "Each batch of new metal costs 20 units, so 140 ÷ 20 gives the batches. Now read the Recycled aluminium bar at that setting."
+        ],
+        "explain": "New metal costs 20 units a batch, so 140 units makes 140 ÷ 20 = **7 batches**. Recycled cans need just 1 unit a batch, so the same 7 batches take only **7 units**. That is 133 units saved: the 20 : 1 pattern again.",
+        "hi": {
+          "scenario": "आपके शहर के पास एक पेय कारख़ाना इस हफ़्ते डिब्बे बनाने पर 140 यूनिट ऊर्जा ख़र्च कर सकता है। वह नए एल्युमिनियम की तुलना स्कूल के रीसाइक्लिंग अभियान में जमा हुए डिब्बों से करना चाहता है।",
+          "prompt": "स्लाइडर से पता कीजिए कि नए एल्युमिनियम से 140 यूनिट में कितने बैच बनते हैं। उतने ही बैच रीसाइकिल किए डिब्बों से बनाने में कितनी ऊर्जा लगेगी?",
+          "unit": "यूनिट",
+          "hints": [
+            "स्लाइडर खींचिए और New aluminium वाली पट्टी देखिए। जब वह 140 यूनिट दिखाए, तब रुकिए।",
+            "नई धातु के हर बैच में 20 यूनिट लगते हैं, तो 140 ÷ 20 से बैच मिलेंगे। अब उसी सेटिंग पर Recycled aluminium वाली पट्टी पढ़िए।"
+          ],
+          "explain": "नई धातु में हर बैच 20 यूनिट लेता है, तो 140 यूनिट से 140 ÷ 20 = **7 बैच** बनते हैं। रीसाइकिल डिब्बों में हर बैच सिर्फ़ 1 यूनिट लेता है, तो वही 7 बैच केवल **7 यूनिट** लेंगे। यानी 133 यूनिट की बचत: फिर वही 20 : 1 का पैटर्न।"
+        }
+      },
+      "question": {
+        "prompt": "A factory uses **400** units of energy to make cans from new aluminium. Recycling uses around 95% less. Roughly how much energy would recycled aluminium need?",
+        "options": [
+          "380 units",
+          "95 units",
+          "20 units",
+          "200 units"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "380 is the energy SAVED (95% of 400). The question asks how much is still needed.",
+          "95 is the percentage saved, not an amount of energy.",
+          null,
+          "200 would be 50% less. 95% less leaves only 5% of 400."
+        ],
+        "explain": "95% less leaves 5%: 5% of 400 = **20 units**. On the slider, every batch of new metal costs 20 units and every recycled batch only 1: the same 20 : 1 pattern."
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A school carpentry club in Shimla needs wood for new bookshelves and wants the more sustainable choice. Which should it pick?",
+      "options": [
+        "Hardwood from a rainforest, because hardwood lasts longer",
+        "The cheapest wood, whatever its source",
+        "Softwood from a managed forest",
+        "Any wood: wood is natural, so it is always sustainable"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Rainforest hardwood may not regrow, which is exactly the sustainability question to ask.",
+        "Cost matters, but the club asked for the sustainable choice: where the wood came from matters too.",
+        null,
+        "Natural doesn't mean it regrows. Rainforest hardwood may not be replaced."
+      ],
+      "explain": "Softwood from **managed forests regrows**, so it can be harvested again and again. Bookshelves don't need the hardest wood in the world."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Good designers think exactly like this: a material choice is not just an engineering decision but an environmental one, and a strong evaluation weighs both."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Today, a material that scores best on strength, cost and looks is automatically the right choice.",
+      "answer": false,
+      "why": "Sustainability now sits beside strength, cost and looks: where the material came from, the energy to make it and what happens when the product dies.",
+      "explain": "A strong evaluation weighs both the **engineering** and the **environmental** side of a material choice."
+    }
+  ]
+}

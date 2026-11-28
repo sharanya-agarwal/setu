@@ -1,0 +1,433 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **capacitor** stores charge and electrical energy. It consists of two conductors separated by an insulator; when connected to a source, they acquire equal and opposite charges ±Q, with a potential difference V between them. The **capacitance** measures how much charge is stored per volt:\n\n`C = Q / V`, SI unit the **farad (F)** = C·V⁻¹."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Label the first capacitor",
+      "instructions": "A Leyden jar from the 1700s is a capacitor: foil inside and outside a glass jar. Put each label on its numbered spot.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l3/leyden-jar.jpg",
+          "width": 572,
+          "height": 958,
+          "alt": "A drawing of a Leyden jar: a glass jar with a metal knob and rod at the top, a chain hanging down inside, a layer of foil lining the inside and another wrapped round the outside. Plus signs are drawn on the inner foil and minus signs on the outer foil.",
+          "caption": "A Leyden jar: two foil conductors separated by glass.",
+          "credit": {
+            "title": "File:Leyden jar construction with charge signs added.jpg",
+            "author": "Unknown author",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leyden_jar_construction_with_charge_signs_added.jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 52,
+            "y": 6,
+            "label": "Knob joined to the inner foil"
+          },
+          {
+            "x": 26,
+            "y": 31,
+            "label": "Glass: the insulator"
+          },
+          {
+            "x": 31,
+            "y": 65,
+            "label": "+Q on the inner foil"
+          },
+          {
+            "x": 19,
+            "y": 73,
+            "label": "−Q on the outer foil"
+          }
+        ],
+        "distractors": [
+          "+Q on the glass"
+        ]
+      },
+      "explain": "Two conductors (the inner and outer foil) separated by an insulator (the glass) make a capacitor. Charge put on the knob reaches the inner foil, which gets **+Q**; the outer foil gets an equal **−Q**. The glass holds no free charge."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "A capacitor holds 60 μC of charge when 12 V is across it. What is its capacitance? ___ μF",
+      "accepted": [
+        "5"
+      ],
+      "explain": "C = Q / V = 60 μC ÷ 12 V = **5 μF**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "One farad is huge, so practical values are μF, nF, or pF.\n\nFor a **parallel-plate capacitor** (plate area A, separation d, vacuum between plates):\n\n`C = ε₀A / d`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l3/electrolytic-capacitors.jpg",
+        "width": 960,
+        "height": 559,
+        "alt": "An assortment of capacitors on a white surface: tiny rectangular chips, small coloured beads with two legs, silver cans, blue cylinders with printed values such as 3300 μ 25 V and 1000 μ 16 V, and one very large blue can.",
+        "caption": "Real capacitors come in many sizes. The printed values are in microfarads, with the highest safe voltage.",
+        "credit": {
+          "title": "File:Electrolytic capacitors-P1090328.JPG",
+          "author": "Elcap",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: one blue capacitor is marked **3300 μF, 25 V**. How much charge does it store when charged to 10 V?",
+      "options": [
+        "33 000 C",
+        "0.033 C",
+        "330 C",
+        "3.3 × 10⁻⁴ C"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That forgets the micro: 3300 μF is 3300 × 10⁻⁶ F.",
+        null,
+        "Multiply C by V and keep the 10⁻⁶ from micro: 3300 × 10⁻⁶ × 10.",
+        "That divides by 10 instead of multiplying. Q = CV."
+      ],
+      "explain": "Q = CV = (3300 × 10⁻⁶ F)(10 V) = **0.033 C**. Even a big capacitor holds only a small fraction of a coulomb, because one farad is huge."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Capacitance rises with plate area and falls with separation — it is a purely *geometric* quantity (independent of Q or V). Filling the gap with a **dielectric** of dielectric constant (relative permittivity) `κ` multiplies the capacitance:\n\n`C = κ ε₀A / d`.\n\nThe dielectric's molecules polarize and partly cancel the field, so more charge can be stored at the same voltage."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A parallel-plate capacitor has its plate area **doubled** and its gap **halved**. What happens to C?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It halves",
+        "It becomes 4 times bigger"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The changes don't cancel: both of them increase C.",
+        "That counts only one change. Halving d doubles C again.",
+        "Both changes make C bigger, not smaller.",
+        null
+      ],
+      "explain": "C = ε₀A/d. Doubling A doubles C, and halving d doubles it again: 2 × 2 = **4 times** bigger."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Big, close, filled",
+      "body": "To get more capacitance, make the plates **big** (more A), put them **close** (less d) and **fill** the gap with a dielectric (κ). Each one appears in C = κε₀A/d. The charge and voltage you use never change C."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Capacitors are combined to obtain desired capacitance values.\n\n**Parallel:** plates share the same potential difference V; charges add. The equivalent capacitance is the *sum*:\n`C_parallel = C₁ + C₂ + C₃ + …` (parallel gives a *larger* capacitance)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A 4 μF and a 6 μF capacitor are joined in parallel. What is the equivalent capacitance? ___ μF",
+      "accepted": [
+        "10"
+      ],
+      "explain": "In parallel the capacitances add: 4 + 6 = **10 μF**, bigger than either one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Series:** the same charge Q sits on each capacitor; the voltages add. The reciprocals add:\n`1/C_series = 1/C₁ + 1/C₂ + 1/C₃ + …` (series gives a *smaller* capacitance than the smallest member).\n\nFor two capacitors in series the shortcut is `C = C₁C₂/(C₁ + C₂)`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A 6 μF and a 3 μF capacitor are joined in **series**. What is the equivalent capacitance?",
+      "options": [
+        "9 μF",
+        "4.5 μF",
+        "2 μF",
+        "0.5 μF"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Adding is the parallel rule. In series the reciprocals add.",
+        "4.5 is the average. Use product over sum: (6 × 3)/(6 + 3).",
+        null,
+        "0.5 is 1/C. Turn it back over: C = 1/0.5 = 2 μF."
+      ],
+      "explain": "C = C₁C₂/(C₁ + C₂) = 18 ÷ 9 = **2 μF**, smaller than the smallest one (3 μF)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Note the deliberate *contrast with resistors*: capacitors add in **parallel** the way resistors add in series, and vice versa. Reasoning about which quantity (charge or voltage) is shared is the reliable way to avoid mixing them up."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Series or parallel?",
+      "instructions": "Tap each fact into the way of joining capacitors it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "p",
+            "label": "Capacitors in parallel"
+          },
+          {
+            "id": "s",
+            "label": "Capacitors in series"
+          }
+        ],
+        "items": [
+          {
+            "text": "Every capacitor has the same voltage",
+            "group": "p"
+          },
+          {
+            "text": "The charges on them add up",
+            "group": "p"
+          },
+          {
+            "text": "Together they beat the biggest one",
+            "group": "p"
+          },
+          {
+            "text": "Every capacitor carries the same charge",
+            "group": "s"
+          },
+          {
+            "text": "The voltages across them add up",
+            "group": "s"
+          },
+          {
+            "text": "Together they are less than the smallest one",
+            "group": "s"
+          }
+        ]
+      },
+      "explain": "Parallel: **same V**, charges add, so C adds. Series: **same Q**, voltages add, so 1/C adds. Ask what is shared and the rule follows."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Capacitors swap the resistor rules",
+      "body": "Resistors **add in series**; capacitors **add in parallel**. If you remember just one set, flip it for the other. Then sense-check: a series answer must be smaller than the smallest capacitor."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "CUvSyBmudeo",
+        "duration": 564,
+        "title": "Example: Combinations of Capacitors | Capacitance | Physics | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "CUvSyBmudeo",
+          "title": "Example: Combinations of Capacitors | Capacitance | Physics | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "how a network is simplified one step at a time: find the parts in series or in parallel, replace each by one capacitor, and repeat."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Simplify a network the way the video does: two 4 μF capacitors in series, and that pair in parallel with another 4 μF. What is the total?",
+      "options": [
+        "12 μF",
+        "6 μF",
+        "2 μF",
+        "8 μF"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That adds all three, as if everything were in parallel. The first two are in series.",
+        null,
+        "2 μF is only the series pair. It is then in parallel with another 4 μF, so add that on.",
+        "The series pair is not 4 μF: (4 × 4)/(4 + 4) = 2 μF."
+      ],
+      "explain": "Series pair: (4 × 4)/(4 + 4) = 2 μF. In parallel with 4 μF: 2 + 4 = **6 μF**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Example 1 — series and parallel.** Three capacitors 2 μF, 3 μF, 5 μF.\n- In parallel: `C = 2 + 3 + 5 = 10 μF`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now put just the 2 μF and the 3 μF in series. What's the next step?",
+      "options": [
+        "Add them: 2 + 3 = 5 μF",
+        "Use product over sum: (2 × 3)/(2 + 3)",
+        "Multiply them: 2 × 3 = 6 μF"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding is the parallel rule. Series gives a smaller value.",
+        null,
+        "Product alone has the wrong units (μF²). Divide by the sum too."
+      ],
+      "reveal": "- The 2 μF and 3 μF in series: `C = (2 × 3)/(2 + 3) = 6/5 = 1.2 μF`.",
+      "explain": "(2 × 3)/(2 + 3) = 6/5 = **1.2 μF**, smaller than 2 μF, as series always is."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Example 2 — mixed network.** Two 2 μF capacitors in series give `(2 × 2)/(2 + 2) = 1 μF`; put this in parallel with a 3 μF capacitor: `1 + 3 = 4 μF`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Example 3 — energy stored.** A 4 μF capacitor charged to 100 V stores:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "A 4 μF capacitor is charged to 100 V. Which formula gives the stored energy?",
+      "options": [
+        "U = CV",
+        "U = ½CV²",
+        "U = ½CV"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "CV is the charge Q, in coulombs, not the energy.",
+        null,
+        "The voltage must be squared: U = ½CV²."
+      ],
+      "reveal": "`U = ½CV² = ½ (4 × 10⁻⁶)(100)² = ½ (4 × 10⁻⁶)(10⁴) = 0.02 J`.",
+      "explain": "U = ½CV² = ½(4 × 10⁻⁶)(10⁴) = **0.02 J**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "The three equivalent forms `U = ½CV² = ½QV = Q²/2C` follow from C = Q/V; choose whichever matches the quantities you are given."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A 2 μF capacitor is charged to 50 V. How much energy does it store? ___ mJ",
+      "accepted": [
+        "2.5"
+      ],
+      "explain": "U = ½CV² = ½(2 × 10⁻⁶)(50²) = ½(2 × 10⁻⁶)(2500) = 2.5 × 10⁻³ J = **2.5 mJ**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Capacitors bridge steady supplies and sudden demands.\n- A **camera flash** charges a capacitor slowly from a small battery, then dumps the energy in milliseconds to fire the xenon tube — power = energy / time, so a short discharge gives high power."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A camera flash capacitor releases 4 J in 1 millisecond. What is the power of the flash?",
+      "options": [
+        "4 W",
+        "0.004 W",
+        "4000 W",
+        "400 W"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That treats 1 ms as 1 s. 1 ms is 0.001 s.",
+        "That multiplies by the time. Power is energy divided by time.",
+        null,
+        "Check the powers of ten: 4 ÷ 0.001 = 4000."
+      ],
+      "explain": "P = E / t = 4 J ÷ 0.001 s = **4000 W**. Releasing the energy fast is what makes the flash so bright."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- A **defibrillator** stores a few hundred joules in a capacitor and releases it through the chest in a controlled pulse to restart a heart's rhythm.\n- **DRAM** computer memory stores each bit as charge on a microscopic capacitor; it must be refreshed constantly because the charge leaks away.\n- **Touchscreens** sense the tiny change in capacitance when your finger (a conductor) approaches the screen."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-electrostatics-and-current-electricity-l3/defibrillator.jpg",
+        "width": 960,
+        "height": 844,
+        "alt": "An orange wall cabinet labelled Defibrillator with a heart and lightning-bolt sign. Inside, behind a clear window, is a round yellow portable defibrillator with simple picture instructions.",
+        "caption": "A public defibrillator. Inside, a capacitor stores the energy for the shock.",
+        "credit": {
+          "title": "File:Defibrillator-809447 1920.jpg",
+          "author": "Tanja-Denise Schantz",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Defibrillator-809447_1920.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: suppose this defibrillator stores **200 J** in its capacitor at **2000 V**. What is the capacitance?",
+      "options": [
+        "0.1 F",
+        "100 μF",
+        "0.2 F",
+        "50 μF"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That uses U = CV. The energy has ½ and V²: U = ½CV².",
+        null,
+        "That uses ½CV without the square. V must be squared.",
+        "That forgets the ½. C = 2U/V²."
+      ],
+      "explain": "U = ½CV², so C = 2U/V² = 400 ÷ 4 000 000 = 1 × 10⁻⁴ F = **100 μF**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "In each case the design levers are the same physics: C = ε₀A/d scaled by a dielectric, and energy U = ½CV²."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Charging the same capacitor to twice the voltage stores twice as much energy.",
+      "answer": false,
+      "why": "U = ½CV², so doubling V multiplies the energy by 2² = 4.",
+      "explain": "Energy grows with the **square** of the voltage, which is why defibrillators and flashes use high voltages."
+    }
+  ]
+}

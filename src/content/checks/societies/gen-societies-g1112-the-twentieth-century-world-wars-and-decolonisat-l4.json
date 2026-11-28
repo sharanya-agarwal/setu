@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The Cold War was a global rivalry between two ways of organising society: **liberal-democratic capitalism** led by the USA and **one-party communism** with a command economy led by the USSR. Both claimed universal validity, so each saw the other's expansion as an existential threat."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In one country, a planning office in the capital decides how many tractors each factory makes and what they cost. Which system is this?",
+      "options": [
+        "A market economy, as in liberal-democratic capitalism",
+        "A command economy, as in Soviet communism",
+        "A colonial economy run by an empire"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "In a market economy, firms and buyers set output and prices, not one central office.",
+        null,
+        "No empire is involved here; the state plans its own economy."
+      ],
+      "explain": "When the state plans what is made and at what price, that is a **command economy**, the model of the one-party communist USSR."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Early milestones:\n\n- **1946** — Churchill warns that an *'iron curtain'* has descended across Europe.\n- **1947** — the **Truman Doctrine** commits the US to *containment* — resisting the spread of communism — backed by the **Marshall Plan**.\n- The USSR consolidates an Eastern bloc, coordinates communist parties through Cominform, and rejects Marshall aid."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Two blocs",
+      "instructions": "Tap each item into the side of the early Cold War it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "west",
+            "label": "USA and the West"
+          },
+          {
+            "id": "east",
+            "label": "USSR and the East"
+          }
+        ],
+        "items": [
+          {
+            "text": "The Truman Doctrine",
+            "group": "west"
+          },
+          {
+            "text": "The Marshall Plan",
+            "group": "west"
+          },
+          {
+            "text": "Containment of communism",
+            "group": "west"
+          },
+          {
+            "text": "Liberal-democratic capitalism",
+            "group": "west"
+          },
+          {
+            "text": "Cominform",
+            "group": "east"
+          },
+          {
+            "text": "One-party rule with a command economy",
+            "group": "east"
+          },
+          {
+            "text": "Refusing Marshall aid",
+            "group": "east"
+          }
+        ]
+      },
+      "explain": "The USA answered with the **Truman Doctrine**, **containment** and the **Marshall Plan**. The USSR built an Eastern bloc, coordinated through **Cominform**, and turned Marshall aid down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Historians dispute responsibility: the *orthodox* view blames Soviet expansionism; *revisionists* stress aggressive US economic and atomic policy; *post-revisionists* (e.g. John Lewis Gaddis) emphasise mutual misperception and the security dilemma. As with 1914, mature answers weigh interpretations rather than assign sole blame."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A historian writes: 'Neither side wanted war, but each read the other's moves for safety as moves for attack.' Which school is this?",
+      "options": [
+        "Orthodox",
+        "Revisionist",
+        "Post-revisionist"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The orthodox view puts the blame on Soviet expansionism.",
+        "Revisionists stress aggressive US economic and atomic policy.",
+        null
+      ],
+      "explain": "**Post-revisionists** such as John Lewis Gaddis stress **mutual misperception** and the security dilemma, not one guilty side."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Who gets the blame?",
+      "body": "**O**rthodox: the **O**ther side (the USSR) is to blame. **R**evisionist: **R**everse it, and blame the USA. **P**ost-revisionist: **P**lenty of blame on both, through misperception."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Because direct war between nuclear superpowers was unthinkable, confrontation ran through crises and proxies.\n\n- **Berlin Blockade & Airlift (1948-49)** — Stalin blockaded West Berlin; the West supplied it by air, and the first major crisis ended without shots.\n- **Alliances** — **NATO** (1949, **12 founding members**) formalised the Western bloc; the USSR replied with the **Warsaw Pact** (1955)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l4/berlin-airlift-tempelhof.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A black-and-white photo of a large four-engined plane flying low overhead, wheels down, while a crowd of children stands on a heap of rubble watching it.",
+        "caption": "Children in West Berlin watch a supply plane land at Tempelhof airport during the Berlin Airlift, 1948.",
+        "credit": {
+          "title": "File:C-54 landing at Tempelhof (cropped).jpg",
+          "author": "Henry Ries / USAF",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof_(cropped).jpg"
+        }
+      },
+      "say": "Children in Berlin watch a supply plane come in to land."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the plane landing in Berlin. Why did the West fly supplies in, instead of sending tanks along the blocked roads?",
+      "options": [
+        "Planes were cheaper than trucks",
+        "Forcing the blockade could start a shooting war; flying over it did not",
+        "The USSR had asked the West to use planes"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Flying in food and coal for a whole city was hugely expensive. The reason was the risk of war.",
+        null,
+        "Stalin had blockaded the city to force the West out; he asked for nothing of the kind."
+      ],
+      "explain": "Tanks on the roads might have meant fighting the Red Army. The airlift kept West Berlin alive and the first major crisis **ended without shots**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Korean War (1950-53)** — the Cold War turned 'hot' by proxy, ending in stalemate at the 38th parallel.\n- **Cuban Missile Crisis (October 1962)** — for **13 days** the world stood at the brink of nuclear war over Soviet missiles in Cuba, before a negotiated withdrawal."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l4/cuba-missile-site-1962.jpg",
+        "width": 700,
+        "height": 578,
+        "alt": "A grainy black-and-white aerial photo of fields and woods, with typed labels and white lines pointing to 'erector launcher equipment', '8 missile trailers', 'tent areas' and 'construction'. The title reads MRBM Field Launch Site, San Cristobal No 1, 14 October 1962.",
+        "caption": "An American spy-plane photo of a Soviet missile site being built in Cuba, 14 October 1962.",
+        "credit": {
+          "title": "File:Kubkrise1962MRBMSite1.jpg",
+          "author": "unknown, U-2-Pilot",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubkrise1962MRBMSite1.jpg"
+        }
+      },
+      "say": "This spy-plane photo started the Cuban Missile Crisis."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Find 1962",
+      "instructions": "Look at the date on the spy photo. Put the dot on the year of the Cuban Missile Crisis.",
+      "widget": {
+        "type": "number-line",
+        "min": 1946,
+        "max": 1966,
+        "divisions": 20,
+        "target": 16,
+        "format": "integer",
+        "labelEvery": 5
+      },
+      "explain": "The photo is dated 14 October **1962**. For 13 days that October the world stood at the brink of nuclear war."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- **Vietnam** — a prolonged proxy war that drained US power and credibility.\n\nThe pattern is *brinkmanship* and **proxy war**: superpowers competed intensely but avoided direct combat, displacing conflict onto smaller states."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Two superpowers each send weapons and advisers to opposite sides of a civil war in a third country, but never fight each other. What is this called?",
+      "options": [
+        "Détente",
+        "A proxy war",
+        "Collective security",
+        "Containment"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Détente was the easing of tension in the 1970s, the opposite of this.",
+        null,
+        "Collective security was the League's idea that all members resist an aggressor together.",
+        "Containment was the US aim of stopping communism spreading. This is the way the conflict was fought."
+      ],
+      "explain": "A **proxy war** displaces superpower conflict onto smaller states, as in Korea and Vietnam."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "y9HjvHZfCUI",
+        "duration": 736,
+        "title": "USA vs USSR Fight! The Cold War: Crash Course World History #39",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "y9HjvHZfCUI",
+          "title": "USA vs USSR Fight! The Cold War: Crash Course World History #39",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "why the superpowers never fought each other directly, and where the Cold War turned hot instead."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video calls the Cold War mostly 'cool'. Why did the USA and the USSR avoid fighting each other directly?",
+      "options": [
+        "They were allies under the United Nations Charter",
+        "A direct war between nuclear superpowers was unthinkable",
+        "Neither side had an army big enough"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Both were in the UN, but they were rivals, not allies, after 1945.",
+        null,
+        "Both had huge armies. The fear was of nuclear weapons."
+      ],
+      "explain": "Nuclear weapons made direct war **unthinkable**, so confrontation ran through crises like Berlin and Cuba and proxy wars like Korea and Vietnam."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The nuclear arms race produced a paradox. As both sides built hydrogen bombs and intercontinental missiles (ICBMs), each could destroy the other even after being attacked. This condition of **Mutually Assured Destruction (MAD)** meant that neither could 'win' a nuclear war — which arguably *deterred* either from starting one."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Under MAD, why would a leader decide NOT to launch a first nuclear strike?",
+      "options": [
+        "The enemy could still strike back and destroy their country",
+        "Nuclear weapons were banned by the UN",
+        "A first strike would always miss"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "No treaty banned them in this period. The fear of retaliation did the work.",
+        "Accuracy was not the issue: the enemy's surviving missiles were."
+      ],
+      "explain": "Each side could destroy the other **even after being attacked**, so nobody could 'win'. That is **Mutually Assured Destruction**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Key features:\n\n- **Deterrence** — preventing attack by guaranteeing unacceptable retaliation.\n- The **space race** (Soviet *Sputnik*, 1957) was partly a demonstration of missile capability."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Why did the Soviet launch of Sputnik in 1957 alarm the Americans?",
+      "options": [
+        "A rocket that could reach orbit could also carry a warhead across the world",
+        "Sputnik was armed with a nuclear bomb",
+        "It meant the USSR had landed on the Moon"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Sputnik was a small satellite that sent radio beeps. The worry was the rocket that launched it.",
+        "The Moon landing came in 1969, and it was American."
+      ],
+      "explain": "The space race was partly **a demonstration of missile capability**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- The danger of accidental escalation, dramatised by 1962, pushed both sides toward **détente** in the 1970s — arms-control treaties (SALT) and the **Helsinki Accords (1975)** that eased tensions without ending rivalry.\n\nMAD is a striking case of how weapons of unprecedented destructiveness may have produced a grim *stability* — the 'long peace' between the superpowers themselves."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "MAD in one line",
+      "body": "If you fire first, you still die second. **M**utually **A**ssured **D**estruction: nobody can win, so nobody starts. A grim *stability*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Détente in the 1970s ended the rivalry between the superpowers.",
+      "answer": false,
+      "why": "Arms-control treaties (SALT) and the Helsinki Accords eased tensions without ending rivalry.",
+      "explain": "Détente was a thaw, not an ending: renewed tension came back in the early 1980s."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "After renewed tension in the early 1980s (a 'Second Cold War' under Reagan), the system unravelled with startling speed.\n\n- **Mikhail Gorbachev** launched *glasnost* (openness) and *perestroika* (restructuring) to reform a stagnant Soviet economy and society."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l4/brandenburg-gate-1989.jpg",
+        "width": 960,
+        "height": 646,
+        "alt": "A crowd walks along the curved, graffiti-covered Berlin Wall in front of the Brandenburg Gate under a clear blue sky. A banner on the wall begins with the Russian word ГЛАСНОСТ.",
+        "caption": "Crowds at the Berlin Wall by the Brandenburg Gate in December 1989. The banner on the wall starts with ГЛАСНОСТ, 'glasnost' written in Russian.",
+        "credit": {
+          "title": "File:BrandenburgerTorDezember1989.jpg",
+          "author": "SSGT F. Lee Corkran",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BrandenburgerTorDezember1989.jpg"
+        }
+      },
+      "say": "The Berlin Wall in December 1989, a month after it opened."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the photo: a banner on the Berlin Wall says 'glasnost'. What did that Gorbachev reform mean?",
+      "options": [
+        "Restructuring",
+        "Openness",
+        "Containment",
+        "Deterrence"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Restructuring was *perestroika*, Gorbachev's other reform.",
+        null,
+        "Containment was the American policy against communism.",
+        "Deterrence is preventing attack by threatening retaliation."
+      ],
+      "explain": "*Glasnost* means **openness**: people could speak and criticise more freely. Relaxed Soviet control helped trigger the revolutions of 1989."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Relaxed Soviet control triggered the **revolutions of 1989** across Eastern Europe; the **Berlin Wall fell in November 1989**.\n- The **USSR dissolved in December 1991**, leaving a brief 'unipolar' moment of US dominance."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put these Cold War events in order, earliest first.",
+      "items": [
+        "Sputnik is launched",
+        "The Cuban Missile Crisis",
+        "The Helsinki Accords",
+        "The Berlin Wall falls",
+        "The USSR dissolves"
+      ],
+      "explain": "1957 Sputnik, 1962 Cuba, 1975 Helsinki, November 1989 the Wall falls, December 1991 the USSR dissolves."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Why did it end? Debates continue: the burden of the arms race, chronic economic stagnation, the appeal of Western prosperity, the agency of Gorbachev's reforms, and rising nationalism within the USSR all feature. The strongest answers combine *structural* pressures with the *contingent* role of individuals — the Cold War did not have to end peacefully, and that it did is itself remarkable."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which answer to 'Why did the Cold War end?' would examiners reward most?",
+      "options": [
+        "Gorbachev ended it single-handedly.",
+        "The Soviet economy was bound to collapse, so individuals made no difference.",
+        "Structural pressures, like the arms race and economic stagnation, combined with Gorbachev's choices to end it, and peacefully.",
+        "The USA won the space race, so the USSR gave up."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Gorbachev mattered, but so did the arms race, stagnation and nationalism inside the USSR.",
+        "That ignores the contingent role of individuals: it did not have to end peacefully.",
+        null,
+        "The space race is not one of the main reasons the lesson gives."
+      ],
+      "explain": "The strongest answers combine **structural** pressures with the **contingent** role of individuals."
+    }
+  ]
+}

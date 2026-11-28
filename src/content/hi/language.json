@@ -1,0 +1,493 @@
+{
+ "units": {
+  "gen-language-g910-los-tiempos-del-pasado-pret-rito-e-imperfecto": {
+   "title": "Los tiempos del pasado: pretérito e imperfecto (भूतकाल के काल: pretérito और imperfecto)",
+   "description": "कक्षा 9-10 के लिए स्पैनिश का पाँच पाठों वाला द्विभाषी यूनिट, जो भूतकाल के दो सरल कालों पर केंद्रित है। छात्र पहले pretérito indefinido बनाना सीखते हैं (नियमित रूप, वर्तनी-परिवर्तन, प्रबल अनियमित क्रियाएँ), फिर imperfecto (उसकी रचना और उसके चार मुख्य प्रयोग), और उसके बाद परीक्षा की सबसे ज़रूरी कुशलता — कहानी सुनाते समय दोनों में से सही काल चुनना। यूनिट का अंत एक पूरी कथा-लेखन कार्यशाला से होता है: दृश्य रचना बनाम घटनाएँ, अर्थ बदल देने वाली क्रियाएँ, संयोजक शब्द, pluscuamperfecto तक का पुल, और परीक्षक जैसी जाँच-सूची। हर पाठ हिंदी में समझाता है, असली स्पैनिश में उदाहरण दिखाता है, और श्रेणीबद्ध अभ्यास-सेट से अभ्यास कराता है।"
+  }
+ },
+ "lessons": {
+  "gen-language-g910-los-tiempos-del-pasado-pret-rito-e-imperfecto-l1": {
+   "title": "El pretérito indefinido: verbos regulares (नियमित क्रियाएँ)",
+   "objectives": [
+    "pretérito में नियमित -ar, -er और -ir क्रियाओं को छहों पुरुषों में रूपांतरित करना",
+    "yo और él/ella/usted रूपों पर tilde (लिखित उच्चारण-चिह्न) सही जगह लगाना और बताना कि उससे अर्थ क्यों बदल जाता है",
+    "-car, -gar और -zar क्रियाओं के yo रूप में होने वाले वर्तनी परिवर्तन लगाना (busqué, llegué, empecé)",
+    "leer, oír, creer, caer और construir के अन्य पुरुष रूपों में i → y परिवर्तन का प्रयोग करना",
+    "उन समय-सूचक शब्दों (ayer, anoche, el año pasado, hace dos años) को पहचानना जो pretérito की माँग करते हैं"
+   ],
+   "sections": [
+    {
+     "title": "Dos juegos de terminaciones y nada más (सिर्फ़ दो तरह के अंत)",
+     "body": "El **pretérito indefinido** (स्पेन की RAE इसे *pretérito perfecto simple* कहती है; Cambridge और IB की मार्क-स्कीम में बस *the preterite* लिखा रहता है) भूतकाल की उन **पूरी हो चुकी क्रियाओं** को बताता है जो शुरू हुईं, ख़त्म हुईं और अब बंद हो चुकी हैं। अंग्रेज़ी में यही काम simple past करता है — *I spoke, I ate, I lived*.\n\ninfinitive का अंत हटाइए और सिर्फ़ **दो** में से एक अंत-समूह जोड़ दीजिए:\n\n- **-ar** (hablar): habl**é**, habl**aste**, habl**ó**, habl**amos**, habl**asteis**, habl**aron**\n- **-er / -ir** दोनों एक ही समूह लेते हैं (comer): com**í**, com**iste**, com**ió**, com**imos**, com**isteis**, com**ieron**\n- vivir → viv**í**, viv**iste**, viv**ió**, viv**imos**, viv**isteis**, viv**ieron**\n\nतीन बातें जिन पर परीक्षक अंक देते हैं:\n\n- **yo** और **él/ella/usted** रूपों पर हमेशा tilde लगती है: `hablé`, `habló`, `comí`, `comió`. यह चिह्न सजावट नहीं है — `hablo` = *मैं बोलता हूँ*, `habló` = *उसने बोला*. इसे छोड़ देना वर्तनी की छोटी चूक नहीं, अर्थ की ग़लती है।\n- **-ar** और **-ir** क्रियाओं में *nosotros* का रूप वर्तमान और pretérito में एक जैसा होता है (`hablamos`, `vivimos`); कौन-सा काल है, यह सिर्फ़ प्रसंग बताता है। **-er** क्रियाओं में दोनों अलग हैं: `comemos` (वर्तमान) बनाम `comimos` (pretérito)।\n- **vosotros** वाला कॉलम (`hablasteis`) स्पेन में चलता है। IGCSE और IB चाहते हैं कि आप इसे *पहचान* सकें; CBSE/ICSE के विद्यार्थी आम तौर पर सिर्फ़ ustedes वाला रूप *लिखते* हैं, फिर भी पढ़ने के प्रश्नों में पहचान की जाँच होती है।"
+    },
+    {
+     "title": "El diario de viaje de Ananya (हल किया हुआ उदाहरण)",
+     "body": "Ananya अपनी स्कूल-यात्रा पर एक ब्लॉग पोस्ट लिख रही है। देखिए हर क्रिया कैसे बनती है।\n\n*El sábado pasado mi clase **visitó** el museo de Bilbao.*\n- visitar → visit- + **ó** (él/ella) = `visitó`. कर्ता है *mi clase* (अन्य पुरुष एकवचन), इसलिए tilde के साथ -ó वाला अंत लगेगा।\n\n*(Yo) **saqué** muchas fotos y **escribí** mis impresiones en un cuaderno.*\n- sacar → yo का अंत -é जब *c* से मिलता है, तो कठोर [k] ध्वनि बनाए रखने के लिए स्पैनिश **qu** लिखती है: `saqué`.\n- escribir → escrib- + **í** = `escribí`.\n\n*Después, mis amigos y yo **comimos** en una cafetería y **bebimos** un zumo de naranja.*\n- comer/beber, nosotros → -imos. ध्यान दीजिए `comimos`, न कि *comemos*.\n\n*Los profesores **volvieron** al autobús a las cinco y nosotros **salimos** del museo diez minutos más tarde.*\n- volver वर्तमान काल में stem बदलने वाली क्रिया है (o → ue), **लेकिन stem बदलने वाली -ar और -er क्रियाएँ pretérito में नहीं बदलतीं**: `volvieron`, कभी *vuelvieron* नहीं।\n\nपरीक्षा में दोबारा काम आने वाला पूरा वाक्य: *El año pasado **viajé** a Jaipur con mi familia; **visitamos** el Fuerte Amber y **compramos** recuerdos en el mercado.*"
+    },
+    {
+     "title": "Trampas de ortografía: -car, -gar, -zar y la y intrusa (वर्तनी के जाल)",
+     "body": "**1. -car / -gar / -zar क्रियाओं में सिर्फ़ *yo* रूप की वर्तनी बदलती है**, और वह भी *ध्वनि* के लिए, व्याकरण के लिए नहीं:\n\n- -car → -qu**é**: buscar → `busqué`, sacar → `saqué`, tocar → `toqué`, explicar → `expliqué`, practicar → `practiqué`\n- -gar → -gu**é**: llegar → `llegué`, jugar → `jugué`, pagar → `pagué`, apagar → `apagué`\n- -zar → -c**é**: empezar → `empecé`, almorzar → `almorcé`, cruzar → `crucé`, organizar → `organicé`\n\nबाकी सारे पुरुष पूरी तरह नियमित रहते हैं: `buscaste, buscó, buscamos, buscaron`.\n\n**2. i → y वाला नियम।** जब -er/-ir क्रिया का stem किसी **स्वर** पर ख़त्म होता है, तो -ió / -ieron का बिना बल वाला *i* बदलकर **y** हो जाता है:\n\n- leer → le**y**ó, le**y**eron (पर `leí`, `leíste`, `leímos`, `leísteis` — í पर tilde के साथ)\n- oír → o**y**ó, o**y**eron; creer → cre**y**ó; caer → ca**y**ó; construir → constru**y**ó\n\n**3. वे समय-सूचक शब्द जो pretérito खींच लाते हैं:** ayer, anoche, anteayer, el lunes pasado, la semana pasada, el mes/año pasado, hace dos años, en 2019, de repente, entonces, una vez, dos veces, durante tres horas."
+    },
+    {
+     "title": "\"¿Qué hiciste el fin de semana?\" — परीक्षा में pretérito",
+     "body": "हर बोर्ड इस काल की जाँच एक ही असली काम से करता है: **आपने क्या किया, यह सुनाना**।\n\n- **Cambridge IGCSE Spanish (0530/7160)**: Speaking की बातचीत में लगभग हमेशा *¿Qué hiciste el fin de semana pasado?* या *Háblame de tus últimas vacaciones* आता है। Writing के पेपर में किसी बीती घटना का विवरण माँगा जाता है (higher tier पर लगभग 130–140 शब्द)।\n- **IB MYP 4–5 (phases 3–4)**: Criterion C/D वाले काम जैसे *una entrada de blog* या *un correo a un amigo* किसी सैर के बारे में — भूतकाल में कहानी सुनाना ही \"communicates information and ideas\" वाले descriptor की रीढ़ है।\n- **CBSE / ICSE द्वितीय भाषा**: निर्देशित अनुच्छेद-लेखन (*un párrafo sobre tu última fiesta*) और पत्र-लेखन, जहाँ अंत और tilde की शुद्धता पर सीधे अंक मिलते हैं।\n\nअसली नमूना — एक WhatsApp ऑडियो जो आप सचमुच भेज सकते हैं:\n\n*¡Hola, Marta! Ayer **fue** un día genial. **Me levanté** temprano, **desayuné** con mi hermana y **cogimos** el metro al centro. **Llegamos** a las diez, **paseamos** por el parque y **almorzamos** en un puesto de tacos. Por la tarde **escuché** música y **estudié** un poco. ¿Y tú? ¿Qué **hiciste**?*\n\nध्यान दीजिए कि pretérito कहानी को आगे बढ़ाता है — एक के बाद एक बंद हो चुकी घटना।"
+    }
+   ],
+   "vocabulary": [
+    {
+     "term": "el pretérito indefinido",
+     "definition": "पूरी हो चुकी, सीमित क्रियाओं के लिए इस्तेमाल होने वाला सरल भूतकाल: *hablé, comí, viví*. इसे *pretérito perfecto simple* भी कहा जाता है।"
+    },
+    {
+     "term": "la terminación",
+     "definition": "क्रिया के stem में जोड़ा जाने वाला अंत (-é, -aste, -ó, -amos, -asteis, -aron)।"
+    },
+    {
+     "term": "la tilde",
+     "definition": "लिखित उच्चारण-चिह्न। pretérito में यह yo और él/ella वाले रूपों को पहचान देता है: *hablé, habló*."
+    },
+    {
+     "term": "el marcador temporal",
+     "definition": "समय बताने वाला शब्द-समूह जो संकेत देता है कि कौन-सा काल लगाना है, जैसे *ayer, anoche, el año pasado, hace dos años*."
+    },
+    {
+     "term": "anoche",
+     "definition": "बीती रात। *Anoche vi una película india muy divertida.*"
+    },
+    {
+     "term": "hace + tiempo",
+     "definition": "\"...पहले\": *hace dos años* = दो साल पहले। इसके बाद pretérito वाली क्रिया आती है।"
+    },
+    {
+     "term": "el cambio ortográfico",
+     "definition": "उच्चारण बनाए रखने के लिए की गई वर्तनी की बदलाहट, जैसे *buscar → busqué*, *llegar → llegué*, *empezar → empecé*."
+    },
+    {
+     "term": "de repente",
+     "definition": "अचानक — कथा के बीच pretérito वाली क्रिया का जाना-पहचाना संकेत।"
+    }
+   ],
+   "questions": {
+    "q1": {
+     "prompt": "पूरा कीजिए: *Ayer yo ____ con mi profesora de español sobre el examen.* (hablar)",
+     "explanation": "*Ayer* pretérito का संकेत है: काम पूरा हो चुका है।\n\n- Stem: habl-\n- -ar क्रियाओं में yo का अंत: **-é**\n- परिणाम: `hablé`\n\n**hablo** वर्तमान है (*मैं बोलता हूँ*), **hablaba** imperfecto है (*मैं बोला करता था*), **hablaré** भविष्य काल है। `hablé` पर tilde अनिवार्य है: उसके बिना शब्द वर्तमान काल का *hablo* बन जाता है।",
+     "misconception": "विद्यार्थी अक्सर *hablé* की जगह *hablo* लिख देते हैं, यह मानकर कि tilde सिर्फ़ सजावट है। स्पैनिश में यही चिह्न काल बताता है।",
+     "hints": [
+      "*ayer* शब्द बता रहा है कि काम पूरा होकर बंद हो चुका है।",
+      "-ar क्रिया में pretérito का yo वाला अंत -é होता है।",
+      "habl- लीजिए और वही अंत जोड़िए; tilde लगाना मत भूलिए।"
+     ]
+    },
+    "q2": {
+     "prompt": "*comer* क्रिया के pretérito का **nosotros** वाला रूप लिखिए।",
+     "explanation": "Comer साझा **-er / -ir** अंत लेती है: -í, -iste, -ió, **-imos**, -isteis, -ieron.\n\n- Stem: com-\n- nosotros: com + **imos** = `comimos`\n\nअंतर देखिए: *comemos* = हम खाते हैं (वर्तमान); `comimos` = हमने खाया (pretérito)। -er क्रियाओं में दोनों काल साफ़ अलग दिखते हैं — यह शुद्धता का आसान अंक है। -ar और -ir क्रियाओं में (*hablamos, vivimos*) दोनों रूप एक जैसे होते हैं और सिर्फ़ प्रसंग से पता चलता है।",
+     "hints": [
+      "Comer एक -er क्रिया है, इसलिए यह -er/-ir वाला अंत-समूह लेती है।",
+      "उस समूह में nosotros का अंत -imos होता है, -emos नहीं।",
+      "stem com- में वही अंत जोड़िए; इस रूप पर tilde की ज़रूरत नहीं।"
+     ],
+     "acceptable": [
+      "comimos",
+      "Comimos",
+      "nosotros comimos"
+     ]
+    },
+    "q3": {
+     "prompt": "pretérito में *buscar* का उत्तम पुरुष एकवचन (yo) वाला सही रूप कौन-सा है?",
+     "explanation": "**-car** पर ख़त्म होने वाली क्रियाएँ yo के -é से पहले c → **qu** कर देती हैं, सिर्फ़ इसलिए कि कठोर [k] ध्वनि बनी रहे:\n\n- buscar → `busqué`\n- sacar → `saqué`\n- tocar → `toqué`\n- practicar → `practiqué`\n\nबाकी हर पुरुष नियमित है: *buscaste, buscó, buscamos, buscasteis, buscaron*. यही तर्क -gar → -gué (`llegué`) और -zar → -cé (`empecé`) भी देता है।",
+     "misconception": "विद्यार्थी मान लेते हैं कि यह बदलाव पूरे रूपांतरण पर लागू होता है और *busqueste* लिख देते हैं। असर सिर्फ़ yo रूप पर पड़ता है।",
+     "hints": [
+      "ध्वनि सोचिए: *buscar* का c कठोर [k] बोला जाता है।",
+      "स्वर e से पहले c की ध्वनि [s] या [θ] हो जाती — इसलिए स्पैनिश वर्तनी बदल देती है।",
+      "-car क्रियाएँ सिर्फ़ yo रूप में -qué बनती हैं।"
+     ]
+    },
+    "q4": {
+     "prompt": "pretérito से पूरा कीजिए: *Mi hermana ____ el periódico esta mañana.* (leer)",
+     "explanation": "जब -er/-ir क्रिया का stem किसी **स्वर** पर ख़त्म होता है, तो अन्य पुरुष के अंतों का बिना बल वाला *i* बदलकर **y** हो जाता है:\n\n- leer → le**y**ó, le**y**eron\n- oír → o**y**ó, o**y**eron\n- creer → cre**y**ó; caer → ca**y**ó; construir → constru**y**ó\n\nइसलिए उत्तर है `leyó`. बाकी पुरुषों में í पर tilde बनी रहती है: `leí`, `leíste`, `leímos`, `leísteis` — यह चिह्न द्विस्वर तोड़ देता है ताकि í अलग अक्षर की तरह बोला जाए।",
+     "hints": [
+      "stem *le-* स्वर पर ख़त्म होता है, जिससे अंत -ió के साथ दिक़्क़त बनती है।",
+      "स्पैनिश यहाँ लगातार तीन स्वर नहीं चलने देती; बिना बल वाला i व्यंजन बन जाता है।",
+      "i बदलकर y हो जाता है: le + yó."
+     ],
+     "acceptable": [
+      "leyó",
+      "leyo",
+      "Leyó"
+     ]
+    },
+    "q5": {
+     "prompt": "वाक्य पढ़िए: *Ayer llegué al colegio, hablé con mi tutora, escribí un correo y ahora estudio para el examen porque quiero aprobar.* इसमें कितनी क्रियाएँ pretérito indefinido में हैं?",
+     "explanation": "वाक्य की रूपांतरित क्रियाएँ: llegué, hablé, escribí, estudio, quiero (साथ में infinitive *aprobar*, जिसका कोई काल नहीं होता)।\n\n- `llegué` — pretérito (yo, -gar वर्तनी परिवर्तन)\n- `hablé` — pretérito\n- `escribí` — pretérito\n- *estudio* — वर्तमान (*ahora* से संकेत)\n- *quiero* — वर्तमान\n\npretérito में कुल: **3**. ध्यान दीजिए कि *ayer* वाक्य के पहले आधे हिस्से को चलाता है और *ahora* दूसरे आधे में काल बदल देता है।",
+     "hints": [
+      "पहले हर रूपांतरित क्रिया की सूची बनाइए; infinitive गिनती में नहीं आते।",
+      "देखिए किन क्रियाओं पर pretérito वाले अंत हैं, जैसे tilde के साथ -é या -í.",
+      "*Estudio* और *quiero* अभी के समय की बात कर रहे हैं (*ahora*), इसलिए वे pretérito नहीं हैं।"
+     ]
+    },
+    "q6": {
+     "prompt": "इनमें से किस रूप में *nosotros* का वर्तमान और pretérito एक जैसे हैं (यानी दोनों कालों में रूप बिल्कुल समान है)?",
+     "explanation": "nosotros रूपों की तुलना कीजिए:\n\n- comer: presente *comemos* / pretérito `comimos` — अलग\n- beber: *bebemos* / `bebimos` — अलग\n- aprender: *aprendemos* / `aprendimos` — अलग\n- vivir: *vivimos* / `vivimos` — **एक जैसे**\n\nसभी **-ir** क्रियाएँ (और सभी **-ar** क्रियाएँ: *hablamos*, *estudiamos*) nosotros रूप में दो अर्थ दे सकती हैं। प्रसंग तय करता है: *Vivimos en Chennai desde 2015* (वर्तमान) बनाम *Vivimos en Chennai durante tres años* (pretérito)।",
+     "hints": [
+      "हर क्रिया का वर्तमान वाला nosotros रूप लिखकर तुलना कीजिए।",
+      "-er क्रियाएँ वर्तमान में -emos लेती हैं, पर pretérito में -imos.",
+      "-ir क्रियाएँ दोनों कालों में -imos लेती हैं।"
+     ]
+    },
+    "q7": {
+     "prompt": "pretérito में बदलिए और **सिर्फ़ क्रिया** लिखिए: *Empiezo a estudiar a las ocho* → *____ a estudiar a las ocho.*",
+     "explanation": "एक साथ दो बातें होती हैं:\n\n- वर्तमान काल का stem परिवर्तन e → ie (*empiezo*) **ग़ायब हो जाता है**: -ar और -er वाली stem बदलने वाली क्रियाएँ pretérito में नियमित रहती हैं। इसलिए हम infinitive के stem *empez-* पर लौट आते हैं।\n- स्पैनिश वर्तनी **ze** की अनुमति नहीं देती, इसलिए अंत -é से पहले z → **c** हो जाता है।\n\nपरिणाम: `empecé`. बाकी पुरुष पूरी तरह नियमित हैं: *empezaste, empezó, empezamos, empezasteis, empezaron*.",
+     "misconception": "बहुत-से विद्यार्थी वर्तमान काल का stem परिवर्तन pretérito में भी ले आते हैं और *empiecé* लिख देते हैं। -ar/-er क्रियाओं का stem परिवर्तन pretérito तक कभी नहीं पहुँचता।",
+     "hints": [
+      "Empezar एक -ar क्रिया है; pretérito में yo का अंत -é होता है।",
+      "स्पैनिश वर्तनी में z, e से पहले नहीं आ सकता।",
+      "z बदलकर c हो जाता है: empe- + -cé."
+     ],
+     "acceptable": [
+      "empecé",
+      "empece",
+      "Empecé"
+     ]
+    },
+    "q8": {
+     "prompt": "पूरा कीजिए: *De repente, los niños ____ un ruido extraño en el jardín.* (oír)",
+     "explanation": "*De repente* pretérito की माँग करता है (अचानक हुई, पूरी घटना), इसलिए **oían** (imperfecto) यहाँ नहीं चलेगा।\n\n*oír* का stem स्वर **o** पर ख़त्म होता है, इसलिए अंत -ieron का बिना बल वाला i बदलकर **y** हो जाता है:\n\n- o + -ieron → `oyeron`\n- इसी तरह: `oyó`, `leyeron`, `creyeron`, `cayeron`\n\n*oieron* और *oyieron* सिर्फ़ ग़लत वर्तनियाँ हैं — y, i की **जगह लेता है**, उसमें जोड़ा नहीं जाता।",
+     "hints": [
+      "*De repente* एक अकेली, अचानक हुई, पूरी हो चुकी घटना का संकेत देता है।",
+      "stem o- स्वर पर ख़त्म होता है, इसलिए -ieron का i बदल जाता है।",
+      "i की जगह y रखिए: o + yeron."
+     ]
+    }
+   }
+  },
+  "gen-language-g910-los-tiempos-del-pasado-pret-rito-e-imperfecto-l2": {
+   "title": "अनियमित pretérito: सशक्त रूप (pretéritos fuertes)",
+   "objectives": [
+    "u-धातु, i-धातु और j-धातु वाले सशक्त pretérito पहचानना और उनकी रूपावली बनाना (tuve, hice, dije...)",
+    "समझाइए कि सशक्त pretérito के yo और él रूपों पर लिखित तिल्दे क्यों नहीं लगती",
+    "संदर्भ की मदद से ser और ir के एक जैसे pretérito (fui, fue) में अंतर करना",
+    "-ir क्रियाओं के तृतीय पुरुष रूपों में e → i और o → u धातु-परिवर्तन लागू करना (pidió, durmieron)",
+    "एक छोटे वर्णनात्मक वृत्तांत में अनियमित pretérito का सही प्रयोग करना"
+   ],
+   "sections": [
+    {
+     "title": "नई धातु, बिना तिल्दे वाले अंत (Raíz nueva, terminaciones sin tilde)",
+     "body": "कुछ बहुत प्रचलित क्रियाएँ pretérito बनाने के लिए एक **नई धातु (raíz)** और साथ में **विशेष, तिल्दे-रहित** अंत-मात्राएँ लेती हैं। परंपरा से इन्हें *pretéritos fuertes* (सशक्त भूतकाल) कहा जाता है, क्योंकि बल अंत पर नहीं, धातु पर पड़ता है।\n\nसाझा अंत: **-e, -iste, -o, -imos, -isteis, -ieron**। ध्यान से देखिए: `tuve`, `tuvo` — इन पर **कोई तिल्दे नहीं**, जबकि नियमित रूप `hablé`, `habló` पर तिल्दे लगती है।\n\n**समूह 1 — धातु में u:**\n- tener → tuv-: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron\n- estar → estuv-; poder → pud-; poner → pus-; saber → sup-; andar → anduv-; haber → hub-\n\n**समूह 2 — धातु में i:**\n- hacer → hic- (परंतु él रूप में **hizo**); querer → quis-; venir → vin-\n\n**समूह 3 — धातु में j (ellos रूप के अंत से i लुप्त हो जाती है):**\n- decir → dij-: dije, dijiste, dijo, dijimos, dijisteis, **dijeron** (न कि *dijieron*)\n- traer → traj- → **trajeron**; conducir → conduj- → **condujeron**; traducir → traduj-; producir → produj-\n\n**पूरी तरह अनियमित:**\n- **ser और ir की रूपावली एक ही है**: fui, fuiste, fue, fuimos, fuisteis, fueron\n- dar (एक -ar क्रिया जो -er के अंत उधार लेती है): di, diste, dio, dimos, disteis, dieron\n- ver: vi, viste, vio, vimos, visteis, vieron — धातु नियमित, परंतु `vi` और `vio` पर **कोई तिल्दे नहीं**।"
+    },
+    {
+     "title": "La excursión de 4.º ESO — हल किया हुआ उदाहरण",
+     "body": "यह वृत्तांत पढ़िए और क्रिया-दर-क्रिया तर्क समझिए।\n\n*El martes **fuimos** de excursión a Toledo. El viaje **fue** muy largo porque **hubo** mucho tráfico. Cuando **llegamos**, la profesora nos **dijo** que **teníamos** dos horas libres, así que mis amigos y yo **anduvimos** por el casco antiguo, **hicimos** muchas fotos y **compramos** mazapán. Yo **quise** entrar en la catedral, pero no **pude** porque **estuvo** cerrada hasta las cuatro. **Supe** después que era día de fiesta local.*\n\n- `fuimos` = ir (हम गए) — गंतव्य *de excursión a Toledo* सिद्ध करता है कि यह जाना-आना है।\n- `fue` = ser (वह था) — कर्ता *el viaje* है, यानी यात्रा का वर्णन, इसलिए यहाँ *ser* है।\n- `hubo` = *hay* का pretérito: था / घटित हुआ।\n- `dijo` — j-धातु; `hicimos` — i-धातु; `anduvimos`, `pude`, `estuvo`, `supe` — u-धातु।\n- `quise` का यहाँ अर्थ है *मैंने कोशिश की* (इन अर्थ-परिवर्तनों के लिए पाठ 4 देखिए)।\n\nपरीक्षा में दोहराने लायक वाक्य: *No **pude** ir a la fiesta porque **tuve** que estudiar, así que le **dije** a mi amiga que lo sentía mucho.*"
+    },
+    {
+     "title": "चार क्लासिक गलतियाँ (Los cuatro errores clásicos)",
+     "body": "**1. `hizo`, न कि *hico*.** स्पैनिश में [θ]/[s] ध्वनि को **o** से पहले *z* से लिखा जाता है, इसलिए hacer → hice, hiciste, **hizo**। उल्टे क्रम में यही तर्क *empecé* देता है (पाठ 1)।\n\n**2. `dijeron`, `trajeron`, `condujeron` — कभी *dijieron* नहीं।** **j** के बाद अंत -ieron की *i* बस लुप्त हो जाती है। यह नियम हर j-धातु क्रिया पर लागू होता है, जिसमें सभी -ducir क्रियाएँ शामिल हैं।\n\n**3. सशक्त pretérito पर कभी तिल्दे मत लगाइए।** लिखिए `tuve` (न कि *tuvé*), `vino` (न कि *vinó*), `puso`, `dijo`, `vio`, `dio`, `fui`, `fue`। तिल्दे केवल *नियमित* pretérito पर लगती है।\n\n**4. -ir धातु-परिवर्तन केवल तृतीय पुरुष में होता है।** जो क्रियाएँ वर्तमान काल में e → ie या e → i बदलती हैं, वे él/ella और ellos/ellas के pretérito रूपों में **e → i** करती हैं, और o → ue वाली क्रियाएँ **o → u**:\n\n- pedir → pedí, pediste, **pidió**, pedimos, pedisteis, **pidieron**\n- seguir → **siguió**, **siguieron**; preferir → **prefirió**; sentir → **sintió**; divertirse → **se divirtió**; mentir → **mintió**\n- dormir → **durmió**, **durmieron**; morir → **murió**, **murieron**\n\nतुलना कीजिए: *volver* (एक -er क्रिया) अपनी धातु नहीं बदलती — `volvió`, कभी *vulvió* नहीं।"
+    },
+    {
+     "title": "सुर्ख़ियों और खेल-रिपोर्ट में pretérito",
+     "body": "कोई भी स्पैनिश समाचार वेबसाइट खोलिए, सशक्त pretérito हर जगह मिलेंगे, क्योंकि पत्रकारिता पूरी हो चुकी घटनाओं का वर्णन करती है।\n\n*La India **ganó** el partido por dos goles. El capitán **dijo** en rueda de prensa que el equipo **hizo** un gran esfuerzo y que la afición **estuvo** con ellos hasta el final. El entrenador no **quiso** comentar la lesión del portero.*\n\n*El Gobierno **puso** en marcha un nuevo plan de transporte. **Hubo** protestas en el centro de la ciudad y varios comercios **tuvieron** que cerrar.*\n\nयह आपकी परीक्षाओं में कहाँ आता है:\n\n- **IGCSE 0530 Reading** और **IB MYP text-handling**: असली लेख और ब्लॉग इन्हीं रूपों पर बने होते हैं, इसलिए *पहचान* की परख हर साल होती है — आपको पता होना चाहिए कि `hubo` *haber* से आता है और `puso` *poner* से।\n- **Speaking**: role-play और प्रस्तुति, दोनों में घटनाओं का वर्णन करना पड़ता है (*el año pasado hice un curso...*, *fui de vacaciones...*)।\n- **Writing**: सर्वोच्च बैंड की मार्क स्कीम स्पष्ट रूप से \"a range of tenses used accurately\" (कालों की विविधता का सही प्रयोग) पर अंक देती है, और अनियमित pretérito यह विविधता दिखाने का सबसे तेज़ तरीका हैं।"
+    }
+   ],
+   "vocabulary": [
+    {
+     "term": "el pretérito fuerte",
+     "definition": "बदली हुई धातु और तिल्दे-रहित अंत वाला अनियमित pretérito: *tuve, hice, dije, puso*."
+    },
+    {
+     "term": "la raíz (el radical)",
+     "definition": "क्रिया की वह धातु जिसके साथ अंत जोड़े जाते हैं: *tuvimos* में *tuv-*."
+    },
+    {
+     "term": "hubo",
+     "definition": "*hay* का pretérito: था / हुआ (एक ही घटना के रूप में)। *Hubo un accidente en la carretera.*"
+    },
+    {
+     "term": "el cambio de raíz e → i",
+     "definition": "-ir क्रियाओं में तृतीय पुरुष का धातु-परिवर्तन: *pedir → pidió, pidieron*."
+    },
+    {
+     "term": "rueda de prensa",
+     "definition": "प्रेस वार्ता — ऐसा संदर्भ जहाँ *dijo* और *afirmó* जैसे भूतकाल-वर्णन के रूप लगातार आते हैं।"
+    },
+    {
+     "term": "el titular",
+     "definition": "सुर्ख़ी। स्पैनिश सुर्ख़ियाँ पूरी हो चुकी ख़बरों के लिए pretérito का प्रयोग करती हैं।"
+    },
+    {
+     "term": "traducir / conducir",
+     "definition": "अनुवाद करना / गाड़ी चलाना — दोनों -ducir क्रियाएँ, जिनकी धातु में j आता है: *traduje, conduje, condujeron*."
+    },
+    {
+     "term": "divertirse",
+     "definition": "मज़े करना। *Nos divertimos mucho* / *Ella se divirtió muchísimo.*"
+    }
+   ],
+   "questions": {
+    "q1": {
+     "prompt": "पूरा कीजिए: *Ayer mi prima ____ al cine con sus amigas.*",
+     "explanation": "यहाँ ज़रूरी क्रिया है *ir* (जाना), और *ayer* pretérito को अनिवार्य कर देता है।\n\n- *ir* का pretérito: fui, fuiste, **fue**, fuimos, fuisteis, fueron\n- कर्ता *mi prima* → तृतीय पुरुष एकवचन → `fue`\n\n**fui** yo रूप है; **era** और **iba** imperfecto के रूप हैं (पाठ 3) और वे आदत या वर्णन का संकेत देते, एक बार की यात्रा का नहीं। ध्यान दीजिए कि `fue` पर कोई लिखित तिल्दे नहीं होती।",
+     "hints": [
+      "*Ayer* एक ही पूरी हो चुकी घटना की ओर संकेत करता है, इसलिए यहाँ pretérito चाहिए।",
+      "कर्ता *mi prima* है — तृतीय पुरुष एकवचन।",
+      "*ir* का pretérito है fui, fuiste, fue..."
+     ]
+    },
+    "q2": {
+     "prompt": "*tener* के pretérito का **yo** रूप लिखिए।",
+     "explanation": "*Tener* एक u-धातु वाला सशक्त pretérito है:\n\n- धातु: **tuv-**\n- अंत: -e, -iste, -o, -imos, -isteis, -ieron\n- yo → `tuve`\n\nपूरी रूपावली: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron। सबसे आम गलती है *tuvé* को तिल्दे के साथ लिखना — सशक्त pretérito में बल **धातु** पर होता है, इसलिए उन पर कभी लिखित तिल्दे नहीं लगती।",
+     "misconception": "*hablé, habló* जैसी नियमित क्रियाओं की नकल करते हुए तिल्दे लगा देना (*tuvé, tuvó*)।",
+     "hints": [
+      "pretérito में tener अपनी infinitive वाली धातु का प्रयोग नहीं करता।",
+      "नई धातु में एक u है: tuv-।",
+      "सशक्त pretérito का yo अंत -e जोड़िए, बिना तिल्दे के।"
+     ],
+     "acceptable": [
+      "tuve",
+      "Tuve",
+      "yo tuve",
+      "तुवे"
+     ]
+    },
+    "q3": {
+     "prompt": "पूरा कीजिए: *El año pasado mi hermano ____ un curso de fotografía en Madrid.* (hacer)",
+     "explanation": "*Hacer* एक i-धातु वाला सशक्त pretérito बनाता है: hice, hiciste, **hizo**, hicimos, hicisteis, hicieron।\n\nél/ella रूप में वर्तनी के कारण **c → z** होता है: *o* से पहले c का उच्चारण [k] होता, इसलिए *hice* में सुनाई देने वाली मृदु ध्वनि बचाने के लिए स्पैनिश `hizo` लिखती है।\n\n**hació / hació** *hacer* को ग़लती से नियमित मान लेते हैं; **hico** वर्तनी के नियम की अनदेखी करता है। यह जोड़ी याद रखिए: `hice` (c के साथ) परंतु `hizo` (z के साथ)।",
+     "hints": [
+      "Hacer एक सशक्त pretérito है जिसकी धातु hic- है।",
+      "स्वर o से पहले स्पैनिश c को मृदु ध्वनि के साथ नहीं रख सकती।",
+      "c बदलकर z हो जाता है: hi- + zo।"
+     ]
+    },
+    "q4": {
+     "prompt": "*decir* के pretérito का **ellos/ellas** रूप लिखिए।",
+     "explanation": "*Decir* एक **j-धातु** वाला सशक्त pretérito है: dije, dijiste, dijo, dijimos, dijisteis, `dijeron`।\n\n**j** के बाद अंत -ieron की *i* गिर जाती है। यही हर j-धातु क्रिया के साथ होता है:\n\n- traer → **trajeron**\n- conducir → **condujeron**\n- traducir → **tradujeron**\n- producir → **produjeron**\n\nइसलिए *dijieron* हमेशा ग़लत है। ऐसे सशक्त pretérito से तुलना कीजिए जिनमें j नहीं है और i बनी रहती है: *tuvieron, estuvieron, pudieron, vinieron*।",
+     "hints": [
+      "pretérito में *decir* की धातु dij- है।",
+      "सामान्यतः ellos का अंत -ieron होता है, पर j के बाद कुछ बदल जाता है।",
+      "अंत की i लुप्त हो जाती है।"
+     ],
+     "acceptable": [
+      "dijeron",
+      "Dijeron",
+      "ellos dijeron",
+      "दिहेरोन"
+     ]
+    },
+    "q5": {
+     "prompt": "इन छह रूपों में से कितने सशक्त pretérito हैं (अनियमित धातु, बिना तिल्दे)? comimos — tuvimos — escribí — dijo — bebieron — estuvo",
+     "explanation": "सूची पर एक-एक करके चलिए:\n\n- *comimos* — नियमित (com- + -imos)\n- `tuvimos` — **सशक्त** (tener → tuv-)\n- *escribí* — नियमित, विशिष्ट तिल्दे वाले yo अंत के साथ\n- `dijo` — **सशक्त** (decir → dij-)\n- *bebieron* — नियमित (beb- + -ieron)\n- `estuvo` — **सशक्त** (estar → estuv-)\n\nइससे उत्तर मिलता है **3**। एक त्वरित जाँच: यदि él/ella रूप पर **कोई लिखित तिल्दे नहीं** है और धातु बदल गई है, तो वह सशक्त pretérito है।",
+     "hints": [
+      "सशक्त pretérito की धातु infinitive की धातु से अलग होती है।",
+      "-er/-ir क्रियाओं के नियमित pretérito अपनी धातु बनाए रखते हैं और अक्सर तिल्दे लेते हैं (escribí)।",
+      "tuvimos, dijo और estuvo को उनके infinitive से मिलाकर जाँचिए।"
+     ]
+    },
+    "q6": {
+     "prompt": "पूरा कीजिए: *Los niños ____ diez horas después del viaje.* (dormir)",
+     "explanation": "*Dormir* एक **-ir** धातु-परिवर्तन वाली क्रिया है, इसलिए pretérito में धातु का स्वर केवल तृतीय पुरुष एकवचन और बहुवचन में **o → u** होता है:\n\n- dormí, dormiste, **durmió**, dormimos, dormisteis, **durmieron**\n\nयही पैटर्न: morir → **murió, murieron**। e वाली क्रियाओं में बदलाव e → i होता है: pedir → **pidió, pidieron**; preferir → **prefirió**; sentir → **sintió**।\n\nसबसे ज़रूरी बात: -ar और -er की धातु-परिवर्तन वाली क्रियाएँ ऐसा **नहीं** करतीं: *volver → volvió*, *pensar → pensó*।",
+     "misconception": "pretérito के बदलाव (o → u) की जगह वर्तमान काल का बदलाव (o → ue) लगा देना, जिससे *duermieron* बन जाता है।",
+     "hints": [
+      "Dormir एक -ir क्रिया है जिसमें वर्तमान काल में o → ue बदलाव होता है।",
+      "pretérito में -ir क्रियाएँ अपनी धातु का स्वर केवल तृतीय पुरुष में बदलती हैं।",
+      "o बदलकर u हो जाता है: d-u-rm- + -ieron।"
+     ]
+    },
+    "q7": {
+     "prompt": "pretérito से पूरा कीजिए: *El cliente ____ la cuenta al camarero.* (pedir)",
+     "explanation": "*Pedir* के अंत नियमित ही रहते हैं, पर दोनों तृतीय पुरुष रूपों में **e → i** हो जाता है:\n\n- pedí, pediste, `pidió`, pedimos, pedisteis, `pidieron`\n\nतो *El cliente pidió la cuenta* = ग्राहक ने वेटर से बिल माँगा। ध्यान दीजिए कि अंत पर तिल्दे बनी रहती है (`pidió`), क्योंकि अंत स्वयं नियमित हैं — केवल धातु बदलती है। यह *dijo* जैसे सशक्त pretérito से अलग है, जिन पर तिल्दे नहीं होती।",
+     "hints": [
+      "Pedir एक -ir क्रिया है, इसलिए तृतीय पुरुष में धातु का स्वर बदलता है।",
+      "él/ella और ellos/ellas रूपों में e बदलकर i हो जाता है।",
+      "धातु pid- के साथ नियमित अंत -ió।"
+     ],
+     "acceptable": [
+      "pidió",
+      "pidio",
+      "Pidió",
+      "el cliente pidió",
+      "पिदिओ"
+     ]
+    },
+    "q8": {
+     "prompt": "इनमें से किस वाक्य में क्रिया *fue* क्रिया **ir** से आई है (न कि *ser* से)?",
+     "explanation": "*Ser* और *ir* का pretérito एक जैसा है (fui, fuiste, fue, fuimos, fuisteis, fueron), इसलिए अर्थ क्रिया के आसपास के शब्दों से तय होता है:\n\n- \"El concierto **fue** en el auditorio\" — *ser* यहाँ बताता है कि **कोई आयोजन कहाँ हुआ**।\n- \"Mi tío **fue** profesor\" — *ser* + पेशा।\n- \"Mi tío **fue a** Sevilla **en tren**\" — **ir**: *a* से जुड़ा गंतव्य और साथ में यात्रा का साधन।\n- \"La película **fue** muy larga\" — *ser* + विशेषण (वर्णन)।\n\nयाद रखने का नियम: `fue + a + lugar` = ir; `fue + adjetivo / sustantivo / lugar de un evento` = ser।",
+     "misconception": "यह मान लेना कि *fue* ज़रूर *ser* से है क्योंकि वह अधिक प्रचलित क्रिया लगती है; असली संकेत पूर्वसर्ग *a* है।",
+     "hints": [
+      "Ser और ir के pretérito रूप बिल्कुल एक जैसे हैं, इसलिए केवल संदर्भ ही तय करता है।",
+      "गंतव्य बताने वाला पूर्वसर्ग ढूँढ़िए।",
+      "*ir* के बाद लगभग हमेशा a आता है: *ir a algún sitio*।"
+     ]
+    }
+   }
+  },
+  "gen-language-g910-los-tiempos-del-pasado-pret-rito-e-imperfecto-l3": {
+   "title": "El imperfecto: describir y contar costumbres (अपूर्ण भूतकाल: वर्णन करना और आदतें बताना)",
+   "objectives": [
+    "सभी नियमित -ar, -er और -ir क्रियाओं का imperfecto बनाना, जिसमें tilde वाले nosotros रूप भी शामिल हैं",
+    "imperfecto की केवल तीन अनियमित क्रियाओं — ser, ir और ver — का रूपांतरण करना",
+    "आदतों, वर्णन, पृष्ठभूमि, उम्र, समय और मौसम के लिए imperfecto का प्रयोग करना",
+    "अंग्रेज़ी के 'used to' और 'was/were ...-ing' का स्पैनिश imperfecto में सही अनुवाद करना",
+    "imperfecto का संकेत देने वाले समय-सूचक शब्द (siempre, todos los días, mientras, de niño) पहचानना"
+   ],
+   "sections": [
+    {
+     "title": "El tiempo más fácil del español (स्पैनिश का सबसे आसान काल)",
+     "body": "**imperfecto** स्पैनिश का सबसे आसान काल है: अंत के दो सेट, कोई वर्तनी-परिवर्तन नहीं, कोई मूल-परिवर्तन नहीं, और पूरी भाषा में केवल **तीन** अनियमित क्रियाएँ।\n\n- **-ar** (hablar): habl**aba**, habl**abas**, habl**aba**, habl**ábamos**, habl**abais**, habl**aban**\n- **-er / -ir** (comer / vivir): com**ía**, com**ías**, com**ía**, com**íamos**, com**íais**, com**ían**; viv**ía**, viv**ías**, viv**ía**, viv**íamos**, viv**íais**, viv**ían**\n\nचिह्न (tilde) की बात: -ar वाले सेट में केवल **nosotros** रूप पर चिह्न लगता है (`hablábamos`, `estudiábamos`)। -er/-ir वाले सेट में **हर** रूप में í पर चिह्न होता है (`comía`, `vivíamos`) — यह चिह्न द्विस्वर को तोड़ देता है, जिससे i अपना अलग अक्षर-खंड बन जाती है।\n\n**केवल तीन अनियमित क्रियाएँ:**\n- ser → era, eras, era, éramos, erais, eran\n- ir → iba, ibas, iba, íbamos, ibais, iban\n- ver → veía, veías, veía, veíamos, veíais, veían\n\nऔर एक उपयोगी अपरिवर्तनीय रूप: **había** = *there was / there were*, यानी 'वहाँ ... था / थे' (*hay* का imperfecto)।\n\nचूँकि yo और él/ella के रूप एक जैसे होते हैं (*yo hablaba* / *él hablaba*), स्पैनिश में स्पष्टता के लिए अकसर कर्ता सर्वनाम रख लिया जाता है।"
+    },
+    {
+     "title": "Los cuatro usos, con ejemplos trabajados (चार प्रयोग, हल किए हुए उदाहरणों के साथ)",
+     "body": "**1. Costumbres — आदतन या बार-बार दोहराई गई क्रियाएँ** (अंग्रेज़ी में *used to*, *would*):\n*Cuando **era** pequeño, **jugaba** al críquet en la calle todos los días y mi abuela me **contaba** cuentos por la noche.*\nसंकेत शब्द: siempre, todos los días, cada verano, a menudo, normalmente, los sábados, de niño/pequeño.\n\n**2. Descripción — लोग, स्थान, भावनाएँ और मनःस्थिति:**\n*Mi primer colegio **era** enorme. Las paredes **eran** amarillas y **había** un patio con dos árboles. Yo **estaba** nervioso y no **conocía** a nadie.*\nस्थिति बताने वाली क्रियाएँ (ser, estar, tener, haber, saber, conocer, querer, pensar, creer, sentirse) स्वाभाविक रूप से imperfecto में आती हैं।\n\n**3. Acción en curso — कोई क्रिया जो चल रही थी** (अंग्रेज़ी में *was/were ...-ing*):\n*A las ocho de la mañana **desayunábamos** mientras mi padre **escuchaba** la radio.*\nआप *estábamos desayunando* भी कह सकते हैं, पर सादा imperfecto ही काफ़ी है और परीक्षा की मार्किंग स्कीम यही चाहती है।\n\n**4. La hora, la edad y el tiempo meteorológico — समय, उम्र और मौसम:**\n*__Eran__ las cinco de la tarde, **hacía** frío y **llovía** un poco. Yo **tenía** doce años.*\nकिसी स्थिति का वर्णन करने के लिए *fue las cinco* या *tuve doce años* कभी मत कहिए — ये pretérito रूप अर्थ ही पूरी तरह बदल देते हैं।"
+    },
+    {
+     "title": "Traducir bien: 'used to', 'was ...-ing' y 'there was' (सही अनुवाद करना)",
+     "body": "अंग्रेज़ी आपको तीन बड़े संकेत देती है कि यहाँ **imperfecto** ही चाहिए:\n\n- **\"used to\" / \"would\" (आदतन)**: *We used to go to Goa every summer* → `Íbamos a Goa todos los veranos.` यहाँ pretérito (*fuimos*) का अर्थ होता **हम एक बार गए थे**, किसी एक ख़ास मौक़े पर।\n- **\"was/were + -ing\"**: *I was studying* → `estudiaba` (या *estaba estudiando*)।\n- **पृष्ठभूमि का दृश्य बताने वाला \"there was / there were\"**: `había`। इसकी तुलना pretérito `hubo` से कीजिए, जिसका अर्थ है *there occurred / took place*: *Había mucha gente en la plaza* (वर्णन) बनाम *Hubo una manifestación en la plaza* (एक घटना घटी)।\n\nदो और जाल:\n\n- `había` **अपरिवर्तनीय** है। कहिए *había muchos coches*, कभी नहीं *habían muchos coches* (यह ग़लती बहुत आम है, मातृभाषियों से भी हो जाती है, और परीक्षा में इसके अंक कटते हैं)।\n- imperfecto `veía` (मैं देखा करता था / मैं देख रहा था) को `vi` (मैंने एक बार देखा) से मत उलझाइए। *Veía los dibujos animados todos los sábados* बनाम *Vi esa película el domingo*।"
+    },
+    {
+     "title": "Describir tu infancia: la tarea que todos los boards piden (अपने बचपन का वर्णन: वह काम जो हर बोर्ड पूछता है)",
+     "body": "imperfecto स्मृति, पुरानी यादों और कहानी की शुरुआत का काल है।\n\n**Cuentos**: स्पैनिश परीकथाएँ इस तरह शुरू होती हैं — *Érase una vez una princesa que **vivía** en un castillo...* — पूरी तरह imperfecto में, क्योंकि शुरुआत कोई घटना नहीं बताती, बल्कि दृश्य रचती है।\n\n**IGCSE 0530 Speaking, Topic \"La vida escolar\" / \"Mi infancia\"**: परीक्षक का एक आम सवाल होता है *¿Cómo era tu colegio de primaria?* — पूरा उत्तर imperfecto में देने पर काल-विविधता के अंक मिलते हैं:\n*Mi colegio **era** pequeño pero muy bonito. **Había** unos quinientos alumnos. Yo **iba** andando porque **vivía** al lado. Mis asignaturas favoritas **eran** el arte y la biología, y todos los viernes **jugábamos** al fútbol.*\n\n**IB MYP 4–5**: चिंतनपरक लेखन के काम (*Compara tu vida de niño con tu vida ahora*) जानबूझकर इसीलिए दिए जाते हैं कि imperfecto और वर्तमान काल का अंतर दिखे।\n\n**CBSE/ICSE**: वर्णनात्मक अनुच्छेद (*Describe tu pueblo cuando eras niño*) ठीक इन्हीं रूपों की परख करते हैं।\n\nएक वाक्य-साँचा याद रखने लायक़: *Antes **+ imperfecto**, pero ahora **+ presente**.* → *Antes **veía** mucha televisión, pero ahora **prefiero** leer.*"
+    }
+   ],
+   "vocabulary": [
+    {
+     "term": "el imperfecto",
+     "definition": "भूतकाल का वह काल जो आदतों, वर्णन और चलती हुई क्रियाओं के लिए प्रयोग होता है: *hablaba, comía, vivía*."
+    },
+    {
+     "term": "había",
+     "definition": "वहाँ था / वहाँ थे (*hay* का imperfecto)। हमेशा एकवचन, कभी *habían* नहीं।"
+    },
+    {
+     "term": "de niño / de pequeño",
+     "definition": "बचपन में। imperfecto का संकेत देने वाला वाक्यांश: *De pequeña vivía en Pune.*"
+    },
+    {
+     "term": "soler + infinitivo",
+     "definition": "कोई काम आम तौर पर करना। भूतकाल में यह imperfecto में आता है: *Solíamos ir al parque* = हम पार्क जाया करते थे।"
+    },
+    {
+     "term": "mientras",
+     "definition": "जब कि / के दौरान। यह पृष्ठभूमि की क्रिया लाता है, जो सामान्यतः imperfecto में होती है।"
+    },
+    {
+     "term": "érase una vez",
+     "definition": "एक बार की बात है — कहानी शुरू करने का पारंपरिक वाक्य, जिसके बाद imperfecto की क्रियाएँ आती हैं।"
+    },
+    {
+     "term": "la costumbre",
+     "definition": "आदत या रिवाज़। *Tenía la costumbre de leer antes de dormir.*"
+    },
+    {
+     "term": "el ambiente",
+     "definition": "किसी दृश्य का माहौल या वातावरण, जिसका वर्णन imperfecto से किया जाता है: *El ambiente era tranquilo.*"
+    }
+   ],
+   "questions": {
+    "q1": {
+     "prompt": "पूरा कीजिए: *Cuando era niño, ____ al críquet en el parque todos los días.* (jugar)",
+     "explanation": "*Cuando era niño* + *todos los días* मिलकर **आदत** का संकेत देते हैं, इसलिए यहाँ imperfecto ही चाहिए।\n\n- मूल: jug-\n- -ar क्रियाओं में yo का imperfecto अंत: **-aba**\n- परिणाम: `jugaba`\n\n**jugué** (pretérito) का अर्थ होता *मैं एक बार खेला*, किसी एक ख़ास दिन; **jugaría** conditional है; **juego** वर्तमान काल है। ध्यान दीजिए कि imperfecto में वर्तनी का **कोई** परिवर्तन नहीं होता: *jugaba*, न कि *juguaba*।",
+     "misconception": "बचपन की बार-बार दोहराई गई क्रियाओं के लिए pretérito लगा देना, सिर्फ़ इसलिए कि वे 'भूतकाल की' हैं; pretérito एक बंद, अकेली घटना बताता है, कोई नियमित दिनचर्या नहीं।",
+     "hints": [
+      "*Todos los días* बताता है कि यह बार-बार दोहराई गई आदत है, कोई एक घटना नहीं।",
+      "भूतकाल की आदतन क्रियाओं के लिए imperfecto लगता है।",
+      "-ar क्रिया में yo का imperfecto अंत -aba होता है।"
+     ]
+    },
+    "q2": {
+     "prompt": "*hablar* के imperfecto का **nosotros** वाला रूप लिखिए। tilde का ध्यान रखिए।",
+     "explanation": "nosotros वाला रूप है `hablábamos`।\n\n- मूल: habl-\n- अंत: **-ábamos**\n\nयह चिह्न अनिवार्य है। -ar के imperfecto में यही **एकमात्र** चिह्न वाला रूप है (hablaba, hablabas, hablaba, **hablábamos**, hablabais, hablaban)। इसके बिना ज़ोर ग़लत अक्षर-खंड पर पड़ जाएगा। इसके उलट -er/-ir वाले सेट में *हर* रूप पर चिह्न होता है: comía, comías, comía, comíamos, comíais, comían।",
+     "hints": [
+      "-ar के imperfecto अंत हैं: -aba, -abas, -aba, -ábamos, -abais, -aban।",
+      "-ar वाले सेट में केवल nosotros रूप पर लिखित चिह्न आता है।",
+      "चिह्न अंत के a पर लगता है: habl-á-bamos।"
+     ],
+     "acceptable": [
+      "hablábamos",
+      "hablabamos",
+      "Hablábamos",
+      "Hablabamos"
+     ]
+    },
+    "q3": {
+     "prompt": "इनमें से कौन-सी क्रिया imperfecto में अनियमित **नहीं** है?",
+     "explanation": "imperfecto में ठीक **तीन** क्रियाएँ अनियमित हैं:\n\n- ser → era, eras, era, éramos, erais, eran\n- ir → iba, ibas, iba, íbamos, ibais, iban\n- ver → veía, veías, veía, veíamos, veíais, veían (मूल में *ver* का e बना रहता है)\n\n`hacer` इस काल में पूरी तरह नियमित है: **hacía**, hacías, hacía, hacíamos, hacíais, hacían। इसकी तुलना pretérito से कीजिए, जहाँ *hacer* बहुत अनियमित हो जाती है (*hice, hizo*)। जो क्रियाएँ pretérito में उद्दंड हैं (tener → tenía, decir → decía, poder → podía), वे सब imperfecto में शांत रहती हैं।",
+     "hints": [
+      "पूरे imperfecto काल में स्पैनिश की केवल तीन क्रियाएँ अनियमित हैं।",
+      "हर एक का रूप बनाकर देखिए: era..., iba..., veía...",
+      "hacer तो अपने सामान्य मूल पर सीधे -er वाले अंत ले लेती है।"
+     ]
+    },
+    "q4": {
+     "prompt": "पढ़िए: *Era sábado, llovía y no había nadie en la calle; de repente un coche paró delante de mi casa y bajó un hombre alto que llevaba un abrigo negro.* इसमें कितनी क्रियाएँ imperfecto में हैं?",
+     "explanation": "संयुग्मित क्रियाएँ ये हैं: Era, llovía, había, paró, bajó, llevaba.\n\n- `Era` — imperfecto (दिन का वर्णन)\n- `llovía` — imperfecto (मौसम / पृष्ठभूमि)\n- `había` — imperfecto (दृश्य: वहाँ कोई नहीं था)\n- *paró* — pretérito (अचानक हुई घटना, *de repente* से चिह्नित)\n- *bajó* — pretérito (अगली घटना)\n- `llevaba` — imperfecto (उस आदमी का वर्णन)\n\nimperfecto में कुल: **4**। यह अनुच्छेद कथा-रचना का आदर्श नमूना है: imperfecto मंच सजाता है, pretérito घटना पहुँचाता है।",
+     "hints": [
+      "सबसे पहले अनुच्छेद की हर संयुग्मित क्रिया के नीचे रेखा खींचिए।",
+      "imperfecto के अंत -aba/-ía जैसे दिखते हैं; pretérito के अन्य पुरुष एकवचन रूप -ó पर ख़त्म होते हैं।",
+      "*Paró* और *bajó* — ये दो घटनाएँ हैं; बाक़ी सब पृष्ठभूमि का दृश्य है।"
+     ]
+    },
+    "q5": {
+     "prompt": "केवल एक शब्द से पूरा कीजिए: *____ mucha gente en la estación aquella mañana.* (there was)",
+     "explanation": "`Había` अवैयक्तिक *hay* का imperfecto है और पृष्ठभूमि के दृश्य का वर्णन करता है: *Había mucha gente* = वहाँ बहुत लोग थे (दृश्य ऐसा दिखता था)।\n\nपरीक्षक दो बातें देखते हैं:\n\n- **यह कभी बहुवचन नहीं होता।** *Había muchos coches*, कभी नहीं *habían muchos coches*।\n- इसकी तुलना pretérito `hubo` से कीजिए, जो एक **घटना** बताता है: *Hubo un accidente* = एक दुर्घटना हुई।",
+     "misconception": "*había* को बहुवचन संज्ञा के अनुसार *habían* बना देना। कर्ता अवैयक्तिक है, इसलिए क्रिया एकवचन में ही स्थिर रहती है।",
+     "hints": [
+      "यह *hay* का भूतकाल है, जो घटना नहीं बताता बल्कि दृश्य का वर्णन करता है।",
+      "क्रिया haber है, जो यहाँ अवैयक्तिक रूप में प्रयुक्त होती है।",
+      "यह हमेशा एकवचन रहती है, बहुवचन संज्ञा के साथ भी।"
+     ],
+     "acceptable": [
+      "Había",
+      "había",
+      "habia",
+      "Habia"
+     ]
+    },
+    "q6": {
+     "prompt": "*Eran las siete de la tarde y hacía mucho frío.* इन दोनों क्रिया-रूपों में imperfecto क्यों प्रयोग किया गया है?",
+     "explanation": "कोई भी क्रिया घटना नहीं बताती: दोनों दृश्य रचती हैं।\n\n- **La hora (समय)**: *Eran las siete* — समय हमेशा imperfecto में बताया जाता है (*era la una*, *eran las tres*)।\n- **El tiempo meteorológico (मौसम)**: *hacía frío*, *llovía*, *nevaba* — पृष्ठभूमि के रूप में मौसम imperfecto में आता है।\n\nयहाँ pretérito लगाते ही अर्थ टूट जाता है: समय बताने के लिए *Fueron las siete* स्पैनिश में कहा ही नहीं जाता, और *hizo frío* का अर्थ होगा कि ठंड एक सीमित, पूरी हो चुकी घटना थी (*Ayer hizo frío todo el día* कहा जा सकता है, पर वह पूरे दिन को एक बंद इकाई की तरह गिनता है, पृष्ठभूमि की तरह नहीं)।",
+     "hints": [
+      "ख़ुद से पूछिए: वाक्य यह बता रहा है कि क्या हुआ, या यह कि हालात कैसे थे?",
+      "समय बताना और मौसम का वर्णन करना imperfecto के जाने-पहचाने काम हैं।",
+      "यहाँ कुछ भी कहानी को आगे नहीं बढ़ाता।"
+     ],
+     "choices": [
+      "क्योंकि ये किसी निश्चित क्षण में पूरी हो चुकी क्रियाएँ हैं",
+      "क्योंकि ये समय और मौसम बताती हैं, यानी परिस्थिति का वर्णन करती हैं",
+      "क्योंकि दोनों क्रियाएँ एक के बाद एक घटीं",
+      "क्योंकि ये किसी ऐसी क्रिया की बात करती हैं जो सिर्फ़ एक बार हुई"
+     ]
+    },
+    "q7": {
+     "prompt": "*ver* के imperfecto का **nosotros** वाला रूप लिखिए।",
+     "explanation": "*Ver* अपने मूल में infinitive का **e** बनाए रखती है, इसीलिए इसे अनियमित माना जाता है:\n\n- veía, veías, veía, `veíamos`, veíais, veían\n\nनियमित तरीक़े से बनता तो *vía* बनता। हर रूप में í पर चिह्न रहता है।\n\nप्रयोग में: *Todos los sábados **veíamos** una película en casa* (आदत) की तुलना *El sábado pasado **vimos** una película* (एक ही मौक़ा, pretérito) से कीजिए।",
+     "hints": [
+      "ver imperfecto की तीन अनियमित क्रियाओं में से एक है।",
+      "अनियमितता यह है कि मूल में infinitive का e बना रहता है: ve-।",
+      "अब -er वाले अंत जोड़िए: ve + íamos।"
+     ],
+     "acceptable": [
+      "veíamos",
+      "veiamos",
+      "Veíamos",
+      "Veiamos"
+     ]
+    },
+    "q8": {
+     "prompt": "*We used to go to Goa every summer* का सबसे अच्छा स्पैनिश अनुवाद कौन-सा है?",
+     "explanation": "*Used to + verb* = भूतकाल की आदत = **imperfecto**।\n\n- ir (imperfecto): iba, ibas, iba, `íbamos`, ibais, iban\n\n**Fuimos** (pretérito) का अर्थ होता *we went* किसी एक ख़ास मौक़े पर — यह सिर्फ़ रूप की नहीं, अर्थ की ग़लती है। **Vamos** वर्तमान काल है और **Hemos ido** present perfect (*we have been*)।\n\nएक उतना ही अच्छा विकल्प: *Solíamos ir a Goa todos los veranos* — imperfecto में *soler* + infinitive, 'used to' कहने का सबसे सुथरा तरीक़ा है।",
+     "misconception": "अंग्रेज़ी के हर भूतकालीन वाक्य को pretérito मान लेना; 'used to' आदत बताता है, इसलिए वहाँ imperfecto आता है।",
+     "hints": [
+      "'Used to' हमेशा भूतकाल की दोहराई गई आदत का संकेत देता है।",
+      "भूतकाल की आदतों के लिए pretérito नहीं, imperfecto चाहिए।",
+      "*ir* का nosotros वाला imperfecto रूप है íbamos, í पर चिह्न के साथ।"
+     ]
+    }
+   }
+  }
+ },
+ "skills": {
+  "Preterite regular forms": "pretérito के नियमित रूप",
+  "Preterite spelling changes": "pretérito में वर्तनी परिवर्तन",
+  "Past time markers": "भूतकाल के समय-सूचक शब्द",
+  "Preterite irregular verbs": "अनियमित pretérito क्रियाएँ",
+  "Imperfect uses": "imperfecto के प्रयोग",
+  "Imperfect formation": "imperfecto की रचना"
+ }
+}

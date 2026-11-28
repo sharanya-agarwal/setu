@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "By the 1860s dozens of elements were known but seemed a jumble. **Dmitri Mendeleev** brought order in 1869 by arranging the elements in order of increasing **atomic mass** and grouping those with similar chemical properties into columns."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Lithium, sodium and potassium are all soft metals that react violently with water. Where would Mendeleev have placed them?",
+      "options": [
+        "Spread out, so no two similar elements sit together",
+        "Together in the same column",
+        "In the same row, next to each other",
+        "Wherever their names came in the alphabet"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the opposite of his idea. He wanted elements with similar properties to line up together.",
+        null,
+        "Rows followed increasing atomic mass. It was the columns that grouped similar elements.",
+        "Names have nothing to do with chemistry. He ordered by atomic mass and grouped by properties."
+      ],
+      "explain": "Mendeleev grouped elements with similar chemical properties **into columns**, so these three look-alike metals line up in one column."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "His great insight was to leave **gaps** for elements not yet discovered, and even to predict their properties. When gallium and germanium were later found and matched his predictions closely, the periodic table was accepted. He occasionally swapped the strict mass order to keep similar elements together — a hint that mass was not quite the right basis."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/periodic-classification/mendeleev-table-1871.png",
+        "width": 684,
+        "height": 341,
+        "alt": "An old printed table with eight columns headed Gruppo I to Gruppo VIII and twelve numbered rows. Each cell gives an element symbol and its atomic mass, such as Li = 7 and Na = 23, and some cells hold only a dash with a number, such as — = 44, — = 68 and — = 72.",
+        "caption": "Mendeleev's periodic table as printed in 1871. The dashes with numbers (— = 44, — = 68, — = 72) are gaps he left on purpose.",
+        "credit": {
+          "title": "File:Mendelejevs periodiska system 1871.png",
+          "author": "The original uploader was Den fjättrade ankan at Swedish Wikipedia.",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mendelejevs_periodiska_system_1871.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: some boxes hold only a dash and a number, like **— = 68**. What did Mendeleev mean by them?",
+      "options": [
+        "Elements that were too dangerous to study",
+        "Mistakes the printer made",
+        "Spaces kept for elements not yet discovered, with a predicted atomic mass",
+        "Elements he had decided to leave out of the table"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The dashes are not about danger. There was simply no known element to put there yet.",
+        "They were deliberate: leaving gaps was his great insight.",
+        null,
+        "He wasn't leaving anything out. He expected new elements to arrive and fill those places."
+      ],
+      "explain": "Mendeleev left **gaps** for elements not yet discovered and even predicted their properties, such as their atomic mass. When gallium and germanium were found and matched his predictions, the table was accepted."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Tellurium (atomic mass about 128) is heavier than iodine (about 127), yet Mendeleev put tellurium **before** iodine, so that iodine sat with chlorine and bromine. Why?",
+      "options": [
+        "He misread the masses",
+        "He kept similar elements together, trusting their chemistry over the mass order",
+        "He always ordered by atomic number",
+        "Iodine had not been discovered yet"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It was a deliberate choice, not a slip: he swapped the order on purpose.",
+        null,
+        "Atomic number as the basis came later, from Moseley. Mendeleev worked with atomic mass.",
+        "Iodine was already known; the table shows it with a mass of 127."
+      ],
+      "explain": "He occasionally swapped the strict mass order to keep similar elements together. These swaps were a hint that mass was not quite the right basis."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "fPnwBITSmgU",
+        "duration": 264,
+        "title": "The genius of Mendeleev's periodic table - Lou Serico",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "fPnwBITSmgU",
+          "title": "The genius of Mendeleev's periodic table - Lou Serico",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "why Mendeleev's table lasted when others had already tried arranging the elements, and how one of his predicted elements was later found."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, one of Mendeleev's predicted elements is later discovered. Which element, named in this lesson, filled one of his gaps?",
+      "options": [
+        "Gallium",
+        "Hydrogen",
+        "Sodium",
+        "Oxygen"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Hydrogen was already known and sits at the very top of his table.",
+        "Sodium was already known: it is in his table with a mass of 23.",
+        "Oxygen was already known: it is in his table with a mass of 16."
+      ],
+      "explain": "**Gallium** (and later germanium) were discovered after Mendeleev made his table, and matched his predictions closely."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/periodic-classification/gallium-crystals.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "Close-up of shiny silver crystals of gallium metal with flat, blocky faces, lying on a white surface.",
+        "caption": "Crystals of gallium, a soft silvery metal. Its discovery in 1875 filled one of Mendeleev's gaps.",
+        "credit": {
+          "title": "File:Gallium crystals.jpg",
+          "author": "en:user:foobar",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallium_crystals.jpg"
+        }
+      }
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "When gallium, the metal in the picture, was discovered, its properties turned out to be very different from Mendeleev's prediction.",
+      "answer": false,
+      "why": "Gallium and germanium matched his predictions closely. That close match is what made scientists accept his periodic table.",
+      "explain": "A prediction that comes true is powerful evidence: it showed the pattern in his table was real."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Mendeleev's table was a triumph of *pattern-spotting*: he trusted the chemistry over the raw numbers."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Mendeleev's two bold moves",
+      "body": "Remember **G**aps and **S**waps. He left **gaps** for elements nobody had found yet, and he **swapped** a few elements out of mass order to keep look-alikes together. Both times he trusted the chemistry over the numbers."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Tellurium has 52 protons and iodine has 53. If the elements are ordered by the number of protons instead of by mass, which comes first?",
+      "options": [
+        "Iodine, because it is lighter",
+        "Tellurium, because it has fewer protons",
+        "They would share one place"
+      ],
+      "answer": 1,
+      "reveal": "Tellurium (52 protons) comes before iodine (53). Ordered by protons, Mendeleev's swap is not a swap at all: it is simply the right order.",
+      "explain": "The number of protons is the **atomic number**. Ordering by it puts every element exactly where its chemistry says it belongs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Mendeleev's mass-order anomalies were resolved by Henry **Moseley**, who showed that the true basis is the **atomic number** (the number of protons), not atomic mass. This gives the **modern periodic law**: *the properties of elements are a periodic function of their atomic number.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The days of the week come round again every 7 days, and the phases of the Moon repeat every month. What is this kind of pattern called?",
+      "options": [
+        "Random",
+        "Periodic",
+        "Constant",
+        "Decreasing"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A random pattern never repeats in a regular way. These repeat at regular intervals.",
+        null,
+        "Constant means it never changes. The days change, then come round again.",
+        "Nothing is getting smaller here; it comes back to the start and repeats."
+      ],
+      "explain": "A pattern that repeats at regular intervals is **periodic**. In the table, similar properties come round again and again as atomic number increases."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "'Periodic' means the pattern repeats at regular intervals: as you move along the elements, similar properties recur again and again. Arranging by atomic number removed every anomaly in Mendeleev's table, because atomic number — unlike atomic mass — always increases by exactly one from one element to the next.\n\nThis is why the modern table is ordered left-to-right by increasing atomic number."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Magnesium has atomic number 12. The very next element in the modern table, aluminium, has atomic number ___",
+      "accepted": [
+        "13",
+        "thirteen"
+      ],
+      "explain": "Atomic number always goes up by exactly one from one element to the next, so aluminium is **13**: it has one more proton than magnesium."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Mass or number?",
+      "body": "Mendeleev: atomic **mass**. Moseley and the modern table: atomic **number**. Exam questions love to swap them. Remember **M**oseley **M**odern: the modern table counts protons."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The modern periodic table has two kinds of line:\n\n• The **vertical columns** are called **groups**. There are **18** of them. Elements in the same group have the **same number of valence electrons**, which is why they behave chemically alike — Group 1 (the alkali metals) all have 1 valence electron, Group 17 (the halogens) all have 7.\n• The **horizontal rows** are called **periods**. There are **7** of them. Across a period the number of electrons in the outer shell increases one at a time."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Group 1 or Group 17?",
+      "instructions": "Each element shows its electron arrangement. Look at the last number, the outer shell, and tap it into its group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "g1",
+            "label": "Group 1 (1 valence electron)"
+          },
+          {
+            "id": "g17",
+            "label": "Group 17 (7 valence electrons)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Lithium: 2, 1",
+            "group": "g1"
+          },
+          {
+            "text": "Sodium: 2, 8, 1",
+            "group": "g1"
+          },
+          {
+            "text": "Potassium: 2, 8, 8, 1",
+            "group": "g1"
+          },
+          {
+            "text": "Fluorine: 2, 7",
+            "group": "g17"
+          },
+          {
+            "text": "Chlorine: 2, 8, 7",
+            "group": "g17"
+          }
+        ]
+      },
+      "explain": "Only the **outer shell** decides the group. Lithium, sodium and potassium all end in **1**, so they are Group 1 alkali metals; fluorine and chlorine end in **7**, so they are Group 17 halogens."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "So an element's **group tells you its valence electrons and chemistry**, while its **period tells you how many shells it has**. Together they fix the element's place and behaviour."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Chlorine's electron arrangement is 2, 8, 7. Which **period** is it in?",
+      "options": [
+        "Period 7",
+        "Period 17",
+        "Period 2",
+        "Period 3"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "7 is the number of valence electrons, which tells you the group (17), not the period.",
+        "17 is chlorine's group. The period counts shells.",
+        "Count the shells: 2, then 8, then 7 makes three of them.",
+        null
+      ],
+      "explain": "The period tells you how many shells an atom has. 2, 8, 7 is **three** shells, so chlorine is in **Period 3** (and in Group 17, because of its 7 valence electrons)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Floors and flats",
+      "body": "Picture the table as a block of flats. Each **period** is a floor: go up one floor number and the atom has one more shell. Each **group** is a column of flats stacked one above another: same flat number, same valence electrons, same kind of neighbours."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Two trends are worth memorising because they generate many questions:\n\n• **Atomic size (radius):** *increases* going **down a group** (each element has an extra shell), and *decreases* going **across a period** left to right (more protons pull the same shell in tighter).\n• **Metallic character:** *increases* down a group, and *decreases* across a period from left to right. So metals sit on the left, non-metals on the right."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "These Group 1 metals are listed with their periods. Put them in order of atomic size, **smallest first**.",
+      "items": [
+        "Lithium (Period 2)",
+        "Sodium (Period 3)",
+        "Potassium (Period 4)",
+        "Caesium (Period 6)"
+      ],
+      "explain": "Atomic size **increases down a group**, because each element further down has an extra shell. So lithium is the smallest and caesium the largest."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Across a period, atoms shrink",
+      "body": "It feels wrong that atoms get **smaller** from left to right when they gain protons and electrons. But the shells stay the same, and the extra protons pull them in tighter. More pull, same shells: smaller atom."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A handy way to remember: the most metallic elements are bottom-left (like caesium), and the most non-metallic are top-right (like fluorine). If you can reconstruct these two trends, you can answer most 'compare these two elements' questions."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Sodium is in Group 1 and chlorine is in Group 17, both in Period 3. Which is more metallic, and why?",
+      "options": [
+        "Chlorine, because it has more protons",
+        "They are equally metallic, because they are in the same period",
+        "Chlorine, because it is further to the right",
+        "Sodium, because metallic character decreases across a period from left to right"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "More protons pull electrons in tighter, which makes an element less metallic, not more.",
+        "Being in the same period doesn't make them alike. Properties change steadily across a period.",
+        "Further right means less metallic. Non-metals sit on the right.",
+        null
+      ],
+      "explain": "Metallic character **decreases across a period**, so sodium (far left) is a reactive metal and chlorine (near the right) is a non-metal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The periodic table is chemistry's single most useful map. An element's position instantly tells a chemist how it will react, what charge its ions form, and which other elements it resembles — without doing any experiment. That predictive power is exactly what Mendeleev demonstrated when his gaps were filled."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "A chemist is handed a sample of rubidium and told only that it is in Group 1. Without any experiment, what should she expect?",
+      "options": [
+        "It will behave like the other Group 1 metals and react strongly with water",
+        "It will behave like a halogen",
+        "Nothing: you can't predict anything without an experiment",
+        "It will be a gas, because it is in Group 1"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Halogens are Group 17, on the other side of the table. Group 1 elements have just 1 valence electron.",
+        "The whole point of the table is that position predicts behaviour without an experiment.",
+        "Group 1 elements are the alkali metals, so a metal is what she should expect."
+      ],
+      "explain": "Same group, same valence electrons, similar chemistry. Rubidium is a Group 1 metal, so it reacts strongly with water like sodium and potassium, and must be stored carefully."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Industry uses it constantly: knowing that Group 1 metals react violently with water shapes how they are stored; knowing the halogens' reactivity guides water treatment and disinfectants. New elements are still being made and slotted in at the bottom of the table, extending a pattern first spotted over 150 years ago — a rare case of a school diagram that is genuinely a working scientific tool."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "The periodic table has been complete since Mendeleev's time: no new elements have been added.",
+      "answer": false,
+      "why": "New elements are still being made and slotted in at the bottom of the table, extending the pattern Mendeleev first spotted.",
+      "explain": "The table is a working scientific tool: it keeps growing, and the pattern still predicts where each new element belongs."
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Skills sit on a scale from **closed** to **open**. A **closed skill** is performed in a stable, predictable environment and is usually self-paced — a basketball free throw, a gymnastics vault, a tennis serve. The performer can repeat exactly the same movement each time."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "At sports day, Arjun steps into the shot put circle when he is ready. Nothing in the circle moves and nobody tries to stop him. Where does his throw sit?",
+      "options": [
+        "Closed: the setting stays the same and he chooses when to go",
+        "Open: he has to react to opponents",
+        "Open: the crowd is noisy, so the skill changes",
+        "It is not a skill, because throwing is natural"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There are no opponents in the circle. Nobody gets in his way, so he never has to react to anyone.",
+        "A noisy crowd doesn't change the throw itself. The circle, the shot and the movement stay the same every time.",
+        "A shot put throw has to be learned and practised, like any skill. The question is whether its setting is stable or changing."
+      ],
+      "explain": "The circle and the shot never change, and Arjun decides when to start, so the shot put is a **closed skill**. He can repeat the same movement on every attempt."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "An **open skill** happens in a changing, unpredictable environment, so the performer must constantly adapt — passing to a moving team-mate, dribbling past defenders, returning a serve. The situation, not the performer, controls the timing."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/learning-a-skill/girls-football-match.jpg",
+        "width": 850,
+        "height": 566,
+        "alt": "A girls' football match in India. A goalkeeper in yellow leaps to catch the ball against her chest while an attacker in a red shirt numbered 4 challenges her, and other players run in on the grass.",
+        "caption": "The Sub-Junior National Girls Football Championship, 2017: a goalkeeper grabs the ball under a challenge from an attacker.",
+        "credit": {
+          "title": "File:Sub-Junior National Girls Football Championship 2017.jpg",
+          "author": "Premdatta Laitonjam",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sub-Junior_National_Girls_Football_Championship_2017.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. The goalkeeper must time her jump as the ball arrives and an attacker closes in. Why is catching the ball here an **open** skill?",
+      "options": [
+        "Because she is wearing gloves",
+        "Because the ball and the players keep moving, so she must adapt",
+        "Because the match is played outdoors",
+        "Because she chose exactly when to jump, with no hurry"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Gloves are just kit. What makes a skill open is whether the situation around you keeps changing.",
+        null,
+        "Lots of closed skills happen outdoors too, like a javelin throw. It's the changing situation that matters, not the weather.",
+        "That would make it closed. Here the ball and the attacker decide her timing, not her."
+      ],
+      "explain": "The ball's flight and the attacker's run are different every time, so the keeper must adapt on the spot. The situation controls the timing: that is an **open skill**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Who holds the clock?",
+      "body": "**C**losed = **C**alm and **C**ontrolled: same place, and you choose when to start. **O**pen = **O**thers decide: the ball, team-mates and opponents keep changing, so you adapt. Ask yourself: who decides when it happens?"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/learning-a-skill/free-throw.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "A women's basketball game indoors. A player in red stands at the free-throw line holding the ball, while players in red and yellow wait still along both sides of the lane under the basket.",
+        "caption": "A free throw: the shooter stands on the same line every time, and everyone else must wait until she shoots.",
+        "credit": {
+          "title": "File:Wisconsin vs. Milwaukee women's basketball 2022 26 (free throw).jpg",
+          "author": "Michael Barera",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisconsin_vs._Milwaukee_women's_basketball_2022_26_(free_throw).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo. The free throw is closed. But if she misses, every player along the lane leaps for the rebound. What kind of skill is grabbing that rebound?",
+      "options": [
+        "Closed, because it happens on the same court",
+        "Closed, because the basket never moves",
+        "Open, because the bounce and the other players are unpredictable"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The court is the same, but the situation on it isn't. Nobody knows where the ball will bounce or who will jump.",
+        "The basket stays still, but the ball and nine other players don't. The rebounder has to react to them.",
+        null
+      ],
+      "explain": "The ball can bounce off the ring anywhere and opponents jump for it too, so the rebounder must adapt instantly. Same court, same game, but the rebound is an **open skill**. Many sports mix both kinds."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Open or closed?",
+      "instructions": "Tap each skill into its group. Ask: is the setting stable, or does it keep changing?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "closed",
+            "label": "Closed skill"
+          },
+          {
+            "id": "open",
+            "label": "Open skill"
+          }
+        ],
+        "items": [
+          {
+            "text": "Holding a handstand on a gym mat",
+            "group": "closed"
+          },
+          {
+            "text": "Dodging a raider in kabaddi",
+            "group": "open"
+          },
+          {
+            "text": "Throwing a dart at a dartboard",
+            "group": "closed"
+          },
+          {
+            "text": "Returning a smash in badminton",
+            "group": "open"
+          },
+          {
+            "text": "Shooting an arrow at a fixed target",
+            "group": "closed"
+          },
+          {
+            "text": "Fielding a ball hit towards you in cricket",
+            "group": "open"
+          },
+          {
+            "text": "Diving into a still swimming pool",
+            "group": "closed"
+          },
+          {
+            "text": "Dribbling a hockey ball past a defender",
+            "group": "open"
+          }
+        ]
+      },
+      "explain": "Handstands, darts, archery and diving happen in a stable setting at the performer's own pace, so they are **closed**. A kabaddi raider, a smash, a cricket ball and a defender all change every time, so those skills are **open**."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Ishaan is a beginner learning to juggle a football with his feet. He has one hour. Which plan will probably help him more?",
+      "options": [
+        "One hour of juggling without stopping",
+        "Six short goes of about eight minutes, with a rest after each"
+      ],
+      "answer": 1,
+      "reveal": "For a beginner on a tricky, tiring skill, **short goes with rests** usually win. Juggling non-stop for an hour, he would get tired and sloppy, and practise mistakes.",
+      "explain": "The way practice is spread out matters, not just the total time. The next card names the two choices."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Massed practice** means repeating a skill continuously with little or no rest — good for simple, closed skills and for fit, experienced performers. **Distributed practice** spreads attempts out with rest breaks in between, which suits beginners and complex or tiring skills."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Deepika is an experienced, very fit archer. Today she wants to groove one simple, closed movement: drawing and releasing the bowstring. Which practice suits her best?",
+      "options": [
+        "Massed practice",
+        "Distributed practice",
+        "No practice: experts don't need it"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Distributed practice suits beginners and complex or tiring skills. Deepika is fit and experienced, and this movement is simple.",
+        "Even the best performers practise. The question is how to arrange it."
+      ],
+      "explain": "A simple, closed skill, performed by a fit and experienced performer, can be repeated over and over with little rest: that is **massed practice**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Performers also choose **whole practice** (rehearsing the whole movement together) or **part practice** (breaking a tricky skill into sections, mastering each, then joining them up)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "M for many, D for divided",
+      "body": "**M**assed = **M**any in a row, no breaks. **D**istributed = **D**ivided up by rests. Beginner, tricky skill or tiring skill? Divide it up."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A coach teaching front crawl has beginners hold a float and practise only the leg kick, then only the arms, before swimming the full stroke. What is this?",
+      "options": [
+        "Whole practice",
+        "Massed practice",
+        "Part practice",
+        "Intrinsic practice"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Whole practice would mean swimming the full stroke from the start. Here the stroke is split up first.",
+        "Massed practice is about rest (or the lack of it), not about splitting the skill into sections.",
+        null,
+        "Intrinsic describes a kind of feedback, not a way of practising."
+      ],
+      "explain": "Breaking front crawl into the kick and the arms, mastering each, then joining them up is **part practice**. It suits tricky skills with clear sections."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "f2O6mQkFiiw",
+        "title": "How to practice effectively...for just about anything - Annie Bosler and Don Greene",
+        "channel": "TED-Ed",
+        "duration": 289,
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "f2O6mQkFiiw",
+          "title": "How to practice effectively...for just about anything - Annie Bosler and Don Greene",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what practice changes inside your brain, and the tips for practising well: focus, start slowly, repeat often with breaks, and rehearse in your head."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video says to practise in focused sessions, repeated often, with breaks in between. Which type of practice from this lesson is that?",
+      "options": [
+        "Massed practice",
+        "Distributed practice",
+        "Whole practice"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Massed practice has little or no rest. The advice here builds the breaks in.",
+        null,
+        "Whole versus part is about splitting the skill up. This advice is about when to rest."
+      ],
+      "explain": "Spreading attempts out with rest breaks in between is **distributed practice**. It keeps your focus sharp, so each attempt is a good one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Feedback** is information about how a performance went. **Intrinsic feedback** comes from inside — the feel of your own muscles, balance and movement telling you whether it 'felt right'. **Extrinsic feedback** comes from outside — a coach's words, a team-mate, or watching a video."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Inside or outside?",
+      "instructions": "Tap each piece of feedback into its group: does it come from inside the performer, or from outside?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "intrinsic",
+            "label": "Intrinsic (inside)"
+          },
+          {
+            "id": "extrinsic",
+            "label": "Extrinsic (outside)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Feeling your balance wobble on a beam",
+            "group": "intrinsic"
+          },
+          {
+            "text": "Your coach shouting 'bend your knees!'",
+            "group": "extrinsic"
+          },
+          {
+            "text": "Sensing that a cricket shot came off the middle of the bat",
+            "group": "intrinsic"
+          },
+          {
+            "text": "Watching a phone video of your long jump",
+            "group": "extrinsic"
+          },
+          {
+            "text": "Feeling your arm swing smoothly in a throw",
+            "group": "intrinsic"
+          },
+          {
+            "text": "A team-mate telling you your pass was too slow",
+            "group": "extrinsic"
+          }
+        ]
+      },
+      "explain": "Balance, the feel of the bat and the feel of your arm all come from your own body: **intrinsic**. A coach, a video and a team-mate all come from outside you: **extrinsic**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "IN or EX?",
+      "body": "**IN**trinsic = **IN**side you: what your muscles and balance tell you. **EX**trinsic = **EX**ternal: a coach, a team-mate, a video, even a scoreboard."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Beginners rely heavily on **extrinsic** feedback because their internal 'feel' for the skill has not developed yet. Experts can trust their intrinsic feedback far more."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Nisha has bowled in cricket for only one week. She should rely mainly on how the bowling action feels to her, rather than on her coach.",
+      "answer": false,
+      "why": "After one week, Nisha's internal feel for the action hasn't developed yet, so she can't trust it. She needs extrinsic feedback from her coach.",
+      "explain": "Beginners lean on **extrinsic** feedback. As they improve, their own feel becomes reliable and they can trust **intrinsic** feedback more."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Beginners learn best with **clear demonstrations**, plenty of **positive, specific feedback**, and skills broken into manageable parts. Too much information at once overwhelms them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Keep early feedback encouraging — 'great, your elbow was high that time' works far better than a long list of faults. Confidence is part of learning."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Tara, aged 10, is learning to dive into the pool. Which comment from her coach should help her most?",
+      "options": [
+        "\"Your legs bent, your head came up, your arms split apart and you were slow.\"",
+        "\"Good.\"",
+        "\"Wrong again. Just do it properly.\"",
+        "\"Brilliant, your arms were straight above your head that time.\""
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That's a long list of faults all at once. A beginner can't fix four things together, and it knocks her confidence.",
+        "It's positive, but not specific. Tara doesn't learn what she did well, so she can't repeat it.",
+        "This is neither positive nor specific. It tells her nothing about what to change, and it hurts her confidence.",
+        null
+      ],
+      "explain": "Good feedback for a beginner is **positive and specific**: it names one thing she did right, so she knows exactly what to repeat, and it keeps her confident."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "One thing at a time",
+      "body": "Watch out for listing every fault. Praise one thing that went well, then give **one** thing to try next time. A beginner can hold one tip in mind, not five."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The tennis serve is a **closed** skill, so it can be grooved by repetition. A coach might teach it with **part practice** — first the ball toss, then the racket swing, then joining them — and give **extrinsic** feedback after each attempt."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Why does it make sense to teach a beginner the tennis serve with part practice?",
+      "options": [
+        "It is a tricky skill with clear sections, which can be mastered one at a time",
+        "It is an open skill, so it must be broken up",
+        "Part practice needs no feedback from the coach",
+        "Beginners should never try the whole skill"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The serve is a closed skill: the server decides when to start. Part practice is chosen because the skill is tricky, not because it is open.",
+        "The coach still gives extrinsic feedback after each attempt, whichever way the skill is practised.",
+        "Part practice always ends by joining the sections back into the whole skill."
+      ],
+      "explain": "The ball toss and the racket swing are separate sections. Mastering each one, then **joining them up**, makes a tricky skill manageable for a beginner."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "As the player improves, they start to *feel* a good serve (intrinsic feedback) and need the coach less. That shift is a sign real learning has happened."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Put Rahul's journey learning the tennis serve in order, from his first lesson to the day he has really learned it.",
+      "items": [
+        "His coach demonstrates, then he practises just the ball toss",
+        "He practises just the racket swing",
+        "He joins the toss and the swing, and his coach comments after each serve",
+        "He can feel when a serve is good, and needs his coach much less"
+      ],
+      "explain": "Part practice first (the toss, then the swing), then joining them with **extrinsic** feedback from the coach. The last stage, when Rahul can trust his own **intrinsic** feel, is the sign that real learning has happened."
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "After Napoleon's defeat at **Waterloo (1815)**, the powers that beat him met at the **Congress of Vienna**, hosted by the Austrian chancellor **Metternich**. Their aim was *restoration*: the Bourbon dynasty returned to France, a ring of states was created to block future French expansion, and the 39-state **German Confederation** set up by Napoleon was retained. Conservative regimes were autocratic — censorship laws controlled newspapers, books, songs and even the words of plays."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The Congress of Vienna wanted *restoration*. Which decision fits that aim?",
+      "options": [
+        "Hold elections for a parliament of all Europe",
+        "Put the Bourbon kings back on the throne of France",
+        "Let newspapers print whatever they like",
+        "Break up the German Confederation into free republics"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Elected parliaments were what liberals wanted. Vienna's rulers were conservatives.",
+        null,
+        "The conservative regimes did the opposite: censorship controlled newspapers, books, songs and plays.",
+        "The 39-state German Confederation was kept, not broken up."
+      ],
+      "explain": "*Restoration* means bringing back the old order from before Napoleon: the **Bourbon dynasty** returned to France, and censorship kept new ideas down."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Against this stood **liberal nationalism**. For the nineteenth-century middle classes, *liberalism* meant three things at once:\n- **Politically**: government by consent, an end to autocracy and clerical privilege, a constitution and a representative parliament (though the franchise was usually limited to property-owning men).\n- **Economically**: freedom of markets and the abolition of state-imposed restrictions on the movement of goods and capital.\n- **Nationally**: the nation as a community of citizens with equal rights, not the subjects of a dynasty."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Three sides of liberalism",
+      "instructions": "Tap each demand into the side of liberalism it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "pol",
+            "label": "Political"
+          },
+          {
+            "id": "eco",
+            "label": "Economic"
+          },
+          {
+            "id": "nat",
+            "label": "National"
+          }
+        ],
+        "items": [
+          {
+            "text": "A written constitution",
+            "group": "pol"
+          },
+          {
+            "text": "A representative parliament",
+            "group": "pol"
+          },
+          {
+            "text": "No more state taxes on goods crossing borders",
+            "group": "eco"
+          },
+          {
+            "text": "Free movement of capital",
+            "group": "eco"
+          },
+          {
+            "text": "The people are citizens with equal rights",
+            "group": "nat"
+          },
+          {
+            "text": "The nation is not the property of a royal family",
+            "group": "nat"
+          }
+        ]
+      },
+      "explain": "Liberals wanted government by consent (**political**), free markets (**economic**) and a nation of equal citizens rather than a dynasty's subjects (**national**). Note the limit: the vote was usually for property-owning men only."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The economic argument became concrete with the **Zollverein**, a customs union founded in **1834** at Prussian initiative. It abolished tariff barriers among most German states and reduced the number of currencies from over thirty to two. Economic unity trained people to imagine political unity."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A cloth trader takes cotton from Berlin to Munich in 1840 instead of 1820. Thanks to the Zollverein, what has changed for her?",
+      "options": [
+        "She now needs a passport for every state",
+        "She pays far fewer tariffs at state borders and deals with far fewer currencies",
+        "Germany is now one country with one king",
+        "She has to pay her taxes to Austria"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Zollverein made moving goods easier, not harder.",
+        null,
+        "Political unity came only in 1871. The Zollverein was economic: a customs union.",
+        "It was founded at Prussian initiative, and it removed tariffs among German states."
+      ],
+      "explain": "The **Zollverein** (1834) abolished tariff barriers among most German states and cut over thirty currencies to two. Trading as one economy helped people imagine being one nation."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Zoll + Verein",
+      "body": "In German, *Zoll* means a toll or customs duty and *Verein* means a union or club. So the **Zollverein** is literally a *customs union*: one big club with no tolls inside it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Revolt came in waves.\n- **1830**: the July Revolution in France replaced the Bourbon king with Louis Philippe and sparked an uprising in Brussels that led to Belgian independence. The **Greek war of independence** (from 1821) won European sympathy — the poet Lord Byron died there — and Greek independence was recognised by the **Treaty of Constantinople in 1832**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The revolts of 1830 were all crushed, so the map of Europe stayed exactly as the Congress of Vienna had drawn it.",
+      "answer": false,
+      "why": "The uprising in Brussels led to Belgian independence, and Greek independence was recognised by the Treaty of Constantinople in 1832.",
+      "explain": "1830 was the **first crack** in the Vienna settlement: two new nation-states, Belgium and Greece, appeared within a few years."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **1848**: food shortages and unemployment produced revolutions across Europe. In France the monarchy fell and a republic based on universal male suffrage was proclaimed. In Germany, **831 elected representatives** met on 18 May 1848 in the Church of St Paul in Frankfurt and drafted a constitution for a German nation headed by a monarch subject to a parliament. When they offered the crown to Friedrich Wilhelm IV of Prussia, he **rejected it** and joined the monarchs in opposing the assembly, which was eventually dissolved."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The Frankfurt Parliament wrote a constitution for a united Germany in 1848. Why did its plan fail?",
+      "options": [
+        "Its members could not agree to meet",
+        "The king of Prussia rejected the crown and joined the monarchs against the assembly",
+        "Napoleon's army invaded Frankfurt",
+        "The German people voted against it"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "831 elected representatives did meet, in the Church of St Paul in May 1848.",
+        null,
+        "Napoleon had been defeated in 1815, long before this.",
+        "There was no such vote. The problem was the monarch they offered the crown to."
+      ],
+      "explain": "The assembly offered the crown to **Friedrich Wilhelm IV of Prussia**. He rejected it and sided with the other monarchs, and the assembly was dissolved. Without a ruler's army behind it, the liberal plan had no power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "1848 'failed' politically but succeeded socially: after it, autocratic governments across central Europe abolished serfdom and bonded labour, and Habsburg rulers granted more autonomy to Hungarians. Liberalism had lost the battle and won the argument."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The revolutions of 1848 were defeated, so nothing changed for peasants in central Europe.",
+      "answer": false,
+      "why": "After 1848, autocratic governments abolished serfdom and bonded labour, and Hungarians got more autonomy.",
+      "explain": "**Liberalism lost the battle and won the argument**: the rulers survived, but they had to make changes the revolutionaries had demanded."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A very common board question is *\"Compare the processes of unification of Germany and Italy.\"* Use a four-row comparison rather than two separate stories.\n\n**1. The idea-giver**\n- Italy: **Giuseppe Mazzini**, who founded *Young Italy* in Marseilles (1831) and *Young Europe* in Berne, arguing that God intended nations, not dynastic states. After the failed revolts of 1831 and 1848, Metternich called him \"the most dangerous enemy of our social order\".\n- Germany: the liberal middle class and the Frankfurt Parliament of 1848."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Metternich ran the Austrian Empire, a state of many peoples under one royal family. Why did he call Mazzini *the most dangerous enemy of our social order*?",
+      "options": [
+        "Mazzini was a general with a large army",
+        "Mazzini argued that nations, not dynastic states, were how Europe should be divided",
+        "Mazzini wanted to make the Pope king of Italy",
+        "Mazzini was a banker who could ruin Austria"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Mazzini was the idea-giver, not a general. The soldier of Italian unification was Garibaldi.",
+        null,
+        "The lesson does not say this. Think about what Mazzini's idea meant for an empire of many peoples.",
+        "Mazzini's weapon was ideas: he founded Young Italy and Young Europe."
+      ],
+      "explain": "If **nations** are what God intended, then a **dynastic** empire ruling many peoples has no right to exist. That idea threatened Austria more than any army."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**2. The state that led**\n- Italy: the kingdom of **Sardinia-Piedmont** under King Victor Emmanuel II.\n- Germany: **Prussia** under King Wilhelm I.\n\n**3. The architect and the method**\n- Italy: chief minister **Cavour**, who spoke French better than Italian, engineered a diplomatic alliance with France and defeated Austria in 1859. **Garibaldi**, with his volunteer *Red Shirts*, took southern Italy and Sicily in 1860 with the support of local peasants and handed his conquests to the king."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l2/italy-unification-map.jpg",
+        "width": 500,
+        "height": 550,
+        "alt": "An old coloured map of Italy, 1815–1870, showing Sardinia-Piedmont in the north-west, the Papal States in the middle and the Kingdom of the Two Sicilies in the south. A red line marked Garibaldi runs by sea from Genoa to Sicily, then up through southern Italy to Naples. A green line marked Vittorio Emanuele runs south from the north.",
+        "caption": "The unification of Italy, 1815–1870. The red route is Garibaldi's march; the green is Victor Emmanuel II's army.",
+        "credit": {
+          "title": "File:Unification of Italy 1815-1870 V2.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unification_of_Italy_1815-1870_V2.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the map: Garibaldi's red route sails from Genoa to Sicily, then goes north to Naples. What did he do with the lands his Red Shirts took?",
+      "options": [
+        "He made himself king of southern Italy",
+        "He handed them to King Victor Emmanuel II",
+        "He gave them back to Austria",
+        "He made them a separate republic"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Garibaldi was a volunteer soldier, not a would-be king.",
+        null,
+        "Austria was the enemy that Sardinia-Piedmont had defeated in 1859.",
+        "Garibaldi had once been a republican, but in 1860 he handed his conquests to the king."
+      ],
+      "explain": "Garibaldi took **southern Italy and Sicily** in 1860 with local peasants' support, and **handed his conquests to the king**. That is why the two routes on the map meet in the south."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- Germany: **Otto von Bismarck**, with the Prussian army and bureaucracy, fought three swift wars — against **Denmark (1864)**, **Austria (1866)** and **France (1870–71)**.\n\n**4. The outcome**\n- Italy: Victor Emmanuel II proclaimed king of united Italy in **1861**; Rome added in **1870**.\n- Germany: Wilhelm I proclaimed German Emperor at Versailles on **18 January 1871**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l2/proclamation-at-versailles.jpg",
+        "width": 500,
+        "height": 370,
+        "alt": "A painting of a crowded hall with tall windows and mirrors. On a raised platform on the left, the new emperor and princes stand among regimental flags; below, Bismarck in a white uniform stands at the centre among a crowd of officers cheering with raised helmets and swords.",
+        "caption": "Wilhelm I is proclaimed German Emperor in the Hall of Mirrors at Versailles, 18 January 1871. Bismarck stands in white in the middle.",
+        "credit": {
+          "title": "File:A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
+          "author": "Anton von Werner",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: it is full of army officers, not ordinary citizens. What does that tell you about how Germany was united?",
+      "options": [
+        "By a vote of all German people",
+        "By a liberal parliament like the one at Frankfurt",
+        "From above, by the Prussian state's army and diplomacy",
+        "By a peasant uprising"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "No vote was held. The empire came out of three wars.",
+        "The Frankfurt Parliament had failed in 1848. This is 1871.",
+        null,
+        "Peasants helped Garibaldi in Italy; Germany was united by Prussia's army."
+      ],
+      "explain": "Bismarck used Prussia's army and bureaucracy to win three wars, and the empire was proclaimed among soldiers in a French palace. That is unification **from above**."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put Bismarck's road to the German Empire in order, earliest first.",
+      "items": [
+        "War against Denmark",
+        "War against Austria",
+        "War against France",
+        "Wilhelm I proclaimed German Emperor at Versailles"
+      ],
+      "explain": "Denmark (**1864**) → Austria (**1866**) → France (**1870–71**) → the proclamation on **18 January 1871**. Three short wars, two years apart, then the empire."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Italy or Germany?",
+      "instructions": "Tap each person, state or event into the unification it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "it",
+            "label": "Italy"
+          },
+          {
+            "id": "de",
+            "label": "Germany"
+          }
+        ],
+        "items": [
+          {
+            "text": "Mazzini and Young Italy",
+            "group": "it"
+          },
+          {
+            "text": "Cavour",
+            "group": "it"
+          },
+          {
+            "text": "Garibaldi's Red Shirts",
+            "group": "it"
+          },
+          {
+            "text": "Sardinia-Piedmont",
+            "group": "it"
+          },
+          {
+            "text": "Bismarck",
+            "group": "de"
+          },
+          {
+            "text": "Prussia",
+            "group": "de"
+          },
+          {
+            "text": "Wilhelm I",
+            "group": "de"
+          },
+          {
+            "text": "The Frankfurt Parliament",
+            "group": "de"
+          }
+        ]
+      },
+      "explain": "Italy: Mazzini's ideas, Sardinia-Piedmont, Cavour's diplomacy and Garibaldi's volunteers. Germany: the Frankfurt liberals, then Prussia, Bismarck and Wilhelm I. The same four rows (idea-giver, state, architect, outcome) work for both."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**The analytical sentence that earns marks:** *In both cases, popular nationalist sentiment was real but insufficient; unification was completed only when a strong monarchical state harnessed that sentiment to its own army and diplomacy.* That is why historians describe both as unification **from above**, and why the new German Empire emphasised Prussian efficiency and military strength across the continent."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "KSjDe9_jZk8",
+        "title": "Italian and German Unification: Crash Course European History #27",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "KSjDe9_jZk8",
+          "title": "Italian and German Unification: Crash Course European History #27",
+          "channel": "CrashCourse"
+        },
+        "duration": 862
+      },
+      "caption": "the roles of Mazzini, Cavour and Garibaldi in Italy, and how Bismarck's wars created a German Empire."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video tells two stories of unification. What do historians mean when they call both of them unification **from above**?",
+      "options": [
+        "The new countries were in the north of Europe",
+        "Popular feeling was real, but a strong monarchy finished the job with its army and diplomacy",
+        "The kings were chosen by the people in elections",
+        "Both were united by the Church"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*From above* is about who held power, not about the map.",
+        null,
+        "Neither king was elected. Victor Emmanuel II and Wilhelm I were already monarchs.",
+        "The Church plays no part in the lesson's explanation. Think about armies and diplomacy."
+      ],
+      "explain": "Nationalist feeling was **real but insufficient**. Unification came when Sardinia-Piedmont and Prussia harnessed it to their own **army and diplomacy**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Nations are abstractions. Nobody can see 'France'. So nineteenth-century artists personified nations as female allegories — and those images are a favourite source-based question in CBSE, IGCSE and MYP papers."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Marianne** (France) carries a set of learnable attributes:\n- the **red cap of liberty**, worn by freed slaves in ancient Rome;\n- the **tricolour** and the **cockade**;\n- the **broken chain** (freedom from bondage);\n- the **fasces** — a bundle of rods, meaning strength through unity.\nMarianne's statues were placed in public squares and her image stamped on coins and stamps to make the abstract republic visible to ordinary people."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A French stamp shows a woman wearing a **red cap** and holding a **bundle of rods**. Which two messages is it sending?",
+      "options": [
+        "Wealth and royal birth",
+        "Liberty and strength through unity",
+        "Peace and heroism",
+        "Faith and obedience"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Marianne stands for the republic, which rejected royal birth.",
+        null,
+        "Peace (olive branch) and heroism (oak leaves) belong to Germania, not these objects.",
+        "Neither object is religious. Think of freed slaves and of rods tied together."
+      ],
+      "explain": "The red cap of **liberty** was worn by freed slaves in ancient Rome. The **fasces**, rods tied together, mean strength through **unity**: one rod breaks, a bundle does not."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Germania** wears a **crown of oak leaves**, because the German oak stands for heroism. In Philipp Veit's 1848 painting she holds a sword inscribed with the words that the German sword protects the German Rhine, and the **broken chains** signify a people being freed. Compare that with the same artist's Germania made for the Frankfurt Parliament, where the **olive branch** around the sword signals a *peaceful* path to nationhood — a change of one object that changes the whole political message."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Read Germania",
+      "instructions": "This is Veit's Germania painted for the Frankfurt Parliament. Put each label on the object it describes.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "photo",
+          "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l2/germania-veit.jpg",
+          "width": 500,
+          "height": 759,
+          "alt": "A painting of Germania: a woman in a red, blue and gold robe stands in front of a black, red and gold flag. She wears a crown of green leaves, holds a sword with an olive branch wrapped around it in her right hand and the flagpole in her left. A broken iron chain lies at her feet.",
+          "caption": "Germania, painted for the Frankfurt Parliament in 1848.",
+          "credit": {
+            "title": "File:Image Germania (painting).jpg",
+            "author": "Attributed to Philipp Veit",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image_Germania_(painting).jpg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 49,
+            "y": 9,
+            "label": "Oak leaves: heroism"
+          },
+          {
+            "x": 8,
+            "y": 24,
+            "label": "Olive branch: a peaceful path"
+          },
+          {
+            "x": 17,
+            "y": 39,
+            "label": "Sword: protecting the nation"
+          },
+          {
+            "x": 13,
+            "y": 94,
+            "label": "Broken chain: a people freed"
+          }
+        ],
+        "distractors": [
+          "Red cap: liberty",
+          "Fasces: strength through unity"
+        ]
+      },
+      "explain": "Germania's **crown of oak leaves** means heroism, the **broken chain** a people being freed, and the **sword** protection. In this Frankfurt version the **olive branch** round the sword says the nation should come *peacefully*. The red cap and fasces belong to France's Marianne."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**How to answer a picture question in three steps:**\n1. Identify the figure and one attribute you can literally see.\n2. State the conventional meaning of that attribute.\n3. Connect it to the political moment, and where possible note who made the image and for whom.\n\nThat third step is what separates a 3-mark answer from a 5-mark one."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "You are asked about a poster of Marianne holding a broken chain. Put the steps of your answer in order.",
+      "items": [
+        "Say what you can see: Marianne holds a broken chain",
+        "Give its usual meaning: freedom from bondage",
+        "Connect it to the moment: who made the image, for whom, and why then"
+      ],
+      "explain": "**See → meaning → moment.** The third step, linking the symbol to its political moment and its maker, is what lifts a 3-mark answer to 5 marks."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "And the skill transfers: the same reading applies to *Bharat Mata* in Lesson 4, painted by Abanindranath Tagore as a calm, ascetic figure giving learning, food and clothing — a very different nationalism from the sword-bearing Germania."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Compare Abanindranath Tagore's Bharat Mata with Veit's sword-bearing Germania. What does the difference suggest?",
+      "options": [
+        "Both show a nation ready for war",
+        "Bharat Mata shows a calm, giving nation of learning, food and clothing, not one defined by weapons",
+        "Bharat Mata was painted for the Frankfurt Parliament",
+        "Only Germania is a female allegory of a nation"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Bharat Mata carries no sword: she is calm and ascetic.",
+        null,
+        "Bharat Mata was painted in India by Abanindranath Tagore, as Lesson 4 shows.",
+        "Both are women standing for a nation. The difference is what they hold."
+      ],
+      "explain": "The same reading skill shows two **different nationalisms**: a calm, ascetic mother giving **learning, food and clothing**, and a Germania with a sword."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Two cases complicate the tidy story of nations being 'discovered'. Examiners love them, because they force you to argue that nations were **made**, not found."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Britain** was formed not by a rising but by a long process in which the English state absorbed its neighbours. The **Act of Union of 1707** between England and Scotland created the 'United Kingdom of Great Britain'; Scotland's distinctive culture and political institutions were systematically suppressed, with the Highland clans' own language and dress restricted after the rebellion of 1745."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "Britain was formed when its people rose up in a revolution and demanded one nation.",
+      "answer": false,
+      "why": "Britain was formed by a long process in which the English state absorbed its neighbours, through the Act of Union of 1707 with Scotland.",
+      "explain": "Britain was made by **Acts of Union**, not by a rising, and Scottish culture and institutions were suppressed along the way."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Ireland, torn by a Catholic–Protestant division that Britain exploited, was incorporated after the failed 1798 revolt by the **Act of Union of 1801**. The symbols of the new nation — the flag, the anthem, the English language — were those of the dominant partner. Conclusion sentence: *Britain shows that nation-building can be an act of power as much as of consent.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why does Britain show that nation-building can be *an act of power*?",
+      "options": [
+        "Scotland and Ireland asked England to rule them",
+        "The dominant English partner's flag, anthem and language became the nation's, while Scottish culture was suppressed",
+        "Britain was united by a liberal revolution in 1848",
+        "Britain never had a national flag"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Scottish institutions were suppressed and Ireland was incorporated after a failed revolt: that is not asking.",
+        null,
+        "Britain was formed by Acts of Union in 1707 and 1801, not by a rising.",
+        "It did have one, and it was the dominant partner's symbols that the new nation used."
+      ],
+      "explain": "The **Acts of Union (1707, 1801)** absorbed Scotland and Ireland. The English state's symbols became Britain's, and Highland language and dress were restricted: a nation made by power as much as consent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "**The Balkans** show the opposite danger. As the Ottoman Empire weakened, the region's Slavic peoples each claimed to be an ancient nation entitled to independent territory — but their claimed homelands overlapped, and each looked to a different Great Power for support. Russia, Germany, England and Austria-Hungary competed there for trade, colonies and naval power."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "Nationalism, which in 1848 had been allied to liberty, hardened after 1871 into an aggressive, exclusive force. The result was that the Balkans became **the region of intense conflict that triggered the First World War in 1914**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Two Balkan peoples both claim the same valley as their ancient homeland, and each is backed by a different Great Power. What does the lesson say this mix led to?",
+      "options": [
+        "A peaceful customs union",
+        "Intense conflict that triggered the First World War in 1914",
+        "The return of the Ottoman Empire's strength",
+        "Unification from above under one king"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Overlapping claims plus rival Great Powers is a recipe for conflict, not cooperation.",
+        null,
+        "The Ottoman Empire was weakening; that is what opened the region to rival claims.",
+        "No single strong state united the Balkans. Each people wanted its own state."
+      ],
+      "explain": "Overlapping homelands, plus Russia, Germany, England and Austria-Hungary competing in the region, made the Balkans **the conflict that triggered the First World War in 1914**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Not always the good guy",
+      "body": "Don't write as if nationalism is always about freedom. Before 1848 it was allied to **liberty**; after 1871 it turned **aggressive and exclusive**. Say *which* nationalism and *when*, and your answer sounds like a historian's."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 5,
+      "body": "**Ten-second revision map of the century:** 1815 restoration → 1830 first cracks → 1848 liberal revolutions defeated but serfdom abolished → 1861 and 1871 unifications *from above* → after 1871 nationalism turns imperial and aggressive → 1914."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Rebuild the ten-second revision map of the century, earliest first.",
+      "items": [
+        "Restoration at Vienna",
+        "First cracks: Belgium and Greece",
+        "Liberal revolutions defeated, but serfdom abolished",
+        "Italy and Germany unified from above",
+        "The Balkans trigger the First World War"
+      ],
+      "explain": "**1815** restoration → **1830** first cracks → **1848** liberal revolutions → **1861 and 1871** unifications → **1914**. After 1871, nationalism turned aggressive."
+    }
+  ]
+}

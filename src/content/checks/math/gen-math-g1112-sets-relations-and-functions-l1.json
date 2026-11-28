@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **set** is a well-defined collection of distinct objects, called its **elements** or **members**. The words *well-defined* are crucial: for any object we must be able to decide, without ambiguity, whether it belongs. 'The collection of tall students' is *not* a set (tall is subjective); 'the collection of students above 170 cm' *is*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l1/georg-cantor.jpg",
+        "width": 500,
+        "height": 728,
+        "alt": "An old sepia photograph of a bearded man in a dark suit, waistcoat and bow tie, sitting and looking to one side.",
+        "caption": "Georg Cantor (1845-1918), the German mathematician who built the theory of sets that this lesson uses.",
+        "credit": {
+          "title": "File:George Cantor (Kunstbibliothek Berlin) - crop.jpg",
+          "author": "Ferdinand Anders-Paltzow / Otto Zeth",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Cantor_(Kunstbibliothek_Berlin)_-_crop.jpg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Set or not a set?",
+      "instructions": "A collection is a set only if anyone could decide, without arguing, whether an object belongs. Tap each collection into its group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "set",
+            "label": "Well-defined: a set"
+          },
+          {
+            "id": "not",
+            "label": "Not well-defined"
+          }
+        ],
+        "items": [
+          {
+            "text": "Students in your class taller than 170 cm",
+            "group": "set"
+          },
+          {
+            "text": "The tall students in your class",
+            "group": "not"
+          },
+          {
+            "text": "Prime numbers less than 20",
+            "group": "set"
+          },
+          {
+            "text": "The best batters in the Indian team",
+            "group": "not"
+          },
+          {
+            "text": "Indian states whose names begin with M",
+            "group": "set"
+          },
+          {
+            "text": "The most beautiful hill stations",
+            "group": "not"
+          },
+          {
+            "text": "Months of the year with 31 days",
+            "group": "set"
+          },
+          {
+            "text": "Difficult chapters in your maths book",
+            "group": "not"
+          }
+        ]
+      },
+      "explain": "A set needs a test with a clear yes or no. 'Taller than 170 cm', 'prime', 'begins with M' and 'has 31 days' can be checked by anyone. 'Tall', 'best', 'beautiful' and 'difficult' are opinions, so those collections are not sets."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "We write `a ∈ A` for 'a belongs to A' and `b ∉ A` for 'b does not belong'. There are two standard ways to describe a set:\n- **Roster (tabular) form**: list the elements in braces, e.g. A = {2, 3, 5, 7}. Order and repetition do not matter, so {1, 2, 2, 3} = {1, 2, 3}.\n- **Set-builder form**: state the defining property, e.g. A = {x : x is a prime number less than 10}. Read the colon as *such that*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Write A = {x : x is a natural number and x² < 20} in roster form.",
+      "options": [
+        "{1, 2, 3, 4, 5}",
+        "{0, 1, 2, 3, 4}",
+        "{1, 2, 3, 4}",
+        "{1, 4, 9, 16}"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Check 5: 5² = 25, which is not less than 20, so 5 does not belong.",
+        "0 is not a natural number (N starts at 1). Check the other numbers again.",
+        null,
+        "Those are the squares, x². The set lists the values of x that pass the test, not their squares."
+      ],
+      "explain": "Test each natural number: 1² = 1, 2² = 4, 3² = 9 and 4² = 16 are all under 20, but 5² = 25 is not. So A = **{1, 2, 3, 4}**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Say the colon out loud",
+      "body": "Read {x : x > 3} aloud as *the set of all x such that x is greater than 3*. Saying 'such that' turns set-builder form into a sentence you can test numbers against. And in roster form, repeats are dropped: {4, 4, 7} is just {4, 7}."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Number systems you will reuse constantly: **N** (naturals), **W** (whole numbers), **Z** (integers), **Q** (rationals), **R** (reals)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "−3 ∈ W, where W is the set of whole numbers.",
+      "answer": false,
+      "why": "The whole numbers are 0, 1, 2, 3, … with no negatives, so −3 ∉ W. It does belong to Z, the integers.",
+      "explain": "N = {1, 2, 3, …}, W adds 0, and Z adds the negative whole numbers too. So −3 ∈ Z but −3 ∉ W."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Types of sets: the **empty set** ∅ = { } has no elements; a **finite set** has a countable number of elements and an **infinite set** does not. Two sets are **equal** if they contain exactly the same elements, and merely **equivalent** if they have the same number of elements (same cardinality). Every board uses this notation; CBSE/ISC and Cambridge additionally stress interval notation for subsets of R."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A = {2, 4, 6} and B = {red, green, blue}. Which statement is true?",
+      "options": [
+        "A and B are equal",
+        "A and B are equivalent but not equal",
+        "A and B are neither equal nor equivalent",
+        "B is an infinite set"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Equal sets have exactly the same elements. 4 is in A but not in B.",
+        null,
+        "They are equivalent: both have 3 elements, the same cardinality.",
+        "B has only 3 elements, so it is finite."
+      ],
+      "explain": "Both sets have 3 elements, so they are **equivalent**. They do not share the same elements, so they are not equal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A is a **subset** of B, written `A ⊆ B`, if every element of A is also in B. If A ⊆ B but A ≠ B, then A is a **proper subset**, `A ⊂ B`. Two facts to memorise: the empty set is a subset of *every* set, and every set is a subset of itself."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "∅ ⊆ {5, 7}",
+      "answer": true,
+      "why": "The empty set is a subset of every set: it has no elements, so none of them can fail to be in {5, 7}.",
+      "explain": "This is one of the two facts to memorise: ∅ is a subset of every set, and every set is a subset of itself."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The **universal set** U is the fixed background set containing every object under discussion; all other sets are subsets of it.\n\nThe **power set** P(A) is the set of *all* subsets of A. If A has n elements then:\n- number of subsets = 2ⁿ\n- number of proper subsets = 2ⁿ − 1\n- number of non-empty subsets = 2ⁿ − 1"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A school club offers 6 activities. How many different subsets of activities could a student pick (picking none counts too)? ___",
+      "accepted": [
+        "64"
+      ],
+      "explain": "A set of 6 elements has 2⁶ = **64** subsets, including ∅ (pick none) and the whole set (pick all)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Worked example.* Let A = {a, b, c}, so n(A) = 3 and P(A) has 2³ = 8 members:"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "A = {a, b, c} has 2³ = 8 subsets. What's the next step to list them all?",
+      "options": [
+        "List only {a}, {b} and {c}",
+        "Go by size: ∅, then the 1-element subsets, then the 2-element ones, then A itself",
+        "List every ordering, such as {a, b} and {b, a}"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Those are only the 1-element subsets. ∅, the pairs and A itself are subsets too.",
+        null,
+        "Order does not matter in a set, so {a, b} and {b, a} are the same subset. Count it once."
+      ],
+      "reveal": "∅, {a}, {b}, {c}, {a,b}, {a,c}, {b,c}, {a,b,c}.",
+      "explain": "Working by size (0, 1, 2, then 3 elements) means nothing is missed: 1 + 3 + 3 + 1 = 8 subsets."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Which of the 8 subsets of A = {a, b, c} is not a proper subset of A?",
+      "options": [
+        "∅",
+        "{a, b}",
+        "{a, b, c}"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "∅ ⊆ A and ∅ ≠ A, so ∅ is a proper subset.",
+        "{a, b} ⊆ A and it is not equal to A, so it is proper.",
+        null
+      ],
+      "reveal": "Exactly one of these (the set {a,b,c} itself) is *not* a proper subset of A.",
+      "explain": "A proper subset must be different from A. Only A itself fails, so a set with n elements has 2ⁿ − 1 proper subsets: here 8 − 1 = 7."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Two different minus-ones",
+      "body": "Both counts are 2ⁿ − 1, but they remove different subsets. *Proper* subsets leave out A itself. *Non-empty* subsets leave out ∅. Ask which one the question throws away before you subtract."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "B = {1, 2, 3, 4, 5, 6, 7}. How many proper subsets does B have?",
+      "options": [
+        "128",
+        "127",
+        "126",
+        "49"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "128 = 2⁷ is the number of all subsets. A proper subset cannot be B itself.",
+        null,
+        "126 removes both ∅ and B. Only B is left out: ∅ is still a proper subset.",
+        "49 = 7². The count of subsets is a power of 2, not a square."
+      ],
+      "explain": "B has 7 elements, so it has 2⁷ = 128 subsets. Every one except B itself is proper: 128 − 1 = **127**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Given sets inside a universal set U:\n- **Union** A ∪ B = {x : x ∈ A or x ∈ B} — everything in either set.\n- **Intersection** A ∩ B = {x : x ∈ A and x ∈ B} — the overlap. If A ∩ B = ∅ the sets are **disjoint**.\n- **Difference** A − B = {x : x ∈ A and x ∉ B} — in A but not B.\n- **Complement** A' = U − A — everything outside A."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A = {1, 2, 3, 4} and B = {3, 4, 5}. What is A − B?",
+      "options": [
+        "{5}",
+        "{3, 4}",
+        "{1, 2}",
+        "{1, 2, 5}"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "{5} is B − A: in B but not in A. The order matters for a difference.",
+        "{3, 4} is A ∩ B, the overlap. A − B removes the overlap.",
+        null,
+        "{1, 2, 5} is everything in exactly one of the sets. A − B keeps only the part of A."
+      ],
+      "explain": "Keep the elements of A that are not in B: 3 and 4 are in B, so A − B = **{1, 2}**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Venn diagrams** draw U as a rectangle and sets as overlapping circles, turning set algebra into geometry."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-sets-relations-and-functions-l1/venn-intersection.png",
+        "width": 960,
+        "height": 700,
+        "alt": "A Venn diagram: a rectangle containing two overlapping circles. Only the lens-shaped region where the circles overlap is shaded red.",
+        "caption": "A Venn diagram of two sets, A on the left and B on the right, inside the universal set U (the rectangle).",
+        "credit": {
+          "title": "File:Venn0001.svg",
+          "author": "Watchduck",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venn0001.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: only the overlap of the two circles is shaded. Which set is shaded?",
+      "options": [
+        "A ∪ B",
+        "A ∩ B",
+        "A − B",
+        "(A ∪ B)'"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A ∪ B would shade both circles completely, not just the overlap.",
+        null,
+        "A − B is the part of A outside B: the left crescent, not the overlap.",
+        "(A ∪ B)' is everything outside both circles, in the rectangle."
+      ],
+      "explain": "The overlap holds the elements that are in A **and** in B, which is the intersection **A ∩ B**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "jAfNg3ylZAI",
+        "title": "Intersection and union of sets | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 464,
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "jAfNg3ylZAI",
+          "title": "Intersection and union of sets | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how the union collects everything in either set, how the intersection keeps only what is in both, and how each looks on a Venn diagram."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video builds unions and intersections from two lists. If A = {3, 5, 7} and B = {5, 7, 9}, what is A ∪ B?",
+      "options": [
+        "{5, 7}",
+        "{3, 5, 7, 9}",
+        "{3, 5, 5, 7, 7, 9}",
+        "{3, 9}"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "{5, 7} is the intersection, the elements in both sets.",
+        null,
+        "A set never lists an element twice: 5 and 7 appear once.",
+        "{3, 9} is the elements in exactly one set. The union keeps the shared ones too."
+      ],
+      "explain": "The union takes everything in either set, each element once: A ∪ B = **{3, 5, 7, 9}**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Two identities you must know cold — **De Morgan's laws**:\n- (A ∪ B)' = A' ∩ B'\n- (A ∩ B)' = A' ∪ B'"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Break the bar, flip the sign",
+      "body": "When the dash (complement) spreads over a bracket, it lands on each set and flips the symbol in the middle: ∪ becomes ∩, and ∩ becomes ∪. So (A ∩ B)' turns into A' ∪ B'. Just as 'not (tea and coffee)' means 'no tea, or no coffee'."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "(A ∩ B)' = A' ∩ B'",
+      "answer": false,
+      "why": "De Morgan's law flips the symbol: (A ∩ B)' = A' ∪ B'. The right-hand side A' ∩ B' is (A ∪ B)', a smaller set.",
+      "explain": "Taking the complement of an intersection gives the union of the complements. Each law swaps ∪ and ∩."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "And the **inclusion-exclusion** counting rule:\n- n(A ∪ B) = n(A) + n(B) − n(A ∩ B)\n\nWe subtract n(A ∩ B) because the overlap was counted once in each set — that is, counted twice."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Don't count the overlap twice",
+      "instructions": "In a class, 22 students play cricket and 15 play football. Drag to change how many play both, and watch the 'at least one' total.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Play both",
+          "min": 0,
+          "max": 15,
+          "start": 0
+        },
+        "bars": [
+          {
+            "label": "Cricket",
+            "per": 0,
+            "plus": 22
+          },
+          {
+            "label": "Football",
+            "per": 0,
+            "plus": 15
+          },
+          {
+            "label": "At least one",
+            "per": -1,
+            "plus": 37
+          }
+        ],
+        "readout": "If {x} play both: 22 + 15 − {x} = **{2}** students play at least one game."
+      },
+      "challenge": {
+        "scenario": "In a class of 30 students, every student plays at least one of the two games: 22 play cricket and 15 play football. The sports teacher wants to know how many play both.",
+        "target": {
+          "x": 7
+        },
+        "ask": {
+          "prompt": "Use the slider so that exactly 30 play at least one game. How many play both?",
+          "answer": 7,
+          "unit": "students",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Play both slider and watch the At least one bar. Stop when it shows 30, the whole class.",
+          "22 + 15 counts 37 students, but the class has only 30. The extra ones were counted twice."
+        ],
+        "explain": "n(C ∪ F) = n(C) + n(F) − n(C ∩ F), so 30 = 22 + 15 − n(C ∩ F) and n(C ∩ F) = 37 − 30 = **7** students.",
+        "hi": {
+          "scenario": "30 विद्यार्थियों की एक कक्षा में हर कोई दोनों में से कम से कम एक खेल खेलता है: 22 क्रिकेट खेलते हैं और 15 फ़ुटबॉल। खेल शिक्षक जानना चाहते हैं कि कितने दोनों खेलते हैं।",
+          "prompt": "स्लाइडर ऐसे रखिए कि ठीक 30 कम से कम एक खेल खेलें। कितने दोनों खेलते हैं?",
+          "unit": "विद्यार्थी",
+          "hints": [
+            "Play both स्लाइडर को खिसकाइए और At least one वाली पट्टी देखिए। जब वह 30, यानी पूरी कक्षा, दिखाए, तब रुकिए।",
+            "22 + 15 से 37 विद्यार्थी गिने जाते हैं, पर कक्षा में सिर्फ़ 30 हैं। जो ज़्यादा हैं, वे दो बार गिने गए।"
+          ],
+          "explain": "n(C ∪ F) = n(C) + n(F) − n(C ∩ F), तो 30 = 22 + 15 − n(C ∩ F) और n(C ∩ F) = 37 − 30 = **7** विद्यार्थी।"
+        }
+      },
+      "question": {
+        "prompt": "Another class has 30 cricket players, 18 football players and 8 who play both. How many play at least one of the two games?",
+        "options": [
+          "48",
+          "40",
+          "56",
+          "32"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "48 = 30 + 18 counts the 8 students who play both twice. Subtract the overlap once.",
+          null,
+          "56 adds the overlap instead of taking it away.",
+          "32 subtracts the overlap twice. It was counted twice, so take it away just once."
+        ],
+        "explain": "n(C ∪ F) = n(C) + n(F) − n(C ∩ F) = 30 + 18 − 8 = **40**."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every time a streaming service evaluates 'films that are *Action* **and** *released after 2020* but **not** already watched', it is computing A ∩ B − C. A hospital searching for patients who are 'diabetic **or** hypertensive' runs a union. De Morgan's laws are exactly how a database engine rewrites `NOT (x OR y)` into `NOT x AND NOT y`. Survey analysis — 'how many students play cricket or football?' — is inclusion-exclusion in disguise. Sets are the grammar of data."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A kirana shop lists customers who bought rice or dal last week. That list is the intersection of the two sets of buyers.",
+      "answer": false,
+      "why": "'Or' means either one (or both), which is the union. The intersection would be customers who bought rice and dal.",
+      "explain": "Listen for the connecting word: 'or' signals a union, 'and' signals an intersection, 'but not' signals a difference."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: of 50 students in a class in Jaipur, 32 like mangoes and 26 like guavas, and every student likes at least one. How many like both?",
+      "options": [
+        "8",
+        "58",
+        "18",
+        "6"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "58 = 32 + 26, which is more than the 50 students. That extra is exactly the overlap counted twice.",
+        "18 is 50 − 32, the students who do not like mangoes. Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        "6 = 32 − 26 compares the two groups. Put the numbers into inclusion-exclusion instead."
+      ],
+      "explain": "n(M ∪ G) = 50, so 50 = 32 + 26 − n(M ∩ G), giving n(M ∩ G) = 58 − 50 = **8**."
+    }
+  ]
+}

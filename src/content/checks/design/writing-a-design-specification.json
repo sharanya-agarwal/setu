@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **design specification** turns everything you learned from research into a precise checklist that any solution must pass. Each point should be **measurable** — written so that a stranger could test your finished product and say *yes it meets this* or *no it doesn't* without asking your opinion."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Nikhil is writing a specification for a school water bottle. Which point could a stranger test and answer *yes* or *no*, without asking his opinion?",
+      "options": [
+        "The bottle should look cool",
+        "The bottle should be big enough",
+        "The bottle must be nice to drink from",
+        "The bottle must hold at least 750 ml"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "*Cool* according to whom? A stranger would have to ask Nikhil what he meant.",
+        "Big enough for what? Without a number, two testers could give two different answers.",
+        "*Nice* is an opinion. There is no way to measure it and get a clear yes or no.",
+        null
+      ],
+      "explain": "**At least 750 ml** can be tested with a measuring jug: fill it and check. The other points depend on opinion, so they are hopes, not tests."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Compare *'the bag should be light'* with *'the bag must weigh under 800 g when empty'*. The first is a hope; the second is a test. Numbers, dimensions, times and clear yes/no conditions are what turn hopes into tests."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "'The pencil case must be strong' is a measurable specification point.",
+      "answer": false,
+      "why": "*Strong* has no number or clear condition, so two testers could disagree. Something like *must not split when a full pencil case is dropped from 1 m* would be measurable.",
+      "explain": "Numbers, dimensions, times and clear yes/no conditions turn a hope into a test."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The best specifications also say *why*: **'must weigh under 800 g, because 75% of surveyed students said their current bag is too heavy'**. Linking each point to research evidence is exactly what Criterion A rewards — it proves your requirements come from real users, not thin air."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which specification point for a classroom water bottle is the **strongest**?",
+      "options": [
+        "Must hold at least 1 litre",
+        "Should be bigger, because small bottles are bad",
+        "Must hold at least 1 litre, because 18 of the 25 students interviewed said they refill their bottle twice a day",
+        "Must be the biggest bottle in the school"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Measurable, which is good, but it doesn't say *why*. Where did 1 litre come from?",
+        "It gives a reason but no test: *bigger* than what?",
+        null,
+        "Impossible to pin down. The biggest bottle changes every time someone buys a new one."
+      ],
+      "explain": "The strongest point is **measurable** (at least 1 litre) **and justified by research** (18 of 25 students refill twice a day). That proves the requirement comes from real users, not thin air."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Number + because",
+      "body": "Build every point from two parts: **Must [a number or clear condition] because [what your research found]**. No number? A stranger can't test it. No *because*? Nobody knows where it came from."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "XyFUqFQfl30",
+        "duration": 238,
+        "title": "Defining Success: Crash Course Kids #18.2",
+        "channel": "Crash Course Kids",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "XyFUqFQfl30",
+          "title": "Defining Success: Crash Course Kids #18.2",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "how engineers decide what result would count as success, so they know when a problem is really solved."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video asks: *how do you know when you've actually solved a problem?* In a design project, what answers that question?",
+      "options": [
+        "Asking your friends if they like the product",
+        "A measurable specification, written before you design, that the finished product must pass",
+        "Finishing the product before the deadline"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Friends' opinions change from person to person. Success needs a test anyone could run.",
+        null,
+        "Finishing on time is good, but a finished product can still fail to solve the problem."
+      ],
+      "explain": "Deciding **in advance** what success looks like, as measurable specification points, means the finished product can be tested point by point: *yes it meets this* or *no it doesn't*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Not all requirements are equal. A **constraint** is a fixed limit the design *must* work within — the budget, the deadline, safety rules, the size of the space it must fit, the materials your workshop actually has. Break a constraint and the project fails, no matter how clever the idea."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A **wish** is a nice-to-have — *it would be great if it also glowed in the dark*. Wishes make a design more attractive, but a solution can succeed without them."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Must or should?",
+      "instructions": "Class 7 is designing a stand to hold the class's Diwali diyas. Sort each requirement: is it a fixed limit, or a nice-to-have?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "c",
+            "label": "Constraint (must)"
+          },
+          {
+            "id": "w",
+            "label": "Wish (should)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Materials cost no more than ₹300 (the class budget)",
+            "group": "c"
+          },
+          {
+            "text": "Finished by the school Diwali fair on 6 November",
+            "group": "c"
+          },
+          {
+            "text": "Fits on the 40 cm shelf by the door",
+            "group": "c"
+          },
+          {
+            "text": "Made from wood or card, the materials the workshop has",
+            "group": "c"
+          },
+          {
+            "text": "Painted in the school colours",
+            "group": "w"
+          },
+          {
+            "text": "Has the class name cut into it",
+            "group": "w"
+          },
+          {
+            "text": "Folds flat for storage after the fair",
+            "group": "w"
+          }
+        ]
+      },
+      "explain": "Budget, deadline, the space it must fit and the materials available are **constraints**: break one and the project fails. Colours, a name and folding flat would make it nicer, but the stand still works without them, so they are **wishes**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Sorting requirements into constraints and wishes protects you later. When time runs short — and it always does — you know exactly what cannot be dropped and what can. Designers often label the two lists 'must' and 'should' for this reason."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Two days before the Diwali fair, the class is running out of time. Which requirement should they drop first?",
+      "options": [
+        "Fits on the 40 cm shelf by the door",
+        "Painted in the school colours",
+        "Materials cost no more than ₹300",
+        "Finished by the fair"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That's a constraint: if it doesn't fit the shelf, it can't be used at all.",
+        null,
+        "The budget is fixed. Going over it isn't allowed, however short time is.",
+        "The deadline is the constraint causing the rush. Dropping it means missing the fair."
+      ],
+      "explain": "The **wish** (school colours) can go; every **constraint** must stay. Having the two lists sorted in advance makes this decision quick."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "The cover-up test",
+      "body": "Cover one requirement with your finger and ask: *if the product doesn't do this, has the project failed?* Yes means it's a **must** (constraint). No means it's a **should** (wish)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Here is a slice of a strong specification for a school bag, with the evidence that justifies each point:\n\n**Must** weigh under 800 g empty *(survey: 75% said current bags are too heavy)*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The first point says the bag must weigh **under 800 g**. Testing the prototype, Sana's kitchen scale reads **920 g**. What should she record?",
+      "options": [
+        "Pass: 920 g is close enough to 800 g",
+        "Fail: 120 g over the limit",
+        "Pass: heavier bags are stronger",
+        "Fail: 80 g over the limit"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A measurable point has a clear line. *Close enough* is an opinion, and the whole point of a number is to avoid opinions.",
+        null,
+        "Strength is a different point. This one is about weight, and 920 g is over the limit.",
+        "Check the subtraction: 920 - 800 = 120."
+      ],
+      "explain": "920 g is more than 800 g, so the point is **not met**: 920 - 800 = **120 g** over. Recording how far off it is tells Sana how much weight the next version must lose."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Must** fit an A4 folder and a 15-inch laptop *(measured the largest items students carry)*. **Must** cost under ₹1,500 in materials *(project budget — a constraint)*. **Must** survive a 1.5 m drop onto concrete without the seams splitting *(interviews: bags are thrown onto playgrounds daily)*. **Should** include a separate pocket for a water bottle *(requested by 40% — a wish, not a constraint)*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Meera adds a point to the bag specification: *Should come in a choice of 3 colours (requested by 30% of surveyed students)*. Why does she write **should**, not **must**?",
+      "options": [
+        "Because colour is a wish: the bag still works without it",
+        "Because 30% is too small to count as research",
+        "Because colours can't be measured"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "30% is real evidence, and that's why the point is there at all. The question is whether the bag fails without it.",
+        "Colours can be checked easily: does it come in 3 or not? The real reason is how important the point is."
+      ],
+      "explain": "Like the water-bottle pocket, colour choice is something some users asked for, but the bag still succeeds without it. That makes it a **wish**, marked *should*, while weight, size, budget and strength are *musts*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Notice the pattern: every point is measurable, every point has a reason, and the constraints are clearly separated from the wishes."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Where did it come from?",
+      "instructions": "Each point from the school-bag specification has a reason. Sort each point by the kind of evidence behind it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "r",
+            "label": "Research with users (survey or interview)"
+          },
+          {
+            "id": "m",
+            "label": "Measuring things"
+          },
+          {
+            "id": "l",
+            "label": "A project limit"
+          }
+        ],
+        "items": [
+          {
+            "text": "Must weigh under 800 g empty",
+            "group": "r"
+          },
+          {
+            "text": "Must survive a 1.5 m drop onto concrete",
+            "group": "r"
+          },
+          {
+            "text": "Should have a water-bottle pocket",
+            "group": "r"
+          },
+          {
+            "text": "Must fit an A4 folder and a 15-inch laptop",
+            "group": "m"
+          },
+          {
+            "text": "Must cost under ₹1,500 in materials",
+            "group": "l"
+          }
+        ]
+      },
+      "explain": "Weight came from the **survey** (75% said bags are too heavy), the drop test from **interviews** (bags are thrown onto playgrounds), and the pocket from a **survey** request. The size came from **measuring** the largest items, and the cost limit is the project **budget**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Before you finalise any specification point, run this quick check: *could a stranger, who has never met you, test the finished product against this point and get a clear yes or no?* If they would have to ask what you meant, the point is too vague — sharpen it with a number, a dimension or a condition."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which specification point for a geometry box **fails** the stranger test?",
+      "options": [
+        "Must close with one click and stay shut when shaken for 10 seconds",
+        "Must hold a 15 cm ruler lying flat",
+        "Must look modern",
+        "Must weigh under 150 g when empty"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A stranger can shake it for 10 seconds and see if it opens. That passes.",
+        "Put a 15 cm ruler in and look: a clear yes or no. That passes.",
+        null,
+        "A kitchen scale gives a clear answer. That passes."
+      ],
+      "explain": "*Modern* means different things to different people, so a stranger would have to ask what you meant. Sharpen it with a condition, or drop it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "'Easy to use' fails the test. 'A first-time user can open and close it one-handed in under 10 seconds' passes. The stranger test takes thirty seconds now and saves your entire evaluation later, because in Criterion D this same specification becomes your marking scheme."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "The spec comes back at the end",
+      "instructions": "Tap stage D of the design cycle and read what happens there.",
+      "widget": {
+        "type": "design-cycle",
+        "stage": 0
+      },
+      "challenge": {
+        "scenario": "Your class is designing a geometry box. Before anyone sketches, the class writes a list of measurable points, such as 'holds a 15 cm ruler' and 'opens one-handed in under 10 seconds'.",
+        "target": {
+          "stage": 1
+        },
+        "ask": {
+          "prompt": "Tap round the wheel and read each stage. In which stage is this specification written?",
+          "options": [
+            "A: Inquiring & analysing",
+            "B: Developing ideas",
+            "C: Creating the solution",
+            "D: Evaluating"
+          ],
+          "answer": 1,
+          "perOptionFeedback": [
+            "Stage A is research into the problem. The specification is built from that research in the next stage.",
+            null,
+            "By stage C you are making the product, so the specification must already exist.",
+            "Stage D tests the product against the specification, so it has to be written long before that."
+          ],
+          "keepOrder": true
+        },
+        "hints": [
+          "A specification is written before any sketches. Tap each stage and look for where a specification is mentioned.",
+          "Stage A is research and stage C is making. The specification sits between them."
+        ],
+        "explain": "The measurable specification is written in **B: Developing ideas**, using the research from A. It guides the sketches, and in D it becomes the marking scheme.",
+        "hi": {
+          "scenario": "आपकी कक्षा एक ज्यामिति बॉक्स डिज़ाइन कर रही है। कोई स्केच बनाने से पहले कक्षा मापने लायक बिंदुओं की सूची लिखती है, जैसे '15 cm का रूलर आ जाए' और 'एक हाथ से 10 सेकंड से कम में खुल जाए'।",
+          "prompt": "पहिये पर हर चरण को छूकर पढ़िए। यह विनिर्देश (specification) किस चरण में लिखा जाता है?",
+          "options": [
+            "A: Inquiring & analysing (जाँच और विश्लेषण)",
+            "B: Developing ideas (विचार विकसित करना)",
+            "C: Creating the solution (समाधान बनाना)",
+            "D: Evaluating (मूल्यांकन)"
+          ],
+          "hints": [
+            "विनिर्देश किसी भी स्केच से पहले लिखा जाता है। हर चरण छूइए और देखिए कहाँ specification की बात है।",
+            "चरण A खोज है और चरण C बनाना। विनिर्देश इन दोनों के बीच आता है।"
+          ],
+          "explain": "मापने लायक विनिर्देश **B: Developing ideas (विचार विकसित करना)** में लिखा जाता है, A की खोज के आधार पर। यही स्केच को दिशा देता है, और D में यही अंक देने की कसौटी बनता है।"
+        }
+      },
+      "question": {
+        "prompt": "In the final stage, **D: Evaluating**, what does the designer test the finished product against?",
+        "options": [
+          "What their friends think of it",
+          "Each point of the specification, one by one",
+          "A brand-new list written after the product is made"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "Friends' opinions vary. The test needs to be one a stranger could run.",
+          null,
+          "A list written afterwards could be bent to fit the product. The test must be fixed in advance."
+        ],
+        "explain": "In evaluating, the specification becomes the **marking scheme**: each measurable point is checked and recorded as met or not met. That's why it pays to make every point testable from the start."
+      }
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Swap the fuzzy word",
+      "body": "*Light* becomes **under ___ g**. *Quick* becomes **in under ___ seconds**. *Big enough* becomes **fits a ___**. *Strong* becomes **survives a ___ m drop**. Find the fuzzy word, then swap it for a number or a condition."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Every manufactured object you touch was built to a specification, and the stakes can be enormous. Aircraft parts have specifications covering exact weights, temperatures and forces, tested thousands of times before a single passenger boards. When a games console overheats or a phone battery swells, the post-mortem almost always traces back to a specification that was vague, wrong, or quietly ignored under deadline pressure."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/writing-a-design-specification/mars-climate-orbiter.jpg",
+        "width": 500,
+        "height": 455,
+        "alt": "An artist's picture of the Mars Climate Orbiter spacecraft above the orange surface of Mars: a box wrapped in gold-coloured foil with a dish antenna and a long panel of solar cells.",
+        "caption": "NASA's Mars Climate Orbiter, as an artist imagined it arriving at Mars in 1999.",
+        "credit": {
+          "title": "File:Mars Climate Orbiter 2.jpg",
+          "author": "NASA/JPL/Corby Waste",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "In 1999, NASA lost the $125 million Mars Climate Orbiter because one engineering team worked in imperial units and another in metric — the specification never pinned the units down. It remains the most expensive reminder in history that 'everyone knows what we mean' is not a specification."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/writing-a-design-specification/mishap-diagram.png",
+        "width": 960,
+        "height": 665,
+        "alt": "A diagram of Mars with two curved paths coming towards it. The upper path, labelled planned trajectory, passes 226 km above Mars. The lower path, labelled actual trajectory, passes only 57 km above it.",
+        "caption": "The orbiter was meant to pass 226 km above Mars. Because of the units mix-up, it came within 57 km and was lost.",
+        "credit": {
+          "title": "File:Mars Climate Orbiter - mishap diagram.png",
+          "author": "Xession",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_-_mishap_diagram.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the diagram: the orbiter came within 57 km of Mars instead of the planned 226 km, because one team used imperial units and another used metric. Which specification point would have prevented this?",
+      "options": [
+        "The software should be good quality",
+        "All teams must give every measurement in metric units",
+        "Everyone should be careful with numbers"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*Good quality* fails the stranger test: nobody could check it with a clear yes or no.",
+        null,
+        "*Be careful* is a hope, not a test. The problem was that nobody had pinned the units down."
+      ],
+      "explain": "The specification never pinned the **units** down. A clear, testable point (*every measurement in metric*) gives each team the same rule, and anyone can check whether it was followed."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "If everyone on a team already knows what they mean, they don't need to write it into the specification.",
+      "answer": false,
+      "why": "The Mars Climate Orbiter was lost because two teams each thought they knew the units. Writing it down is the only way to be sure everyone means the same thing.",
+      "explain": "*Everyone knows what we mean* is not a specification. If a point matters, write it down with a number or a clear condition."
+    }
+  ]
+}

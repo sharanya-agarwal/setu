@@ -1,0 +1,530 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Water of crystallisation** is the fixed number of water molecules chemically bonded into one formula unit of a salt. It is written after a dot in the formula, and the compound is called a **hydrated salt**. Remove the water and you have the **anhydrous** salt."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The ones you must know by name and formula:\n- `CuSO₄·5H₂O` — copper(II) sulfate pentahydrate, **blue vitriol**, blue crystals\n- `FeSO₄·7H₂O` — iron(II) sulfate heptahydrate, **green vitriol**, pale green crystals\n- `Na₂CO₃·10H₂O` — sodium carbonate decahydrate, **washing soda**, white crystals\n- `CaSO₄·2H₂O` — calcium sulfate dihydrate, **gypsum**\n- `(CaSO₄)₂·H₂O` or `CaSO₄·½H₂O` — calcium sulfate hemihydrate, **plaster of Paris**"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l5/copper-sulfate-crystals.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A small glass bottle with a black lid, holding large deep-blue crystals sitting on a layer of finer light-blue crystals.",
+        "caption": "Blue crystals of copper(II) sulfate pentahydrate, also called blue vitriol.",
+        "credit": {
+          "title": "File:Copper sulfate pentahydrate crystals.jpg",
+          "author": "W. Oelen",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copper_sulfate_pentahydrate_crystals.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: these blue crystals are blue vitriol. What is their formula?",
+      "options": [
+        "CuSO₄",
+        "CuSO₄·5H₂O",
+        "FeSO₄·7H₂O",
+        "Na₂CO₃·10H₂O"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "CuSO₄ with no water is the **anhydrous** salt, and it is a white powder, not blue crystals.",
+        null,
+        "FeSO₄·7H₂O is green vitriol, with pale green crystals.",
+        "Na₂CO₃·10H₂O is washing soda, which is white."
+      ],
+      "explain": "Blue vitriol is copper(II) sulfate **pentahydrate**, CuSO₄·5H₂O: five water molecules locked into each formula unit."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The water is not merely damp surface moisture: it is part of the crystal structure and gives the crystal its shape and colour. That is why heating produces such dramatic changes."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Guess first: you heat blue copper sulfate crystals in a dry test tube. What will you see?",
+      "options": [
+        "Nothing changes: the crystals are already dry",
+        "The crystals melt into a blue liquid",
+        "The crystals crumble to a white powder and water droplets appear higher up the tube"
+      ],
+      "answer": 2,
+      "reveal": "The water of crystallisation is driven off: the blue crystals turn to a **white powder** and water condenses on the cool walls.",
+      "explain": "Without its water of crystallisation, copper sulfate is anhydrous and white."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**The classic demonstration.** Heat blue `CuSO₄·5H₂O` in a dry test tube:\n- `CuSO₄·5H₂O(s) →(heat) CuSO₄(s) + 5H₂O(g)`\n- The blue crystals crumble to a **white powder** (anhydrous CuSO₄) and droplets of water condense on the cool upper walls of the tube.\n- Add a few drops of water to the white powder: the **blue colour returns** and the tube becomes noticeably **hot** (the hydration is exothermic)."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "15mCOxm4W4o",
+        "duration": 270,
+        "title": "Water of crystallisation | Acid bases and Salts | MH Grade 9 | Science | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "15mCOxm4W4o",
+          "title": "Water of crystallisation | Acid bases and Salts | MH Grade 9 | Science | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "what water of crystallisation is, and what happens to hydrated copper sulfate when it is heated."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "After the heating shown in the video, Kabir lets the tube cool and adds a few drops of water to the white powder. What happens?",
+      "options": [
+        "The blue colour returns and the tube gets hot",
+        "Nothing: once the water is gone, the change cannot be undone",
+        "The powder turns green",
+        "The tube gets very cold"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This change is reversible: the white powder takes the water back.",
+        "Green crystals belong to iron(II) sulfate, a different salt.",
+        "Hydration is **exothermic**: it gives out heat, so the tube warms up."
+      ],
+      "explain": "Anhydrous CuSO₄ takes the water back and turns **blue** again, and the tube becomes noticeably **hot** because the hydration is exothermic."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "This reversibility makes anhydrous copper sulfate the standard **chemical test for the presence of water**: white → blue. The parallel test with anhydrous cobalt chloride goes blue → pink."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A colourless liquid is spilled in the lab. A pinch of anhydrous copper sulfate sprinkled on it turns blue. What does this show?",
+      "options": [
+        "The liquid contains water",
+        "The liquid is an acid",
+        "The liquid contains copper",
+        "The liquid is pure ethanol with no water"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This is a test for water, not for acids: it says nothing about pH.",
+        "The copper comes from the copper sulfate you added, not from the liquid.",
+        "With no water present the powder would stay white."
+      ],
+      "explain": "White anhydrous CuSO₄ turning **blue** is the chemical test for the presence of **water**. (Anhydrous cobalt chloride does the same job, going blue → pink.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Plaster of Paris** is **calcium sulfate hemihydrate**, `CaSO₄·½H₂O`, sometimes written `(CaSO₄)₂·H₂O` to avoid the awkward half. The name comes from the large gypsum deposits at Montmartre, in Paris."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Manufacture.** Gypsum is heated to about **373 K (100 °C)**:\n- `2(CaSO₄·2H₂O)(s) →(373 K) (CaSO₄)₂·H₂O(s) + 3H₂O(g)`\n\nEach *pair* of gypsum units loses **three** of its four water molecules, keeping half a molecule per CaSO₄."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Why the temperature must be controlled.** Above about 473 K all the remaining water is driven off, giving **anhydrous CaSO₄ ('dead burnt plaster')**, which has completely **lost its setting property** and is useless. This 'why exactly 373 K?' question appears repeatedly in CBSE and ICSE papers."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "A factory that heats its gypsum to 500 K instead of 373 K will get better plaster of Paris, faster.",
+      "answer": false,
+      "why": "Above about 473 K all the water is driven off, giving anhydrous CaSO₄, 'dead burnt plaster', which has lost its setting property.",
+      "explain": "The temperature is kept at about **373 K** so that each CaSO₄ keeps half a water molecule; overheating ruins the plaster."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "2, then ½, then 0",
+      "body": "Gypsum has **2** waters per CaSO₄. Gentle heat (373 K) leaves **½**: plaster of Paris. Too much heat (above 473 K) leaves **0**: dead burnt, useless. Add water and ½ goes back up to 2: it sets."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Setting.** Mixed with a moderate quantity of water, plaster of Paris takes back the water it lost and reverts to gypsum, setting into a hard, slightly expanded, white solid in a few minutes:\n- `(CaSO₄)₂·H₂O(s) + 3H₂O(l) → 2(CaSO₄·2H₂O)(s)`\n\nThe reaction is **exothermic** — a setting plaster cast feels warm — and the slight expansion on setting is what makes it reproduce fine detail so faithfully."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "*Worked example.* 145 g of plaster of Paris (M = 145 g/mol for CaSO₄·½H₂O) is mixed with water and allowed to set completely. What mass of water is taken up?\n- n(CaSO₄·½H₂O) = 145 ÷ 145 = 1 mol"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We have 1 mol of CaSO₄·½H₂O, and it sets into CaSO₄·2H₂O. What's the next step?",
+      "options": [
+        "The product is CaSO₄·2H₂O, M = 172 g/mol, so 1 mol of product = 172 g",
+        "The product is CaSO₄, M = 136 g/mol, so 1 mol of product = 136 g",
+        "1 mol of product = 145 g, the same as the plaster"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Setting *adds* water: the product is gypsum, CaSO₄·2H₂O, not anhydrous CaSO₄.",
+        "The plaster takes in water as it sets, so the product is heavier than 145 g."
+      ],
+      "reveal": "- The product is CaSO₄·2H₂O, M = 172 g/mol, so 1 mol of product = 172 g",
+      "explain": "Setting turns the hemihydrate back into gypsum, CaSO₄·2H₂O (M = 172 g/mol), so 1 mol of product has a mass of **172 g**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "145 g of plaster becomes 172 g of gypsum. What's the next step?",
+      "options": [
+        "water absorbed = 172 + 145 = 317 g",
+        "water absorbed = 172 - 145 = 27 g",
+        "water absorbed = 2 × 18 = 36 g"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding the masses counts the calcium sulfate twice. The extra mass is the *difference*.",
+        null,
+        "The plaster already had half a water per CaSO₄, so it only takes up 1.5 more, not 2."
+      ],
+      "reveal": "- water absorbed = 172 - 145 = **27 g** (equivalent to 1.5 mol × 18 g/mol)",
+      "explain": "The gain in mass is the water taken up: 172 - 145 = **27 g**, which is 1.5 mol × 18 g/mol."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "How much water does plaster take up?",
+      "instructions": "Slide to change how many moles of plaster of Paris are mixed with water, and watch the masses.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Plaster of Paris (mol)",
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5,
+          "start": 1
+        },
+        "bars": [
+          {
+            "label": "Plaster of Paris used",
+            "per": 145
+          },
+          {
+            "label": "Water taken up",
+            "per": 27
+          },
+          {
+            "label": "Gypsum formed",
+            "per": 172
+          }
+        ],
+        "unit": "g",
+        "readout": "{x} mol of plaster of Paris ({0} g) takes up {1} g of water and sets into {2} g of gypsum."
+      },
+      "challenge": {
+        "scenario": "A sculptor wants a plaster statue that weighs 516 g of gypsum once it has fully set.",
+        "target": {
+          "x": 3
+        },
+        "ask": {
+          "prompt": "Use the slider to make 516 g of gypsum. How many grams of plaster of Paris must the sculptor mix?",
+          "answer": 435,
+          "unit": "g",
+          "reads": "bar:0"
+        },
+        "hints": [
+          "Drag the slider and watch the Gypsum formed bar. Stop when it shows 516 g, then read the Plaster of Paris used bar.",
+          "Every mole of plaster of Paris makes 172 g of gypsum. Find the moles, then multiply by 145 g."
+        ],
+        "explain": "516 ÷ 172 = 3 mol of plaster of Paris, which weighs 3 × 145 = **435 g**. It takes up 3 × 27 = 81 g of water as it sets: 435 + 81 = 516.",
+        "hi": {
+          "scenario": "एक मूर्तिकार को प्लास्टर की ऐसी मूर्ति चाहिए जो पूरी तरह जमने के बाद 516 g जिप्सम की हो।",
+          "prompt": "स्लाइडर से 516 g जिप्सम बनाइए। मूर्तिकार को कितने ग्राम प्लास्टर ऑफ़ पेरिस मिलाना होगा?",
+          "unit": "g",
+          "hints": [
+            "स्लाइडर को खिसकाइए और Gypsum formed वाली पट्टी देखिए। जब वह 516 g दिखाए, तब रुकिए और Plaster of Paris used वाली पट्टी पढ़िए।",
+            "प्लास्टर ऑफ़ पेरिस का हर मोल 172 g जिप्सम बनाता है। मोल निकालिए, फिर 145 g से गुणा कीजिए।"
+          ],
+          "explain": "516 ÷ 172 = 3 mol प्लास्टर ऑफ़ पेरिस, जिसका द्रव्यमान 3 × 145 = **435 g** है। जमते समय यह 3 × 27 = 81 g पानी लेता है: 435 + 81 = 516।"
+        }
+      },
+      "question": {
+        "prompt": "A dentist mixes 290 g of plaster of Paris for an impression. Use the slider: how much water does it take up as it sets?",
+        "options": [
+          "27 g",
+          "54 g",
+          "344 g",
+          "13.5 g"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "27 g is for 145 g (1 mol). 290 g is twice as much plaster.",
+          null,
+          "344 g is the mass of gypsum formed, not the water taken up.",
+          "That is half of 27 g, but 290 g is double 145 g, not half."
+        ],
+        "explain": "290 g ÷ 145 g/mol = 2 mol of plaster. Each mole takes up 27 g of water, so 2 × 27 = **54 g**, and 344 g of gypsum forms."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 5,
+      "body": "**Uses of plaster of Paris:** setting fractured bones in plaster casts, making moulds and statues and ornamental ceiling work, as a fireproofing material, in dentistry for taking impressions, and for making blackboard chalk (though most 'chalk' sticks are actually gypsum or calcium carbonate)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 6,
+      "body": "**Storage.** Because it reacts with moisture in the air and sets prematurely into a useless lump, POP must be kept in **moisture-proof, airtight containers**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A sculptor in Jaipur leaves a bag of plaster of Paris open during the monsoon. What will she find?",
+      "options": [
+        "It has set into a hard, useless lump",
+        "It has turned into dead burnt plaster",
+        "It has turned blue",
+        "Nothing: plaster of Paris only reacts with liquid water"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Dead burnt plaster comes from *overheating* gypsum, not from moisture.",
+        "Turning blue with water is copper sulfate's behaviour, not plaster's.",
+        "It reacts with moisture in the air too, which is why it is kept airtight."
+      ],
+      "explain": "POP reacts with moisture in the air and **sets prematurely** into a useless lump, so it is stored in **moisture-proof, airtight containers**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "These are constantly muddled. Fix them with one named example each.\n\n- **Deliquescent** — a solid that absorbs so much moisture from the air that it **dissolves in it**, forming a solution. Examples: `NaOH`, `CaCl₂`, `MgCl₂`. Leave NaOH pellets on a watch glass and you return to find a puddle."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Efflorescent** — a hydrated crystal that **loses its water of crystallisation to the air**, so the surface becomes powdery. Example: **washing soda**, `Na₂CO₃·10H₂O → Na₂CO₃·H₂O + 9H₂O`. The shiny crystals turn to dull white powder on the shelf."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- **Hygroscopic** — a substance that **absorbs moisture but does not dissolve** in it; it stays solid or, if a liquid, becomes more dilute. Examples: `CaO` (quicklime), concentrated `H₂SO₄`, silica gel. These make good **drying agents (desiccants)**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l5/silica-gel.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A small torn paper packet printed 'SILICA GEL' lying on a wooden table, with clear, glassy beads spilled out beside it.",
+        "caption": "An opened packet of silica gel: the clear beads absorb moisture but stay solid.",
+        "credit": {
+          "title": "File:Silica gel bag open with beads.jpg",
+          "author": "Clemente",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silica_gel_bag_open_with_beads.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. Packets like this come inside new shoe boxes and medicine bottles. Which word describes silica gel?",
+      "options": [
+        "Hygroscopic",
+        "Deliquescent",
+        "Efflorescent",
+        "Anhydrous plaster"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A deliquescent solid dissolves in the water it absorbs. Silica gel beads stay solid.",
+        "Efflorescent crystals *lose* water to the air. Silica gel takes water *in*.",
+        "That is not one of the three words, and silica gel is not calcium sulfate."
+      ],
+      "explain": "Silica gel absorbs moisture **without dissolving**, so it is **hygroscopic**, which makes it a good drying agent (desiccant)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "A useful memory hook: *de*liquescent things become *liquid*; *ef*florescent things lose water and *effloresce* into powder; *hygro*scopic things merely *grab* water."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Three behaviours",
+      "instructions": "Sort each everyday observation into the word that describes it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "d",
+            "label": "Deliquescent"
+          },
+          {
+            "id": "e",
+            "label": "Efflorescent"
+          },
+          {
+            "id": "h",
+            "label": "Hygroscopic"
+          }
+        ],
+        "items": [
+          {
+            "text": "Calcium chloride crystals left out in monsoon air turn into a puddle",
+            "group": "d"
+          },
+          {
+            "text": "Sodium hydroxide pellets on a watch glass end up as a solution",
+            "group": "d"
+          },
+          {
+            "text": "Shiny washing soda crystals turn to a dull white powder on the shelf",
+            "group": "e"
+          },
+          {
+            "text": "A hydrated crystal loses water to dry air and its surface goes powdery",
+            "group": "e"
+          },
+          {
+            "text": "Quicklime keeps the air in a closed jar dry and stays solid",
+            "group": "h"
+          },
+          {
+            "text": "Concentrated sulfuric acid left open slowly becomes more dilute",
+            "group": "h"
+          }
+        ]
+      },
+      "explain": "**Deliquescent**: takes in so much water it dissolves (CaCl₂, NaOH). **Efflorescent**: a hydrate loses its water and goes powdery (washing soda). **Hygroscopic**: grabs water but does not dissolve (quicklime, conc. H₂SO₄)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "**Related exam point.** A hydrated salt should never be dried by strong heating if you want to keep it hydrated — you would destroy the crystals. Crystals are dried gently **between filter papers** or in a warm oven at low temperature."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "When a radiographer confirms a fractured radius, the limb is wrapped in bandages impregnated with plaster of Paris and dipped in water. Within minutes the exothermic setting reaction converts the hemihydrate back to gypsum, and the cast becomes rigid enough to immobilise the bone while it heals. The material is ideal for the job because it is cheap, non-toxic, sets quickly at body-friendly temperatures, expands *very* slightly (so it grips without shrinking away), and can be sawn off cleanly afterwards."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g910-acids-bases-and-salts-l5/plaster-splint.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A forearm and hand wrapped from the knuckles to below the elbow in white gauze bandage over a plaster splint.",
+        "caption": "A bandaged plaster splint holding a forearm still while the bone heals.",
+        "credit": {
+          "title": "File:Bandaged orthopedic plaster splint.jpg",
+          "author": "Acabashi",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandaged_orthopedic_plaster_splint.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. Why does the plaster grip the arm firmly once it has set, instead of loosening?",
+      "options": [
+        "It expands very slightly as it sets, so it does not shrink away",
+        "It shrinks as it dries and squeezes the arm",
+        "The setting reaction is endothermic and cools the arm",
+        "It dissolves into the skin"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Plaster does the opposite: it expands very slightly on setting.",
+        "Setting is **exothermic**: a fresh cast feels warm.",
+        "Set gypsum is insoluble and non-toxic; it stays outside the skin."
+      ],
+      "explain": "Plaster of Paris **expands very slightly** as it sets, so the cast grips without shrinking away, while being cheap, non-toxic and quick to set."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The same chemistry is behind the smooth interior walls of most modern buildings: plasterboard (drywall) is a sheet of set gypsum sandwiched between paper. Gypsum is also deliberately added to cement — about 2-3% — to slow down its setting so that concrete can be poured and worked before it hardens."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Why do cement makers add about 2-3% gypsum to cement?",
+      "options": [
+        "To slow down setting, so the concrete can be poured and worked",
+        "To make the concrete set instantly",
+        "To make the concrete white",
+        "To make the concrete waterproof"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It does the opposite: instant setting would leave no time to pour the concrete.",
+        "Colour is not the reason; it is about timing.",
+        "Waterproofing is not why gypsum is added."
+      ],
+      "explain": "Gypsum **slows down** cement's setting, giving builders time to pour and work the concrete before it hardens."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "And the reversible hydration in your test tube of copper sulfate has an industrial cousin: **salt hydrate thermal stores**, in which materials such as Na₂SO₄·10H₂O (Glauber's salt) absorb heat when they dehydrate during the day and release it again on rehydrating at night, storing solar heat for buildings."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In a Glauber's salt thermal store, the salt gives out heat at night when it takes its water of crystallisation back.",
+      "answer": true,
+      "why": "It absorbs solar heat when it dehydrates during the day, and releases that heat when it rehydrates at night, just as copper sulfate warms up when water is added.",
+      "explain": "Rehydration is exothermic, so Na₂SO₄·10H₂O stores daytime solar heat and **releases it at night**."
+    }
+  ]
+}

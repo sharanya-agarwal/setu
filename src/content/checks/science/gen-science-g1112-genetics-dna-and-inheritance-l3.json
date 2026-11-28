@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Three landmark experiments settled that **DNA**, not protein, carries heredity:\n- **Griffith (1928) — transformation.** Working with *Streptococcus pneumoniae*, Griffith found that heat-killed virulent (smooth, S) bacteria could 'transform' living non-virulent (rough, R) bacteria into the virulent form, killing mice. Some 'transforming principle' passed between cells — but its identity was unknown."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In Griffith's experiment, which injection killed the mice?",
+      "options": [
+        "Living rough (R) bacteria on their own",
+        "Heat-killed smooth (S) bacteria on their own",
+        "Living R bacteria mixed with heat-killed S bacteria"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "R bacteria are the **non-virulent** form: alone, they are harmless.",
+        "The heat had killed them, so on their own they could not cause disease.",
+        null
+      ],
+      "explain": "Neither alone was deadly. Mixed, something from the dead S cells **transformed** the living R cells into the deadly S form."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Avery, MacLeod and McCarty (1944).** By destroying each biomolecule in turn (with proteases, RNase, DNase), they showed that only **DNase** abolished transformation. The transforming principle was **DNA**.\n- **Hershey–Chase (1952) — the blender experiment.** Using bacteriophage T2, they labelled DNA with ³²P and protein coat with ³⁵S. After infection and blending, the ³²P (DNA) entered the bacteria and directed new phage production, while ³⁵S (protein) stayed outside. This confirmed **DNA is the genetic material**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Suppose protein, not DNA, had been the genetic material. In the Hershey–Chase experiment, which label would then have been found inside the infected bacteria?",
+      "options": [
+        "³²P",
+        "³⁵S",
+        "Neither label",
+        "Both labels equally"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "³²P marked the DNA, and that is what really happened. Here we imagine protein is the genetic material.",
+        null,
+        "The genetic material has to get inside to make new phages, so its label would be inside.",
+        "Only the genetic material needs to enter. The real result was one label in, one out."
+      ],
+      "explain": "³⁵S labelled the **protein** coat. If protein carried the instructions, ³⁵S would have gone in. In fact ³²P went in and ³⁵S stayed out, so **DNA** is the genetic material."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "P for phosphate, S for shell",
+      "body": "In Hershey–Chase, **P** went with DNA (its backbone is full of **p**hosphate) and **S** went with the protein **s**hell. Whatever got inside the bacterium was the genetic material: the P."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "*Note:* in some viruses (e.g. TMV, HIV, influenza) the genetic material is **RNA**, so DNA is the *general* — not universal — hereditary molecule."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Every living thing and every virus uses DNA as its genetic material.",
+      "answer": false,
+      "why": "Some viruses, such as HIV, influenza and TMV, use **RNA** instead. DNA is the general hereditary molecule, not the universal one.",
+      "explain": "Watch for 'all' and 'every' in biology statements: there is often an exception."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "In 1953 **Watson and Crick** proposed the double-helix model, drawing on **Rosalind Franklin's** X-ray diffraction data ('Photo 51') and **Chargaff's** chemical analyses."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l3/crick-watson-dna-model.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "A tall metal model of DNA in a glass case at a museum, made of rods and small metal plates arranged around a central upright pole, with visitors walking past behind the glass.",
+        "caption": "Watson and Crick's 1953 DNA model, rebuilt with some of the original metal plates, at the Science Museum in London.",
+        "credit": {
+          "title": "File:DNA Model Crick-Watson.jpg",
+          "author": "User:Alkivar",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DNA_Model_Crick-Watson.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Structural features of B-DNA:\n- Two **polynucleotide** strands wound into a **right-handed double helix**.\n- A **sugar–phosphate backbone** (deoxyribose linked by **phosphodiester bonds**) runs on the outside; nitrogenous bases point inward."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "8kK2zwjRV0M",
+        "title": "DNA Structure and Replication: Crash Course Biology #10",
+        "channel": "CrashCourse",
+        "duration": 754,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "8kK2zwjRV0M",
+          "title": "DNA Structure and Replication: Crash Course Biology #10",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "what DNA is built from, how its bases pair up across the double helix, and how the molecule is copied when a cell divides."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- The two strands are **antiparallel**: one runs 5'→3', the other 3'→5'.\n- Bases pair by hydrogen bonding — **purines** (**A**, **G**) pair with **pyrimidines** (**T**, **C**): **A=T** (2 H-bonds) and **G≡C** (3 H-bonds). This keeps the helix a constant width.\n- **Chargaff's rules:** in any double-stranded DNA, %A = %T and %G = %C, hence (A+G) = (T+C) (purines = pyrimidines).\n- Dimensions: diameter ≈ **2 nm**; **10 base pairs per turn**; pitch ≈ **3.4 nm**; rise per base pair ≈ **0.34 nm**.\n\nThe **complementary** base pairing is the structural key to accurate replication and information storage."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Pure As Gold",
+      "body": "**Pur**ines are **A** and **G**: *Pure As Gold*. The other two, C and T, are pyrimidines. For bonds: **A=T** is two letters you can draw with straight lines and has **2** bonds; **G≡C** has curves and **3**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "A short stretch of double-stranded DNA has 6 A–T pairs and 4 G–C pairs. How many hydrogen bonds hold its strands together? ___",
+      "accepted": [
+        "24",
+        "twenty-four"
+      ],
+      "explain": "A–T pairs have 2 hydrogen bonds and G–C pairs have 3: 6 × 2 + 4 × 3 = 12 + 12 = **24**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A piece of B-DNA is **340 nm** long. About how many base pairs does it contain?",
+      "options": [
+        "100",
+        "1,000",
+        "34",
+        "10,000"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "100 is the number of **turns** (340 ÷ 3.4). Each turn holds 10 base pairs.",
+        null,
+        "Divide by the rise per base pair, 0.34 nm, not multiply.",
+        "That's ten times too many. Check: 1,000 × 0.34 nm = 340 nm."
+      ],
+      "explain": "Each base pair adds 0.34 nm, so 340 ÷ 0.34 = **1,000** base pairs (100 turns of 10 base pairs each)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Problem:** A sample of double-stranded DNA is found to contain **30% adenine**. Calculate the percentage of guanine."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The DNA is 30% adenine. What's the next step?",
+      "options": [
+        "Guanine pairs with adenine, so %G = 30%",
+        "Adenine pairs with thymine, so %T = 30% too",
+        "%G = 100% − 30% = 70%"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Guanine pairs with **cytosine**, not adenine.",
+        null,
+        "That forgets thymine and cytosine. A, T, G and C share the 100% between them."
+      ],
+      "reveal": "**Solution:**\n- By Chargaff's rule, %A = %T, so %T = 30%.",
+      "explain": "Every A is paired with a T, so the two always match: %T = %A = 30%."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "%A = 30% and %T = 30%. What's the next step?",
+      "options": [
+        "Add A and T, then take that from 100% to find G + C",
+        "Halve 30% to get %G",
+        "%G must equal %A, so 30%"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There is no rule that %G is half of %A. Find what's left for G and C first.",
+        "Chargaff's rule pairs G with C, not with A."
+      ],
+      "reveal": "- Therefore %A + %T = 60%, which leaves %G + %C = 100% − 60% = 40%.",
+      "explain": "A + T = 60%, so G + C share the other **40%**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "G + C = 40%. What's the next step?",
+      "options": [
+        "%G = 40%, because G is the only base left to find",
+        "Split it equally, because %G = %C",
+        "%G = 40% × 3, because G–C has 3 hydrogen bonds"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Cytosine is in that 40% too.",
+        null,
+        "Hydrogen bonds don't change how many bases there are."
+      ],
+      "reveal": "- Since %G = %C, each is 40% ÷ 2 = **20%**.",
+      "explain": "G and C pair one-to-one, so each is 40% ÷ 2 = **20%**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "So **%G = 20%** (and %C = 20%).\n\n**Deducing a complementary strand.** If one strand reads `5'-A T G C-3'`, the complementary strand is antiparallel and base-paired: `3'-T A C G-5'` (written 5'→3' it is `5'-G C A T-3'`). Always pair A with T and G with C, and remember the strands run in opposite directions."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Chargaff in action",
+      "instructions": "DNA from a mango leaf is 18% guanine. Work out its percentage of adenine and drag the dot there.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 48,
+        "divisions": 24,
+        "target": 16,
+        "format": "integer",
+        "labelEvery": 4
+      },
+      "explain": "%C = %G = 18%, so G + C = 36%. That leaves 100% − 36% = 64% for A + T, and %A = 64% ÷ 2 = **32%**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "One DNA strand reads 5'-G G A T C-3'. Write the complementary strand in the 5'→3' direction (letters only). ___",
+      "accepted": [
+        "gatcc",
+        "g a t c c",
+        "5'-gatcc-3'",
+        "5' gatcc 3'",
+        "5'-g a t c c-3'"
+      ],
+      "explain": "Pair each base: G→C, G→C, A→T, T→A, C→G gives 3'-C C T A G-5'. Read it from its 5' end: **5'-G A T C C-3'**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "DNA copies itself **semiconservatively**: each daughter duplex keeps one **parental** strand and one newly made strand. Steps and enzymes:\n- **Helicase** unwinds the double helix at an *origin of replication*, forming a replication fork; **single-strand binding proteins** stabilise the exposed strands and **topoisomerase (gyrase)** relieves supercoiling ahead."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Primase** lays a short **RNA primer**; **DNA polymerase III** then adds nucleotides only in the **5'→3'** direction, reading the template 3'→5'.\n- The **leading strand** is synthesised continuously; the **lagging strand** is made discontinuously as **Okazaki fragments**.\n- **DNA polymerase I** replaces primers with DNA and **DNA ligase** seals the nicks. DNA polymerase's proofreading gives high fidelity."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Who does what at the fork?",
+      "instructions": "Sort each replication protein by its job.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "open",
+            "label": "Opens and holds the DNA"
+          },
+          {
+            "id": "build",
+            "label": "Starts and builds the new strand"
+          },
+          {
+            "id": "finish",
+            "label": "Finishes the job"
+          }
+        ],
+        "items": [
+          {
+            "text": "Helicase",
+            "group": "open"
+          },
+          {
+            "text": "Single-strand binding proteins",
+            "group": "open"
+          },
+          {
+            "text": "Topoisomerase (gyrase)",
+            "group": "open"
+          },
+          {
+            "text": "Primase",
+            "group": "build"
+          },
+          {
+            "text": "DNA polymerase III",
+            "group": "build"
+          },
+          {
+            "text": "DNA polymerase I",
+            "group": "finish"
+          },
+          {
+            "text": "DNA ligase",
+            "group": "finish"
+          }
+        ]
+      },
+      "explain": "Helicase unwinds, single-strand binding proteins hold the strands apart and topoisomerase relieves the twisting. Primase lays the RNA primer and DNA polymerase III builds the strand. DNA polymerase I swaps primers for DNA and ligase seals the gaps."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In the video, the double helix is unzipped before it can be copied. Which enzyme does this?",
+      "options": [
+        "DNA ligase",
+        "Primase",
+        "Helicase",
+        "DNA polymerase I"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Ligase works at the end, sealing nicks between pieces of new DNA.",
+        "Primase lays a short RNA primer once the strands are already apart.",
+        null,
+        "DNA polymerase I replaces primers with DNA, near the end of the job."
+      ],
+      "explain": "**Helicase** unwinds the double helix at the origin of replication, making the replication fork."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Why the lagging strand lags",
+      "body": "DNA polymerase can only add to a strand's **3'** end, so it only builds 5'→3'. The two template strands point opposite ways, so one new strand runs smoothly towards the fork and the other has to be made backwards in short pieces: Okazaki fragments."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Meselson–Stahl (1958)** proved the semiconservative model. *E. coli* was grown for many generations in heavy ¹⁵N (labelling all DNA 'heavy'), then switched to light ¹⁴N. DNA was separated by **caesium chloride density-gradient centrifugation**:\n- After **1 generation**: a single band of *intermediate* (hybrid) density — this rules out the **conservative** model.\n- After **2 generations**: two bands, *half hybrid* and *half light* — this rules out the **dispersive** model.\n\nOnly the semiconservative model predicts both results."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-genetics-dna-and-inheritance-l3/meselson-stahl.png",
+        "width": 960,
+        "height": 830,
+        "alt": "Diagram of the Meselson-Stahl experiment. E. coli grown in a flask of nitrogen-15 is moved to nitrogen-14. Below, centrifuge tubes for generations 0 to 4 show DNA bands: generation 0 one heavy band, generation 1 one middle band, generation 2 half middle and half light, then the light band grows to 75% and 88%.",
+        "caption": "Meselson and Stahl's result: heavy ¹⁵N DNA, then one hybrid band after one generation, then hybrid plus light bands after that.",
+        "credit": {
+          "title": "File:Meselson-stahl experiment diagram en.svg",
+          "author": "LadyofHats",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meselson-stahl_experiment_diagram_en.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. After **3 generations** in ¹⁴N, what share of the DNA molecules are still hybrid (one ¹⁵N strand, one ¹⁴N strand)?",
+      "options": [
+        "50%",
+        "0%",
+        "25%",
+        "75%"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "50% hybrid is generation 2. Each new generation halves the hybrid share.",
+        "The two original heavy strands are never lost: each stays paired with a new light strand.",
+        null,
+        "75% is the **light** share after 3 generations."
+      ],
+      "explain": "There are always just 2 old heavy strands, each in one hybrid molecule. After 3 generations there are 2³ = 8 molecules, so 2 ÷ 8 = **25%** are hybrid and 75% are light."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "If DNA copied itself **conservatively** (the old double helix stays whole and a brand-new one is made), what would Meselson and Stahl have seen after 1 generation?",
+      "options": [
+        "One band of intermediate (hybrid) density",
+        "Two bands: one heavy and one light",
+        "One heavy band only",
+        "One light band only"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is what they **did** see, and it is exactly what rules the conservative model out.",
+        null,
+        "The new double helix would be made from ¹⁴N, so a light band appears too.",
+        "The original heavy double helix would still be there, giving a heavy band."
+      ],
+      "explain": "Conservative copying keeps the old helix all-heavy and makes a new all-light one: **two bands**. The single hybrid band they actually saw ruled this out."
+    }
+  ]
+}

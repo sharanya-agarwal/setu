@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Drama is the only literary genre written primarily to be *performed* rather than *read*. A novelist can tell you what a character feels; a dramatist can only *show* it, through what characters **say** (dialogue), what they **do** (action), and the conditions of the **stage**. The written play is therefore a blueprint: it is completed only in performance. This single fact governs everything in this unit."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A novel says: *Meera felt a wave of shame.* A dramatist wants the same moment on stage. Which choice shows it the way drama must?",
+      "options": [
+        "A narrator walks on and says, 'Meera felt ashamed.'",
+        "The script prints 'Meera felt a wave of shame' and the actor reads it aloud.",
+        "Meera lowers her eyes, pushes away the plate she was offered, and says quietly, 'I should not have come.'",
+        "A note in the programme explains that Meera is ashamed."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Bringing in a narrator to tell us is the novelist's tool smuggled on stage. Drama has to *show* the feeling through what characters say and do.",
+        "Reading out the novel's sentence still *tells* us the feeling. The audience should see it in Meera's words and actions.",
+        null,
+        "A programme note is outside the play. The feeling must reach the audience through dialogue, action and the stage."
+      ],
+      "explain": "Drama can only **show**: through what characters say (dialogue), what they do (action) and the conditions of the stage. Lowered eyes, a refused plate and a quiet line let the audience *see* the shame."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l1/globe-stage.jpg",
+        "width": 500,
+        "height": 383,
+        "alt": "The wooden stage of the rebuilt Shakespeare's Globe in London, with two painted pillars holding up a decorated roof, a balcony and doors at the back, and galleries of seats curving round.",
+        "caption": "The stage of the rebuilt Shakespeare's Globe in London. A script is the blueprint; a stage like this is where the play is completed.",
+        "credit": {
+          "title": "File:Globe Theatre Buehne.jpg",
+          "author": "Tohma",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globe_Theatre_Buehne.jpg"
+        }
+      }
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "sNWrOuwzax8",
+        "title": "What Is Theater? Crash Course Theater #1",
+        "channel": "CrashCourse",
+        "duration": 847,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "sNWrOuwzax8",
+          "title": "What Is Theater? Crash Course Theater #1",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "the different ways people across history and around the world have answered 'What is theatre?' As you listen, ask whether each answer needs actors and an audience together in one place."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video asks *What is theatre?* According to this lesson, what makes drama different from every other literary genre?",
+      "options": [
+        "It is always written in verse.",
+        "It is written mainly to be performed, not read.",
+        "It always has five acts.",
+        "It never shows feelings."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Many plays are in prose. The difference is about performance, not verse.",
+        null,
+        "Five acts were a later editors' division of Shakespeare. Many plays have one, two or three acts.",
+        "Plays are full of feelings. They show them through dialogue and action instead of describing them."
+      ],
+      "explain": "Drama is the only genre written primarily to be **performed** rather than read. That is why the lesson calls a script a *blueprint*: it is completed only in performance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because a play unfolds in real time in front of a live audience, dramatists shape its **structure** with unusual care. The most durable model is *Freytag's pyramid*, adapted by the German critic Gustav Freytag (1863) from Aristotle's *Poetics*:\n- **Exposition** — establishes setting, characters, and the situation before conflict; often delivered *in medias res* (in the middle of things).\n- **Inciting incident** — the event that disturbs the equilibrium and launches the conflict.\n- **Rising action** — a rising sequence of complications and reversals."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l1/freytag-pyramid.png",
+        "width": 960,
+        "height": 720,
+        "alt": "A triangle-shaped diagram: a line climbs from 'introduction' at the bottom left, through 'rise', to 'climax' at the top, then falls through 'return or fall' to 'catastrophe' at the bottom right.",
+        "caption": "Freytag's pyramid, labelled with Freytag's own words: introduction, rise, climax, return or fall, catastrophe.",
+        "credit": {
+          "title": "File:Freytag's Pyramid with English text.svg",
+          "author": "SinjoroFoster",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freytag's_Pyramid_with_English_text.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the diagram. Its bottom-left point is labelled *introduction*. Which term from this lesson names that same stage?",
+      "options": [
+        "Exposition",
+        "Climax",
+        "Denouement",
+        "Falling action"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The climax is the peak of the pyramid, not its starting point.",
+        "The denouement is the unravelling at the very end, at the bottom right.",
+        "Falling action comes after the peak, on the way down."
+      ],
+      "explain": "The play starts with the **exposition**: it sets up the setting, the characters and the situation before the conflict begins. Freytag's *introduction* is that same stage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Climax** — the *turning point* (not the ending): the moment of greatest tension where the protagonist's fortunes decisively change.\n- **Falling action** — consequences unfold and the outcome becomes inevitable.\n- **Catastrophe** (in tragedy) or **denouement/resolution** (in comedy) — the *unravelling* that restores a new order.\n\nStructure is never neutral. *Where* a dramatist places the climax, *how much* time they compress, and *when* they reveal information all direct the audience's emotional response."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "The peak is not the end",
+      "body": "On the pyramid the **climax** sits at the top, in the *middle* of the play, not at the end. Think of it as the turning point, where things start to go the other way. The ending is the catastrophe or the denouement, at the bottom right."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The climax of a play is its final scene, where everything is settled.",
+      "answer": false,
+      "why": "The climax is the *turning point*, the moment of greatest tension when the protagonist's fortunes decisively change. The settling comes later, in the falling action and the catastrophe or denouement.",
+      "explain": "Climax = turning point, often near the middle. Ending = catastrophe (tragedy) or denouement (comedy)."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Here is a new school-play plot. Put its events in Freytag's order, from exposition to resolution.",
+      "items": [
+        "In a village near Nashik, Arjun practises cricket every evening with a home-made bat.",
+        "A coach visiting from Mumbai sees him bat and offers him a trial.",
+        "Arjun hurts his wrist, his father forbids the trip, and a rival mocks him.",
+        "On trial day, Arjun must decide whether to bat through the pain or walk away.",
+        "He bats and is picked, and his father finally gives his blessing.",
+        "Months later, Arjun coaches the village children with the same old bat."
+      ],
+      "explain": "Exposition (village, Arjun, cricket) → inciting incident (the coach's offer) → rising action (injury, father, rival) → climax (the decision on trial day) → falling action (picked; the father relents) → resolution (a new order in the village)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Later editors divided Shakespeare's plays into **five acts**, and *Macbeth* maps cleanly onto Freytag:\n- **Exposition (Act 1):** the witches' prophecy and Macbeth's ambition are established; the inciting incident is the prophecy that he 'shalt be king'.\n- **Rising action (Acts 1-2):** Lady Macbeth's persuasion, the murder of Duncan, and the accumulating guilt and paranoia."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In *Macbeth*, which event is the **inciting incident**, the event that launches the conflict?",
+      "options": [
+        "The murder of Duncan",
+        "The banquet scene",
+        "Birnam Wood moving",
+        "The witches' prophecy that Macbeth 'shalt be king'"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Duncan's murder is part of the rising action. Something has already set Macbeth on that path.",
+        "The banquet scene is in Act 3, the climax.",
+        "Birnam Wood belongs to the catastrophe in Act 5.",
+        null
+      ],
+      "explain": "The witches' prophecy is the **inciting incident**: it disturbs the equilibrium and sets Macbeth's ambition moving. Everything else follows from it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Climax (Act 3):** the murder of Banquo and the banquet scene — the turning point after which Macbeth's grip on power begins to fail. Notice it sits at the *centre*, not the end.\n- **Falling action (Act 4):** the second prophecies, the murder of Macduff's family, opposition gathering.\n- **Catastrophe (Act 5):** Lady Macbeth's death, Birnam Wood, and Macbeth's killing — order restored under Malcolm."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l1/banquo-ghost.jpg",
+        "width": 960,
+        "height": 799,
+        "alt": "A painting of a torch-lit medieval feast. A pale, see-through ghost sits at the table, a crowned king beside it turns towards a woman, and the guests stare.",
+        "caption": "Théodore Chassériau's painting of the banquet scene in Macbeth: Banquo's ghost sits at the feast, seen only by Macbeth.",
+        "credit": {
+          "title": "File:Théodore Chassériau - Le Spectre de Banquo.jpg",
+          "author": "Théodore Chassériau",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_Chass%C3%A9riau_-_Le_Spectre_de_Banquo.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the painting: Banquo's ghost appears at Macbeth's feast. In Freytag's terms, which part of the play is this scene?",
+      "options": [
+        "Exposition",
+        "Inciting incident",
+        "Climax",
+        "Catastrophe"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The exposition is Act 1, where the prophecy and Macbeth's ambition are set up. The banquet comes much later.",
+        "The inciting incident is the witches' prophecy, not the feast.",
+        null,
+        "The catastrophe is Act 5: Lady Macbeth's death, Birnam Wood and Macbeth's killing."
+      ],
+      "explain": "The banquet scene, with the murder of Banquo, is the **climax** in Act 3: the turning point after which Macbeth's grip on power begins to fail."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Before or after the turn?",
+      "instructions": "Sort these moments from Macbeth: do they come before the climax, at the climax, or after it?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "before",
+            "label": "Before the climax"
+          },
+          {
+            "id": "climax",
+            "label": "The climax (Act 3)"
+          },
+          {
+            "id": "after",
+            "label": "After the climax"
+          }
+        ],
+        "items": [
+          {
+            "text": "Lady Macbeth persuades Macbeth to act",
+            "group": "before"
+          },
+          {
+            "text": "Duncan is murdered",
+            "group": "before"
+          },
+          {
+            "text": "Banquo is murdered",
+            "group": "climax"
+          },
+          {
+            "text": "Banquo's ghost appears at the banquet",
+            "group": "climax"
+          },
+          {
+            "text": "Macduff's family is murdered",
+            "group": "after"
+          },
+          {
+            "text": "Birnam Wood comes to Dunsinane",
+            "group": "after"
+          },
+          {
+            "text": "Lady Macbeth dies",
+            "group": "after"
+          }
+        ]
+      },
+      "explain": "Rising action: the persuasion and Duncan's murder. Climax (Act 3): Banquo's murder and the banquet. Then the falling action (Macduff's family, opposition gathering) and the catastrophe (Lady Macbeth's death, Birnam Wood, Macbeth's killing)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Analytical move:* don't just label the parts. Ask what the *placement* achieves. By putting the climax in Act 3, Shakespeare gives us two full acts to watch the consequences close in — dread, not surprise, is the engineered effect."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why does putting the climax in Act 3 make *Macbeth* feel full of **dread** rather than surprise?",
+      "options": [
+        "The audience has two whole acts to watch the consequences close in on Macbeth.",
+        "Act 3 is the shortest act.",
+        "The audience does not learn about the murders until Act 5.",
+        "The witches tell the audience the ending in Act 3."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The length of the act is not the point. Think about what the audience watches *after* the turn.",
+        "The audience sees the murders as they happen. The dread comes from watching what follows.",
+        "The witches' second prophecies come in Act 4, and they mislead Macbeth rather than reveal the ending."
+      ],
+      "explain": "With the turning point at the centre, there are two acts left to watch the consequences gather. We sense where it is heading, so the effect is **dread, not surprise**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Weak answers *retell* the plot ('First this happens, then that happens'). Strong answers treat structure as a set of *authorial choices* with effects. Use a sentence frame such as: *'By delaying the recognition scene until Act 5, the dramatist prolongs the audience's ______, so that ______.'*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which sentence about a play's structure is **analysis** rather than plot summary?",
+      "options": [
+        "First the letter arrives, then Asha reads it, and then she leaves home.",
+        "By letting the audience read the letter in Act 1, long before Asha does, the dramatist turns every later scene with her into a scene of suspense.",
+        "The play has three acts and Asha is in all of them.",
+        "Asha's letter is very important to the story."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is retelling: 'first... then... then'. It names no choice and no effect.",
+        null,
+        "That is a fact about the play, not a claim about why a choice matters.",
+        "It points at something important but never says what the choice *does* to the audience."
+      ],
+      "explain": "Strong answers name an **authorial choice** (when the letter is revealed) and its **effect** (suspense). That is structure as design."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Board note: IB DP and A-Level reward analysis of *form and structure* explicitly in the assessment criteria (e.g. IB Criterion on 'authorial choices'; A-Level AO2 on 'how meanings are shaped'). CBSE/ISC reward accurate use of terminology plus textual reference. Always anchor a structural claim to a specific act, scene, or moment."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Where + choice + so that",
+      "body": "Build each structure sentence from three parts: **where** (act or scene), **what choice** the dramatist made, and **so that** (its effect on the audience). If a sentence has no *so that*, it is probably summary. Add the effect before you move on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Open your favourite streaming drama and you will find Freytag's pyramid alive and well. A prestige episode opens with a 'cold open' (exposition/inciting incident), builds through complications to a mid-episode turn, then races to a cliff-hanger — a deliberately withheld resolution designed to make you press 'Next Episode'. Screenwriting rooms literally teach a 'three-act structure' descended from the *well-made play* (piece bien faite) of 19th-century French theatre. Learning dramatic structure is not antiquarian: it is learning the operating system of nearly all narrative entertainment you consume."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A web series episode ends just as Kabir opens a mysterious letter, and the screen cuts to black. What is this deliberately withheld resolution called?",
+      "options": [
+        "A cold open",
+        "Exposition",
+        "A cliff-hanger",
+        "A denouement"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A cold open is how an episode *begins*, before the titles.",
+        "Exposition sets up the situation at the start. This is the end of the episode.",
+        null,
+        "A denouement unravels the plot and settles it. Here the resolution is held back."
+      ],
+      "explain": "Ending on an unanswered question is a **cliff-hanger**: the resolution is withheld so that you press 'Next Episode'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A streaming episode's **cold open** usually does the job of which part of Freytag's pyramid?",
+      "options": [
+        "The climax",
+        "The exposition and inciting incident",
+        "The falling action",
+        "The catastrophe"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The climax is the mid-episode turn, not the opening.",
+        null,
+        "Falling action comes after the turn, near the end.",
+        "The catastrophe is the final unravelling of a tragedy, not an opening."
+      ],
+      "explain": "The cold open sets up the situation and starts the trouble: **exposition and inciting incident**, just as Freytag's model predicts."
+    }
+  ]
+}

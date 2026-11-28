@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Kavya asks 10 friends, \"Do you like my homework app?\" 8 of them say yes. What does that prove?",
+      "options": [
+        "The app is easy to use",
+        "Very little: friends tend to be polite, and nobody watched them actually use the app",
+        "The app is 80% finished"
+      ],
+      "answer": 1,
+      "reveal": "Not much. Friends want to encourage her, and \"liking\" an app is not the same as being able to use it. To find out what is true, Kavya needs evidence of what happens when real users try it.",
+      "explain": "Finding out what is really true about a product is the job of evaluation, which the next card explains."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Criterion D — evaluating** — is where a designer finds out what is true. Not what they hope is true, not what their friends politely say, but what actually happens when real users meet the product. Done well, evaluation is detective work: gather evidence, weigh it fairly, and report what it shows even when the news is bad."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Rohan is evaluating his bus-pass app like a detective. Which piece of evidence should he trust most?",
+      "options": [
+        "He hopes the buttons are clear",
+        "His cousins said it looks nice",
+        "He spent 20 hours making it",
+        "Notes from watching 6 users: 4 tapped 'Help' before they found 'Show my pass'"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A hope is not evidence. A detective checks what actually happens.",
+        "That is what people politely say, not what happened when they used it.",
+        "Hard work matters, but it says nothing about whether users can use the app.",
+        null
+      ],
+      "explain": "Evaluation finds out **what actually happens when real users meet the product**. Watching 4 of 6 users go to 'Help' first is real evidence, and it is bad news worth reporting."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A strong evaluation rests on three pillars: **success criteria** written *before* testing (so you cannot move the goalposts afterwards), **fair tests** with real users, and **honest analysis** that leads to specific recommendations. Skip any pillar and the evaluation collapses into opinion."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the three pillars of a strong evaluation in the order a designer uses them.",
+      "items": [
+        "Write success criteria",
+        "Run fair tests with real users",
+        "Analyse the results honestly and recommend specific changes"
+      ],
+      "explain": "The **success criteria** come first, *before* testing, so nobody can move the goalposts. Then the **fair tests**, then the **honest analysis** that turns the results into recommendations."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Fix the goalposts first",
+      "body": "A referee fixes the goalposts before the match starts. If you write your success criteria *after* seeing the results, it's like moving the goal to wherever the ball landed: you can't lose, so you learn nothing."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Weak evaluations say *'most people liked it, 8/10'*. Strong ones say *'7 of 9 testers completed the task in under a minute, but 6 pressed the wrong button first — the labels need rewording'*. The difference is evidence."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which sentence comes from a strong evaluation of a school-canteen ordering app?",
+      "options": [
+        "Everyone loved it, 9/10",
+        "5 of 8 testers ordered lunch in under 40 seconds, but 4 tapped the menu icon twice because it looked like a calendar",
+        "It's pretty good overall",
+        "I think it works really well"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A score for liking it isn't evidence of what testers could do.",
+        null,
+        "This is an opinion with no evidence behind it.",
+        "This is what the designer thinks, not what testers did."
+      ],
+      "explain": "The strong sentence gives **evidence**: how many testers, how long they took, what went wrong and why. That tells the designer exactly what to fix: the menu icon."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A **usability test** puts the product in front of a real user with a realistic task — *'add three items and check out'* — while the designer watches silently and takes notes. The watching is the point: what users *do* is far more truthful than what they *say*. Someone may declare an app 'really easy' moments after you watched them tap the wrong icon four times."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/evaluating-a-product/user-experience-testing.jpg",
+        "width": 960,
+        "height": 643,
+        "alt": "Two people at a desk with a laptop showing a web form called Create a new user. One person's hand is on the keyboard; the person beside them points a finger at the screen. A sheet of handwritten notes lies on the desk.",
+        "caption": "Testing a website's 'Create a new user' form: one person uses the laptop while the person beside them points at the screen.",
+        "credit": {
+          "title": "File:Project User Experience Testing (9719939867).jpg",
+          "author": "Samuel Mann from Dunedin, New Zealand",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Project_User_Experience_Testing_(9719939867).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: one person points at the screen while the other fills in the form. If you were the designer running a usability test, what should you do instead?",
+      "options": [
+        "Point to every box before the user gets there, to save time",
+        "Watch silently and note where the user hesitates or goes wrong",
+        "Take over the keyboard and fill in the form yourself",
+        "Ask the user to tell you how easy it is while they type"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "If you point the way, you never find out whether users can find it themselves.",
+        null,
+        "Then you are testing yourself, and you already know how it works.",
+        "What users *say* is less truthful than what they *do*. Watch first; questions come at the end."
+      ],
+      "explain": "In a usability test the designer **watches silently and takes notes**. Pointing at the screen hides the very problems the test is meant to find."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Run the test fairly: give every tester the same tasks in the same words, resist the urge to help or hint, and record what happens — completed or not, time taken, wrong turns, sighs. Ask open questions only at the end, once the evidence is safely captured."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "eB7GTjAFaE4",
+        "duration": 274,
+        "title": "Designing a Trial: Crash Course Kids #44.1",
+        "channel": "Crash Course Kids",
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "eB7GTjAFaE4",
+          "title": "Designing a Trial: Crash Course Kids #44.1",
+          "channel": "Crash Course Kids"
+        }
+      },
+      "caption": "how engineers plan a trial to find a design's failure points and see how it works in the real world."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, engineers plan trials to see how a design works in the real world. For a school-canteen ordering app, which is the best real-world trial?",
+      "options": [
+        "The designer orders a dosa on the app ten times",
+        "Students who have never seen the app each get the same task card, \"Order a masala dosa and pay\", while the designer watches and notes times and wrong turns",
+        "The designer shows the app to the class and asks who likes it",
+        "Students try the app, and the designer helps whenever someone looks stuck"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The designer already knows the app, so this can't show where new users get stuck.",
+        null,
+        "A show of hands records opinions, not what happens when students use it.",
+        "Helping hides the failure points. Resist the urge to help or hint."
+      ],
+      "explain": "A fair usability test uses **real users**, a **realistic task in the same words for everyone**, and a designer who **watches without helping** and records what happens."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Fair test or not?",
+      "instructions": "Sort each thing a designer might do during a usability test: does it keep the test fair, or spoil it?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "fair",
+            "label": "Keeps the test fair"
+          },
+          {
+            "id": "spoils",
+            "label": "Spoils the test"
+          }
+        ],
+        "items": [
+          {
+            "text": "Reading the same task card, word for word, to every tester",
+            "group": "fair"
+          },
+          {
+            "text": "Staying quiet when a tester gets stuck",
+            "group": "fair"
+          },
+          {
+            "text": "Writing down the time taken and every wrong turn",
+            "group": "fair"
+          },
+          {
+            "text": "Saving \"What did you think?\" for the end",
+            "group": "fair"
+          },
+          {
+            "text": "Explaining the task in different words to each tester",
+            "group": "spoils"
+          },
+          {
+            "text": "Saying \"Try the blue button\" when a tester gets stuck",
+            "group": "spoils"
+          },
+          {
+            "text": "Stopping a tester halfway to ask how easy it feels",
+            "group": "spoils"
+          }
+        ]
+      },
+      "explain": "A fair test gives every tester the **same tasks in the same words**, gives **no help or hints**, **records** what happens, and leaves open questions **until the end**. Changing the wording, hinting or interrupting changes what testers do, so the results no longer show the truth."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "You need fewer testers than you might think: around **five users** typically expose most of a design's usability problems, because different people keep tripping over the same flaws."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Neel tests his library app with 5 classmates. 4 of them get stuck on the same 'Renew book' screen. What should he do next?",
+      "options": [
+        "Test 25 more people before changing anything",
+        "Ignore it, because one tester managed",
+        "Fix the 'Renew book' screen, then test the new version with a few more users",
+        "Decide usability tests don't work with only 5 people"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "25 more testers would mostly trip over the same flaw. Five have already shown it.",
+        "4 of 5 stuck on the same screen is strong evidence of a real problem.",
+        null,
+        "Around five users usually expose most usability problems, because people keep tripping over the same flaws."
+      ],
+      "explain": "Different people keep tripping over the **same flaws**, so five testers are often enough to find them. Neel should fix the shared problem, then check his fix with new testers."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Five, fix, five",
+      "body": "Test with five people. Fix the problems that several of them hit. Then test with five *new* people, to check the fix worked and find the next problem. Small rounds teach you more than one giant test."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Suppose a student's revision app has these success criteria, written before testing: **(1)** 8 of 10 testers can start a quiz within 30 seconds of opening the app; **(2)** average score-lookup time under 15 seconds; **(3)** at least 7 of 10 testers say they would use it weekly."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/evaluating-a-product/stopwatch.jpg",
+        "width": 560,
+        "height": 740,
+        "alt": "A black digital stopwatch on a blue cord, with buttons marked Start Stop and Lap Reset, and a screen showing zero.",
+        "caption": "A stopwatch: the simplest tool for checking a success criterion that has a time limit.",
+        "credit": {
+          "title": "File:Stoppuhr digital noBG.jpg",
+          "author": "https://commons.wikimedia.org/wiki/User:Lesselich",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stoppuhr_digital_noBG.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: a stopwatch. Which of the revision app's three criteria could a stopwatch NOT help you check?",
+      "options": [
+        "(1) Starting a quiz within 30 seconds",
+        "(2) Average score-lookup time under 15 seconds",
+        "(3) At least 7 of 10 testers say they would use it weekly"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This one has a time limit, 30 seconds, so a stopwatch is exactly what you need.",
+        "This one is about time too: you time each lookup, then find the average.",
+        null
+      ],
+      "explain": "Criteria (1) and (2) have **time limits**, so you time them. Criterion (3) is about what testers **say**, so you count their answers to a question at the end."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now the test results. Criterion (1) needs 8 of 10 testers to start a quiz within 30 seconds. 9 of 10 did. What's the verdict on criterion 1?",
+      "options": [
+        "Met: 9 is at least 8",
+        "Missed: not all 10 testers did it",
+        "Can't tell until we ask testers if they liked it"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The target was 8 of 10, not 10 of 10. Compare the result with the criterion as it was written.",
+        "The criterion is about starting a quiz in time, not about liking the app. The numbers already decide it."
+      ],
+      "reveal": "The results come in: 9 of 10 started a quiz in time — criterion 1 **met**.",
+      "explain": "The target was **8 of 10**, and **9 of 10** did it, so criterion 1 is met. A measurable criterion gives a clear yes or no."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Criterion (2) needs the average score-lookup time to be under 15 seconds. The testers averaged 24 seconds. What's the verdict, and what else should we check?",
+      "options": [
+        "Met, because 24 seconds is still quite fast",
+        "Missed, and look at the observation notes to see why it was slow",
+        "Missed, so give up on the app"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The target was *under 15* seconds. 24 seconds is 9 seconds too slow.",
+        null,
+        "One missed criterion doesn't mean the whole app failed. It shows exactly what to improve."
+      ],
+      "reveal": "Score lookup averaged 24 seconds — criterion 2 **missed**, and observation notes show testers hunting through the settings menu for it.",
+      "explain": "24 s is more than the 15 s target, so criterion 2 is **missed**. The observation notes explain *why*: testers were searching the settings menu for their scores."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Criterion (3) needs at least 7 of 10 testers to say they would use the app weekly. 8 of 10 said they would. What's the verdict?",
+      "options": [
+        "Missed: 2 testers said no",
+        "Met: 8 is at least 7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The criterion allows up to 3 testers to say no. Compare 8 with the target of 7.",
+        null
+      ],
+      "reveal": "8 of 10 would use it weekly — criterion 3 **met**.",
+      "explain": "**8 of 10** is at least **7 of 10**, so criterion 3 is met. Two criteria met, one missed."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Criterion 2 was missed (24 s against a 15 s target), and testers were seen hunting through the settings menu. What should the recommendation be?",
+      "options": [
+        "Make the app better",
+        "Move the scores out of settings onto the home screen, because of the 24 s result and the testers seen searching the wrong menu",
+        "Change the target to 25 seconds so the app passes",
+        "Tell users in a help page that scores are in settings"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Too vague: nobody could act on it. Say what to change and why.",
+        null,
+        "That is moving the goalposts after the match. The criteria were written before testing for a reason.",
+        "That treats the symptom. Testers looked in the wrong place, so move the scores to where they look."
+      ],
+      "reveal": "Now the recommendation writes itself: *move the scores out of settings onto the home screen, because testers averaged 24 s against a 15 s target and observation showed them searching the wrong menu.* Specific, justified, and traceable to evidence — exactly what Criterion D rewards.",
+      "explain": "A strong recommendation says **what** to change (move the scores to the home screen) and **why** (24 s against 15 s, and testers searching the wrong menu). Every part traces back to evidence."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A criterion for a bus-timetable app says at least 70% of testers must find the next bus within 10 seconds. In the test, 18 of 24 testers did. What percentage is that? ___ %",
+      "accepted": [
+        "75"
+      ],
+      "explain": "18 ÷ 24 = 0.75, which is **75%**. That is more than the 70% target, so this criterion is met."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Friends and family want to encourage you, so they smile and say your design is great — then quietly go back to whatever they used before. Politeness is the enemy of good evaluation, and designers learn to design around it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Three defences work well. Watch **behaviour**, not compliments: a tester who says 'lovely!' but takes ninety struggling seconds to complete a task has told you the truth with their hands. Ask **specific** questions: *'what was the most annoying moment?'* is harder to answer politely than *'did you like it?'*. And where you can, test with people who **don't know you** — they have no reason to spare your feelings."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Ishaan tests his recipe app with his grandmother. She takes two minutes to find 'Add to shopping list', then says, \"Beta, it's wonderful!\" Which question will get him the most useful answer?",
+      "options": [
+        "\"Which part made you stop and think the longest?\"",
+        "\"Did you like it?\"",
+        "\"It's good, isn't it?\"",
+        "\"Would you give it 10 out of 10?\""
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This is easy to answer politely with a yes, and it tells him nothing new.",
+        "This is a leading question: it pushes her towards saying yes.",
+        "A score invites a kind answer, not a useful one."
+      ],
+      "explain": "A **specific** question is hard to answer politely. And her two-minute search has already told Ishaan the truth: 'Add to shopping list' is hard to find."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Remember: the tester who finds ten problems has given you ten gifts. The one who found none probably wasn't looking."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A tester who finds no problems at all has given the designer the most useful test.",
+      "answer": false,
+      "why": "The tester who finds ten problems has given you ten gifts. One who found none probably wasn't looking closely.",
+      "explain": "Problems found in testing are cheap to fix now. A test that finds nothing usually means the test, or the tester, wasn't looking hard enough."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "In professional teams, an evaluation is judged by what happens next. Every finding feeds a recommendation, recommendations are ranked by impact, and the top ones shape the next release — which is why app update notes so often read like answers to a usability report: *'search moved to the home tab', 'larger buttons', 'clearer error messages'*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "A school design project asks for exactly this habit in miniature. A Criterion D evaluation that ends *'overall I am happy with my product'* has stopped one sentence short of the whole point. End instead with ranked, justified improvements: what to change first, what evidence demands it, and what you would test next time. That final paragraph is the difference between finishing a project and completing a design cycle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Which is the strongest final paragraph for an evaluation of a lunchbox designed for Class 2 children?",
+      "options": [
+        "Overall I am happy with my lunchbox, and my family liked it too.",
+        "The lunchbox could be better in some ways.",
+        "Change first: a lid clip that opens with one hand, because 5 of 8 Class 2 testers couldn't open it. Next time, I would time how long each child takes to open it.",
+        "I would not change anything, because it is finished."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This stops one sentence short of the point: there's no evidence and no next step.",
+        "Too vague: it doesn't say what to change, why, or what to test next.",
+        null,
+        "Every evaluation should lead to the next version. There is always something to test next."
+      ],
+      "explain": "The strong ending says **what to change first** (the lid clip), **what evidence demands it** (5 of 8 couldn't open it) and **what to test next time** (opening time). That completes the design cycle."
+    }
+  ]
+}

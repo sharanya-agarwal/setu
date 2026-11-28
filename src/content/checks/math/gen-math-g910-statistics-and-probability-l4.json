@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An exam board must decide a pass mark so that roughly the top 60% of candidates pass. They do not need every mark — they need to answer questions like *'how many candidates scored less than 40?'* and *'what mark do half the candidates fall below?'*"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "1,200 students sit a test in Lucknow and the board wants roughly the top 60% to pass. About how many students score below the pass mark? ___",
+      "accepted": [
+        "480"
+      ],
+      "explain": "If the top 60% pass, the other **40%** score below the pass mark: 40% of 1,200 = **480**. That is exactly a 'how many scored less than…?' question, the kind an ogive answers at a glance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A **cumulative frequency graph**, called an **ogive** (pronounced 'oh-jive'), answers exactly these questions. It plots running totals, so you can read straight off the curve how many observations lie below (or above) any value — and read the median, quartiles and percentiles graphically."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-statistics-and-probability-l4/cf-graph-quartiles.jpg",
+        "width": 960,
+        "height": 616,
+        "alt": "A graph titled Daily High Temperatures. The horizontal axis shows temperature from 45 to 70 degrees Fahrenheit; the vertical axis shows cumulative frequency from 0 to 35. Five dots are joined by a smooth curve that rises from about 2 on the left to about 31 on the right. Dashed lines run across from the vertical axis to the curve and then down to the temperature axis.",
+        "caption": "A cumulative frequency curve (an ogive) of the daily high temperatures on about 31 days. The curve only ever rises, because it plots running totals.",
+        "credit": {
+          "title": "File:Cumulative frequency graph with quartiles marked.jpg",
+          "author": "Brigban",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cumulative_frequency_graph_with_quartiles_marked.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: go up from 60 on the temperature axis to the curve, then across. About how many days had a high temperature below 60?",
+      "options": [
+        "60",
+        "About 15",
+        "About 31",
+        "About 5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "60 is the temperature you started from. The answer is read on the vertical, cumulative frequency axis.",
+        null,
+        "About 31 is the total number of days, where the curve ends at the top right.",
+        "About 5 is the running total near 54, further left. Go up from 60."
+      ],
+      "explain": "Above 60 the curve is at a cumulative frequency of about **15**, so about 15 days were cooler than 60. If the graph is a 'less than' ogive (it is), the height of the curve always means 'how many are below this value'."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "An ogive plots the frequency of each class on its own, so it can go up and down like a bar chart.",
+      "answer": false,
+      "why": "An ogive plots running totals. A running total never goes down, so a 'less than' ogive only rises.",
+      "explain": "Each point is the total so far, not one class's frequency. That is why the curve in the picture keeps climbing and ends at the total number of days."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**'Less than' cumulative frequency** at the upper boundary of a class = the total of all frequencies up to and including that class. It answers 'how many are below this value?'"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**'More than' cumulative frequency** at the lower boundary of a class = the total of all frequencies from that class upward. It answers 'how many are at or above this value?'"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A class's marks are grouped 0-10, 10-20, … 40-50. Which question does a 'more than' cumulative frequency answer?",
+      "options": [
+        "How many students scored below 30?",
+        "How many students scored exactly 30?",
+        "How many students scored 30 or more?"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "'Below 30' is a 'less than' question: add the classes up to 30.",
+        "Grouped data can't tell you about one exact mark, only about classes.",
+        null
+      ],
+      "explain": "'More than' totals run from a class **upward**, so they answer 'how many are at or above this value?'. 'Less than' totals answer 'how many are below?'."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "The frequencies of the first three classes of a distribution are 5, 8 and 12. What is the 'less than' cumulative frequency at the end of the third class? ___",
+      "accepted": [
+        "25"
+      ],
+      "explain": "A 'less than' cf is a running total up to and including that class: 5 + 8 + 12 = **25**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A key fact for going backwards: the frequency of a single class equals the **difference of successive 'less than' cumulative frequencies**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "The 'less than' cumulative frequencies at the ends of five classes are 6, 14, 27, 35, 40. What is the frequency of the third class? ___",
+      "accepted": [
+        "13"
+      ],
+      "explain": "A class frequency is the gap between successive running totals: 27 − 14 = **13**. (All five: 6, 8, 13, 8, 5, which add up to 40.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Example table (frequencies 4, 6, 10, 5, 5 for classes 0-10, ..., 40-50):\n- 'less than' cf: less than 10 -> 4; less than 20 -> 10; less than 30 -> 20; less than 40 -> 25; less than 50 -> 30.\n- 'more than' cf: 10 or more -> 26; 20 or more -> 20; 30 or more -> 10; 40 or more -> 5."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Using the same example table, how many observations lie from 20 up to (but not including) 40? ___",
+      "accepted": [
+        "15"
+      ],
+      "explain": "'Less than 40' is 25 and 'less than 20' is 10, so 25 − 10 = **15** lie between them. Check with the frequencies: the classes 20-30 and 30-40 hold 10 + 5 = 15."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "The grand total, 30, appears at the end of the 'less than' list and the start of the 'more than' list."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "In the example, 'less than 20' (10) and '20 or more' (20) add up to the grand total, 30.",
+      "answer": true,
+      "why": "Every observation is either below 20 or at least 20, never both, so the two counts always add to n.",
+      "explain": "10 + 20 = 30 = n. This works at every boundary: 'less than 30' is 20 and '30 or more' is 10, and 20 + 10 = 30 again."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "One list gives you the other",
+      "body": "You never need to add the 'more than' column from scratch: **'more than' = n − 'less than'** at the same boundary. In the example, less than 30 is 20, so 30 or more is 30 − 20 = 10."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**'Less than' ogive:** plot the points ( **upper class boundary**, 'less than' cf ) and join them with a smooth rising curve. So for the table above you plot (10, 4), (20, 10), (30, 20), (40, 25), (50, 30)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-statistics-and-probability-l4/cumulative-histogram.png",
+        "width": 480,
+        "height": 480,
+        "alt": "A bar chart with beige bars over the classes 60-70 up to 120-130. The bars get taller to the right: about 2, 5, 10, 14, 20, 23 and 25. A thick red line starts at 0 above 60 and passes through the top right-hand corner of every bar, ending at 25 above 130.",
+        "caption": "A cumulative frequency chart (labels in Basque). Each bar is a running total; the red 'less than' line joins the points at the upper end of each class, starting from 0 at 60. Here it is drawn with straight segments.",
+        "credit": {
+          "title": "File:Maiztasun metatuen histograma 001.png",
+          "author": "Joxemai",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maiztasun_metatuen_histograma_001.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the red line passes through the top **right-hand** corner of each bar, e.g. (70, 2) for the class 60-70. Why the right-hand corner?",
+      "options": [
+        "Because 'less than' totals belong to the upper class boundary",
+        "Because the class mark of 60-70 is 70",
+        "Because the bars are drawn wider on the right",
+        "Because the line must end at the largest frequency"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The class mark of 60-70 is 65, the middle. The point sits at the upper boundary.",
+        "All the bars are the same width, 10.",
+        "It does end at the total, 25, but that doesn't explain where each point goes."
+      ],
+      "explain": "'2 values less than 70' is only true once the whole 60-70 class is counted, at its **upper** boundary 70. So a 'less than' ogive plots (upper class boundary, 'less than' cf)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "The bars in the picture read 2, 5, 10, 14, 20, 23, 25 for the classes 60-70 up to 120-130. How many values lie in the class 100-110? ___",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Less than 110 is 20 and less than 100 is 14, so the class 100-110 holds 20 − 14 = **6** values: the difference of successive 'less than' totals."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Below what? Wait for the top.",
+      "body": "'Less than 20' is only complete when the whole 10-20 class is in, so it is plotted at the class's **top**, 20. 'More than 10' starts counting at the class's **bottom**, 10. Less looks **up**; more looks **down**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**'More than' ogive:** plot ( **lower class boundary**, 'more than' cf ) and join: (0, 30), (10, 26), (20, 20), (30, 10), (40, 5)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "For the picture's data (classes 60-70 up to 120-130, n = 25), which point starts the 'more than' ogive?",
+      "options": [
+        "(70, 25)",
+        "(60, 2)",
+        "(70, 23)",
+        "(60, 25)"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "70 is the upper boundary of the first class. A 'more than' ogive uses lower boundaries.",
+        "2 is the frequency of the first class. '60 or more' counts every value.",
+        "(70, 23) is the **second** point: 25 − 2 = 23 values are 70 or more.",
+        null
+      ],
+      "explain": "Every value is 60 or more, so the 'more than' ogive starts at (lower boundary 60, n = **25**) and falls from there: (70, 23), (80, 20), …"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Median from a single ogive:** locate n/2 on the vertical (cumulative frequency) axis, draw a horizontal line to the 'less than' curve, drop a vertical line to the horizontal axis, and read the value. Here n = 30, so n/2 = 15, giving a median near 25."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A 'less than' ogive is drawn for 40 students. To read the median, which cumulative frequency do you locate on the vertical axis? ___",
+      "accepted": [
+        "20"
+      ],
+      "explain": "Use **n/2** = 40 ÷ 2 = **20**. Go across from 20 to the curve, then straight down to the horizontal axis to read the median."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "nrmfMWXWXkw",
+        "duration": 503,
+        "title": "Obtaining Median from a given curve | Statistics | TG Grade 10 | Math | Khan Academy",
+        "channel": "Khan Academy India - English",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "nrmfMWXWXkw",
+          "title": "Obtaining Median from a given curve | Statistics | TG Grade 10 | Math | Khan Academy",
+          "channel": "Khan Academy India - English"
+        }
+      },
+      "caption": "two ways to read the median off ogives. Watch for the line drawn across from n/2, and for where the two curves cross."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video reads the median off the graph in two ways. Which two?",
+      "options": [
+        "Across from n/2 to the 'less than' ogive, and the crossing point of the two ogives",
+        "The tallest bar, and the class mark of the middle class",
+        "Adding the class marks, and dividing by n"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The tallest bar points to the modal class, not the median.",
+        "That is how a mean is worked out, not how a median is read from a graph."
+      ],
+      "explain": "Method 1: from **n/2** on the cumulative frequency axis go across to the 'less than' curve and drop down. Method 2: drop down from the point where the 'less than' and 'more than' ogives **cross**. Both give the same median."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "**Median from both ogives:** the two curves cross at one point; the x-coordinate of that intersection is the median. Both methods agree."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "For 30 marks, the two ogives cross at the point (25, 15). So the median mark is 15.",
+      "answer": false,
+      "why": "The median is the x-coordinate, 25. The y-coordinate 15 is just n/2, the number of marks on each side.",
+      "explain": "Where the curves cross, 15 marks lie below and 15 lie above, so the middle of the data is the mark on the horizontal axis: **25**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- A **'less than' ogive uses upper class boundaries**; a **'more than' ogive uses lower class boundaries**. Swapping them is the most common mistake.\n- The 'less than' ogive always rises; the 'more than' ogive always falls. If yours does the opposite, you have plotted against the wrong boundary."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which ogive?",
+      "instructions": "Tap each fact into the ogive it describes.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "less",
+            "label": "'Less than' ogive"
+          },
+          {
+            "id": "more",
+            "label": "'More than' ogive"
+          }
+        ],
+        "items": [
+          {
+            "text": "Plotted at upper class boundaries",
+            "group": "less"
+          },
+          {
+            "text": "Always rises",
+            "group": "less"
+          },
+          {
+            "text": "Ends at the grand total n",
+            "group": "less"
+          },
+          {
+            "text": "Answers 'how many scored below 40?'",
+            "group": "less"
+          },
+          {
+            "text": "Plotted at lower class boundaries",
+            "group": "more"
+          },
+          {
+            "text": "Always falls",
+            "group": "more"
+          },
+          {
+            "text": "Starts at the grand total n",
+            "group": "more"
+          },
+          {
+            "text": "Answers 'how many scored 40 or more?'",
+            "group": "more"
+          }
+        ]
+      },
+      "explain": "'Less than' totals grow as you add classes, so they rise from 0 to n and sit at **upper** boundaries. 'More than' totals shrink as you drop classes, so they fall from n and sit at **lower** boundaries."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Use a **smooth free-hand curve**, not straight-line segments, when the syllabus asks for an ogive.\n- For the median, use the value **n/2** on the cumulative-frequency axis (not (n+1)/2 — that is the ungrouped rule).\n- Extend the 'less than' curve down to the lower boundary of the first class at cumulative frequency 0 so it starts on the axis."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Where to read across",
+      "instructions": "A 'less than' ogive is drawn for the heights of 50 students in Jaipur. Put the marker on the cumulative frequency you go across from to find the median.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 50,
+        "divisions": 10,
+        "target": 5,
+        "format": "integer"
+      },
+      "explain": "For an ogive use **n/2** = 50 ÷ 2 = **25**, not (n + 1)/2 = 25.5. The (n + 1)/2 rule is for a list of ungrouped values."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look back at the red line in the cumulative frequency picture: it is made of straight segments. What does the tip say to draw when the syllabus asks for an ogive?",
+      "options": [
+        "Straight segments, exactly like the picture",
+        "A smooth free-hand curve through the points",
+        "Bars only, with no line"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Straight segments make a cumulative frequency polygon. The tip asks for a smooth curve.",
+        null,
+        "Bars alone are a chart of the totals, not an ogive. You still need the curve to read values off."
+      ],
+      "explain": "Join the points with a **smooth free-hand curve**, starting on the axis at the lower boundary of the first class with cumulative frequency 0, just as the red line starts at (60, 0)."
+    }
+  ]
+}

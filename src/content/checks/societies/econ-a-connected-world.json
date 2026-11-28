@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Globalisation** is the process by which countries and their economies become increasingly *connected and interdependent*. Faster transport, cheaper communication and the internet mean that goods, money, people and ideas now move around the planet more easily than ever before."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is an example of **globalisation** at work?",
+      "options": [
+        "A farmer in Punjab eats only wheat he grew himself",
+        "A video call lets a student in Kochi talk to her cousin in Canada, and both watch the same online cricket match",
+        "A village makes its own pots and sells them only in the village market",
+        "A family grows vegetables in its own garden"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Nothing crosses a border here. Globalisation is about countries becoming more connected.",
+        null,
+        "The pots never leave the village, so this is local trade, not a world-wide connection.",
+        "Growing your own food is the opposite of depending on other countries."
+      ],
+      "explain": "Cheap communication and the internet now let **people and ideas** move round the planet easily. A call to Canada and a shared online match show countries becoming more **connected**: that is globalisation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because of globalisation, a phone might be designed in one country, built from parts made in several others, and sold everywhere. The clothes you wear and the food you eat have often travelled thousands of kilometres to reach you."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/econ-a-connected-world/jnpt-container-port.jpg",
+        "width": 640,
+        "height": 480,
+        "alt": "A huge cargo ship stacked with coloured metal containers is moored at a dock beside tall red cranes, at Jawaharlal Nehru Port near Mumbai.",
+        "caption": "Jawaharlal Nehru Port near Mumbai, one of India's biggest container ports. Each box can carry goods made in one country to buyers in another.",
+        "credit": {
+          "title": "File:Jawaharlal Nehru Trust Port.jpg",
+          "author": "Jaxer (talk).",
+          "licence": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Trust_Port.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo: cranes load a ship with containers that will cross the ocean. What does a busy port like this show best?",
+      "options": [
+        "Every country now makes everything it needs by itself",
+        "Trade only happens between shops in the same city",
+        "Ships have replaced the internet",
+        "Countries depend on each other for goods, which travel thousands of kilometres"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "If that were true, nobody would need the ship. Goods are moving because countries rely on each other.",
+        "These containers are going overseas, far beyond one city.",
+        "Both matter: the lesson names faster transport *and* the internet as reasons the world is more connected.",
+        null
+      ],
+      "explain": "Faster, cheaper transport lets goods move around the planet. Countries buy and sell from each other so much that they become **interdependent**: they rely on one another."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "This interconnection brings both opportunities and problems, which is why globalisation is one of the most debated ideas in modern economics."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Globe, global, globalisation",
+      "body": "Hear the word **globe** inside **globalisation**: the whole world. Then remember the four things that travel: **goods, money, people and ideas**. When any of them crosses borders more easily, that is globalisation."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Globalisation only means goods being shipped between countries.",
+      "answer": false,
+      "why": "Goods are only part of it. Money, people and ideas also move round the planet more easily than ever, for example through the internet.",
+      "explain": "Globalisation is countries becoming more **connected and interdependent** in many ways: goods, money, people and ideas."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Countries trade because no country can produce everything it needs, and each is better at making some things than others. **Exports** are goods and services a country *sells* to other countries. **Imports** are goods and services a country *buys* from abroad."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A simple way to remember it: **ex**ports **ex**it the country. A country's **trade balance** compares the two — selling more than it buys is a *surplus*, buying more than it sells is a *deficit*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "India's imports and exports",
+      "instructions": "Look at each trade from India's point of view. Is it an export (sold abroad) or an import (bought from abroad)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "export",
+            "label": "Export from India"
+          },
+          {
+            "id": "import",
+            "label": "Import into India"
+          }
+        ],
+        "items": [
+          {
+            "text": "Assam tea sold to buyers in the UK",
+            "group": "export"
+          },
+          {
+            "text": "Basmati rice sold to Saudi Arabia",
+            "group": "export"
+          },
+          {
+            "text": "Medicines made in Hyderabad sold in Africa",
+            "group": "export"
+          },
+          {
+            "text": "Software services from Bengaluru sold to a bank in the USA",
+            "group": "export"
+          },
+          {
+            "text": "Crude oil bought from Iraq",
+            "group": "import"
+          },
+          {
+            "text": "Palm oil bought from Indonesia",
+            "group": "import"
+          },
+          {
+            "text": "Gold bought from Switzerland",
+            "group": "import"
+          }
+        ]
+      },
+      "explain": "Tea, rice, medicines and software are **sold** to other countries, so they **ex**it India: exports. Notice that a service, like software, can be an export too. Crude oil, palm oil and gold are **bought** from abroad, coming in: imports."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A country exports goods worth ₹900 crore and imports goods worth ₹1,200 crore in a year. What is its trade balance?",
+      "options": [
+        "A surplus of ₹300 crore",
+        "A deficit of ₹300 crore",
+        "A surplus of ₹2,100 crore",
+        "A deficit of ₹2,100 crore"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The gap is ₹300 crore, but check the direction: it buys more than it sells.",
+        null,
+        "Adding the two numbers does not compare them. Work out exports minus imports.",
+        "Adding the two numbers does not compare them. Work out exports minus imports."
+      ],
+      "explain": "Exports − imports = ₹900 − ₹1,200 = −₹300 crore. The country **buys more than it sells**, so it has a **deficit of ₹300 crore**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Always exports minus imports",
+      "body": "Work out **exports − imports**, always in that order. A positive answer means a **surplus** (selling more than buying). A negative answer means a **deficit** (buying more than selling). Same order every time, and the sign tells you which one it is."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "By trading, a country can enjoy goods it cannot make well itself — bananas in a cold country, or machinery in a farming one — while selling what it produces best. This exchange is the engine of the global economy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Saudi Arabia is mostly hot desert with very little fresh water, and it buys a lot of rice from India. Why does it import rice instead of growing its own?",
+      "options": [
+        "Rice needs lots of water, which the desert lacks, so buying it from India makes more sense",
+        "Growing rice is against the law everywhere except India",
+        "Saudi Arabia does not eat rice",
+        "Importing is always cheaper than making anything yourself"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Many countries grow rice. The reason is about climate and resources, not a law.",
+        "It buys a lot of rice precisely because people there eat it.",
+        "Not always: countries export what they make best. It depends on what each country is good at producing."
+      ],
+      "explain": "No country can produce everything well. Rice needs plenty of water, so a desert country imports it and sells what it produces best, such as oil. Trading lets each country enjoy goods it **cannot make well itself**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Global trade does not always share its rewards fairly. Farmers and workers in poorer countries, who grow crops such as cocoa, coffee and cotton, are sometimes paid so little that they cannot escape poverty, even though the finished products sell for high prices elsewhere."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/econ-a-connected-world/cocoa-pods-and-seeds.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Four ripe cocoa pods, red, orange and yellow, lying on a large woven basket heaped with pale brown cocoa beans.",
+        "caption": "Cocoa pods and the beans inside them. Chocolate starts here, on farms often thousands of kilometres from the shops where it is sold.",
+        "credit": {
+          "title": "File:Cocoa Pods and Seeds.jpg",
+          "author": "Lolay",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoa_Pods_and_Seeds.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: a farmer's basket of cocoa beans. The chocolate made from them sells for high prices far away. What problem can this cause for the farmer?",
+      "options": [
+        "The farmer may be paid so little that it is hard to escape poverty",
+        "The farmer gets most of the money from every chocolate bar",
+        "Cocoa beans cannot be sold to other countries",
+        "The farmer has to buy the chocolate back"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Sadly it is often the other way round: the finished bars sell for high prices, but little of that reaches the grower.",
+        "Cocoa is traded all round the world; the problem is how fairly the money is shared.",
+        "Nobody forces the farmer to buy chocolate. The problem is the low price paid for the beans."
+      ],
+      "explain": "Farmers growing cocoa, coffee and cotton in poorer countries are sometimes paid **so little** they cannot escape poverty, even though the finished products sell for high prices elsewhere."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Fair trade** is a movement that tries to correct this. Products carrying a *Fairtrade* label guarantee producers a fairer, more stable price and better working conditions, and often fund community projects such as schools and clean water."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "When a shopper chooses a Fairtrade chocolate bar, a little more of the price reaches the farmer who grew the cocoa. It is one way consumers can use their everyday choices to make trade more just."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Fair trade: three Ps",
+      "body": "Remember what the Fairtrade label promises the grower: a fairer **Price**, better **Places** to work (working conditions) and help for **People** nearby (community projects such as schools and clean water)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A school canteen in Delhi switches to Fairtrade cocoa for its hot chocolate, even though it costs a little more. Who gains most from the extra money?",
+      "options": [
+        "The canteen, because it charges more",
+        "The shipping company",
+        "The cocoa farmers who grew the beans",
+        "Nobody, because the label is only for show"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The canteen pays *more*, not less. The extra is meant to reach the grower.",
+        "The point of Fairtrade is a fairer price for producers, not for shippers.",
+        null,
+        "The label guarantees producers a fairer, more stable price, so it does make a difference."
+      ],
+      "explain": "Choosing Fairtrade means a little more of the price reaches the **farmer who grew the cocoa**, often with money for community projects too. It is one way shoppers can make trade more just."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Trace a single chocolate bar to see globalisation at work. The **cocoa** beans may be grown by a farmer in Ghana or Côte d'Ivoire, then *exported* to a factory in Europe, where they are processed with sugar and milk."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The finished bars are packaged, shipped and sold in shops across many countries — perhaps even *imported* back into the region where the cocoa was grown. Along the way, growers, shippers, factory workers, shopkeepers and consumers are all linked in one **supply chain**."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put the journey of a chocolate bar in order, from farm to shop.",
+      "items": [
+        "A farmer in Ghana grows and harvests cocoa beans",
+        "The beans are exported to a factory in Europe",
+        "The factory processes them with sugar and milk",
+        "The bars are packaged and shipped to many countries",
+        "A shopkeeper sells a bar to a consumer"
+      ],
+      "explain": "Grown, exported, processed, packaged and shipped, then sold. Every person along the way is a link in one **supply chain**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "BiSYoeqb_VY",
+        "duration": 363,
+        "title": "The life cycle of a t-shirt - Angel Chang",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-10-19",
+          "method": "oembed",
+          "id": "BiSYoeqb_VY",
+          "title": "The life cycle of a t-shirt - Angel Chang",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how one ordinary t-shirt travels from a cotton field through factories, ships and shops to your wardrobe, and the people and places it links on the way."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Like the chocolate bar, the t-shirt in the video passes through farmers, factory workers, shippers and shops. What is the whole linked sequence of people and steps called?",
+      "options": [
+        "A trade surplus",
+        "A supply chain",
+        "A Fairtrade label",
+        "An import"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A surplus is about a country selling more than it buys, not about the steps that make one product.",
+        null,
+        "A Fairtrade label is a promise about fair prices. It is not the chain of steps itself.",
+        "An import is one good bought from abroad, not the whole journey from raw material to shopper."
+      ],
+      "explain": "Growers, shippers, factory workers, shopkeepers and consumers all linked together form a **supply chain**. A t-shirt's cotton, like a chocolate bar's cocoa, can cross several countries before you buy it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "This journey shows both the wonder and the unfairness of global trade: many hands share the work, but they do not always share the rewards equally."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Global trade is neither all good nor all bad, so a strong economist weighs **multiple perspectives**. On the positive side, it can lower prices, widen choice, create jobs, and help poorer countries grow by selling to the world."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "On the negative side, it can lead to workers being paid very little, damage the environment through long-distance transport, and put local businesses out of work when cheaper imports arrive. Countries can also become over-*dependent* on trade with others."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 4,
+      "title": "Weigh both sides",
+      "instructions": "Sort each effect of global trade into a benefit or a drawback.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "pro",
+            "label": "Benefit"
+          },
+          {
+            "id": "con",
+            "label": "Drawback"
+          }
+        ],
+        "items": [
+          {
+            "text": "Lower prices in the shops",
+            "group": "pro"
+          },
+          {
+            "text": "A wider choice of things to buy",
+            "group": "pro"
+          },
+          {
+            "text": "New jobs in factories that sell abroad",
+            "group": "pro"
+          },
+          {
+            "text": "Poorer countries can grow by selling to the world",
+            "group": "pro"
+          },
+          {
+            "text": "Some workers are paid very little",
+            "group": "con"
+          },
+          {
+            "text": "Pollution from long-distance transport",
+            "group": "con"
+          },
+          {
+            "text": "Local businesses close when cheaper imports arrive",
+            "group": "con"
+          },
+          {
+            "text": "Relying too much on other countries",
+            "group": "con"
+          }
+        ]
+      },
+      "explain": "Global trade can **lower prices, widen choice, create jobs and help poorer countries grow**. It can also **underpay workers, harm the environment, close local businesses and make countries over-dependent**. A good economist keeps both lists in mind."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "There is rarely a simple answer. Whether a particular trade deal is 'good' depends on *who* you ask — a shopper, a factory worker, a farmer or the environment — which is exactly why the command term *evaluate* asks you to weigh both sides."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 4,
+      "style": "shortcut",
+      "title": "Ask 'good for whom?'",
+      "body": "When a question says *evaluate*, never stop at 'good' or 'bad'. Ask **good for whom?** Name at least two people, such as a shopper and a worker, give one effect on each, and then say which matters more and why."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: cheap imported plastic toys arrive in shops near Channapatna in Karnataka, a town famous for handmade wooden toys. Which answer weighs the perspectives best?",
+      "options": [
+        "It is good for everyone, because toys are cheaper",
+        "It is bad for everyone, because imports are always harmful",
+        "Parents may be pleased to pay less, but local wooden-toy makers may lose sales and jobs",
+        "It affects nobody, because toys are only a want"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Cheaper toys help shoppers, but not the local toy makers who are undercut. 'Everyone' is too simple.",
+        "Shoppers do gain from lower prices. 'Always harmful' ignores one side.",
+        null,
+        "Wants are still bought and sold, and the toy makers' jobs depend on them."
+      ],
+      "explain": "The same change helps one group (**shoppers pay less**) and harms another (**local makers may lose work**). Whether it is 'good' depends on *who* you ask, which is exactly why *evaluate* means weighing both sides."
+    }
+  ]
+}

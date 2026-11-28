@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A **story** is what happened, in the order it happened. A **plot** is what the writer chose to tell you, in the order they chose to tell it. The classic illustration: *the king died and then the queen died* is a story; *the king died and then the queen died of grief* is a plot, because the second version supplies **causation**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is a **plot**, not just a story?",
+      "options": [
+        "The power went out, and then the exam was cancelled.",
+        "The exam was cancelled because the power went out.",
+        "The power went out. The exam was cancelled.",
+        "First the power went out; second, the exam was cancelled."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "\"And then\" only puts the events in order. Nothing says one event caused the other.",
+        null,
+        "Two events side by side, with no link between them. That is still just what happened.",
+        "\"First\" and \"second\" give the order, not the reason. Look for the version that explains *why*."
+      ],
+      "explain": "\"Because\" supplies **causation**: the writer has chosen to tell you *why* the exam was cancelled. That is what turns a story into a plot, just like *the queen died of grief*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "\"And then\" or \"because\"?",
+      "body": "Story runs on **and then**. Plot runs on **because**. If you can join two events with *because*, a writer has shaped them into a plot."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Most prose fiction can be mapped onto a five-stage arc (Freytag's pyramid):\n- **Exposition** — situation, setting and central character established.\n- **Inciting incident** — the event that disturbs the equilibrium.\n- **Rising action** — complication and increasing tension.\n- **Climax** — the point of greatest tension, or the decisive turn.\n- **Falling action and resolution (*denouement*)** — consequences are worked out."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l1/freytags-pyramid.png",
+        "width": 960,
+        "height": 720,
+        "alt": "A pyramid-shaped line diagram. The left foot is labelled introduction, the left slope rise, the peak climax, the right slope return or fall, and the right foot catastrophe.",
+        "caption": "Freytag's pyramid with his own labels: introduction, rise, climax, return or fall, and catastrophe.",
+        "credit": {
+          "title": "File:Freytag's Pyramid with English text.svg",
+          "author": "SinjoroFoster",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freytag's_Pyramid_with_English_text.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the diagram. Freytag's word **rise** sits on the slope between *introduction* and *climax*. Which of the lesson's five stages is it?",
+      "options": [
+        "Exposition",
+        "Inciting incident",
+        "Rising action",
+        "Falling action and resolution"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Exposition is the starting point at the foot of the pyramid (Freytag's *introduction*), not the slope going up.",
+        "The inciting incident is the single event that starts the climb. The whole slope is the complication that follows it.",
+        null,
+        "Falling action comes *after* the climax, on the slope going down (Freytag's *return or fall*)."
+      ],
+      "explain": "The slope going up to the peak is **rising action**: complication and increasing tension, building towards the climax."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put this school-cricket story in Freytag order, from exposition to resolution.",
+      "items": [
+        "Meet Arjun, the shy wicketkeeper of a school team in Pune.",
+        "The captain is injured on the morning of the final, and Arjun must lead.",
+        "Wickets fall; the other team needs 12 runs off the last over.",
+        "Arjun dives and takes the catch that decides the match.",
+        "Back at school, Arjun speaks at assembly for the first time."
+      ],
+      "explain": "Exposition (who Arjun is) → inciting incident (the captain's injury disturbs everything) → rising action (tension builds) → climax (the decisive catch) → resolution (the consequence: he has changed)."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "Zr1xLtSMMLo",
+        "duration": 313,
+        "title": "The elements of a story | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "Zr1xLtSMMLo",
+          "title": "The elements of a story | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a story has a shape: where it starts, how the problem builds to the most exciting point, and how it winds down."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows a story as a shape. Which part comes straight **after** the climax?",
+      "options": [
+        "Falling action",
+        "Rising action",
+        "Inciting incident",
+        "Exposition"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Rising action is the climb *up* to the climax, so it comes before it.",
+        "The inciting incident starts the trouble near the beginning, long before the climax.",
+        "Exposition sets up the situation at the very start."
+      ],
+      "explain": "After the point of greatest tension, the consequences are worked out: **falling action and resolution**, the downward slope of the pyramid."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "The short story compresses this ruthlessly. Exposition may be a single subordinate clause; rising action may occupy two paragraphs; the resolution may be withheld entirely, leaving an **open ending**. Many modern short stories replace the external climax with an **epiphany** — a sudden inward realisation that changes how the character (and reader) understands everything before it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A short story must always end with a resolution that settles what happens to the characters.",
+      "answer": false,
+      "why": "The resolution may be withheld entirely, leaving an open ending. Many modern stories put an inward epiphany where you might expect an external climax.",
+      "explain": "The short story compresses Freytag's arc ruthlessly: exposition can shrink to a clause, and the ending can be left open on purpose."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Writers also manipulate **chronology**:\n- ***In medias res*** — opening in the middle of the action, forcing the reader to catch up.\n- **Flashback (analepsis)** — a jump backwards to fill in cause.\n- **Flashforward (prolepsis)** and **foreshadowing** — planting a detail whose significance only becomes clear later.\n- **Cyclical structure** — the ending returns to the image, place or line of the opening, so that the *sameness* measures how much has changed inside the character."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Name the time-trick",
+      "instructions": "Each line comes from a different story. Sort it by how it plays with time.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "medias",
+            "label": "In medias res"
+          },
+          {
+            "id": "flash",
+            "label": "Flashback"
+          },
+          {
+            "id": "fore",
+            "label": "Foreshadowing"
+          }
+        ],
+        "items": [
+          {
+            "text": "\"Run!\" Kavya shouted, and the first stone hit the window.",
+            "group": "medias"
+          },
+          {
+            "text": "The bus was already sliding off the road when the story begins.",
+            "group": "medias"
+          },
+          {
+            "text": "Years before, on her first day in Shimla, Nani had promised never to go back.",
+            "group": "flash"
+          },
+          {
+            "text": "He remembered the summer his father had sold the shop.",
+            "group": "flash"
+          },
+          {
+            "text": "Nobody noticed the small crack in the dam wall that spring.",
+            "group": "fore"
+          },
+          {
+            "text": "She put the spare key under the flowerpot, just in case.",
+            "group": "fore"
+          }
+        ]
+      },
+      "explain": "Starting mid-action (a shout, a sliding bus) is ***in medias res***. A jump backwards to fill in cause (*Years before*, *He remembered*) is a **flashback**. A small detail planted to matter later (the crack, the spare key) is **foreshadowing**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "Board note: CBSE and ICSE papers usually use the vocabulary of *plot*; Cambridge IGCSE Literature mark schemes reward comment on \"the ways the writer shapes\" the extract; IB MYP Criteria A and C ask explicitly about *text structure* and the effect of structural choices."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Read this opening:\n\n*\"The bell had already rung when Ira reached the gate, and the guard, who had known her since Class Six, did not open it. Three months earlier she had been the girl whose name the Principal read out at assembly. She stood with her fingers through the grille and watched the corridor fill and empty. Somewhere in her bag the letter was still folded into eight. The guard looked at his watch. 'Not today,' he said.\"*"
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l1/school-gate.jpg",
+        "width": 640,
+        "height": 480,
+        "alt": "A closed blue metal gate in front of a three-storey school building in West Bengal, with a bicycle parked beside the gate.",
+        "caption": "A school gate, shut. In the extract, Ira is on the wrong side of one like this.",
+        "credit": {
+          "title": "File:Asannagar High School Gate, Asannagar, Nadia, West Bengal, India (2017).jpg",
+          "author": "Nirban Mandal",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asannagar_High_School_Gate%2C_Asannagar%2C_Nadia%2C_West_Bengal%2C_India_(2017).jpg"
+        }
+      }
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Step 1. Where in Ira's story does this extract begin?",
+      "options": [
+        "At the start, with Ira's first day in Class Six",
+        "In the middle: she is already locked out and we are not told why",
+        "At the end, after the letter has been read aloud"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Class Six is only mentioned in passing, to show how long the guard has known her. The story opens with the bell already rung.",
+        null,
+        "The letter is still folded in her bag. Nothing has been read yet."
+      ],
+      "reveal": "**Step 1 — Where does it begin?** *In medias res.* The situation (locked out, disgraced) is already underway; the writer withholds the cause. Effect: the reader is placed in Ira's position of *not being told*, which is exactly her position in the plot.",
+      "explain": "The extract opens *in medias res*: the situation is already underway and the cause is withheld, so we share Ira's position of not being told."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Step 2. Which sentence breaks the chronology?",
+      "options": [
+        "Sentence 1: \"The bell had already rung…\"",
+        "The guard's line: \"Not today.\"",
+        "Sentence 2: \"Three months earlier…\""
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Sentence 1 is in the story's present: the moment she reaches the gate.",
+        "The guard speaks in the present moment, at the gate.",
+        null
+      ],
+      "reveal": "**Step 2 — What breaks the chronology?** Sentence 2 is a **flashback** in miniature (\"Three months earlier\"). It supplies contrast, not information — we learn what she *was*, not what she did.",
+      "explain": "\"Three months earlier\" jumps backwards: a flashback in miniature, giving contrast rather than information."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Step 3. Which detail is planted to matter later?",
+      "options": [
+        "The letter, still folded into eight",
+        "The corridor filling and emptying",
+        "The guard looking at his watch"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The corridor shows time passing while she watches. It does not point to a later event.",
+        "The watch adds to the sense of lateness, but nothing suggests it will matter again."
+      ],
+      "reveal": "**Step 3 — What is planted?** \"the letter was still folded into eight\" is **foreshadowing**; the obsessive folding suggests the letter has been read and re-read and will matter later.",
+      "explain": "An object carried and folded obsessively is a **foreshadowing** detail: the reader expects it to matter."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Step 4. Where is the turn, the structural climax of the extract?",
+      "options": [
+        "\"She stood with her fingers through the grille\"",
+        "The guard's two words: \"Not today\"",
+        "\"Three months earlier she had been the girl…\""
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is part of the long, passive watching. The climax is what breaks it.",
+        null,
+        "That sentence looks back. The turn is a decisive moment in the present."
+      ],
+      "reveal": "**Step 4 — Where is the turn?** The two-word line of dialogue, \"Not today,\" is the structural climax of the extract: after a long, watching, passive paragraph, a short direct speech closes the door.",
+      "explain": "After a long, watching paragraph, the short line of direct speech closes the door: that sudden change of pace is the turn."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Model sentence of analysis:** *By opening* in medias res *and delaying the cause of Ira's exclusion until after we have watched her fingers through the grille, the writer makes the reader share her bewilderment; the sudden brevity of \"Not today\" then falls with the finality of the gate itself.*\n\nNotice what the model sentence does: it **names** the device, **locates** it, and explains its **effect on the reader** — and it never retells the plot."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A story's third paragraph suddenly jumps back to the narrator's childhood. Which sentence does what the model sentence does?",
+      "options": [
+        "In the third paragraph the narrator remembers being a child in Kolkata.",
+        "The writer uses a flashback.",
+        "The flashback is really interesting and I enjoyed it.",
+        "Placing the flashback just after the quarrel makes the reader see that the anger is old, not new."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This retells the plot. It never names the device or its effect.",
+        "This names the device, but it does not locate it or explain its effect on the reader.",
+        "Personal enjoyment is not an effect the writer has created. Say *what* the placement makes the reader understand.",
+        null
+      ],
+      "explain": "The best answer **names** the device (flashback), **locates** it (just after the quarrel) and explains its **effect on the reader** (the anger is old), without retelling."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Examiners across boards report the same weakness: candidates *label* devices and stop. \"The writer uses a flashback\" earns almost nothing. \"The writer uses a flashback\" + *where* + *why it is placed there* earns the mark.\n\nA reliable four-move sentence:\n- **Name** the structural feature.\n- **Locate** it (\"in the opening clause\", \"at the paragraph break\", \"in the final line\").\n- **Effect** on the reader (tension, sympathy, suspicion, bathos, relief).\n- **Link** to character or theme."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Priya writes: *\"The writer uses foreshadowing in the second paragraph.\"* Which moves of the four-move sentence has she still to make?",
+      "options": [
+        "Name and locate",
+        "Effect and link",
+        "Only name",
+        "None: it is complete"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "She has named it (*foreshadowing*) and located it (*in the second paragraph*). Those two are done.",
+        null,
+        "*Foreshadowing* is the name. She has done that one.",
+        "Labelling and stopping is exactly the weakness examiners report. Why is the detail placed there?"
+      ],
+      "explain": "She has **named** and **located** the device. To earn the mark she needs its **effect** on the reader (for example, suspicion) and a **link** to character or theme."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Work at three zoom levels and try to use at least two:\n- **Whole-text**: cyclical structure, framing narrative, withheld information, open ending.\n- **Paragraph-level**: a shift in time, place, focus or speaker at a paragraph break; a change of pace.\n- **Sentence-level**: a short simple sentence after a long complex one; a one-line paragraph; a sentence that ends on the loaded word."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Pick the zoom level",
+      "instructions": "Sort each structural comment by the zoom level it works at.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "whole",
+            "label": "Whole-text"
+          },
+          {
+            "id": "para",
+            "label": "Paragraph-level"
+          },
+          {
+            "id": "sent",
+            "label": "Sentence-level"
+          }
+        ],
+        "items": [
+          {
+            "text": "The story ends where it began, at the railway platform.",
+            "group": "whole"
+          },
+          {
+            "text": "We never learn what was in the letter.",
+            "group": "whole"
+          },
+          {
+            "text": "After the paragraph break, we are suddenly in the hospital.",
+            "group": "para"
+          },
+          {
+            "text": "The new paragraph switches from the mother's view to the son's.",
+            "group": "para"
+          },
+          {
+            "text": "\"She left.\" comes straight after a sixty-word sentence.",
+            "group": "sent"
+          },
+          {
+            "text": "The sentence ends on the word \"alone\".",
+            "group": "sent"
+          }
+        ]
+      },
+      "explain": "A cyclical ending and withheld information shape the **whole text**. A jump in place or speaker at a break works at **paragraph level**. A short sentence after a long one, or a sentence ending on a loaded word, works at **sentence level**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Useful sentence stems: *The writer withholds... so that...* / *The shift from X to Y at the paragraph break forces the reader to...* / *Placing this detail last leaves the reader with...*\n\nAvoid: \"Firstly the writer talks about... then he talks about...\". That is narration, not structural analysis."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "The \"so that\" test",
+      "body": "Read your sentence back. If it has no *so that*, *which makes* or *forcing the reader to*, you have probably only labelled or retold. Add the effect before you move on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Every OTT drama opens with a **cold open** — a body, a phone call, a countdown — before it tells you who anyone is. That is *in medias res*, and it exists because attention is expensive: the streaming service knows it has roughly ninety seconds."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A new web series opens with a phone ringing in an empty flat at 3 a.m., before we meet anyone. What is this opening doing?",
+      "options": [
+        "Giving the exposition first",
+        "A flashback",
+        "Starting *in medias res*, as a cold open",
+        "An open ending"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Exposition would tell us who people are first. This opening holds that back.",
+        "Nothing jumps backwards in time here: we are dropped into a tense moment.",
+        null,
+        "An open ending is about how a story *finishes*, not how it starts."
+      ],
+      "explain": "A cold open drops you into the action before telling you who anyone is: that is *in medias res*, used because attention is expensive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "News reporting inverts the arc entirely. The **inverted pyramid** puts the climax in the headline and the exposition in paragraph nine, because a reader may stop at any line. A cricket highlights package does the same: wickets first, context never."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l1/inverted-pyramid.png",
+        "width": 960,
+        "height": 819,
+        "alt": "An upside-down triangle in three bands. The wide top band reads Most Newsworthy Info, with Who? What? When? Where? Why? How?; the middle band reads Important Details; the narrow bottom band reads Other General Info, Background Info.",
+        "caption": "The inverted pyramid that news writers use: the most important facts at the top, background at the bottom.",
+        "credit": {
+          "title": "File:Inverted pyramid 2.svg",
+          "author": "Inverted pyramid.jpg: The Air Force Departmental Publishing Office (AFDPO) / derivative work: Makeemlighter",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inverted_pyramid_2.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the inverted pyramid. In a news report about a flood in Assam, where would the background (how the river has flooded in past years) go?",
+      "options": [
+        "In the headline",
+        "In the first paragraph, with who, what, when and where",
+        "In the middle, with the important details",
+        "Near the end, where readers may already have stopped"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The headline holds the climax: the most newsworthy fact.",
+        "The opening carries the biggest news, because a reader may stop at any line.",
+        "The middle holds important details about *this* flood. Background is less urgent still.",
+        null
+      ],
+      "explain": "The inverted pyramid puts the climax first and the exposition last (\"paragraph nine\"), the exact reverse of Freytag's order, so a reader who stops early still has the key facts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "And when you tell a friend about an argument you had, you almost never begin at the beginning. You begin with the loudest sentence, then reverse into \"so what happened was...\". You are choosing a plot out of a story. Analysing prose structure is simply making that instinct conscious — and asking what the writer gains by their particular arrangement."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Rohan tells you about a fight with his brother. He starts with *\"He threw my phone in the tank!\"* and only then says *\"So, what happened was…\"*. Which structural choice has he made?",
+      "options": [
+        "A cyclical structure",
+        "Foreshadowing",
+        "An open ending",
+        "Starting *in medias res*, then going back to fill in the cause"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A cyclical structure ends by returning to the opening. Rohan is talking about how he *starts*.",
+        "Foreshadowing plants a small hint for later. Rohan opens with the most dramatic moment itself.",
+        "An open ending leaves things unresolved at the end. This is about the opening.",
+        null
+      ],
+      "explain": "He begins with the loudest sentence (*in medias res*) and then reverses to explain (a flashback): he is choosing a plot out of a story, which is exactly what writers do."
+    }
+  ]
+}

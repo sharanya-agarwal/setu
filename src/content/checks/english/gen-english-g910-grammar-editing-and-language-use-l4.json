@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Turning direct speech into reported speech means making three changes together.\n\n**1. Tense backshift** (when the reporting verb is past):\n- present simple → past simple; present continuous → past continuous\n- present perfect and past simple → past perfect\n- *will* → *would*; *can* → *could*; *may* → *might*; *must* → *had to*\n- past perfect stays past perfect (there is nowhere further back to go)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*'I can fix your bicycle,' said Kunal.* → *Kunal said that he ___ fix my bicycle.*",
+      "options": [
+        "can",
+        "could",
+        "would",
+        "had to"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The reporting verb *said* is past, so *can* backshifts.",
+        null,
+        "*would* is the backshift of *will*, not of *can*.",
+        "*had to* is the backshift of *must*, and it changes the meaning to an obligation."
+      ],
+      "explain": "With a past reporting verb, *can* → **could**: *Kunal said that he **could** fix my bicycle.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**No backshift** when: the reporting verb is present or future (*He says he is busy*), the statement is a universal truth (*The teacher said that water boils at 100 degrees Celsius*), or the situation is still true and the speaker endorses it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "*'Light travels faster than sound,' Sir said.* In reported speech, *travels* must change to *travelled*.",
+      "answer": false,
+      "why": "This is a universal truth, so there is no backshift: *Sir said that light **travels** faster than sound.*",
+      "explain": "No backshift when the statement is a universal truth, when the reporting verb is present or future, or when the situation is still true and the speaker endorses it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**2. Pronouns** shift to the reporter's point of view: *I* → *he/she*, *we* → *they*, *my* → *his/her*, *you* → *me/him/them* depending on who was addressed.\n\n**3. Deictic words** (words that point to the here and now) move away from the speaker:\n- *now* → *then*; *today* → *that day*; *tomorrow* → *the next day*; *yesterday* → *the previous day / the day before*\n- *this* → *that*; *these* → *those*; *here* → *there*; *ago* → *before*; *next week* → *the following week*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*'I will meet you here tomorrow,' Neha told me.* Which report makes all three shifts?",
+      "options": [
+        "Neha told me that I would meet you here tomorrow.",
+        "Neha told me that she will meet me here tomorrow.",
+        "Neha told me that she would meet me there the next day.",
+        "Neha told me that she would meet me here tomorrow."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The pronouns went the wrong way: Neha's *I* becomes *she*, and *you* (the person she told) becomes *me*.",
+        "The pronouns shifted, but *will* has not backshifted and *here tomorrow* still points to Neha's moment.",
+        null,
+        "Tense and pronouns are right, but the deictic words still point to the speaker's here and now: *here* → *there*, *tomorrow* → *the next day*."
+      ],
+      "explain": "Tense: *will* → *would*. Pronouns: *I* → *she*, *you* → *me*. Deictic words: *here* → *there*, *tomorrow* → *the next day*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "**Sentence types each have their own frame:**\n- Statement: *said (that)* / *told + object (that)*. Never *told that* without a person, never *said me*.\n- Question: use *asked* + *if/whether* (yes-no) or the question word (wh-), and restore **statement word order** with no auxiliary *do* and no question mark. *He asked where I lived*, not *where did I live*.\n- Command / request / advice: reporting verb + object + *to*-infinitive. *ordered / told / asked / requested / advised / warned him to wait.* Negative: *not to wait.*\n- Exclamation and wish: *exclaimed with joy / sorrow that...*, *wished that...*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*'Where do you live?' the new girl asked me.* Report it.",
+      "options": [
+        "The new girl asked me where did I live.",
+        "The new girl asked me where I live?",
+        "The new girl asked me that where I lived.",
+        "The new girl asked me where I lived."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Reported questions use **statement word order** with no *do / did*: *where I lived*.",
+        "No question mark in a reported question, and *live* should backshift to *lived*.",
+        "Don't add *that* before a question word. *asked me where...* is enough.",
+        null
+      ],
+      "explain": "Wh-question → keep the question word, then **statement order** (*I lived*), no *did*, no question mark: *asked me **where I lived***."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Say something, tell someone",
+      "body": "*tell* always needs a person straight after it: *told **me** that...*, *told **the class** to...*. *say* never takes a person straight after it: *said that...*, or *said **to** me*. So *said me* and *told that* are both wrong."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Right frame or wrong frame?",
+      "instructions": "Each sentence reports someone's words. Sort them into correct and incorrect.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "ok",
+            "label": "Correct"
+          },
+          {
+            "id": "bad",
+            "label": "Incorrect"
+          }
+        ],
+        "items": [
+          {
+            "text": "She told me that the bus was late.",
+            "group": "ok"
+          },
+          {
+            "text": "She said me that the bus was late.",
+            "group": "bad"
+          },
+          {
+            "text": "He said that he was hungry.",
+            "group": "ok"
+          },
+          {
+            "text": "He told that he was hungry.",
+            "group": "bad"
+          },
+          {
+            "text": "Ma asked whether I had eaten.",
+            "group": "ok"
+          },
+          {
+            "text": "Ma asked had I eaten.",
+            "group": "bad"
+          },
+          {
+            "text": "The guard told us to wait.",
+            "group": "ok"
+          },
+          {
+            "text": "The guard said us to wait.",
+            "group": "bad"
+          }
+        ]
+      },
+      "explain": "*told* takes a person (*told me*, *told us*); *said* never does (*said me* is wrong). *told that* is missing the person. A yes-no question is reported with *if / whether* and statement order (*whether I had eaten*). A command uses object + *to*-infinitive (*told us to wait*)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**1.** *'I am reading your novel now,' he told me.*\n→ Tense: present continuous → past continuous. Pronoun: *I* → *he*, *your* → *my*. Deictic: *now* → *then*.\n→ ***He told me that he was reading my novel then.***"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Example 2: *'Did you meet my brother yesterday?' he asked me.* Which report is right?",
+      "options": [
+        "He asked me if I had met his brother the previous day.",
+        "He asked me did I meet his brother yesterday.",
+        "He asked me if I met my brother yesterday."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This keeps question word order and *did*. A reported yes-no question uses *if / whether* and statement order.",
+        "*my brother* should become *his brother* (it was his brother), *met* should backshift to *had met*, and *yesterday* should become *the previous day*."
+      ],
+      "reveal": "**2.** *'Did you meet my brother yesterday?' he asked me.*\n→ Yes-no question → *if / whether*. Word order becomes statement order, *did* disappears. Past simple → past perfect. *yesterday* → *the previous day*.\n→ ***He asked me if I had met his brother the previous day.***",
+      "explain": "Yes-no question → **if**; *did* disappears; past simple → **had met**; *my* → **his**; *yesterday* → **the previous day**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Example 3: *'Please don't switch off the fan,' she said to the peon.* Which report is right?",
+      "options": [
+        "She said to the peon please don't switch off the fan.",
+        "She requested the peon not to switch off the fan.",
+        "She requested the peon that he doesn't switch off the fan."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is still direct speech without the quotation marks.",
+        null,
+        "A request is reported with object + *to*-infinitive, not a *that*-clause: *requested the peon not to...*"
+      ],
+      "reveal": "**3.** *'Please don't switch off the fan,' she said to the peon.*\n→ Request with *please* → *requested*. Negative command → *not to* + verb.\n→ ***She requested the peon not to switch off the fan.***",
+      "explain": "*please* → **requested**; negative command → object + **not to** + verb."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**4.** *'What a magnificent building this is!' the visitor said.*\n→ Exclamation → *exclaimed that ... very*. *this* → *that*.\n→ ***The visitor exclaimed that that was a very magnificent building.***\n\n**5.** *'The sun rises in the east,' the teacher said.*\n→ Universal truth: **no backshift**.\n→ ***The teacher said that the sun rises in the east.***"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "*'Water freezes at 0 degrees Celsius,' the teacher said.* → *The teacher said that water ___ at 0 degrees Celsius.*",
+      "accepted": [
+        "freezes"
+      ],
+      "explain": "A scientific fact is a universal truth, so there is **no backshift**: *water **freezes***."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "*'Don't touch the wires!' the electrician said to us.* Report it as a warning.",
+      "options": [
+        "The electrician warned us to not touching the wires.",
+        "The electrician warned us that don't touch the wires.",
+        "The electrician warned us not to touch the wires."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "After *not to* comes the bare verb: *not to touch*, not *touching*.",
+        "A command is reported with object + *to*-infinitive, not with *that*.",
+        null
+      ],
+      "explain": "Command → reporting verb (*warned*) + object (*us*) + **not to** + verb: *warned us **not to touch** the wires*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Connectors (linkers, cohesive devices) hold a paragraph together. Group them by function, not by looks.\n\n- **Addition:** and, also, besides, moreover, furthermore, in addition, not only ... but also\n- **Contrast:** but, however, yet, nevertheless, on the other hand, although / though / even though, in spite of / despite (+ noun or *-ing*), whereas, while\n- **Cause and result:** because, since, as, for; so, therefore, consequently, hence, as a result, so ... that, such ... that\n- **Time, condition and purpose:** when, while, before, after, as soon as, until, no sooner ... than, hardly ... when; if, unless, provided that, in case; so that, in order to, lest"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "IKrRuDWEP68",
+        "duration": 326,
+        "title": "Subordinating conjunctions | The parts of speech | Grammar | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "IKrRuDWEP68",
+          "title": "Subordinating conjunctions | The parts of speech | Grammar | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how subordinating conjunctions such as *because*, *although* and *when* join a dependent clause to a main (independent) clause."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "In the video, a subordinating conjunction joins a dependent clause to an independent clause. Which sentence uses *although* correctly?",
+      "options": [
+        "Although it was raining, but we finished the match.",
+        "Although it was raining, we finished the match.",
+        "Although it was raining. We finished the match."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "*although* already joins the two clauses. Adding *but* makes two connectors for one join.",
+        null,
+        "*Although it was raining* is a dependent clause and cannot stand alone as a sentence. Join it to the main clause."
+      ],
+      "explain": "*Although it was raining* (dependent) + *we finished the match* (independent), joined by **one** connector."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Sort the connectors",
+      "instructions": "Group connectors by what they do, not by how they look.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "add",
+            "label": "Addition"
+          },
+          {
+            "id": "contrast",
+            "label": "Contrast"
+          },
+          {
+            "id": "cause",
+            "label": "Cause and result"
+          }
+        ],
+        "items": [
+          {
+            "text": "moreover",
+            "group": "add"
+          },
+          {
+            "text": "furthermore",
+            "group": "add"
+          },
+          {
+            "text": "besides",
+            "group": "add"
+          },
+          {
+            "text": "however",
+            "group": "contrast"
+          },
+          {
+            "text": "nevertheless",
+            "group": "contrast"
+          },
+          {
+            "text": "whereas",
+            "group": "contrast"
+          },
+          {
+            "text": "therefore",
+            "group": "cause"
+          },
+          {
+            "text": "consequently",
+            "group": "cause"
+          },
+          {
+            "text": "hence",
+            "group": "cause"
+          }
+        ]
+      },
+      "explain": "*moreover, furthermore, besides* add a point. *however, nevertheless, whereas* set up a contrast. *therefore, consequently, hence* show a result."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**The golden rule: one connector per join.** Indian board papers penalise the double connector heavily.\n- Wrong: *Although he worked hard, but he failed.* Right: *Although he worked hard, he failed.* / *He worked hard, but he failed.*\n- Wrong: *Because he was ill, so he stayed at home.* Right: *Because he was ill, he stayed at home.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Correct the sentence: *Because the road was flooded, so the school bus was late.*",
+      "options": [
+        "Because the road was flooded, the school bus was late.",
+        "Because the road was flooded, and so the school bus was late.",
+        "Because of the road was flooded, the school bus was late."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That adds a third connector. One join needs one connector.",
+        "*because of* takes a noun (*because of the flood*), not a clause."
+      ],
+      "explain": "One connector per join: drop *so* and keep *Because*, or drop *Because* and keep *so*: *The road was flooded, so the school bus was late.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Other high-frequency traps:\n- *despite* and *in spite of* take a **noun or *-ing***, not a clause: *In spite of **being** ill* / *In spite of **his illness***, never *in spite of he was ill*.\n- *No sooner* pairs with **than**; *hardly / scarcely* pairs with **when**; both invert the verb: *No sooner **had the bell rung than** the students rushed out.*\n- *unless* already means *if not*, so *Unless you don't hurry* is a double negative."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*No sooner had the rain stopped ___ the children ran out to play.*",
+      "options": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*when* pairs with *hardly / scarcely*, not with *no sooner*.",
+        "*then* is a time word, a common spelling slip for *than*.",
+        null,
+        "*that* is not the partner of *no sooner*."
+      ],
+      "explain": "*No sooner* pairs with **than**: *No sooner had the rain stopped **than** the children ran out.*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Count the connectors",
+      "body": "Before you write a sentence with *although*, *because*, *despite* or *unless*, count the joins and count the connectors. Two clauses = one join = **one** connector. *Although ... but* and *Because ... so* give you two, so cross one out."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "*Unless you don't finish your homework, you can't watch the cricket match* is correct.",
+      "answer": false,
+      "why": "*unless* already means *if not*, so *unless you don't* is a double negative. Say *Unless you finish your homework, you can't watch the match.*",
+      "explain": "*unless* = *if not*. Never add another *not* after it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Reported speech is what journalists, minute-takers and court reporters do all day. The difference between *The minister said the scheme would be reviewed* and *The minister said the scheme had failed* is the difference between accurate reporting and misquotation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g910-grammar-editing-and-language-use-l4/press-microphones.jpg",
+        "width": 960,
+        "height": 633,
+        "alt": "A cluster of black microphones from different news channels fixed to one stand, ready for a speaker at a press conference.",
+        "caption": "News microphones set up for a press conference. Every report written afterwards is reported speech.",
+        "credit": {
+          "title": "File:News Microphones at Press Conference.jpg",
+          "author": "Tony Webster",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:News_Microphones_at_Press_Conference.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. At this press conference an official says: *'We are reviewing the safety rules.'* Which report is accurate?",
+      "options": [
+        "The official said that they were reviewing the safety rules.",
+        "The official said that the safety rules had failed.",
+        "The official said that we are reviewing the safety rules.",
+        "The official said that they would never change the safety rules."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The official never said the rules had failed. That is misquotation.",
+        "*we* is the official's word: from the reporter's point of view it becomes *they*, and *are* backshifts to *were*.",
+        "That reports the opposite of what was said."
+      ],
+      "explain": "Accurate reporting keeps the meaning and makes the shifts: *we* → **they**, *are reviewing* → **were reviewing**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Notice how **reporting verbs carry judgement**. *He said*, *he claimed*, *he admitted*, *he alleged*, *he conceded* and *he insisted* all report the same words while positioning the speaker differently. IGCSE and IB reading papers regularly ask why a writer chose *claimed* rather than *said* — the answer is that *claimed* signals the writer's doubt."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A report says: *The coach **admitted** that the team had played badly.* What does *admitted* add, compared with *said*?",
+      "options": [
+        "The coach accepted something he would rather not have said.",
+        "The reporter thinks the coach is lying.",
+        "The coach said it proudly."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Doubt is signalled by *claimed*. *admitted* means the speaker accepted an uncomfortable truth.",
+        "*admitted* suggests reluctance, not pride. *boasted* would show pride."
+      ],
+      "explain": "Reporting verbs carry judgement. *admitted* positions the coach as accepting an unwelcome fact; *claimed* would signal the writer's doubt."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "School applications of the same skill include writing minutes of a club meeting (*The secretary reported that attendance had improved*), summarising an interview for a school magazine, and the CBSE and ICSE letter and report formats, which are graded on consistent third-person reporting.\n\nConnectors do the parallel job at paragraph level. In an analytical essay, *however*, *consequently* and *by contrast* signal to the examiner that you are managing an argument rather than listing observations, and they are explicitly credited in the organisation and cohesion descriptors of IGCSE and MYP mark schemes."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check. Minutes of the eco-club meeting: *'Attendance has improved this month,' said the secretary.*",
+      "options": [
+        "The secretary reported that attendance has improved this month.",
+        "The secretary reported that attendance had improved that month.",
+        "The secretary told that attendance had improved that month.",
+        "The secretary reported that attendance improved this month."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Minutes report in the past: *has improved* backshifts to *had improved*, and *this month* becomes *that month*.",
+        null,
+        "*told* needs a person after it (*told the members*). Use *reported* or *said*.",
+        "Present perfect backshifts to the past perfect (*had improved*), and *this* becomes *that*."
+      ],
+      "explain": "Present perfect → **past perfect**; *this* → **that**: *The secretary reported that attendance **had improved that month**.*"
+    }
+  ]
+}

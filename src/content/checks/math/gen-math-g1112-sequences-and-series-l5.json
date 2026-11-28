@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Three standard sums appear across every senior syllabus:\n\n- **Sum of the first n natural numbers:** `Σ_{r=1}^{n} r = n(n + 1)/2` (these are the *triangular numbers*, and it is just an AP sum).\n- **Sum of the first n squares:** `Σ_{r=1}^{n} r² = n(n + 1)(2n + 1)/6`.\n- **Sum of the first n cubes:** `Σ_{r=1}^{n} r³ = [n(n + 1)/2]²`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Use the formula to find 1 + 2 + 3 + … + 30. ___",
+      "accepted": [
+        "465"
+      ],
+      "explain": "n = 30: 30 × 31 / 2 = 930 / 2 = **465**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Use the squares formula to find 1² + 2² + 3² + 4².",
+      "options": [
+        "100",
+        "16",
+        "30",
+        "60"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "100 is the sum of the first four **cubes**, (1 + 2 + 3 + 4)².",
+        "16 is only the last term, 4².",
+        null,
+        "That forgets the /6: 4 × 5 × 9 = 180, and 180 ÷ 6 = 30."
+      ],
+      "explain": "n = 4: 4 × 5 × 9 / 6 = 180 / 6 = **30**. Check: 1 + 4 + 9 + 16 = 30."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Notice the elegant fact in the last one: the sum of the cubes equals the *square* of the sum of the integers, i.e. `Σr³ = (Σr)²`. For example `1³ + 2³ + 3³ = 36 = (1 + 2 + 3)²`."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "1³ + 2³ + 3³ + 4³ = 100.",
+      "answer": true,
+      "why": "1 + 8 + 27 + 64 = 100, and (1 + 2 + 3 + 4)² = 10² = 100. The sum of the cubes is the square of the sum.",
+      "explain": "Using the formula: [4 × 5 / 2]² = 10² = 100."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Cubes square the triangle",
+      "body": "For Σr³, don't start a new formula. Find the triangular number n(n + 1)/2 first, then **square it**. n = 5: the triangle is 15, so the cubes add to 225."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which standard sum?",
+      "instructions": "Match each sum to the standard result you would use for it.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "r",
+            "label": "Σr = n(n + 1)/2"
+          },
+          {
+            "id": "r2",
+            "label": "Σr² = n(n + 1)(2n + 1)/6"
+          },
+          {
+            "id": "r3",
+            "label": "Σr³ = [n(n + 1)/2]²"
+          }
+        ],
+        "items": [
+          {
+            "text": "1 + 2 + 3 + … + 50",
+            "group": "r"
+          },
+          {
+            "text": "The 12th triangular number",
+            "group": "r"
+          },
+          {
+            "text": "1 + 4 + 9 + 16 + 25",
+            "group": "r2"
+          },
+          {
+            "text": "1² + 2² + … + 12²",
+            "group": "r2"
+          },
+          {
+            "text": "1 + 8 + 27 + 64",
+            "group": "r3"
+          },
+          {
+            "text": "1³ + 2³ + … + 20³",
+            "group": "r3"
+          }
+        ]
+      },
+      "explain": "Look at the terms: 1, 4, 9, 16, … are squares and 1, 8, 27, 64 are cubes. The triangular numbers are the running totals 1 + 2 + … + n, so they use Σr."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "To sum any polynomial series, use the **linearity of Σ**:\n`Σ(2r² − 3r + 1) = 2Σr² − 3Σr + Σ1`, where `Σ_{r=1}^{n} 1 = n`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "How does linearity split Σ(3r² + r)?",
+      "options": [
+        "3Σr² + Σr",
+        "3Σr · Σr",
+        "(3Σr)² + Σr",
+        "3Σr² + r"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Σ splits over adding, not into a product.",
+        "The square is on r, not on the whole sum.",
+        "The r must stay inside its own Σ: it is added once for every term."
+      ],
+      "explain": "Constants pull out and sums split: Σ(3r² + r) = **3Σr² + Σr**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a)** `Σ_{r=1}^{10} r = 10(11)/2 = 55`.\n\n**(b)** `Σ_{r=1}^{10} r² = 10(11)(21)/6 = 2310/6 = 385`.\n\n**(c)** `Σ_{r=1}^{5} r³ = [5(6)/2]² = 15² = 225`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find `Σ_{r=1}^{12} r²`. ___",
+      "accepted": [
+        "650"
+      ],
+      "explain": "n = 12: 12 × 13 × 25 / 6 = 3900 / 6 = **650**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find `Σ_{r=1}^{6} r³`. ___",
+      "accepted": [
+        "441"
+      ],
+      "explain": "The triangle number is 6 × 7 / 2 = 21, and 21² = **441**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(d) A product series.** Sum `1·2 + 2·3 + … + 10·11`. The general term is `r(r + 1) = r² + r`, so"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Σr(r + 1) = Σr² + Σr, for r = 1 to 10. What's the next step?",
+      "options": [
+        "Multiply Σr = 55 by Σ(r + 1) = 65",
+        "Square Σr = 55",
+        "Use Σr² = 385 and Σr = 55 from (a) and (b), then add"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Σ doesn't split across a product. Expand first, as already done: r² + r.",
+        "Squaring Σr gives the sum of the cubes, not this sum.",
+        null
+      ],
+      "reveal": "`Σ_{r=1}^{10} r(r + 1) = Σr² + Σr = 385 + 55 = 440`.",
+      "explain": "Both sums were worked out already, so it is just 385 + 55 = 440."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Find 1·3 + 2·4 + 3·5 + … + 10·12. (The general term is r(r + 2) = r² + 2r.)",
+      "options": [
+        "440",
+        "495",
+        "385",
+        "605"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "440 is 1·2 + … + 10·11. Here the term is r² + 2r, so double Σr.",
+        null,
+        "That is Σr² alone. Add 2Σr as well.",
+        "That adds 4Σr. The term is r² + 2r, so add 2 × 55."
+      ],
+      "explain": "Σr² + 2Σr = 385 + 2(55) = 385 + 110 = **495**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**(e) Sum of odd numbers.** `Σ_{r=1}^{n}(2r − 1) = 2·n(n+1)/2 − n = n(n + 1) − n = n²`. So `1 + 3 + 5 + … + (2n − 1) = n²` — a beautiful classic."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Odd numbers make squares",
+      "instructions": "Add the first 10 odd numbers, 1 + 3 + 5 + … + 19, without listing them. Move the dot to the total.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 120,
+        "divisions": 24,
+        "target": 20,
+        "format": "integer",
+        "labelEvery": 4
+      },
+      "explain": "The first n odd numbers add up to n², so the first 10 make 10² = **100**. 19 is the 10th odd number, because 2(10) − 1 = 19."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Two moves solve most problems.\n\n**1. Split with linearity.** Write the general term explicitly (e.g. expand `r(2r − 1) = 2r² − r`), then apply `Σr²` and `Σr` separately."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**2. Shift the lower limit.** To sum from `r = p` to `q`, use\n`Σ_{p}^{q} = Σ_{1}^{q} − Σ_{1}^{p−1}`.\nFor example, `21 + 22 + … + 40 = Σ_{1}^{40} r − Σ_{1}^{20} r = 820 − 210 = 610`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Find 11 + 12 + … + 30. ___",
+      "accepted": [
+        "410"
+      ],
+      "explain": "Σ from 1 to 30 minus Σ from 1 to 10: 465 − 55 = **410**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Take away up to p − 1, not p",
+      "body": "To keep 21 in the sum 21 + … + 40, you remove 1 to **20**. Remove 1 to 21 and you throw 21 away by mistake. The top of the part you subtract is always one less than where your sum starts."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Find `Σ_{r=5}^{10} r²`, given `Σ_{r=1}^{10} r² = 385`.",
+      "options": [
+        "330",
+        "385",
+        "355",
+        "300"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That subtracts 1² + … + 5² = 55, which throws away the 5² you need. Subtract only up to 4.",
+        "That is the sum from 1. The terms 1² to 4² must come off.",
+        null,
+        "Subtract Σr² from 1 to 4 = 30, not Σr from 1 to 10 or another amount."
+      ],
+      "explain": "Subtract up to p − 1 = 4: 1 + 4 + 9 + 16 = 30, so 385 − 30 = **355**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**Common slips to avoid:**\n- Dropping the `/6` in the squares formula or the `/2` in the sum formula.\n- In the cubes formula, squaring only n instead of the whole `n(n + 1)/2`.\n\n*Sanity check:* test any formula with a small n (say n = 2 or 3) by adding directly — it takes seconds and catches most errors."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Sanity check with n = 2: the formula n(n + 1)(2n + 1)/6 gives 5, and 1² + 2² is also 5.",
+      "answer": true,
+      "why": "2 × 3 × 5 / 6 = 30/6 = 5, and 1 + 4 = 5. The formula passes the test.",
+      "explain": "A small n catches most slips: drop the /6 and you would get 30, which is clearly not 1 + 4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "These finite sums are surprisingly widespread:\n\n- **Σr** counts the handshakes (or connections) among n people and gives the running total of the \"12 Days of Christmas\" gifts.\n- **Σr²** counts the total number of squares on an 8×8 chessboard (`Σ_{1}^{8} r² = 204`), and appears in variance in statistics and moment of inertia in physics."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g1112-sequences-and-series-l5/chess-board.jpg",
+        "width": 500,
+        "height": 506,
+        "alt": "A chessboard seen from directly above, with an 8 by 8 grid of light and dark squares, dark pieces lined up on the left and light pieces on the right.",
+        "caption": "A chessboard has 64 small squares, but many more squares if you count the bigger ones made of 2 × 2, 3 × 3 … blocks.",
+        "credit": {
+          "title": "File:Chess board (top view).jpg",
+          "author": "Oleg Yunakov",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chess_board_(top_view).jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. On an 8 × 8 board there are 8² squares of size 1 × 1, 7² of size 2 × 2, and so on. How many squares of every size are there on a smaller 4 × 4 board?",
+      "options": [
+        "16",
+        "20",
+        "100",
+        "30"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "16 counts only the 1 × 1 squares.",
+        "That adds 4 + 3 + 2 + 1 + … with no squaring. Each size gives a square number of positions.",
+        "100 is the sum of the cubes, 1³ + … + 4³.",
+        null
+      ],
+      "explain": "4² + 3² + 2² + 1² = 16 + 9 + 4 + 1 = **30** = Σr² for n = 4. The same idea on the full board gives 204."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "10 friends each shake hands once with everyone else. The count is 1 + 2 + … + 9. How many handshakes? ___",
+      "accepted": [
+        "45"
+      ],
+      "explain": "Σr for n = 9: 9 × 10 / 2 = **45**. (The 10th friend shakes 9 hands, the 9th has 8 new ones left, and so on.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Σr³** shows up in stacking and packing problems and in discrete geometry.\n\nDeeper still, these sums are the algebraic ancestors of the integrals `∫x dx = x²/2` and `∫x² dx = x³/3` you meet in calculus: summing powers of integers previews *integration*, revealing the deep link between discrete sums and continuous areas."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: find 1³ + 2³ + … + 10³.",
+      "options": [
+        "1000",
+        "3025",
+        "385",
+        "55"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "1000 is just the last term, 10³.",
+        null,
+        "385 is the sum of the squares up to 10².",
+        "55 is the sum 1 + 2 + … + 10. The cubes add to its square."
+      ],
+      "explain": "Σr³ = (Σr)² = 55² = **3025**."
+    }
+  ]
+}

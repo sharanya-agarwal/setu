@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every strong argumentative essay is built on a **thesis statement** — a single sentence stating the claim you will defend. A good thesis is **arguable** (a reasonable person could disagree), **specific**, and **focused** enough to prove in the space you have."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Kabir is writing about school timings. Which of his sentences is a real **thesis**?",
+      "options": [
+        "Sleep is important for teenagers.",
+        "This essay is about school timings in India.",
+        "Many schools in India start at 7:30 in the morning.",
+        "Secondary schools should start at 9 a.m., because teenagers who sleep longer concentrate better in class."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Nobody disagrees that sleep matters, so there is nothing to argue. It is also very broad.",
+        "This announces a topic, but takes no position. What should happen about school timings?",
+        "This is a fact you could check, not a claim a reasonable person could argue against.",
+        null
+      ],
+      "explain": "The last sentence is **arguable** (a principal might disagree), **specific** (secondary schools, 9 a.m.) and **focused**, and it previews the reasoning with *because*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "'Pollution is bad' is not a thesis — nobody disagrees, and it is impossibly broad. 'Cities should ban private cars from centres because the health gains outweigh the inconvenience' *is* a thesis: it takes a contestable position and previews the reasoning."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/argumentative-essay/raahgiri-day.jpg",
+        "width": 960,
+        "height": 488,
+        "alt": "A poster for Raahgiri Day in Gunupur, Odisha, with the slogan 'apni raahen | apni azaadi' and a long row of blue figures walking, cycling, skipping and playing along a street.",
+        "caption": "A poster for Raahgiri Day, when streets in some Indian towns close to cars so people can walk, cycle and play. Its slogan means 'our roads, our freedom'.",
+        "credit": {
+          "title": "File:Raahgiri Day Gunupur.jpg",
+          "author": "Raahgiri Gunupur",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raahgiri_Day_Gunupur.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the slogan says *apni raahen, apni azaadi* ('our roads, our freedom'). Why is a slogan like this not yet a thesis?",
+      "options": [
+        "It is not in English",
+        "It is too short to be a sentence",
+        "It states no specific claim about what should happen, and gives no reason"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A thesis can be in any language. The problem is what it says, not which language it is in.",
+        "Short sentences can be theses. The real problem is that it makes no specific, arguable claim.",
+        null
+      ],
+      "explain": "A slogan stirs a feeling, but a thesis takes a contestable position and previews the reasoning, e.g. *'Our town should close its main market road to cars every Sunday, because families need a safe space to walk and play.'*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Everything else in the essay exists to support this one sentence. If a paragraph does not advance the thesis, it does not belong. Write the thesis first, and let it govern the whole piece."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "The 'I disagree' test",
+      "body": "Read your thesis aloud and imagine a sensible classmate replying *'I disagree, because…'*. If nobody could, it is a fact or a topic, not a thesis. Then check it contains *because*: that word previews your reasons."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Riya's thesis is 'Every school should have a library period each week, because reading for pleasure improves vocabulary.' A paragraph on the history of printing presses belongs in her essay, because it is interesting.",
+      "answer": false,
+      "why": "Being interesting is not enough. If a paragraph does not advance the thesis (library periods improve vocabulary), it does not belong.",
+      "explain": "The thesis governs the whole piece: every paragraph must push that one claim forward."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "A classic argument has a clear shape. The **introduction** hooks the reader, gives context and ends with the thesis. Each **body paragraph** opens with a **topic sentence** stating one reason, then supplies **evidence** (facts, examples, expert opinion) and **explains** how it supports the thesis. The **conclusion** does not merely repeat — it draws the threads together and answers 'so what?'."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the parts of a classic argumentative essay in order.",
+      "items": [
+        "A hook that grabs the reader, and some context",
+        "The thesis statement, ending the introduction",
+        "Body paragraphs, each opening with a topic sentence, then evidence and explanation",
+        "A conclusion that draws the threads together and answers 'so what?'"
+      ],
+      "explain": "The introduction hooks, gives context and **ends** with the thesis. Each body paragraph gives one reason. The conclusion does not just repeat: it pulls the reasons together and shows why they matter."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Topic sentences** are the skeleton: a reader should be able to grasp your entire argument by reading only the first sentence of each paragraph. **Transitions** ('however', 'furthermore', 'as a result') act as signposts, showing how each idea relates to the last. Structure is not decoration — it is how you make an argument easy to follow and hard to resist."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Pick the best transition for the gap: *Building cycle lanes costs the city money. ___, it saves far more in hospital bills and fuel.*",
+      "options": [
+        "Furthermore",
+        "However",
+        "For example",
+        "As a result"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "'Furthermore' adds a point in the same direction. Here the second sentence turns against the first.",
+        null,
+        "'For example' introduces an example of the first idea. The second sentence answers it instead.",
+        "'As a result' says the cost *causes* the savings. The second sentence is a contrast, not a result."
+      ],
+      "explain": "The second idea pushes back against the first, so the signpost is **However**. Choosing the right transition shows the reader exactly how two ideas relate."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Inside a body paragraph",
+      "instructions": "These pieces come from Kabir's essay on later school start times. Tap each one into the job it does.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "topic",
+            "label": "Topic sentence"
+          },
+          {
+            "id": "evidence",
+            "label": "Evidence"
+          },
+          {
+            "id": "transition",
+            "label": "Transition"
+          }
+        ],
+        "items": [
+          {
+            "text": "The strongest reason for a later start is that tired students learn less.",
+            "group": "topic"
+          },
+          {
+            "text": "Later start times would also make the journey to school safer.",
+            "group": "topic"
+          },
+          {
+            "text": "In our class survey, 28 of 40 students said they had nodded off in the first period.",
+            "group": "evidence"
+          },
+          {
+            "text": "Our school nurse says most morning headaches she sees are caused by lack of sleep.",
+            "group": "evidence"
+          },
+          {
+            "text": "Furthermore,",
+            "group": "transition"
+          },
+          {
+            "text": "As a result,",
+            "group": "transition"
+          }
+        ]
+      },
+      "explain": "A **topic sentence** states one reason for the thesis. **Evidence** is a fact, example or expert opinion that backs it up. A **transition** is a signpost showing how ideas connect."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "The skeleton test",
+      "body": "Before you hand in, read only the first sentence of each paragraph, top to bottom. If those sentences alone make your argument, your skeleton is strong. If one says nothing, rewrite it."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "You are arguing that phones should be banned in school. Will mentioning the strongest reason *against* a ban make your essay more or less convincing?",
+      "options": [
+        "Less convincing: it helps the other side",
+        "More convincing, if you then answer it",
+        "It makes no difference"
+      ],
+      "answer": 1,
+      "reveal": "More convincing. Naming the strongest objection and then answering it shows the reader you have weighed the whole picture, so they trust your conclusion.",
+      "explain": "Hiding the other side leaves an obvious hole. Confronting it, and then answering it, closes that hole."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Inexperienced writers hide opposing views; skilled ones **confront** them. Addressing a **counter-argument** — the strongest objection to your thesis — and then answering it (a **rebuttal**) makes your case *more* convincing, not less, because it shows you have considered the whole picture."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The thesis is that cities should ban private cars from their centres. The strongest objection: *banning cars harms local shops*. What's the next move?",
+      "options": [
+        "Leave the objection out, so the reader doesn't think of it",
+        "State the objection fairly, then answer it with evidence",
+        "Agree with the objection and drop the thesis"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The reader will think of it anyway. Leaving it out leaves a hole in your argument.",
+        null,
+        "Taking an objection seriously does not mean giving up. You concede what is fair, then rebut."
+      ],
+      "reveal": "The move looks like: 'Critics argue that banning cars harms local shops. *However*, cities like Oslo saw footfall *rise* once streets became pedestrian-friendly.' You concede fairly, then rebut with evidence.",
+      "explain": "Concede fairly ('Critics argue…'), then turn with *However* and rebut with evidence (footfall in Oslo rose). That is the counter-argument and rebuttal working together."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Now try it with a new topic. Thesis: *the school canteen should stop selling packaged chips*. Which sentence is a fair counter-argument followed by a rebuttal?",
+      "options": [
+        "Some people like chips, but they are wrong.",
+        "Students may say they will just buy chips outside. However, during our canteen's trial week without chips, fruit sales doubled.",
+        "Chips are unhealthy and should be banned everywhere.",
+        "Students may say they will just buy chips outside, so maybe the canteen should keep selling them."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This waves the objection away with no evidence. A rebuttal answers the objection, it doesn't just call it wrong.",
+        null,
+        "This repeats the thesis more loudly. It never mentions the other side at all.",
+        "This states the objection fairly, then gives in. A rebuttal answers it."
+      ],
+      "explain": "The right answer concedes fairly (*students may say…*), then turns with *However* and rebuts with evidence. That is the same move as the Oslo example."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Ignoring the obvious objection leaves a hole any reader will notice; naming and defeating it closes that hole and builds trust. A one-sided essay persuades no one who did not already agree."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't knock down a straw man",
+      "body": "Answering a weak, silly objection ('some people just like pollution') proves nothing. Choose the **strongest** objection a sensible reader would raise, state it fairly, then defeat it. That is what builds trust."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Aristotle named three ways to persuade, and good arguments blend all three. **Logos** appeals to logic — facts, statistics, reasoned steps. **Ethos** appeals to credibility — citing experts, writing fairly and accurately so the reader trusts you. **Pathos** appeals to emotion — a vivid example or a stake the reader cares about."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/argumentative-essay/aristotle-bust.jpg",
+        "width": 500,
+        "height": 669,
+        "alt": "A white marble bust of a bearded man with curly hair, set on a draped stone shoulder piece of striped brown and cream marble.",
+        "caption": "A Roman marble copy of a Greek portrait of Aristotle, the philosopher who named the three appeals more than 2,300 years ago.",
+        "credit": {
+          "title": "File:Aristotle Altemps Inv8575.jpg",
+          "author": "After Lysippos",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+        }
+      }
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 3,
+      "video": {
+        "provider": "youtube",
+        "id": "3klMM9BkW5o",
+        "duration": 269,
+        "title": "How to use rhetoric to get what you want - Camille A. Langston",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "3klMM9BkW5o",
+          "title": "How to use rhetoric to get what you want - Camille A. Langston",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how Aristotle sorted the ways of persuading, and what each of the appeals, ethos, pathos and logos, leans on."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Which appeal?",
+      "instructions": "These lines come from speeches asking for a speed breaker outside a school. Tap each one into the appeal it uses.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "logos",
+            "label": "Logos (logic)"
+          },
+          {
+            "id": "ethos",
+            "label": "Ethos (credibility)"
+          },
+          {
+            "id": "pathos",
+            "label": "Pathos (emotion)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Cars pass the gate at 50 km/h, and a speed breaker would bring that down to 20 km/h.",
+            "group": "logos"
+          },
+          {
+            "text": "Three accidents happened at this crossing in one year, all at school closing time.",
+            "group": "logos"
+          },
+          {
+            "text": "As a traffic police officer who has worked at this crossing for twelve years, I have seen the danger first-hand.",
+            "group": "ethos"
+          },
+          {
+            "text": "I have checked these figures with the municipal road records.",
+            "group": "ethos"
+          },
+          {
+            "text": "Picture a six-year-old with a school bag twice her size, stepping out between speeding cars.",
+            "group": "pathos"
+          },
+          {
+            "text": "No parent should have to wait at the gate wondering if their child will make it across.",
+            "group": "pathos"
+          }
+        ]
+      },
+      "explain": "Figures and reasoned steps are **logos**. Experience and checked sources make the speaker trustworthy: **ethos**. A vivid picture of a child in danger stirs feeling: **pathos**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The video names the same three appeals as the cards. A speaker opens with: *'I have been a doctor in Delhi for fifteen years, treating children with asthma.'* Which appeal is she using first?",
+      "options": [
+        "Logos",
+        "Pathos",
+        "Ethos"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "No facts, figures or reasoned steps yet. She is telling us who she is.",
+        "Asthma in children could stir feeling, but here she is setting out why we should trust her.",
+        null
+      ],
+      "explain": "Her experience as a doctor gives her **credibility**, so this is **ethos**. Once the audience trusts her, her facts (logos) and examples (pathos) carry more weight."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Balance matters: an essay of pure logos can feel cold, while pure pathos feels manipulative and thin. Lead with **logos** for a strong backbone of evidence, build **ethos** by being fair and precise, and use **pathos** sparingly to make the stakes feel real. Persuasion that leans on emotion alone rarely survives a sceptical reader."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Zoya's essay on plastic bags is packed with statistics, and her teacher says it 'feels cold'. What should she add, sparingly?",
+      "options": [
+        "More statistics, to make the logic stronger",
+        "One vivid example, such as a cow at a Jaipur rubbish heap eating plastic bags",
+        "Remove all the statistics and tell sad stories instead",
+        "Nothing: a cold essay is the most persuasive kind"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Her backbone of logos is already strong. More numbers will make it feel even colder.",
+        null,
+        "That swings to pure pathos, which feels manipulative and thin. Keep the evidence and add a little feeling.",
+        "Pure logos can feel cold. A touch of pathos makes the stakes feel real."
+      ],
+      "explain": "Lead with **logos**, build **ethos** by being fair and precise, and add **pathos** sparingly. One vivid, true-to-life example makes the stakes real without drowning the evidence."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Head, heart, trust",
+      "body": "**Logos** sounds like *logic*: the **head**. **Pathos** is inside *sympathy*: the **heart**. **Ethos** is close to *ethics*: **trust** in the writer's character. Build on the head, earn trust, and touch the heart lightly."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "The argumentative essay is a rehearsal for adult life. A **job application** argues that you are the right candidate; a **university personal statement** argues your readiness; a **business proposal** argues that an idea is worth funding. Each needs a clear claim, ordered reasons, real evidence, and an answer to the obvious objection."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Arjun, 17, applies for a summer internship at a local newspaper. The obvious objection is *'he has no work experience'*. Which line answers it best?",
+      "options": [
+        "I am a very hard-working person.",
+        "Although I have not worked at a newspaper, I have edited our school magazine for two years and published twelve issues on time.",
+        "I really, really want this internship.",
+        "Experience doesn't matter."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is a claim with no evidence, and it ignores the objection.",
+        null,
+        "Pure feeling. It does not answer the objection with anything the editor can check.",
+        "Dismissing the objection without evidence persuades no one, least of all the person who raised it."
+      ],
+      "explain": "He concedes fairly (*although I have not worked at a newspaper*), then rebuts with real, checkable evidence. That is the essay's counter-argument move, used in real life."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Courtrooms run on thesis-and-rebuttal; scientific papers argue a claim from data; even a well-made social-media post marshals evidence for a point. Learning to argue in writing — fairly, logically, persuasively — is learning to be taken seriously wherever decisions are made. The skill outlasts every exam that tests it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "A scientific paper is not really an argument, because it only reports data.",
+      "answer": false,
+      "why": "Scientific papers argue a claim from data: the data is evidence for a conclusion the scientists defend, just as evidence supports a thesis.",
+      "explain": "Courtrooms, science papers, applications and proposals all share the same bones: a claim, ordered reasons, real evidence and an answer to the obvious objection."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a student council proposal says, *'The council should fund a water cooler on the second floor. Last month 60 students queued at the only cooler during break. Some say it costs too much; however, the PTA has already offered half the price.'* Which part is the rebuttal?",
+      "options": [
+        "The council should fund a water cooler on the second floor.",
+        "Last month 60 students queued at the only cooler during break.",
+        "Some say it costs too much.",
+        "However, the PTA has already offered half the price."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This is the claim the proposal defends: its thesis.",
+        "This is evidence for the claim (logos), not an answer to an objection.",
+        "This is the counter-argument, the objection itself. The rebuttal is the answer to it.",
+        null
+      ],
+      "explain": "Thesis (fund the cooler), evidence (60 students queuing), counter-argument (it costs too much), and **rebuttal** (the PTA pays half). Four sentences, the whole shape of an argument."
+    }
+  ]
+}

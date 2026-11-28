@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Drama has no narrator to tell us what a character thinks, so dramatists developed conventions for *disclosure* — techniques that leak private thought into a public medium:\n- **Dialogue** — speech exchanged between two or more characters; the default mode of drama.\n- **Monologue** — a long, uninterrupted speech by one character *addressed to others* on stage."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Soliloquy** — a speech delivered by a character *alone on stage* (or believing themselves alone), voicing inner thoughts directly to the audience. The convention is that we are hearing the character *think*.\n- **Aside** — a short remark spoken to the audience (or confidentially to one character) that, by convention, the other characters on stage do not hear.\n- **Stichomythia** — rapid, cut-and-thrust exchange of *single alternating lines* between two characters, used for argument or heightened tension."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Solo, aside, to others",
+      "body": "**Soliloquy** starts like **solo**: the character is alone. An **aside** is spoken *aside* from the others' ears: they don't hear it. A **monologue** is one long speech *to others* on stage."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Soliloquy, aside or monologue?",
+      "instructions": "Tap each moment from a play into the right convention.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "sol",
+            "label": "Soliloquy"
+          },
+          {
+            "id": "asi",
+            "label": "Aside"
+          },
+          {
+            "id": "mon",
+            "label": "Monologue"
+          }
+        ],
+        "items": [
+          {
+            "text": "Alone on stage at midnight, Priya wonders aloud whether to tell her father the truth",
+            "group": "sol"
+          },
+          {
+            "text": "Believing the room is empty, the prince argues with himself about revenge",
+            "group": "sol"
+          },
+          {
+            "text": "At a family dinner, the uncle turns to the audience and whispers, 'If only they knew where the money went.' Nobody at the table reacts",
+            "group": "asi"
+          },
+          {
+            "text": "In the middle of a quarrel, a servant mutters to the audience that his master is a fool, and the master carries on talking",
+            "group": "asi"
+          },
+          {
+            "text": "At a wedding, the grandmother gives the guests a long speech about her life",
+            "group": "mon"
+          },
+          {
+            "text": "A lawyer speaks to the whole court for several minutes without being interrupted",
+            "group": "mon"
+          }
+        ]
+      },
+      "explain": "A **soliloquy** is spoken *alone* (or believing oneself alone). An **aside** is *unheard* by the other characters on stage. A **monologue** is a long speech spoken *to others*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In a new play, two sisters argue: *'You took it.' / 'I borrowed it.' / 'Without asking.' / 'You were asleep.'* Each speaks just one line at a time, fast. What is this technique called?",
+      "options": [
+        "Soliloquy",
+        "Monologue",
+        "Stichomythia",
+        "Subtext"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A soliloquy is one character alone, speaking their thoughts. Here two characters are trading lines.",
+        "A monologue is one *long* speech. These are very short lines.",
+        null,
+        "Subtext is the meaning under the words, not a pattern of speeches."
+      ],
+      "explain": "Rapid, single alternating lines used for argument or tension: that is **stichomythia**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Overarching all of these is **dramatic irony**: the condition in which the *audience knows something a character does not*. This is distinct from **verbal irony** (saying the opposite of what one means) and **situational irony** (an outcome contrary to expectation). Dramatic irony is a *structural* relationship between stage and auditorium, and it is the engine of both suspense and tragic pity."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "A character says 'What lovely weather!' during a thunderstorm. This is dramatic irony.",
+      "answer": false,
+      "why": "Saying the opposite of what you mean is **verbal irony**. Dramatic irony is when the *audience knows something a character does not*.",
+      "explain": "Dramatic irony is a relationship between stage and audience: we know, they don't."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Beneath the literal words lies **subtext** — the unspoken meaning an actor plays 'between the lines'. Great dramatic writing is often about what is *not* said."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Ravi's friend cancels their trip at the last minute. Ravi says, *'Fine. Do whatever you want,'* then turns away and starts tidying his already-tidy desk. What is the **subtext**?",
+      "options": [
+        "Ravi is happy to stay at home.",
+        "Ravi is hurt and angry, even though his words say he doesn't mind.",
+        "Ravi wants to clean his room.",
+        "Ravi has forgotten about the trip."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "His words say 'fine', but his turning away says something else. Subtext is the meaning under the words.",
+        null,
+        "The tidying is a sign of his feelings, not the point of the scene.",
+        "His reaction shows the trip matters a great deal to him."
+      ],
+      "explain": "**Subtext** is what is *not* said: the actor plays Ravi's hurt between the lines, while the words pretend not to care."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **soliloquy** is Shakespeare's supreme instrument for interiority. In *Hamlet*, 'To be, or not to be' lets us overhear Hamlet weighing existence against oblivion — 'Whether 'tis nobler in the mind to suffer / The slings and arrows of outrageous fortune'. Because no other character hears it, we trust it as *sincere self-examination*; the soliloquy makes us Hamlet's confidants and builds an intimacy that dialogue cannot."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l4/booth-hamlet.jpg",
+        "width": 361,
+        "height": 468,
+        "alt": "An old black-and-white photograph of an actor in dark Elizabethan costume, sitting alone on a carved chair with his head resting on one hand, lost in thought.",
+        "caption": "The American actor Edwin Booth as Hamlet, about 1870: alone, and deep in thought, as in a soliloquy.",
+        "credit": {
+          "title": "File:Edwin Booth Hamlet 1870.jpg",
+          "author": "J. Gurney & Son, N.Y.",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edwin_Booth_Hamlet_1870.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: Hamlet sits alone, lost in thought. Why does the audience trust what Hamlet says in a soliloquy like 'To be, or not to be'?",
+      "options": [
+        "Because Hamlet always tells the truth to other characters.",
+        "Because no other character hears it, so he has no reason to pretend.",
+        "Because it is written in verse.",
+        "Because the other characters agree with him."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Hamlet often hides his thoughts from other characters. The soliloquy is different because no one is listening.",
+        null,
+        "Much of Shakespeare's dialogue is in verse too, and characters lie in verse. The key is that he is alone.",
+        "No other character hears the soliloquy, so they cannot agree or disagree."
+      ],
+      "explain": "Because no other character hears it, we trust the soliloquy as **sincere self-examination**. It makes us Hamlet's confidants."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "9m5I-HO3w8w",
+        "title": "Shakespeare's Tragedies and an Acting Lesson: Crash Course Theater #15",
+        "channel": "CrashCourse",
+        "duration": 724,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "9m5I-HO3w8w",
+          "title": "Shakespeare's Tragedies and an Acting Lesson: Crash Course Theater #15",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how Shakespeare's tragic heroes, such as Hamlet, Macbeth and King Lear, end in disaster yet stay sympathetic, and how that changed the way tragedies were written."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Shakespeare's tragic heroes often keep our sympathy even as they head for disaster. According to this lesson, how does a soliloquy help Hamlet win our sympathy?",
+      "options": [
+        "It makes the audience his confidants, building an intimacy that dialogue cannot.",
+        "It hides his thoughts from the audience.",
+        "It lets other characters overhear his plans.",
+        "It replaces the plot with a song."
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The opposite: the soliloquy lets us overhear exactly what he is thinking.",
+        "No other character hears a soliloquy. That is the whole point.",
+        "A soliloquy is spoken thought, not a song."
+      ],
+      "explain": "We hear Hamlet *think*. Sharing his private doubts turns us into his **confidants**, an intimacy ordinary dialogue cannot build."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Contrast **Iago** in *Othello*, whose soliloquies and **asides** do something more sinister: they make the audience *complicit*. When Iago tells us 'I am not what I am' and outlines his plot, we know his villainy while every other character trusts 'honest Iago'. This generates relentless **dramatic irony** — we watch Othello walk knowingly, from our vantage, into a trap. The device implicates us: we possess guilty knowledge we cannot use."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-drama-and-the-dramatic-tradition-reading-plays-a-l4/booth-iago.jpg",
+        "width": 500,
+        "height": 735,
+        "alt": "An old sepia photograph of an actor in a feathered cap, velvet doublet and cloak, standing before a painted castle backdrop with a sly, sideways look.",
+        "caption": "Edwin Booth as Iago in Othello, photographed by Napoleon Sarony. Iago shares his plots with the audience while everyone on stage trusts 'honest Iago'.",
+        "credit": {
+          "title": "File:Edwin Booth as Iago in \"Othello\" - DPLA - 9d65e40f4a13b7c6fc38fc4db7f44e9b.jpg",
+          "author": "Sarony",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edwin_Booth_as_Iago_in_%22Othello%22_-_DPLA_-_9d65e40f4a13b7c6fc38fc4db7f44e9b.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of Iago's sly look. When Iago reveals his plot to us in soliloquies and asides, what relationship does that build with the audience?",
+      "options": [
+        "Sympathy: we feel sorry for Iago.",
+        "Surprise: we learn his plan only at the end.",
+        "Complicity: we hold his guilty secret while every character trusts him.",
+        "Boredom: we already know everything."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the effect of Hamlet's soliloquies. Iago's are more sinister.",
+        "We learn his plan early. That is what creates the dramatic irony.",
+        null,
+        "Knowing the plan makes the play more tense, not less: we watch Othello walk into the trap."
+      ],
+      "explain": "Iago makes us **complicit**: we possess guilty knowledge we cannot use, and that drives relentless **dramatic irony**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "*Analytical move:* a soliloquy is never just information. Ask what *relationship* it builds between character and audience — sympathy (Hamlet), complicity (Iago), or self-deception the audience is invited to see through."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Alone on stage, Kavya tells the audience, *'I am not jealous of my sister's prize. Not at all. Why would I be? Anyone could win a silly prize,'* and tears the certificate in half. What relationship does this soliloquy build?",
+      "options": [
+        "Complicity: we share her secret plot.",
+        "Self-deception the audience is invited to see through.",
+        "Sincere self-examination we fully trust.",
+        "None: soliloquies only give information."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "She has no plot to share. Look at the gap between what she says and what she does.",
+        null,
+        "She is alone, but her words and her actions contradict each other, so we can't take them at face value.",
+        "The lesson's point is that a soliloquy is never just information: it always builds a relationship."
+      ],
+      "explain": "Her words deny jealousy while her action shouts it. The soliloquy invites us to see through her **self-deception**, a third kind of relationship besides sympathy and complicity."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Do not merely identify 'this is a soliloquy'. Identify what the convention *does here*. Try: *'The soliloquy suspends the plot to grant privileged access to Macbeth's conscience, so that the audience judges his crime with fuller knowledge than any character possesses.'*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Which sentence about a soliloquy would earn the most credit?",
+      "options": [
+        "This is a soliloquy.",
+        "Lady Macbeth speaks alone for a long time here.",
+        "Lady Macbeth's soliloquy lets the audience hear her call on dark spirits before she has done anything, so that we watch her later hostess smiles with a knowledge no guest has.",
+        "The soliloquy has a lot of interesting language in it."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Only identifying the device earns little. Say what it *does here*.",
+        "That describes the speech but not its effect on the audience.",
+        null,
+        "'Interesting language' is vague and names no effect."
+      ],
+      "explain": "The strong answer says what the convention **does here**: it grants privileged access, so the audience judges what follows with fuller knowledge than any character."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Board note: distinguishing *soliloquy* from *monologue* and *aside* is frequently tested at ISC/CBSE and rewarded at IGCSE/A-Level. A precise sentence — 'a soliloquy is spoken *alone*; a monologue is spoken *to others*; an aside is *unheard* by others' — is worth memorising verbatim."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "In a play, a minister speaks for five minutes to the whole assembly while the other characters listen. This speech is a soliloquy.",
+      "answer": false,
+      "why": "A soliloquy is spoken *alone*. A long speech spoken *to others* on stage is a **monologue**.",
+      "explain": "Remember the precise sentence: a soliloquy is spoken alone; a monologue is spoken to others; an aside is unheard by others."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "When a television character stops mid-scene and glances directly into the lens to share a private, ironic thought while everyone around remains oblivious, you are watching the soliloquy and the aside reborn for the screen. The technique creates the same *intimacy and complicity* Shakespeare engineered four centuries ago: the audience becomes the character's secret confidant, holding knowledge the other characters lack. From voiceover 'inner monologue' in film noir to a comedy that lets its heroine break the fourth wall, screen storytelling constantly reinvents the stage's oldest tools for revealing a mind."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In a TV comedy, the heroine glances straight into the camera and raises an eyebrow while her boss keeps talking, unaware. Which stage convention is this a screen version of?",
+      "options": [
+        "Stichomythia",
+        "The aside",
+        "The monologue",
+        "Verbal irony"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Stichomythia is a rapid exchange of single lines between two characters.",
+        null,
+        "A monologue is a long speech to other characters. Here she shares a private thought with us only.",
+        "Verbal irony is saying the opposite of what you mean. She hasn't said anything."
+      ],
+      "explain": "A private, knowing remark shared with the audience while the other characters stay oblivious is the **aside**, reborn for the screen. It builds the same intimacy and complicity."
+    }
+  ]
+}

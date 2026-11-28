@@ -1,0 +1,85 @@
+{
+  "subjects": 11,
+  "units": 168,
+  "lessons": 679,
+  "questions": 4968,
+  "bySubject": {
+    "math": {
+      "name": "Mathematics",
+      "accent": "#3b82f6",
+      "units": 23,
+      "lessons": 103,
+      "questions": 804
+    },
+    "science": {
+      "name": "Science",
+      "accent": "#34d399",
+      "units": 18,
+      "lessons": 71,
+      "questions": 539
+    },
+    "english": {
+      "name": "English",
+      "accent": "#a78bfa",
+      "units": 17,
+      "lessons": 66,
+      "questions": 484
+    },
+    "societies": {
+      "name": "Individuals & Societies",
+      "accent": "#fbbf24",
+      "units": 14,
+      "lessons": 48,
+      "questions": 351
+    },
+    "language": {
+      "name": "Language Acquisition",
+      "accent": "#f59e0b",
+      "units": 44,
+      "lessons": 199,
+      "questions": 1453
+    },
+    "arts": {
+      "name": "Arts",
+      "accent": "#ec4899",
+      "units": 14,
+      "lessons": 48,
+      "questions": 297
+    },
+    "phe": {
+      "name": "Physical & Health Education",
+      "accent": "#22c55e",
+      "units": 14,
+      "lessons": 47,
+      "questions": 320
+    },
+    "design": {
+      "name": "Design",
+      "accent": "#8b5cf6",
+      "units": 12,
+      "lessons": 36,
+      "questions": 267
+    },
+    "accountancy": {
+      "name": "Accountancy",
+      "accent": "#14b8a6",
+      "units": 4,
+      "lessons": 21,
+      "questions": 157
+    },
+    "business": {
+      "name": "Business Studies",
+      "accent": "#6366f1",
+      "units": 4,
+      "lessons": 20,
+      "questions": 148
+    },
+    "economics": {
+      "name": "Economics",
+      "accent": "#f43f5e",
+      "units": 4,
+      "lessons": 20,
+      "questions": 148
+    }
+  }
+}

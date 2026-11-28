@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Historians organise the *deep* causes of 1914 under the acronym **MAIN**.\n\n- **Militarism** — a naval and land arms race (the Anglo-German *dreadnought* competition after 1906), swollen general staffs, and a widely shared *cult of the offensive* that assumed the side which mobilised first would win."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l1/hms-dreadnought.jpg",
+        "width": 960,
+        "height": 722,
+        "alt": "A black-and-white photo of a huge grey battleship steaming through the sea, smoke pouring from its two funnels, a tall mast in the middle and big gun turrets along its deck.",
+        "caption": "HMS Dreadnought, launched by Britain in 1906. Its big guns made every older battleship look out of date, and Germany raced to build its own.",
+        "credit": {
+          "title": "File:HMS Dreadnought 1906 H61017.jpg",
+          "author": "Adam Cuerden",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg"
+        }
+      },
+      "say": "This is HMS Dreadnought, the British battleship that started a naval race."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of HMS Dreadnought. After 1906 Britain and Germany raced to build more and more ships like it. Which strand of MAIN does this race show?",
+      "options": [
+        "Alliances",
+        "Militarism",
+        "Imperialism",
+        "Nationalism"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Alliances are agreements between countries to stand together. A race to build warships is about armed strength.",
+        null,
+        "Imperialism is rivalry over colonies. The dreadnought race was a contest of weapons between two powers in Europe.",
+        "Nationalism is about loyalty to a nation and its claims. Building ever bigger navies is the arms race itself."
+      ],
+      "explain": "A naval and land **arms race**, like the Anglo-German *dreadnought* competition after 1906, is **Militarism**: trusting in armed strength and getting ready to fight first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Alliances** — Europe had hardened into two blocs: the **Triple Alliance** (Germany, Austria-Hungary, Italy, 1882) and the loose **Triple Entente** built from the Franco-Russian alliance (1894), the *Entente Cordiale* (Britain-France, 1904) and the Anglo-Russian Entente (1907). A local quarrel could now drag in great powers."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l1/triple-entente-poster.jpg",
+        "width": 500,
+        "height": 683,
+        "alt": "A colourful Russian poster of three women in long robes standing side by side: on the left one in a red cap holding a heart, in the middle one in a crown holding up a cross, on the right one in a helmet leaning on an anchor. An airship and planes fly behind them.",
+        "caption": "A Russian poster from 1914 called 'Concord'. The three women stand for France (left), Russia (middle) and Britain (right).",
+        "credit": {
+          "title": "File:Triple Entente.jpg",
+          "author": "Unknown authorUnknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triple_Entente.jpg"
+        }
+      },
+      "say": "This Russian poster from 1914 shows three countries as three women standing together."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the poster: France, Russia and Britain stand side by side. Which bloc does it celebrate?",
+      "options": [
+        "The Triple Alliance",
+        "The League of Nations",
+        "The Triple Entente",
+        "The Central Powers' pact of 1882"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The Triple Alliance (1882) was Germany, Austria-Hungary and Italy, the other bloc.",
+        "The League of Nations was only created after the war, in 1919-20.",
+        null,
+        "The 1882 pact was the Triple Alliance of Germany, Austria-Hungary and Italy, not these three."
+      ],
+      "explain": "France, Russia and Britain formed the loose **Triple Entente**, built from the Franco-Russian alliance (1894), the *Entente Cordiale* (1904) and the Anglo-Russian Entente (1907)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Imperialism** — colonial rivalry produced repeated crises, especially the two **Moroccan crises** (1905, 1911) that pitted Germany's *Weltpolitik* against France and Britain.\n- **Nationalism** — French *revanchism* over Alsace-Lorraine, and above all Balkan nationalism: Serbian *irredentism* and Russian-backed Pan-Slavism threatened to pull apart multi-ethnic Austria-Hungary."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A French newspaper in 1913 demands that France win back Alsace-Lorraine from Germany. Which strand of MAIN is this?",
+      "options": [
+        "Nationalism",
+        "Militarism",
+        "Alliances",
+        "Imperialism"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "It is not about weapons or armies yet. It is about a nation wanting back land it sees as its own.",
+        "No treaty between countries is involved. The demand comes from national feeling.",
+        "Alsace-Lorraine is in Europe, not a colony. Imperialism is the rivalry over colonies such as Morocco."
+      ],
+      "explain": "Wanting revenge and the return of Alsace-Lorraine is French *revanchism*, a form of **Nationalism**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "None of these alone made war certain. Together they created a Europe where a spark in the Balkans could ignite the whole system. Think of MAIN as the *powder*, and the July Crisis as the *match*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Powder first, match second",
+      "body": "Say it as a picture: **MAIN** is the barrel of powder that took years to fill (arms, blocs, colonies, nations). The **July Crisis** is the match struck in a few weeks. An essay that names only one of them has told half the story."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "According to the MAIN model, the alliance system on its own made war in 1914 certain.",
+      "answer": false,
+      "why": "None of the four causes alone made war certain. Together they created a Europe where a spark in the Balkans could set off the whole system.",
+      "explain": "MAIN describes the *deep*, long-term causes working together. It explains why a small spark could become a great war, not that one factor made it unavoidable."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The chain reaction is the classic worked example of causation.\n\n- **28 June 1914** — Archduke Franz Ferdinand, heir to Austria-Hungary, is assassinated in Sarajevo by **Gavrilo Princip**, a Bosnian Serb linked to the *Black Hand* network."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l1/sarajevo-assassination.jpg",
+        "width": 500,
+        "height": 738,
+        "alt": "A coloured newspaper drawing: a young man in a dark suit points a pistol at an open car in a street lined with trees and crowded balconies. In the car a man in uniform and a woman in a large hat fall back, while soldiers rush towards them.",
+        "caption": "The French newspaper Le Petit Journal pictured the shooting in Sarajevo on its front page, 12 July 1914.",
+        "credit": {
+          "title": "File:L'assassinat de l'Archiduc héritier d'Autriche et de la Duchesse sa femme à Sarajevo supplément illustré du Petit Journal du 12 juillet 1914.jpg",
+          "author": "Le Petit Journal",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L'assassinat_de_l'Archiduc_h%C3%A9ritier_d'Autriche_et_de_la_Duchesse_sa_femme_%C3%A0_Sarajevo_suppl%C3%A9ment_illustr%C3%A9_du_Petit_Journal_du_12_juillet_1914.jpg"
+        }
+      },
+      "say": "A French newspaper drew the shooting in Sarajevo for its front page."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the newspaper picture of the shooting. Why did Austria-Hungary turn its anger on Serbia, rather than only punishing the gunman?",
+      "options": [
+        "Gavrilo Princip was a Bosnian Serb linked to the Black Hand network",
+        "The shooting happened inside Serbia's capital city",
+        "Serbia had already declared war on Austria-Hungary"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Sarajevo was in Bosnia, which Austria-Hungary ruled, not in Serbia.",
+        "Serbia had declared no war. The first declaration came from Austria-Hungary on 28 July."
+      ],
+      "explain": "The gunman, **Gavrilo Princip**, was a Bosnian Serb linked to the *Black Hand* network, so Austria-Hungary blamed Serbia for the heir's murder."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Austria-Hungary wants to punish Serbia, but Russia backs Serbia. What does Austria-Hungary make sure of first?",
+      "options": [
+        "A vote of support from the League of Nations",
+        "Germany's backing, whatever it does",
+        "Britain's promise to stay out"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "There was no League of Nations in 1914; it was created after the war.",
+        null,
+        "Britain was not asked. Austria-Hungary turned to its own ally, Germany."
+      ],
+      "reveal": "- **5-6 July** — Germany gives Austria-Hungary the *'blank cheque'*: unconditional backing for whatever action it takes against Serbia.",
+      "explain": "Germany's **'blank cheque'** promised Austria-Hungary unconditional support, which made it bold enough to risk a war with Russia's friend Serbia."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **23 July** — Austria issues a deliberately harsh ultimatum; Serbia accepts most terms but not all.\n- **28 July** — Austria-Hungary declares war on Serbia."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Austria-Hungary has declared war on Serbia. What's the next step in the chain?",
+      "options": [
+        "Britain declares war on Austria-Hungary at once",
+        "Serbia surrenders and the crisis ends",
+        "Russia mobilises to protect Serbia, and Germany declares war on Russia and France"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Britain was the last great power to come in, and it was Belgium, not Serbia, that brought it in.",
+        "Serbia did not give in; its friend Russia mobilised to defend it.",
+        null
+      ],
+      "reveal": "- **30 July-1 August** — Russia mobilises to protect Serbia; Germany, fearing a two-front war, declares war on Russia (**1 Aug**) then France (**3 Aug**).",
+      "explain": "Russia's mobilisation brought in Germany, which feared a two-front war and declared war on **Russia (1 Aug)** and **France (3 Aug)**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Germany is now at war with France. Its plan is to attack France by going round its strong border forts. What happens next?",
+      "options": [
+        "Germany invades neutral Belgium, and Britain declares war",
+        "Germany asks Italy to attack France first",
+        "Germany waits for France to attack"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Italy did not join Germany in 1914. Germany's own plan sent its army through Belgium.",
+        "Waiting was the opposite of German planning, which demanded speed."
+      ],
+      "reveal": "- **4 August** — Germany invades neutral Belgium (per the Schlieffen Plan); Britain, bound by the 1839 treaty guaranteeing Belgian neutrality, declares war.",
+      "explain": "Invading **neutral Belgium** brought in **Britain**, bound by the 1839 treaty that guaranteed Belgian neutrality."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "Just **37 days** separated a single assassination from a five-power war. The lesson: once mobilisation began, statesmen felt they had *lost control of events* — diplomacy could not keep pace with railway timetables."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the July Crisis in order, earliest first.",
+      "items": [
+        "Franz Ferdinand is shot in Sarajevo",
+        "Germany gives Austria-Hungary the 'blank cheque'",
+        "Austria-Hungary sends Serbia a harsh ultimatum",
+        "Austria-Hungary declares war on Serbia",
+        "Germany declares war on Russia",
+        "Britain declares war after Belgium is invaded"
+      ],
+      "explain": "28 June shooting, 5-6 July blank cheque, 23 July ultimatum, 28 July war on Serbia, 1 August war on Russia, 4 August Britain joins: **37 days** in all."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Count the days",
+      "instructions": "The shooting was on 28 June 1914, day 0. June has 30 days. Put the dot on the day Austria-Hungary declared war on Serbia.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 40,
+        "divisions": 8,
+        "target": 6,
+        "format": "integer"
+      },
+      "explain": "From 28 June to 28 July is exactly one month: **30 days**. The whole crisis, to Britain joining on 4 August, took 37 days."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "_XPZQ0LAlR4",
+        "duration": 705,
+        "title": "Archdukes, Cynicism, and World War I: Crash Course World History #36",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "_XPZQ0LAlR4",
+          "title": "Archdukes, Cynicism, and World War I: Crash Course World History #36",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how one shooting in Sarajevo pulled in the great powers, and why people expected a short war."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video and this lesson both start from the shooting in Sarajevo. Why did a quarrel between Austria-Hungary and Serbia become a war of five great powers in weeks?",
+      "options": [
+        "Every country in Europe had been attacked in Sarajevo",
+        "Alliances and mobilisation plans pulled each power in after the next",
+        "The League of Nations ordered all members to fight",
+        "Britain started the war to win colonies"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Only one man, the Archduke, and his wife were attacked. The others were drawn in by their links to each other.",
+        null,
+        "The League did not exist yet; it was set up after the war.",
+        "Britain was the last of the five to join, after Germany invaded Belgium."
+      ],
+      "explain": "Russia backed Serbia, Germany backed Austria-Hungary, and once **mobilisation** began the timetables took over: diplomacy could not keep pace."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A frequent exam point: *why did diplomacy fail so fast in 1914?* Part of the answer is that military plans had removed flexibility.\n\nGermany's **Schlieffen Plan** assumed a two-front war and required a lightning knock-out blow against France (through Belgium) **before** slow-mobilising Russia was ready in the east. That plan had two dangerous features:"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Why did the Schlieffen Plan insist on beating France quickly?",
+      "options": [
+        "France had the largest army in the world",
+        "Germany hoped to finish France before slow-mobilising Russia was ready in the east",
+        "Britain had promised to attack Germany if it waited"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The plan was about timing, not France's size: one enemy at a time.",
+        null,
+        "The plan was about Russia's slow mobilisation, not a British threat."
+      ],
+      "explain": "Germany feared a **two-front war**, so the plan was a lightning knock-out blow against France **before** Russia was ready."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- It made German mobilisation *automatically* an act of war against France, even in a crisis that began in the Balkans.\n- Its timetable was so rigid that any delay was thought fatal, so generals pressed politicians to mobilise *immediately*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "Under the Schlieffen Plan, Germany could mobilise against Russia without also starting a war with France.",
+      "answer": false,
+      "why": "The plan made German mobilisation automatically an act of war against France, even in a crisis that began in the Balkans.",
+      "explain": "That is the trap of the timetable: a Balkan quarrel with Russia meant an instant attack on France through Belgium."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "A.J.P. Taylor called this 'war by timetable'. **Exam tip:** when asked about short-term causes, do not stop at the assassination — link the *alliance system* and *mobilisation schedules* to show how a regional event escalated. Examiners reward that mechanism, not just the narrative."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Don't stop at Sarajevo",
+      "body": "A weak answer says *the Archduke was shot, so war broke out*. A strong one shows the chain: **spark** (Sarajevo) leads to **alliances** (blank cheque, Russia backs Serbia), which leads to **timetables** (mobilisation means war). Name each link."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Riya is writing about the short-term causes of the war. Which sentence would an examiner reward most?",
+      "options": [
+        "The war started because Franz Ferdinand was shot on 28 June 1914.",
+        "Germany was evil and wanted war.",
+        "The war was caused by a long list of events in July 1914.",
+        "Russian mobilisation, triggered by the alliance system, set off Germany's rigid Schlieffen Plan, turning a Balkan crisis into a European war."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "True, but it stops at the spark. It doesn't explain how a local event escalated.",
+        "That is an opinion, not an explanation, and it ignores the other powers' choices.",
+        "A list of events is narrative. Examiners reward the mechanism that links them.",
+        null
+      ],
+      "explain": "The best answer links the **alliance system** and **mobilisation schedules** to show *how* a regional event escalated."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Responsibility for 1914 is one of the most contested questions in modern history, and DP/A-Level essays expect you to *engage* with it rather than assert a single culprit.\n\n- **Article 231** of the 1919 Treaty of Versailles legally blamed Germany and its allies (the 'war guilt' clause)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Fritz Fischer** (*Griff nach der Weltmacht*, 1961) argued German elites deliberately sought expansion and bear primary responsibility — a shocking claim in Germany at the time.\n- **Christopher Clark** (*The Sleepwalkers*, 2012) argues no single power planned the war; leaders across Europe stumbled into it through miscalculation and shared brinkmanship."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Who was to blame?",
+      "instructions": "Sort each statement by the view it supports: Germany mainly to blame, or the blame shared across Europe.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "germany",
+            "label": "Germany mainly to blame"
+          },
+          {
+            "id": "shared",
+            "label": "Blame shared across Europe"
+          }
+        ],
+        "items": [
+          {
+            "text": "Article 231 of the Treaty of Versailles",
+            "group": "germany"
+          },
+          {
+            "text": "Fritz Fischer, Griff nach der Weltmacht (1961)",
+            "group": "germany"
+          },
+          {
+            "text": "German elites deliberately sought expansion",
+            "group": "germany"
+          },
+          {
+            "text": "Christopher Clark, The Sleepwalkers (2012)",
+            "group": "shared"
+          },
+          {
+            "text": "Leaders across Europe stumbled into war by miscalculation",
+            "group": "shared"
+          },
+          {
+            "text": "Several powers practised brinkmanship in July 1914",
+            "group": "shared"
+          }
+        ]
+      },
+      "explain": "Article 231 and **Fischer** put Germany first. **Clark** argues no single power planned the war; leaders across Europe *sleepwalked* into it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "The skill is to *weigh* interpretations against evidence (the blank cheque, Russian mobilisation, Serbian complicity) rather than to memorise one verdict. Real historians disagree; strong answers show why."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which is the strongest way to begin an essay on 'Was Germany to blame for 1914?'",
+      "options": [
+        "State that Germany was to blame, because the Treaty of Versailles says so.",
+        "Weigh Fischer's and Clark's views against evidence such as the blank cheque, Russian mobilisation and Serbian links to the Black Hand.",
+        "Say that nobody can ever know, so the question has no answer."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Article 231 was written by the winners in 1919. It is one view to weigh, not proof.",
+        null,
+        "Historians do reach judgements. The skill is to weigh the evidence, not to give up."
+      ],
+      "explain": "Real historians disagree. A strong answer **weighs interpretations against evidence** instead of memorising one verdict."
+    }
+  ]
+}

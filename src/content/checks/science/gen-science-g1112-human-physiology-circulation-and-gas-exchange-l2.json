@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "All blood vessels except capillaries have three layers: an inner **tunica intima** (endothelium), a middle **tunica media** (smooth muscle and elastic fibres) and an outer **tunica externa** (collagen)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Arteries** carry blood *away from the heart* at high pressure. They have a thick tunica media rich in **elastic fibres** and smooth muscle, and a relatively narrow lumen. The elastic wall stretches during systole and **recoils** during diastole, smoothing out the pulsatile flow and maintaining pressure."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "As people age, their artery walls can lose elastic fibres and stiffen. What happens to the blood flow just beyond the heart?",
+      "options": [
+        "It becomes more jerky: pressure shoots up in systole and drops further in diastole",
+        "It becomes smoother, because a stiff tube cannot stretch",
+        "It stops completely during diastole, because veins take over",
+        "Nothing changes, because elastic fibres only matter in veins"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A stretchy wall is what smooths the flow: it stores some of the push in systole and gives it back by recoiling in diastole. A stiff wall can't do that.",
+        "Blood keeps moving in diastole partly because the stretched artery recoils. Stiffer walls weaken that, but veins don't take over the job.",
+        "Elastic fibres are a key feature of the arteries' thick tunica media, not of veins."
+      ],
+      "explain": "The elastic wall stretches in systole and **recoils** in diastole, smoothing out the pulsatile flow. Lose the elastic fibres and the pressure swings become larger and more jerky."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Arterioles** have proportionally more smooth muscle. By **vasoconstriction** and **vasodilation** they regulate blood flow into tissues and are the main site of resistance in the system."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "After a game of football in the Chennai heat, your skin turns red because the arterioles in your skin have narrowed (vasoconstricted).",
+      "answer": false,
+      "why": "Red, flushed skin means *more* blood is flowing into it, so the arterioles there have **widened (vasodilated)**. Vasoconstriction would cut the flow and make the skin paler.",
+      "explain": "Arterioles control how much blood enters each tissue: **vasodilation** lets more in, **vasoconstriction** lets less in. That is why they are the main site of resistance."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Capillaries** are just one **endothelial** cell thick, with a lumen barely wider than a red blood cell. Some have gaps (fenestrations). This is where exchange of gases, nutrients and wastes occurs; their walls are freely permeable to small molecules but not to plasma proteins."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Veins** carry blood *back to the heart* at low pressure. They have thin walls, a wide lumen and **semilunar valves** that prevent backflow. Contraction of surrounding **skeletal muscle** (the skeletal muscle pump) squeezes the veins to push blood towards the heart."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-science-g1112-human-physiology-circulation-and-gas-exchange-l2/blood-vessels.png",
+        "width": 960,
+        "height": 662,
+        "alt": "A labelled drawing of an artery on the left and a vein on the right, joined by a network of thin capillaries. The artery's cut end shows a thick layered wall and a small lumen; the vein's cut end shows a thinner wall, a wider lumen and a flap-like valve. A close-up shows a capillary wall just one cell thick with a red blood cell squeezing through.",
+        "caption": "An artery (left) branches into arterioles and a mesh of capillaries, which join into venules and a vein (right). Compare the wall thickness, the lumen and the valve.",
+        "credit": {
+          "title": "File:Blood vessels-en.svg",
+          "author": "Kelvinsong",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blood_vessels-en.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. The vein's cut end shows a flap that the artery does not have. Why does a vein need it?",
+      "options": [
+        "To push blood forward like a tiny pump",
+        "Blood in veins is at low pressure, so the valve stops it flowing backwards",
+        "To let gases leave the vein into the tissues",
+        "To slow blood down so it has time for exchange"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Valves don't push; they only stop backflow. The push comes from surrounding skeletal muscle squeezing the vein.",
+        null,
+        "Exchange happens in the capillaries, whose walls are one cell thick, not through a vein's valves.",
+        "Blood is slowest in the capillaries, because of their huge total cross-sectional area, not because of valves."
+      ],
+      "explain": "Veins carry blood back at **low pressure**, so their **semilunar valves** stop it flowing backwards. Contracting skeletal muscles squeeze the veins and push the blood on towards the heart."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Don't stand still too long",
+      "body": "On a long train journey or standing still in a school assembly, blood can pool in your leg veins, because the **skeletal muscle pump** isn't working. Wiggle your toes and tense your calves now and then: the squeezed veins push blood back up, and the valves stop it sliding down again."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "*Key idea:* 'artery' and 'vein' are defined by **direction of flow**, not by whether the blood is oxygenated."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Artery, capillary or vein?",
+      "instructions": "Tap each feature into the vessel it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "artery",
+            "label": "Artery"
+          },
+          {
+            "id": "cap",
+            "label": "Capillary"
+          },
+          {
+            "id": "vein",
+            "label": "Vein"
+          }
+        ],
+        "items": [
+          {
+            "text": "Thick tunica media rich in elastic fibres",
+            "group": "artery"
+          },
+          {
+            "text": "Recoils in diastole to keep the pressure up",
+            "group": "artery"
+          },
+          {
+            "text": "Wall only one endothelial cell thick",
+            "group": "cap"
+          },
+          {
+            "text": "Where gases, nutrients and wastes are exchanged",
+            "group": "cap"
+          },
+          {
+            "text": "Semilunar valves along its length",
+            "group": "vein"
+          },
+          {
+            "text": "Thin wall and wide lumen",
+            "group": "vein"
+          },
+          {
+            "text": "Helped along by the skeletal muscle pump",
+            "group": "vein"
+          }
+        ]
+      },
+      "explain": "**Arteries** have thick, elastic walls for high pressure. **Capillaries** are one cell thick, which makes them the place for exchange. **Veins** have thin walls, a wide lumen and valves, and rely on muscles to squeeze blood back to the heart."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "v43ej5lCeBo",
+        "title": "Blood Vessels, Part 1 - Form and Function: Crash Course Anatomy & Physiology #27",
+        "channel": "CrashCourse",
+        "duration": 569,
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "v43ej5lCeBo",
+          "title": "Blood Vessels, Part 1 - Form and Function: Crash Course Anatomy & Physiology #27",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "the three layers of a vessel wall, how arteries, capillaries and veins differ, and how blood gets back to the heart from your hand."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the vessel wall is built from three layers. Which layer is made mostly of smooth muscle and elastic fibres?",
+      "options": [
+        "Tunica intima",
+        "Tunica externa",
+        "Tunica media",
+        "The endothelium of the capillary"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The tunica intima is the thin inner lining (the endothelium).",
+        "The tunica externa is the tough outer coat, made of collagen.",
+        null,
+        "A capillary is only the endothelium: it has no muscle or elastic layer at all."
+      ],
+      "explain": "Inner **tunica intima** (endothelium), middle **tunica media** (smooth muscle and elastic fibres), outer **tunica externa** (collagen). Arteries have a thick tunica media; capillaries have only the endothelium."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 1,
+      "prompt": "Blood squeezing through the tiny capillaries of the lungs loses a lot of its pressure. How do you think a mammal still gets high-pressure blood to its body?",
+      "options": [
+        "The blood goes back to the heart and is pumped a second time",
+        "The arteries of the body squeeze it back up to high pressure",
+        "The lungs have no capillaries, so no pressure is lost"
+      ],
+      "answer": 0,
+      "reveal": "The blood returns to the heart after the lungs and gets a **second push**: a double circulation.",
+      "explain": "That is the big idea of a double circulation: two circuits, each starting with its own pump."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Mammals have a **double circulation**: blood passes through the heart *twice* for each complete circuit of the body.\n- **Pulmonary circulation:** right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium. This is a *low-pressure* circuit (delicate alveolar capillaries would burst at high pressure).\n- **Systemic circulation:** left ventricle → aorta → body tissues → vena cava → right atrium. This is a *high-pressure* circuit reaching the whole body."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A doctor injects a harmless dye into a vein in Aarav's arm. How many times does the dye pass through his heart before it reaches the capillaries in his toes?",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "It never goes through the heart"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "From the arm vein it reaches the right side first, which only sends it to the lungs. It has to come back to the left side before going to the toes.",
+        null,
+        "Count the circuits: vena cava to the right side (1), lungs, back to the left side (2), then aorta to the toes.",
+        "Veins lead back to the heart, so the dye must go through it."
+      ],
+      "explain": "Arm vein → vena cava → **right side** → lungs → pulmonary vein → **left side** → aorta → toes. Twice through the heart for one complete circuit: a double circulation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Why is it important that the pulmonary circuit runs at a low pressure?",
+      "options": [
+        "So the blood has time to pick up carbon dioxide in the lungs",
+        "Because the lungs are further from the heart than the toes",
+        "The delicate alveolar capillaries would burst at high pressure",
+        "So the right ventricle can rest between beats"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The lungs are where blood gets rid of carbon dioxide, not where it picks it up.",
+        "The lungs sit right next to the heart; the pulmonary circuit is short.",
+        null,
+        "Both ventricles beat at the same time; the low pressure is about protecting the lungs."
+      ],
+      "explain": "The capillaries around the alveoli are extremely delicate. A **low-pressure** pulmonary circuit protects them, and the heart then re-pressurises the blood for the body."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Advantages of double circulation:**\n- Blood is **re-pressurised** by the heart after passing through the lungs, so it can be delivered quickly and at high pressure to the body.\n- Oxygenated and deoxygenated blood are kept completely **separate**, so tissues receive fully oxygenated blood.\n- This supports the **high metabolic rate** of endothermic mammals.\n\nContrast this with a fish's **single circulation**, where blood loses much of its pressure passing through the gills before reaching the body. Note special systemic vessels such as the **hepatic portal vein**, which carries blood from the gut directly to the liver."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "After a lunch of dal and rice, glucose is absorbed in the small intestine. Which vessel carries this blood straight to the liver?",
+      "options": [
+        "The hepatic portal vein",
+        "The aorta",
+        "The vena cava",
+        "The pulmonary vein"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The aorta carries blood *away* from the heart to the body, not from the gut to the liver.",
+        "The vena cava takes blood back to the right atrium; blood from the gut reaches the liver first.",
+        "The pulmonary vein carries oxygenated blood from the lungs to the heart."
+      ],
+      "explain": "The **hepatic portal vein** carries blood from the gut directly to the liver, so the liver deals with absorbed food before it reaches the rest of the body."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "As blood moves through the system, both **pressure** and **velocity** change in predictable ways.\n\n**Pressure:** highest in the aorta (about 120/80 mmHg), it falls steadily and shows its **steepest drop across the arterioles**, which provide the greatest resistance. It is lowest in the venae cavae (near 0 mmHg)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A medicine relaxes the smooth muscle in arterioles all over the body, so they widen. What happens to the total resistance of the circulation?",
+      "options": [
+        "It rises, because more blood enters the tissues",
+        "It falls, because the arterioles are where most of the resistance is",
+        "It doesn't change, because the arteries set the resistance"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Wider vessels resist flow *less*, not more.",
+        null,
+        "The steepest pressure drop is across the arterioles, not the arteries: they provide the greatest resistance."
+      ],
+      "explain": "The **arterioles** provide the greatest resistance (the steepest pressure drop). Widening them (vasodilation) lowers the total resistance, which is how some blood-pressure medicines work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Velocity:** highest in the aorta, then *falls to a minimum in the capillaries*, then rises again in the veins. This seems odd until you consider **total cross-sectional area**: although each capillary is tiny, there are billions of them in parallel, giving an enormous combined cross-sectional area. For a given flow rate (volume per second), a larger total area means a **slower velocity** — which conveniently maximises the time available for exchange.\n\n**Pulse pressure** is the difference between systolic and diastolic pressure:"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "6000 cars an hour drive along a 3-lane road. At a toll plaza the road widens to 30 lanes, and the same 6000 cars an hour pass through. What happens to each car's speed at the plaza?",
+      "options": [
+        "It speeds up, because the lanes are narrower",
+        "It stays the same, because the number of cars is the same",
+        "It slows down, because the same flow is spread over a much bigger width",
+        "It drops to zero, because the cars are stuck"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Each lane may be narrow, but there are ten times as many of them. What matters is the total width.",
+        "The *flow* is the same, but it is shared over ten times the width, so each car can go much slower.",
+        null,
+        "Cars still get through at 6000 an hour; they just move slower."
+      ],
+      "explain": "Same flow, much bigger total width, so a slower speed. Capillaries are the same: billions in parallel give an enormous **total cross-sectional area**, so blood moves slowest there, which gives time for exchange."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Slow where it matters",
+      "body": "Blood **races** in the aorta and **crawls** in the capillaries. That is not a flaw, it is the point: the capillaries are where exchange happens, and slow blood means more time for oxygen and nutrients to cross."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Systolic pressure is 120 mmHg and diastolic pressure is 80 mmHg. What's the next step to find the pulse pressure?",
+      "options": [
+        "Add them: 120 + 80",
+        "Subtract: 120 − 80",
+        "Divide: 120 ÷ 80"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Pulse pressure is the *difference* between the two, not their total.",
+        null,
+        "A ratio isn't asked for: pulse pressure is a difference, measured in mmHg."
+      ],
+      "reveal": "- Pulse pressure = 120 − 80 = **40 mmHg**.",
+      "explain": "Pulse pressure = systolic − diastolic = 120 − 80 = **40 mmHg**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The pulse you feel at your wrist is the pressure wave from ventricular systole travelling along the elastic arteries."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Meera's grandmother has a blood pressure of 145/85 mmHg. Her pulse pressure is ___ mmHg.",
+      "accepted": [
+        "60"
+      ],
+      "explain": "Pulse pressure = systolic − diastolic = 145 − 85 = **60 mmHg**. (A wide pulse pressure in older people often goes with stiffer, less elastic arteries.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "At the **arteriolar (start) end** of a capillary, the **hydrostatic (blood) pressure** created by the heart is greater than the **oncotic (colloid osmotic) pressure** produced by plasma proteins. The net outward force pushes water and small solutes out through the capillary wall, forming **tissue fluid** that bathes the cells. Plasma proteins are too large to leave, so they stay in the blood."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "At the arteriolar end of a capillary, the hydrostatic pressure is 4.6 kPa and the oncotic pressure is 3.3 kPa. What happens?",
+      "options": [
+        "Water is drawn into the capillary by osmosis",
+        "Nothing, because the two pressures cancel out",
+        "Plasma proteins are pushed out into the tissues",
+        "Water and small solutes are pushed out to form tissue fluid"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That happens at the venule end, where oncotic pressure is the larger one. Here hydrostatic pressure wins.",
+        "4.6 and 3.3 are not equal: there is a net outward push of 1.3 kPa.",
+        "Plasma proteins are too large to leave the capillary; they stay in the blood.",
+        null
+      ],
+      "explain": "Hydrostatic pressure (4.6 kPa) is bigger than oncotic pressure (3.3 kPa), so there is a **net outward force** of 1.3 kPa. Water and small solutes leave and form **tissue fluid**; proteins stay behind."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Along the capillary, hydrostatic pressure falls (because of friction and fluid loss) while oncotic pressure barely changes. At the **venule (far) end**, oncotic pressure now exceeds hydrostatic pressure, so most of the tissue fluid is **reabsorbed** back into the capillary by osmosis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "Not all the fluid returns this way. The surplus (and any leaked protein) drains into blind-ended **lymphatic** capillaries as **lymph**, which is eventually returned to the blood near the heart. Blockage of lymph drainage causes swelling (oedema). *Board note:* A-Level and IB DP expect the hydrostatic-versus-oncotic-pressure explanation; CBSE typically requires only that tissue fluid forms by pressure filtration and is returned by lymphatics."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put the life of tissue fluid in order.",
+      "items": [
+        "The heart creates a high hydrostatic pressure in the capillary",
+        "Water and small solutes are pushed out at the arteriolar end",
+        "Hydrostatic pressure falls along the capillary",
+        "At the venule end, oncotic pressure is greater",
+        "Most of the fluid is reabsorbed by osmosis",
+        "The surplus drains into lymphatic capillaries as lymph"
+      ],
+      "explain": "Pushed out at the **start** (hydrostatic wins), drawn back at the **far end** (oncotic wins), and the leftover returns to the blood as **lymph**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "In filariasis (elephantiasis), still found in parts of India, tiny worms block lymph vessels; the legs swell because tissue fluid can no longer drain away.",
+      "answer": true,
+      "why": "Blocked lymph drainage means the surplus tissue fluid has nowhere to go, so it builds up: **oedema**. In filariasis this swelling can become severe.",
+      "explain": "Lymph vessels collect the fluid that is not reabsorbed at the venule end. Block them and fluid collects in the tissues, causing swelling (oedema)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A child with severe malnutrition has very little protein in her blood plasma, and her feet and belly swell. Which explanation fits?",
+      "options": [
+        "Low plasma protein lowers the oncotic pressure, so less fluid is drawn back in at the venule end",
+        "Low plasma protein raises the hydrostatic pressure, so more fluid leaves",
+        "Without proteins, the capillary walls become one cell thick",
+        "Proteins leak into the lymph and block it"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Hydrostatic pressure comes from the heart's pumping, not from plasma proteins.",
+        "Capillary walls are always one cell thick; that is not what changes.",
+        "There is very little protein to leak. The problem is what the missing protein does to the pull back into the blood."
+      ],
+      "explain": "Plasma proteins produce the **oncotic pressure** that pulls fluid back in at the venule end. With little protein that pull is weak, so fluid stays in the tissues and they swell."
+    }
+  ]
+}

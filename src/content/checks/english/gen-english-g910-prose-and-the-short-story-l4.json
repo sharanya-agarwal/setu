@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Point of view is the single most powerful choice a prose writer makes, because it decides **what the reader is allowed to know**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-english-g910-prose-and-the-short-story-l4/duck-rabbit.png",
+        "width": 960,
+        "height": 815,
+        "alt": "An old black-and-white engraving of an animal head that can be seen either as a duck facing left, with a long beak, or as a rabbit facing right, with the beak as its ears. German captions above and below.",
+        "caption": "The famous duck-rabbit from an 1892 German magazine. The lines never change; what you see depends on how you look.",
+        "credit": {
+          "title": "File:Kaninchen und Ente.png",
+          "author": "Unknown artist",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaninchen_und_Ente.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the same lines are a duck to one viewer and a rabbit to another. In a story, which choice works like the viewer's eye, deciding what the reader is allowed to know?",
+      "options": [
+        "The plot",
+        "The setting",
+        "The theme",
+        "The point of view"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The plot is the arrangement of events. The question is about *whose eyes* we see them through.",
+        "The setting is where and when. It is what is seen, not the eye seeing it.",
+        "The theme is what the text says about its topic, not the position it is seen from.",
+        null
+      ],
+      "explain": "**Point of view** decides what the reader is allowed to know: the same events can look completely different through different eyes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The basic taxonomy:\n- **First person** (*I*): intimate, immediate, and necessarily **limited** and **subjective**. The reader is locked inside one consciousness and receives that consciousness's blind spots along with its insights.\n- **Second person** (*you*): rare; implicates the reader in the action, or renders dissociation, as when a traumatised narrator addresses themselves as 'you'.",
+      "hi": "बुनियादी वर्गीकरण:\n- **प्रथम पुरुष (first person)** (*I*): आत्मीय, तात्कालिक, और अनिवार्य रूप से **सीमित** तथा **आत्मपरक**। पाठक एक ही चेतना के भीतर बंद रहता है और उस चेतना की अंतर्दृष्टि के साथ-साथ उसके अंधे कोने भी पाता है।\n- **द्वितीय पुरुष (second person)** (*you*): दुर्लभ; यह पाठक को घटना में शामिल कर लेता है, या वह विच्छिन्नता दिखाता है जब कोई आघातग्रस्त कथावाचक स्वयं को ही 'you' कहकर संबोधित करता है।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*\"You walk into the exam hall and your mind goes blank. You tell yourself you are fine. You are not fine.\"* Which narrative person is this, and what can it do?",
+      "options": [
+        "First person: it locks us inside one mind",
+        "Second person: it pulls the reader into the experience, or shows someone talking to themselves",
+        "Third person limited: it follows one character",
+        "Third person omniscient: it can enter any mind"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "First person uses *I*. This passage uses *you*.",
+        null,
+        "Third person uses *he*, *she* or *they*. This uses *you*.",
+        "Omniscient narration is third person and moves between minds. This stays with one *you*."
+      ],
+      "explain": "*You* is **second person**: rare, and it implicates the reader in the action, or renders dissociation, as when someone under stress addresses themselves as *you*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Third person limited**: *he/she/they*, but the narration stays inside one character's perceptions. This is the default of most modern short fiction.\n- **Third person omniscient**: the narrator can enter any mind, move across time and place, and comment. Common in nineteenth-century fiction, and often carrying a moral or ironic authority.\n- **Objective / dramatic (camera-eye)**: external actions and speech only; no thoughts at all. Produces cool, unsettling detachment.",
+      "hi": "- **तृतीय पुरुष सीमित (third person limited)**: *he/she/they*, पर कथन एक ही पात्र की अनुभूतियों के भीतर रहता है। आज की अधिकांश लघुकथाओं का यही सामान्य रूप है।\n- **तृतीय पुरुष सर्वज्ञ (third person omniscient)**: कथावाचक किसी भी मन में प्रवेश कर सकता है, समय और स्थान के आर-पार जा सकता है, और टिप्पणी भी कर सकता है। उन्नीसवीं सदी की कथा-रचनाओं में यह आम था, और अक्सर एक नैतिक या व्यंग्यपूर्ण अधिकार लिए रहता था।\n- **वस्तुपरक / नाटकीय (camera-eye)**: केवल बाहरी क्रियाएँ और संवाद; विचार बिलकुल नहीं। इससे एक ठंडी, बेचैन कर देने वाली दूरी बनती है।"
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Whose eyes?",
+      "instructions": "Sort each opening line by its point of view.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "first",
+            "label": "First person"
+          },
+          {
+            "id": "limited",
+            "label": "Third person limited"
+          },
+          {
+            "id": "omni",
+            "label": "Third person omniscient"
+          }
+        ],
+        "items": [
+          {
+            "text": "I never meant to keep the money, I swear.",
+            "group": "first"
+          },
+          {
+            "text": "My brother says I ruined Diwali. He's wrong.",
+            "group": "first"
+          },
+          {
+            "text": "Anu heard the gate creak and wondered, again, whether it was him.",
+            "group": "limited"
+          },
+          {
+            "text": "He saw only the back of the officer's cap, and the cap told him nothing.",
+            "group": "limited"
+          },
+          {
+            "text": "Anu waited at the gate; across town, her father was deciding never to come back.",
+            "group": "omni"
+          },
+          {
+            "text": "All three sisters believed they were the favourite, and all three were wrong.",
+            "group": "omni"
+          }
+        ]
+      },
+      "explain": "*I* and *my* make **first person**. Staying inside one character's perceptions (*wondered*, *saw only*) is **third person limited**. Moving into another mind or place, or knowing what everyone wrongly believes, is **omniscient**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Count the minds",
+      "body": "Count how many minds the narration enters. **None**, only actions and speech: objective. **One**: first person or third limited (check the pronoun). **More than one**, or facts no character could know: omniscient."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "Then the sophistication:\n- **Focalisation** separates **who speaks** from **who sees**. A third-person narrator may *speak*, while a child *sees*: the vocabulary is adult, the understanding is a child's. The gap between them produces irony.\n- **Free indirect discourse (free indirect style)** blends narrator and character: *She would not cry. Not here, not in front of them.* Grammatically third person and past tense, yet the idiom, rhythm and judgement belong to the character. It lets a writer be simultaneously inside and outside a mind — sympathy and irony at once.",
+      "hi": "फिर इससे आगे की बारीकियाँ:\n- **फ़ोकलाइज़ेशन (focalisation)** यह अलग करता है कि **कौन बोलता है** और **कौन देखता है**। हो सकता है कि *बोले* तृतीय पुरुष कथावाचक और *देखे* कोई बच्चा: शब्दावली बड़ों की है, समझ बच्चे की। इन दोनों के बीच का अंतर व्यंग्य पैदा करता है।\n- **फ़्री इनडायरेक्ट डिस्कोर्स (free indirect discourse / free indirect style)** कथावाचक और पात्र को आपस में घोल देता है: *She would not cry. Not here, not in front of them.* व्याकरण की दृष्टि से यह तृतीय पुरुष और भूतकाल है, फिर भी मुहावरा, लय और निर्णय पात्र के अपने हैं। इससे लेखक एक साथ मन के भीतर भी रहता है और बाहर भी — सहानुभूति और व्यंग्य, दोनों एक ही समय पर।"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "*\"The grown-ups called it a settlement. To Tanu it meant only that the blue cupboard was going to Uncle's house.\"* What makes this more than plain third person?",
+      "options": [
+        "It is omniscient, because it enters every mind",
+        "It is narrated in the second person",
+        "It is focalised through a child: an adult narrator speaks, but we see with Tanu's understanding",
+        "It is objective: there are no thoughts at all"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "We only get Tanu's view. The grown-ups' minds are not entered; only their word is reported.",
+        "There is no *you* here: it is *Tanu* and *it*.",
+        null,
+        "*It meant only…* to Tanu gives us her understanding, so this is not camera-eye."
+      ],
+      "explain": "This is **focalisation**: the narrator *speaks* (the adult word *settlement*), while a child *sees* (the blue cupboard). The gap between the two produces irony."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "- **Narrative distance** is how close the telling stands to the character: from cold aerial summary to fused interiority. Writers move along this scale within a single page.\n- **Retrospective first person** (an adult narrating childhood) produces **double vision**: the experiencing self did not understand; the narrating self does. Much of the pathos of such stories lives in that gap.\n- **The unreliable narrator** is one whose account the reader has reason to distrust — through naivety, self-interest, prejudice, delusion or limited knowledge. Signals: internal contradiction, over-insistence (\"I am perfectly calm\"), gaps at emotionally significant moments, other characters reacting in ways the narrator cannot explain.",
+      "hi": "- **कथात्मक दूरी (narrative distance)** यह है कि कहना पात्र के कितने पास खड़ा है: ठंडे, ऊपर से देखे गए सारांश से लेकर पात्र की चेतना में पूरी तरह घुल जाने तक। लेखक एक ही पृष्ठ के भीतर इस पैमाने पर आगे-पीछे चलते हैं।\n- **पूर्वस्मृति प्रथम पुरुष (retrospective first person)** (बड़ा होकर अपना बचपन सुनाता कथावाचक) **दोहरी दृष्टि** पैदा करता है: भोगने वाला 'मैं' तब समझ नहीं पाया था; सुनाने वाला 'मैं' अब समझता है। ऐसी कहानियों की अधिकांश करुणा इसी अंतराल में बसती है।\n- **अविश्वसनीय कथावाचक (unreliable narrator)** वह है जिसके बयान पर संदेह करने का कारण पाठक के पास होता है — भोलेपन, स्वार्थ, पूर्वाग्रह, भ्रम या सीमित जानकारी के कारण। संकेत: भीतरी विरोधाभास, ज़रूरत से ज़्यादा ज़ोर (\"I am perfectly calm\"), भावनात्मक रूप से अहम क्षणों पर चुप्पी, और दूसरे पात्रों की ऐसी प्रतिक्रियाएँ जिन्हें कथावाचक समझा नहीं पाता।"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "Unreliability is not a flaw in the writing. It is a **structure of dramatic irony**, in which the reader understands more than the teller."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "If a story has an unreliable narrator, it means the writer has made mistakes.",
+      "answer": false,
+      "why": "Unreliability is a deliberate structure of dramatic irony: the writer lets the reader understand more than the teller.",
+      "explain": "The writer plants the signals on purpose: contradiction, over-insistence, gaps at emotional moments, and other characters' odd reactions."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "XIfYK4tpl2Y",
+        "duration": 314,
+        "title": "How POV affects readers | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "XIfYK4tpl2Y",
+          "title": "How POV affects readers | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what to ask once you know whose perspective a story is told from: how that point of view shapes what we, the readers, take away."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video asks how point of view shapes what readers take away. A story about a burglary is told in the first person by the burglar. What will the reader mostly receive?",
+      "options": [
+        "A complete, neutral account of what happened",
+        "The burglar's version, with his blind spots along with his insights",
+        "Every character's thoughts in turn",
+        "Only actions and speech, with no thoughts at all"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "First person is necessarily limited and subjective. Nobody in a story gives a neutral account of himself.",
+        null,
+        "That would be omniscient narration. First person locks us inside one mind.",
+        "That would be the objective, camera-eye view. First person gives us his thoughts."
+      ],
+      "explain": "First person locks the reader inside one consciousness, so we receive its **blind spots along with its insights**, and may have to read past them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**A — First person:**\n*\"I told them I hadn't taken it. I told them twice. My hands were perfectly steady on the desk, and anyway everybody knew Rehan had been in the room before me.\"*\nEffects: immediacy and pressure. But note \"perfectly steady\" (over-insistence), \"anyway\" (a shift of ground mid-argument) and the deflection onto Rehan. The narrator is arguing with us. This is **unreliable narration**, and the reader is being invited past the speaker's version."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In version A, which detail most clearly signals an unreliable narrator?",
+      "options": [
+        "\"My hands were perfectly steady\": over-insistence",
+        "The use of *I*",
+        "The past tense: \"I told them\"",
+        "The mention of the desk"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Plenty of first-person narrators are reliable. *I* alone tells you nothing about trust.",
+        "Almost all narration is in the past tense.",
+        "The desk is just where his hands are. The giveaway is how he describes them."
+      ],
+      "explain": "*Perfectly steady* insists too much, *anyway* shifts ground, and blaming Rehan deflects: the narrator is arguing with us."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**B — Third person limited:**\n*\"He said he had not taken it. He said it again, and watched the teacher's pen stop moving.\"*\nEffects: we stay with the boy's perception but lose access to his justification. The detail he *notices* — the pen stopping — reveals dread more honestly than his own commentary would. Cooler, and more damning."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Moving from version A to version B, what does the reader lose, and what replaces it?",
+      "options": [
+        "We lose the teacher's mind and gain the boy's",
+        "We lose access to the boy's self-justification; a detail he notices (the pen stopping) speaks instead",
+        "We lose the dialogue and gain a description of the room",
+        "Nothing changes except the pronoun"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "We never had the teacher's mind in A. In B we are still with the boy's perception.",
+        null,
+        "Both versions report what he said. The difference is how much of his reasoning we hear.",
+        "Changing the pronoun changes what we know: his arguing voice disappears."
+      ],
+      "explain": "Third person limited keeps his perception but drops his justification, so the detail he notices reveals dread **more honestly** than his own commentary would."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**C — Third person omniscient:**\n*\"He said he had not taken it. The teacher, who had lost a brother to a similar accusation thirty years earlier, put down her pen. Neither of them would remember this afternoon in the same way.\"*\nEffects: the narrator moves into a second mind and then out beyond both, into the future. Sympathy is redistributed: the scene stops being about guilt and becomes about how two people will carry the same five minutes differently."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "What can the narrator in version C do that the narrator in B cannot?",
+      "options": [
+        "Use the past tense",
+        "Report what the boy says",
+        "Enter the teacher's mind and see into the future",
+        "Describe the pen"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Both versions are in the past tense.",
+        "Both versions report his words.",
+        null,
+        "B mentions the pen too: the boy watches it stop."
+      ],
+      "explain": "The omniscient narrator moves into a second mind (the teacher's lost brother) and out into the future (\"Neither of them would remember…\"), so sympathy is redistributed."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Now free indirect discourse:**\n*\"He had not taken it. He had said so, hadn't he, and said it clearly, and if they did not believe him that was hardly his fault.\"*\nGrammatically third person, past tense — yet \"hadn't he\" and \"hardly his fault\" are the boy's own defensive idiom, not a narrator's. The reader is inside his self-justification and simultaneously watching it from outside. That double position is exactly what free indirect discourse buys."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the free indirect version, which words belong to the boy's own voice rather than a narrator's?",
+      "options": [
+        "\"He had not taken it\"",
+        "\"hadn't he\" and \"hardly his fault\"",
+        "\"if they did not believe him\"",
+        "\"said it clearly\""
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This could be a neutral narrator's statement. Look for the defensive, spoken-sounding phrases.",
+        null,
+        "This is fairly neutral grammar. Look for the words that sound like him arguing.",
+        "This could still be a narrator reporting. Find the defensive tag question."
+      ],
+      "explain": "The tag question *hadn't he* and the sulky *hardly his fault* are his idiom, in third person and past tense: we are inside his self-justification and watching it from outside at once."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Open an extract response by naming the narrative situation precisely. It costs one sentence and immediately places your answer in a higher band:\n\n*The extract is narrated in the third person but focalised entirely through Meera, so the reader's knowledge is bounded by hers.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "A fast diagnostic checklist:\n- Which **pronouns** dominate?\n- Do we get **any character's thoughts**? Whose? Only one, or more than one?\n- Does the narrator **know things no character could know** (the future, another mind, a fact off-stage)? If yes, omniscient.\n- Does the narrator **judge or generalise**? An intrusive narrator often signals irony.\n- Is there a **gap between the language and the perception** (adult words, child's understanding)? That is focalisation worth naming.\n- Is the narrator **arguing with you**? Over-insistence, unexplained gaps and contradictions signal unreliability."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Run the checklist: *\"Neha watched the bus pull away. She did not know that her brother was, at that very moment, boarding a train to Delhi, or that she would not see him for ten years.\"* What is the point of view?",
+      "options": [
+        "First person",
+        "Third person limited, through Neha",
+        "Objective (camera-eye)",
+        "Third person omniscient"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The pronoun is *she*, not *I*.",
+        "Neha *did not know* these things, yet the narrator tells us. Limited narration couldn't.",
+        "Camera-eye gives no inner knowledge, but this narrator knows what Neha doesn't know.",
+        null
+      ],
+      "explain": "The narrator knows things **no character could know**: what is happening elsewhere and the future. That makes it **omniscient**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Two warnings:\n- Third person is **not** automatically omniscient. Most modern short fiction is third-person *limited*.\n- Do not confuse the **narrator** with the **author**. Even in a first-person story written 'from life', the *I* is a constructed voice. Write \"the narrator\", and reserve \"the writer\" for the person making the choices."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A story is told by *I*, a boy at a hill-station school. Which opening sentence of an answer is most accurate?",
+      "options": [
+        "The author tells us how lonely he was at school.",
+        "The first-person narrator, a schoolboy, presents his loneliness, though the reader may see more than he admits.",
+        "The writer is the boy, so everything is true.",
+        "The story is told by the author about himself."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This confuses the author with the narrator. The *I* is a constructed voice.",
+        null,
+        "Even a story written 'from life' has a constructed *I*, and no first-person account is automatically true.",
+        "Write *the narrator*, and keep *the writer* for the person making the choices."
+      ],
+      "explain": "Name the narrative situation precisely and never confuse the **narrator** with the **author**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "\"He\" doesn't mean all-knowing",
+      "body": "Seeing *he* or *she* is not enough to write *omniscient*. Ask: does the narrator ever leave this one character's head? If not, it is third person **limited**, which is what most modern short fiction uses."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "True-crime podcasts are built on this. The host who says *I'll just present the facts and let you decide* has already chosen which facts, in which order, with which music underneath. That is narrative voice doing the work of argument while claiming not to.\n\nCourts formalise the problem: witness testimony is first-person, limited and interested, which is precisely why cross-examination hunts for the same signals you learn to spot in fiction — over-insistence, contradiction, and the significant gap where a memory should be."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A witness in court says, *\"I am absolutely certain it was 9 o'clock,\"* later says *\"around 10,\"* and cannot remember who else was in the room. Which signals would a lawyer, or a careful reader, notice?",
+      "options": [
+        "Over-insistence, contradiction and a significant gap",
+        "Second-person narration",
+        "Omniscient knowledge of the future",
+        "A cyclical structure"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The witness speaks as *I*, which is first person.",
+        "Nothing here is about the future. The problem is how reliable his memory is.",
+        "A cyclical structure is about how a story ends. This is about whether to trust a teller."
+      ],
+      "explain": "*Absolutely certain* is over-insistence, 9 versus 10 is a contradiction, and the forgotten people are a gap: the same signals that mark an unreliable narrator in fiction."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Social media is a machine for producing retrospective first-person narratives with the humiliating parts edited out. A group chat argument produces four irreconcilable accounts, none of them lies. And any news story reported as \"clashes erupted\" rather than \"police charged the crowd\" has made a point-of-view decision before the first fact arrives.\n\nThe literary skill — asking *whose eyes am I being lent, and what can those eyes not see?* — is one of the most practically useful things a school subject will ever teach you."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: one news report says *\"a scuffle broke out at the college gate\"*; another says *\"security guards pushed the students back from the gate\"*. What has the first report done?",
+      "options": [
+        "Given more facts than the second",
+        "Used the first person",
+        "Made a point-of-view decision: no one is shown doing the pushing",
+        "Told an unreliable lie"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "It gives fewer facts: it leaves out who did what.",
+        "Neither report uses *I*.",
+        null,
+        "It may not be false at all. Like the group-chat accounts, it is a choice about whose actions we see."
+      ],
+      "explain": "*A scuffle broke out*, like *clashes erupted*, hides who acted. Asking *whose eyes am I being lent, and what can those eyes not see?* catches this."
+    }
+  ]
+}

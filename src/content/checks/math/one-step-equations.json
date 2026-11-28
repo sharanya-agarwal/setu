@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "A balance is level. The left pan holds a bag of marbles plus 3 loose marbles, and the right pan holds 10 marbles. You lift the 3 loose marbles off the **left pan only**. What happens?",
+      "options": [
+        "It stays level",
+        "The left pan rises and the scale tips",
+        "The left pan drops lower"
+      ],
+      "answer": 1,
+      "reveal": "The left pan is now 3 marbles lighter, so it rises and the scale tips: the two sides are no longer equal. Lift 3 marbles off **both** pans and it stays level.",
+      "explain": "A balance stays level only while both sides weigh the same. Change one side alone and the equality breaks. Equations work exactly the same way."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Picture an old-fashioned balance scale, perfectly level. On the left pan sits a sealed bag holding x marbles plus 3 loose marbles; on the right pan sit 10 marbles. Level pans mean equal weights, which is exactly what the equation `x + 3 = 10` says."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/one-step-equations/two-pan-balance.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "An old shop balance with two shiny metal bowls side by side on a copper-coloured base. A pointer in the middle stands straight up because the bowls are level.",
+        "caption": "A shop balance with two pans. The pointer in the middle stands straight up when both sides weigh the same, just as the = sign says both sides of an equation are equal.",
+        "credit": {
+          "title": "File:DFC 5875 Antique two-pan balance scale with metal bowls and a worn brass base labeled W T Avery and To Weigh 28 lb.jpg",
+          "author": "PattayaPatrol",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DFC_5875_Antique_two-pan_balance_scale_with_metal_bowls_and_a_worn_brass_base_labeled_W_T_Avery_and_To_Weigh_28_lb.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture and imagine the left bowl holds a bag of x marbles and 5 loose marbles, while the right bowl holds 12 marbles. The pointer stands straight up. Which equation describes it?",
+      "options": [
+        "5x = 12",
+        "x + 12 = 5",
+        "x + 5 = 12",
+        "x = 12 + 5"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "5x would mean 5 bags. Here there is one bag, with 5 loose marbles beside it.",
+        "That puts the 12 marbles on the wrong pan. The bag and the 5 loose marbles share the left bowl.",
+        null,
+        "That already claims the bag holds 17. Write what sits on each pan first: bag plus 5 on the left, 12 on the right."
+      ],
+      "explain": "Left bowl: the bag (x) plus 5. Right bowl: 12. Level means equal, so **x + 5 = 12**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The golden rule of equations is the golden rule of balances: **whatever you do to one side, you must do to the other**. Remove 3 marbles from the left pan only, and the scale tips — the equality is broken. Remove 3 from *both* pans and the scale stays level, leaving the bag alone opposite 7 marbles. The bag holds 7."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/one-step-equations/weighing-tomatoes.jpg",
+        "width": 500,
+        "height": 582,
+        "alt": "A vendor holds up a hand-held balance over a big heap of red and green tomatoes. One metal pan is full of tomatoes and hangs lower than the other pan.",
+        "caption": "A tomato seller in Madurai weighs on a tharasu, a hand-held balance. The pan full of tomatoes hangs lower, so the two sides are not equal yet.",
+        "credit": {
+          "title": "File:A man weighing tomatoes using his Tharasu in Madurai.jpg",
+          "author": "எஸ்ஸார்",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_weighing_tomatoes_using_his_Tharasu_in_Madurai.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of the tharasu. Suppose it is level, with 1 kg of tomatoes on one pan and a 1 kg weight on the other. The seller drops 250 g more tomatoes on. What keeps it level?",
+      "options": [
+        "Nothing: it stays level by itself",
+        "Take the 1 kg weight off",
+        "Add 250 g to the other pan as well",
+        "Add 1 kg to the other pan"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The tomato side is now 250 g heavier, so that pan drops. Something must change on the other side too.",
+        "That makes the sides even more unequal. Do the same thing to the other side instead.",
+        null,
+        "That adds far more than the 250 g that went on. Match exactly what was done to the first pan."
+      ],
+      "explain": "Whatever you do to one side, do to the other: 250 g went on one pan, so **250 g goes on the other**. Then it is 1.25 kg against 1.25 kg, and level again."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Fair to both sides",
+      "body": "Think of the = sign as the middle of a see-saw, with a friend on each end. Whatever you give one friend, you give the other: add, subtract, multiply or divide, always to **both** sides. Then it stays fair, and it stays level."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "5FBDqY41GjU",
+        "duration": 152,
+        "title": "Why we do the same thing to both sides of equations | Linear equations | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "5FBDqY41GjU",
+          "title": "Why we do the same thing to both sides of equations | Linear equations | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a balance scale shows why every move must be made to both sides of an equation."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video uses a balance scale. Why must every move be made to **both** sides of an equation?",
+      "options": [
+        "To make the numbers smaller",
+        "To keep the two sides equal, like keeping the scale level",
+        "Because x must always end up on the left",
+        "To make sure the answer is a whole number"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Numbers often do get smaller, but that's not the reason. What matters is what the = sign promises.",
+        null,
+        "x can end up on either side: 7 = x says the same as x = 7. The reason is about keeping things equal.",
+        "Answers can be fractions or decimals. The rule is about keeping the two sides equal."
+      ],
+      "explain": "The = sign says both sides are equal, like a level scale. Doing the same to both sides **keeps them equal**, so the answer you end with is still true."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Every operation has an **inverse** that undoes it: subtraction undoes addition, and division undoes multiplication. Solving an equation means using the inverse to peel the unknown free."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Pick the inverse",
+      "instructions": "To solve each equation, what would you do to both sides? Tap each one into its group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "subtract",
+            "label": "Subtract"
+          },
+          {
+            "id": "divide",
+            "label": "Divide"
+          },
+          {
+            "id": "multiply",
+            "label": "Multiply"
+          }
+        ],
+        "items": [
+          {
+            "text": "x + 8 = 20",
+            "group": "subtract"
+          },
+          {
+            "text": "15 + x = 40",
+            "group": "subtract"
+          },
+          {
+            "text": "6x = 30",
+            "group": "divide"
+          },
+          {
+            "text": "9x = 63",
+            "group": "divide"
+          },
+          {
+            "text": "x/5 = 3",
+            "group": "multiply"
+          },
+          {
+            "text": "x/2 = 11",
+            "group": "multiply"
+          }
+        ]
+      },
+      "explain": "Look at what was done to x and do the opposite. **Added** (x + 8, 15 + x): subtract. **Multiplied** (6x, 9x): divide. **Divided** (x/5, x/2): multiply."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Solve `x + 7 = 12`. What's the next step?",
+      "options": [
+        "Add 7 to both sides",
+        "Subtract 7 from both sides",
+        "Divide both sides by 7"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Adding 7 more buries x deeper: x + 14 = 19. Use the inverse of adding.",
+        null,
+        "Division undoes multiplication, but the 7 was added to x, not multiplied."
+      ],
+      "reveal": "To solve `x + 7 = 12`, undo the +7 by subtracting 7 from both sides: x = 12 − 7 = **5**.",
+      "explain": "7 was **added** to x, so subtract 7 from both sides. That leaves x alone: x = 5."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Solve `4x = 28`. What's the next step?",
+      "options": [
+        "Divide both sides by 4",
+        "Subtract 4 from both sides",
+        "Multiply both sides by 4"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "4x means 4 × x. Subtraction undoes adding, not multiplying.",
+        "That repeats the multiplication instead of undoing it: 16x = 112."
+      ],
+      "reveal": "To solve `4x = 28`, remember 4x means 4 × x, so undo the multiplication by dividing both sides by 4: x = 28 ÷ 4 = **7**.",
+      "explain": "x was **multiplied** by 4, so divide both sides by 4: x = 7."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "To solve `x/4 = 8`, the x has been divided by 4, so multiply both sides by 4: x = 8 × 4 = **32**. In every case, one well-chosen inverse operation leaves x standing alone."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Solve `x/3 = 9`. x = ___",
+      "accepted": [
+        "27"
+      ],
+      "explain": "x was divided by 3, so multiply both sides by 3: x = 9 × 3 = **27**. Check: 27 ÷ 3 = 9."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Find x on the line",
+      "instructions": "Solve x − 5 = 4, then move the dot to your answer.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 9
+      },
+      "explain": "5 was **subtracted** from x, so add 5 to both sides: x = 4 + 5 = **9**. Subtracting 5 again would be the wrong way round: it digs x deeper instead of freeing it. Check: 9 − 5 = 4."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Tell x's story backwards",
+      "body": "Read the equation as a story about x: *\"x had 7 added.\"* Then do the opposite to both sides. Added? Subtract. Subtracted? Add. Multiplied? Divide. Divided? Multiply."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A solution comes with a free, instant test: substitute it back into the *original* equation and see whether both sides really are equal."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Meera solved `x − 8 = 15` and wrote x = 7. Substitute her answer back in. Is she right?",
+      "options": [
+        "Yes, because 15 − 8 = 7",
+        "No: x = 8 would balance it",
+        "Yes, because 7 is less than 15",
+        "No: 7 − 8 is not 15, so she should get x = 23"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That is Meera's working, not a check. Put 7 into the original: 7 − 8 = −1, which is not 15.",
+        "Try it: 8 − 8 = 0, not 15. 8 was taken away from x, so add 8 back.",
+        "Being smaller isn't a test. Put 7 into the original equation and see if both sides match.",
+        null
+      ],
+      "explain": "Substituting x = 7 gives 7 − 8 = −1, not 15, so the check catches the slip. 8 was subtracted from x, so **add** 8 to both sides: x = 15 + 8 = 23. Check: 23 − 8 = 15."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Solved `x + 7 = 12` and got x = 5? Check: 5 + 7 = 12. Level scales — correct. If you had slipped and written x = 19 (adding instead of subtracting), the check would expose it immediately: 19 + 7 = 26, nowhere near 12. Thirty seconds of checking turns 'I think it's right' into 'I know it's right'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Without solving, test each value. Which one is the solution of `x + 19 = 31`?",
+      "options": [
+        "50",
+        "21",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "50 + 19 = 69, nowhere near 31. 50 comes from adding 19 instead of subtracting it.",
+        "21 + 19 = 40, not 31.",
+        null,
+        "13 + 19 = 32. Close, but one too many."
+      ],
+      "explain": "12 + 19 = 31, so both sides match and **x = 12** is the solution."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Check the original",
+      "body": "Always check in the **original** equation, not in your last line of working. A slip in your first step gets copied into every line after it, so only the original can catch it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "One-step equations hide inside everyday puzzles. You know a cinema ticket plus a ₹60 drink cost ₹260 in total, so the ticket satisfies `t + 60 = 260`. Six identical pizzas cost ₹1200 between friends, so each pizza satisfies `6p = 1200`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A cricket bat and a ₹150 ball cost ₹900 altogether. Calling the bat's price b, which equation fits?",
+      "options": [
+        "150b = 900",
+        "b + 150 = 900",
+        "b − 150 = 900",
+        "b = 900 + 150"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "150b would mean 150 bats. The ball's price is added to the bat's price.",
+        null,
+        "The ball is bought too, so its price is added, not taken away.",
+        "That makes the bat cost more than both things together. The bat plus the ball make 900."
+      ],
+      "explain": "Bat plus ball is the total: **b + 150 = 900**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Solve `b + 150 = 900`. The bat costs ₹___",
+      "accepted": [
+        "750"
+      ],
+      "explain": "Subtract 150 from both sides: b = 900 − 150 = **₹750**. Check: 750 + 150 = 900."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Writing the equation is often the real skill: read the story, name the mystery number with a letter, and translate the facts into symbols. Once the equation is written, the balance-scale method does the rest."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Five friends split a ₹400 bill equally. Put the steps for finding each share in order.",
+      "items": [
+        "Name the mystery number: each friend pays p rupees",
+        "Write the equation: 5p = 400",
+        "Divide both sides by 5: p = 80",
+        "Check: 5 × 80 = 400"
+      ],
+      "explain": "Name it, write it, solve it, check it. Each friend pays **₹80**, and 5 × 80 = 400 proves it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: Ananya cuts a ribbon into 6 equal pieces, and each piece is 15 cm long. Which equation and answer give the ribbon's full length L?",
+      "options": [
+        "6L = 15, so L = 2.5 cm",
+        "L − 6 = 15, so L = 21 cm",
+        "L/6 = 15, so L = 90 cm",
+        "L/6 = 15, so L = 2.5 cm"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "6L would be six whole ribbons. The ribbon was cut into 6, so L was divided by 6.",
+        "Cutting into equal pieces is dividing, not taking away 6.",
+        null,
+        "The equation is right, but the inverse of dividing by 6 is multiplying by 6: 15 × 6."
+      ],
+      "explain": "Cutting into 6 equal pieces divides L by 6: L/6 = 15. Multiply both sides by 6: L = **90 cm**. Check: 90 ÷ 6 = 15."
+    }
+  ]
+}

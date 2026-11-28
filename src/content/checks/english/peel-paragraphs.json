@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**P** is your **Point**: one clear, arguable claim that answers the question. **E** is your **Evidence**: a short quotation or precise detail from the text that supports the point. The second **E** is your **Explanation**: analysis of *how* the evidence proves the point, zooming in on specific words. **L** is your **Link**: a closing sentence that connects back to the question or steps towards your next idea."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put the four parts of a PEEL paragraph in order.",
+      "items": [
+        "Point: one clear, arguable claim",
+        "Evidence: a short quotation or precise detail",
+        "Explanation: how the words prove the point",
+        "Link: back to the question or on to the next idea"
+      ],
+      "explain": "**P**oint, **E**vidence, **E**xplanation, **L**ink. The claim comes first, the proof second, the analysis of the proof third, and the link closes the paragraph."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "PEEL is not a cage — strong writers loop through evidence and explanation more than once — but it guarantees your paragraph argues instead of just describing."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "PEEL is a cricket appeal",
+      "body": "The bowler shouts *Out!* (**Point**). The third umpire checks the replay (**Evidence**). The commentator explains why: the ball would have hit middle stump (**Explanation**). Then the decision goes up on the big screen (**Link**). A claim with no replay is just shouting."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Question: *How does the writer present Mumbai's local train?* Which sentence works best as the **Point**?",
+      "options": [
+        "Mumbai has many local trains.",
+        "In this paragraph I am going to write about the train.",
+        "The writer presents the local train as a living creature that swallows its passengers.",
+        "The writer says the train is 'packed tight'."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This is a plain fact. Nobody would need evidence to agree with it, so there is nothing to argue.",
+        "This announces what you will do instead of making a claim.",
+        null,
+        "This is a quotation: it belongs in the Evidence part. A Point is your own claim."
+      ],
+      "explain": "A Point is **one clear, arguable claim that answers the question**. *A living creature that swallows its passengers* is something you could prove with quotations, so the rest of the paragraph has a job to do."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Good evidence is **short** and **specific**. A three-word quotation you can analyse deeply beats a three-line quotation you merely repeat. Choose the words that carry the most weight — usually the ones with strong connotations."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Your point: *The writer presents the market as overwhelming.* Which is the **best** evidence?",
+      "options": [
+        "'a roar of voices'",
+        "'The market was in the middle of the town.'",
+        "'It was a Tuesday.'",
+        "'Ammi bought onions, then tomatoes, then she went to the next stall, where a man was selling bangles, and after that we walked home slowly past the temple.'"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This is a plain fact about location. It carries no feeling of being overwhelmed.",
+        "The day of the week tells us nothing about how the market feels.",
+        "This is long and you could only repeat it, not analyse it. And none of its words suggest the market is overwhelming."
+      ],
+      "explain": "**'a roar of voices'** is short and specific, and *roar* has strong connotations: loud, wild, like an animal. Three words you can analyse deeply beat three lines you can only repeat."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**Embedding** means folding the quotation into your own sentence so it reads smoothly: *The writer describes the city as one that 'never sleeps', suggesting restless, round-the-clock energy.* Compare that with dropping the whole line in cold and hoping the reader connects it — embedded evidence flows; dumped evidence sits there."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A story contains the line *The old bus wheezed up the ghat road.* Which sentence **embeds** the evidence most smoothly?",
+      "options": [
+        "'The old bus wheezed up the ghat road.' This shows the bus.",
+        "The writer describes the bus as one that 'wheezed' up the ghat road, suggesting it is old and struggling, like a tired person short of breath.",
+        "Quote: 'wheezed'. The bus was going up the road.",
+        "The bus went up the road. The writer uses a quotation here."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This drops the whole line in cold and then says almost nothing about it.",
+        null,
+        "The quotation sits on its own with a label instead of being folded into your sentence.",
+        "There is no quotation here at all, only a description of one."
+      ],
+      "explain": "Embedding folds the quotation into **your own sentence**: *the bus ... 'wheezed' up the ghat road, suggesting...*. It reads smoothly and leads straight into the explanation."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "Tq_BoPJsv-4",
+        "duration": 320,
+        "title": "Citing evidence in literary analysis | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-15",
+          "method": "oembed",
+          "id": "Tq_BoPJsv-4",
+          "title": "Citing evidence in literary analysis | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how an argument about a text has to be built on evidence from the text, and how to search for the details that best support your point."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video says an argument about a text must be built on evidence from the text. Which evidence makes the strongest support?",
+      "options": [
+        "A long passage copied out in full",
+        "Your own opinion of the story",
+        "A summary of the whole plot",
+        "A short, specific quotation whose words carry weight"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A long passage is hard to analyse; you end up repeating it instead.",
+        "An opinion is a point, not evidence. Evidence comes from the text.",
+        "A summary retells the story. Evidence zooms in on specific words.",
+        null
+      ],
+      "explain": "Good evidence is **short** and **specific**: the few words with the strongest connotations. That is what you can analyse deeply in your Explanation."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Quote small, dig deep",
+      "body": "Aim for quotations of one to five words. Before you use one, point at a single word inside it and ask *why did the writer choose this?* If you have no answer, pick different words."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Question: how does the writer present the forest? *The writer presents the forest as a place of hidden threat. This is clear when the narrator describes branches that 'snatched at our sleeves' as the children pass. The verb 'snatched' personifies the branches as grasping hands, suggesting the forest itself wants to seize the children and hold them back. This supports the idea that the forest is presented less as scenery and more as an active enemy.*"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "The model has four sentences. Which one is the **Evidence**?",
+      "options": [
+        "*The writer presents the forest as a place of hidden threat.*",
+        "*This is clear when the narrator describes branches that 'snatched at our sleeves' as the children pass.*",
+        "*This supports the idea that the forest is presented less as scenery and more as an active enemy.*"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is the Point: the claim the paragraph sets out to prove.",
+        null,
+        "This is the Link: it ties the paragraph back to the question about how the forest is presented."
+      ],
+      "reveal": "Spot the four parts: a clear point, a four-word quotation embedded in a sentence, an explanation that zooms in on the single verb, and a link back to the question's focus on *presentation*.",
+      "explain": "The Evidence is the sentence holding the short quotation **'snatched at our sleeves'**, embedded in the writer's own words. The sentence after it, about the verb *snatched*, is the Explanation."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/peel-paragraphs/forest-branches.jpg",
+        "width": 500,
+        "height": 664,
+        "alt": "A wood of short, twisted oak trees whose bare, crooked branches reach out in every direction above boulders thickly covered in green moss.",
+        "caption": "Twisted branches in an old wood: the kind of place a writer might present as a hidden threat.",
+        "credit": {
+          "title": "File:Spooky woods of black-a-tor.jpg",
+          "author": "Gabrielwynne",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spooky_woods_of_black-a-tor.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo of the twisted branches. Your point: *The writer presents this wood as threatening.* Which quotation from a story would be the best evidence?",
+      "options": [
+        "'there were a lot of trees'",
+        "'we walked for about an hour'",
+        "'crooked fingers of bark reached for us'",
+        "'the wood was near a village'"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "This is neutral: *a lot of trees* carries no sense of threat.",
+        "This is about time, not about how the wood is presented.",
+        null,
+        "A location tells us nothing about danger."
+      ],
+      "explain": "*Crooked fingers ... reached for us* personifies the branches as hands trying to grab, just like *snatched* in the model. It is short, specific and full of words you can analyse."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Question: *How does the writer present the summer afternoon?* Put this PEEL paragraph in order.",
+      "items": [
+        "The writer presents the summer afternoon as cruel and exhausting.",
+        "The sun is described as 'hammering' on the tin roofs of the colony.",
+        "The verb 'hammering' suggests violent, repeated blows, as if the heat is attacking the houses.",
+        "This shows that summer is presented as a force to be survived rather than enjoyed."
+      ],
+      "explain": "Point (the claim about the afternoon), Evidence (the embedded word *'hammering'*), Explanation (what that one verb suggests), Link (back to how summer is **presented**)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The most common weakness in analysis is retelling: *this shows the branches touched their sleeves* just repeats the quotation in different words. Explanation digs into **how language works**: name the device, unpack the connotations, and say what the reader is made to feel."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Analysis or retelling?",
+      "instructions": "The evidence is *The wind howled through the empty village.* Tap each explanation into the right group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "analysis",
+            "label": "Analysis"
+          },
+          {
+            "id": "retelling",
+            "label": "Retelling"
+          }
+        ],
+        "items": [
+          {
+            "text": "This shows the wind was blowing through the village.",
+            "group": "retelling"
+          },
+          {
+            "text": "The verb 'howled' personifies the wind as a wild animal, making the village feel unsafe.",
+            "group": "analysis"
+          },
+          {
+            "text": "The wind went through the village and made a noise.",
+            "group": "retelling"
+          },
+          {
+            "text": "'Empty' suggests everyone has left, so the reader feels lonely and uneasy.",
+            "group": "analysis"
+          },
+          {
+            "text": "This means it was very windy in the village.",
+            "group": "retelling"
+          },
+          {
+            "text": "Calling the sound a howl gives the wind a voice of pain, as if the place itself is grieving.",
+            "group": "analysis"
+          }
+        ]
+      },
+      "explain": "The analysis sentences name a **specific word** (*howled*, *empty*), a device or connotation, and what the reader feels. The retelling sentences just repeat that the wind blew, in different words."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A quick self-test: does your explanation mention a specific word or technique from the evidence? If you could have written the same sentence without reading the quotation, it is retelling, not analysis."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "About the line *My heart drummed against my ribs*, a student writes: *This shows the narrator was scared.* This explanation is analysis.",
+      "answer": false,
+      "why": "It never mentions a specific word or technique from the evidence. You could write *the narrator was scared* without reading the quotation, so it is retelling.",
+      "explain": "Analysis would zoom in: *the verb 'drummed' suggests a loud, fast, pounding beat, so the reader can almost hear the narrator's fear.*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "The swap-the-quote alarm",
+      "body": "Read your explanation, then imagine a different quotation in front of it. If your sentence still fits, it is too general. Real analysis only works for **your** quotation, because it names its exact words."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "PEEL is really the shape of every convincing argument. A lawyer makes a point, cites evidence, explains why it matters and links back to the case. A scientist's conclusion states a claim, points to the data, interprets it and connects it to the hypothesis. Even a strong complaint email follows the pattern: what went wrong, proof, why it matters, what should happen next."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/peel-paragraphs/student-debate.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "A student debate in a hall: a speaker stands at a wooden podium with a microphone while a panel of students sits at a long table below a banner.",
+        "caption": "A student debate in Port Blair. Every strong speech uses the same shape: claim, proof, why it matters, what next.",
+        "credit": {
+          "title": "File:Students Panel representing Andaman Law College in a Debate organized by ICAR-Central Island Agricultural Research Institute.jpg",
+          "author": "ICAR-CIARI",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Students_Panel_representing_Andaman_Law_College_in_a_Debate_organized_by_ICAR-Central_Island_Agricultural_Research_Institute.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Look at the photo of the debate. A speaker says: *Our canteen should sell fresh fruit. A survey of 200 students found that 140 wanted it. Healthier snacks help us focus in class. So the canteen should change its menu.* Which sentence is the **Evidence**?",
+      "options": [
+        "Our canteen should sell fresh fruit.",
+        "A survey of 200 students found that 140 wanted it.",
+        "Healthier snacks help us focus in class.",
+        "So the canteen should change its menu."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "This is the claim the speaker wants to prove: the Point.",
+        null,
+        "This explains why the evidence matters: the Explanation.",
+        "This says what should happen next, linking back to the case: the Link."
+      ],
+      "explain": "The survey result is the **proof**, so it is the Evidence. The speech follows PEEL exactly: claim, proof, why it matters, what should happen next."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Master the structure now and you will reuse it in essays, debates, interviews and reports for the rest of your life."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: Ananya's new school bag arrived with a torn strap. Which sentence in her complaint email does the job of the **Link**?",
+      "options": [
+        "The bag I ordered arrived with a torn strap.",
+        "I have attached a photo that shows the tear clearly.",
+        "A school bag has to survive daily use, so this is not acceptable.",
+        "Please send me a replacement bag by Friday."
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "This says what went wrong: it is the Point.",
+        "The photo is the proof: it is the Evidence.",
+        "This says why the problem matters: it is the Explanation.",
+        null
+      ],
+      "explain": "A complaint email follows the pattern *what went wrong, proof, why it matters, what should happen next*. Asking for a replacement is the **Link**: it closes the case and points to what happens next."
+    }
+  ]
+}

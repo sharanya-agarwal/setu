@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Take a right triangle with acute angle θ, opposite side *a*, adjacent side *b* and hypotenuse *c*. Pythagoras gives `a² + b² = c²`.\n\nDivide every term by c²:\n`(a/c)² + (b/c)² = 1`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-trigonometry-and-its-applications-l3/euclid-manuscript.jpg",
+        "width": 960,
+        "height": 590,
+        "alt": "Two pages of a very old handwritten book in Greek, on yellowed parchment. In the middle of the right-hand page is a drawing of a right triangle with a square built on each of its three sides.",
+        "caption": "A very old handwritten copy of Euclid's Elements. The drawing on the right-hand page is his proof of Pythagoras' theorem: a square on each side of a right triangle.",
+        "credit": {
+          "title": "File:Euclid Vat ms no 190 I prop 47.jpg",
+          "author": "Euclid",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euclid_Vat_ms_no_190_I_prop_47.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: squares stand on the three sides of a right triangle. If the two shorter sides are **9** and **12**, how long is the hypotenuse?",
+      "options": [
+        "21",
+        "225",
+        "15",
+        "108"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "21 just adds the sides. Pythagoras adds their **squares**: 81 + 144.",
+        "225 is c², the area of the biggest square. The side is its square root.",
+        null,
+        "108 is 9 × 12. Pythagoras adds the squares: 9² + 12² = 225."
+      ],
+      "explain": "9² + 12² = 81 + 144 = 225, so c = √225 = **15**. Now divide by c²: (9/15)² + (12/15)² = 0.36 + 0.64 = 1, exactly what the card says happens."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "But `a/c = sin θ` and `b/c = cos θ`. Therefore:\n\n**sin²θ + cos²θ = 1**"
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "HnDvUaVjQ1I",
+        "duration": 256,
+        "title": "Pythagorean trig identity from soh cah toa | Trigonometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-23",
+          "method": "oembed",
+          "id": "HnDvUaVjQ1I",
+          "title": "Pythagorean trig identity from soh cah toa | Trigonometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how SOH CAH TOA and Pythagoras' theorem together give sin²θ + cos²θ = 1."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video, the identity is written with **sin²θ**. What does sin²θ mean?",
+      "options": [
+        "The sine of θ², the angle squared",
+        "2 × sin θ",
+        "sin θ × θ",
+        "(sin θ)², the value of sin θ squared"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The angle is not squared. Work out sin θ first, then square that number.",
+        "Squaring means multiplying by itself, not doubling.",
+        "θ is an angle, not a number to multiply by. It is the sine value that gets squared.",
+        null
+      ],
+      "explain": "sin²θ means **(sin θ)²**: find sin θ, then square it. It comes from (a/c)², which is (sin θ)². For 30°: sin²30° = (1/2)² = 1/4."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "This is the single most important identity in trigonometry. It holds for *every* angle. An **identity** is an equation true for all valid values of the variable, unlike an equation that is only true for special values."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "sin²θ + cos²θ = 1 works for 30° only because 30° is a special angle.",
+      "answer": false,
+      "why": "It is an identity: it is true for every angle. At 30° it gives 1/4 + 3/4 = 1, but at 17° or 71° it still gives exactly 1.",
+      "explain": "An identity holds for **all** valid values; an equation like sin θ = 1/2 is only true for special ones."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "shortcut",
+      "title": "Test it with a number",
+      "body": "Unsure an identity is right? Try a special angle. At 45°: (1/√2)² + (1/√2)² = 1/2 + 1/2 = 1. A number test can't **prove** an identity, but it catches a wrong one in seconds."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "θ is acute and cos θ = 5/13. Write sin θ as a fraction: ___",
+      "accepted": [
+        "12/13"
+      ],
+      "explain": "sin²θ = 1 − cos²θ = 1 − 25/169 = 144/169. θ is acute, so sin θ is positive: sin θ = √(144/169) = **12/13**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "From `sin²θ + cos²θ = 1` two more identities follow.\n\n- Divide through by cos²θ:  `tan²θ + 1 = sec²θ`, usually written **1 + tan²θ = sec²θ**.\n- Divide through by sin²θ:  `1 + cot²θ = cosec²θ`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Rearrange 1 + tan²θ = sec²θ. What does **sec²θ − tan²θ** equal?",
+      "options": [
+        "0",
+        "sec θ − tan θ",
+        "1",
+        "−1"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "They are not equal, so they don't cancel: sec²θ is tan²θ plus 1.",
+        "You can't take the squares off one by one. Use the identity as it stands.",
+        null,
+        "That subtracts the wrong way round: tan²θ − sec²θ would be −1."
+      ],
+      "explain": "Take tan²θ from both sides of 1 + tan²θ = sec²θ: **sec²θ − tan²θ = 1**. You will meet this rearranged form often in proofs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Alongside these, keep the **quotient** and **reciprocal** relationships handy:\n\n- `tan θ = sin θ / cos θ`,  `cot θ = cos θ / sin θ`\n- `cosec θ = 1 / sin θ`,  `sec θ = 1 / cos θ`,  `cot θ = 1 / tan θ`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "A useful rearrangement of the main identity: `sin²θ = 1 − cos²θ` and `cos²θ = 1 − sin²θ`."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Identity or not?",
+      "instructions": "Sort each line: is it true for every angle, or only sometimes (or never)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yes",
+            "label": "True for every angle"
+          },
+          {
+            "id": "no",
+            "label": "Not true in general"
+          }
+        ],
+        "items": [
+          {
+            "text": "1 + cot²θ = cosec²θ",
+            "group": "yes"
+          },
+          {
+            "text": "sin²θ = 1 − cos²θ",
+            "group": "yes"
+          },
+          {
+            "text": "sec²θ − tan²θ = 1",
+            "group": "yes"
+          },
+          {
+            "text": "cot θ = cos θ / sin θ",
+            "group": "yes"
+          },
+          {
+            "text": "tan θ = cos θ / sin θ",
+            "group": "no"
+          },
+          {
+            "text": "sin θ + cos θ = 1",
+            "group": "no"
+          },
+          {
+            "text": "cosec θ = 1 / cos θ",
+            "group": "no"
+          },
+          {
+            "text": "1 + sec²θ = tan²θ",
+            "group": "no"
+          }
+        ]
+      },
+      "explain": "tan θ is sin θ / cos θ, not the other way up. sin θ + cos θ = 1 forgets the squares: at 30° it gives 0.5 + 0.865, not 1. cosec goes with sin, not cos. And 1 + tan²θ = sec²θ, not the other way round."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Learn one, get three",
+      "body": "Memorise just **sin²θ + cos²θ = 1**. Divide by cos²θ for 1 + tan²θ = sec²θ; divide by sin²θ for 1 + cot²θ = cosec²θ. Tan travels with sec, cot travels with cosec."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Prove** that `(1 − cos²θ) / sin θ = sin θ` for an acute angle θ.\n\nStart with the left-hand side (LHS) and transform it into the right-hand side (RHS):\n\n`LHS = (1 − cos²θ) / sin θ`"
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "LHS = (1 − cos²θ) / sin θ. What's the next step?",
+      "options": [
+        "Multiply both sides by sin θ",
+        "Replace 1 − cos²θ with sin²θ",
+        "Cancel the 1 with the cos²θ"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That treats the identity as an equation you already know is true. Work on the left-hand side alone.",
+        null,
+        "1 and cos²θ are different things: they don't cancel. The main identity rearranges to 1 − cos²θ = sin²θ."
+      ],
+      "reveal": "`= sin²θ / sin θ`   *(using 1 − cos²θ = sin²θ)*",
+      "explain": "From sin²θ + cos²θ = 1, taking cos²θ away gives **1 − cos²θ = sin²θ**. Spotting a rearranged identity is the key move in most proofs."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Now LHS = sin²θ / sin θ. What's the next step?",
+      "options": [
+        "Cancel one sin θ from top and bottom, leaving sin θ, which is the RHS",
+        "Take the square root of the top only",
+        "Write sin²θ as sin θ²"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Changing only the top changes the value. Cancelling a common factor is the fair move.",
+        "sin²θ means (sin θ)², not the sine of θ². Treat sin θ like a letter x: x² / x = x."
+      ],
+      "reveal": "`= sin θ`\n`= RHS.`  ∎",
+      "explain": "Treat sin θ like x: x² / x = x. So the LHS becomes **sin θ**, which is exactly the RHS. Proof done."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "*Golden rule for proofs:* work on one side only (usually the more complicated one) and reduce it to the other. Do **not** move terms across the '=' sign as if solving an equation, because you are trying to *show* the two sides are equal, not assume it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Asha 'proves' an identity by writing both sides with '=' between them, then moving terms across until she gets 0 = 0. What is wrong?",
+      "options": [
+        "Nothing: 0 = 0 is always true, so the proof works",
+        "She assumed the two sides were equal before showing it",
+        "She should have got 1 = 1 instead"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Starting from the thing you want to prove means you assumed it. Work on one side only and turn it into the other.",
+        null,
+        "Any true-looking end has the same problem: she began by assuming the two sides are equal."
+      ],
+      "explain": "A proof must **show** the sides are equal, so start from one side and transform it step by step into the other. Moving terms across the '=' sign assumes the answer first."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "To prove (1 − sin²θ) / cos θ = cos θ, what do you replace **1 − sin²θ** with?",
+      "options": [
+        "sin²θ",
+        "cos²θ",
+        "tan²θ",
+        "1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "1 − sin²θ takes the sine part away from 1, so what is left is the cosine part.",
+        null,
+        "tan²θ comes from the 1 + tan²θ = sec²θ family. Here use sin²θ + cos²θ = 1.",
+        "1 − sin²θ is only 1 when sin θ = 0. Use the main identity."
+      ],
+      "explain": "sin²θ + cos²θ = 1 rearranges to 1 − sin²θ = **cos²θ**. Then cos²θ / cos θ = cos θ, the RHS: the same proof as the example, with sin and cos swapped."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 3,
+      "prompt": "Without a calculator, which is bigger: sin 70° or cos 20°?",
+      "options": [
+        "sin 70°",
+        "cos 20°",
+        "They are equal"
+      ],
+      "answer": 2,
+      "reveal": "They are exactly equal: 70° and 20° add to 90°, so sin 70° = cos 20°.",
+      "explain": "In a right triangle with angles 70° and 20°, the side opposite 70° is the same side that is adjacent to 20°. Same side, same hypotenuse, same ratio."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Two angles that add to 90° are **complementary**. The 'co' in cosine, cosecant and cotangent literally means 'complement'. For any acute θ:\n\n- `sin(90° − θ) = cos θ`\n- `cos(90° − θ) = sin θ`\n- `tan(90° − θ) = cot θ`"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "These let you convert between an angle and its complement instantly. For example `sin 70° = cos 20°`, and `tan 60° = cot 30°`. Board problems often hide this to trip you up — e.g. simplify `sin 55° / cos 35°`; since cos 35° = sin 55°, the answer is 1."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Simplify **tan 65° / cot 25°**.",
+      "options": [
+        "0",
+        "tan 40°",
+        "tan 65° × tan 25°",
+        "1"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Something divided by itself is 1, not 0.",
+        "You can't subtract the angles inside tan and cot. Check whether 65° and 25° are complementary.",
+        "Dividing by cot 25° is the same as multiplying by tan 25°, but that still needs simplifying. Use cot 25° = tan 65°.",
+        null
+      ],
+      "explain": "65° + 25° = 90°, so cot 25° = tan(90° − 25°) = tan 65°. The fraction is tan 65° / tan 65° = **1**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Check they add to 90°",
+      "body": "Co-function swaps only work when the two angles add to **90°**. sin 40° = cos 50° (40 + 50 = 90), but sin 40° is NOT cos 60°. Add the angles before you swap."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Fill in the angle: cos 48° = sin ___°",
+      "accepted": [
+        "42"
+      ],
+      "explain": "cos θ = sin(90° − θ), so cos 48° = sin(90° − 48°) = sin **42°**."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "sin 30° = cos 60° is an example of sin(90° − θ) = cos θ, with θ = 60°.",
+      "answer": true,
+      "why": "With θ = 60°, sin(90° − 60°) = sin 30°, and that equals cos 60°. Both are 1/2.",
+      "explain": "This is the same pair you saw in the standard values table: the table's sin row and cos row are mirror images because of complementary angles."
+    }
+  ]
+}

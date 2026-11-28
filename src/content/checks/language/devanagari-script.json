@@ -1,0 +1,372 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "In English, the letter k on its own just makes a k sound. Guess: what does the Hindi letter **क** say on its own?",
+      "options": [
+        "k",
+        "ka",
+        "kee"
+      ],
+      "answer": 1,
+      "reveal": "It says **ka**. In Hindi, every consonant letter comes with a short *a* already built in, so क is never a bare *k*.",
+      "explain": "Hindi letters work differently from English ones. The next card shows why every consonant carries its own vowel."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Hindi is written in **देवनागरी** (devanaagarii), and Devanagari is an **abugida** — *a script in which every consonant already carries a vowel*. So **क** is read *ka*, not *k*; **म** is *ma* and **न** is *na*, and two letters side by side already make a word: **कम** (kam) — *little, less*."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "The letter **ल** is the Devanagari letter for the l sound. Read on its own, what does it say? Write it in roman letters: ___",
+      "accepted": [
+        "la"
+      ],
+      "explain": "Like क (ka), म (ma) and न (na), the letter ल carries a built-in short *a*, so on its own it is read **la**, never a bare *l*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "That built-in vowel is the short **अ** (a) of *about*. It stays there until you change it with a vowel sign, or cancel it with a small stroke called the **हलन्त** (halant), which turns क (ka) back into a bare *k*. One catch keeps beginners honest: in modern Hindi the inherent vowel on the last consonant of a word is not pronounced, which is why कम is *kam* and never *kama*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "**जल** means *water*. It is written ज (ja) followed by ल (la), with no vowel signs. How do Hindi speakers say it?",
+      "options": [
+        "jala",
+        "jal",
+        "jaal",
+        "jl"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That keeps the built-in *a* on the last letter. Modern Hindi drops the vowel on the final consonant, just as कम is *kam*, not *kama*.",
+        null,
+        "*jaal* has a long *aa*, which would need a vowel sign. These letters only carry the short built-in *a*.",
+        "The first letter ज still keeps its built-in *a*. Only the last consonant loses its vowel."
+      ],
+      "explain": "ज keeps its built-in *a* (ja), and the final ल drops its vowel, so **जल** is said *jal*."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The हलन्त (halant) is a vowel sign that turns क (ka) into a longer *kaa*.",
+      "answer": false,
+      "why": "The halant does the opposite of adding a vowel: it cancels the built-in vowel, so क (ka) becomes a bare *k*.",
+      "explain": "Vowel signs change the vowel; the halant removes it altogether."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Say it, then chop the last a",
+      "body": "Read every letter with its built-in *a*, then chop the *a* off the very last letter only: क-म → ka-ma → **kam**; ज-ल → ja-la → **jal**. The letters in the middle keep their *a*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "To make क say anything other than *ka* you attach a **मात्रा** (maatraa) — *a vowel sign*: **का** (kaa), **कि** (ki), **की** (kii), **कु** (ku), **के** (ke), **को** (ko). The consonant itself never changes shape; only the little mark around it does."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The same matras work on every consonant. Using the signs you just saw on क, which of these spells **mo** with the consonant म (ma)?",
+      "options": [
+        "मा",
+        "मे",
+        "मो",
+        "मु"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That is the ा sign, as in का (kaa), so this says *maa*.",
+        "That is the sign in के (ke), so this says *me*.",
+        null,
+        "That is the sign below the letter, as in कु (ku), so this says *mu*."
+      ],
+      "explain": "को is *ko*, so the same sign on म gives **मो** (mo). The consonant stays the same; only the mark around it changes."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want to write **naam** — *name* — using न (na) and म (ma). What's the first step?",
+      "options": [
+        "Add the ा sign to न to make ना (naa), then write म after it",
+        "Write म first, then न",
+        "Add the ि sign to न"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That would start with *ma*. Hindi is written in the order you say it: the *n* sound comes first.",
+        "ि gives a short *i* (as in कि, ki). The word needs a long *aa* after the n."
+      ],
+      "reveal": "So **न** (na) plus the ा sign gives **ना** (naa), and ना followed by **म** (ma) gives **नाम** (naam) — *name*.",
+      "explain": "The ा sign turns न into ना (naa), and म follows it. The final म drops its vowel, so the word is *naam*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Vowels also have full standalone letters — **अ** (a), **आ** (aa), **इ** (i), **उ** (u), **ए** (e) — and you use those only when the vowel begins a word, as in **आम** (aam) — *mango*."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Matra or full letter?",
+      "instructions": "Each vowel has two shapes: a matra that rides on a consonant, and a full letter that stands alone. Sort each shape into its group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "matra",
+            "label": "Matra (needs a consonant)"
+          },
+          {
+            "id": "letter",
+            "label": "Full vowel letter (stands alone)"
+          }
+        ],
+        "items": [
+          {
+            "text": "ा (aa sign)",
+            "group": "matra"
+          },
+          {
+            "text": "आ (aa letter)",
+            "group": "letter"
+          },
+          {
+            "text": "ि (i sign)",
+            "group": "matra"
+          },
+          {
+            "text": "इ (i letter)",
+            "group": "letter"
+          },
+          {
+            "text": "ु (u sign)",
+            "group": "matra"
+          },
+          {
+            "text": "उ (u letter)",
+            "group": "letter"
+          },
+          {
+            "text": "े (e sign)",
+            "group": "matra"
+          },
+          {
+            "text": "ए (e letter)",
+            "group": "letter"
+          }
+        ]
+      },
+      "explain": "The small marks ा, ि, ु and े are matras: they must sit on a consonant, as in का, कि, कु, के. The bigger shapes आ, इ, उ and ए are full letters, used when the vowel begins a word, as in आम (aam)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The Hindi word for *one* is said **ek**. It begins with the *e* sound. How does its spelling start?",
+      "options": [
+        "With the matra े, floating on its own",
+        "With क carrying the े sign",
+        "With the full letter ए"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "A matra can never stand alone: it needs a consonant to sit on, and the word starts with the vowel.",
+        "That would spell *ke*, with the k sound first. The word starts with the vowel.",
+        null
+      ],
+      "explain": "The vowel comes first, so there is no consonant for a matra to sit on: the word starts with the full letter ए and is written **एक** (ek)."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Letters stand, matras ride",
+      "body": "A vowel at the start of a word *stands* on its own as a full letter: **आम** (aam). Anywhere else it *rides* on the consonant before it as a matra: **नाम** (naam). Same sound, two outfits."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "In **कि** the sign ि is drawn to the LEFT of क. Guess: how is कि read?",
+      "options": [
+        "ik",
+        "ki"
+      ],
+      "answer": 1,
+      "reveal": "It is read **ki**. The ि sign is written first but said after the consonant.",
+      "explain": "This is the one matra that is written in a different place from where you hear it, as the next card explains."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The sign for short *i*, **ि**, is written *before* the consonant but pronounced *after* it: क + ि = **कि** (ki), never *ik*. Its long partner **ी** behaves normally and sits on the right: **की** (kii)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "**दिन** means *day*. Its first letter is द (da) with the ि sign drawn in front of it, followed by न (na). How is the word read?",
+      "options": [
+        "idn",
+        "dan",
+        "din",
+        "diin"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That reads strictly left to right. The ि is drawn first but said after द.",
+        "The ि sign replaces द's built-in *a* with a short *i*.",
+        null,
+        "*diin* would need the long ी, which sits on the right. Here the sign is the short ि on the left."
+      ],
+      "explain": "ि belongs to द and is said after it: *di*. Then न drops its final vowel: **दिन** is *din*."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Seen first, said second",
+      "body": "Your eye meets ि before the consonant, but your mouth says it after. Always read the consonant first, then its vowel: ि + द → **di**. Every other matra sits above, below or to the right, so this is the only one that tricks you."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "One more habit to build as you write: the letters hang from a horizontal line called the **शिरोरेखा** (shirorekhaa) — *the head line* — which runs across the top of a whole word and is drawn last, once the letters are in place."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/devanagari-script/hapur-station-board.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A yellow railway station board on a platform beside the tracks. The top line reads हापुड़ जंक्शन in large black Devanagari letters, with HAPUR JN. in English and the name in Urdu script below.",
+        "caption": "The station board at Hapur Junction in Uttar Pradesh. Notice the head line running along the top of each Hindi word.",
+        "credit": {
+          "title": "File:Hapur Junction railway station - Station board.jpg",
+          "author": "Superfast1111",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hapur_Junction_railway_station_-_Station_board.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: the Hindi words on the board each have one straight line running along their top, with the letters hanging from it. What is that line called?",
+      "options": [
+        "The हलन्त (halant)",
+        "The शिरोरेखा (shirorekhaa)",
+        "A मात्रा (maatraa)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The halant is a small stroke under one consonant that cancels its vowel, not a line across the word.",
+        null,
+        "A matra is a vowel sign on one consonant. The line across the top joins the whole word."
+      ],
+      "explain": "The **शिरोरेखा** (shirorekhaa), the head line, runs across the top of every Hindi word, and you draw it last."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture again: the first word on the board, the town name **हापुड़**, begins with ह (ha) followed by the upright stroke ा. How is its first syllable read?",
+      "options": [
+        "ha",
+        "hi",
+        "haa",
+        "hu"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "*ha* would be ह on its own. The upright ा stroke after it lengthens the vowel.",
+        "*hi* would need the ि sign drawn on the left of ह.",
+        null,
+        "*hu* would need the ु sign underneath ह."
+      ],
+      "explain": "ह + ा = **हा** (haa), just as क + ा = का (kaa). The town is Haapur, written Hapur in English."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "When you write a Hindi word by hand, you draw the head line first and then hang the letters from it.",
+      "answer": false,
+      "why": "The head line is drawn last, once the letters are in place, and it runs across the top of the whole word.",
+      "explain": "Write the letters first, then join them with the शिरोरेखा (shirorekhaa) along the top."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You will read your first real Devanagari long before you can hold a conversation in Hindi. Station boards, bus fronts and shop signs across north India are written in it, and every Indian banknote carries **भारत** (bhaarat) — *India* — in Devanagari beside the English. In a grocery shop the packet labels do the teaching for you: **आटा** (aataa) — *flour*, **दाल** (daal) — *lentils*, **चाय** (chaay) — *tea*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Once you can pick out a ा or a ि on a shelf label, the script stops being a wall of shapes — and Hindi film posters, which almost always print the title in both scripts, become free reading practice."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A packet in a grocery shop reads **चीनी** — *sugar*. च is cha, न is na, and both carry the long-i sign ी on the right. How is the word read?",
+      "options": [
+        "chiinii",
+        "chinaa",
+        "ichinii",
+        "chan"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "There is no ा in this word. Both letters carry ी, the long *ii*.",
+        "Only the short ि is drawn on the left, and even that is said after its consonant. ी sits on the right.",
+        "That ignores the vowel signs. Each ी replaces the built-in *a* with a long *ii*."
+      ],
+      "explain": "च + ी = ची (chii) and न + ी = नी (nii), so **चीनी** is *chiinii*, sugar."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "Another label reads **नमक** — *salt*. It is न + म + क with no vowel signs. Write how it is said, in roman letters: ___",
+      "accepted": [
+        "namak"
+      ],
+      "explain": "Each letter keeps its built-in *a* except the last: na-ma-k, so **नमक** is *namak*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a film poster shows the title **कमल** — *lotus*. It is क + म + ल with no vowel signs. How is it read?",
+      "options": [
+        "kml",
+        "kaamal",
+        "kamala",
+        "kamal"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Every consonant carries a built-in *a*. Only the last one drops it.",
+        "*kaa* would need the ा sign on क. There are no vowel signs here.",
+        "That keeps the vowel on the last letter. Modern Hindi drops it.",
+        null
+      ],
+      "explain": "ka + ma + la, with the final *a* dropped: **कमल** is *kamal*."
+    }
+  ]
+}

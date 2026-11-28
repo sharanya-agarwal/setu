@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every time you stream a song, your device runs a *Fourier transform* that splits the sound into its component frequencies — and that entire piece of mathematics is written in **complex numbers**. Electrical engineers model alternating current with them (they even write `j` instead of `i` so it is not confused with electric current). Quantum physicists write every particle's wavefunction using `i`."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Try squaring a few real numbers: 3² = 9, (-3)² = 9, 0² = 0. Which real number x makes **x² + 1 = 0**?",
+      "options": [
+        "No real number works",
+        "x = -1",
+        "x = 1"
+      ],
+      "answer": 0,
+      "reveal": "No real number works. A real number squared is never negative, so x² + 1 is always at least 1 and can never reach 0. (-1)² = +1, not -1.",
+      "explain": "Squaring a real number, positive or negative, always gives an answer of 0 or more. To solve x² + 1 = 0 we need something new."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "None of this works with the real numbers alone, because we need a quantity whose *square is negative*. For centuries mathematicians met the equation x² + 1 = 0, found no real solution, and called it impossible. The breakthrough was to **invent a new number** that solves it. That number is `i`, and this unit builds an entire, self-consistent arithmetic around it."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "x² + 4 = 0 has a real solution, because (-2)² = -4.",
+      "answer": false,
+      "why": "(-2)² = (-2) × (-2) = +4, not -4. Every real square is 0 or more, so x² + 4 is at least 4 and never 0.",
+      "explain": "Equations like x² + 4 = 0 and x² + 1 = 0 have no real solutions. That is exactly why the new number i is invented."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **imaginary unit** is defined by\n- `i² = -1`, equivalently `i = √-1`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "A **complex number** is any expression `z = a + bi` where a and b are real. Here `a = Re(z)` is the *real part* and `b = Im(z)` is the *imaginary part* — note that the imaginary part is the **real number b**, not `bi`. If b = 0 the number is real; if a = 0 and b ≠ 0 it is **purely imaginary**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "For z = -4 + 9i, what is the imaginary part **Im(z)**?",
+      "options": [
+        "9i",
+        "-4",
+        "9",
+        "-4 + 9i"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Im(z) is the real number b in front of i, so drop the i: it is 9, not 9i.",
+        "-4 is the real part, Re(z). The imaginary part is the number multiplying i.",
+        null,
+        "That is the whole number z. The imaginary part is just one real number."
+      ],
+      "explain": "Writing z = a + bi, here a = -4 and b = 9. The imaginary part is the **real number 9**, not 9i."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Powers of i cycle with period 4:**\n- i¹ = i\n- i² = -1\n- i³ = i²·i = -i\n- i⁴ = (i²)² = 1\n- then the pattern repeats: i⁵ = i, i⁶ = -1, …"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Use the cycle. i⁷ = ___ (answer i, -1, -i or 1)",
+      "accepted": [
+        "-i",
+        "- i",
+        "−i",
+        "0-i",
+        "0 - i"
+      ],
+      "explain": "i⁴ = 1, so i⁷ = i⁴ · i³ = 1 · i³ = **-i**. The pattern i, -1, -i, 1 repeats every 4 steps."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l1/rotations-complex-plane.png",
+        "width": 960,
+        "height": 951,
+        "alt": "A diagram with a horizontal axis labelled Re and a vertical axis labelled Im. Coloured arcs start on the Re axis and turn anticlockwise: a quarter-turn labelled i¹ = i, a half-turn labelled i² = -1, a three-quarter turn labelled i³ = -i and a full turn labelled i⁴ = 1.",
+        "caption": "Each extra power of i is one more quarter-turn anticlockwise: i, then -1, then -i, then back to 1.",
+        "credit": {
+          "title": "File:Rotations on the complex plane.svg",
+          "author": "Keφr",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotations_on_the_complex_plane.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: each power of i is one more quarter-turn. Where does **i⁶** land?",
+      "options": [
+        "-1",
+        "i",
+        "1",
+        "-i"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "i is one quarter-turn. Six quarter-turns is a full turn plus two more.",
+        "1 is where a whole number of full turns lands, like i⁴ or i⁸. 6 is not a multiple of 4.",
+        "-i is three quarter-turns (i³ or i⁷). Count again: 6 = 4 + 2."
+      ],
+      "explain": "6 = 4 + 2: one full turn (back to 1), then two more quarter-turns, which is a half-turn. So i⁶ = i² = **-1**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "To evaluate iⁿ, divide n by 4 and keep the remainder r; then `iⁿ = iʳ`. For example i²⁰²⁷: since 2027 = 4×506 + 3, we get i²⁰²⁷ = i³ = **-i**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Find **i⁵⁰**. (Divide 50 by 4 and keep the remainder.) i⁵⁰ = ___",
+      "accepted": [
+        "-1"
+      ],
+      "explain": "50 = 4 × 12 + 2, so the remainder is 2 and i⁵⁰ = i² = **-1**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which of these equals **-1**?",
+      "options": [
+        "i²⁰²⁴",
+        "i²⁰²⁶",
+        "i²⁰²⁵",
+        "i²⁰²⁷"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "2024 = 4 × 506, remainder 0, so i²⁰²⁴ = i⁴ = 1.",
+        null,
+        "2025 = 4 × 506 + 1, remainder 1, so i²⁰²⁵ = i.",
+        "2027 leaves remainder 3, so i²⁰²⁷ = -i (the example on the card)."
+      ],
+      "explain": "2026 = 4 × 506 + 2. Remainder 2 means i²⁰²⁶ = i² = **-1**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Only the last two digits",
+      "body": "100 is a multiple of 4, so to find the remainder of a big power, divide just its **last two digits** by 4. For i³⁴⁵⁶ look at 56: 56 = 4 × 14, remainder 0, so i³⁴⁵⁶ = 1. For i⁹⁹ look at 99: remainder 3, so i⁹⁹ = -i."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "ysVcAYo7UPI",
+        "duration": 319,
+        "title": "Introduction to i and imaginary numbers | Imaginary and complex numbers | Precalculus | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "ysVcAYo7UPI",
+          "title": "Introduction to i and imaginary numbers | Imaginary and complex numbers | Precalculus | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "Sal defines i as the number whose square is -1, then works out i⁰, i¹, i², i³ and i⁴ one by one, and shows the values start to cycle."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, the powers of i cycle every 4 steps. Using that, what is **i⁸**?",
+      "options": [
+        "-1",
+        "i",
+        "8i",
+        "1"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "-1 is i², i⁶, i¹⁰… Those have remainder 2 when divided by 4. 8 has remainder 0.",
+        "i is i¹, i⁵, i⁹… 8 is a whole number of full cycles.",
+        "Powers multiply i by itself; they never multiply it by the exponent.",
+        null
+      ],
+      "explain": "8 = 4 × 2, so i⁸ = (i⁴)² = 1² = **1**. Two full cycles bring you back to the start."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Real, imaginary or both?",
+      "instructions": "Sort each number. Work out any power of i first, then look at what is left: only a real part, only an imaginary part, or both.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "real",
+            "label": "Real (b = 0)"
+          },
+          {
+            "id": "imag",
+            "label": "Purely imaginary (a = 0, b ≠ 0)"
+          },
+          {
+            "id": "both",
+            "label": "Both parts non-zero"
+          }
+        ],
+        "items": [
+          {
+            "text": "-11",
+            "group": "real"
+          },
+          {
+            "text": "i²",
+            "group": "real"
+          },
+          {
+            "text": "8 + 0i",
+            "group": "real"
+          },
+          {
+            "text": "5i",
+            "group": "imag"
+          },
+          {
+            "text": "i³",
+            "group": "imag"
+          },
+          {
+            "text": "0 + 6i",
+            "group": "imag"
+          },
+          {
+            "text": "3 - 2i",
+            "group": "both"
+          },
+          {
+            "text": "√2 + i",
+            "group": "both"
+          },
+          {
+            "text": "1 + i⁵",
+            "group": "both"
+          }
+        ]
+      },
+      "explain": "i² = -1 is real, and i³ = -i is purely imaginary. 8 + 0i has b = 0, so it is just the real number 8; 0 + 6i has a = 0, so it is purely imaginary. 1 + i⁵ = 1 + i has both parts."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Add / subtract** component by component; **multiply** using the distributive law (FOIL) and replace i² by -1.\n\n- (2 - 5i) + (3 + 8i) = (2+3) + (-5+8)i = **5 + 3i**\n- (4 + i) - (6 - 2i) = (4-6) + (1+2)i = **-2 + 3i**"
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Work out (6 - 2i) - (1 - 7i). The answer is 5 + ___i",
+      "accepted": [
+        "5"
+      ],
+      "explain": "Real parts: 6 - 1 = 5. Imaginary parts: -2 - (-7) = -2 + 7 = 5. So the answer is **5 + 5i**. Watch the double minus on the 7i."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 2,
+      "prompt": "Multiply (2 + 3i)(1 - 4i). Expanding gives 2 - 8i + 3i - 12i². What's the next step?",
+      "options": [
+        "Replace i² by -1, so -12i² becomes +12",
+        "Drop the -12i², because it is imaginary",
+        "Replace i² by 1, so -12i² stays -12"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "i² is not imaginary at all: it is the real number -1. Dropping it loses 12.",
+        "i² = -1, not 1. That is the whole point of i."
+      ],
+      "reveal": "- (2 + 3i)(1 - 4i) = 2 - 8i + 3i - 12i² = 2 - 5i + 12 = **14 - 5i**",
+      "explain": "-12i² = -12 × (-1) = +12. Then collect: real parts 2 + 12 = 14, imaginary parts -8i + 3i = -5i, giving **14 - 5i**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "i² is -1 in disguise",
+      "body": "After you expand, hunt for every i² and swap it for -1. The term's sign flips and it joins the real part: -12i² turns into +12, and +2i² turns into -2."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Simplify **(3 - i)(2 + 5i)**.",
+      "options": [
+        "1 + 13i",
+        "6 - 5i",
+        "11 + 17i",
+        "11 + 13i"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That used i² = +1. Here -i × 5i = -5i² = +5, so the real part is 6 + 5 = 11.",
+        "Multiply every term by every term: 3 × 5i and -i × 2 are missing.",
+        "The i-terms are 15i and -2i, which make 13i, not 17i.",
+        null
+      ],
+      "explain": "FOIL: 6 + 15i - 2i - 5i². Replace i² by -1: -5i² = +5. Real: 6 + 5 = 11. Imaginary: 15i - 2i = 13i. Answer: **11 + 13i**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Equality:** two complex numbers are equal *iff* their real parts and imaginary parts separately match:\n- a + bi = c + di  ⟺  a = c **and** b = d.\n\nSo if (x + 1) + (y - 2)i = 4 + 3i, then x + 1 = 4 and y - 2 = 3, giving x = 3, y = 5."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "If (a - 3) + (b + 1)i = 2 - 4i, find b. b = ___",
+      "accepted": [
+        "-5"
+      ],
+      "explain": "Match the imaginary parts: b + 1 = -4, so **b = -5**. (Matching real parts gives a - 3 = 2, so a = 5.)"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Trap 1 — the imaginary part is a real number.** Im(7 - 3i) = -3, not -3i. Keep the coefficient only."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "For z = -6 + 2i, Im(z) = 2i.",
+      "answer": false,
+      "why": "The imaginary part is the real coefficient of i, so Im(z) = 2, not 2i.",
+      "explain": "Re(z) and Im(z) are both real numbers: here Re(z) = -6 and Im(z) = 2."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Trap 2 — the surd rule breaks for negatives.** The identity √a·√b = √(ab) is valid **only when a, b ≥ 0**. For negative numbers you must convert to `i` first:\n- √-4 · √-9 = (2i)(3i) = 6i² = **-6** (not √36 = 6).\n\nWe return to this carefully in Lesson 4, but flag it now because it is the single most common error in the whole topic."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "What is **√-1 · √-1**?",
+      "options": [
+        "-1",
+        "1",
+        "i",
+        "√1"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That joined the roots first: √((-1)(-1)) = √1 = 1. The surd rule is not allowed when both numbers are negative.",
+        "i · i is i², not i.",
+        "√1 = 1 comes from joining the two negatives under one root, which is the trap."
+      ],
+      "explain": "Convert first: √-1 = i, so √-1 · √-1 = i · i = i² = **-1**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "mistake",
+      "title": "Convert, then multiply",
+      "body": "See a minus sign inside a square root? Rewrite it with i straight away: √-4 = 2i, √-9 = 3i. Only then multiply. Never put two negative numbers under one root sign."
+    }
+  ]
+}

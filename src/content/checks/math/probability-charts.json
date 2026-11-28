@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "predict",
+      "sectionIndex": 0,
+      "prompt": "Kabir says the chance of rain at the Wankhede match tomorrow is 1.5, because rain is \"extra likely\". Can a probability be 1.5?",
+      "options": [
+        "Yes, very likely events can go above 1",
+        "No, 1 is the top of the scale"
+      ],
+      "answer": 1,
+      "reveal": "No. Probability runs from 0 to 1, and 1 already means certain. Nothing can be more likely than certain, so 1.5 means a mistake somewhere.",
+      "explain": "Probability lives on a fixed scale from 0 (impossible) to 1 (certain). The next card shows the whole scale."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Probability** measures how likely an event is to happen, on a fixed scale from **0 to 1**. A probability of **0** means the event is **impossible**, a probability of **1** means it is **certain**, and **0.5** means the event is as likely to happen as not — an *even chance*, like a fair coin landing heads."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "0, 0.5 or 1?",
+      "instructions": "Tap each event into the place it belongs on the probability scale.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "zero",
+            "label": "Impossible (0)"
+          },
+          {
+            "id": "half",
+            "label": "Even chance (0.5)"
+          },
+          {
+            "id": "one",
+            "label": "Certain (1)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Rolling a 7 on an ordinary 1-6 dice",
+            "group": "zero"
+          },
+          {
+            "text": "February having 35 days",
+            "group": "zero"
+          },
+          {
+            "text": "A fair ₹1 coin landing tails",
+            "group": "half"
+          },
+          {
+            "text": "Picking a boy's name from a hat with 5 boys' and 5 girls' names",
+            "group": "half"
+          },
+          {
+            "text": "Picking a red sweet from a jar of only red sweets",
+            "group": "one"
+          },
+          {
+            "text": "Wednesday coming straight after Tuesday",
+            "group": "one"
+          }
+        ]
+      },
+      "explain": "A 7 on a 1-6 dice and a 35-day February can never happen: **0**. A fair coin and a hat that is half boys' names are as likely as not: **0.5**. A jar of only red sweets and Wednesday following Tuesday can't go any other way: **1**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Because the scale runs from 0 to 1, a probability can be written as a fraction, a decimal or a percentage: an even chance is 1/2, 0.5 or 50%. A probability can never be negative and never more than 1 — an answer like 1.5 or −0.2 is always a signal that something has gone wrong."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these can NOT be a probability?",
+      "options": [
+        "3/4",
+        "45%",
+        "1.2",
+        "0"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "3/4 is 0.75, which is between 0 and 1, so it's a perfectly good probability.",
+        "45% is 0.45, which is between 0 and 1. Percentages are allowed.",
+        null,
+        "0 is allowed: it means impossible."
+      ],
+      "explain": "**1.2** is more than 1, so it can't be a probability. 3/4 = 0.75 and 45% = 0.45 sit inside the scale, and 0 is the bottom of it."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Outside 0 to 1? Stop and check",
+      "body": "Got an answer below 0 or above 1 (or above 100%)? It's wrong, whatever the working says. Usually the top and bottom of a fraction have been swapped, so check them first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Words like *unlikely*, *even chance* and *likely* place events roughly on this scale, but mathematics prefers a number. The rest of this lesson is about finding that number."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "For a **fair** situation — one where every outcome is equally likely — the **theoretical probability** of an event is a simple fraction:\n\nP(event) = **number of favourable outcomes ÷ total number of possible outcomes**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/probability-charts/dice.jpg",
+        "width": 960,
+        "height": 661,
+        "alt": "Four six-sided dice in red, green, purple and blue, with white dots. The red one shows five dots on top and one dot on its side.",
+        "caption": "Every face of a fair dice is equally likely to land on top, so each roll has 6 equally likely outcomes.",
+        "credit": {
+          "title": "File:6sided dice.jpg",
+          "author": "Diacritica",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6sided_dice.jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Roll a fair six-sided dice. There are 6 equally likely outcomes in total."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "What is the probability of rolling a 4? What's the next step?",
+      "options": [
+        "Put the 4 on top: 4/6",
+        "Count the faces that show a 4, and put that over all 6 faces",
+        "Compare the 4 with the other 5 faces: 1/5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The number on the face isn't the count. Only one face shows a 4.",
+        null,
+        "The bottom of the fraction is the total number of outcomes, all 6 faces, not just the others."
+      ],
+      "reveal": "The probability of rolling a 4 is 1 favourable outcome out of 6, so P(4) = **1/6**.",
+      "explain": "Favourable over total: one face shows a 4, out of 6 faces, so P(4) = **1/6**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now the probability of rolling an even number. Which outcomes are favourable?",
+      "options": [
+        "Only the 2, so it's 1/6",
+        "The 2, the 4 and the 6, so it's 3 out of 6",
+        "All six faces, so it's 6/6"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "4 and 6 are even numbers too. Count every face that fits.",
+        null,
+        "1, 3 and 5 are odd. Only the even faces are favourable."
+      ],
+      "reveal": "The probability of rolling an even number (2, 4 or 6) is 3 out of 6, which simplifies to **1/2**.",
+      "explain": "Three faces are even (2, 4 and 6) out of 6, so P(even) = 3/6 = **1/2**: an even chance."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the dice in the picture. You roll one fair dice. What is the probability of rolling **more than 4**?",
+      "options": [
+        "4/6",
+        "1/6",
+        "1/3",
+        "1/2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "4/6 counts 1, 2, 3 and 4, which are NOT more than 4.",
+        "Two faces are more than 4, the 5 and the 6, not just one.",
+        null,
+        "1/2 would need 3 favourable faces. Only 5 and 6 are more than 4."
+      ],
+      "explain": "Only 5 and 6 are more than 4: 2 favourable outcomes out of 6, so the probability is 2/6 = **1/3**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Place the probability",
+      "instructions": "A bag holds 3 green and 5 blue marbles. Work out the probability of picking a green one without looking, then put the dot on it.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 1,
+        "divisions": 8,
+        "target": 3,
+        "format": "fraction"
+      },
+      "explain": "There are 3 + 5 = **8** marbles, and 3 are green, so P(green) = **3/8**. It sits below 1/2 because fewer than half the marbles are green. A dot at 5/8 would be the chance of picking a blue one instead."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "One more essential tool: the probabilities of *all* possible outcomes always add up to 1. So if the probability of rain tomorrow is 0.3, the probability of no rain must be 1 − 0.3 = **0.7**. This 'take it away from 1' idea saves a great deal of counting."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "The probability that the train to Pune is late is 0.15. What is the probability that it is NOT late? ___",
+      "accepted": [
+        "0.85",
+        "85%",
+        "17/20"
+      ],
+      "explain": "Late and not late together cover every outcome, so they add up to 1: 1 − 0.15 = **0.85**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "\"Not\" means one minus",
+      "body": "P(not A) = 1 − P(A). It's quickest when the \"not\" list is long: the chance of NOT rolling a 6 is 1 − 1/6 = 5/6, with no need to count the five other faces."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "uzkc-qNVoOk",
+        "duration": 498,
+        "end": 480,
+        "title": "Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "uzkc-qNVoOk",
+          "title": "Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "a coin flip and a dice roll. Watch how the number of outcomes you want goes on top and the number of equally likely outcomes goes underneath."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video counts outcomes for one fair dice. Try one yourself: what is the probability of rolling a 1 or a 6?",
+      "options": [
+        "1/6",
+        "1/3",
+        "7/6",
+        "1/2"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That counts only one of the faces. Both the 1 and the 6 are favourable.",
+        null,
+        "7/6 adds the numbers on the faces. Count the faces instead, and remember no probability is above 1.",
+        "1/2 would need 3 favourable faces. Here there are 2."
+      ],
+      "explain": "Two faces are favourable (the 1 and the 6) out of 6, so the probability is 2/6 = **1/3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Not every situation is fair and tidy. What is the probability that a drawing pin lands point-up? There is no neat theory, so instead you **experiment**: drop it many times and count."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/probability-charts/drawing-pins.jpg",
+        "width": 480,
+        "height": 360,
+        "alt": "A heap of drawing pins with blue, green, yellow, red and black heads. Some lie flat on their heads with the point sticking up; others rest tilted on their sides.",
+        "caption": "Drawing pins are not symmetrical, so landing point-up and landing on their side are not equally likely.",
+        "credit": {
+          "title": "File:Drawing-pins-colored-23012-480x360 (4904653581).jpg",
+          "author": "Emilian Robert Vicol from Com. Balanesti, Romania",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drawing-pins-colored-23012-480x360_(4904653581).jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "**Experimental probability**, also called **relative frequency**, is found by dividing the number of times an event happened by the total number of trials: relative frequency = **successes ÷ trials**. If a pin lands point-up 30 times out of 50 drops, the experimental probability is 30 ÷ 50 = **0.6**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the pins in the photo. Riya drops one pin 40 times, and it lands point-up 26 times. What is the experimental probability of point-up?",
+      "options": [
+        "0.65",
+        "0.26",
+        "26/14",
+        "0.35"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "0.26 puts 26 over 100. There were only 40 drops.",
+        "26/14 compares point-up with the other 14 drops, and it is bigger than 1. Divide by ALL 40 trials.",
+        "0.35 is 14 ÷ 40, the times it did NOT land point-up."
+      ],
+      "explain": "Successes ÷ trials = 26 ÷ 40 = **0.65**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "The more trials you run, the more reliable the estimate becomes. Ten flips of a fair coin might give 7 heads by chance, but a thousand flips will land remarkably close to the true 0.5. This is why scientists and pollsters gather as much data as they can before trusting their numbers."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Arjun flips a coin 20 times and gets 14 heads. Meera flips the same coin 2,000 times and gets 1,012 heads. Whose estimate of P(heads) should you trust more?",
+      "options": [
+        "Arjun's, 0.7, because he worked it out first",
+        "Both equally, because they used the same coin",
+        "Meera's, about 0.51, because she ran far more trials"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Going first doesn't make an estimate better. 20 flips can easily give a lopsided result by chance.",
+        "Same coin, but very different amounts of evidence. More trials give a more reliable estimate.",
+        null
+      ],
+      "explain": "1,012 ÷ 2,000 ≈ 0.51, very close to the true 0.5. With only 20 flips, 14 heads can happen by luck. **More trials, more reliable**, so trust **Meera's** estimate."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "mistake",
+      "title": "Divide by ALL the trials",
+      "body": "30 point-up and 20 point-down is 30 out of **50**, not 30 out of 20. The bottom of the fraction is always the total number of trials."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Data becomes far easier to grasp when you can *see* it. A **bar chart** uses bars of equal width whose **height** shows the frequency of each category. Reading one means checking the height of each bar against the scale on the vertical axis — so always read that scale carefully, as one square might stand for 2, 5 or even 100."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Read the bar chart",
+      "instructions": "This bar chart shows how 40 pupils get to school. Read each bar against the scale, then put the right number on each bar.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "setu-diagram",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><path class=\"line\" stroke-dasharray=\"4 4\" d=\"M 50 212 H 390 M 50 164 H 390 M 50 116 H 390 M 50 68 H 390 M 50 20 H 390\"/><rect class=\"a1\" x=\"70\" y=\"68\" width=\"50\" height=\"192\"/><rect class=\"a1\" x=\"150\" y=\"116\" width=\"50\" height=\"144\"/><rect class=\"a1\" x=\"230\" y=\"164\" width=\"50\" height=\"96\"/><rect class=\"a1\" x=\"310\" y=\"212\" width=\"50\" height=\"48\"/><path class=\"line\" d=\"M 50 20 V 260 H 390\"/><text x=\"42\" y=\"265\" font-size=\"14\" text-anchor=\"end\">0</text><text x=\"42\" y=\"217\" font-size=\"14\" text-anchor=\"end\">4</text><text x=\"42\" y=\"169\" font-size=\"14\" text-anchor=\"end\">8</text><text x=\"42\" y=\"121\" font-size=\"14\" text-anchor=\"end\">12</text><text x=\"42\" y=\"73\" font-size=\"14\" text-anchor=\"end\">16</text><text x=\"42\" y=\"25\" font-size=\"14\" text-anchor=\"end\">20</text><text x=\"95\" y=\"284\" font-size=\"16\" text-anchor=\"middle\">Bus</text><text x=\"175\" y=\"284\" font-size=\"16\" text-anchor=\"middle\">Walk</text><text x=\"255\" y=\"284\" font-size=\"16\" text-anchor=\"middle\">Auto</text><text x=\"335\" y=\"284\" font-size=\"16\" text-anchor=\"middle\">Cycle</text><text x=\"-140\" y=\"14\" font-size=\"13\" text-anchor=\"middle\" transform=\"rotate(-90)\">Number of pupils</text></svg>",
+          "alt": "A bar chart of how 40 pupils travel to school. The vertical axis goes from 0 to 20 in steps of 4, with one grid square for every 4 pupils. The Bus bar is 4 squares tall, Walk 3 squares, Auto 2 squares and Cycle 1 square. Markers 1 to 4 sit on the Bus, Walk, Auto and Cycle bars.",
+          "caption": "How 40 pupils travel to school. Each grid square stands for 4 pupils."
+        },
+        "hotspots": [
+          {
+            "x": 23.8,
+            "y": 54.7,
+            "label": "16 pupils"
+          },
+          {
+            "x": 43.8,
+            "y": 62.7,
+            "label": "12 pupils"
+          },
+          {
+            "x": 63.8,
+            "y": 70.7,
+            "label": "8 pupils"
+          },
+          {
+            "x": 83.8,
+            "y": 78.7,
+            "label": "4 pupils"
+          }
+        ],
+        "distractors": [
+          "3 pupils",
+          "2 pupils"
+        ]
+      },
+      "explain": "Each grid square stands for **4** pupils, not 1. Bus reaches 16, Walk 12, Auto 8 and Cycle 4. Check: 16 + 12 + 8 + 4 = 40, the whole class. Reading \"3\" for Walk counts the squares and forgets the scale."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A **pictogram** uses a repeated symbol, where each symbol represents a fixed number of items set out in a **key**. If one circle means 4 books, then three and a half circles mean 3.5 × 4 = **14** books. The key is everything: miss it and every figure you read off will be wrong."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "On a pictogram of a fruit stall's sales, the key says one mango symbol = 6 mangoes. Monday's row shows four and a half symbols. How many mangoes were sold? ___",
+      "accepted": [
+        "27"
+      ],
+      "explain": "4.5 × 6 = **27** mangoes. The half symbol is worth half the key: 6 ÷ 2 = 3, so it's 24 + 3 = 27."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Key first, count second",
+      "body": "Before counting symbols or squares, find the key or the scale and say it out loud: \"one symbol is 6\". A half symbol is half the key, and a quarter symbol is a quarter of it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "When you *draw* either chart, label both axes, keep the bars the same width with equal gaps, and state the key on a pictogram. A clear chart lets a reader take in the whole story at a glance — which is the entire point of drawing one."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Weather forecasts ('70% chance of rain'), game design, insurance, medical testing and sport all run on probability. When a forecaster says 30%, they are giving an experimental probability drawn from thousands of similar days in the record."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Charts, meanwhile, are how that data reaches you. News websites, sports apps, school reports and science posters all lean on bar charts and pictograms to turn columns of numbers into an instant picture.\n\nThe two skills work together: probability tells you how likely things are, and charts show you what has actually happened. Read both critically — check the probability scale is sensible and the chart's axis or key is honest — and the numbers around you stop being a mystery."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: a news chart compares two phone brands. Its vertical axis starts at 90 instead of 0, so a bar for 100 looks ten times taller than a bar for 91. What should a careful reader do?",
+      "options": [
+        "Trust the heights: the first brand sells ten times as many",
+        "Read the numbers on the axis: 100 is only a little more than 91",
+        "Ignore the chart completely, because all charts lie"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The heights only look ten times bigger because the axis was cut off at 90. Read the scale.",
+        null,
+        "Charts are useful when you read them carefully. Check the scale, then use the numbers."
+      ],
+      "explain": "Always check the chart's **axis** is honest. Starting at 90 makes a difference of 9 look huge, but 100 is less than 10% more than 91."
+    }
+  ]
+}

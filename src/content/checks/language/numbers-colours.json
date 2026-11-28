@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The numbers 1–10: **uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Find ocho",
+      "instructions": "The line runs from 0 to 10. Put the marker on **ocho**.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 10,
+        "divisions": 10,
+        "target": 8,
+        "format": "integer"
+      },
+      "explain": "Count along: uno, dos, tres, cuatro, cinco, seis, siete, **ocho** — the eighth word, so **8**. Siete (7) and nueve (9) sit either side of it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Riya counts her pencils out loud: *uno, dos, tres, cuatro, cinco, seis*. How many pencils does she have?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Cuatro (4) is in the middle of her count. Look at the last number she says.",
+        null,
+        "7 is siete, which comes after seis. She stopped at seis.",
+        "5 is cinco. She said one more number after it."
+      ],
+      "explain": "She finishes on **seis**, which is **6**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Say them aloud in rhythm — most learners find groups of three (uno-dos-tres) easiest to memorise."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Hidden in English",
+      "body": "Many numbers sound like English words: **tres** like *three*, **seis** like *six*, **nueve** like *nine*. An **oct**opus has **ocho** legs, and **siete** sounds like *September*, which was the seventh month of the old Roman calendar."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 0,
+      "prompt": "Put these even numbers in order, smallest first.",
+      "items": [
+        "dos",
+        "cuatro",
+        "seis",
+        "ocho",
+        "diez"
+      ],
+      "explain": "**dos** (2), **cuatro** (4), **seis** (6), **ocho** (8), **diez** (10): counting in twos."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Work it out and write the answer as a Spanish word: dos + tres = ___",
+      "accepted": [
+        "cinco"
+      ],
+      "explain": "Dos (2) + tres (3) = 5, which is **cinco**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Now take away, and write the answer as a Spanish word: nueve − tres = ___",
+      "accepted": [
+        "seis"
+      ],
+      "explain": "Nueve (9) − tres (3) = 6, which is **seis**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Common colours: **rojo** (red), **azul** (blue), **verde** (green), **amarillo** (yellow), **negro** (black), **blanco** (white)."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/numbers-colours/flag-of-spain.jpg",
+        "width": 960,
+        "height": 641,
+        "alt": "The flag of Spain flying against a pale sky: a wide yellow stripe between two red stripes, with a coat of arms on the yellow.",
+        "caption": "The flag of Spain: a wide yellow stripe between two red stripes.",
+        "credit": {
+          "title": "File:Spain flag waving.jpg",
+          "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+          "licence": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spain_flag_waving.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the flag of Spain. Which two Spanish colour words describe it?",
+      "options": [
+        "azul y blanco",
+        "verde y negro",
+        "rojo y amarillo",
+        "negro y amarillo"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Azul is blue and blanco is white. The flag is red and yellow.",
+        "Verde is green and negro is black. Neither is on the flag.",
+        null,
+        "Amarillo (yellow) is right, but negro is black. The other colour is red."
+      ],
+      "explain": "Red is **rojo** and yellow is **amarillo**, so the flag is **rojo y amarillo** (*y* means *and*)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "India's flag has a white middle stripe with a navy-blue wheel. Which Spanish words name those two colours?",
+      "options": [
+        "negro y azul",
+        "blanco y azul",
+        "blanco y verde",
+        "amarillo y azul"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Negro is black. The stripe is white: blanco.",
+        null,
+        "Blanco (white) is right, but verde is green. The wheel is blue: azul.",
+        "Amarillo is yellow. The stripe is white: blanco."
+      ],
+      "explain": "White is **blanco** and blue is **azul**. India's top and bottom stripes are saffron and **verde** (green)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Colours usually come *after* the noun in Spanish: *la casa **blanca*** (the white house)."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "How do you say **the blue house**?",
+      "options": [
+        "la azul casa",
+        "azul la casa",
+        "la casa azul",
+        "la casa de azul"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That copies the English order. In Spanish the colour comes after the noun.",
+        "The word for *the* (la) belongs with the noun: la casa, then the colour.",
+        null,
+        "*De* means *of*. Just put the colour straight after the noun."
+      ],
+      "explain": "Noun first, colour second: **la casa azul**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Flip the English order",
+      "body": "English says *a red bus*: colour first. Spanish flips it: thing first, colour second. Say the noun, then paint it."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "*La camisa* (the shirt) is feminine, and black is *negro*. How do you think Spanish says **the black shirt**?",
+      "options": [
+        "la camisa negro",
+        "la camisa negra"
+      ],
+      "answer": 1,
+      "reveal": "**La camisa negra.** Many colours change their ending to match the noun: feminine *camisa* takes *negra*.",
+      "explain": "The next card shows the rule with a car and an apple."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Many colours agree with the noun's gender: *el coche rojo* but *la manzana roja*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "*El lápiz* (the pencil) is masculine. Which is **the yellow pencil**?",
+      "options": [
+        "el lápiz amarilla",
+        "el amarillo lápiz",
+        "el lápiz amarillo",
+        "la lápiz amarilla"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Amarilla is the feminine form. Lápiz is masculine (el), so keep amarillo.",
+        "The colour goes after the noun, not before.",
+        null,
+        "Lápiz is masculine, so it takes el and amarillo."
+      ],
+      "explain": "Masculine *el lápiz* takes masculine **amarillo**, after the noun: **el lápiz amarillo**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Colours ending in **-e** or a consonant (verde, azul) don't change: *el libro verde*, *la casa verde*."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/numbers-colours/flag-of-mexico.jpg",
+        "width": 960,
+        "height": 763,
+        "alt": "A huge flag of Mexico flying over a square, with green, white and red vertical stripes and an eagle in the middle, between two old church towers.",
+        "caption": "The flag of Mexico, flying over the main square of Mexico City: three stripes of green, white and red.",
+        "credit": {
+          "title": "File:Mexican flag flying over Zocalo.jpg",
+          "author": "Daniel Case",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_flag_flying_over_Zocalo.jpg"
+        }
+      }
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture. *La bandera* (the flag) is feminine. Fill in **white**: la bandera es verde, ___ y roja.",
+      "accepted": [
+        "blanca"
+      ],
+      "explain": "White is *blanco*, which ends in -o, so it changes to agree with feminine *bandera*: **blanca**. Verde ends in -e, so it stays the same."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Does it change?",
+      "instructions": "Which colours change their ending for a feminine noun, and which stay the same? Tap each colour into a group.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "change",
+            "label": "Changes (-o becomes -a)"
+          },
+          {
+            "id": "same",
+            "label": "Stays the same"
+          }
+        ],
+        "items": [
+          {
+            "text": "rojo",
+            "group": "change"
+          },
+          {
+            "text": "amarillo",
+            "group": "change"
+          },
+          {
+            "text": "negro",
+            "group": "change"
+          },
+          {
+            "text": "blanco",
+            "group": "change"
+          },
+          {
+            "text": "verde",
+            "group": "same"
+          },
+          {
+            "text": "azul",
+            "group": "same"
+          }
+        ]
+      },
+      "explain": "Colours ending in **-o** (rojo, amarillo, negro, blanco) become **-a** for feminine nouns. **Verde** ends in -e and **azul** ends in a consonant, so they never change."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Only -o flips",
+      "body": "Check the last letter of the colour. Ends in **-o**? It can flip to **-a**. Ends in **-e** or a consonant? Leave it alone."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "*La casa azula* is correct, because *casa* is feminine.",
+      "answer": false,
+      "why": "Azul ends in a consonant, so it doesn't change: la casa azul. Only colours ending in -o change to -a.",
+      "explain": "Check the colour's last letter before changing anything."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Read: *En mi mochila hay cuatro lápices rojos y un libro verde.* (hay = there are) How many red pencils are in the bag?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "14"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "*Un* (one) goes with *libro verde*, the green book. Look at the number before *lápices rojos*.",
+        "5 counts the book too. The question asks only about the red pencils.",
+        "Cuatro is 4, not 14."
+      ],
+      "explain": "*Cuatro lápices rojos* means **4** red pencils. Notice *rojos* ends in -s too: it matches the plural *lápices*."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Final check: *el coche* (the car) is masculine. Which is **the white car**?",
+      "options": [
+        "el blanco coche",
+        "la coche blanca",
+        "el coche blanca",
+        "el coche blanco"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "The colour belongs after the noun.",
+        "Coche is masculine: el coche, not la coche.",
+        "Blanca is feminine. Masculine coche keeps blanco.",
+        null
+      ],
+      "explain": "Noun first, colour second, and masculine *coche* keeps the -o: **el coche blanco**."
+    }
+  ]
+}

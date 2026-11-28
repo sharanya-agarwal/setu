@@ -1,0 +1,634 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Boards separate marks for precise definitions, so fix these first.\n\n- A **state** is a political unit with four features: a defined **territory**, a **population**, a **government** that makes and enforces rules, and **sovereignty** — supreme authority within its borders and independence from outside control."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is **not** one of the four features of a state?",
+      "options": [
+        "A defined territory",
+        "Sovereignty",
+        "A government that makes and enforces rules",
+        "One shared language"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Territory is one of the four: a state has borders.",
+        "Sovereignty is one of the four: supreme authority inside its borders.",
+        "Government is one of the four.",
+        null
+      ],
+      "explain": "A state needs **territory, population, government and sovereignty**. A shared language is not required: India has 22 scheduled languages and is still one state."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- A **nation** is a community of people who *believe* they share a common identity — history, symbols, aspirations, and often though not necessarily language or religion. Nations are held together by shared belief, not by biology. As you saw in Europe, nations are **made**, not found."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "State or nation?",
+      "instructions": "Tap each feature into the idea it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "state",
+            "label": "State (a political unit)"
+          },
+          {
+            "id": "nation",
+            "label": "Nation (a community of belief)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Borders on a map",
+            "group": "state"
+          },
+          {
+            "text": "A government that collects taxes",
+            "group": "state"
+          },
+          {
+            "text": "Independence from outside control",
+            "group": "state"
+          },
+          {
+            "text": "A shared sense of history",
+            "group": "nation"
+          },
+          {
+            "text": "Shared symbols, like a flag people love",
+            "group": "nation"
+          },
+          {
+            "text": "Hopes for a common future",
+            "group": "nation"
+          }
+        ]
+      },
+      "explain": "A **state** is about territory, government and sovereignty. A **nation** is a community held together by shared **belief**: history, symbols and aspirations. A nation-state is where the two coincide."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "To be a nation, a people must all share one language and one religion.",
+      "answer": false,
+      "why": "A nation shares a belief in a common identity. It often, but not necessarily, shares a language or religion.",
+      "explain": "Nations are held together by **shared belief, not biology**. That is why they can be made, as Europe and India both show."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- A **nation-state** exists when the two coincide: when the people of a territory accept the state as the political expression of their nationhood.\n\nIndia in August 1947 was a state without a settled shape. Consider the inheritance:\n- **Partition** had divided the subcontinent, with an estimated one million dead and 10–15 million people displaced across new borders."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "DrcCTgwbsjc",
+        "title": "Why was India split into two countries? - Haimanti Roy",
+        "channel": "TED-Ed",
+        "duration": 349,
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "DrcCTgwbsjc",
+          "title": "Why was India split into two countries? - Haimanti Roy",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "why British India was divided in 1947, and the human cost of Partition in Punjab and Bengal."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and the lesson describe the scale of Partition. About how many people were displaced across the new borders?",
+      "options": [
+        "About 10,000",
+        "About 100,000",
+        "10–15 million",
+        "Over 500 million"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Far too few. Partition was one of the largest forced migrations in history.",
+        "Still far too few: whole regions of Punjab and Bengal were uprooted.",
+        null,
+        "That would be more than India's whole population in 1947."
+      ],
+      "explain": "An estimated **one million** died and **10–15 million** people were displaced. This was the state India's founders inherited."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- Roughly **565 princely states**, which had been under British paramountcy rather than direct rule, were now legally free to accede to India, accede to Pakistan, or consider independence.\n- The population was overwhelmingly poor and largely illiterate, and was divided by language, caste, religion and region."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In August 1947, what were the rulers of the princely states legally free to do?",
+      "options": [
+        "Only join India",
+        "Join India, join Pakistan, or consider independence",
+        "Nothing: they were already part of British India",
+        "Join Britain"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Legally they had more choices than that, which is why integration was a real problem.",
+        null,
+        "They had been under British paramountcy, not direct rule, and that ended in 1947.",
+        "British paramountcy ended with independence; joining Britain was not an option."
+      ],
+      "explain": "Roughly **565 princely states** could accede to India, accede to Pakistan, or consider independence. Without a plan, India could have been a map full of holes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "Against this, one number stands out. When the first general election was held in 1951–52, India adopted **universal adult franchise** at once — every adult citizen voting regardless of literacy, property, caste, religion or gender. Britain had taken a century of reform acts to reach that point; France gave women the vote only in 1946."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l5/voters-1952.jpg",
+        "width": 754,
+        "height": 711,
+        "alt": "A black-and-white photograph of women in saris and shawls, some with their heads covered, queueing outside a brick school building. Officials sit at a table by the door.",
+        "caption": "Women queue to vote at a polling station in a New Delhi school during India's first general election, 1952.",
+        "credit": {
+          "title": "File:A long queue of women voters are seen waiting for their turn to cast their votes at a polling booth at Modern High School, in New Delhi (1952).jpg",
+          "author": "Photo Division, Ministry of Information & Broadcasting, Government of India",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_long_queue_of_women_voters_are_seen_waiting_for_their_turn_to_cast_their_votes_at_a_polling_booth_at_Modern_High_School%2C_in_New_Delhi_(1952).jpg"
+        }
+      },
+      "say": "These women are voting in India's first general election, in 1952."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 5,
+      "body": "The Indian Constituent Assembly did it in a country where most voters could not read the ballot, and used **party symbols** so they could. Whatever else you write about the Indian nation-state, that decision is its founding wager: that legitimacy must come from *everyone*, and that a nation is built by trusting people, not by qualifying them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of voters in 1952. Many of them could not read the ballot. How did the election make sure they could still choose?",
+      "options": [
+        "Only people who passed a reading test could vote",
+        "Each party had a picture symbol on the ballot",
+        "Officials told them whom to vote for",
+        "Their husbands voted for them"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Universal adult franchise meant no literacy test at all.",
+        null,
+        "That would break the secret ballot and the whole idea of a free vote.",
+        "Every adult had their own vote, women included."
+      ],
+      "explain": "**Party symbols** let voters who could not read pick their party. India trusted *everyone* with the vote from the very first election."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Universal = no conditions",
+      "body": "**Universal adult franchise**: if you are an adult citizen, you vote. No test of **L**iteracy, **P**roperty, **C**aste, **R**eligion or **G**ender. Remember *\"no LPCRG\"*, and remember India did it at once, while Britain took a century."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Question:** *\"Explain how the princely states were integrated into the Indian Union after 1947.\" (5 marks)*\n\nUse a **three-instrument** structure — persuasion, law, and, where necessary, force.\n\n**1. Persuasion and appeal.** **Sardar Vallabhbhai Patel**, Deputy Prime Minister and Home Minister, working with **V. P. Menon**, appealed to the rulers' patriotism and offered a settlement: a **privy purse** and the retention of certain privileges in exchange for accession. The argument was that the alternative — hundreds of tiny sovereignties inside one landmass — would be unworkable and unsafe for the rulers themselves."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l5/patel-menon-kochi.jpg",
+        "width": 300,
+        "height": 260,
+        "alt": "An old black-and-white photograph of three men standing in a room with a chequered floor: an older bald man in a white dhoti and shawl, a man in a white dhoti with a cloth over his shoulder, and a man with glasses in a white suit.",
+        "caption": "Sardar Patel and V. P. Menon with the Maharaja of Cochin (Kochi), whose state joined the Indian Union.",
+        "credit": {
+          "title": "File:Sardar and Menon with Maharaja of Kochin.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sardar_and_Menon_with_Maharaja_of_Kochin.jpg"
+        }
+      },
+      "say": "Patel and Menon met ruler after ruler, like the Maharaja of Cochin here."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: Patel and Menon met rulers in person. Why did they offer the rulers a **privy purse**?",
+      "options": [
+        "To punish rulers who refused to join",
+        "To make joining India attractive, in exchange for accession",
+        "To buy the rulers' armies",
+        "Because the British ordered it"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A privy purse is a payment to the ruler: a reward, not a punishment.",
+        null,
+        "The purse was for agreeing to accede, not for buying soldiers.",
+        "This was India's own offer, made by Patel and Menon."
+      ],
+      "explain": "A **privy purse** plus some privileges, in exchange for accession: persuasion made saying *yes* easier than holding out."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Persuasion has made the rulers willing. What should the next instrument be?",
+      "options": [
+        "Send the army into every state at once",
+        "A legal document by which each ruler hands key subjects to the Union",
+        "Wait for each state to hold its own election first"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Force was only for exceptional cases, and it would have turned willing rulers into enemies.",
+        null,
+        "Waiting would leave hundreds of states undecided, which was exactly the danger."
+      ],
+      "reveal": "**2. Law: the Instrument of Accession.** Rulers signed an **Instrument of Accession**, transferring three subjects — **defence, external affairs and communications** — to the Union. This was a legally elegant device: it demanded the minimum required for a functioning state and left everything else for later negotiation, which lowered the cost of saying yes. Most states acceded before **15 August 1947**.",
+      "explain": "After persuasion comes **law**: the **Instrument of Accession**, which asked only for what a functioning state needed."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A ruler signs the Instrument of Accession. Which of these does he hand over to the Union?",
+      "options": [
+        "His palace and all his land",
+        "Defence, external affairs and communications",
+        "The schools and hospitals of his state",
+        "Everything, including his title"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Instrument took subjects of government, not the ruler's property.",
+        null,
+        "Those were left for later negotiation. The Instrument asked for the minimum.",
+        "It asked for the minimum, which is why rulers found it easy to sign."
+      ],
+      "explain": "Only **three subjects**: defence, external affairs and communications. Asking for the minimum lowered the cost of saying yes."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**3. Exceptional cases.**\n- **Junagadh** — the ruler acceded to Pakistan though the state was surrounded by Indian territory and had an overwhelmingly Hindu population; the accession was settled in favour of India after a **plebiscite in February 1948**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "- **Hyderabad** — the Nizam sought independence; after the breakdown of negotiations and disorder within the state, the Union took control through a police action in **September 1948**.\n- **Jammu and Kashmir** — Maharaja Hari Singh signed the Instrument of Accession in **October 1947** following an armed incursion from across the border; the dispute that followed remains a subject of contention with Pakistan."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Three exceptional cases",
+      "instructions": "Tap each clue into the state it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "jun",
+            "label": "Junagadh"
+          },
+          {
+            "id": "hyd",
+            "label": "Hyderabad"
+          },
+          {
+            "id": "jk",
+            "label": "Jammu and Kashmir"
+          }
+        ],
+        "items": [
+          {
+            "text": "Ruler acceded to Pakistan though surrounded by India",
+            "group": "jun"
+          },
+          {
+            "text": "Plebiscite in February 1948",
+            "group": "jun"
+          },
+          {
+            "text": "The Nizam sought independence",
+            "group": "hyd"
+          },
+          {
+            "text": "Police action in September 1948",
+            "group": "hyd"
+          },
+          {
+            "text": "Maharaja Hari Singh",
+            "group": "jk"
+          },
+          {
+            "text": "Accession after an armed incursion, October 1947",
+            "group": "jk"
+          }
+        ]
+      },
+      "explain": "**Junagadh**: settled by a plebiscite. **Hyderabad**: a police action after talks broke down. **Jammu and Kashmir**: accession in October 1947 after an armed incursion, and still a dispute with Pakistan."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Concluding sentence for full marks:** *Integration succeeded because India combined a generous and legally minimal offer with the credible authority of a central government — persuasion first, law second, force only as the exception.*"
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Persuade, Law, Force",
+      "body": "Remember the order as **P-L-F**: **P**ersuasion (privy purse), **L**aw (Instrument of Accession), **F**orce (only the exceptions). Most states were settled by the first two before 15 August 1947."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "In the 1950s, most foreign observers predicted that India would break apart — and their specific prediction was **language**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The crisis came in the Telugu-speaking areas of the old Madras Presidency. After a long agitation and the death of **Potti Sriramulu** following a 56-day fast in December 1952, the government created **Andhra Pradesh** in 1953. The **States Reorganisation Commission** was appointed, and the **States Reorganisation Act of 1956** redrew India's internal map along largely linguistic lines. Bombay was later divided into Maharashtra and Gujarat in 1960, and Punjab reorganised in 1966."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "What finally pushed the government to create Andhra Pradesh in 1953?",
+      "options": [
+        "A war with a neighbouring country",
+        "A long agitation and the death of Potti Sriramulu after a 56-day fast",
+        "An order from the British",
+        "The States Reorganisation Act of 1956"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "No war was involved. It was a movement of Telugu speakers.",
+        null,
+        "India had been independent for six years by 1953.",
+        "The 1956 Act came after Andhra Pradesh, and redrew the rest of the map."
+      ],
+      "explain": "**Potti Sriramulu's** death after a **56-day fast** led to Andhra Pradesh in **1953**. The **States Reorganisation Act of 1956** then redrew the map along largely linguistic lines."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Why did this *not* destroy the country?\n\n- **Accommodation rather than suppression.** Recognising a linguistic identity within a federal structure removed the reason to leave it. Compare the British suppression of Scottish and Irish institutions in Lesson 2, or the Balkan model in which every identity demanded its own sovereign state."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "- **Two-level identity.** Indians were asked to be Tamil *and* Indian, Bengali *and* Indian — not to choose. Political scientists call this a **layered** or **multiple identity**, and the Constitution's federal design gave each layer an institutional home: state legislatures for regional life, Parliament for national life, and a Concurrent List where both may legislate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Kavya lives in Chennai. She supports Tamil Nadu in sport, writes poetry in Tamil, and cheers for India at the Olympics. Which idea does she show?",
+      "options": [
+        "A layered identity: Tamil and Indian at once",
+        "A separate electorate",
+        "Unification from above",
+        "A subsistence crisis"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "A separate electorate is a voting rule, not a way of belonging.",
+        "That describes how Italy and Germany were united.",
+        "That is when basic food becomes unaffordable."
+      ],
+      "explain": "A **layered** or **multiple identity**: Tamil *and* Indian, without having to choose. State legislatures and Parliament give each layer its own home."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 4,
+      "body": "- **A common political framework.** Universal adult franchise, an independent judiciary, an Election Commission and Fundamental Rights enforceable through the courts gave every group a way to fight for its interests **inside** the system."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 5,
+      "body": "- **No official state religion or single national language imposed by force.** The Constitution made Hindi in the Devanagari script the official language of the Union with English continuing in use, and the **Eighth Schedule** recognises a list of scheduled languages, currently 22."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "The Constitution made Hindi the only language that may be used by the Union government.",
+      "answer": false,
+      "why": "Hindi in the Devanagari script is the official language of the Union, but English continues in use, and the Eighth Schedule recognises 22 scheduled languages.",
+      "explain": "India avoided **imposing one language by force**. Recognising many languages removed a reason for groups to want to leave."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 6,
+      "body": "**The transferable conclusion for any comparative essay:** *diversity destabilises a nation-state only when the state refuses to recognise it.* That single sentence, properly evidenced, will serve you in an IGCSE question on Yugoslavia, an MYP inquiry on Nigeria, or a CBSE question on Indian federalism."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A country bans a minority's language in schools and refuses it any regional government. Using the lesson's conclusion, what is the most likely result?",
+      "options": [
+        "The minority forgets its identity and the country grows more united",
+        "The minority's diversity becomes a destabilising force, because the state refuses to recognise it",
+        "Nothing changes, because language does not matter"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Suppression usually gives people a reason to resist, as with Scotland and Ireland in Lesson 2.",
+        null,
+        "In the 1950s, observers thought language was exactly what would break India apart."
+      ],
+      "explain": "**Diversity destabilises a nation-state only when the state refuses to recognise it.** India's choice was the opposite: accommodation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**The facts, worth learning exactly:**\n- The **Constituent Assembly** first met on **9 December 1946**; it had about **299 members** by the time of independence, after Partition reduced its membership.\n- Nehru moved the **Objectives Resolution** on 13 December 1946, setting out the ideals of independence, equality, justice and protection of minorities.\n- **Dr B. R. Ambedkar** chaired the **Drafting Committee**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-nationalism-and-the-making-of-the-modern-world-l5/constituent-assembly.jpg",
+        "width": 800,
+        "height": 518,
+        "alt": "A black-and-white photograph of a meeting hall. Men and a few women in white sit at wooden desks covered in papers and books; one man stands speaking at the back, and others sit facing him.",
+        "caption": "A meeting of the Constituent Assembly of India, the body that wrote the Constitution.",
+        "credit": {
+          "title": "File:A Constituent Assembly of India meeting in 1950.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Constituent_Assembly_of_India_meeting_in_1950.jpg"
+        }
+      },
+      "say": "This is the Constituent Assembly at work."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the Constituent Assembly. Who chaired its Drafting Committee?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Dr B. R. Ambedkar",
+        "Mahatma Gandhi"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nehru moved the Objectives Resolution in December 1946.",
+        "Patel led the integration of the princely states.",
+        null,
+        "Gandhi was not a member of the Constituent Assembly."
+      ],
+      "explain": "**Dr B. R. Ambedkar** chaired the Drafting Committee: the same leader who had fought for Dalit representation at the Round Table Conference."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- The Constitution was **adopted on 26 November 1949** and **came into force on 26 January 1950**, the date chosen to honour the Purna Swaraj pledge of 1930. Drafting took **2 years, 11 months and 18 days**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The Constitution was adopted on 26 November 1949. How long did India wait before it came into force?",
+      "options": [
+        "Two days",
+        "Two months",
+        "One year",
+        "Two years and eleven months"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "26 November to 26 January is longer than that: count the months.",
+        null,
+        "It came into force in January 1950, not November 1950.",
+        "That is roughly how long the drafting took, not the wait after adoption."
+      ],
+      "explain": "26 November 1949 → **26 January 1950** is two months. The wait let the Constitution start on the anniversary of the **Purna Swaraj** day of 1930."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**The frame — what the design was trying to solve:**\n- **Federalism with a strong Union** — Union, State and Concurrent Lists — because the memory of Partition made the framers fear fragmentation, while India's size made centralisation impractical.\n- **Fundamental Rights**, enforceable in court, because the freedom struggle had been fought against arbitrary laws such as the Rowlatt Act. Note the direct historical line: *detention without trial in 1919 → constitutional protection of life and liberty in 1950.*"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Which law from Lesson 3 explains why the framers made Fundamental Rights enforceable in court?",
+      "options": [
+        "The Rowlatt Act of 1919",
+        "The Act of Union of 1707",
+        "The Civil Code of 1804",
+        "The Zollverein of 1834"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That joined England and Scotland, not a law Indians fought against.",
+        "That was Napoleon's code for France.",
+        "That was a German customs union."
+      ],
+      "explain": "The **Rowlatt Act** allowed detention without trial. The direct line: *detention without trial in 1919 → constitutional protection of life and liberty in 1950.*"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "- **Secularism**, defined in India as the state having no religion of its own and treating all religions with equal respect — not the exclusion of religion from public life.\n- **Universal adult franchise** from the first election, plus **reservation** of seats for Scheduled Castes and Scheduled Tribes, extending the logic of the **Poona Pact of 1932**.\n- **Directive Principles of State Policy** — non-justiciable goals directing the state towards social and economic justice."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "How does India define **secularism**?",
+      "options": [
+        "Religion is banned from public life",
+        "The state has no religion of its own and treats all religions with equal respect",
+        "The state follows the religion of the majority",
+        "Each state chooses its own official religion"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Indian secularism does not exclude religion from public life.",
+        null,
+        "The state has no religion of its own.",
+        "There is no official state religion at any level."
+      ],
+      "explain": "Indian **secularism**: no state religion, and **equal respect** for all religions. It is not the exclusion of religion from public life."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 4,
+      "body": "**Comparative note for international boards:** the same decades saw dozens of new nation-states created by decolonisation — the UN had 51 members in 1945 and has 193 today. Where new states inherited arbitrary colonial borders and failed to build inclusive institutions, conflict followed. India's constitutional bargain is a case study, not a foregone conclusion — which is exactly how examiners want you to treat it."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "The UN had 51 members in 1945 and has 193 today. How many more members does it have today than in 1945?",
+      "options": [
+        "142",
+        "244",
+        "51",
+        "193"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That adds the two numbers. You want the difference: 193 − 51.",
+        "51 is how many there were at the start.",
+        "193 is today's total, not the difference."
+      ],
+      "explain": "193 − 51 = **142** more members, many of them nation-states created by **decolonisation**, like India."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 3,
+      "prompt": "Put the making of the Constitution in order, earliest first.",
+      "items": [
+        "The Constituent Assembly first meets",
+        "Nehru moves the Objectives Resolution",
+        "The Constitution is adopted",
+        "The Constitution comes into force"
+      ],
+      "explain": "**9 December 1946** first meeting → **13 December 1946** Objectives Resolution → **26 November 1949** adopted → **26 January 1950** in force."
+    }
+  ]
+}

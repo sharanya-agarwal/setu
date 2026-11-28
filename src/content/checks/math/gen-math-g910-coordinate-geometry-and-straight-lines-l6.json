@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A straight line can be described by several equivalent equations. Choose whichever matches the information you have.\n\n- **Slope-intercept:** `y = mx + c`, where `m` is the slope and `c` is the **y-intercept** (the y-value where the line crosses the y-axis, i.e. at x = 0).\n- **Point-slope:** `y - y1 = m(x - x1)`, best when you know one point `(x1, y1)` and the slope `m`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l6/lines-different-intercepts.png",
+        "width": 570,
+        "height": 492,
+        "alt": "A graph with x and y axes from -16 to 16 and four parallel straight lines: red y = 2x + 8, blue y = 2x + 1, black y = 2x - 3 and green y = 2x - 10. Each crosses the y-axis at a different height.",
+        "caption": "Four lines with the same slope, 2, so they are parallel. Each one crosses the y-axis at its own c: 8, 1, −3 and −10.",
+        "credit": {
+          "title": "File:Lines with different intercepts.png",
+          "author": "ASnieckus",
+          "licence": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lines_with_different_intercepts.png"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture. Where does the black line, **y = 2x − 3**, cross the y-axis?",
+      "options": [
+        "(−3, 0)",
+        "(0, 2)",
+        "(0, −3)",
+        "(1.5, 0)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "(−3, 0) is on the x-axis. The y-axis is where x = 0.",
+        "2 is the slope, m. The y-intercept is c.",
+        null,
+        "(1.5, 0) is where the line crosses the x-axis. The y-axis is where x = 0."
+      ],
+      "explain": "Put x = 0: y = 2(0) − 3 = −3, so the line crosses the y-axis at **(0, −3)**. In y = mx + c, the c is the y-intercept."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Use point-slope form. A line has slope **−2** and passes through **(3, 1)**. Written as y = mx + c, what is c? ___",
+      "accepted": [
+        "7"
+      ],
+      "explain": "y − 1 = −2(x − 3), so y = −2x + 6 + 1 = −2x + 7. So **c = 7**. Check with the point: −2(3) + 7 = 1."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Two-point:** given `(x1, y1)` and `(x2, y2)`, first find `m = (y2 - y1)/(x2 - x1)`, then use point-slope.\n- **General (standard) form:** `ax + by + c = 0`. Its slope is `-a/b` and it is the tidy form for final answers."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "What is the slope of the line **6x + 3y − 9 = 0**?",
+      "options": [
+        "6",
+        "−2",
+        "2",
+        "−0.5"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "6 is just the coefficient of x. Use m = −a/b, or rearrange to y = ... first.",
+        null,
+        "The size is right, but the sign is not: m = −a/b = −6/3.",
+        "That is −b/a, upside down. The slope is −a/b."
+      ],
+      "explain": "Here a = 6 and b = 3, so m = −6/3 = **−2**. Rearranging agrees: 3y = −6x + 9, so y = −2x + 3."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "**Intercepts:** the **x-intercept** is found by setting `y = 0` and solving for x; the **y-intercept** by setting `x = 0` and solving for y."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Zero the other letter",
+      "body": "To find where a line meets the **x**-axis, make **y** zero: every point on the x-axis has y = 0. For the y-axis, make **x** zero. The axis you want keeps its letter; the other letter becomes 0."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Find the x-intercept",
+      "instructions": "Find where the line 4x − 3y = 24 crosses the x-axis, then put the dot on that x-value.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 10,
+        "divisions": 10,
+        "target": 6
+      },
+      "explain": "On the x-axis y = 0, so 4x = 24 and x = **6**. A dot at 8 would come from setting x = 0 instead and ignoring the sign: −3y = 24 gives y = −8, which is the y-intercept."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "IL3UCuXrUzE",
+        "duration": 539,
+        "title": "Slope-intercept form | Algebra I | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "IL3UCuXrUzE",
+          "title": "Slope-intercept form | Algebra I | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "what the two numbers in slope-intercept form mean. The video writes the line as y = mx + b, where this lesson writes y = mx + c."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video writes slope-intercept form as y = mx + b. For the line **y = −4x + 9**, which number is the y-intercept?",
+      "options": [
+        "−4",
+        "9",
+        "4",
+        "−9"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "−4 is m, the slope: the number multiplying x.",
+        null,
+        "There is no 4 on its own here. The y-intercept is the number added on at the end.",
+        "Watch the sign: the equation adds 9, so at x = 0, y = +9."
+      ],
+      "explain": "At x = 0, y = −4(0) + 9 = **9**. The constant at the end (b in the video, c in this lesson) is the y-intercept; the −4 is the slope."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**(a) Point (2, 3), slope 4.** Point-slope: `y - 3 = 4(x - 2) → y = 4x - 8 + 3 → y = 4x - 5`."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Use the method of (a): which equation is the line through **(−1, 5)** with slope **3**?",
+      "options": [
+        "y = 3x + 2",
+        "y = 3x − 8",
+        "y = −3x + 2",
+        "y = 3x + 8"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "That uses x − 1 instead of x − (−1). Keep the bracket: y − 5 = 3(x + 1).",
+        "Check with the point: 3(−1) − 8 = −11, not 5.",
+        "The slope is +3, so the x-term must be +3x.",
+        null
+      ],
+      "explain": "y − 5 = 3(x − (−1)) = 3(x + 1), so y = 3x + 3 + 5 = **3x + 8**. Check: 3(−1) + 8 = 5."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**(b) Through (1, 2) and (3, 8).** Slope `= (8 - 2)/(3 - 1) = 3`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The slope is 3. What's the next step?",
+      "options": [
+        "Put the slope and one of the points into y − y1 = m(x − x1)",
+        "Use the slope, 3, as the y-intercept",
+        "Add the two points together"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The slope and the y-intercept are different numbers. You still need a point to find c.",
+        "Adding points gives nothing useful here. Use point-slope form with one of them."
+      ],
+      "reveal": "Using (1, 2): `y - 2 = 3(x - 1) → y = 3x - 1`. The y-intercept is `-1`.",
+      "explain": "With the slope found, the two-point problem becomes a point-slope problem."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**(c) Read a general-form line: 2x + 4y = 8.** Solve for y: `4y = -2x + 8 → y = -0.5x + 2`."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now the line reads y = −0.5x + 2. What can you read off it?",
+      "options": [
+        "Slope 2, y-intercept −0.5",
+        "Slope −0.5, y-intercept 2",
+        "Slope 4, y-intercept 8"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Swapped: the number multiplying x is the slope; the number on its own is the y-intercept.",
+        null,
+        "4 and 8 come from the original 4y = ... line. Read them only after y is on its own."
+      ],
+      "reveal": "So slope `= -0.5`, y-intercept `= 2`.",
+      "explain": "In y = mx + c, m multiplies x and c stands alone."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "Intercepts: set `y = 0 → 2x = 8 → x = 4` (x-intercept); set `x = 0 → y = 2` (y-intercept)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Any 'fixed charge plus a rate' situation is a straight line. A taxi fare `y = mx + c` charges a base fare `c` plus `m` per kilometre `x`. A phone plan, a gym membership with a joining fee, or the cost of printing (setup cost plus per-page cost) all follow `y = mx + c`: the **y-intercept** is the fixed cost you pay even at zero usage, and the **slope** is the cost per extra unit. Reading a real bill is exactly reading `m` and `c`."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-math-g910-coordinate-geometry-and-straight-lines-l6/kolkata-yellow-taxi.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A yellow Ambassador taxi with a blue stripe and the words NO REFUSAL on its door, on a street in Kolkata, with more yellow taxis behind it.",
+        "caption": "Kolkata's yellow taxis. A fare made of a fixed starting charge plus a charge for every kilometre follows a straight line, y = mx + c.",
+        "credit": {
+          "title": "File:Yellow taxi of Kolkata.jpg",
+          "author": "Shivendujha",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_taxi_of_Kolkata.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the photo. Suppose a taxi charges **₹40** to start plus **₹18 per km**. Which equation gives the fare y (in ₹) for x km?",
+      "options": [
+        "y = 40x + 18",
+        "y = 18x + 40",
+        "y = 58x",
+        "y = 18x − 40"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That charges ₹40 for every km. The per-km rate is the slope, so it multiplies x.",
+        null,
+        "That charges the starting fee again for every km. The ₹40 is paid only once.",
+        "The starting charge is added, not taken away. At 0 km you still pay ₹40."
+      ],
+      "explain": "The rate per km is the slope, m = 18, and the fixed charge is the y-intercept, c = 40: **y = 18x + 40**."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Which taxi is cheaper?",
+      "instructions": "Two taxi firms: A charges ₹30 to start plus ₹15 per km; B charges ₹60 to start plus ₹12 per km. Drag the distance and compare the fares.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Distance (km)",
+          "min": 0,
+          "max": 20,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "Taxi A (₹)",
+            "per": 15,
+            "plus": 30
+          },
+          {
+            "label": "Taxi B (₹)",
+            "per": 12,
+            "plus": 60
+          }
+        ],
+        "readout": "For {x} km, Taxi A costs ₹{0} and Taxi B costs ₹{1}."
+      },
+      "challenge": {
+        "scenario": "Your family needs a taxi to the railway station, 16 km away. Taxi A charges ₹30 plus ₹15 per km; Taxi B charges ₹60 plus ₹12 per km. The family will take the cheaper one.",
+        "target": {
+          "x": 16
+        },
+        "ask": {
+          "prompt": "Set the slider to the 16 km trip. What does the cheaper taxi charge?",
+          "answer": 252,
+          "unit": "rupees",
+          "reads": "bar:1"
+        },
+        "hints": [
+          "Set Distance to 16 km and compare the two fare bars.",
+          "Taxi B costs ₹60 + 16 × ₹12. Work out Taxi A too, then pick the smaller fare."
+        ],
+        "explain": "Taxi A: 30 + 15 × 16 = ₹270. Taxi B: 60 + 12 × 16 = **₹252**. Beyond 10 km, Taxi B's lower rate per km wins.",
+        "hi": {
+          "scenario": "आपके परिवार को 16 km दूर रेलवे स्टेशन जाने के लिए टैक्सी चाहिए। टैक्सी A ₹30 और ₹15 प्रति km लेती है; टैक्सी B ₹60 और ₹12 प्रति km। परिवार सस्ती टैक्सी लेगा।",
+          "prompt": "स्लाइडर को 16 km की यात्रा पर रखिए। सस्ती टैक्सी कितने रुपये लेगी?",
+          "unit": "रुपये",
+          "hints": [
+            "Distance को 16 km पर रखिए और दोनों किराए की पट्टियों की तुलना कीजिए।",
+            "टैक्सी B का किराया ₹60 + 16 × ₹12 है। टैक्सी A का भी निकालिए, फिर कम वाला चुनिए।"
+          ],
+          "explain": "टैक्सी A: 30 + 15 × 16 = ₹270। टैक्सी B: 60 + 12 × 16 = **₹252**। 10 km के बाद टैक्सी B की कम प्रति-km दर जीतती है।"
+        }
+      },
+      "question": {
+        "prompt": "At what distance do the two taxis cost exactly the same?",
+        "options": [
+          "5 km",
+          "10 km",
+          "15 km",
+          "30 km"
+        ],
+        "answer": 1,
+        "perOptionFeedback": [
+          "At 5 km, A costs ₹105 and B costs ₹120. A is still cheaper.",
+          null,
+          "At 15 km, A costs ₹255 and B ₹240. They were equal earlier.",
+          "₹30 is A's starting charge, not a distance. Find the x where 15x + 30 = 12x + 60."
+        ],
+        "explain": "15x + 30 = 12x + 60 gives 3x = 30, so x = **10 km**, where both cost ₹180. Below 10 km A (smaller intercept) is cheaper; beyond it B (smaller slope) wins."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "- To get the slope from `ax + by + c = 0`, either rearrange into `y = mx + c` or use `m = -a/b`. Do **not** just read the coefficient of x — `2x + 4y = 8` has slope `-0.5`, not 2.\n- **x-intercept ↔ set y = 0; y-intercept ↔ set x = 0.** Students routinely swap these."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The line **5x − 10y = 20** has slope 5.",
+      "answer": false,
+      "why": "5 is only the coefficient of x. Rearranging: −10y = −5x + 20, so y = 0.5x − 2. The slope is **0.5**.",
+      "explain": "Get y on its own (or use −a/b = −5/−10 = 0.5) before reading the slope."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- Give final answers tidily, usually as `y = mx + c` or integer-coefficient general form.\n- Board note: `y = mx + c`, gradient and intercepts are core IGCSE, ICSE/ISC and MYP 4-5 content; CBSE places straight-line equations in Class 11. All boards test 'find the equation from two points' and 'find the intercepts'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Final check: find the equation of the line through **(2, 1)** and **(4, 7)**.",
+      "options": [
+        "y = 3x + 1",
+        "y = 3x − 5",
+        "y = (1/3)x + 1/3",
+        "y = 3x − 1"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Check it with (2, 1): 3(2) + 1 = 7, not 1.",
+        null,
+        "That slope is upside down: run over rise. The slope is (7 − 1)/(4 − 2) = 3.",
+        "Check it with (2, 1): 3(2) − 1 = 5, not 1."
+      ],
+      "explain": "Slope = (7 − 1)/(4 − 2) = 6/2 = 3. Then y − 1 = 3(x − 2), so **y = 3x − 5**. Check with (4, 7): 12 − 5 = 7."
+    }
+  ]
+}

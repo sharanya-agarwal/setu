@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "When you face a challenge — a big match, a test, a threat — your body launches the **fight-or-flight response**. The hormone **adrenaline** floods the system, heart rate and breathing speed up, and the muscles ready themselves for action."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Priya is waiting backstage before her dance at the school annual day. Her heart is pounding and she is breathing fast. What is her body doing?",
+      "options": [
+        "Getting ill, so she should go home",
+        "Running out of energy before the dance",
+        "Releasing endorphins because she has just exercised",
+        "Launching the fight-or-flight response to get her ready"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A pounding heart before a big moment is normal, not a sign of illness. It is her body preparing for a challenge.",
+        "Her body is doing the opposite: it is speeding up to give her muscles more energy for action.",
+        "Endorphins come from exercise, and she hasn't danced yet. A racing heart before a challenge comes from adrenaline.",
+        null
+      ],
+      "explain": "Facing a challenge sets off the **fight-or-flight response**: adrenaline floods her system, her heart and breathing speed up, and her muscles get ready for action."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "This response is useful in short bursts: it sharpens focus and prepares the body to perform. It only becomes a problem when it is triggered too strongly or for too long."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "The fight-or-flight response is always bad for you, so the best athletes feel no stress at all.",
+      "answer": false,
+      "why": "In short bursts the response is useful: it sharpens focus and prepares the body to perform.",
+      "explain": "Stress becomes a problem only when it is triggered **too strongly** or **for too long**. A short burst before a match is the body helping you."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Adrenaline means action",
+      "body": "Both start with **A**: **A**drenaline gets you ready for **A**ction. Fight or flight is the body's choice between *facing* the challenge and *running from* it. Either way, the heart and lungs speed up first."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "v-t1Z5-oPtU",
+        "title": "How stress affects your body - Sharon Horesh Bergquist",
+        "channel": "TED-Ed",
+        "duration": 282,
+        "verified": {
+          "at": "2026-10-28",
+          "method": "oembed",
+          "id": "v-t1Z5-oPtU",
+          "title": "How stress affects your body - Sharon Horesh Bergquist",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "how the brain sets off the stress response, what adrenaline does to the heart and breathing, and why stress that goes on for too long harms the body."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video shows stress harming the body when it goes on for months. So when does the stress response turn from helpful to harmful?",
+      "options": [
+        "Whenever adrenaline is released, even once",
+        "When it is triggered too strongly or for too long",
+        "Only when you are playing a sport",
+        "Never: stress only affects the mind"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A short burst of adrenaline is useful: it sharpens focus before a match or a test.",
+        null,
+        "Stress can come from a test or any other challenge, not just sport. What matters is how strong it is and how long it lasts.",
+        "Stress changes the body too: adrenaline speeds up the heart and breathing."
+      ],
+      "explain": "In short bursts the stress response helps you perform. It becomes a problem when it is triggered **too strongly or for too long**, which is what the video shows happening to the heart and blood vessels."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Exercise is one of the most reliable ways to feel better. Physical activity releases **endorphins**, the body's natural feel-good chemicals, which lift mood and reduce feelings of stress."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Kabir has had a stressful week of unit tests and feels grumpy. Which choice is most likely to lift his mood this evening?",
+      "options": [
+        "Scrolling his phone in bed until midnight",
+        "Skipping dinner to study more",
+        "A game of football with friends in the colony park",
+        "Sitting alone and going over every wrong answer"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Late-night screens cut into sleep, and good sleep is one of the things that helps with stress.",
+        "Going hungry and working longer usually adds to stress rather than easing it.",
+        null,
+        "Going over worries again and again keeps the mind stuck on them. Activity gives the mind a break."
+      ],
+      "explain": "Physical activity releases **endorphins**, the body's feel-good chemicals, so a game of football lifts mood and reduces stress. It also gives his mind a break from the tests."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Regular activity also improves **sleep** and self-confidence, and gives the mind a break from worries. This is why 'go for a walk or a run' is genuine advice for a stressful day, not just a cliché."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Regular exercise helps the body, but it does nothing for sleep or self-confidence.",
+      "answer": false,
+      "why": "Regular activity improves sleep and self-confidence, as well as lifting mood.",
+      "explain": "Exercise helps the mind in several ways at once: **endorphins** lift mood, sleep gets better, self-confidence grows, and the mind gets a break from worries."
+    },
+    {
+      "kind": "predict",
+      "sectionIndex": 2,
+      "prompt": "Ananya is so wound up before her badminton final that her hands are shaking. Would getting even more psyched-up help her play better?",
+      "options": [
+        "Yes: the more psyched-up you are, the better you play",
+        "No: past a certain point, too much tips into anxiety and play gets worse",
+        "It makes no difference to how she plays"
+      ],
+      "answer": 1,
+      "reveal": "A little arousal helps, but too much tips into anxiety. Shaking hands are a sign she is already past her best level, so more would make her play worse.",
+      "explain": "Performance is best at a middle level: alert and ready, but not overwhelmed. The next card explains why."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "**Arousal** is how psyched-up or alert you feel. A *little* arousal is helpful — it raises alertness and gets the body ready. But **too much** arousal tips into anxiety, and performance usually drops: muscles tense, attention narrows, and simple skills go wrong."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "memory",
+      "title": "Tune it like a sitar string",
+      "body": "A string that is too slack makes no sound. One wound too tight snaps. Tuned just right, it sings. Arousal works the same way: too little and you are flat, too much and you **snap** into anxiety, just right and you perform."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "The skill is finding your best level: alert and ready, but not overwhelmed. Different tasks need different amounts — a powerlifter wants high arousal, a golfer putting wants calm."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/mind-stress/golfer-putting.jpg",
+        "width": 500,
+        "height": 689,
+        "alt": "A golfer in a red cap and white shirt bends over his putter on a smooth green, watching the ball roll gently towards the hole.",
+        "caption": "A putt is a tiny, careful movement: the golfer needs steady hands and a calm mind.",
+        "credit": {
+          "title": "File:Golf player putting green 2003.jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golf_player_putting_green_2003.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the golfer: a putt needs calm. Which of these athletes is most likely to want the HIGHEST arousal?",
+      "options": [
+        "An archer aiming at the target",
+        "A golfer lining up a short putt",
+        "A shooter holding the rifle still",
+        "A weightlifter about to lift a huge bar"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Archery is about a steady aim and a still body. Too much arousal makes the hands shake.",
+        "This is the golfer in the picture: a short putt needs a calm mind and soft hands.",
+        "Shooting needs the body held perfectly still, so a calm, low arousal level suits it.",
+        null
+      ],
+      "explain": "A big, explosive effort like a heavy lift benefits from **high arousal**, so a powerlifter or weightlifter psyches up. Fine, steady skills like putting, archery and shooting need **calm**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "You can steady your nerves with simple techniques. **Slow, deep breathing** lowers heart rate and calms the body. **Positive self-talk** ('I've trained for this') replaces unhelpful thoughts. **Visualisation** — picturing yourself performing well — rehearses success in the mind."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Rohan walks out to bat thinking, \"I'll be out first ball.\" Which thought is the best piece of positive self-talk to replace it?",
+      "options": [
+        "\"I've practised my defence all week. Watch the ball.\"",
+        "\"Don't be useless this time.\"",
+        "\"Everyone is watching me.\"",
+        "\"I hope it starts raining.\""
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "This is still negative: it puts the word 'useless' in his head. Self-talk works best when it is positive and about what to do.",
+        "This makes him think about the crowd, which pushes arousal up. Good self-talk points his attention at the task.",
+        "Hoping to escape doesn't steady nerves. Good self-talk reminds him he is ready and tells him what to focus on."
+      ],
+      "explain": "Positive self-talk swaps an unhelpful thought for a helpful one, like 'I've trained for this'. Rohan's best line reminds him of his practice and gives him one clear job: **watch the ball**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Make the out-breath longer",
+      "body": "When nerves hit, breathe in slowly through your nose for a count of 4, then out through your mouth for a count of 6. A long, slow out-breath is the quickest way to bring a racing heart down. Two or three rounds are enough."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Many athletes also use a **pre-performance routine**, the same familiar steps every time, to feel in control before they start."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Calm or wound up?",
+      "instructions": "Tap each thing a performer might do before a big moment into the right group: does it steady nerves, or push arousal even higher?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "calm",
+            "label": "Steadies nerves"
+          },
+          {
+            "id": "up",
+            "label": "Winds you up more"
+          }
+        ],
+        "items": [
+          {
+            "text": "Slow, deep breathing",
+            "group": "calm"
+          },
+          {
+            "text": "Telling yourself you'll fail",
+            "group": "up"
+          },
+          {
+            "text": "Picturing yourself performing well",
+            "group": "calm"
+          },
+          {
+            "text": "Drinking several cups of strong coffee",
+            "group": "up"
+          },
+          {
+            "text": "Saying 'I've trained for this'",
+            "group": "calm"
+          },
+          {
+            "text": "Rushing in with no routine",
+            "group": "up"
+          },
+          {
+            "text": "Doing your usual pre-performance routine",
+            "group": "calm"
+          },
+          {
+            "text": "Counting how many people are watching",
+            "group": "up"
+          }
+        ]
+      },
+      "explain": "**Slow breathing** calms the body, **positive self-talk** and **visualisation** steady the mind, and a familiar **routine** gives a feeling of control. Negative thoughts, caffeine, rushing and focusing on the crowd all push arousal even higher."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Watch a footballer before a penalty. The nerves are real — adrenaline is pumping — but the best takers use a fixed **routine**: place the ball, step back, breathe, picture the shot, then strike."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 4,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/mind-stress/penalty-kick.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A penalty kick at a World Cup match: a player in a dark kit has just struck the ball towards goal, the goalkeeper in red dives to his right, and a packed stadium crowd watches from behind the net.",
+        "caption": "A World Cup penalty, with thousands watching: the moment when a calm routine matters most.",
+        "credit": {
+          "title": "File:FWC 2018 - Group D - ARG v ISL - Messi penalty kick.jpg",
+          "author": "Voltmetro",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_ARG_v_ISL_-_Messi_penalty_kick.jpg"
+        }
+      }
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 4,
+      "prompt": "Look at the picture: the ball has just been struck. Put the penalty taker's routine before that moment in order, first to last.",
+      "items": [
+        "Place the ball on the spot",
+        "Step back",
+        "Breathe",
+        "Picture the shot",
+        "Strike the ball"
+      ],
+      "explain": "The best takers do the same steps every time: **place, step back, breathe, picture, strike**. Breathing calms the body, and picturing the shot is visualisation, both just before the strike."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "That routine is not superstition. It channels the arousal into focus and keeps the mind from spiralling, turning pressure into performance."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Before every shot at the state championship, the shooter Pooja does the same three steps: settle her feet, breathe out slowly, picture the bullseye. What does this routine mostly do for her?",
+      "options": [
+        "It brings her good luck",
+        "It switches off all her adrenaline",
+        "It makes her arm muscles stronger",
+        "It turns her nerves into focus and keeps her mind from spiralling"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "A routine is not superstition. It works because of what it does to her mind, not because of luck.",
+        "The nerves are still real. A routine doesn't remove adrenaline; it puts that energy to good use.",
+        "Three calm steps don't build muscle. A routine works on the mind.",
+        null
+      ],
+      "explain": "A familiar routine gives a feeling of control. It **channels arousal into focus** and stops the mind spiralling, so the pressure helps her perform instead of getting in the way."
+    }
+  ]
+}

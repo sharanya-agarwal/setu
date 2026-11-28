@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Good exam readers change speed on purpose. **Skimming** means reading fast to catch the overall gist: your eyes glide over titles, opening sentences and any words in bold, so that within a minute you know what the piece is about, who wrote it and roughly how it is organised. You are not trying to understand every word — you are building a map."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "You skim an article called *Saving the Olive Ridley turtles of Odisha* for one minute. What should you be able to say by the end of that minute?",
+      "options": [
+        "The exact number of eggs laid on the beach in 2019",
+        "It is about protecting the turtles, it is written by a wildlife officer, and it moves from the problem to the solutions",
+        "The meaning of every difficult word in it",
+        "Nothing yet: skimming only works after a slow, full read"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "One exact figure is a detail, not the gist. You would find it later by scanning, once a question asks for it.",
+        null,
+        "Skimming deliberately skips the hard words. Its job is the big picture, not every word.",
+        "Skimming comes first, before any slow reading. It gives you the map you then use to find details."
+      ],
+      "explain": "A minute of skimming should give you the **map**: what the piece is about, who wrote it and roughly how it is organised. Exact figures and hard words come later, only if a question needs them."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Scanning** is a different kind of speed. Once a question sends you looking for one specific thing — a name, a date, a figure, a single phrase — you sweep the page for that target and ignore everything else, the way you hunt for one friend's face in a crowd. The reliable order is: skim first to build the map, then scan to find the exact spot you need."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Stone or barcode?",
+      "body": "**Skim** like a flat stone skimming across a pond: it touches the surface and sees the whole lake. **Scan** like the barcode scanner at a shop counter: it ignores everything until it finds its one code, then it beeps."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/unseen-comprehension/train-status-board.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A busy waiting hall at New Delhi railway station. A large black electronic board hangs from the ceiling, listing about a dozen trains in rows, each with a five-digit train number, the train's name, a time and a platform. Passengers wait below it.",
+        "caption": "A train status board at New Delhi station. Nobody reads it from top to bottom: you look for your own train number and stop there.",
+        "credit": {
+          "title": "File:Train status board at New Delhi Railway Station, India.jpg",
+          "author": "Ravi Dwivedi",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Train_status_board_at_New_Delhi_Railway_Station%2C_India.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the board lists about a dozen trains. Your ticket is for train **12566**. What is the quickest way to find its platform?",
+      "options": [
+        "Read every row slowly from the top, including all the train names",
+        "Skim the whole board again to get a general feel for it",
+        "Sweep down the number column for 12566, then read across that one row",
+        "Ask someone else to read the whole board aloud"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Reading every row works, but it wastes time on a dozen trains you don't need. You are hunting one target.",
+        "Skimming gives the gist, and the gist of a train board is obvious already. You need one exact detail.",
+        null,
+        "That is even slower than reading it yourself. You only need one row."
+      ],
+      "explain": "One exact target means **scanning**: sweep for 12566, ignore everything else, then read only that row. It is the same move you make when a question asks for one date in a long passage."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Skim or scan?",
+      "instructions": "Each task needs one kind of reading speed. Tap each task into Skim (the big picture) or Scan (one exact target).",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "skim",
+            "label": "Skim"
+          },
+          {
+            "id": "scan",
+            "label": "Scan"
+          }
+        ],
+        "items": [
+          {
+            "text": "Get a feel for what a news report is about",
+            "group": "skim"
+          },
+          {
+            "text": "Decide whether a long article is worth reading",
+            "group": "skim"
+          },
+          {
+            "text": "Work out how a leaflet is organised",
+            "group": "skim"
+          },
+          {
+            "text": "Find out who wrote a letter and why",
+            "group": "skim"
+          },
+          {
+            "text": "Find the year the Howrah Bridge opened",
+            "group": "scan"
+          },
+          {
+            "text": "Find Mr Rao's phone number in a list",
+            "group": "scan"
+          },
+          {
+            "text": "Find the ticket price on a mela poster",
+            "group": "scan"
+          },
+          {
+            "text": "Find the word 'monsoon' in paragraph 3",
+            "group": "scan"
+          }
+        ]
+      },
+      "explain": "**Skim** when you want the overall map: what a text is about, who wrote it, how it is organised. **Scan** when you are hunting one specific thing: a year, a number, a price, a single word."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Some answers are stated **explicitly** — the text says them in so many words, and you can point to the sentence. Others are only **implicit**: the writer hints, and you must work them out. An **inference** is a sensible conclusion you draw from evidence in the text combined with your own reasoning."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "A text says: *Priya won the 100-metre race at the district meet in 13.2 seconds.* Answering 'Priya won the race' is an inference.",
+      "answer": false,
+      "why": "The text says it in so many words, so it is stated explicitly. You can point straight to the sentence. An inference is something the text only hints at.",
+      "explain": "Explicit = said in so many words. Implicit = hinted, and you work it out. 'Priya was probably proud' would be an inference; 'Priya won' is simply stated."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Suppose a character 'zipped up her coat and glanced at the darkening sky'. The text never says it is about to rain, yet you can infer it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/unseen-comprehension/monsoon-clouds-mumbai.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "An evening sky over the sea at Mumbai. Large dark grey clouds are gathering low over the water, with patches of pale blue sky and yellow evening light behind them.",
+        "caption": "Monsoon clouds arriving over the sea at Mumbai. Nothing in the photo says 'rain', yet you can infer it.",
+        "credit": {
+          "title": "File:Monsoon clouds arriving in Mumbai, 2012.jpg",
+          "author": "Karthikndr",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monsoon_clouds_arriving_in_Mumbai%2C_2012.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo: dark clouds gather over the sea. A story set here adds: *The fishermen dragged their boats high up the beach and tied them down.* Which is the best inference?",
+      "options": [
+        "The fishermen were tired after a long day",
+        "The fishermen were about to go on holiday",
+        "It was early in the morning",
+        "A storm was coming, shown by the dark clouds and the boats being pulled up and tied down"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "Maybe, but nothing in the text points to tiredness. An inference needs a clue you can name.",
+        "There is no clue about a holiday anywhere. That is a guess, and a guess earns nothing.",
+        "The text gives no time of day. Ask yourself: how would I know?",
+        null
+      ],
+      "explain": "Dark clouds plus boats dragged high and tied down point to **a storm on its way**. The text never says 'storm', but two details support it, so it is an inference, not a guess."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The trick to scoring inference marks is to keep one foot on the text: always be ready to answer 'how do you know?' with a specific word or detail. An inference with no evidence is just a guess, and a guess earns nothing."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "mistake",
+      "title": "Finish the 'because'",
+      "body": "After every inference, add *because the text says…* and finish it with a real word or detail. If you can't finish the sentence, you have written a guess. Go back and find your evidence before you move on."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "Fu2gUTrd4Ow",
+        "title": "How to make inferences | Reading | Khan Academy",
+        "channel": "Khan Academy",
+        "duration": 235,
+        "verified": {
+          "at": "2026-10-20",
+          "method": "oembed",
+          "id": "Fu2gUTrd4Ow",
+          "title": "How to make inferences | Reading | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how David puts together clues from a text about wombats with what he already knows, to work out something the text never says."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The video shows how to work out something a text never says. An inference is built from which two ingredients?",
+      "options": [
+        "Clues in the text, plus your own reasoning and what you already know",
+        "The title, plus the last sentence of the text",
+        "Your feelings about the topic, plus a lucky guess",
+        "The author's name, plus the date it was written"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The title and ending can help you skim, but an inference can come from any detail in the text, joined to your own thinking.",
+        "A guess with no evidence earns nothing. An inference must keep one foot on the text.",
+        "Those are facts about the text, not clues inside it. Look for details the writer chose to include."
+      ],
+      "explain": "An inference is a sensible conclusion drawn from **evidence in the text combined with your own reasoning**. The clue comes from the page; the thinking comes from you."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Stated or inferred?",
+      "instructions": "Read: *Ravi walked in with fresh mud all over his cricket bat. He grinned and held up a small trophy. 'Next year, the final,' he said.* Tap each statement into Stated or Inferred.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "stated",
+            "label": "Stated"
+          },
+          {
+            "id": "inferred",
+            "label": "Inferred"
+          }
+        ],
+        "items": [
+          {
+            "text": "Ravi's bat was muddy",
+            "group": "stated"
+          },
+          {
+            "text": "Ravi held up a small trophy",
+            "group": "stated"
+          },
+          {
+            "text": "Ravi said, 'Next year, the final'",
+            "group": "stated"
+          },
+          {
+            "text": "Ravi was pleased with how he had done",
+            "group": "inferred"
+          },
+          {
+            "text": "Ravi had been playing on a wet ground",
+            "group": "inferred"
+          },
+          {
+            "text": "Ravi's team did not reach the final this year",
+            "group": "inferred"
+          }
+        ]
+      },
+      "explain": "The first three are in the text word for word. The others are **inferences**, each pinned to a clue: the grin shows he was pleased, the fresh mud points to a wet ground, and 'Next year, the final' hints that this year they stopped short of it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Comprehension marks are lost more often to careless answering than to careless reading. First, obey the **command word**: *identify* or *state* wants a quick fact; *explain* wants a reason; *'in your own words'* means you must not simply copy a phrase from the text."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A question says: *Explain why Meera left the wedding early.* The text says she had her board exam the next morning. Which answer obeys the command word?",
+      "options": [
+        "Meera.",
+        "She left the wedding early.",
+        "She left early because she had her board exam the next morning and needed to rest.",
+        "At the wedding."
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That names a person, which would suit 'identify'. *Explain* wants a reason.",
+        "This repeats the question back. *Explain* wants the reason why.",
+        null,
+        "That gives a place. *Explain* wants a reason: why did she leave?"
+      ],
+      "explain": "*Explain* wants a **reason**, so the answer needs a *because*: the board exam the next morning. Names and places answer *identify* or *state*, not *explain*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Second, let the marks set the length — a rough rule is one clear point per mark, so a 3-mark question needs three distinct points, not one point stretched thin."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "A question about why the village pond dried up is worth 6 marks. Using one clear point per mark, aim for ___ separate points.",
+      "accepted": [
+        "6",
+        "six"
+      ],
+      "explain": "One clear point per mark: 6 marks means **6** distinct points. One point written at great length still only earns one mark."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Before you write, underline exactly what the question is asking about. A brilliant answer to a question nobody asked still scores zero."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Number your points",
+      "body": "Before a 3-mark answer, jot 1, 2, 3 in the margin. Fill one point beside each number as you plan. An empty number tells you a mark is still waiting, before you have written a word of the answer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Read this: *The kitchen light was still on at 3 a.m. Two mugs sat in the sink, and the back door was unlocked.* A question asks: what can you infer about what happened here?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "Work it step by step. The light on at 3 a.m. suggests someone was awake very late."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Clue 1 is done: someone was awake very late. What's the next step? Look at the next clue: *two* mugs in the sink.",
+      "options": [
+        "It shows the person was very thirsty",
+        "It suggests there was a visitor, not one person alone",
+        "It proves the person is lazy about washing up"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Possible, but the writer chose the number *two* on purpose. Two mugs most naturally means two people.",
+        null,
+        "That is a judgement with no evidence behind it. Ask: what does the number of mugs tell you?"
+      ],
+      "reveal": "*Two* mugs suggest a visitor, not a person alone.",
+      "explain": "Notice what the writer chose to include: *two* mugs. The simplest reading of that detail is two people, so the inference is a visitor."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 3,
+      "prompt": "Two clues done: a late night and a visitor. What's the next step? The last clue is the unlocked back door.",
+      "options": [
+        "Say it proves there was a burglary",
+        "Ignore it, because doors are often left unlocked",
+        "Say it hints that someone left in a hurry or meant to come back soon"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Nothing is missing or broken, so 'burglary' goes further than the evidence. Keep your inference as strong as the clues, no stronger.",
+        "Every detail in a short extract is there for a reason. Ask what this one hints at.",
+        null
+      ],
+      "reveal": "The unlocked door hints that someone left in a hurry or expected to return soon.",
+      "explain": "An inference should be as strong as its evidence and no stronger. An unlocked door hints at a hurried exit or a quick return; it does not prove a crime."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "A strong answer states the inference and pins it to evidence: *Someone had a late-night visitor and then left unexpectedly, shown by the two mugs and the door left unlocked.* Notice how every claim is tied to a detail — that is what turns a guess into an inference."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Read: *The school bus stood empty at the gate. Schoolbags lay in a heap on the grass, and loud cheering came from the playground.* Which is the strongest answer to 'What can you infer?'",
+      "options": [
+        "The students were having fun.",
+        "Something exciting was happening on the playground, shown by the loud cheering and the bags dumped in a heap.",
+        "The bus had broken down.",
+        "The school bus stood empty at the gate."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A fair idea, but it isn't pinned to any detail. Add the evidence: how do you know?",
+        null,
+        "Nothing hints at a breakdown. That is a guess with no evidence behind it.",
+        "This copies a sentence from the text. It is stated, not inferred."
+      ],
+      "explain": "The strongest answer **states the inference and pins it to evidence**: cheering plus bags dumped in a hurry point to something exciting on the playground."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "These are not just exam skills. You skim a news headline and first line to decide whether an article is worth your time; you scan a train timetable for the one departure you need; you infer the tone of a text message from a friend and read what is *not* said."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Your friend replies to your message: *Fine. Have fun at the party without me.* What can you infer?",
+      "options": [
+        "Your friend is happy for you",
+        "Your friend is too busy to talk",
+        "Your friend probably feels hurt or left out",
+        "Your friend is coming to the party"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Read what is *not* said. The short 'Fine.' and 'without me' don't sound happy.",
+        "Nothing mentions being busy. Look at the words the friend chose.",
+        null,
+        "'Without me' says the opposite."
+      ],
+      "explain": "The clipped *Fine.* and the pointed *without me* suggest your friend **feels left out**. The message never says 'I'm upset', but the evidence is in the word choice."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "The stakes can be high. Reading a phone contract or a tenancy agreement well — spotting the clause that is only implied, questioning the claim with no evidence behind it — protects your money and your rights. A reader who can tell what a text actually says from what it merely wants you to assume is much harder to mislead."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "An advert says: *Experts agree our tutoring app doubles your marks!* It names no experts and gives no results. A careful reader should accept this as a fact.",
+      "answer": false,
+      "why": "The claim has no evidence behind it: no named experts, no results. A careful reader questions it instead of assuming it is true.",
+      "explain": "Tell what a text **actually says** from what it **wants you to assume**. 'Experts agree' with nothing to back it up is a claim, not a fact."
+    }
+  ]
+}

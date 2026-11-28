@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "An **average** is a single number that stands in for a whole set of data — a sensible 'typical' value. There are three different averages, and each tells its own version of the story."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The **mean** is what most people call *the average*: add up every value, then divide by how many values there are. The **median** is the middle value once the data is placed in order from smallest to largest. The **mode** is simply the value that appears most often — the most fashionable number in the set."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Priya scores 15, 30, 18 and 25 runs in four cricket matches. What is her mean score? ___ runs",
+      "accepted": [
+        "22"
+      ],
+      "explain": "Add every value: 15 + 30 + 18 + 25 = 88. There are 4 matches, so the mean is 88 ÷ 4 = **22** runs."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "For the data 3, 4, 4, 6, 9 the mean is (3 + 4 + 4 + 6 + 9) ÷ 5 = 5.2, the median is the middle value 4, and the mode is 4 because it appears twice. Three averages, three answers — and part of this lesson is learning which one to trust."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Mode, median, mean",
+      "body": "**Mo**de = **mo**st often. **Med**ian = **mid**dle, like the median strip down the middle of a road. **Mean** is the *mean* one: it makes you do the most work, adding everything and then dividing."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which average is it?",
+      "instructions": "Tap each card into the average it describes. Work out the ones with numbers before you sort them.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "mean",
+            "label": "Mean"
+          },
+          {
+            "id": "median",
+            "label": "Median"
+          },
+          {
+            "id": "mode",
+            "label": "Mode"
+          }
+        ],
+        "items": [
+          {
+            "text": "Add every value, then divide by how many there are",
+            "group": "mean"
+          },
+          {
+            "text": "Line the values up in order and take the middle one",
+            "group": "median"
+          },
+          {
+            "text": "Count which value turns up most often",
+            "group": "mode"
+          },
+          {
+            "text": "For 2, 5, 11 it is 6",
+            "group": "mean"
+          },
+          {
+            "text": "For 2, 5, 11 it is 5",
+            "group": "median"
+          },
+          {
+            "text": "For 1, 1, 2, 8, 8, 8 it is 8",
+            "group": "mode"
+          },
+          {
+            "text": "For 4, 10, 10 it is 8",
+            "group": "mean"
+          },
+          {
+            "text": "For 1, 9, 3 it is 3",
+            "group": "median"
+          }
+        ]
+      },
+      "explain": "For 2, 5, 11: the total is 18 and 18 ÷ 3 = 6 is the **mean**, while the middle value 5 is the **median**. For 1, 1, 2, 8, 8, 8 the 8 appears three times, so it is the **mode**. For 4, 10, 10 the mean is 24 ÷ 3 = 8 (the median and mode are both 10). For 1, 9, 3, order first: 1, 3, 9, so 3 is the **median**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "The **median** is the middle value, but it only works once the numbers are lined up **in order**. Forgetting to sort first is the number-one median mistake.\n\nTake 7, 3, 9, 4, 6."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We want the median of 7, 3, 9, 4, 6. What's the next step?",
+      "options": [
+        "Take the middle of the list as it is written: 9",
+        "Add them up and divide by 5",
+        "Put the numbers in order from smallest to largest"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That's the number-one median mistake. The list isn't in order yet, so its middle means nothing.",
+        "Adding and dividing gives the mean, not the median. The median needs the values lined up first.",
+        null
+      ],
+      "reveal": "Ordered, this becomes 3, 4, 6, 7, 9, and the value sitting exactly in the middle is **6**. With an odd number of values there is always one clear middle.",
+      "explain": "Sort first, then find the middle. With 5 values, the 3rd value in order is the middle: **6**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "What if there is an even number of values, with no single middle? Then take the **mean of the two middle values**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now the median of 2, 6, 8, 10. It's already in order and has 4 values. What's the next step?",
+      "options": [
+        "Find the mean of the two middle values, 6 and 8",
+        "Take 6, the first of the two middle values",
+        "Find the mean of all four values"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "6 is only one of the two middle values. With an even count, the median sits halfway between them.",
+        "That's the mean of the whole data set. For the median, only the two middle values matter."
+      ],
+      "reveal": "For 2, 6, 8, 10 the two middle numbers are 6 and 8, so the median is (6 + 8) ÷ 2 = **7** — a value that need not even appear in the data set.",
+      "explain": "With an even number of values, there are two in the middle. Add them and halve: (6 + 8) ÷ 2 = **7**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Six bean plants grew to 14, 9, 21, 12, 18 and 10 cm. What is the median height? ___ cm",
+      "accepted": [
+        "13"
+      ],
+      "explain": "In order: 9, 10, 12, 14, 18, 21. That's 6 values, so there are two in the middle: 12 and 14. (12 + 14) ÷ 2 = **13 cm**, a height that no plant actually has."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Cross off the ends",
+      "body": "Once the list is in order, cross off the smallest and the largest together, again and again. One number left? That's the median. Two left? Add them and halve."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "k3aKKasOmIw",
+        "duration": 235,
+        "title": "Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-10-14",
+          "method": "oembed",
+          "id": "k3aKKasOmIw",
+          "title": "Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "one data set worked all the way through: the mean, then the median (watch what happens to the numbers first), then the mode."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, the numbers are lined up from smallest to largest before the median is found. Why?",
+      "options": [
+        "Ordering makes the mean easier to divide",
+        "The median is the middle value only once the data is in order",
+        "Ordering removes the outliers",
+        "The mode can only be found in an ordered list"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The mean comes out the same whatever order you add the values in.",
+        null,
+        "Ordering keeps every value, outliers included. It just puts them in a line.",
+        "The mode is the most common value, and you can count that in any order. It's the median that needs sorting."
+      ],
+      "explain": "The middle of a jumbled list means nothing. The **median** is the middle value only once the data is **in order**, so sorting always comes first."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "An average tells you where the middle of the data sits, but not how *spread out* it is. The **range** measures that spread: range = **largest value − smallest value**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "Delhi's highest temperatures one week in May were 39, 41, 44, 38, 42, 40 and 43 °C. What is the range? ___ °C",
+      "accepted": [
+        "6"
+      ],
+      "explain": "Largest − smallest = 44 − 38 = **6 °C**. Only the two end values matter for the range."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Two classes might both average 60% in a test, yet feel completely different. If one class scored between 55% and 65% (range 10) and the other between 20% and 100% (range 80), the second is far more mixed. The range captures that difference in a single number."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Two cricket teams both have a mean score of 160 over five matches. Team A scored 150, 160, 155, 165, 170. Team B scored 80, 240, 150, 200, 130. Which team is more consistent?",
+      "options": [
+        "Team B, because its highest score is bigger",
+        "They are equally consistent, because the means are the same",
+        "Team A, because its range is much smaller",
+        "Team B, because its range is bigger"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "One big score doesn't make a team consistent. Consistent means the scores stay close together.",
+        "The same mean can hide very different spreads. Work out each team's range.",
+        null,
+        "A bigger range means the scores are more spread out, so the team is less predictable, not more."
+      ],
+      "explain": "Team A's range is 170 − 150 = 20. Team B's range is 240 − 80 = 160. Same average, but Team A's scores stay close together, so **Team A** is far more consistent."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Because the range uses only the biggest and smallest values, one unusual number can stretch it dramatically — a point worth remembering when you meet outliers next."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Stretch the range",
+      "instructions": "The lowest mark in a class test is 20. Drag the top mark and watch the range change.",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "Top mark",
+          "min": 20,
+          "max": 100,
+          "step": 5,
+          "start": 60
+        },
+        "bars": [
+          {
+            "label": "Lowest mark",
+            "per": 0,
+            "plus": 20
+          },
+          {
+            "label": "Top mark",
+            "per": 1
+          },
+          {
+            "label": "Range",
+            "per": 1,
+            "plus": -20
+          }
+        ],
+        "readout": "Top mark {x}: range = {1} − {0} = **{2}**. Only one pupil's mark moved, but the range changed."
+      },
+      "challenge": {
+        "scenario": "After a science quiz marked out of 100, the teacher writes on the board: lowest mark 20, range 65. Then the bell rings before the top mark is written up.",
+        "target": {
+          "x": 85
+        },
+        "ask": {
+          "prompt": "Use the slider to make the range 65. What was the top mark?",
+          "answer": 85,
+          "unit": "marks",
+          "reads": "x"
+        },
+        "hints": [
+          "Drag the Top mark slider and watch the Range bar. Stop when the range shows 65.",
+          "Range = top mark − lowest mark, so the top mark is the lowest mark plus the range: 20 + 65."
+        ],
+        "explain": "Range = top − lowest, so 65 = top − 20, and the top mark is 20 + 65 = **85**.",
+        "hi": {
+          "scenario": "100 अंकों की विज्ञान क्विज़ के बाद शिक्षक बोर्ड पर लिखते हैं: सबसे कम अंक 20, परिसर (range) 65। सबसे ऊँचे अंक लिखने से पहले ही घंटी बज जाती है।",
+          "prompt": "स्लाइडर से परिसर 65 बनाइए। सबसे ऊँचे अंक कितने थे?",
+          "unit": "अंक",
+          "hints": [
+            "Top mark स्लाइडर को खिसकाइए और Range वाली पट्टी देखिए। जब परिसर 65 दिखे, तब रुकिए।",
+            "परिसर = सबसे ऊँचे अंक − सबसे कम अंक, इसलिए सबसे ऊँचे अंक = सबसे कम अंक + परिसर: 20 + 65।"
+          ],
+          "explain": "परिसर = सबसे ऊँचे − सबसे कम, तो 65 = सबसे ऊँचे − 20, और सबसे ऊँचे अंक 20 + 65 = **85** हैं।"
+        }
+      },
+      "question": {
+        "prompt": "Every other mark stays the same, but one pupil scores 95 instead of 60. What is the range now?",
+        "options": [
+          "95",
+          "40",
+          "75",
+          "115"
+        ],
+        "answer": 2,
+        "perOptionFeedback": [
+          "95 is the new top mark. The range is the top mark take away the lowest mark.",
+          "40 was the range when the top mark was 60. One pupil's new mark changes the largest value.",
+          null,
+          "115 adds the lowest mark on. The range subtracts it: largest − smallest."
+        ],
+        "explain": "The range is 95 − 20 = **75**. One pupil's mark nearly doubled the range, from 40 to 75. That is how much a single unusual value can stretch it."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The three averages do not always agree, so which should you report? The **mode** is the only choice for non-number data such as favourite colours, and it is handy for a shop deciding which shoe size to stock most."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/averages-spread/shoe-shop.jpg",
+        "width": 500,
+        "height": 318,
+        "alt": "Shelves in a shoe shop in Amritsar, packed from floor to ceiling with rows of embroidered juttis and chappals in many colours and sizes.",
+        "caption": "A shoe shop in Amritsar. It can't stock every size equally, so it wants the size people ask for most.",
+        "credit": {
+          "title": "File:Shoe shop in Amritsar.jpg",
+          "author": "Silverrays",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shoe_shop_in_Amritsar.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture. Last week the shop sold juttis in sizes 4, 6, 6, 9, 6, 8, 9, 7. Which size should it stock the most of?",
+      "options": [
+        "Size 6.5, the median",
+        "Size 6.875, the mean",
+        "Size 9, the largest",
+        "Size 6, the mode"
+      ],
+      "answer": 3,
+      "perOptionFeedback": [
+        "No one wears size 6.5 here, and the median doesn't tell you which size sells most.",
+        "There's no size 6.875. The mean is right for many things, but not for choosing which size to stock.",
+        "Size 9 sold twice, but size 6 sold three times. Stock follows what sells most.",
+        null
+      ],
+      "explain": "Size 6 sold 3 times, more than any other size, so it is the **mode**, and the mode is what a shop needs. The mean (55 ÷ 8 = 6.875) isn't even a real shoe size."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "The **mean** uses every value, which makes it powerful — but also fragile. A single extreme value, called an **outlier**, drags the mean towards itself. The salaries 18, 19, 20, 22 and 95 (in thousands) have a mean of nearly 35, higher than four of the five people actually earn. Here the **median** of 20 is far more honest."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/averages-spread/mean-median-mode.png",
+        "width": 960,
+        "height": 720,
+        "alt": "A graph of two hump-shaped curves. The dotted curve rises early and then trails off in a long tail to the right. Its mode (red) sits at the peak near 0.4, its median (green) at 1.0, and its mean (blue) furthest along the tail at about 1.65.",
+        "caption": "A curve with a long tail to the right: the mode sits at the peak, and the mean is dragged furthest out along the tail.",
+        "credit": {
+          "title": "File:Comparison mean median mode.svg",
+          "author": "Cmglee",
+          "licence": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparison_mean_median_mode.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the dotted curve in the picture: a few very large values make a long tail to the right. Which average is pulled furthest out along that tail?",
+      "options": [
+        "The mode",
+        "The median",
+        "The mean"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The mode stays at the peak, where most of the values are. A few big values don't move it.",
+        "The median moves a little, but it only cares about the middle position, not how big the far values are.",
+        null
+      ],
+      "explain": "The **mean** uses every value, so the few huge values in the tail drag it towards themselves, just like the 95 among the salaries. The median only moves a little, and the mode stays put at the peak."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "A quick rule of thumb: when the data contains an outlier or is badly skewed, prefer the median; when values are evenly spread with no extremes, the mean is ideal."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "Which average? Ask three questions",
+      "body": "Is the data words, like colours or sizes to stock? Use the **mode**. Is there an outlier far from the rest? Use the **median**. Neither? The **mean** is ideal."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Six friends get monthly pocket money of ₹200, ₹250, ₹220, ₹240, ₹230 and ₹2,000. Which average best describes a typical friend?",
+      "options": [
+        "The mean, about ₹523",
+        "The median, ₹235",
+        "The range, ₹1,800",
+        "The largest amount, ₹2,000"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "₹523 is more than five of the six friends get. The ₹2,000 outlier has dragged the mean up.",
+        null,
+        "The range measures spread, not a typical value.",
+        "₹2,000 is the outlier, the least typical amount of all."
+      ],
+      "explain": "₹2,000 is an outlier, so prefer the median. In order: 200, 220, 230, 240, 250, 2000. The two middle values are 230 and 240, so the median is (230 + 240) ÷ 2 = **₹235**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 0,
+      "body": "Average house prices, average rainfall, average class sizes, a batter's batting average — averages are how the world summarises mountains of data into one memorable figure."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 1,
+      "body": "Knowing which average is being quoted matters enormously. 'Average' incomes are usually given as the **median**, precisely because a handful of billionaires would send the mean soaring above what a typical person earns. A report that quietly quotes the mean instead can make a situation look rosier — or worse — than it really is."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 4,
+      "statement": "In a village, 99 farmers each earn ₹1 lakh a year and one factory owner earns ₹100 crore. The mean income tells you what a typical villager earns.",
+      "answer": false,
+      "why": "The factory owner is a huge outlier. ₹100 crore is ₹10,000 lakh, so the total is ₹10,099 lakh and the mean is about ₹101 lakh, roughly ₹1 crore, a hundred times what almost everyone earns. The median, ₹1 lakh, is the typical income.",
+      "explain": "One outlier can send the mean soaring. That's why incomes are usually reported as the **median**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 4,
+      "part": 2,
+      "body": "Whenever you meet the word *average*, ask which one it is and whether an outlier might be lurking. That single question turns you from a consumer of statistics into a critic of them."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 4,
+      "prompt": "Final check: an advert says, \"The average flat in our new tower costs only ₹40 lakh!\" Two penthouses cost ₹5 crore each. What is the best question to ask?",
+      "options": [
+        "How many floors does the tower have?",
+        "Is that the mean or the median, and do the penthouses count?",
+        "What is the mode of the floor numbers?"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Interesting, but it doesn't tell you whether ₹40 lakh is a fair picture of the prices.",
+        null,
+        "Floor numbers aren't prices. Ask which average was used and whether an outlier changed it."
+      ],
+      "explain": "Always ask **which average** and whether **an outlier** is lurking. Two ₹5 crore penthouses would pull a mean a long way up, so knowing which average it is, and what was counted, changes what ₹40 lakh really tells you."
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "**Part III** of the Constitution (Articles 12-35) guarantees six **Fundamental Rights** — claims that a citizen can enforce *against the state itself* in a court of law.\n- **Right to Equality (Articles 14-18).** Equality before the law and equal protection of laws (14); no discrimination on grounds of religion, race, caste, sex or place of birth (15); equality of opportunity in public employment (16); abolition of untouchability (17); abolition of titles (18). Reservations for socially and educationally backward classes are permitted as *positive discrimination* to make equality real."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A state government advert for clerks says: \"Only men may apply.\" Which Fundamental Right does it break?",
+      "options": [
+        "Right to Freedom",
+        "Right to Equality",
+        "Right against Exploitation",
+        "Cultural and Educational Rights"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Freedom covers speech, movement, profession and so on. Shutting out women from a public job is about equal treatment.",
+        null,
+        "Exploitation covers forced labour, trafficking and child labour, not who may apply for a job.",
+        "Those protect minorities' language, culture and schools."
+      ],
+      "explain": "Equality of opportunity in public employment (Article 16) and no discrimination on grounds of sex (Article 15) are both part of the **Right to Equality**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "- **Right to Freedom (Articles 19-22).** Six freedoms under Article 19 — speech and expression; assembly peaceably and without arms; association; movement throughout India; residence; and practising any profession or trade. Article 21 protects **life and personal liberty**; Article 21A guarantees free and compulsory education for ages 6-14; Article 22 protects persons who are arrested."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Right against Exploitation (Articles 23-24).** Prohibits trafficking, *begar* and forced labour (23) and employment of children below 14 in factories, mines or hazardous work (24).\n- **Right to Freedom of Religion (Articles 25-28).** Freedom of conscience and free profession, practice and propagation of religion; no religious instruction in wholly state-funded institutions."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Which right protects it?",
+      "instructions": "Tap each protection into the Fundamental Right it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "eq",
+            "label": "Right to Equality"
+          },
+          {
+            "id": "fr",
+            "label": "Right to Freedom"
+          },
+          {
+            "id": "ex",
+            "label": "Right against Exploitation"
+          }
+        ],
+        "items": [
+          {
+            "text": "Untouchability is abolished",
+            "group": "eq"
+          },
+          {
+            "text": "No discrimination by caste or religion",
+            "group": "eq"
+          },
+          {
+            "text": "Moving to any state and living there",
+            "group": "fr"
+          },
+          {
+            "text": "Starting your own business",
+            "group": "fr"
+          },
+          {
+            "text": "A ban on forced labour (begar)",
+            "group": "ex"
+          },
+          {
+            "text": "No child under 14 working in a mine",
+            "group": "ex"
+          }
+        ]
+      },
+      "explain": "Equality removes unfair treatment (untouchability, discrimination). Freedom opens choices (movement, residence, profession). Exploitation stops people being used: **begar**, trafficking and child labour in factories, mines or hazardous work."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "- **Cultural and Educational Rights (Articles 29-30).** Protection of the language, script and culture of minorities; the right of minorities to establish and administer educational institutions.\n- **Right to Constitutional Remedies (Article 32).** The right to move the Supreme Court directly if any Fundamental Right is violated."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A Parsi trust in Mumbai wants to open and run its own school. Which right supports it?",
+      "options": [
+        "Right to Freedom of Religion",
+        "Cultural and Educational Rights",
+        "Right to Constitutional Remedies",
+        "Right to Equality"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Religion covers belief and worship. Setting up a school is a separate minority right.",
+        null,
+        "Remedies is how you go to court if a right is broken. First find the right itself.",
+        "Equality is about equal treatment. This right is specially for minorities."
+      ],
+      "explain": "Articles 29-30 give minorities the right to **establish and administer educational institutions** and protect their language, script and culture."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 4,
+      "body": "*Removed:* the **Right to Property** ceased to be a Fundamental Right with the **44th Amendment, 1978**; it is now an ordinary constitutional legal right under Article **300A**."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Equal, free, safe, faith, culture, court",
+      "body": "Six rights in article order: **Equal** (14-18), **Free** (19-22), **Safe** from exploitation (23-24), **Faith** (25-28), **Culture** and schools (29-30), **Court** (32). Property is *not* on the list any more."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Ambedkar called Article 32 the **'heart and soul' of the Constitution**, because a right without a remedy is only a promise. Under Article 32 (Supreme Court) and Article 226 (High Courts), courts issue five **writs**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l3/supreme-court.jpg",
+        "width": 960,
+        "height": 598,
+        "alt": "The Supreme Court of India in New Delhi: a cream and red sandstone building with a large dome, the Indian flag in front of it, and a black statue on a pillar in the garden.",
+        "caption": "The Supreme Court of India in New Delhi. Under Article 32, anyone whose Fundamental Right is violated may come here directly.",
+        "credit": {
+          "title": "File:Supreme Court of India 01.jpg",
+          "author": "Subhashish Panigrahi",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture of the Supreme Court. If a Fundamental Right is violated, which article lets you go **straight** to it?",
+      "options": [
+        "Article 21",
+        "Article 226",
+        "Article 32",
+        "Article 300A"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Article 21 is the right to life and liberty itself, not the way to reach the court.",
+        "Article 226 is the route to a High Court.",
+        null,
+        "Article 300A is where the right to property now sits, as an ordinary legal right."
+      ],
+      "explain": "**Article 32** is itself a Fundamental Right: the right to a remedy. That is why Ambedkar called it the heart and soul of the Constitution."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- **Habeas corpus** — 'produce the body'. Orders that a detained person be brought before the court; if the detention is illegal, the person is released.\n- **Mandamus** — 'we command'. Orders a public official or body to perform a legal duty it has refused to perform.\n- **Prohibition** — orders a lower court to stop proceedings in a case beyond its jurisdiction.\n- **Certiorari** — transfers a case from a lower court, or quashes its order.\n- **Quo warranto** — 'by what authority?'. Challenges a person's claim to hold a public office."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A municipal office in Indore refuses to issue a birth certificate, although the law says it must. Which writ fits?",
+      "options": [
+        "Habeas corpus",
+        "Mandamus",
+        "Quo warranto",
+        "Certiorari"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Habeas corpus is for a person being detained.",
+        null,
+        "Quo warranto challenges someone's right to hold a public office.",
+        "Certiorari moves a case from a lower court or quashes its order."
+      ],
+      "explain": "**Mandamus**, \"we command\", orders an official body to perform a legal duty it has refused to perform."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "One question per writ",
+      "body": "**Habeas corpus**: where is the person? **Mandamus**: do your duty! **Prohibition**: stop, that's not your case. **Certiorari**: send that case up. **Quo warranto**: who said you could hold that post?"
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Worked example.** A student's mother is picked up by the police at night. Three days later the family has received no information; no magistrate has seen her."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The mother has been held for three days, with no information and no magistrate. What's the first step?",
+      "options": [
+        "Choose the court",
+        "Identify which rights are broken",
+        "Ask for compensation"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Which court comes second. First you need to know which right has been broken.",
+        null,
+        "The urgent problem is getting her released. Start by finding the right that was broken."
+      ],
+      "reveal": "- Step 1 — identify the right: Article 21 (life and personal liberty) and Article 22 (an arrested person must be informed of the grounds of arrest, may consult a lawyer, and must be produced before a magistrate within 24 hours).",
+      "explain": "Start with the right. Here two are broken: Article 21 (liberty) and Article 22, because she was not produced before a magistrate within 24 hours."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The rights are Articles 21 and 22. Which court can the family go to?",
+      "options": [
+        "Only a local magistrate",
+        "The High Court (Article 226) or the Supreme Court (Article 32)",
+        "Parliament"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The magistrate is who she should have been taken to. The family needs a court that can issue writs.",
+        null,
+        "Parliament makes laws; it does not decide individual cases."
+      ],
+      "reveal": "- Step 2 — identify the forum: the High Court under Article 226, or the Supreme Court under Article 32.",
+      "explain": "Both the High Court and the Supreme Court can issue writs to enforce Fundamental Rights."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Now choose the writ.",
+      "options": [
+        "Mandamus",
+        "Quo warranto",
+        "Habeas corpus"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Mandamus is for an official failing to do a duty. This complaint is about a person being held.",
+        "Quo warranto is about who holds a public office.",
+        null
+      ],
+      "reveal": "- Step 3 — identify the writ: **habeas corpus**, because the complaint is unlawful detention of a person.",
+      "explain": "**Habeas corpus**, \"produce the body\": the court orders the police to bring her before it, and frees her if the detention is illegal."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**Public Interest Litigation (PIL)** widened this further from the late 1970s: any public-spirited citizen may approach the court on behalf of those too poor or powerless to do so themselves, and even a postcard has been treated as a petition."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "Only the person whose right was violated can ever approach the court about it.",
+      "answer": false,
+      "why": "Through Public Interest Litigation, any public-spirited citizen may go to court on behalf of people too poor or powerless to go themselves. Even a postcard has been treated as a petition.",
+      "explain": "PIL opened the court's doors to those who could never afford a lawyer."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For fifty years, education appeared in the Constitution only as a **Directive Principle** (Article 45) — a goal for the state, not a right a child could claim in court. Parents of out-of-school children had no legal remedy.\nThe change came in stages, and it is the best illustration of how the three categories interact."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 2,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l3/classroom-sikkim.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A sepia photo of a small wooden classroom: young children in uniform write in notebooks at wooden desks while a teacher sits among them.",
+        "caption": "A primary classroom in East Sikkim. Free schooling for every child aged 6 to 14 is now a Fundamental Right.",
+        "credit": {
+          "title": "File:Classroom in East Sikkim, India (3848315549).jpg",
+          "author": "dhillan chandramowli",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Classroom_in_East_Sikkim%2C_India_(3848315549).jpg"
+        }
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- The Supreme Court, interpreting Article 21 in *Unni Krishnan* (1993), read a right to education into the right to life.\n- The **86th Amendment (2002)** inserted **Article 21A**, making free and compulsory education for children aged 6-14 a **Fundamental Right**, revising Article 45 to cover early childhood care, and adding a **Fundamental Duty** on parents to provide education opportunities."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Look at the picture: children aged about 7 in class. Before 2002, if a 7-year-old was refused a place in any school, what could her parents do in court?",
+      "options": [
+        "Use Article 21A to enforce her Fundamental Right to education",
+        "Nothing directly: education was only a Directive Principle",
+        "Sue under the 2009 Act"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Article 21A was inserted only in 2002, by the 86th Amendment.",
+        null,
+        "The RTE Act came in 2009, years later."
+      ],
+      "explain": "For fifty years education sat in **Article 45**, a Directive Principle: a goal, not a right a child could claim in court."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- Parliament then enacted the **Right of Children to Free and Compulsory Education Act, 2009**, giving the right operational teeth: neighbourhood schools, no capitation fee, no detention, no screening, 25% of seats in private unaided schools reserved for children from disadvantaged groups.\nThe sequence — Directive Principle → judicial interpretation → constitutional amendment → statute → enforceable entitlement — is exactly how a non-justiciable goal becomes a justiciable right."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the journey of the right to education in order.",
+      "items": [
+        "Directive Principle in Article 45",
+        "Supreme Court reads it into Article 21 (Unni Krishnan)",
+        "86th Amendment inserts Article 21A",
+        "Right of Children to Free and Compulsory Education Act"
+      ],
+      "explain": "Goal (1950) → judges' interpretation (1993) → constitutional amendment (2002) → statute (2009). That is how a non-justiciable goal becomes a justiciable right."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A private unaided school in Pune has 120 places in its first class. How many must it keep for children from disadvantaged groups?",
+      "options": [
+        "12",
+        "25",
+        "30",
+        "60"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "12 is 10%. The Act reserves 25%.",
+        "25 is the percentage, not the number of places.",
+        null,
+        "60 would be half. The Act reserves a quarter."
+      ],
+      "explain": "25% of 120 = 120 ÷ 4 = **30** places."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "Examiners across CBSE, ICSE and IGCSE test this distinction repeatedly.\n- **Fundamental Rights (Part III, Arts 12-35).** *Justiciable* — enforceable in court. Mainly claims **against the state**. Violation ⇒ approach the Supreme Court (Art 32) or a High Court (Art 226)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- **Directive Principles of State Policy (Part IV, Arts 36-51).** *Non-justiciable* — you cannot sue the state for failing to implement one — but declared 'fundamental in the governance of the country'. Borrowed from **Ireland**. Examples: equal pay for equal work, living wage, uniform civil code, promotion of village panchayats, protection of environment, free legal aid.\n- **Fundamental Duties (Part IVA, Art 51A).** Added by the **42nd Amendment, 1976** on the Swaran Singh Committee's recommendation; ten originally, an eleventh added by the 86th Amendment, 2002. Non-enforceable in themselves, but courts use them when interpreting laws."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 3,
+      "title": "Right, Directive or Duty?",
+      "instructions": "Tap each item into the right part of the Constitution.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "fr",
+            "label": "Fundamental Right (you can go to court)"
+          },
+          {
+            "id": "dp",
+            "label": "Directive Principle (a goal for the state)"
+          },
+          {
+            "id": "fd",
+            "label": "Fundamental Duty (on citizens)"
+          }
+        ],
+        "items": [
+          {
+            "text": "Freedom of speech and expression",
+            "group": "fr"
+          },
+          {
+            "text": "Free and compulsory education at ages 6-14",
+            "group": "fr"
+          },
+          {
+            "text": "Equal pay for equal work",
+            "group": "dp"
+          },
+          {
+            "text": "Free legal aid",
+            "group": "dp"
+          },
+          {
+            "text": "Promoting village panchayats",
+            "group": "dp"
+          },
+          {
+            "text": "Parents giving their children chances to be educated",
+            "group": "fd"
+          }
+        ]
+      },
+      "explain": "Rights are **justiciable** and mainly claims against the state. Directive Principles are goals you cannot sue over. Duties fall on **citizens**, like the parents' duty added in 2002 alongside Article 21A."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Rights are not absolute.** Article 19 rights are subject to **reasonable restrictions** — Article 19(2) permits restrictions on speech in the interests of the sovereignty and integrity of India, security of the state, public order, decency, morality, contempt of court, defamation, and incitement to an offence. Two tests decide validity: the restriction must serve one of the listed grounds, and it must be *reasonable*, i.e. proportionate."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A person posts lies saying a shopkeeper in Jaipur sells poisoned sweets. The shopkeeper sues. Can free speech protect the person?",
+      "options": [
+        "Yes, Article 19 rights are absolute",
+        "No, defamation is a listed ground for reasonable restrictions",
+        "Only if the post was in a newspaper"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Article 19 rights are not absolute: Article 19(2) lists grounds for reasonable restrictions.",
+        null,
+        "The medium does not matter. What matters is whether the speech falls under a listed ground."
+      ],
+      "explain": "**Defamation** is one of the grounds in Article 19(2), and a restriction for it is reasonable here. Rights are strong, but not unlimited."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 3,
+      "body": "*Comparative note:* the United States adds rights through the **Bill of Rights** (first ten amendments, 1791); the United Kingdom, having no codified constitution, relies on the **Human Rights Act 1998**, which lets courts declare a law incompatible with rights but not strike it down — a weaker judicial power than India's."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: a UK court decides a law breaks the Human Rights Act. What can it do?",
+      "options": [
+        "Strike the law down, as Indian courts can",
+        "Declare the law incompatible with rights, but not strike it down",
+        "Order Parliament to be dissolved"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Striking down is the stronger Indian power. The UK has no codified constitution to measure laws against.",
+        null,
+        "No court can do that; it is far beyond its powers."
+      ],
+      "explain": "UK courts can only **declare a law incompatible**; Parliament decides what to do. Indian courts can strike a law down, which is a stronger judicial power."
+    }
+  ]
+}

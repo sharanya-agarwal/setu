@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "The Second World War was the deadliest conflict in history, killing an estimated **60-80 million people** — the great majority of them *civilians*. This reflected the logic of **total war**: whole societies were mobilised and civilian populations became targets through strategic bombing, siege, famine and forced labour."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these is the clearest sign of **total war**?",
+      "options": [
+        "Two professional armies fight a battle far from any town",
+        "A whole country's factories switch to making shells, and enemy bombers target its cities",
+        "A war is fought for only a few weeks"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is a limited war: soldiers fight, and everyone else is left alone.",
+        null,
+        "Length is not the point. Total war is about the whole society being mobilised and targeted."
+      ],
+      "explain": "In **total war** whole societies are mobilised, so their civilians become targets too: bombing, siege, famine and forced labour."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "Key dimensions of the cost:\n\n- **The USSR** bore the heaviest losses, roughly **27 million** dead; China also suffered enormous casualties.\n- **The Holocaust** — the systematic, industrialised genocide of about **six million Jews**, alongside Roma, disabled people, Soviet POWs and others, established *genocide* and *crimes against humanity* as central concepts of the postwar order."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Most of the people killed in the Second World War were soldiers.",
+      "answer": false,
+      "why": "The great majority of the estimated 60-80 million dead were civilians.",
+      "explain": "That is what made it a **total war**: cities, families and whole peoples were targeted, including the six million Jews murdered in the Holocaust."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Nuclear weapons** were used for the first time, on Hiroshima (6 August 1945) and Nagasaki (9 August 1945), opening the atomic age."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l3/hiroshima-aftermath.jpg",
+        "width": 500,
+        "height": 350,
+        "alt": "A black-and-white aerial photo of a flattened city: a wide plain of rubble crossed by empty roads and a river, with only a few concrete buildings left standing. Handwriting in the corner is signed by Paul W. Tibbets, pilot of the Enola Gay.",
+        "caption": "Hiroshima after the atomic bomb of 6 August 1945. The photo was later signed by the pilot of the plane that dropped the bomb.",
+        "credit": {
+          "title": "File:Hiroshima aftermath.jpg",
+          "author": "U.S. Navy Public Affairs Resources Website",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroshima_aftermath.jpg"
+        }
+      },
+      "say": "This is the city of Hiroshima after the first atomic bomb."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the photo of Hiroshima. Why is August 1945 said to open the 'atomic age'?",
+      "options": [
+        "It was the first time bombs were dropped from planes",
+        "For the first time, a single bomb could flatten a whole city",
+        "It was the last battle of the war in Europe"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Planes had bombed cities since the First World War. What was new was the weapon.",
+        null,
+        "Hiroshima is in Japan, and the war in Europe had ended in May 1945."
+      ],
+      "explain": "**Nuclear weapons** were used for the first time, on Hiroshima (6 August) and Nagasaki (9 August 1945). One bomb could now destroy a city."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "The scale and character of the killing — deliberate, bureaucratic, targeting civilians — is why 1945 is a moral as well as a geopolitical turning point."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "Q78COTwT7nE",
+        "duration": 792,
+        "title": "World War II: Crash Course World History #38",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "Q78COTwT7nE",
+          "title": "World War II: Crash Course World History #38",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how the war spread across Europe and Asia, and how many of its victims were civilians."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and the lesson both stress who suffered most. Which country bore the heaviest losses, roughly 27 million dead?",
+      "options": [
+        "Germany",
+        "Britain",
+        "The USSR",
+        "The USA"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Germany lost millions, but far fewer than the country it invaded in 1941.",
+        "Britain's losses were much smaller than those on the Eastern Front.",
+        null,
+        "The USA was never invaded; its losses were far smaller."
+      ],
+      "explain": "**The USSR** lost roughly **27 million** people, and China also suffered enormous casualties."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Two conferences of the 'Big Three' set the postwar map — and revealed the growing East-West split.\n\n- **Yalta (February 1945)** — Roosevelt, Churchill and Stalin agreed to divide Germany into occupation zones, promised 'free elections' in liberated Eastern Europe, secured Soviet entry into the war against Japan, and endorsed a new United Nations. Cooperation still held, but the elections pledge was vague."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g1112-the-twentieth-century-world-wars-and-decolonisat-l3/yalta-conference-1945.jpg",
+        "width": 960,
+        "height": 720,
+        "alt": "A colour photo of three older men seated outdoors on a carpet: one in a heavy grey coat holding a cigar, one in a dark cape, and one in a military uniform and cap. Officers in uniform stand behind them.",
+        "caption": "Churchill, Roosevelt and Stalin (seated, left to right) at Yalta, February 1945.",
+        "credit": {
+          "title": "File:Yalta Conference 1945 Churchill, Stalin, Roosevelt (cropped 4-3).jpg",
+          "author": "Unknown author",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_1945_Churchill,_Stalin,_Roosevelt_(cropped_4-3).jpg"
+        }
+      },
+      "say": "Churchill, Roosevelt and Stalin, the Big Three, at Yalta."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the Big Three at Yalta. Which of their agreements was vague, and caused trouble later?",
+      "options": [
+        "Dividing Germany into occupation zones",
+        "Soviet entry into the war against Japan",
+        "'Free elections' in liberated Eastern Europe",
+        "Backing a new United Nations"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The zones were agreed clearly, and they were set up.",
+        "That was secured: the USSR did declare war on Japan in August 1945.",
+        null,
+        "The UN went ahead in 1945 with all three powers in it."
+      ],
+      "explain": "The pledge of **free elections** was vague, and the Red Army was already in Eastern Europe. What 'free' meant became a bitter quarrel."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "Five months later the Allies meet again, at Potsdam. What has changed?",
+      "options": [
+        "The same three leaders meet, as friendly as ever",
+        "New leaders, Germany defeated, the atomic bomb tested, and open disputes",
+        "Stalin no longer attends"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Roosevelt had died and Churchill lost an election: two of the three were new.",
+        null,
+        "Stalin was the one leader who was at both meetings."
+      ],
+      "reveal": "- **Potsdam (July-August 1945)** — now Truman (Roosevelt had died), Attlee and Stalin. With Germany defeated and the atomic bomb tested, tensions were open: disputes over reparations, the Polish border (the Oder-Neisse line) and the fate of Eastern Europe, where the Red Army was already installed.",
+      "explain": "At **Potsdam** Truman and Attlee faced Stalin. With Germany beaten and the bomb tested, the disagreements came into the open."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Between Yalta and Potsdam the mood shifted from alliance to suspicion. Many historians locate the *origins of the Cold War* precisely in this gap — the same decisions that ended one war seeded the next confrontation."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 1,
+      "title": "Yalta or Potsdam?",
+      "instructions": "Tap each fact into the conference it belongs to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "yalta",
+            "label": "Yalta, February 1945"
+          },
+          {
+            "id": "potsdam",
+            "label": "Potsdam, July-August 1945"
+          }
+        ],
+        "items": [
+          {
+            "text": "Roosevelt is there",
+            "group": "yalta"
+          },
+          {
+            "text": "Germany to be divided into occupation zones",
+            "group": "yalta"
+          },
+          {
+            "text": "The USSR will join the war against Japan",
+            "group": "yalta"
+          },
+          {
+            "text": "A new United Nations is endorsed",
+            "group": "yalta"
+          },
+          {
+            "text": "Truman and Attlee are there",
+            "group": "potsdam"
+          },
+          {
+            "text": "The atomic bomb has just been tested",
+            "group": "potsdam"
+          },
+          {
+            "text": "Open disputes over the Oder-Neisse line",
+            "group": "potsdam"
+          }
+        ]
+      },
+      "explain": "Yalta still showed **cooperation**. By Potsdam the mood had turned to **suspicion**, and many historians find the origins of the Cold War in that gap."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Y before P, friends before foes",
+      "body": "**Y**alta comes first and the Allies still say *yes* to each other. **P**otsdam comes second and brings *problems*: reparations, the Polish border, Eastern Europe. The alphabet order is the date order too."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Determined not to repeat the failures of 1919, the victors built durable institutions.\n\n- **United Nations** — the Charter was signed in 1945 with **51 founding members**; unlike the League, it gave a **Security Council** with five permanent members (US, USSR, UK, France, China) holding a *veto*, tying great-power interests into the system."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The League of Nations failed partly because great powers ignored it or walked out. How was the UN Security Council designed to fix that?",
+      "options": [
+        "It gave five great powers permanent seats and a veto, tying them into the system",
+        "It banned great powers from joining",
+        "It let any one of the 51 members cancel a decision"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The opposite: the UN wanted the great powers inside, not out.",
+        "Only the five permanent members hold a veto."
+      ],
+      "explain": "The **veto** gave the US, USSR, UK, France and China a reason to stay: no decision could go against their vital interests."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **The Bretton Woods system (1944)** created the **IMF** and **World Bank**, fixed exchange rates and a dollar-gold anchor, aiming to prevent the currency chaos and trade collapse of the 1930s."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A newly independent country's currency is collapsing and it needs help to steady it. Which Bretton Woods body was set up for this kind of problem?",
+      "options": [
+        "The Security Council",
+        "The International Monetary Fund (IMF)",
+        "The Nuremberg tribunal"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Security Council deals with peace and war, not money.",
+        null,
+        "Nuremberg tried war criminals; it had nothing to do with currencies."
+      ],
+      "explain": "Bretton Woods created the **IMF** and **World Bank** to prevent the currency chaos and trade collapse of the 1930s."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "- **The Universal Declaration of Human Rights (1948)** set out common standards after the atrocities of the war.\n- **The Nuremberg Trials (1945-46)** established that individuals could be held responsible for *crimes against humanity*, a landmark in international law.\n\nTogether these created a rules-based framework of economic and political cooperation — the scaffolding of the modern international order."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "After Nuremberg, a person accused of crimes against humanity could escape punishment by saying they were only following their government's orders.",
+      "answer": false,
+      "why": "The Nuremberg Trials established that individuals could be held responsible for crimes against humanity.",
+      "explain": "That was the landmark: **individuals**, not just states, answer for crimes against humanity."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The war's deepest structural consequence was a shift in global power away from Europe.\n\n- Western Europe was **devastated and bankrupt**; even victorious Britain was deep in debt.\n- The **United States** emerged as the dominant economic and military power — the world's creditor and, after the **Marshall Plan (1948)** aid to rebuild Western Europe, its hegemon in the West."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "In 1948 a town in France rebuilds its bombed bridge with American aid. Which programme most likely paid for it?",
+      "options": [
+        "The Marshall Plan",
+        "The Dawes Plan",
+        "The Fourteen Points"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The Dawes Plan (1924) rescheduled German reparations after the First World War.",
+        "The Fourteen Points were Wilson's peace aims of 1918, not an aid programme."
+      ],
+      "explain": "The **Marshall Plan (1948)** sent American aid to rebuild Western Europe, and made the USA its leader in the West."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "- The **USSR**, though ravaged, controlled Eastern Europe and stood as the rival **superpower**, producing a **bipolar** world order.\n- The old imperial powers were weakened and discredited, hastening **decolonisation**: within two decades most of Asia and Africa would be independent."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Historians call the world after 1945 **bipolar**. What does that mean?",
+      "options": [
+        "Power was split between the North and South Poles",
+        "Two superpowers, the USA and the USSR, dominated",
+        "Europe had two great empires, Britain and France"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "It's a metaphor: two 'poles' of power, not geography.",
+        null,
+        "Britain and France were the old powers that 1945 weakened. The two poles were outside Western Europe."
+      ],
+      "explain": "A **bipolar** world has two centres of power: the **USA** and the **USSR**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "So two of this unit's later themes — the **Cold War** and **decolonisation** — flow directly from 1945. The war did not just end an era; it *created* the conditions for the second half of the century."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "shortcut",
+      "title": "1945 is a hinge",
+      "body": "Picture 1945 as a door hinge with two doors swinging out of it. One door is the **Cold War** (two superpowers). The other is **decolonisation** (weakened empires). When you meet either topic, trace it back to the hinge."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "India became independent in 1947. According to this lesson, how did the Second World War help make that happen?",
+      "options": [
+        "Britain was left deep in debt and weakened, so holding an empire got harder",
+        "The war made Britain richer, so it no longer needed colonies",
+        "The UN ordered Britain to leave India in 1945"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "The opposite: even victorious Britain was deep in debt.",
+        "The UN gave no such order. The pressure came from weakness at home and movements in the colonies."
+      ],
+      "explain": "The war **weakened and discredited** the old imperial powers, hastening **decolonisation**: within two decades most of Asia and Africa was independent."
+    }
+  ]
+}

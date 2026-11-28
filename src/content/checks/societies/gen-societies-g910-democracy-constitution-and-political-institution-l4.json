@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "A democracy needs institutions, because good intentions do not survive without procedure. The Constitution creates three organs.\n- **Legislature (Parliament)** — makes laws, controls the purse, and holds the executive to account. India has a **bicameral** Parliament: the **Lok Sabha** (House of the People, directly elected, maximum 550, currently **543** elected members, five-year term) and the **Rajya Sabha** (Council of States, maximum 250, currently **245** — 233 elected by state legislative assemblies by proportional representation with single transferable vote, plus **12 nominated** by the President for distinction in literature, science, art and social service)."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The Rajya Sabha is a **permanent** house: it is never dissolved, one-third of members retire every two years, and each member serves **6 years**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l4/sansad-bhavan.jpg",
+        "width": 500,
+        "height": 333,
+        "alt": "The round, pillared Parliament House in New Delhi behind a red sandstone wall and trimmed hedges, with the Indian flag flying on top.",
+        "caption": "Sansad Bhavan, the circular Parliament House in New Delhi, where the Lok Sabha and Rajya Sabha met for over 70 years.",
+        "credit": {
+          "title": "File:Sansad Bhavan-2.jpg",
+          "author": "David Castor",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan-2.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture of Parliament House. A new Rajya Sabha member joins in 2026. If she serves a full term, when does it end?",
+      "options": [
+        "2029",
+        "2031",
+        "2032",
+        "Never: the Rajya Sabha is permanent"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That would be a 3-year term. Rajya Sabha members serve 6 years.",
+        "2031 is a 5-year term, like the Lok Sabha. Rajya Sabha members serve 6.",
+        null,
+        "The *house* is permanent, but each *member* serves a fixed term."
+      ],
+      "explain": "Rajya Sabha members serve **6 years**: 2026 + 6 = **2032**. The house is never dissolved, because one-third of its members retire every two years."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 0,
+      "statement": "Every five years, the whole Rajya Sabha is dissolved and a new one is elected.",
+      "answer": false,
+      "why": "That describes the Lok Sabha. The Rajya Sabha is never dissolved; one-third of its members retire every two years.",
+      "explain": "Think of the Lok Sabha as a class that graduates together, and the Rajya Sabha as a school where a third of the students change every two years."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "- **Executive** — implements laws and runs the administration. The **President** is the *nominal* or constitutional head; the **Prime Minister and Council of Ministers** are the *real* executive. Ministers form the **political executive** (accountable to the people, change with elections); civil servants form the **permanent executive** (recruited by the UPSC, provide expertise and continuity).\n- **Judiciary** — interprets the Constitution and laws, protects Fundamental Rights and settles disputes. India has an **integrated and independent** judiciary: the Supreme Court at the apex, High Courts in the states, and subordinate courts below."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Who belongs where?",
+      "instructions": "Tap each person into the part of the system they belong to.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "pol",
+            "label": "Political executive"
+          },
+          {
+            "id": "perm",
+            "label": "Permanent executive"
+          },
+          {
+            "id": "jud",
+            "label": "Judiciary"
+          }
+        ],
+        "items": [
+          {
+            "text": "The Prime Minister",
+            "group": "pol"
+          },
+          {
+            "text": "The Minister of Education",
+            "group": "pol"
+          },
+          {
+            "text": "A civil servant recruited by the UPSC",
+            "group": "perm"
+          },
+          {
+            "text": "A senior official who stays in the ministry whichever party wins",
+            "group": "perm"
+          },
+          {
+            "text": "A High Court judge",
+            "group": "jud"
+          },
+          {
+            "text": "A Supreme Court judge",
+            "group": "jud"
+          }
+        ]
+      },
+      "explain": "Ministers are the **political executive**: elected, accountable and changing with elections. Civil servants are the **permanent executive**, giving expertise and continuity. Judges sit in the separate, **independent judiciary**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "*Comparative note:* India follows the **parliamentary** model (the executive is drawn from and answerable to the legislature, as in the UK). The USA follows the **presidential** model, in which a separately elected President cannot be removed by an adverse vote in Congress. IB and Cambridge candidates are routinely asked to compare the two on the grounds of accountability versus stability."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In which system can the head of government be removed by an adverse vote in the legislature?",
+      "options": [
+        "The presidential system of the USA",
+        "The parliamentary system of India and the UK",
+        "Both systems"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "A US President is separately elected and cannot be removed by an adverse vote in Congress.",
+        null,
+        "Only one of them makes the executive answerable to the legislature in this way."
+      ],
+      "explain": "In a **parliamentary** system the executive is drawn from and answerable to the legislature. That gives more accountability; the presidential system gives more stability."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "**Ordinary bill.**\n- Introduced in either House by a minister (government bill) or a private member.\n- **First reading** — introduction and publication.\n- **Second reading** — general discussion, often referral to a Departmentally Related Standing Committee, then clause-by-clause consideration and voting on amendments.\n- **Third reading** — the bill is passed as a whole by a simple majority of those present and voting."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "A bill on road safety is sent to a Standing Committee for detailed study. At which stage does this usually happen?",
+      "options": [
+        "First reading",
+        "Second reading",
+        "Third reading",
+        "After the President's assent"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The first reading is only introduction and publication.",
+        null,
+        "By the third reading the bill is voted on as a whole; the detailed work is already done.",
+        "After assent the bill is already law."
+      ],
+      "explain": "The **second reading** is where the real work happens: general discussion, committee study, then clause-by-clause voting on amendments."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "- The bill goes to the **other House**, which may pass it, reject it, or return it with amendments.\n- **Deadlock?** If one House rejects the bill, or the Houses disagree on amendments, or six months pass without action, the **President may summon a joint sitting** under Article 108. Because the Lok Sabha has more than twice as many members, its will normally prevails.\n- Finally, **assent of the President**, who may return an ordinary bill once for reconsideration but must assent if it is passed again."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the life of an ordinary bill in order.",
+      "items": [
+        "First reading: introduction",
+        "Second reading: discussion and committee study",
+        "Third reading: passed as a whole",
+        "The other House considers it",
+        "The President's assent"
+      ],
+      "explain": "One House reads it three times, the other House considers it, and only then does it go to the President. A deadlock on the way can lead to a joint sitting."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "At a joint sitting, the 543 Lok Sabha and 245 Rajya Sabha members sit together. If all of them are present and voting, how many votes does a bill need to pass?",
+      "options": [
+        "272",
+        "395",
+        "526",
+        "123"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "272 is a majority of the Lok Sabha alone. At a joint sitting both Houses count.",
+        null,
+        "526 is two-thirds. An ordinary bill needs a simple majority.",
+        "123 is a majority of the Rajya Sabha alone."
+      ],
+      "explain": "543 + 245 = 788 members, and more than half of 788 is **395**. The Lok Sabha alone has 543 of those seats, which is why its will normally prevails."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**Money bill (Article 110)** — the differences are exactly what examiners test:\n- May be introduced **only in the Lok Sabha**, and only on the President's recommendation.\n- The Speaker certifies whether a bill is a money bill, and the Speaker's decision is final."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "- The Rajya Sabha **cannot reject or amend** it; it may only make recommendations and **must return the bill within 14 days**. The Lok Sabha may accept or reject those recommendations, and either way the bill is deemed passed.\n- There is **no joint sitting** for money bills, because no deadlock is possible."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "The Lok Sabha passes a money bill and sends it to the Rajya Sabha on 1 March. What can the Rajya Sabha do?",
+      "options": [
+        "Reject it, ending the bill",
+        "Make recommendations and return it by 15 March",
+        "Ask for a joint sitting",
+        "Amend it and send it back with changes the Lok Sabha must accept"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Rajya Sabha cannot reject a money bill.",
+        null,
+        "There is no joint sitting for money bills, because no deadlock is possible.",
+        "It cannot amend it. It may only recommend, and the Lok Sabha may ignore the recommendations."
+      ],
+      "explain": "It may only **recommend**, and must return the bill **within 14 days**: 1 March + 14 = 15 March. Either way the bill is deemed passed."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "memory",
+      "title": "Money starts and ends with the people's house",
+      "body": "The **Lok** Sabha is the House of the **People**, and money is the people's: it starts there, the Speaker certifies it, and the Rajya Sabha gets only **14 days** to advise. No veto, no amendment, no joint sitting."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 4,
+      "body": "**Removing a government.** A **motion of no confidence** can be moved and voted on **only in the Lok Sabha**. If it passes, the entire Council of Ministers must resign — this is **collective responsibility** (Article 75(3): the Council of Ministers is collectively responsible to the House of the People)."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "If the Lok Sabha passes a no-confidence motion, only the Prime Minister has to resign; the other ministers stay.",
+      "answer": false,
+      "why": "Under collective responsibility (Article 75(3)), the entire Council of Ministers must resign.",
+      "explain": "The ministers sink or swim together: that is what *collective* responsibility means."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "The clearest Indian illustration of institutions checking one another is the reservation controversy of 1990-92.\n- **Executive.** The Second Backward Classes Commission, chaired by B. P. Mandal (1979), recommended reserving **27%** of central government jobs for Other Backward Classes. On **13 August 1990** the V. P. Singh government issued an **Office Memorandum** implementing it — a decision of the political executive, drafted and implemented by the permanent executive."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "- **Legislature.** The Prime Minister first announced the decision in **Parliament**, where it was debated fiercely; the government's survival depended on retaining the confidence of the Lok Sabha.\n- **Judiciary.** The Office Memorandum was challenged as violating the Right to Equality. In **Indra Sawhney v. Union of India (1992)** the Supreme Court **upheld** the 27% reservation but attached conditions: the 'creamy layer' among OBCs must be excluded, and total reservations should ordinarily not exceed **50%**."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 2,
+      "video": {
+        "provider": "youtube",
+        "id": "0bf3CwYCxXw",
+        "duration": 511,
+        "title": "Separation of Powers and Checks and Balances: Crash Course Government and Politics #3",
+        "channel": "CrashCourse",
+        "verified": {
+          "at": "2026-10-27",
+          "method": "oembed",
+          "id": "0bf3CwYCxXw",
+          "title": "Separation of Powers and Checks and Balances: Crash Course Government and Politics #3",
+          "channel": "CrashCourse"
+        }
+      },
+      "caption": "how the three branches of the US government each limit the other two. India's organs check each other in a similar way, inside a parliamentary system."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "The video shows three branches keeping each other in check. In the Mandal case, which organ tested the government's decision against the Constitution?",
+      "options": [
+        "The executive",
+        "The legislature",
+        "The judiciary",
+        "The Election Commission"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The executive made the decision, through the Office Memorandum.",
+        "Parliament debated it, and the government needed its confidence, but it did not test it against the Constitution.",
+        null,
+        "The Election Commission runs elections; it had no part in this case."
+      ],
+      "explain": "The **Supreme Court**, in Indra Sawhney (1992), upheld the 27% reservation but set conditions: exclude the creamy layer and keep total reservations ordinarily within 50%."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "**What this shows:** the executive decides, the legislature debates and can dismiss the government, and the judiciary tests the decision against the Constitution — but the Court did not substitute its own policy; it fixed the constitutional boundaries within which policy must operate. That is the meaning of **checks and balances** in a parliamentary democracy."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "A state already reserves 40% of its jobs and plans to add 20% more. Using the limit set in Indra Sawhney, what is the problem?",
+      "options": [
+        "None: states may reserve any amount",
+        "The total of 60% is over the ordinary 50% limit",
+        "Reservation is not allowed at all after 1992"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The Court set a boundary: total reservations should ordinarily not exceed 50%.",
+        null,
+        "The Court upheld reservation; it only set limits on it."
+      ],
+      "explain": "40% + 20% = **60%**, above the ordinary **50%** ceiling. The Court did not make policy; it marked the boundary within which policy must operate."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "**Traps that cost marks:**\n- The President is the *head of state*, the Prime Minister the *head of government*. The President acts on the **aid and advice** of the Council of Ministers (Article 74) — binding since the 42nd Amendment, though the 44th Amendment allows the President to return advice **once** for reconsideration.\n- Only the **Lok Sabha** can pass a no-confidence motion; the Rajya Sabha cannot remove a government.\n- The Rajya Sabha **cannot be dissolved**, but individual members retire in rotation.\n- The Speaker presides over the Lok Sabha; the **Vice-President** is the *ex officio* Chairman of the Rajya Sabha."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A news report says: \"The Rajya Sabha voted no confidence in the government, so the Prime Minister has resigned.\" What is wrong?",
+      "options": [
+        "Nothing: either House can remove a government",
+        "Only the Lok Sabha can pass a no-confidence motion",
+        "Only the President can remove a government"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the trap. The Rajya Sabha cannot remove a government.",
+        null,
+        "The President acts on the aid and advice of the Council of Ministers; removal comes through the Lok Sabha."
+      ],
+      "explain": "Only the **Lok Sabha**, directly elected by the people, can pass a no-confidence motion."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Judicial independence — the safeguards:**\n- Judges are appointed through the **collegium** of senior Supreme Court judges, not by the ruling party alone.\n- A judge can be removed only by **impeachment**: a motion passed in each House by a special majority on grounds of proved misbehaviour or incapacity — a deliberately difficult procedure.\n- Judges retire at fixed ages (**65** for the Supreme Court, **62** for High Courts); their salaries are charged on the Consolidated Fund and cannot be varied to their disadvantage."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-societies-g910-democracy-constitution-and-political-institution-l4/supreme-court.jpg",
+        "width": 960,
+        "height": 598,
+        "alt": "The Supreme Court of India in New Delhi: a cream and red sandstone building with a large dome, the Indian flag in front of it, and a black statue on a pillar in the garden.",
+        "caption": "The Supreme Court of India in New Delhi, the top of India's single, integrated judiciary.",
+        "credit": {
+          "title": "File:Supreme Court of India 01.jpg",
+          "author": "Subhashish Panigrahi",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture of the Supreme Court. A judge there turns 65 in 2031. A High Court judge turns 62 in the same year. Who must retire in 2031?",
+      "options": [
+        "Only the Supreme Court judge",
+        "Only the High Court judge",
+        "Both of them",
+        "Neither: judges serve for life"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The High Court judge has also reached the High Court's retirement age, 62.",
+        "The Supreme Court judge has also reached 65, the Supreme Court's retirement age.",
+        null,
+        "Indian judges retire at fixed ages, unlike US Supreme Court justices."
+      ],
+      "explain": "Supreme Court judges retire at **65** and High Court judges at **62**, so both retire. Fixed ages, protected salaries and a hard removal process all keep judges independent."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "Higher court, higher age",
+      "body": "The **higher** court has the **higher** retirement age: Supreme Court **65**, High Court **62**. Then the head roles: **Speaker** runs the Lok Sabha; the **Vice-President** chairs the Rajya Sabha."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 2,
+      "body": "**Judicial review** is the power to examine any law or executive action and declare it void if it violates the Constitution. Combined with **PIL**, it has made the Indian judiciary among the most powerful in the world — which is also the basis of the criticism of *judicial overreach*, where courts are said to take decisions properly belonging to elected governments."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Final check: critics say a court ordered a detailed new traffic policy that the elected government should have decided. What is this criticism called?",
+      "options": [
+        "Judicial review",
+        "Judicial overreach",
+        "Collective responsibility",
+        "Public Interest Litigation"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Judicial review is the power itself: checking laws against the Constitution. The criticism is about going beyond it.",
+        null,
+        "Collective responsibility is about ministers resigning together.",
+        "PIL is a way to reach the court, not a criticism of what the court decides."
+      ],
+      "explain": "**Judicial overreach** is the charge that courts take decisions that belong to elected governments. It is the flip side of a very powerful judiciary."
+    }
+  ]
+}

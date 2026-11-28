@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "These two are constantly confused, and getting them right instantly sharpens an essay.\n- **Tone** is the *speaker's* attitude toward the subject or audience — nostalgic, bitter, reverent, mocking, resigned. It belongs to the voice.\n- **Mood** (or *atmosphere*) is the *feeling created in the reader* — eerie, joyful, oppressive, serene. It belongs to the reader's experience."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Tone or mood?",
+      "instructions": "Is each sentence about the speaker's attitude (tone) or the feeling created in the reader (mood)?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "tone",
+            "label": "Tone: the speaker's attitude"
+          },
+          {
+            "id": "mood",
+            "label": "Mood: the reader's feeling"
+          }
+        ],
+        "items": [
+          {
+            "text": "The speaker sneers at the minister's grand speech.",
+            "group": "tone"
+          },
+          {
+            "text": "The speaker remembers her school days with fondness.",
+            "group": "tone"
+          },
+          {
+            "text": "The speaker sounds resigned to losing the family farm.",
+            "group": "tone"
+          },
+          {
+            "text": "The reader is left with a creeping unease.",
+            "group": "mood"
+          },
+          {
+            "text": "The poem leaves the reader feeling calm and peaceful.",
+            "group": "mood"
+          },
+          {
+            "text": "The heavy atmosphere makes the reader feel trapped.",
+            "group": "mood"
+          }
+        ]
+      },
+      "explain": "**Tone** belongs to the voice: sneering, fond, resigned. **Mood** belongs to the reader's experience: uneasy, calm, trapped."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "A poem can hold both in tension: a *mocking* tone might create an *uneasy* mood. Tone is not stated; it is *constructed*, and you analyse it by examining how the elements you have already studied combine:\n- **Diction** — the connotations and *register* of word choice (formal/colloquial, archaic/modern, harsh/gentle).\n- **Syntax** — sentence length and shape (fragmented and breathless vs. long and controlled).\n- **Imagery and figurative language** — the associations of the images chosen.\n- **Sound and rhythm** — harsh plosives vs. soft sibilance; regular vs. broken meter."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A speaker waiting for exam results says: *'Stop. Wait. Not yet. Please.'* Which element mainly builds the anxious tone here?",
+      "options": [
+        "Syntax: short, fragmented sentences",
+        "Archaic diction",
+        "A long, controlled sentence",
+        "Soft sibilance"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "These are everyday modern words, not old-fashioned ones.",
+        "The opposite: the sentences are tiny and broken.",
+        "There are few 's' sounds here; the effect comes from the broken sentences."
+      ],
+      "explain": "Fragmented, breathless **syntax** builds anxiety. Tone is never stated: it is constructed from choices like these."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "Watch for **irony** (verbal: saying the opposite of what is meant; situational: outcome opposite to expectation; dramatic: reader knows what the speaker does not), **paradox** (an apparent contradiction that reveals a truth: 'The child is father of the man'), and **oxymoron** (two contradictory words joined: 'darkness visible')."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "tqg6RO8c_W0",
+        "duration": 192,
+        "title": "Situational irony: The opposite of what you think - Christopher Warner",
+        "channel": "TED-Ed",
+        "verified": {
+          "at": "2026-11-24",
+          "method": "oembed",
+          "id": "tqg6RO8c_W0",
+          "title": "Situational irony: The opposite of what you think - Christopher Warner",
+          "channel": "TED-Ed"
+        }
+      },
+      "caption": "what situational irony really is, and why a situation is only ironic when the outcome is the opposite of what was expected."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "The video and this lesson define situational irony the same way. Which of these is situational irony?",
+      "options": [
+        "It rains on a day when rain was forecast",
+        "A fire station burns down",
+        "Someone says the opposite of what they mean",
+        "The reader knows a secret the speaker doesn't"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Rain that was expected is the opposite of irony.",
+        null,
+        "That's verbal irony: it's about words, not outcomes.",
+        "That's dramatic irony."
+      ],
+      "explain": "Situational irony is an **outcome opposite to expectation**. A fire station is the last place you expect to burn."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Riya's phone dies the night before her exam, just as she opens her notes. She mutters, *'Brilliant. Just perfect.'* What is this?",
+      "options": [
+        "Dramatic irony",
+        "A paradox",
+        "Verbal irony",
+        "An oxymoron"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Dramatic irony is when the reader knows what a character doesn't.",
+        "A paradox is an apparent contradiction that reveals a truth.",
+        null,
+        "An oxymoron joins two contradictory words in one phrase."
+      ],
+      "explain": "She says the opposite of what she means: **verbal irony**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Which of these phrases is an **oxymoron**?",
+      "options": [
+        "a quiet whisper",
+        "a loud whisper",
+        "a long road",
+        "a cold winter"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Whispers are quiet, so nothing contradicts.",
+        null,
+        "Nothing contradicts here.",
+        "Winters are often cold: no contradiction."
+      ],
+      "explain": "A whisper can't really be loud, so 'a loud whisper' joins two contradictory words: an **oxymoron**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 3,
+      "body": "These make tone *complex* rather than simple, and complexity is what top bands reward. Above all, hunt for the **tonal shift** — often at the volta — because a change in attitude is usually the poem's key dramatic event."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "A poem praises a grandfather's farm for twelve lines, then ends: *'Now the fields are sold, and the tractor rusts.'* What should your essay focus on?",
+      "options": [
+        "The tonal shift from pride to loss",
+        "The number of lines",
+        "Only the first line",
+        "The rhyme scheme alone"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Counting lines is not analysis. Look at what changes in the speaker's attitude.",
+        "The change comes at the end, so the whole poem matters.",
+        "Rhyme might help, but the key dramatic event is the change in attitude."
+      ],
+      "explain": "The **tonal shift**, often at the volta, is usually the poem's key dramatic event. Here pride turns to loss."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "memory",
+      "title": "Tone talks, mood is me",
+      "body": "**T**one = the **T**alker's attitude. **M**ood = what it does to **M**e, the reader. If your sentence starts 'the speaker…', it's tone; if it starts 'the reader feels…', it's mood."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Faced with an unseen poem in an exam, resist writing chronologically ('In line 1... in line 2...'). Build an *argument*."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "**1. Annotate and find the shift (5–7 min).** Mark form, striking images, sound patterns, and — crucially — any change in tone. Suppose an unseen poem opens celebrating a city's energy, then at a volta turns to note the loneliness beneath it."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "photo",
+        "src": "/lesson-media/gen-english-g1112-poetry-close-reading-and-unseen-analysis-l5/bandra-station-crowd.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "A packed railway platform seen from above: hundreds of commuters crowd under tin roofs and stream down a footbridge staircase, while a few walk apart in the foreground.",
+        "caption": "Rush hour on the platforms at Bandra station, Mumbai: the kind of scene a city poem might start from.",
+        "credit": {
+          "title": "File:Crowd of people on Bandra station platforms 4 and 5.jpg",
+          "author": "Rakesh from Bangalore",
+          "licence": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crowd_of_people_on_Bandra_station_platforms_4_and_5.jpg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the photo of the crowded platform. A poem about this scene describes the rushing crowd, then turns to one man standing alone as the train leaves. In the exam, which step is noticing that turn?",
+      "options": [
+        "Step 1: annotate and find the shift",
+        "Step 4: embed quotation",
+        "Step 5: use tentative language",
+        "The conclusion"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Quotation comes later, once you know what you're arguing.",
+        "Tentative language is about how you phrase claims, not about finding the turn.",
+        "The conclusion returns to the thesis. The turn is found right at the start."
+      ],
+      "explain": "Finding the change in tone is the crucial part of **Step 1**: annotate and find the shift. Everything else is built on it."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "We've annotated the city poem and found its shift from energy to loneliness. What's the next step?",
+      "options": [
+        "Start writing about line 1, then line 2",
+        "Write one arguable sentence about how and why the poem works",
+        "List every device you found"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "That is the chronological crawl the lesson warns against.",
+        null,
+        "A list of devices is feature-spotting. You need an argument first."
+      ],
+      "reveal": "**2. Write a thesis (2–3 min).** A thesis is one arguable sentence about *how* and *why* the poem works: *'Through an initial rush of kinetic imagery that gives way, at the volta, to isolated single figures, the poem suggests that urban energy and human loneliness are inseparable.'* This controls everything.",
+      "explain": "A **thesis** is one arguable sentence about how and why the poem works. It controls everything that follows."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "The thesis is written. What's the next step?",
+      "options": [
+        "Plan three paragraphs, each about a method, each proving part of the thesis",
+        "Plan one paragraph per stanza, in order",
+        "Skip planning and start the conclusion"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "Stanza by stanza slides back into a line-by-line crawl. Organise by method.",
+        "The plan is what keeps every paragraph tied to the thesis."
+      ],
+      "reveal": "**3. Plan three analytical paragraphs**, each a *method* not a line-count — e.g. (a) structure and the volta, (b) imagery and diction, (c) sound and rhythm — each proving one part of the thesis.",
+      "explain": "Plan by **method** (structure, imagery, sound), not by line-count, so each paragraph proves one part of the thesis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "**4. Embed quotation.** Weave short quotations into your own sentences: *The speaker's 'restless, ringing streets' — the alliterative 'r' quickening the phrase — enacts the city's momentum before the volta stills it.* Note the integrated grammar, the brief quotation, and the analytical verb 'enacts'."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Which sentence embeds quotation best?",
+      "options": [
+        "The poet says: \"the auto-rickshaws snarl through the lanes\". This is a good quote.",
+        "The 'snarl' of the auto-rickshaws turns the traffic into something animal and threatening, perhaps hinting at the city's danger.",
+        "Quote: 'snarl'. Device: personification.",
+        "The poem has lots of words about traffic in it."
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The quotation is dropped in whole and then praised, not analysed.",
+        null,
+        "Notes, not a sentence: there's no effect and no argument.",
+        "No quotation and no analysis."
+      ],
+      "explain": "A short quotation woven into your own grammar, with an **analytical** comment and a hedge ('perhaps'), is what the lesson's model sentence does."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 3,
+      "body": "**5. Use tentative language** ('perhaps', 'seems to', 'invites the reader to'). Conclude by returning to the thesis with a final insight, not a summary."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 1,
+      "prompt": "Put the ten-minute plan for an unseen poem in order.",
+      "items": [
+        "Annotate and find the shift",
+        "Write a one-sentence thesis",
+        "Plan three paragraphs by method",
+        "Write, embedding short quotations",
+        "Conclude by returning to the thesis"
+      ],
+      "explain": "Annotate, **thesis**, plan by method, write with embedded quotation and tentative language, then conclude with a final insight rather than a summary."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 1,
+      "style": "shortcut",
+      "title": "Quote small",
+      "body": "Never quote a whole line when two or three words will do. A tiny quotation slips inside your own sentence, and the space you save goes on analysing it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "Under timed conditions, structure each analytical paragraph with a reliable frame. **PEEL** = Point, Evidence, Explanation, Link; the fuller **PETAL** = Point, Evidence, Technique, Analysis, Link."
+    },
+    {
+      "kind": "order",
+      "sectionIndex": 2,
+      "prompt": "Put the parts of a **PETAL** paragraph in order.",
+      "items": [
+        "Point: an arguable claim",
+        "Evidence: a brief quotation",
+        "Technique: name the device",
+        "Analysis: its effect on meaning and tone",
+        "Link: back to the thesis"
+      ],
+      "explain": "**P**oint, **E**vidence, **T**echnique, **A**nalysis, **L**ink. PEEL is the same sequence with Technique folded into Explanation."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "Whichever your board favours, the sequence is: make an arguable claim → quote briefly → name the technique → analyse its *effect* on meaning and tone → link back to your thesis."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "Avoid the three graveyards of unseen answers:\n- **Feature-spotting** (listing devices without effect),\n- **Paraphrase-dump** (retelling the poem with no analysis),\n- **Chronological crawl** (working line-by-line with no argument)."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "Spot the graveyard",
+      "instructions": "Each sentence comes from a weak unseen answer. Which trap has it fallen into?",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "feat",
+            "label": "Feature-spotting"
+          },
+          {
+            "id": "para",
+            "label": "Paraphrase-dump"
+          },
+          {
+            "id": "crawl",
+            "label": "Chronological crawl"
+          }
+        ],
+        "items": [
+          {
+            "text": "There is a metaphor in line 3. There is alliteration in line 5.",
+            "group": "feat"
+          },
+          {
+            "text": "The poem uses simile, personification and enjambment.",
+            "group": "feat"
+          },
+          {
+            "text": "The speaker walks home from school and then sees her old house.",
+            "group": "para"
+          },
+          {
+            "text": "In the poem, a boy loses his kite and later finds it stuck in a tree.",
+            "group": "para"
+          },
+          {
+            "text": "In line 1 the poet describes the sky. In line 2 the poet describes the sea.",
+            "group": "crawl"
+          },
+          {
+            "text": "First I will discuss stanza one, then stanza two, then stanza three.",
+            "group": "crawl"
+          }
+        ]
+      },
+      "explain": "Naming devices with no effect is **feature-spotting**; retelling the story is a **paraphrase-dump**; marching through line by line with no argument is the **chronological crawl**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 3,
+      "body": "Time discipline for a typical 45–60 minute unseen: ~7 min annotate and find the shift, ~3 min thesis and plan, ~30–40 min write three tight paragraphs, ~5 min conclusion and check. Always leave the thesis visible at the top of your plan so every paragraph earns its place by proving it."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 2,
+      "title": "When do you start writing?",
+      "instructions": "In a 60-minute unseen, you spend about 7 minutes annotating and about 3 on the thesis and plan. At which minute should you start writing? Put the dot there.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 60,
+        "divisions": 12,
+        "target": 2,
+        "format": "integer"
+      },
+      "explain": "About 7 + 3 = **10 minutes** of thinking first. That leaves 30-40 minutes for three tight paragraphs and about 5 for the conclusion and a check."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Thesis on top",
+      "body": "Write your thesis in a box at the top of your plan. Before each paragraph, glance up and ask: **which part of the box does this prove?** If the answer is 'none', cut it."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The ability to read tone — the gap between what is said and what is meant — is one of the most transferable things school teaches. It lets you catch the *verbal irony* in a colleague's 'Great job, as always', decode the studied restraint of a diplomatic statement, feel the shift in a eulogy from grief to celebration, or notice when a supposedly neutral news report has a loaded adjective doing quiet persuasive work."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "You forget your friend's birthday. Next day she texts: *'Wow, thanks so much for remembering.'* What is she using?",
+      "options": [
+        "Situational irony",
+        "Verbal irony",
+        "Onomatopoeia",
+        "A paradox"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Situational irony is about outcomes. She is saying the opposite of what she means.",
+        null,
+        "Nothing here imitates a sound.",
+        "A paradox reveals a truth through a contradiction. She simply means the opposite."
+      ],
+      "explain": "She thanks you for remembering when you forgot: saying the opposite of what is meant is **verbal irony**, the gap between what is said and what is meant."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "A concession speech, a break-up text, a passive-aggressive email, a comedian's deadpan: all depend on tone doing what the words alone do not. The close-reader who can name *how* an attitude is built from diction, rhythm, and irony reads people, not just poems."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "According to the lesson, tone matters only in poems, not in speeches, emails or the news.",
+      "answer": false,
+      "why": "A concession speech, a break-up text, a passive-aggressive email and even a 'neutral' news report all depend on tone.",
+      "explain": "Reading tone, the gap between what is said and what is meant, is one of the most **transferable** skills school teaches."
+    }
+  ]
+}

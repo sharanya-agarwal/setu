@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "Every point in the plane is fixed by an ordered pair *(x, y)* of Cartesian coordinates. Two ideas power almost everything in this unit.\n\n**Distance formula.** For points *A(x₁, y₁)* and *B(x₂, y₂)*, drop a right angle so the horizontal leg is *(x₂ − x₁)* and the vertical leg is *(y₂ − y₁)*. Pythagoras gives\n\n`AB = √[(x₂ − x₁)² + (y₂ − y₁)²]`"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Find the distance between **P(−1, 3)** and **Q(5, 11)**.",
+      "options": [
+        "14",
+        "10",
+        "100"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "14 is 6 + 8: the two legs added. The distance is the slanted side, so square the legs, add, then take the square root.",
+        null,
+        "100 is the distance squared. Finish with the square root: √100."
+      ],
+      "explain": "Horizontal leg: 5 − (−1) = 6. Vertical leg: 11 − 3 = 8. So PQ = √(6² + 8²) = √(36 + 64) = √100 = **10**."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l1/distance-formula.png",
+        "width": 960,
+        "height": 769,
+        "alt": "A grid with two points, (x₁, y₁) at the bottom left and (x₂, y₂) at the top right, joined by a slanted blue line labelled d. A horizontal leg labelled x₂ − x₁ and a vertical leg labelled y₂ − y₁ complete a right-angled triangle.",
+        "caption": "The distance d is the slanted side of a right-angled triangle; its legs are the change in x and the change in y.",
+        "credit": {
+          "title": "File:Distance Formula.svg",
+          "author": "Jim.belk",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distance_Formula.svg"
+        }
+      }
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Label the distance triangle",
+      "instructions": "Take the points (2, 1) and (8, 9). Work out each side of the triangle in the picture, then put each number on its side.",
+      "widget": {
+        "type": "label-diagram",
+        "image": {
+          "kind": "diagram",
+          "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l1/distance-formula.png",
+          "width": 960,
+          "height": 769,
+          "alt": "The distance-formula triangle: a horizontal leg along the bottom, a vertical leg on the right, and the slanted side d joining (x₁, y₁) to (x₂, y₂).",
+          "caption": "The points (2, 1) and (8, 9) on the distance triangle.",
+          "credit": {
+            "title": "File:Distance Formula.svg",
+            "author": "Jim.belk",
+            "licence": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distance_Formula.svg"
+          }
+        },
+        "hotspots": [
+          {
+            "x": 45,
+            "y": 75,
+            "label": "6"
+          },
+          {
+            "x": 75,
+            "y": 50,
+            "label": "8"
+          },
+          {
+            "x": 45,
+            "y": 50,
+            "label": "10"
+          }
+        ],
+        "distractors": [
+          "14"
+        ]
+      },
+      "explain": "Horizontal leg: 8 − 2 = **6**. Vertical leg: 9 − 1 = **8**. The slanted side is √(6² + 8²) = √100 = **10**. 14 is 6 + 8, the legs added instead of squared."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 0,
+      "style": "mistake",
+      "title": "Pair the x's, pair the y's",
+      "body": "Subtract x from x and y from y, never x from y. The order inside each pair does not matter, because squaring wipes out the sign: (2 − 8)² and (8 − 2)² are both 36."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 0,
+      "video": {
+        "provider": "youtube",
+        "id": "nyZuite17Pc",
+        "duration": 579,
+        "title": "Distance formula | Analytic geometry | Geometry | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "nyZuite17Pc",
+          "title": "Distance formula | Analytic geometry | Geometry | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "how a right-angled triangle drawn between two points turns Pythagoras into the distance formula."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "In the video the distance comes from a right-angled triangle. If two points have a horizontal gap of 9 and a vertical gap of 12, how far apart are they?",
+      "options": [
+        "21",
+        "√21",
+        "15",
+        "225"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "21 is 9 + 12, the legs added. Square them first: 81 + 144.",
+        "That takes the square root of 9 + 12. Square each gap before adding.",
+        null,
+        "225 is the distance squared. Take its square root."
+      ],
+      "explain": "√(9² + 12²) = √(81 + 144) = √225 = **15**, the same Pythagoras step the distance formula is built on."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "**Section formula.** A point *P* dividing segment *AB* in the ratio *m : n* has coordinates\n\n- Internal division: `P = ((m·x₂ + n·x₁)/(m + n), (m·y₂ + n·y₁)/(m + n))`\n- External division: `P = ((m·x₂ − n·x₁)/(m − n), (m·y₂ − n·y₁)/(m − n))`\n\nThe **midpoint** is the internal case with *m : n = 1 : 1*, giving `((x₁+x₂)/2, (y₁+y₂)/2)`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "The midpoint of (4, −6) and (10, 2) has x-coordinate ___",
+      "accepted": [
+        "7"
+      ],
+      "explain": "The midpoint averages the x-values: (4 + 10)/2 = **7**. (Its y-coordinate is (−6 + 2)/2 = −2.)"
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "P divides the segment from **A(1, 2)** to **B(7, 5)** internally in the ratio **2 : 1**. Where is P?",
+      "options": [
+        "(4, 3.5)",
+        "(5, 4)",
+        "(3, 3)",
+        "(13, 8)"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "(4, 3.5) is the midpoint, which is the ratio 1 : 1. With 2 : 1, P is further along, closer to B.",
+        null,
+        "That swaps m and n, giving the point that divides AB in 1 : 2. In the formula, m multiplies B's coordinates.",
+        "(13, 8) is the external point. For internal division add: (m·x₂ + n·x₁)/(m + n)."
+      ],
+      "explain": "m = 2, n = 1: x = (2·7 + 1·1)/3 = 15/3 = 5 and y = (2·5 + 1·2)/3 = 12/3 = 4. So P = **(5, 4)**, two-thirds of the way from A to B."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Place the dividing point",
+      "instructions": "A is at 0 and B is at 12 on a number line. Put the dot at the point P that divides AB internally in the ratio 3 : 1.",
+      "widget": {
+        "type": "number-line",
+        "min": 0,
+        "max": 12,
+        "divisions": 12,
+        "target": 9,
+        "format": "integer"
+      },
+      "explain": "x = (3·12 + 1·0)/(3 + 1) = 36/4 = **9**. Check: AP = 9 and PB = 3, and 9 : 3 = 3 : 1. A dot at 3 would be the ratio 1 : 3, the wrong way round."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "*Find the point that divides the segment from A(2, −2) to B(8, 4) internally in the ratio 1 : 2.*\n\nHere *m = 1*, *n = 2*, so *m + n = 3*."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "A(2, −2), B(8, 4), m = 1, n = 2. What's the next step for the x-coordinate?",
+      "options": [
+        "x = (1·8 + 2·2)/3",
+        "x = (1·2 + 2·8)/3",
+        "x = (8 − 2)/3"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "That puts m with A's x-value. In the section formula, m multiplies the far end, B.",
+        "Subtracting finds a gap, not a position. The section formula adds m·x₂ and n·x₁."
+      ],
+      "reveal": "- `x = (1·8 + 2·2)/3 = (8 + 4)/3 = 4`",
+      "explain": "m = 1 multiplies B's x = 8 and n = 2 multiplies A's x = 2: (8 + 4)/3 = **4**."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "x = 4. What's the next step for the y-coordinate? (A's y is −2, B's y is 4.)",
+      "options": [
+        "y = (1·(−2) + 2·4)/3",
+        "y = (4 + (−2))/2",
+        "y = (1·4 + 2·(−2))/3"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "Again m and n are swapped: m = 1 goes with B's y-value, 4.",
+        "Dividing by 2 finds the midpoint, which is the ratio 1 : 1, not 1 : 2.",
+        null
+      ],
+      "reveal": "- `y = (1·4 + 2·(−2))/3 = (4 − 4)/3 = 0`",
+      "explain": "Same pattern as x: (1·4 + 2·(−2))/3 = (4 − 4)/3 = **0**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "The point is **(4, 0)**. Notice it sits nearer to *A* than to *B*, which is exactly what the ratio 1 : 2 predicts — the shorter piece *AP* is on the *A*-side."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 1,
+      "statement": "A point that divides AB internally in the ratio 3 : 1 is closer to B than to A.",
+      "answer": true,
+      "why": "AP : PB = 3 : 1, so AP is the longer piece and PB the shorter one. The point sits nearer to B.",
+      "explain": "The bigger number in m : n goes with the piece next to A, so the point leans towards the other end, B."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 2,
+      "body": "The **centroid** of a triangle with vertices *(x₁,y₁), (x₂,y₂), (x₃,y₃)* averages all three: `G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)`. It is the balance point where the three medians meet, each in the ratio 2 : 1."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 1,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-straight-lines-and-conic-sections-l1/triangle-centroid.png",
+        "width": 960,
+        "height": 777,
+        "alt": "A triangle with each side marked at its midpoint. Three red lines, the medians, run from each corner to the midpoint of the opposite side and cross at one point inside.",
+        "caption": "The three medians of a triangle always meet at one point: the centroid.",
+        "credit": {
+          "title": "File:Triangle.Centroid.svg",
+          "author": "Limaner",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triangle.Centroid.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "Look at the picture: the medians meet at the centroid. A triangle has corners **(0, 0)**, **(6, 0)** and **(3, 9)**. Where is its centroid?",
+      "options": [
+        "(3, 4.5)",
+        "(9, 9)",
+        "(3, 3)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That divides the sums by 2. A triangle has three corners, so divide by 3.",
+        "(9, 9) is the sum of the coordinates. Divide each sum by 3 to average them.",
+        null
+      ],
+      "explain": "Average all three: x = (0 + 6 + 3)/3 = 3 and y = (0 + 0 + 9)/3 = 3, so G = **(3, 3)**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "A GPS receiver and a city delivery-routing app both reduce the world to a coordinate grid. The straight-line 'as the crow flies' distance between two map pins is exactly the distance formula applied to their (easting, northing) coordinates. When a logistics planner wants a warehouse placed so it is *twice as far* from depot B as from depot A along a supply line, the section formula pins the location precisely. Surveyors, robotics path-planners and computer-game engines all call this same arithmetic thousands of times a second."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "On a city map grid of Pune (in km), depot A is at (0, 0) and depot B at (9, 6). A warehouse goes on the line AB so that it is **twice as far from B as from A**. Where is it?",
+      "options": [
+        "(6, 4)",
+        "(4.5, 3)",
+        "(3, 2)"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "(6, 4) is twice as far from A as from B, the other way round. Here AP : PB = 1 : 2.",
+        "(4.5, 3) is the midpoint, equally far from both depots.",
+        null
+      ],
+      "explain": "Twice as far from B means AP : PB = 1 : 2. With m = 1, n = 2: x = (1·9 + 2·0)/3 = 3 and y = (1·6 + 2·0)/3 = 2, so **(3, 2)**."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "Two pins on a delivery app's grid (in km) are at (1, 1) and (13, 6). How far apart are they as the crow flies?",
+      "options": [
+        "13 km",
+        "17 km",
+        "169 km"
+      ],
+      "answer": 0,
+      "perOptionFeedback": [
+        null,
+        "17 is 12 + 5, the gaps added. Square them, add, then take the square root.",
+        "169 is the distance squared. Take the square root."
+      ],
+      "explain": "Gaps: 13 − 1 = 12 and 6 − 1 = 5. Distance = √(144 + 25) = √169 = **13 km**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "The area of a triangle with vertices *(x₁,y₁), (x₂,y₂), (x₃,y₃)* is\n\n`Area = ½ |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|`\n\nThe absolute-value bars matter: without them you may get a negative number (a *signed* area)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 3,
+      "prompt": "A triangle has corners (0, 0), (4, 0) and (0, 6). Its area is ___ square units.",
+      "accepted": [
+        "12"
+      ],
+      "explain": "½ |0(0 − 6) + 4(6 − 0) + 0(0 − 0)| = ½ |24| = **12**. Check: it is a right-angled triangle with legs 4 and 6, and ½ × 4 × 6 = 12."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "**Three points are collinear exactly when this area is 0** — a favourite one-line test in exams. For external division, keep the minus signs in *(m − n)*; forgetting them is the single most common error."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 3,
+      "style": "memory",
+      "title": "No area, no triangle",
+      "body": "Three points that lie on one straight line cannot enclose any space. So if the area formula gives 0, the \"triangle\" has been squashed flat: the points are collinear."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "The points (1, 1), (3, 5) and (4, 7) lie on one straight line.",
+      "answer": true,
+      "why": "½ |1(5 − 7) + 3(7 − 1) + 4(1 − 5)| = ½ |−2 + 18 − 16| = 0. Zero area means the points are collinear.",
+      "explain": "Use the area test: a result of 0 means the three points lie on one line."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "P divides the segment from A(1, 0) to B(5, 0) **externally** in the ratio 3 : 1. What is P's x-coordinate?",
+      "options": [
+        "4",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "4 is the internal point, (3·5 + 1·1)/4. External division uses minus signs.",
+        "That adds on top but subtracts underneath. Keep the minus in both places: (3·5 − 1·1)/(3 − 1).",
+        null
+      ],
+      "explain": "x = (3·5 − 1·1)/(3 − 1) = 14/2 = **7**. P lies beyond B, outside the segment, which is what external division means."
+    }
+  ]
+}

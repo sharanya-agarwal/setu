@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "format": 2,
+  "steps": [
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 0,
+      "body": "For ax² + bx + c = 0 with a ≠ 0 and real coefficients, the roots are\n- `x = (-b ± √(b² - 4ac)) / (2a)`."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 1,
+      "body": "The expression under the root, `D = b² - 4ac`, is the **discriminant**, and it decides the *nature* of the roots:\n- **D > 0:** two distinct real roots,\n- **D = 0:** one repeated (equal) real root,\n- **D < 0:** two **complex conjugate** roots (no real roots, but two complex ones)."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 0,
+      "prompt": "Find the discriminant of 3x² + 2x + 1 = 0. D = ___",
+      "accepted": [
+        "-8"
+      ],
+      "explain": "D = b² - 4ac = 2² - 4 × 3 × 1 = 4 - 12 = **-8**. D < 0, so the roots are a complex conjugate pair."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "Sort by the discriminant",
+      "instructions": "Work out D = b² - 4ac for each equation, then sort it by the nature of its roots.",
+      "widget": {
+        "type": "sort-groups",
+        "groups": [
+          {
+            "id": "two",
+            "label": "Two distinct real roots (D > 0)"
+          },
+          {
+            "id": "equal",
+            "label": "One repeated real root (D = 0)"
+          },
+          {
+            "id": "complex",
+            "label": "Complex conjugate roots (D < 0)"
+          }
+        ],
+        "items": [
+          {
+            "text": "x² - 7x + 10 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x² - 2 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x² + 3x - 1 = 0",
+            "group": "two"
+          },
+          {
+            "text": "x² + 6x + 9 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "4x² - 4x + 1 = 0",
+            "group": "equal"
+          },
+          {
+            "text": "x² + 2x + 5 = 0",
+            "group": "complex"
+          },
+          {
+            "text": "2x² + 3x + 4 = 0",
+            "group": "complex"
+          },
+          {
+            "text": "x² + 9 = 0",
+            "group": "complex"
+          }
+        ]
+      },
+      "explain": "D values: 49 - 40 = 9, 0 + 8 = 8, 9 + 4 = 13 (all positive); 36 - 36 = 0 and 16 - 16 = 0; 4 - 20 = -16, 9 - 32 = -23 and 0 - 36 = -36 (all negative). If c is negative while a is positive, -4ac is positive, so D > 0 straight away."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 0,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l5/quadratic-complex-roots.png",
+        "width": 960,
+        "height": 1440,
+        "alt": "A black U-shaped parabola labelled y = ax² + bx + c sits entirely above the x-axis. Below it, a dashed green circle is centred on the axis of symmetry, and two green points, one above and one below the x-axis, are labelled with the complex roots (-b ± i√(-(b² - 4ac)))/2a.",
+        "caption": "A parabola that never touches the x-axis has D < 0. Its two roots, shown in green, are complex conjugates: mirror images above and below the axis.",
+        "credit": {
+          "title": "File:Quadratic function graph complex roots.svg",
+          "author": "Cmglee",
+          "licence": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quadratic_function_graph_complex_roots.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 0,
+      "prompt": "Look at the picture: the black parabola y = ax² + bx + c never meets the x-axis. What does that tell you?",
+      "options": [
+        "D = 0: one repeated real root",
+        "D < 0: no real roots, but two complex conjugate roots",
+        "D > 0: two distinct real roots",
+        "The equation has no roots of any kind"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "D = 0 means the parabola just touches the x-axis once.",
+        null,
+        "D > 0 means the parabola crosses the x-axis twice.",
+        "No REAL roots, yes, but with i there are always two complex roots."
+      ],
+      "explain": "The real roots are where the graph meets the x-axis. It never does, so **D < 0**, and the two roots are a complex conjugate pair."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 0,
+      "part": 2,
+      "body": "When D < 0 we write √D = √-|D| = i√|D|, and the earlier lesson on square roots of negatives is exactly what lets us finish."
+    },
+    {
+      "kind": "widget",
+      "sectionIndex": 0,
+      "title": "b² against 4ac",
+      "instructions": "This is x² + 4x + c = 0, so b² = 16 stays fixed while 4ac = 4c grows. Drag c and watch when 4ac overtakes b².",
+      "widget": {
+        "type": "slider-compare",
+        "slider": {
+          "label": "c",
+          "min": 0,
+          "max": 10,
+          "start": 2
+        },
+        "bars": [
+          {
+            "label": "b²",
+            "per": 0,
+            "plus": 16
+          },
+          {
+            "label": "4ac",
+            "per": 4
+          }
+        ],
+        "readout": "c = {x}: b² = {0} and 4ac = {1}. D = b² - 4ac is negative once 4ac is bigger than b²."
+      },
+      "challenge": {
+        "scenario": "An engineer's model of a curved arch leads to x² + 4x + c = 0. The arch must just touch the road at a single point, so the equation needs one repeated real root: D = 0.",
+        "target": {
+          "x": 4
+        },
+        "ask": {
+          "prompt": "Use the slider to make D = 0 for x² + 4x + c = 0. What is c?",
+          "answer": 4,
+          "reads": "x"
+        },
+        "hints": [
+          "Drag c and compare the two bars. Stop when the growing bar is exactly as long as the fixed b² bar.",
+          "D = 0 means the two bars match. b² is 16, and the growing bar is four times c, so which c makes it 16?"
+        ],
+        "explain": "D = b² − 4ac = 16 − 4c. Setting 16 − 4c = 0 gives c = **4**. Then x² + 4x + 4 = (x + 2)², with the repeated root x = −2.",
+        "hi": {
+          "scenario": "एक इंजीनियर के मुड़े हुए मेहराब (arch) के मॉडल से x² + 4x + c = 0 बनता है। मेहराब को सड़क को सिर्फ़ एक बिंदु पर छूना है, इसलिए समीकरण का एक दोहराया हुआ वास्तविक मूल चाहिए: D = 0।",
+          "prompt": "स्लाइडर से x² + 4x + c = 0 के लिए D = 0 बनाइए। c कितना है?",
+          "hints": [
+            "c को खिसकाइए और दोनों पट्टियों की तुलना कीजिए। जब बढ़ती पट्टी स्थिर b² पट्टी जितनी लंबी हो जाए, तब रुकिए।",
+            "D = 0 का मतलब दोनों पट्टियाँ बराबर हैं। b² = 16 है, और बढ़ती पट्टी c की चार गुनी है, तो कौन-सा c उसे 16 बनाता है?"
+          ],
+          "explain": "D = b² − 4ac = 16 − 4c। 16 − 4c = 0 रखने पर c = **4** मिलता है। तब x² + 4x + 4 = (x + 2)², जिसका दोहराया मूल x = −2 है।"
+        }
+      },
+      "question": {
+        "prompt": "For x² + 4x + c = 0, what is the smallest whole number c that gives complex roots?",
+        "options": [
+          "5",
+          "4",
+          "16",
+          "3"
+        ],
+        "answer": 0,
+        "perOptionFeedback": [
+          null,
+          "At c = 4, 4ac = 16 = b², so D = 0: one repeated real root, not complex roots.",
+          "16 is b² itself. 4ac = 4c passes 16 long before c reaches 16.",
+          "At c = 3, D = 16 - 12 = 4 > 0: two real roots."
+        ],
+        "explain": "D = 16 - 4c < 0 needs 4c > 16, so c > 4. The smallest whole number is **c = 5**, giving D = 16 - 20 = -4."
+      }
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 0,
+      "body": "Solve x² + x + 1 = 0. Here a = 1, b = 1, c = 1.\n- Discriminant: D = 1² - 4(1)(1) = 1 - 4 = -3 (< 0, so complex roots)."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "For x² + x + 1 = 0, D = -3. What's the next step?",
+      "options": [
+        "Write √D = √-3 = i√3",
+        "Stop: the equation has no roots",
+        "Write √-3 = -√3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "No real roots, but D < 0 just means the roots are complex. Keep going.",
+        null,
+        "-√3 is a real number; its square is +3, not -3."
+      ],
+      "reveal": "- √D = √-3 = i√3.",
+      "explain": "√-3 = **i√3**, using √-k = i√k from the last lesson."
+    },
+    {
+      "kind": "step",
+      "sectionIndex": 1,
+      "prompt": "a = 1, b = 1 and √D = i√3. What's the next step?",
+      "options": [
+        "x = ±i√3",
+        "Put it into the formula: x = (-1 ± i√3)/2",
+        "x = (1 ± i√3)/2"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "The formula starts with -b, and b = 1, so the top starts with -1.",
+        "That is only √D. Use the whole formula: (-b ± √D)/(2a).",
+        null
+      ],
+      "reveal": "- Roots: x = (-1 ± i√3)/2, i.e. **x = (-1 + √3 i)/2 and x = (-1 - √3 i)/2**.",
+      "explain": "x = (-b ± √D)/(2a) = **(-1 ± i√3)/2**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 1,
+      "part": 1,
+      "body": "Notice the two roots are **conjugates** of each other — this always happens for a real-coefficient quadratic with D < 0.\n\nCheck with sum and product: sum = -b/a = -1 and product = c/a = 1, which the pair indeed satisfies."
+    },
+    {
+      "kind": "video",
+      "sectionIndex": 1,
+      "video": {
+        "provider": "youtube",
+        "id": "dnjK4DPqh0k",
+        "end": 240,
+        "duration": 615,
+        "title": "Example: Complex roots for a quadratic | Algebra II | Khan Academy",
+        "channel": "Khan Academy",
+        "verified": {
+          "at": "2026-11-02",
+          "method": "oembed",
+          "id": "dnjK4DPqh0k",
+          "title": "Example: Complex roots for a quadratic | Algebra II | Khan Academy",
+          "channel": "Khan Academy"
+        }
+      },
+      "caption": "Sal rewrites 2x² + 5 = 6x in standard form, 2x² - 6x + 5 = 0, then uses the quadratic formula. Watch the negative number under the root become 2i."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 1,
+      "prompt": "In the video, the equation is **2x² - 6x + 5 = 0**. What is its discriminant?",
+      "options": [
+        "76",
+        "4",
+        "-4",
+        "-40"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "That added 4ac instead of subtracting it: 36 + 40 = 76.",
+        "b² - 4ac = 36 - 40, which is negative.",
+        null,
+        "-40 is only the -4ac part. Add b² = 36."
+      ],
+      "explain": "D = (-6)² - 4 × 2 × 5 = 36 - 40 = **-4**. So √D = √-4 = 2i, and the roots are complex."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "So the roots of 2x² - 6x + 5 = 0 are (6 ± 2i)/4 = 3/2 ± bi. Find b. b = ___",
+      "accepted": [
+        "1/2",
+        "0.5"
+      ],
+      "explain": "(6 ± 2i)/4 = 6/4 ± 2i/4 = 3/2 ± (1/2)i. So **b = 1/2**."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 1,
+      "prompt": "Solve x² - 2x + 5 = 0. The roots are 1 ± ___i",
+      "accepted": [
+        "2"
+      ],
+      "explain": "D = 4 - 20 = -16, so √D = 4i. x = (2 ± 4i)/2 = **1 ± 2i**. Check: sum 2 = -b/a and product 1 + 4 = 5 = c/a."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 0,
+      "body": "For ax² + bx + c = 0 with roots α and β:\n- **sum** α + β = -b/a,\n- **product** αβ = c/a."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 2,
+      "prompt": "For **3x² - 12x + 20 = 0**, what are α + β and αβ?",
+      "options": [
+        "-4 and 20/3",
+        "4 and 20/3",
+        "12 and 20",
+        "4 and -20/3"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "The sum is -b/a = -(-12)/3 = +4. The minus signs cancel.",
+        null,
+        "Divide by a = 3: the sum is -b/a and the product is c/a.",
+        "The product is c/a = 20/3, with no sign change."
+      ],
+      "explain": "Sum α + β = -b/a = 12/3 = **4**. Product αβ = c/a = **20/3**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 1,
+      "body": "These let you build a quadratic from its roots: a monic quadratic with roots α, β is\n- `x² - (α + β)x + αβ = 0`."
+    },
+    {
+      "kind": "gap",
+      "sectionIndex": 2,
+      "prompt": "The monic quadratic with roots 4 + i and 4 - i is x² - 8x + ___ = 0",
+      "accepted": [
+        "17"
+      ],
+      "explain": "Sum = 8, so the middle term is -8x. Product = (4 + i)(4 - i) = 16 + 1 = **17**."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 2,
+      "part": 2,
+      "body": "And the golden rule for **real** coefficients: complex roots come in **conjugate pairs**. So if 2 + 3i is a root, then 2 - 3i must be the other. You never get a lone complex root when a, b, c are real."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 2,
+      "statement": "x² + bx + c = 0, with real b and c, could have roots 1 + i and 2 - i.",
+      "answer": false,
+      "why": "With real coefficients, complex roots come in conjugate pairs. If 1 + i is a root, the other must be 1 - i.",
+      "explain": "A real quadratic with root p + qi always has p - qi as its other root."
+    },
+    {
+      "kind": "trick",
+      "sectionIndex": 2,
+      "style": "shortcut",
+      "title": "Conjugate roots in one line",
+      "body": "Roots p ± qi give **x² - 2px + (p² + q²) = 0**: the sum is 2p and the product is p² + q², the same as z · z̄ from the modulus lesson. Roots 1 ± 3i give x² - 2x + 10 = 0."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 0,
+      "body": "In an electrical RLC circuit or a mass on a spring, the behaviour is governed by a quadratic (the *characteristic equation*). The discriminant is physics in disguise:\n- D > 0 ⟹ the system just decays smoothly (overdamped),\n- D = 0 ⟹ the fastest smooth return (critically damped),\n- D < 0 ⟹ **complex roots**, and the imaginary part becomes the *frequency of oscillation* — the system rings, wobbles, or vibrates."
+    },
+    {
+      "kind": "image",
+      "sectionIndex": 3,
+      "image": {
+        "kind": "diagram",
+        "src": "/lesson-media/gen-math-g1112-complex-numbers-and-quadratic-equations-l5/damped-oscillation.png",
+        "width": 960,
+        "height": 824,
+        "alt": "A graph of x(t) against time t. A red wave starts high at x₀, swings above and below the t-axis again and again, and each swing is smaller. Two blue curves above and below it shrink towards the axis, and the time T between two peaks is marked.",
+        "caption": "A system that rings: the red curve keeps swinging past zero while the swings die away. This is the D < 0 case.",
+        "credit": {
+          "title": "File:Damped oscillation graph2.svg",
+          "author": "Jahobr",
+          "licence": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damped_oscillation_graph2.svg"
+        }
+      }
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "Look at the picture: the red curve keeps swinging past zero as it dies away. What does its characteristic equation have?",
+      "options": [
+        "D > 0: two real roots",
+        "D = 0: one repeated root",
+        "D < 0: complex roots"
+      ],
+      "answer": 2,
+      "perOptionFeedback": [
+        "D > 0 means overdamped: it decays smoothly without swinging past zero.",
+        "D = 0 is the fastest smooth return, with no swinging.",
+        null
+      ],
+      "explain": "Swinging back and forth is oscillation, which means **D < 0** and complex roots. The imaginary part sets how fast it swings."
+    },
+    {
+      "kind": "read",
+      "sectionIndex": 3,
+      "part": 1,
+      "body": "So a negative discriminant is not a failure; it is the mathematics telling an engineer 'this will oscillate', and the imaginary part tells them how fast."
+    },
+    {
+      "kind": "truefalse",
+      "sectionIndex": 3,
+      "statement": "A spring whose characteristic equation is x² + 4x + 13 = 0 will oscillate.",
+      "answer": true,
+      "why": "D = 16 - 52 = -36 < 0, so the roots are complex (-2 ± 3i) and the system oscillates.",
+      "explain": "Negative discriminant, complex roots, oscillation: the imaginary part 3 sets how fast it swings."
+    },
+    {
+      "kind": "mcq",
+      "sectionIndex": 3,
+      "prompt": "A circuit's characteristic equation is **x² + 6x + 9 = 0**. How does it behave?",
+      "options": [
+        "It oscillates",
+        "Critically damped: the fastest smooth return",
+        "Overdamped: it just decays smoothly"
+      ],
+      "answer": 1,
+      "perOptionFeedback": [
+        "Oscillation needs D < 0. Here D = 36 - 36 = 0.",
+        null,
+        "Overdamped needs D > 0. Here D = 0 exactly."
+      ],
+      "explain": "D = 6² - 4 × 1 × 9 = 36 - 36 = **0**, a repeated root, so the circuit is **critically damped**."
+    }
+  ]
+}
