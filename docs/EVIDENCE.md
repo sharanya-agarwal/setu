@@ -98,3 +98,43 @@ children's languages, not that she has time.
 
 Interview guide: [`INTERVIEWS.md`](INTERVIEWS.md). Results go in the table there, in people's
 own words. None have been done yet.
+
+## 6. Primary research: our own survey (28-29 Nov 2026)
+
+An anonymous, bilingual (English and Hindi) Google Form for adults (teachers and parents in India).
+No names or emails were collected; nobody left a contact for a call. **7 responses** as of
+29 Nov 2026, 01:30 IST. Counts below are exact; with 7 people they are **not** representative.
+
+| Question | What the 7 respondents said |
+|---|---|
+| Who | 5 parents, 1 teacher-and-parent, 1 other adult who works with children |
+| Where | 6 of 6 who answered live in a **city** (0 village, 0 small town) |
+| Home language of most children | English 4, Hindi and English 1, Marathi 2 (one chose "another state language", one wrote Marathi) |
+| Language of lessons | English 7 of 7 |
+| Children fall behind because of the classroom language | Never 4, rarely 1, sometimes 1, not sure 1 |
+| School days lost to heat, floods or closures in the last 12 months | None 3, 1-5 days 3, 6-15 days 1 |
+| How children kept learning when school closed (tick all) | Older sibling or parent taught them 4, WhatsApp work from the teacher 4, smartphone apps 3, printed worksheets 3, tuition 1, TV or radio 0 |
+| Phone the child can use | Shared family smartphone 4, own smartphone 2, not sure 1, basic keypad phone 0 |
+| Internet | Good most of the time 7 of 7 |
+| Seen a child who tries hard but finds reading, spelling or numbers much harder | A few times 2, no 3, not sure 2 |
+| What happens to that child (tick all) | Teacher gives extra help 3, parent is told 3, not sure 3, goes unnoticed 2, called lazy or slow 0 |
+| Features they would actually use (tick all) | **Offline lessons on a phone 4**, Hindi and English side by side 2, reading help for any child 2, private teacher tips 2, list of children who stopped learning 1, SMS on a keypad phone 0, none 2 |
+
+Anonymous free-text answers, quoted as written (answers like "Na" or "No" left out):
+- What would stop you using an app like this: "Advertisements"; "Çhilds aptitude should be assessed and after that only you can decide further steps to be taken".
+- One time a child struggled: "Class was taken online on Google meet app. The day was not lost and the students and teacher could learn and go on with studies without any distractions."; "Guidance from teacher".
+
+**What this does and does not tell us.**
+- These respondents are **not our user.** They are urban, English-medium families with good internet,
+  so it is no surprise that few saw language as a barrier and nobody uses a keypad phone. The survey
+  reached the founder's own network, not a tribal-district teacher. It does **not** support or
+  disprove the language problem in Chhattisgarh; that still rests on the published sources above.
+- Two findings do carry over: **a shared family smartphone was the most common device (4 of 7)**,
+  which supports building for one parent phone with several children (shared-phone profiles), and
+  **offline lessons were the most wanted feature (4 of 7)** even among families with good internet.
+- **2 of 7 have seen a child struggle with reading, and 2 said it goes unnoticed**, which matches
+  the brief's "hidden struggle" without any of them reporting labels like "lazy".
+- Zero interest in SMS on a keypad phone in this group. We keep SMS because the target families
+  (rural, low-income) are different, but this is now an explicit open question, not an assumption.
+- Next: send the same form through a teacher network or NGO working in rural or tribal districts,
+  and do the 3 interviews in docs/INTERVIEWS.md, so the evidence comes from the people Setu is for.

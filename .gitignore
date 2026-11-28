@@ -19,3 +19,12 @@ screenshots/
 
 # local video clips (too big for the repo)
 docs/video/clips/
+docs/video/compositor/rec/
+docs/video/compositor/seg2/
+docs/video/compositor/render*/
+docs/video/compositor/*.png
+docs/video/compositor/*.mp4
+docs/video/render*/
+docs/video/*.mp4
+docs/video/*.png
+docs/video/compositor/run-*.js

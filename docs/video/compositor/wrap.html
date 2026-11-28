@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setu video compositor</title>
+<!-- Video compositor: the real app runs in the iframe; captions, arrows and slides are drawn on top.
+     Driven by a Playwright script that records the screen. Not part of the app. -->
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --soft:#5d5850; --accent:#c2562b; --teal:#0f4c45; --line:#e6e0d6; --sim:#8a5a00; --simbg:#fff3d6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:1280px; height:720px; overflow:hidden; background:var(--bg); color:var(--ink); font-family:"Segoe UI",system-ui,sans-serif; }
+  #stage { position:absolute; inset:0; transition:opacity .6s ease; }
+  #stage.out { opacity:0; }
+  /* app frame */
+  #frameWrap { position:absolute; display:none; background:#fff; overflow:hidden; }
+  body.desk #frameWrap { display:block; left:0; top:0; width:1280px; height:592px; border-bottom:1px solid var(--line); }
+  body.phone #frameWrap { display:block; left:842px; top:22px; width:360px; height:676px; border-radius:34px; border:10px solid #1d1b18; box-shadow:0 30px 60px rgba(0,0,0,.18); }
+  #app { width:100%; height:100%; border:0; display:block; }
+  /* caption bar (desk) */
+  #cap { position:absolute; display:none; }
+  body.desk #cap { display:flex; left:0; right:0; bottom:0; height:128px; padding:18px 40px; gap:26px; align-items:center; background:var(--teal); color:#fff; }
+  body.phone #cap { display:flex; flex-direction:column; gap:18px; left:80px; top:150px; width:680px; }
+  .chip { font-size:14px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#ffc9a8; white-space:nowrap; }
+  body.phone .chip { color:var(--accent); }
+  #capTitle { font-family:Georgia,serif; font-size:30px; line-height:1.15; }
+  body.phone #capTitle { font-size:44px; }
+  #capSub { font-size:19px; line-height:1.4; color:#d6ebe6; margin-top:6px; }
+  body.phone #capSub { font-size:24px; color:var(--soft); }
+  #capText { flex:1; }
+  .capIn { animation:capIn .7s ease both; }
+  @keyframes capIn { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  #stepper { position:absolute; display:none; gap:8px; }
+  body.phone #stepper { display:flex; left:80px; top:80px; }
+  #stepper span { width:30px; height:30px; border-radius:50%; border:1.5px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:13px; color:var(--soft); }
+  #stepper span.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  /* marks */
+  #marks { position:absolute; inset:0; pointer-events:none; }
+  .box { position:absolute; border:3px solid var(--accent); border-radius:12px; box-shadow:0 0 0 6px rgba(194,86,43,.18); animation:pop .5s cubic-bezier(.2,1.4,.4,1) both, glow 1.6s ease-in-out .5s infinite; }
+  @keyframes pop { from { opacity:0; transform:scale(1.25); } to { opacity:1; transform:none; } }
+  @keyframes glow { 50% { box-shadow:0 0 0 12px rgba(194,86,43,.08); } }
+  .lbl { position:absolute; background:var(--accent); color:#fff; font-weight:700; font-size:17px; padding:9px 14px; border-radius:10px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.18); animation:capIn .5s ease .25s both; }
+  .lbl.sim { background:#b7791f; }
+  svg.arrow { position:absolute; overflow:visible; animation:capIn .5s ease .15s both; }
+  /* slides */
+  #slide { position:absolute; inset:0; display:none; padding:70px 90px; flex-direction:column; gap:26px; }
+  body.slide #slide { display:flex; }
+  .kicker { font-size:16px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  h1 { font-family:Georgia,serif; font-weight:400; font-size:66px; line-height:1.05; }
+  h2 { font-family:Georgia,serif; font-weight:400; font-size:46px; line-height:1.1; }
+  p, li { font-size:23px; line-height:1.45; color:var(--soft); }
+  b { color:var(--ink); }
+  .row { display:flex; gap:24px; }
+  .card { flex:1; background:#fff; border:1px solid var(--line); border-radius:16px; padding:24px; }
+  .big { font-family:Georgia,serif; font-size:64px; color:var(--accent); line-height:1; }
+  .src { font-size:15px; color:#8b857b; margin-top:10px; }
+  .tag { display:inline-block; font-size:15px; font-weight:700; padding:5px 12px; border-radius:99px; background:#e9f4ec; color:#256a3b; }
+  .tag.sim { background:var(--simbg); color:var(--sim); } .tag.plan { background:#ebeefa; color:#3b4a9a; } .tag.no { background:#fbe7de; color:#a3321b; }
+  .in { opacity:0; animation:capIn .7s ease both; }
+  .flow { display:flex; align-items:stretch; gap:10px; }
+  .flow .card { padding:18px; } .flow .card b { display:block; font-size:20px; margin-bottom:6px; } .flow .card p { font-size:17px; }
+  .ar { align-self:center; font-size:30px; color:var(--accent); }
+  table { border-collapse:collapse; width:100%; } td,th { border-bottom:1px solid var(--line); padding:13px 10px; text-align:left; vertical-align:top; font-size:19px; color:var(--soft); } th { color:var(--ink); }
+  .ok { color:#256a3b; font-weight:700; } .bad { color:#a3321b; font-weight:700; }
+</style>
+</head>
+<body class="slide">
+<div id="stage">
+  <div id="frameWrap"><iframe id="app"></iframe></div>
+  <div id="stepper"></div>
+  <div id="cap"><div class="chip" id="capChip"></div><div id="capText"><div id="capTitle"></div><div id="capSub"></div></div></div>
+  <div id="slide"></div>
+  <div id="marks"></div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+for (let s = 1; s <= 7; s++) { const e = document.createElement('span'); e.textContent = s; $('stepper').appendChild(e); }
+function setStep(n) { [...$('stepper').children].forEach((e, k) => e.classList.toggle('on', k + 1 === n)); }
+function countUp(el) {
+  const to = parseFloat(el.dataset.to), suf = el.dataset.suf || '', pre = el.dataset.pre || '', t0 = performance.now(), dur = 1600;
+  (function tick(now) { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = pre + Math.round(to * e) + suf; if (k < 1) requestAnimationFrame(tick); })(t0);
+}
+const SLIDES = {
+  title: `<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:26px">
+    <div class="kicker in">SDG 4 prototype</div>
+    <h1 class="in" style="animation-delay:.3s">Setu <span style="color:var(--soft)">(सेतु, "bridge")</span></h1>
+    <p class="in" style="animation-delay:.8s;font-size:28px;max-width:1000px">Helps a teacher keep children learning when they don't speak the classroom language, when school stops, and when reading is hard, without labelling any child.</p></div>`,
+  problem: `<div class="kicker in">Step 1 · The problem, who has it, why it matters</div>
+    <h2 class="in" style="animation-delay:.2s">Three barriers that keep children out of learning</h2>
+    <div class="row">
+      <div class="card in" style="animation-delay:.5s"><div class="big"><span class="cu" data-pre="up to " data-to="40" data-suf="%">0</span></div><p>of people are not taught in a language they speak or understand.</p><div class="src">UNESCO GEM Policy Paper 24 (2016), "as much as 40%"</div></div>
+      <div class="card in" style="animation-delay:1.6s"><div class="big"><span class="cu" data-to="118" data-suf="M+">0</span></div><p>students had school disrupted by heatwaves in April 2024 alone: closures, shorter days, early holidays.</p><div class="src">UNICEF (Jan 2025), which calls it conservative</div></div>
+      <div class="card in" style="animation-delay:2.7s"><div class="big"><span class="cu" data-pre="~" data-to="8" data-suf="%">0</span></div><p>pooled estimate of specific learning disabilities in Indian children, often noticed late.</p><div class="src">Scaria et al. 2023, meta-analysis of 6 studies</div></div>
+    </div>`,
+  persona: `<div class="kicker in">Step 1 · Who it is for</div>
+    <h2 class="in" style="animation-delay:.2s">A Hindi-medium primary teacher in a tribal district of Chhattisgarh, India</h2>
+    <div class="row">
+      <div class="card in" style="animation-delay:.7s"><div class="big"><span class="cu" data-pre="~" data-to="95" data-suf="%">0</span></div><p>of pupils there have a home language that isn't Hindi.</p><div class="src">State language mapping survey, in docs/EVIDENCE.md</div></div>
+      <div class="card in" style="animation-delay:1.5s"><div class="big"><span class="cu" data-pre="~" data-to="27" data-suf="%">0</span></div><p>of teachers barely speak the tribal languages.</p><div class="src">Same survey</div></div>
+      <div class="card in" style="animation-delay:2.3s"><div class="big">+<span class="cu" data-to="10">0</span> days</div><p>added to the 2024 summer break because of heat.</p><div class="src">State order, 2024</div></div>
+    </div>
+    <p class="in" style="animation-delay:3.2s"><span class="tag plan">Illustrative persona</span> &nbsp;Built from published research. No teacher interviewed yet; that's the first next step.</p>`,
+  solution: `<div class="kicker in">Step 2 · Our solution, and why not the obvious one</div>
+    <h2 class="in" style="animation-delay:.2s">Small, teacher-checked, works offline</h2>
+    <div class="row">
+      <div class="card in" style="animation-delay:.6s"><span class="tag no">Alternative we rejected</span><h2 style="font-size:30px;margin:12px 0">"Just machine-translate the lessons"</h2>
+        <ul style="padding-left:24px"><li>Weakest on technical science words</li><li>Halbi and Gondi are mostly spoken, not covered by the main Indian translation model</li><li>The teacher can't check a language she doesn't read</li></ul></div>
+      <div class="card in" style="animation-delay:2s"><span class="tag">What Setu does instead</span>
+        <ul style="padding-left:24px;margin-top:12px"><li><b>Word bridge cards</b>: hard words explained simply, checked by the teacher, with a clip in the home language</li><li><b>School closed kit</b>: offline lessons, level groups, SMS for basic phones</li><li><b>Reading comfort</b> for every child, with no labels</li></ul></div>
+    </div>`,
+  demo: `<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px">
+    <div class="kicker in">Step 3 · The main task, start to finish</div>
+    <h1 class="in" style="animation-delay:.2s;font-size:56px">One real lesson: "Water: sources, uses and saving water"</h1>
+    <p class="in" style="animation-delay:.7s;font-size:28px">Teacher checks the hard words → child learns on a parent's phone, even offline → school closes → families reached by SMS</p></div>`,
+  trace: `<div class="kicker in">Step 4 · One example traced through the logic</div>
+    <h2 class="in" style="animation-delay:.2s">The word जलवाष्प (water vapour), from lesson to an offline phone</h2>
+    <div class="flow">
+      <div class="card in" style="animation-delay:.6s"><b>1 · Lesson</b><p>The word comes from the lesson's own word list and its Hindi text.</p></div><div class="ar in" style="animation-delay:1s">→</div>
+      <div class="card in" style="animation-delay:1.3s"><b>2 · AI draft</b><p>Server asks the AI for JSON only; drops anything not for a requested word or not in Hindi.</p></div><div class="ar in" style="animation-delay:1.7s">→</div>
+      <div class="card in" style="animation-delay:2s"><b>3 · Saved as draft</b><p>The student API refuses to return unchecked cards.</p></div><div class="ar in" style="animation-delay:2.4s">→</div>
+      <div class="card in" style="animation-delay:2.7s"><b>4 · Teacher approves</b><p>Edits, approves, can record a home-language clip.</p></div><div class="ar in" style="animation-delay:3.1s">→</div>
+      <div class="card in" style="animation-delay:3.4s"><b>5 · Saved offline</b><p>Lesson and cards go into the phone's cache.</p></div>
+    </div>
+    <div class="card in" style="animation-delay:4.4s;flex:0"><p><b>The SMS reply works the same way:</b> "1 B" → question 1, option B → matched to the parent's number → recorded for that child → off the "not reached" list.</p></div>`,
+  tests: `<div class="kicker in">Step 5 · What we expected, and what happened</div>
+    <h2 class="in" style="animation-delay:.2s">Expected result written down before each test</h2>
+    <table>
+      <tr class="in" style="animation-delay:.5s"><th>Case</th><th>Expected</th><th>What happened</th></tr>
+      <tr class="in" style="animation-delay:1.2s"><td><b>Normal:</b> 3 answers offline, then reconnect</td><td>Sent exactly once</td><td class="ok">Passed</td></tr>
+      <tr class="in" style="animation-delay:2.2s"><td><b>Edge:</b> reload the page while still offline</td><td>Answers survive, still sent once</td><td class="ok">Passed</td></tr>
+      <tr class="in" style="animation-delay:3.2s"><td><b>Edge:</b> AI service unreachable</td><td>Teacher can still write the cards</td><td class="ok">Passed (this is what the demo shows)</td></tr>
+      <tr class="in" style="animation-delay:4.2s"><td><b>Edge:</b> parent texts a child's name in Hindi letters</td><td>Reply goes to the right child</td><td class="bad">Failed: only English letters match. Still open.</td></tr>
+    </table><p class="src in" style="animation-delay:5s">Every case: docs/TESTING.md in the repository</p>`,
+  ai: `<div class="kicker in">Step 6 · AI and decisions</div>
+    <h2 class="in" style="animation-delay:.2s">Built with AI, checked by a person</h2>
+    <div class="row">
+      <div class="card in" style="animation-delay:.6s"><span class="tag no">Rejected</span><p style="margin-top:10px"><b>AI suggested a dyslexia screening checklist.</b> About 3 in 4 Class 3 children in India can't yet read a Class 2 text (ASER 2024), so it would mostly flag children who haven't been taught enough, and label them.</p></div>
+      <div class="card in" style="animation-delay:2.2s"><span class="tag plan">Changed</span><p style="margin-top:10px"><b>The brief's own numbers.</b> Every source was checked: "40%" became "up to 40%", "1 in 10" became "about 8% in one India review", "40+ pupils per class" was dropped.</p></div>
+      <div class="card in" style="animation-delay:3.8s"><span class="tag">Accepted</span><p style="margin-top:10px"><b>AI drafts word cards, a teacher approves every one.</b> The speed of AI without trusting it in front of a class.</p></div>
+    </div><p class="src in" style="animation-delay:4.6s">Full decision log: docs/DECISIONS.md</p>`,
+  real: `<div class="kicker in">Step 7 · What's real, simulated and planned</div>
+    <h2 class="in" style="animation-delay:.2s">Honest about the edges</h2>
+    <div class="row">
+      <div class="card in" style="animation-delay:.6s"><span class="tag">Works now</span><p style="margin-top:10px">Word cards with teacher approval, offline lessons and answer sync, level groups, SMS drafts and replies, not-reached list, reading comfort, shared-phone profiles.</p></div>
+      <div class="card in" style="animation-delay:1.6s"><span class="tag sim">Simulated</span><p style="margin-top:10px">Sending SMS (no gateway) and the basic phone. The teacher note runs on fictional demo data.</p></div>
+      <div class="card in" style="animation-delay:2.6s"><span class="tag plan">Planned</span><p style="margin-top:10px">More home languages in lessons, Hindi-letter name matching, real classroom validation.</p></div>
+    </div>
+    <div class="card in" style="animation-delay:3.8s;flex:0"><p><b>Biggest risk:</b> a wrong AI explanation in front of a class, so nothing reaches children unchecked. <b>Biggest open question:</b> will a busy teacher spend a few minutes per lesson? <b>Next:</b> time one teacher checking 8 cards · teachers rate 20 AI cards · first 3 interviews.</p></div>`,
+  end: `<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:24px">
+    <h1 class="in">Thank you</h1>
+    <p class="in" style="animation-delay:.5s;font-size:28px">Code, evidence, decisions and tests: <b>github.com/sharanya-agarwal/setu</b></p></div>`,
+};
+window.api = {
+  fade(out) { $('stage').classList.toggle('out', !!out); },
+  slide(name) { document.body.className = 'slide'; $('marks').innerHTML = ''; $('slide').innerHTML = SLIDES[name]; $('slide').querySelectorAll('.cu').forEach((el) => { const d = parseFloat(getComputedStyle(el.closest('.in')).animationDelay) * 1000 || 0; setTimeout(() => countUp(el), d + 300); }); },
+  app(layout, url) { document.body.className = layout; $('slide').innerHTML = ''; $('marks').innerHTML = ''; if (url) $('app').src = url; },
+  caption(step, title, sub) { setStep(step); $('capChip').textContent = step ? 'Step ' + step : ''; $('capTitle').textContent = title; $('capSub').textContent = sub || ''; const t = $('capText'); t.classList.remove('capIn'); void t.offsetWidth; t.classList.add('capIn'); },
+  clear() { $('marks').innerHTML = ''; },
+  // box in page coords; label placed on `side` with an arrow pointing at the box
+  mark(b, label, side, sim) {
+    const pad = 6, x = b.x - pad, y = b.y - pad, w = b.width + pad * 2, h = b.height + pad * 2;
+    const m = $('marks');
+    const box = document.createElement('div'); box.className = 'box'; Object.assign(box.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' }); m.appendChild(box);
+    if (!label) return;
+    const l = document.createElement('div'); l.className = 'lbl' + (sim ? ' sim' : ''); l.textContent = label; m.appendChild(l);
+    const lw = l.offsetWidth, lh = l.offsetHeight, gap = 70;
+    let lx, ly, ax, ay;
+    if (side === 'left') { lx = x - gap - lw; ly = y + h / 2 - lh / 2; ax = x; ay = y + h / 2; }
+    else if (side === 'top') { lx = x + w / 2 - lw / 2; ly = y - gap - lh; ax = x + w / 2; ay = y; }
+    else if (side === 'bottom') { lx = x + w / 2 - lw / 2; ly = y + h + gap; ax = x + w / 2; ay = y + h; }
+    else { lx = x + w + gap; ly = y + h / 2 - lh / 2; ax = x + w; ay = y + h / 2; }
+    lx = Math.max(10, Math.min(1270 - lw, lx)); ly = Math.max(10, Math.min(710 - lh, ly));
+    l.style.left = lx + 'px'; l.style.top = ly + 'px';
+    const sx = Math.max(lx, Math.min(lx + lw, ax)), sy = Math.max(ly, Math.min(ly + lh, ay));
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svg.setAttribute('class', 'arrow');
+    Object.assign(svg.style, { left: 0, top: 0, width: '1280px', height: '720px' });
+    const ang = Math.atan2(ay - sy, ax - sx), hx = ax - Math.cos(ang) * 6, hy = ay - Math.sin(ang) * 6;
+    const a1 = ang + 2.6, a2 = ang - 2.6;
+    svg.innerHTML = `<line x1="${sx}" y1="${sy}" x2="${hx}" y2="${hy}" stroke="${sim ? '#b7791f' : '#c2562b'}" stroke-width="4" stroke-linecap="round"/>
+      <path d="M${hx} ${hy} L${hx + Math.cos(a1) * 16} ${hy + Math.sin(a1) * 16} L${hx + Math.cos(a2) * 16} ${hy + Math.sin(a2) * 16} Z" fill="${sim ? '#b7791f' : '#c2562b'}"/>`;
+    m.appendChild(svg);
+  },
+};
+</script>
+</body>
+</html>
