@@ -5,7 +5,7 @@ the first sentence or two. Every number here is sourced in [EVIDENCE.md](EVIDENC
 
 ## Upload the video (about 5 minutes)
 
-1. The finished video is `docs/video/setu-final.mp4` on the laptop (4:21, 1280x720, captions and
+1. The finished video is `docs/video/setu-final.mp4` on the laptop (4:49, 1280x720, captions and
    music, no voiceover). It is kept out of the repository because of its size.
 2. Go to youtube.com → **Create** → **Upload video** → choose the file.
 3. Title: `Setu: SDG 4 prototype (pitch and demo)`.
