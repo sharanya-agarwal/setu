@@ -4,7 +4,7 @@
 # Usage: bash sync.sh /path/to/voice.m4a
 set -e
 cd "$(dirname "$0")"
-F="/c/Users/shara_lkwj12o/castme-render/node_modules/ffmpeg-static/ffmpeg.exe"
+F="${FFMPEG:-ffmpeg}"
 E="-c:v libx264 -pix_fmt yuv420p -preset veryfast -crf 20 -r 30 -an"
 V="$1"; mkdir -p seg4
 SEGS=(s01-title s02-problem s03-persona s04-solution t01-landing s06-demo t02-words t03-student offline t04-closed t05-phone t06-note t07b t09b s13-trace s14-tests s15-ai s16-real s17-end)
