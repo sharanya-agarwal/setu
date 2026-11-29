@@ -1,6 +1,6 @@
 # Setu
 
-**Demo video (pitch and demo):** https://github.com/sharanya-agarwal/setu/releases/download/demo-video/setu-demo-video.mp4 (full quality; smaller copy on [Google Drive](https://drive.google.com/file/d/1kzWSq65i6mEsSs2am5JhcC3pe-JK5KzD/view))
+**Demo video (pitch and demo):** https://github.com/sharanya-agarwal/setu/releases/download/demo-video/setu-demo-video.mp4
 
 Setu (सेतु) means "bridge". It is a prototype for one teacher with one problem: many of her
 children do not speak the classroom language at home, and when school closes for heat or
@@ -183,7 +183,7 @@ reserved until one is added.
 
 ## More
 
-- **Demo video (pitch and demo):** https://github.com/sharanya-agarwal/setu/releases/download/demo-video/setu-demo-video.mp4 (full quality; smaller copy on [Google Drive](https://drive.google.com/file/d/1kzWSq65i6mEsSs2am5JhcC3pe-JK5KzD/view))
+- **Demo video (pitch and demo):** https://github.com/sharanya-agarwal/setu/releases/download/demo-video/setu-demo-video.mp4
 - [`docs/PLAN.md`](docs/PLAN.md): the plan, the user and the scope
 - [`docs/EVIDENCE.md`](docs/EVIDENCE.md): every number with its source and exact sentence
 - [`docs/DECISIONS.md`](docs/DECISIONS.md): decision log
