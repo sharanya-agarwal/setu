@@ -6,11 +6,10 @@ import { usePick } from "./bits";
 
 /**
  * "Try the demo" buttons. They sign in to the seeded demo teacher or demo student
- * through /api/auth/demo, which only exists in development on this machine. In a
- * production build the buttons are not rendered at all (NODE_ENV is fixed at build
- * time), and the route answers 404 regardless. No password is involved.
+ * through /api/auth/demo. They only appear when that route says it is enabled: in
+ * development on this machine, or on the hosted demo (SETU_PUBLIC_DEMO=1). Anywhere
+ * else the route answers 404 and the buttons stay hidden. No password is involved.
  */
-const DEV = process.env.NODE_ENV !== "production";
 
 export function useDemoLogin() {
   const [enabled, setEnabled] = useState(false);
@@ -18,7 +17,6 @@ export function useDemoLogin() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (!DEV) return;
     let live = true;
     fetch("/api/auth/demo", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : { enabled: false }))
@@ -52,7 +50,7 @@ export function useDemoLogin() {
     }
   }
 
-  return { enabled: DEV && enabled, busy, error, signIn };
+  return { enabled, busy, error, signIn };
 }
 
 /** The pair of buttons, or plain log-in links where one-click demo sign-in is off. */
