@@ -1,5 +1,7 @@
 # Setu
 
+**Demo video (pitch and demo):** https://drive.google.com/file/d/1rb1sHWQFWVkpki9_Bejad6_RV4h43NJT/view
+
 Setu (सेतु) means "bridge". It is a prototype for one teacher with one problem: many of her
 children do not speak the classroom language at home, and when school closes for heat or
 floods she loses track of who is still learning. Setu helps her:
@@ -181,11 +183,11 @@ reserved until one is added.
 
 ## More
 
+- **Demo video (pitch and demo):** https://drive.google.com/file/d/1rb1sHWQFWVkpki9_Bejad6_RV4h43NJT/view
 - [`docs/PLAN.md`](docs/PLAN.md): the plan, the user and the scope
 - [`docs/EVIDENCE.md`](docs/EVIDENCE.md): every number with its source and exact sentence
 - [`docs/DECISIONS.md`](docs/DECISIONS.md): decision log
 - [`docs/TESTING.md`](docs/TESTING.md): testing log
-- [`docs/VIDEO-SCRIPT.md`](docs/VIDEO-SCRIPT.md): demo video script
 - [`docs/INTERVIEWS.md`](docs/INTERVIEWS.md): interview guide
 - [`docs/research/`](docs/research/): research notes
 - `DESIGN.md`: design system

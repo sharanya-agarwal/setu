@@ -32,3 +32,6 @@ docs/video/compositor/seg*/
 docs/video/compositor/*.txt
 docs/video/compositor/*.png
 docs/video/VOICEOVER.md
+docs/video/compositor/
+docs/SUBMISSION*.md
+docs/VIDEO-SCRIPT.md
