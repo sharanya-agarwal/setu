@@ -1,5 +1,7 @@
 # Setu
 
+**Try it live:** https://setu-d7nk.onrender.com (press "Try as a teacher" or "Try as a student"; everything in it is made-up demo data. It is on a free server, so the first visit can take up to a minute to wake up.)
+
 **Demo video (pitch and demo):** https://github.com/sharanya-agarwal/setu/releases/download/demo-video/setu-demo-video.mp4
 
 Setu (सेतु) means "bridge". It is a prototype for one teacher with one problem: many of her
