@@ -1,61 +1,119 @@
-# Voiceover script for setu-final.mp4 (4:49)
+# Voiceover script for setu-final.mp4
 
-Timed to the finished video. Each part starts at the time shown and fits before the next one at
-a calm pace. Record it while the video plays muted, then send the audio to be laid underneath.
+This version adds the details that are NOT on screen: the reasons, the numbers behind them, and
+how each part works. It is about 720 words, roughly 4:45 at a steady pace. Record it in one go
+(or section by section) and send the audio; the video's scenes get stretched or trimmed to match
+your voice, keeping the total under 5:00. The captions stay on screen as they are.
 
-**0:00 (title)**
-Hi, I'm Sharanya, and this is Setu. In Hindi, Setu means bridge.
+---
 
-**0:06 (the three numbers)**
-Up to 40% of learners are taught in a language they don't understand. And heat keeps closing their schools.
+**1. Title**
+Hi, I'm Sharanya, and this is Setu. In Hindi, Setu means bridge: a bridge between a child's home
+and their classroom.
 
-**0:13 (who it's for)**
-Meet a primary teacher in tribal Chhattisgarh. Almost every child in her class speaks a different language at home.
+**2. The problem**
+UNESCO estimates that up to 40% of learners aren't taught in a language they understand, and the
+World Bank links that to more children repeating years and dropping out. On top of that, UNICEF
+found heatwaves disrupted school for at least 118 million students in April 2024 alone, across
+India, Bangladesh, Cambodia, the Philippines and Thailand.
 
-**0:21 (the alternative)**
-Translating every lesson sounds easy, but it fails on science words, and she can't check a language she doesn't read.
+**3. Who it's for**
+So I built for one specific person: a primary teacher in a tribal district of Chhattisgarh. A
+state survey found about 95% of children there speak a language at home that isn't Hindi, the
+language they're taught in, and about a quarter of teachers barely speak those home languages.
+In 2024, the summer break was also extended by ten days because of the heat. She's a persona
+built from this research; interviewing real teachers is my first next step.
 
-**0:29 (the home page)**
-So Setu does something smaller. It helps her explain the hard words, keep teaching when school shuts, and support every reader.
+**4. Why not just translate?**
+The obvious fix is machine translation. But translation is weakest on exactly the science words
+children struggle with, languages like Halbi and Gondi are mostly spoken and aren't covered by
+the main Indian translation tools, and a teacher can't check a translation in a language she
+doesn't read.
 
-**0:37 (step 3 title)**
-Let me show you, with a real science lesson on water.
+**5. The idea**
+So Setu does something smaller that she can actually trust. It helps her explain the hard words,
+keep children learning when school shuts, and support every child who finds reading hard.
 
-**0:42 (teacher: word cards)**
-First, the teacher. Setu pulls out the hard words in the lesson, and each one becomes a card: the Hindi word, the English word, and a simple explanation. The AI was offline today, so she writes it herself. She can record the word in the child's home language, and nothing reaches a child until she approves it.
+**6. Into the demo**
+Here's the whole journey on a real science lesson about water.
 
-**1:04 (child: the phone)**
-Now the child, on a parent's phone. With both languages, the Hindi lesson sits right next to the English one. When she hits a hard word, like jalvashp, water vapour, she just taps it and gets the card her teacher checked. And if reading itself is hard, reading comfort lets her make the text bigger, add spacing, follow one line at a time, or listen. Every child gets this, so no one is singled out.
+**7. Teacher: word cards**
+First, the teacher. Setu takes the key words from the lesson's own word list, and each becomes a
+card: the textbook Hindi word, the English word, a plain explanation and an everyday example. AI
+can draft these in seconds, but every draft is marked unchecked, and the server refuses to show
+it to children until the teacher approves it. Today the AI service was unreachable, so you're
+seeing the fallback: the card starts from the lesson's glossary and she writes it herself. She can
+also record the word in the children's home language. Only adults record; never a child's voice.
 
-**1:36 (offline)**
-No internet? The saved lesson still opens, and her answers send later, exactly once.
+**8. Child: the phone**
+Now the child, on a parent's phone, which is how most of these families get online. In my own
+survey, a shared family smartphone was the most common device. With both languages, the
+textbook's Hindi sits next to the English, word for word, with no machine translation. When she
+hits a hard word like jalvashp, water vapour, she taps it and gets the card her teacher checked.
+Reading comfort lets any child make text bigger, add spacing, focus on one line, or have it read
+aloud with each word highlighted. I deliberately didn't add a "dyslexia font": research shows
+spacing helps, special fonts don't. And because every child gets these tools, no one is singled
+out.
 
-**1:42 (school closed)**
-When school closes, the teacher sees straight away which children she hasn't reached in a week, so she knows who to call first. Her kit groups children by level, not age, and writes one short text message for each group's parents. This prototype doesn't send real texts yet, and the screen says so clearly.
+**9. Offline**
+If the network drops, the saved lesson still opens from the phone's memory. Her answers wait
+in a queue, each with its own ID, so when she's back online they're sent exactly once, never
+twice. Offline lessons were also the most wanted feature in my survey.
 
-**2:07 (basic phone)**
-Many families only have a basic phone. A parent texts back "1 B", and Setu records the answer for the right child and replies in Hindi and English. If the text doesn't make sense, it sends simple help instead of guessing.
+**10. School closed**
+When school closes, the hardest part is knowing who's falling away. So the teacher sees every
+child she hasn't heard from in seven days, based on their last lesson, synced answers, a text
+reply or a logged call. Her kit then groups children by the level of their answers, not their
+age, and writes one short text, under 160 characters, for each group's parents, plus a phone-call
+script. In this prototype nothing is actually sent: there's no SMS gateway connected, and the
+screen says so.
 
-**2:24 (teacher note)**
-And if a child might need extra support, only the teacher sees a gentle suggestion. Never a label.
+**11. Basic phone**
+Many families only have a basic keypad phone. So a parent can just text back "1 B". Setu reads
+that as question one, option B, matches the parent's number to the right child, records it, and
+that child leaves the not-reached list. If the message doesn't make sense, Setu replies with
+simple help instead of guessing.
 
-**2:31 (the rest of the app)**
-All of this sits on top of a complete learning app. The child's home puts today's lesson first. There are real lessons across subjects and classes. Setu Didi can read any lesson aloud, for children who can't read it yet. After every lesson there's practice, marked instantly with an explanation. Revision brings questions back right before they're forgotten, and a mistake notebook saves every wrong answer to try again. Children can set a goal and follow their own learning journey. The library has hands-on explainers, short storybooks, common mistakes to avoid, and one-page summaries. And in settings, each child chooses their language, their reading comfort, and a low-data mode for weak connections.
+**12. Teacher note**
+For the hidden struggle, Setu never screens or labels children. If a parent has given consent,
+and a child has done at least six questions with read-aloud and six without, the teacher may see
+a private note, like "gets more right with read-aloud on, it might help to keep it on". It names
+no condition, the child never sees it, and it's clearly marked as a prototype on made-up data.
 
-**3:37 (more detail)**
-Here's a closer look. In this explainer, the child drags a slider and watches the ratio change, so she learns by doing. On the reading shelf, she opens a short illustrated book and reads it page by page, or listens to it. And with one tap, the whole app switches to Hindi, so parents who read Hindi can follow along too.
+**13. The rest of the app**
+All of this sits on a complete learning app. The child's home puts today's lesson first. There
+are real lessons across subjects and classes. Setu Didi reads any lesson aloud for a child who
+can't read it yet. Every lesson ends with practice, marked instantly with an explanation.
+Spaced revision brings questions back just before they'd be forgotten, and the mistake notebook
+saves every wrong answer to try again. The library has hands-on explainers, levelled storybooks,
+common mistakes to avoid and one-page summaries. And settings let each child pick their
+language, reading comfort and a low-data mode for weak connections.
 
-**4:09 (one word, traced)**
-So one word travels from the lesson, to a draft, to the teacher's approval, and onto the child's phone, even offline.
+**14. A closer look**
+Here, a child drags a slider and watches a ratio split change: learning by doing. On the reading
+shelf, she opens a short illustrated book and reads it page by page, or listens. And with one
+tap, the whole app switches to Hindi, so parents who read Hindi can follow along.
 
-**4:18 (testing)**
-Before each test, I wrote down what should happen. Offline sync passed. Matching names typed in Hindi by text message didn't, yet.
+**15. One word, traced**
+Tracing that one word: it comes from the lesson, the AI is asked for a strict format and
+anything off-topic or not in Hindi is thrown away, it's saved as a draft, the teacher approves it,
+and only then is it cached on the child's phone.
 
-**4:26 (AI decisions)**
-AI suggested a dyslexia checklist. I said no, because it would mostly label children who simply haven't been taught to read.
+**16. Testing**
+Before every test, I wrote down what should happen. Answers given offline synced exactly once,
+even after a reload. One case failed: when a parent texts a child's name in Hindi letters, Setu
+can't match it yet.
 
-**4:35 (what's next)**
-Text sending is still simulated. Next, I'm putting Setu in front of real teachers, to see if they'll check cards every week.
+**17. AI and decisions**
+I built this with AI and logged every decision. AI suggested a dyslexia screening checklist. I
+rejected it: about three in four Class 3 children in India can't yet read a Class 2 text, so it
+would mostly label children who simply haven't been taught enough.
 
-**4:45 (end)**
-Thank you. The code and the evidence are all on GitHub.
+**18. What's real, and what's next**
+The texting is simulated, and the teacher note uses made-up data. My biggest risk is a wrong
+explanation in front of a class, which is why the teacher approves everything. Next, I'll time a
+real teacher checking eight cards, have teachers rate twenty AI cards, and interview teachers in
+rural districts.
+
+**19. End**
+Thank you. The code, research and evidence are all on GitHub.
