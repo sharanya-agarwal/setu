@@ -12,7 +12,8 @@
     "verify:media": "node scripts/verify-lesson-media.mjs",
     "fetch:commons": "node scripts/fetch-commons-image.mjs",
     "test:sms": "node scripts/test-sms.mjs",
-    "test:sms:live": "node scripts/test-sms.mjs --live"
+    "test:sms:live": "node scripts/test-sms.mjs --live",
+    "start:demo": "node scripts/seed-demo.mjs && next start -p ${PORT:-3400}"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.57.0",

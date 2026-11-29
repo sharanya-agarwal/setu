@@ -9,7 +9,11 @@ export const runtime = "nodejs";
  * POST { as: "student" | "teacher" }: one-click sign-in to a seeded demo account, for
  * trying Setu on a local machine. Development only.
  *
- * Three locks, all of which must open:
+ * Public demo: when SETU_PUBLIC_DEMO=1 (set only on the hosted demo, whose database holds
+ * nothing but the seeded fictional class), locks 1 and 2 are skipped so anyone can try it.
+ * Lock 3 still applies: only seeded demo accounts can be reached.
+ *
+ * Otherwise three locks, all of which must open:
  *  1. NODE_ENV is not "production" (a production build answers 404, as if the route
  *     did not exist);
  *  2. the request is addressed to this machine (localhost, 127.0.0.1 or [::1]), so a
@@ -39,7 +43,10 @@ function hostName(req: Request): string {
   return host.split(":")[0];
 }
 
+const PUBLIC_DEMO = process.env.SETU_PUBLIC_DEMO === "1";
+
 function demoLoginAllowed(req: Request): boolean {
+  if (PUBLIC_DEMO) return true;
   if (process.env.NODE_ENV === "production") return false;
   return LOCAL_HOSTS.has(hostName(req));
 }
@@ -48,7 +55,7 @@ const notFound = () => NextResponse.json({ error: "Not found." }, { status: 404 
 
 /** GET: whether one-click demo sign-in works here (the landing page asks before showing it). */
 export async function GET(req: Request) {
-  if (process.env.NODE_ENV === "production") return notFound();
+  if (process.env.NODE_ENV === "production" && !PUBLIC_DEMO) return notFound();
   return NextResponse.json({ enabled: demoLoginAllowed(req) });
 }
 
